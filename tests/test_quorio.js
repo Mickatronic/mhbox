@@ -242,6 +242,84 @@ async function main() {
   [hh, s1, late].forEach((s) => s.close());
 
   // =================================================================
+  console.log('▶ Quiz relié à une classe');
+  const cls = (await prof.post('/api/seance/classes', { name: `Classe ${uniq()}` })).body;
+  const emptyCls = (await prof.post('/api/seance/classes', { name: `Vide ${uniq()}` })).body;
+  await prof.post('/api/seance/students/import', { classId: cls.id, csvText: 'Nom;Prénom\nDupont;Alice\nMartin;Bob\nBernard;Chloé' });
+  const other = (await prof.post('/api/seance/classes', { name: `Autre ${uniq()}` })).body;
+  await prof.post('/api/seance/students/import', { classId: other.id, csvText: 'Nom;Prénom\nIntrus;Ivan' });
+  check((await prof.post('/api/quiz/games', { quiz_id: quiz.id, class_id: emptyCls.id })).status === 400, 'une classe sans élève est refusée');
+  const cg = (await prof.post('/api/quiz/games', { quiz_id: quiz.id, mode: 'live', pacing: 'host', class_id: cls.id })).body;
+  check(cg.class_id === cls.id, 'partie lancée pour une classe');
+  const pinInfo = (await client().get(`/api/quiz/games/pin/${cg.pin}`)).body;
+  check(pinInfo.students.length === 3 && pinInfo.students.every((x) => x.status === 'free') && pinInfo.class_name === cls.name, 'le PIN renvoie la liste des élèves de la classe');
+  const alice = pinInfo.students.find((x) => x.name === 'Alice Dupont');
+  const bob = pinInfo.students.find((x) => x.name === 'Bob Martin');
+  const chloe = pinInfo.students.find((x) => x.name === 'Chloé Bernard');
+  const ivanId = (await prof.get(`/api/seance/students?classId=${other.id}`)).body[0].id;
+
+  const ch1 = await connect();
+  check((await ack(ch1, 'player:join', { pin: cg.pin, nickname: 'Pseudo libre' })).error, 'pas de pseudo libre dans une partie de classe');
+  check((await ack(ch1, 'player:join', { pin: cg.pin, studentId: ivanId })).error, 'un élève d\'une autre classe est refusé');
+  const ja = await ack(ch1, 'player:join', { pin: cg.pin, studentId: alice.id });
+  check(ja.ok && ja.nickname === 'Alice Dupont', 'Alice rejoint en choisissant son nom');
+  check((await client().get(`/api/quiz/games/pin/${cg.pin}`)).body.students.find((x) => x.id === alice.id).status === 'connected', 'son nom apparaît comme connecté');
+  const thief = await connect();
+  check((await ack(thief, 'player:join', { pin: cg.pin, studentId: alice.id })).error, 'impossible de prendre le nom d\'Alice pendant qu\'elle est connectée');
+  ch1.close();
+  await wait(300);
+  const backA = await ack(thief, 'player:join', { pin: cg.pin, studentId: alice.id });
+  check(backA.ok && backA.playerId === ja.playerId && backA.token !== ja.token, 'Alice déconnectée peut reprendre sa place (nouveau jeton)');
+  const aliceSock = thief;
+  const bobSock = await connect();
+  await ack(bobSock, 'player:join', { pin: cg.pin, studentId: bob.id });
+  const hostC = await connect(prof.cookie);
+  const chj = await ack(hostC, 'host:join', { pin: cg.pin });
+  check(chj.game.className === cls.name && chj.game.classSize === 3, 'la projection connaît la classe et son effectif');
+  const qA = once(aliceSock, 'question'); const qB = once(bobSock, 'question');
+  await ack(hostC, 'host:start', {});
+  await qA; await qB;
+  const started = (await client().get(`/api/quiz/games/pin/${cg.pin}`)).body;
+  check(started.started && started.students.length === 2 && !started.students.some((x) => x.id === chloe.id), 'partie commencée : seuls les élèves déjà inscrits peuvent reprendre leur place');
+  const late2 = await connect();
+  check((await ack(late2, 'player:join', { pin: cg.pin, studentId: chloe.id })).error, 'Chloé ne peut plus entrer une fois la partie commencée');
+  const rvc = once(hostC, 'reveal');
+  await ack(aliceSock, 'player:answer', { submission: { choice: 1 } });
+  await ack(bobSock, 'player:answer', { submission: { choice: 0 } });
+  await rvc;
+  await ack(hostC, 'host:end', {});
+  [hostC, aliceSock, bobSock, late2].forEach((x) => x.close());
+  const cres = (await prof.get(`/api/quiz/games/${cg.id}/results`)).body;
+  check(cres.game.class_name === cls.name && cres.absent.length === 1 && cres.absent[0].name === 'Chloé Bernard', 'résultats : Chloé est signalée absente');
+  const ccsv = await prof.get(`/api/quiz/games/${cg.id}/export.csv`, undefined, { raw: true });
+  check(ccsv.body.includes('absent;Chloé Bernard'), 'export CSV : ligne « absent » pour Chloé');
+
+  // Un devoir pour la même classe, puis le suivi.
+  const hwc = (await prof.post('/api/quiz/games', { quiz_id: quiz.id, mode: 'homework', class_id: cls.id })).body;
+  const hhc = await connect(prof.cookie);
+  await ack(hhc, 'host:join', { pin: hwc.pin });
+  await ack(hhc, 'host:start', {});
+  const cs = await connect();
+  const firstQc = once(cs, 'question');
+  await ack(cs, 'player:join', { pin: hwc.pin, studentId: chloe.id });
+  await firstQc;
+  await ack(cs, 'player:submit', { index: 0, submission: { choice: 1 } });
+  [hhc, cs].forEach((x) => x.close());
+  const list = (await prof.get('/api/quiz/classes')).body.find((c) => c.id === cls.id);
+  check(list && list.student_count === 3 && list.game_count === 2, 'liste des classes : élèves et quiz joués');
+  const rep = (await prof.get(`/api/quiz/classes/${cls.id}/report`)).body;
+  const ra = rep.students.find((x) => x.name === 'Alice Dupont');
+  const rc = rep.students.find((x) => x.name === 'Chloé Bernard');
+  check(rep.games.length === 2 && rep.games[0].participants === 2 && rep.games[1].participants === 1, 'suivi : deux quiz, participation par quiz');
+  check(ra.played === 1 && ra.results[0].rank === 1 && ra.results[0].success > 0 && ra.results[1] === null, 'suivi : Alice a joué le 1er quiz, pas le devoir');
+  check(rc.results[0] === null && rc.results[1] && rc.results[1].finished === false && rc.results[1].progress === '1/8', 'suivi : Chloé absente au 1er, devoir en cours (1/8)');
+  const repCsv = await prof.get(`/api/quiz/classes/${cls.id}/report.csv`, undefined, { raw: true });
+  check(repCsv.body.includes('Bernard;Chloé') && repCsv.body.includes('absent'), 'export CSV du suivi de classe');
+  const rep2 = (await prof2.get(`/api/quiz/classes/${cls.id}/report`)).body;
+  check(rep2.games.length === 0 && rep2.students.length === 3, 'un autre prof voit la classe mais pas les quiz de son collègue');
+  check((await joueur.get(`/api/quiz/classes/${cls.id}/report`)).status === 403, 'le suivi de classe est réservé aux profs');
+
+  // =================================================================
   console.log('▶ Arcade : thèmes et questionnaires');
   const tName = `Géo ${uniq()}`;
   const theme = await joueur.post('/api/arcade/themes', { name: tName, icon: '🌍', color: '#12B886' });

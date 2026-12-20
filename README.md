@@ -145,6 +145,13 @@ Les connexions ratées sont limitées (10 par quart d'heure et par adresse IP).
   chaque question ou à la fin, corrigé montré ou non en fin de partie.
 - **Élèves** : sans compte, sur `/` (un code à 6 chiffres redirige vers `/quiz/jouer`). Un jeton
   permet de reprendre après une coupure.
+- **Pour une classe** : au lancement, « Qui joue ? » propose les classes du module Séance
+  (*Classes & étudiants*). L'élève choisit alors son nom dans la liste au lieu d'un pseudo ; un nom
+  déjà connecté est indisponible, un élève déconnecté peut reprendre sa place. Les résultats
+  signalent les absents (ou, pour un devoir, ceux qui n'ont pas commencé).
+- **Suivi des classes** (`/quiz#/classes`) : tableau élèves × quiz (taux de réussite, score et
+  rang au survol), participation, moyennes par élève et par quiz, export CSV. Chaque prof y voit
+  ses propres quiz (l'admin voit tout).
 - **Historique et résultats** : réussite par question, tableau élève × question, réponses libres,
   export CSV.
 

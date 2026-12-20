@@ -23,6 +23,8 @@
       if (h[0] === 'quiz' && h[1] && h[2] === 'historique') return await renderHistory(h[1]);
       if (h[0] === 'quiz' && h[1]) return await renderEditor(h[1]);
       if (h[0] === 'partie' && h[1]) return await renderResults(h[1]);
+      if (h[0] === 'classes') return await renderClasses();
+      if (h[0] === 'classe' && h[1]) return await renderClassReport(h[1]);
       await renderLibrary();
     } catch (err) {
       main.innerHTML = `<div class="hb-empty"><div class="hb-empty__icon">😕</div>${esc(err.message)}<br><a href="#/">Retour à la bibliothèque</a></div>`;
@@ -39,7 +41,7 @@
         <div class="hb-row hb-row--between" style="align-items:flex-end">
           <div class="hb-stack" style="--gap:8px"><span class="hb-eyebrow" style="color:var(--accent)">Quorio · mode classe</span><h1>Mes quiz</h1>
             <p class="hb-muted">Projette un quiz en direct, laisse chacun avancer à son rythme ou donne-le en devoir.</p></div>
-          <div class="hb-row"><button class="hb-btn" id="import">⬆ Importer</button><button class="hb-btn hb-btn--accent" id="new">+ Nouveau quiz</button></div>
+          <div class="hb-row"><a class="hb-btn" href="#/classes">👥 Suivi des classes</a><button class="hb-btn" id="import">⬆ Importer</button><button class="hb-btn hb-btn--accent" id="new">+ Nouveau quiz</button></div>
         </div>
         <div class="hb-stats" style="margin-top:22px;color:var(--ink)">
           <div class="hb-stat"><span class="hb-stat__value">${quizzes.length}</span><span class="hb-stat__label">quiz</span></div>
@@ -47,14 +49,14 @@
           <div class="hb-stat"><span class="hb-stat__value">${HB.fmtNum(players)}</span><span class="hb-stat__label">participations</span></div>
         </div></section>
       ${open.length ? `<section class="hb-card hb-stack" style="border:2px solid var(--ko)"><div class="hb-row"><span class="live-dot"></span><h3>Parties ouvertes</h3></div>
-        <ul class="hb-list">${open.map((g) => `<li><div class="hb-grow"><strong>${esc(g.title)}</strong><div class="hb-muted hb-small">PIN <strong class="hb-num">${g.pin}</strong> · ${MODE_LABEL(g)} · ${HB.plural(g.player_count, 'joueur')}${g.deadline ? ` · jusqu'au ${HB.fmtDate(g.deadline)}` : ''}</div></div>
+        <ul class="hb-list">${open.map((g) => `<li><div class="hb-grow"><strong>${esc(g.title)}</strong><div class="hb-muted hb-small">PIN <strong class="hb-num">${g.pin}</strong> · ${MODE_LABEL(g)}${g.class_name ? ` · 👥 ${esc(g.class_name)}` : ''} · ${HB.plural(g.player_count, 'joueur')}${g.deadline ? ` · jusqu'au ${HB.fmtDate(g.deadline)}` : ''}</div></div>
           ${statusChip(g)}<a class="hb-btn hb-btn--sm hb-btn--primary" href="${projectionUrl(g.pin)}" target="_blank" rel="noopener">Projection ↗</a></li>`).join('')}</ul></section>` : ''}
       <section class="hb-stack">
         <div class="hb-row hb-row--between"><h2>Bibliothèque</h2>${quizzes.length > 4 ? '<input class="hb-input" id="search" placeholder="Rechercher…" style="max-width:260px">' : ''}</div>
         <div class="hb-grid" id="grid">${quizzes.length ? '' : `<div class="hb-empty" style="grid-column:1/-1"><div class="hb-empty__icon">✨</div>Aucun quiz pour l'instant.<br>Crée ton premier quiz ou importe un fichier JSON / CSV (y compris un export de l'ancien Quorio).</div>`}</div>
       </section>
-      ${games.length ? `<section class="hb-stack"><h2>Dernières parties</h2><div class="hb-card hb-table-wrap" style="--pad:6px 14px"><table class="hb-table"><thead><tr><th>Quiz</th><th>Format</th><th>Joueurs</th><th>Moyenne</th><th>Date</th><th></th></tr></thead><tbody>
-        ${games.slice(0, 12).map((g) => `<tr><td><strong>${esc(g.title)}</strong></td><td>${MODE_LABEL(g)}</td><td class="hb-num">${g.player_count}</td><td class="hb-num">${g.avg_score ?? '—'}</td>
+      ${games.length ? `<section class="hb-stack"><h2>Dernières parties</h2><div class="hb-card hb-table-wrap" style="--pad:6px 14px"><table class="hb-table"><thead><tr><th>Quiz</th><th>Format</th><th>Classe</th><th>Joueurs</th><th>Moyenne</th><th>Date</th><th></th></tr></thead><tbody>
+        ${games.slice(0, 12).map((g) => `<tr><td><strong>${esc(g.title)}</strong></td><td>${MODE_LABEL(g)}</td><td>${g.class_name ? `<a href="#/classe/${g.class_id}">${esc(g.class_name)}</a>` : '<span class="hb-muted">pseudo libre</span>'}</td><td class="hb-num">${g.player_count}</td><td class="hb-num">${g.avg_score ?? '—'}</td>
           <td class="hb-muted hb-small">${HB.relTime(g.created_at)}</td><td><a class="hb-btn hb-btn--sm hb-btn--quiet" href="#/partie/${g.id}">Résultats</a></td></tr>`).join('')}</tbody></table></div></section>` : ''}
     </div>`;
     const paintGrid = (filter = '') => {
@@ -123,7 +125,9 @@
   });
 
   // ================================================================ LANCEMENT
-  function openLaunch(quiz) {
+  async function openLaunch(quiz) {
+    const classes = await api('/api/quiz/classes').catch(() => []);
+    const lastClass = localStorage.getItem('quiz-last-class') || '';
     const choice = (name, value, icon, title, sub, checked) => `<label class="hb-choice"><input type="radio" name="${name}" value="${value}" ${checked ? 'checked' : ''}>
       <span class="hb-choice__icon">${icon}</span><span><span class="hb-choice__title">${title}</span><br><span class="hb-choice__sub">${sub}</span></span></label>`;
     const tomorrow = new Date(Date.now() + 7 * 86400000); tomorrow.setHours(20, 0, 0, 0);
@@ -133,6 +137,12 @@
       html: `<form class="hb-stack" style="--gap:18px" id="launch">
         <div class="hb-field"><span class="hb-label">Format</span><div class="hb-choices">
           ${choice('mode', 'live', '📡', 'En direct', 'Projeté en classe', true)}${choice('mode', 'homework', '🏠', 'Devoir maison', 'Chacun chez soi, avec une date limite')}</div></div>
+        <label class="hb-field"><span class="hb-label">Qui joue ?</span>
+          <select class="hb-select" name="class_id" style="max-width:420px">
+            <option value="">Pseudo libre (sans classe)</option>
+            ${classes.map((c) => `<option value="${c.id}" ${String(c.id) === lastClass ? 'selected' : ''} ${c.student_count ? '' : 'disabled'}>👥 ${esc(c.name)} · ${HB.plural(c.student_count, 'élève')}</option>`).join('')}
+          </select>
+          <span class="hb-hint" id="class-hint"></span></label>
         <div class="hb-field" data-when="live"><span class="hb-label">Rythme</span><div class="hb-choices">
           ${choice('pacing', 'host', '🎓', 'Piloté', 'Tout le monde avance ensemble', true)}${choice('pacing', 'self', '🏃', 'Autonome', 'Chacun à son rythme, tableau de bord pour toi')}</div></div>
         <label class="hb-field" data-when="homework" hidden><span class="hb-label">Date limite</span><input class="hb-input" type="datetime-local" name="deadline" value="${local}" style="max-width:280px">
@@ -150,6 +160,9 @@
     const sync = () => {
       const mode = form.mode.value;
       $$('[data-when]', form).forEach((el) => { el.hidden = el.dataset.when !== mode; });
+      $('#class-hint', form).innerHTML = form.class_id.value
+        ? 'Chaque élève choisit son nom dans la liste de la classe : tu verras qui n\'a pas joué et son suivi d\'un quiz à l\'autre.'
+        : `Chacun choisit un pseudo.${classes.length ? '' : ' Pour suivre tes élèves, crée une classe dans <a href="/seance">Séances › Classes &amp; étudiants</a>.'}`;
       $('#speed-hint', form).textContent = form.speed.checked
         ? 'Une bonne réponse rapporte 100 points, plus un bonus jusqu\'à 100 points si elle est donnée vite.'
         : 'Points fixes : 100 par bonne réponse, le temps ne compte pas. Des égalités sont possibles.';
@@ -161,8 +174,9 @@
       try {
         const g = await api('/api/quiz/games', { method: 'POST', body: {
           quiz_id: quiz.id, mode, pacing: form.pacing.value, reveal_mode: form.reveal_mode.value, show_recap: form.show_recap.value,
-          speed_scoring: form.speed.checked, deadline: mode === 'homework' && form.deadline.value ? new Date(form.deadline.value).toISOString() : null,
+          speed_scoring: form.speed.checked, class_id: form.class_id.value ? Number(form.class_id.value) : null, deadline: mode === 'homework' && form.deadline.value ? new Date(form.deadline.value).toISOString() : null,
         } });
+        localStorage.setItem('quiz-last-class', form.class_id.value);
         close();
         if (mode === 'homework') return showHomework(g);
         window.open(projectionUrl(g.pin), '_blank', 'noopener');
@@ -261,9 +275,9 @@
       <div class="hb-row hb-row--between"><a href="${g.quiz_id ? `#/quiz/${g.quiz_id}/historique` : '#/'}" class="hb-btn hb-btn--ghost hb-btn--sm">← Historique</a>
         <div class="hb-row"><a class="hb-btn hb-btn--sm" href="/api/quiz/games/${g.id}/export.csv">⬇ Export CSV</a>
         ${g.status === 'ended' ? '<button class="hb-btn hb-btn--sm hb-btn--ghost" id="del">Supprimer</button>' : `<a class="hb-btn hb-btn--sm hb-btn--primary" href="${projectionUrl(g.pin)}" target="_blank" rel="noopener">Projection ↗</a>`}</div></div>
-      <div class="hb-stack" style="--gap:6px"><span class="hb-eyebrow">Résultats · ${HB.fmtDate(g.created_at)} · ${MODE_LABEL(g)}</span><h1>${esc(g.title)}</h1></div>
+      <div class="hb-stack" style="--gap:6px"><span class="hb-eyebrow">Résultats · ${HB.fmtDate(g.created_at)} · ${MODE_LABEL(g)}${g.class_name ? ` · 👥 <a href="#/classe/${g.class_id}">${esc(g.class_name)}</a>` : ''}</span><h1>${esc(g.title)}</h1></div>
       <div class="hb-stats">
-        <div class="hb-stat"><span class="hb-stat__value">${r.players.length}</span><span class="hb-stat__label">joueurs</span></div>
+        <div class="hb-stat"><span class="hb-stat__value">${r.players.length}${r.absent ? ` / ${r.players.length + r.absent.length}` : ''}</span><span class="hb-stat__label">${r.absent ? 'élèves ont joué' : 'joueurs'}</span></div>
         <div class="hb-stat"><span class="hb-stat__value">${avgSuccess === null ? '—' : avgSuccess + ' %'}</span><span class="hb-stat__label">réussite moyenne</span></div>
         <div class="hb-stat"><span class="hb-stat__value">${r.players[0] ? HB.fmtNum(r.players[0].score) : '—'}</span><span class="hb-stat__label">meilleur score</span></div>
         <div class="hb-stat"><span class="hb-stat__value">${hardest ? 'Q' + (hardest.index + 1) : '—'}</span><span class="hb-stat__label">question la plus difficile</span></div>
@@ -280,6 +294,8 @@
             <td class="hb-num"><strong>${HB.fmtNum(p.score)}</strong></td>${p.answers.map((a, qi) => `<td>${cell(a, r.questions[qi])}</td>`).join('')}</tr>`).join('')}
         </tbody></table></div>` : '<p class="hb-muted">Personne n\'a rejoint cette partie.</p>'}
       </section>
+      ${r.absent && r.absent.length ? `<section class="hb-card hb-stack" style="border:2px solid var(--warn)"><h3>${g.mode === 'homework' && g.status !== 'ended' ? '⏳ Pas encore commencé' : '🚫 N\'ont pas joué'} · ${r.absent.length}</h3>
+        <div class="hb-row" style="--gap:6px">${r.absent.map((a) => `<span class="hb-chip">${esc(a.name)}</span>`).join('')}</div></section>` : ''}
       ${r.questions.some((q) => q.type === 'question_ouverte' || q.type === 'nuage_mots') ? `<section class="hb-card hb-stack"><h3>Réponses libres</h3>
         ${r.questions.filter((q) => !q.graded).map((q) => `<div class="hb-stack" style="--gap:8px"><strong>Q${q.index + 1}. ${esc(q.q)}</strong>
           <ul class="hb-list">${r.players.filter((p) => p.answers[q.index] && p.answers[q.index].text).map((p) => `<li><strong>${esc(p.nickname)}</strong><span class="hb-soft">${esc(p.answers[q.index].text)}</span></li>`).join('') || '<li class="hb-muted">Aucune réponse.</li>'}</ul></div>`).join('')}</section>` : ''}
@@ -291,6 +307,54 @@
       toast('Partie supprimée', 'ok');
       location.hash = g.quiz_id ? `#/quiz/${g.quiz_id}/historique` : '#/';
     });
+  }
+
+  // ================================================================ SUIVI DES CLASSES
+  async function renderClasses() {
+    const classes = await api('/api/quiz/classes');
+    main.innerHTML = `<div class="hb-stack" style="--gap:22px"><a href="#/" class="hb-btn hb-btn--ghost hb-btn--sm" style="align-self:flex-start">← Bibliothèque</a>
+      <div class="hb-stack" style="--gap:6px"><span class="hb-eyebrow">Quiz en classe</span><h1>Suivi des classes</h1>
+        <p class="hb-soft">Les classes et les élèves se gèrent dans <a href="/seance">Séances › Classes &amp; étudiants</a> (ajout un par un ou import CSV). Lance un quiz « pour une classe » pour le retrouver ici.</p></div>
+      ${classes.length ? `<div class="hb-grid" style="--min:240px">${classes.map((c) => `<a class="hb-card hb-card--sticker hb-stack" href="#/classe/${c.id}" style="text-decoration:none;color:inherit;--gap:8px">
+        <span style="font-size:1.8rem">👥</span><strong style="font:800 1.25rem var(--font-display)">${esc(c.name)}</strong>
+        <div class="hb-row" style="--gap:6px"><span class="hb-chip">${HB.plural(c.student_count, 'élève')}</span><span class="hb-chip ${c.game_count ? 'hb-chip--brand' : ''}">${HB.plural(c.game_count, 'quiz joué', 'quiz joués')}</span></div>
+        <span class="hb-muted hb-small">${c.last_game_at ? `Dernier quiz ${HB.relTime(c.last_game_at)}` : 'Aucun quiz pour l\'instant'}</span></a>`).join('')}</div>`
+        : '<div class="hb-empty"><div class="hb-empty__icon">👥</div>Aucune classe pour l\'instant.<br><a href="/seance">Crée ta première classe dans Séances</a>.</div>'}</div>`;
+  }
+
+  async function renderClassReport(id) {
+    const r = await api(`/api/quiz/classes/${id}/report`);
+    const color = (v) => (v === null ? 'var(--ink-3)' : v >= 70 ? 'var(--ok)' : v >= 40 ? 'var(--warn)' : 'var(--ko)');
+    const totalCells = r.students.length * r.games.length;
+    const played = r.students.reduce((s, x) => s + x.played, 0);
+    const avgs = r.students.map((s) => s.avg_success).filter((v) => v !== null);
+    const classAvg = avgs.length ? Math.round(avgs.reduce((a, b) => a + b, 0) / avgs.length) : null;
+    const cell = (c, g) => {
+      if (!c) return `<span class="cell cell--none" title="${g.mode === 'homework' && g.status !== 'ended' ? 'Pas encore fait' : 'Absent'}">–</span>`;
+      const label = c.success === null ? '✎' : `${c.success}`;
+      const ongoing = g.status !== 'ended' && c.progress && !c.finished;
+      return `<span class="rcell" style="--c:${color(c.success)}" title="${HB.fmtNum(c.score)} pts · ${HB.rankLabel(c.rank)} / ${c.of}${ongoing ? ` · en cours ${c.progress}` : ''}">${label}${ongoing ? '<small>…</small>' : ''}</span>`;
+    };
+    main.innerHTML = `<div class="hb-stack" style="--gap:22px">
+      <div class="hb-row hb-row--between"><a href="#/classes" class="hb-btn hb-btn--ghost hb-btn--sm">← Classes</a>
+        ${r.games.length ? `<a class="hb-btn hb-btn--sm" href="/api/quiz/classes/${r.class.id}/report.csv">⬇ Export CSV</a>` : ''}</div>
+      <div class="hb-stack" style="--gap:6px"><span class="hb-eyebrow">Suivi de classe</span><h1>${esc(r.class.name)}</h1></div>
+      <div class="hb-stats">
+        <div class="hb-stat"><span class="hb-stat__value">${r.class.student_count}</span><span class="hb-stat__label">élèves</span></div>
+        <div class="hb-stat"><span class="hb-stat__value">${r.games.length}</span><span class="hb-stat__label">quiz joués</span></div>
+        <div class="hb-stat"><span class="hb-stat__value">${totalCells ? Math.round((100 * played) / totalCells) + ' %' : '—'}</span><span class="hb-stat__label">participation</span></div>
+        <div class="hb-stat"><span class="hb-stat__value">${classAvg === null ? '—' : classAvg + ' %'}</span><span class="hb-stat__label">réussite moyenne</span></div></div>
+      ${r.games.length ? `<section class="hb-card hb-stack"><div class="hb-row hb-row--between"><h3>Élèves × quiz</h3><span class="hb-muted hb-small">Taux de réussite en % · survole une case pour le score et le rang</span></div>
+        <div class="hb-table-wrap"><table class="hb-table report"><thead><tr><th>Élève</th><th>Moyenne</th><th>Joués</th>
+          ${r.games.map((g, i) => `<th><a href="#/partie/${g.id}" title="${esc(g.title)} · ${HB.fmtDate(g.created_at)}">${i + 1}. ${esc(g.title.length > 14 ? g.title.slice(0, 13) + '…' : g.title)}</a><div class="hb-muted" style="font-weight:600;text-transform:none;letter-spacing:0">${new Date(g.created_at).toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' })}${g.mode === 'homework' ? ' · 🏠' : ''}</div></th>`).join('')}</tr></thead>
+          <tbody>${r.students.map((s) => `<tr><td><strong>${esc(s.name)}</strong></td>
+            <td><strong class="hb-num" style="color:${color(s.avg_success)}">${s.avg_success === null ? '—' : s.avg_success + ' %'}</strong></td>
+            <td class="hb-num ${s.played < r.games.length ? '' : 'hb-muted'}">${s.played}/${r.games.length}</td>
+            ${s.results.map((c, i) => `<td>${cell(c, r.games[i])}</td>`).join('')}</tr>`).join('')}
+          <tr class="report__foot"><td>Classe</td><td></td><td></td>${r.games.map((g) => `<td><strong class="hb-num" style="color:${color(g.avg_success)}">${g.avg_success === null ? '—' : g.avg_success + ' %'}</strong><div class="hb-muted hb-small">${g.participants}/${r.class.student_count}</div></td>`).join('')}</tr>
+          </tbody></table></div></section>`
+        : '<div class="hb-empty"><div class="hb-empty__icon">📝</div>Aucun quiz joué avec cette classe.<br>Dans la bibliothèque, clique sur « Lancer » et choisis cette classe dans « Qui joue ? ».</div>'}
+    </div>`;
   }
 
   route();

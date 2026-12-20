@@ -30,6 +30,7 @@
       return askPin(err.message);
     }
     if (localStorage.getItem(tokenKey())) return connect(null);
+    if (game.students) return askStudent();
     const me = await HB.me();
     const suggested = params.get('pseudo') || (me.authenticated ? me.username : localStorage.getItem('quiz-nick') || '');
     main.innerHTML = `<form class="hb-card hb-card--sticker hb-stack" id="f" style="margin-top:6vh">
@@ -40,16 +41,39 @@
     $('#f').addEventListener('submit', (e) => { e.preventDefault(); localStorage.setItem('quiz-nick', e.target.nick.value.trim()); connect(e.target.nick.value.trim()); });
   }
 
-  function connect(nickname) {
+  // Partie d'une classe : chaque élève choisit son nom dans la liste.
+  function askStudent() {
+    const free = game.students.filter((s) => s.status !== 'connected');
+    main.innerHTML = `<div class="hb-card hb-card--sticker hb-stack" style="margin-top:4vh">
+      <span class="hb-eyebrow">${game.mode === 'homework' ? '🏠 Devoir' : '📡 Quiz en direct'} · ${esc(game.class_name)}</span><h2>${esc(game.title)}</h2>
+      ${game.deadline ? `<span class="hb-chip hb-chip--warn" style="align-self:flex-start">À rendre avant le ${HB.fmtDate(game.deadline)}</span>` : ''}
+      <span class="hb-label">${game.started ? 'La partie a commencé : reprends ta place' : 'Qui es-tu ?'}</span>
+      ${game.students.length > 8 ? '<input class="hb-input" id="filter" placeholder="Chercher mon nom…" autocomplete="off">' : ''}
+      <div class="names" id="names">${game.students.map((s) => `<button type="button" class="hb-btn names__btn" data-id="${s.id}" ${s.status === 'connected' ? 'disabled title="Déjà connecté"' : ''}>
+        <span>${esc(s.name)}</span>${s.status === 'connected' ? '<span class="hb-muted hb-small">connecté</span>' : s.status === 'away' ? '<span class="hb-muted hb-small">reprendre</span>' : ''}</button>`).join('')}</div>
+      ${free.length ? '' : '<p class="hb-muted">Tous les élèves sont déjà connectés.</p>'}
+      <p class="hb-hint">Ton nom n'est pas dans la liste ? Préviens ton prof.</p></div>`;
+    $('#names').addEventListener('click', (e) => {
+      const b = e.target.closest('[data-id]');
+      if (!b || b.disabled) return;
+      connect(null, Number(b.dataset.id));
+    });
+    if ($('#filter')) $('#filter').addEventListener('input', (e) => {
+      const q = e.target.value.toLowerCase();
+      HB.$$('#names [data-id]').forEach((b) => { b.hidden = !b.textContent.toLowerCase().includes(q); });
+    });
+  }
+
+  function connect(nickname, studentId) {
     if (socket) socket.disconnect();
     socket = io('/quiz');
     waiting('⏳', 'Connexion…');
     socket.on('connect', () => {
-      socket.emit('player:join', { pin, nickname, token: localStorage.getItem(tokenKey()) }, (r) => {
+      socket.emit('player:join', { pin, nickname, studentId, token: localStorage.getItem(tokenKey()) }, (r) => {
         if (r.error) {
           localStorage.removeItem(tokenKey());
           socket.disconnect();
-          if (nickname) return askNicknameAgain(r.error);
+          if (nickname || studentId) return askNicknameAgain(r.error);
           return askPin(r.error);
         }
         localStorage.setItem(tokenKey(), r.token);

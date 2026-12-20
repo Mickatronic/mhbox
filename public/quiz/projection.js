@@ -65,7 +65,9 @@
     paintLobbyPlayers();
   }
   function paintLobbyPlayers() {
-    $('#lobby-count').textContent = players.length ? HB.plural(players.length, 'joueur') : 'En attente des joueurs…';
+    $('#lobby-count').textContent = game.className
+      ? `${players.length} / ${game.classSize} élèves de ${game.className}`
+      : players.length ? HB.plural(players.length, 'joueur') : 'En attente des joueurs…';
     $('#lobby-players').innerHTML = players.map((p) => `<span class="hb-player ${p.connected ? '' : 'is-off'}">${esc(p.nickname)}<button data-kick="${p.id}" title="Retirer ${esc(p.nickname)}" aria-label="Retirer">✕</button></span>`).join('');
     setFoot(`<button class="hb-btn hb-btn--accent hb-btn--lg" id="start" ${players.length ? '' : 'disabled'}>${game.pacing === 'self' ? '▶ Ouvrir la partie' : '▶ Lancer le quiz'}</button>
       <button class="hb-btn hb-btn--ghost" id="end">Annuler la partie</button>`);
@@ -194,7 +196,7 @@
         <span class="hb-pin" style="font-size:3.4rem">${esc(game.pin)}</span>${join ? `<span class="hb-muted">${esc(join.display)}</span>` : ''}</div>
         ${join ? `<img src="${join.qr}" alt="QR code" style="width:130px;height:130px;border-radius:12px;background:#fff;padding:6px">` : ''}</div>
       ${game.deadline ? `<span class="hb-chip hb-chip--warn" style="align-self:flex-start">⏰ Se ferme le ${HB.fmtDate(game.deadline)}</span>` : ''}
-      <div class="hb-stats"><div class="hb-stat"><span class="hb-stat__value">${p.players.length}</span><span class="hb-stat__label">joueurs</span></div>
+      <div class="hb-stats"><div class="hb-stat"><span class="hb-stat__value">${p.players.length}${game.className ? ` / ${game.classSize}` : ''}</span><span class="hb-stat__label">${game.className ? `élèves de ${esc(game.className)}` : 'joueurs'}</span></div>
         <div class="hb-stat"><span class="hb-stat__value">${finished}</span><span class="hb-stat__label">ont terminé</span></div>
         <div class="hb-stat"><span class="hb-stat__value">${HB.fmtNum(avg)}</span><span class="hb-stat__label">score moyen</span></div></div>
       <div class="hb-card" id="dash" style="--pad:8px 18px">${p.players.length ? `<table class="hb-table"><thead><tr><th>Rang</th><th>Joueur</th><th style="width:40%">Progression</th><th>Score</th></tr></thead><tbody>

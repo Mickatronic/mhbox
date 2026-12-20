@@ -35,8 +35,10 @@ function createQuizLive(io) {
     if (live.has(gameId)) return live.get(gameId);
     const g = await one('SELECT * FROM quiz_games WHERE id = $1', [gameId]);
     if (!g || g.status === 'ended') return null;
+    const cls = g.class_id ? await one('SELECT c.name, (SELECT COUNT(*) FROM students s WHERE s.class_id = c.id)::int AS n FROM classes c WHERE c.id = $1', [g.class_id]) : null;
     const st = {
       id: g.id, pin: g.pin, title: g.title, ownerId: g.owner_id,
+      classId: cls ? g.class_id : null, className: cls ? cls.name : null, classSize: cls ? cls.n : 0,
       cfg: { mode: g.mode, pacing: g.pacing, revealMode: g.reveal_mode, showRecap: g.show_recap, speed: g.speed_scoring, deadline: g.deadline },
       questions: g.questions.map((q) => {
         const { time, ...data } = q;
@@ -56,6 +58,7 @@ function createQuizLive(io) {
 
   const publicCfg = (st) => ({
     id: st.id, pin: st.pin, title: st.title, total: st.questions.length, ...st.cfg,
+    className: st.className, classSize: st.classSize,
   });
 
   const playersOf = (gameId) => all(
@@ -371,14 +374,40 @@ function createQuizLive(io) {
     });
 
     // ---------------- JOUEUR ----------------
-    on('player:join', async ({ pin, nickname, token }, reply) => {
+    on('player:join', async ({ pin, nickname, token, studentId }, reply) => {
       const g = await one("SELECT id FROM quiz_games WHERE pin = $1 AND status <> 'ended'", [String(pin || '')]);
       if (!g) return reply({ error: 'Code introuvable ou partie terminée.' });
       await withGame(g.id, async () => {
         const st = await getState(g.id);
         if (!st) return reply({ error: 'Partie terminée.' });
         let player = token ? await one('SELECT * FROM quiz_players WHERE game_id = $1 AND token = $2', [st.id, String(token)]) : null;
-        if (!player) {
+        if (!player && st.classId) {
+          // Partie d'une classe : l'élève choisit son nom dans la liste (pas de pseudo libre).
+          const student = asId(studentId) ? await one('SELECT * FROM students WHERE id = $1 AND class_id = $2', [asId(studentId), st.classId]) : null;
+          if (!student) return reply({ error: 'Choisis ton nom dans la liste de la classe.' });
+          const existing = await one('SELECT * FROM quiz_players WHERE game_id = $1 AND student_id = $2', [st.id, student.id]);
+          if (existing) {
+            // Reprise de sa place seulement si l'élève n'est plus connecté ailleurs.
+            if ((await nsp.in(roomPlayer(existing.id)).fetchSockets()).length) return reply({ error: 'Ce nom est déjà connecté sur un autre appareil. Préviens ton prof si ce n\'est pas toi.' });
+            player = await one('UPDATE quiz_players SET token = $1, connected = TRUE WHERE id = $2 RETURNING *', [crypto.randomBytes(16).toString('hex'), existing.id]);
+          } else {
+            if (st.cfg.pacing === 'host' && st.phase !== 'lobby') return reply({ error: 'La partie a déjà commencé.' });
+            if (deadlinePassed(st)) return reply({ error: 'La date limite de ce devoir est passée.' });
+            const full = `${student.first_name} ${student.last_name}`.trim().replace(/\s+/g, ' ') || 'Élève';
+            for (const nick of [full.slice(0, 40), `${full.slice(0, 34)} (${student.id})`]) {
+              try {
+                player = await one(`INSERT INTO quiz_players (game_id, user_id, student_id, nickname, token) VALUES ($1, $2, $3, $4, $5)
+                                    ON CONFLICT (game_id, student_id) WHERE student_id IS NOT NULL DO NOTHING RETURNING *`,
+                [st.id, socket.data.userId, student.id, nick, crypto.randomBytes(16).toString('hex')]);
+                if (!player) return reply({ error: 'Ce nom vient d\'être pris sur un autre appareil.' });
+                break;
+              } catch (e) {
+                if (!isUniqueViolation(e)) throw e; // homonyme : on distingue avec l'identifiant
+              }
+            }
+            if (!player) return reply({ error: 'Impossible de rejoindre, réessaie.' });
+          }
+        } else if (!player) {
           if (st.cfg.pacing === 'host' && st.phase !== 'lobby') return reply({ error: 'La partie a déjà commencé.' });
           if (deadlinePassed(st)) return reply({ error: 'La date limite de ce devoir est passée.' });
           const nick = String(nickname || '').trim().replace(/\s+/g, ' ').slice(0, 20);
