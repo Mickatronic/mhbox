@@ -1,0 +1,217 @@
+// Quiz Duel multi-types : moteur de questions partagé, option "points selon la rapidité",
+// crédit partiel, réponse jamais envoyée avant la révélation, égalités et podium ex aequo.
+const fs = require('fs');
+const path = require('path');
+const scoring = require('../server/shared/scoring');
+const { connectHost, connectPlayer } = require('./helpers');
+
+let failures = 0;
+function check(cond, label) {
+  if (cond) console.log(`  ✅ ${label}`);
+  else { failures++; console.log(`  ❌ ${label}`); }
+}
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+function nextEvent(socket, event, pred = () => true, timeout = 4000) {
+  return new Promise((resolve, reject) => {
+    const t = setTimeout(() => { socket.off(event, h); reject(new Error(`timeout ${event}`)); }, timeout);
+    function h(d) { if (pred(d)) { clearTimeout(t); socket.off(event, h); resolve(d); } }
+    socket.on(event, h);
+  });
+}
+
+const PACK_NAME = 'Méli-mélo (tous les types)';
+const pack = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'server', 'content', 'quizduel', 'meli-melo-tous-les-types.json'), 'utf8'));
+const byText = new Map(pack.questions.map((q) => [q.q, scoring.normalizeQuestion(q)]));
+
+// ---------------------------------------------------------------------------
+// 1) Moteur de notation (fonctions pures)
+// ---------------------------------------------------------------------------
+function unitTests() {
+  console.log('▶ Moteur de questions partagé');
+  const legacy = scoring.normalizeQuestion({ q: 'Q', choices: ['a', 'b', 'c', 'd'], correct: 2 });
+  check(legacy.type === 'qcm' && legacy.correct[0] === 2, 'ancien format sans "type" = QCM');
+  check(JSON.stringify(scoring.toStoredQuestion(legacy)) === JSON.stringify({ q: 'Q', choices: ['a', 'b', 'c', 'd'], correct: 2 }),
+    'un QCM simple est réenregistré à l\'identique (paquets existants inchangés)');
+  let threw = false;
+  try { scoring.normalizeQuestion({ type: 'curseur', q: 'Q', min: 10, max: 5, correct: 7 }); } catch { threw = true; }
+  check(threw, 'question invalide refusée (curseur min > max)');
+
+  const multi = scoring.normalizeQuestion({ type: 'qcm', q: 'Q', choices: ['a', 'b', 'c'], correct: [0, 2] });
+  check(scoring.checkAnswer(multi, {}, { choices: [2, 0] }).isCorrect, 'QCM multiple : toutes les bonnes réponses = correct');
+  check(!scoring.checkAnswer(multi, {}, { choices: [0] }).isCorrect, 'QCM multiple : réponse incomplète = faux');
+
+  const txt = scoring.normalizeQuestion({ type: 'texte_libre', q: 'Q', answers: ['Éléphant'] });
+  check(scoring.checkAnswer(txt, {}, { text: '  ELEPHANT ' }).isCorrect, 'texte libre insensible à la casse, aux accents et aux espaces');
+
+  const cur = scoring.normalizeQuestion({ type: 'curseur', q: 'Q', min: 0, max: 100, correct: 50, tolerance: 2 });
+  check(scoring.checkAnswer(cur, {}, { value: 52 }).ratio === 1, 'curseur : dans la tolérance = points complets');
+  const half = scoring.checkAnswer(cur, {}, { value: 59.5 }).ratio;
+  check(Math.abs(half - 0.5) < 1e-9, 'curseur : crédit dégressif hors tolérance (50 %)');
+  check(scoring.checkAnswer(cur, {}, { value: 90 }).ratio === 0, 'curseur : trop loin = 0');
+
+  const pz = scoring.normalizeQuestion({ type: 'puzzle', q: 'Q', items: ['a', 'b', 'c', 'd'] });
+  const pzp = scoring.prepareQuestion(pz);
+  check(!JSON.stringify(pzp.view).includes('"order"'), 'puzzle : l\'ordre correct n\'est pas dans la vue envoyée');
+  const ids = pzp.secret.order;
+  check(scoring.checkAnswer(pz, pzp.secret, { order: [ids[1], ids[0], ids[2], ids[3]] }).ratio === 0.5, 'puzzle : 2 éléments sur 4 bien placés = 50 %');
+
+  check(scoring.computePoints(1, 0, { speed: true }) === 200 && scoring.computePoints(1, 3000, { speed: true }) === 170,
+    'avec rapidité : barème historique (200 pts immédiat, 170 pts à 3 s)');
+  check(scoring.computePoints(1, 0, { speed: false }) === 100 && scoring.computePoints(1, 9000, { speed: false }) === 100,
+    'sans rapidité : 100 pts quelle que soit la vitesse');
+  check(scoring.computePoints(0.5, 9000, { speed: false }) === 50, 'sans rapidité : crédit partiel au prorata');
+}
+
+// Construit une bonne réponse (ou une réponse volontairement partielle) à partir de la vue reçue.
+function buildSubmission(q, view, quality) {
+  const good = quality === 'good';
+  if (q.type === 'qcm') {
+    if (!good) return { choice: q.choices.findIndex((c, i) => !q.correct.includes(i)) };
+    return q.correct.length === 1 ? { choice: q.correct[0] } : { choices: q.correct };
+  }
+  if (q.type === 'vrai_faux') return { choice: (q.correct ? 0 : 1) ^ (good ? 0 : 1) };
+  if (q.type === 'texte_libre') return { text: good ? `  ${q.answers[0].toUpperCase()} ` : 'zzz' };
+  if (q.type === 'curseur') {
+    // partiel : à mi-chemin de la zone dégressive → 50 %
+    return { value: good ? q.correct : q.correct + q.tolerance + (q.max - q.min) * 0.075 };
+  }
+  if (q.type === 'puzzle') {
+    const order = q.items.map((t) => view.items.find((it) => it.text === t).id);
+    if (!good) [order[0], order[1]] = [order[1], order[0]]; // 2 éléments sur 4 mal placés → 50 %
+    return { order };
+  }
+  // association
+  const pairs = q.pairs.map((p) => ({
+    leftId: view.lefts.find((l) => l.text === p.left).id,
+    rightId: view.rights.find((r) => r.text === p.right).id,
+  }));
+  if (!good) [pairs[0].rightId, pairs[1].rightId] = [pairs[1].rightId, pairs[0].rightId]; // 1 paire sur 3 → 33 %
+  return { pairs };
+}
+const EXPECTED_PARTIAL = { qcm: 0, vrai_faux: 0, texte_libre: 0, curseur: 50, puzzle: 50, association: 33 };
+
+async function setupParty(config, names) {
+  const host = await connectHost();
+  const { code } = await new Promise((r) => host.emit('host:create', r));
+  const players = names.map(() => connectPlayer());
+  await Promise.all(players.map((p) => new Promise((r) => p.on('connect', r))));
+  const ids = [];
+  for (let i = 0; i < players.length; i++) {
+    const res = await new Promise((r) => players[i].emit('player:join', { code, name: names[i] }, r));
+    ids.push(res.playerId);
+  }
+  const firstActivate = nextEvent(host, 'game:activate', (d) => d.type === 'quizduel');
+  host.emit('host:startParty', { code, playlist: ['quizduel'], config: { quizduel: config } });
+  return { host, code, players, ids, firstActivate: await firstActivate };
+}
+
+// ---------------------------------------------------------------------------
+// 2) Partie complète SANS rapidité : tous les types, crédit partiel, égalité exacte
+// ---------------------------------------------------------------------------
+async function noSpeedParty() {
+  console.log('▶ Partie sans rapidité (tous les types de questions)');
+  const { host, code, players, ids, firstActivate } = await setupParty(
+    { packNames: [PACK_NAME], themesPerPlayer: 0, questionSeconds: 15, pickSeconds: 8, rounds: 4, speedScoring: false },
+    ['Alice', 'Bob', 'Chloé'],
+  );
+  const [alice, bob, chloe] = players;
+  const answer = (sock, submission) => sock.emit('player:action', { code, action: 'answer', payload: submission });
+
+  let activate = firstActivate;
+  const seenTypes = new Set();
+  let leak = false, partialOk = true, fixedOk = true, allAnswersShown = true;
+  for (let round = 1; round <= 4; round++) {
+    if (activate.phase !== 'pick') throw new Error(`manche ${round} : phase ${activate.phase} au lieu de pick`);
+    let qAct = nextEvent(host, 'game:activate', (d) => d.phase === 'question');
+    host.emit('host:action', { code, action: 'skipPhase' }); // choix du thème au hasard
+    for (let i = 0; i < 3; i++) {
+      const act = await qAct;
+      const q = byText.get(act.question);
+      seenTypes.add(q.type);
+      // Rien dans l'écran de question ne doit trahir la réponse.
+      const payload = JSON.stringify(act);
+      if (/"correct"|"answers"|"pairs"|"secret"/.test(payload)) leak = true;
+      if (q.type === 'texte_libre' && q.answers.some((a) => payload.includes(a))) leak = true;
+      if (act.speedScoring !== false) fixedOk = false;
+
+      const revealP = nextEvent(host, 'game:reveal', (d) => d.type === 'quizduel');
+      answer(alice, buildSubmission(q, act.view, 'good'));
+      await wait(150); // Bob répond plus tard qu'Alice : sans rapidité, ça ne doit rien changer
+      answer(bob, buildSubmission(q, act.view, 'good'));
+      answer(chloe, buildSubmission(q, act.view, 'partial'));
+      const rev = await revealP;
+      const pts = Object.fromEntries(rev.results.map((r) => [r.name, r.points]));
+      if (pts.Alice !== 100 || pts.Bob !== 100) fixedOk = false;
+      if (pts['Chloé'] !== EXPECTED_PARTIAL[q.type]) { partialOk = false; console.log(`    (${q.type} : Chloé ${pts['Chloé']} pts, attendu ${EXPECTED_PARTIAL[q.type]})`); }
+      if (!rev.answerDisplay) allAnswersShown = false;
+
+      if (i < 2) { qAct = nextEvent(host, 'game:activate', (d) => d.phase === 'question'); host.emit('host:action', { code, action: 'next' }); }
+    }
+    const resP = nextEvent(host, 'game:activate', (d) => d.phase === 'results');
+    host.emit('host:action', { code, action: 'next' });
+    const results = await resP;
+    if (round === 4) {
+      const ranks = Object.fromEntries(results.gains.map((g) => [g.name, g.rank]));
+      check(ranks.Alice === 1 && ranks.Bob === 1 && ranks['Chloé'] === 3, 'résultats de manche : Alice et Bob 1ers ex aequo, Chloé 3e');
+      const finishedP = nextEvent(host, 'game:finished');
+      host.emit('host:action', { code, action: 'nextRound' });
+      await finishedP;
+    } else {
+      const pickP = nextEvent(host, 'game:activate', (d) => d.phase === 'pick');
+      host.emit('host:action', { code, action: 'nextRound' });
+      activate = await pickP;
+    }
+  }
+  check([...seenTypes].sort().join() === scoring.QUESTION_TYPES.slice().sort().join(), `les 6 types ont été joués (${[...seenTypes].join(', ')})`);
+  check(!leak, 'la bonne réponse n\'est jamais envoyée avec la question');
+  check(fixedOk, 'sans rapidité : 100 pts par bonne réponse, même en répondant plus tard');
+  check(partialOk, 'crédit partiel : curseur 50, puzzle 50, association 33, autres 0');
+  check(allAnswersShown, 'la bonne réponse est affichée à chaque révélation');
+
+  const endP = nextEvent(host, 'party:end');
+  const playerEndP = nextEvent(bob, 'party:end');
+  host.emit('host:action', { code, action: 'hub:next' });
+  const end = await endP;
+  const byName = Object.fromEntries(end.scores.map((s) => [s.name, s]));
+  check(byName.Alice.score === byName.Bob.score && byName.Alice.score === 1200, 'égalité exacte en fin de partie (1200 pts chacun)');
+  check(byName.Alice.rank === 1 && byName.Bob.rank === 1 && byName['Chloé'].rank === 3, 'podium : deux 1ers ex aequo, puis 3e');
+  const pEnd = await playerEndP;
+  check(pEnd.scores.find((s) => s.id === ids[1]).rank === 1, 'le téléphone de Bob reçoit aussi son rang ex aequo');
+  [host, ...players].forEach((s) => s.close());
+}
+
+// ---------------------------------------------------------------------------
+// 3) Avec rapidité (par défaut) : répondre vite rapporte plus
+// ---------------------------------------------------------------------------
+async function speedParty() {
+  console.log('▶ Partie avec rapidité (comportement par défaut)');
+  const { host, code, players } = await setupParty(
+    { packNames: [PACK_NAME], themesPerPlayer: 0, questionSeconds: 15, pickSeconds: 8, rounds: 1 },
+    ['Alice', 'Bob', 'Chloé'],
+  );
+  const qAct = nextEvent(host, 'game:activate', (d) => d.phase === 'question');
+  host.emit('host:action', { code, action: 'skipPhase' });
+  const act = await qAct;
+  check(act.speedScoring === true, 'option rapidité active par défaut');
+  const q = byText.get(act.question);
+  const revealP = nextEvent(host, 'game:reveal', (d) => d.type === 'quizduel');
+  players[0].emit('player:action', { code, action: 'answer', payload: buildSubmission(q, act.view, 'good') });
+  await wait(1200);
+  players[1].emit('player:action', { code, action: 'answer', payload: buildSubmission(q, act.view, 'good') });
+  players[2].emit('player:action', { code, action: 'answer', payload: { choice: 99 } });
+  const rev = await revealP;
+  const pts = Object.fromEntries(rev.results.map((r) => [r.name, r.points]));
+  check(pts.Alice > pts.Bob && pts.Alice <= 200 && pts.Bob >= 100, `réponse plus rapide = plus de points (Alice ${pts.Alice}, Bob ${pts.Bob})`);
+  [host, ...players].forEach((s) => s.close());
+}
+
+async function main() {
+  unitTests();
+  await noSpeedParty();
+  await speedParty();
+  if (failures) { console.log(`\n❌ ${failures} vérification(s) en échec`); process.exit(1); }
+  console.log('\n✅ Quiz Duel multi-types : tout est OK');
+  process.exit(0);
+}
+
+main().catch((e) => { console.error('❌', e); process.exit(1); });

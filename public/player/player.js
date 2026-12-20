@@ -108,13 +108,14 @@ socket.on('game:finished', () => renderWaiting('Manche terminée ! Regarde l\'é
 socket.on('party:end', ({ scores }) => {
   clearSession();
   history.replaceState(null, '', location.pathname);
-  const rank = scores.findIndex(p => p.id === myId) + 1;
   const me = scores.find(p => p.id === myId);
+  const rank = me ? (me.rank || scores.indexOf(me) + 1) : 0;
+  const tied = me && scores.filter(p => p.rank === me.rank).length > 1;
   app.innerHTML = `
     <div class="logo title-font">FIN DE SOIRÉE</div>
     <div class="card">
       <div style="font-size:3rem">${rank === 1 ? '🥇' : rank === 2 ? '🥈' : rank === 3 ? '🥉' : '🎉'}</div>
-      <p style="font-size:1.3rem">Tu termines <b>${rank}${rank === 1 ? 'er' : 'ème'}</b> avec <b>${me ? me.score : 0}</b> points !</p>
+      <p style="font-size:1.3rem">Tu termines <b>${rank}${rank === 1 ? 'er' : 'ème'}${tied ? ' ex aequo' : ''}</b> avec <b>${me ? me.score : 0}</b> points !</p>
       <button onclick="location.href = location.pathname" class="secondary">Rejouer</button>
     </div>`;
 });
@@ -405,36 +406,131 @@ function renderQzPick(data) {
   });
 }
 
+// Le dernier joueur à répondre déclenche la révélation tout de suite : son écran "Réponse envoyée"
+// (affiché 300 ms plus tard) ne doit pas recouvrir le résultat.
+let qzWaitTimer = null;
+
 function renderQzQuestion(data) {
+  const v = data.view || { type: 'qcm', choices: data.choices };
+  const label = v.type !== 'qcm' ? v.typeLabel : v.multiple ? 'Plusieurs bonnes réponses' : '';
   app.innerHTML = `
     <div class="logo small title-font">PARTY CLASH</div>
     <div class="card">
-      <p class="hint">${data.themeName} — Question ${data.questionIndex + 1}/${data.totalQuestions}</p>
+      <p class="hint">${data.themeName} — Question ${data.questionIndex + 1}/${data.totalQuestions}${label ? ` · ${label}` : ''}</p>
       <div class="prompt-box">${data.question}</div>
       <div id="qzOpts"></div>
     </div>`;
   const wrap = document.getElementById('qzOpts');
   let answered = false;
-  data.choices.forEach((c, i) => {
+  const send = (submission) => {
+    if (answered) return;
+    answered = true;
+    playerAction('answer', submission);
+    qzWaitTimer = setTimeout(() => renderWaiting('Réponse envoyée ! En attente…', '⚡'), 300);
+  };
+  const validateBtn = (onClick, disabled) => {
+    const b = document.createElement('button');
+    b.className = 'green';
+    b.textContent = 'Valider';
+    b.disabled = !!disabled;
+    b.onclick = onClick;
+    wrap.appendChild(b);
+    return b;
+  };
+  const card = (text) => {
     const div = document.createElement('div');
     div.className = 'answer-card';
     div.style.margin = '10px auto'; div.style.maxWidth = '100%';
-    div.textContent = `${String.fromCharCode(65 + i)}. ${c}`;
-    div.onclick = () => {
-      if (answered) return;
-      answered = true;
-      [...wrap.children].forEach(el => el.classList.add('disabled'));
-      div.classList.add('chosen');
-      playerAction('answer', { choice: i });
-      setTimeout(() => renderWaiting('Réponse envoyée ! En attente…', '⚡'), 300);
+    div.textContent = text;
+    return div;
+  };
+
+  if ((v.type === 'qcm' && !v.multiple) || v.type === 'vrai_faux') {
+    // Un appui = réponse envoyée (comportement historique)
+    v.choices.forEach((c, i) => {
+      const div = card(v.type === 'qcm' ? `${String.fromCharCode(65 + i)}. ${c}` : c);
+      div.onclick = () => {
+        if (answered) return;
+        [...wrap.children].forEach(el => el.classList.add('disabled'));
+        div.classList.add('chosen');
+        send({ choice: i });
+      };
+      wrap.appendChild(div);
+    });
+  } else if (v.type === 'qcm') {
+    // Plusieurs bonnes réponses : on coche puis on valide
+    const selected = new Set();
+    let btn;
+    v.choices.forEach((c, i) => {
+      const div = card(`${String.fromCharCode(65 + i)}. ${c}`);
+      div.onclick = () => {
+        if (answered) return;
+        if (selected.has(i)) { selected.delete(i); div.classList.remove('chosen'); } else { selected.add(i); div.classList.add('chosen'); }
+        btn.disabled = !selected.size;
+      };
+      wrap.appendChild(div);
+    });
+    btn = validateBtn(() => send({ choices: [...selected] }), true);
+  } else if (v.type === 'texte_libre') {
+    wrap.innerHTML = `<input type="text" id="qzText" class="qz-text-input" maxlength="200" placeholder="Ta réponse" autocomplete="off">`;
+    const input = document.getElementById('qzText');
+    const btn = validateBtn(() => input.value.trim() && send({ text: input.value }), true);
+    input.oninput = () => { btn.disabled = !input.value.trim(); };
+    input.onkeydown = (e) => { if (e.key === 'Enter' && input.value.trim()) send({ text: input.value }); };
+    input.focus();
+  } else if (v.type === 'curseur') {
+    const mid = v.min + Math.round((v.max - v.min) / 2 / v.step) * v.step;
+    wrap.innerHTML = `
+      <div class="qz-slider-value"><span id="qzVal">${mid}</span>${v.unit ? ' ' + escAttr(v.unit) : ''}</div>
+      <input type="range" id="qzRange" class="qz-slider" min="${v.min}" max="${v.max}" step="${v.step}" value="${mid}">
+      <div class="hint" style="display:flex;justify-content:space-between"><span>${v.min}</span><span>${v.max}</span></div>`;
+    const range = document.getElementById('qzRange');
+    range.oninput = () => { document.getElementById('qzVal').textContent = range.value; };
+    validateBtn(() => send({ value: Number(range.value) }));
+  } else if (v.type === 'puzzle') {
+    // Réordonner avec des flèches (plus fiable que le glisser-déposer sur mobile)
+    const order = [...v.items];
+    const list = document.createElement('div');
+    wrap.appendChild(list);
+    const draw = () => {
+      list.innerHTML = '';
+      order.forEach((it, i) => {
+        const row = document.createElement('div');
+        row.className = 'qz-order-row';
+        row.innerHTML = `<button class="secondary" ${i === 0 ? 'disabled' : ''}>▲</button><div class="answer-card"></div><button class="secondary" ${i === order.length - 1 ? 'disabled' : ''}>▼</button>`;
+        row.querySelector('.answer-card').textContent = `${i + 1}. ${it.text}`;
+        const [up, down] = row.querySelectorAll('button');
+        up.onclick = () => { [order[i - 1], order[i]] = [order[i], order[i - 1]]; draw(); };
+        down.onclick = () => { [order[i + 1], order[i]] = [order[i], order[i + 1]]; draw(); };
+        list.appendChild(row);
+      });
     };
-    wrap.appendChild(div);
-  });
+    draw();
+    validateBtn(() => send({ order: order.map(it => it.id) }));
+  } else if (v.type === 'association') {
+    const opts = `<option value="">— choisir —</option>` + v.rights.map(r => `<option value="${escAttr(r.id)}">${escAttr(r.text)}</option>`).join('');
+    v.lefts.forEach(l => {
+      const row = document.createElement('div');
+      row.className = 'qz-pair-row';
+      row.innerHTML = `<span></span><select data-left="${escAttr(l.id)}">${opts}</select>`;
+      row.querySelector('span').textContent = l.text;
+      wrap.appendChild(row);
+    });
+    const selects = [...wrap.querySelectorAll('select')];
+    const btn = validateBtn(() => send({ pairs: selects.map(sel => ({ leftId: sel.dataset.left, rightId: sel.value })) }), true);
+    selects.forEach(sel => { sel.onchange = () => { btn.disabled = selects.some(x => !x.value); }; });
+  }
 }
 
 function pQuizduelReveal(data) {
+  clearTimeout(qzWaitTimer);
   const mine = data.results.find(r => r.id === myId);
-  renderWaiting(mine ? (mine.correct ? `✅ Bonne réponse ! +${mine.points} pts` : '❌ Mauvaise réponse !') : 'Résultats…', mine && mine.correct ? '🎉' : '👀');
+  let msg = 'Résultats…', icon = '👀';
+  if (mine && mine.correct) { msg = `✅ Bonne réponse ! +${mine.points} pts`; icon = '🎉'; }
+  else if (mine && mine.partial) { msg = `🟡 Presque ! +${mine.points} pts`; icon = '👍'; }
+  else if (mine) msg = mine.answered ? '❌ Mauvaise réponse !' : '⌛ Pas de réponse';
+  if (mine && !mine.correct && data.answerDisplay) msg += ` — Réponse : ${data.answerDisplay}`;
+  renderWaiting(msg, icon);
 }
 
 // ============================================================

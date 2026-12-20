@@ -226,9 +226,21 @@ button.yellow { background: var(--yellow); box-shadow: 0 6px 0 #c99f00; color: #
   font-weight: 800;
   animation: bounceIn .6s ease;
 }
-.podium-step.p1 { height: 160px; order: 2; }
-.podium-step.p2 { height: 120px; order: 1; }
-.podium-step.p3 { height: 90px; order: 3; }
+.podium-step.p1 { min-height: 160px; order: 2; }
+.podium-step.p2 { min-height: 120px; order: 1; }
+.podium-step.p3 { min-height: 90px; order: 3; }
+.podium-step small { font-weight: 600; opacity: .8; }
+
+/* Quiz Duel : écrans joueur selon le type de question */
+.qz-text-input { font-size: 1.2rem; }
+.qz-slider { width: 100%; margin: 18px 0 6px; }
+.qz-slider-value { font-size: 2rem; font-weight: 800; }
+.qz-order-row { display: flex; align-items: center; gap: 8px; margin: 8px 0; }
+.qz-order-row .answer-card { flex: 1; margin: 0 !important; max-width: none !important; cursor: default; }
+.qz-order-row button { width: 48px; padding: 10px 0; margin: 0; }
+.qz-pair-row { display: flex; align-items: center; gap: 8px; margin: 8px 0; text-align: left; }
+.qz-pair-row span { flex: 1; font-weight: 700; }
+.qz-pair-row select { flex: 1; margin: 0; font-size: 1rem; padding: 10px 8px; border-radius: 10px; }
 
 .confetti {
   position: fixed;

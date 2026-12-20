@@ -288,6 +288,8 @@ function renderGameParams(type) {
         ${methodOption('strongest', 'Le plus fort')}
       </select></label>
       <br><label class="hint">Secondes par question : <input type="text" style="width:60px;display:inline-block;margin:0 0 0 8px" value="${p.questionSeconds || 20}" onchange="setParam('quizduel','questionSeconds', this.value, 5)"></label>
+      <br><label class="hint" style="margin-top:8px;display:block"><input type="checkbox" ${p.speedScoring !== false ? 'checked' : ''} onchange="toggleParam('quizduel','speedScoring', true)" style="margin-right:6px">Points selon la rapidité</label>
+      <span class="hint" style="display:block;font-size:.85rem;opacity:.8">${p.speedScoring !== false ? 'Une bonne réponse rapide rapporte plus (jusqu\'à 200 pts).' : 'Chaque bonne réponse vaut 100 pts, quelle que soit la vitesse : les égalités sont possibles.'}</span>
       <br><label class="hint">Secondes pour choisir le thème : <input type="text" style="width:60px;display:inline-block;margin:0 0 0 8px" value="${p.pickSeconds || 15}" onchange="setParam('quizduel','pickSeconds', this.value, 5)"></label>
       <br><label class="hint">Secondes pour choisir ses thèmes préférés (tour 1) : <input type="text" style="width:60px;display:inline-block;margin:0 0 0 8px" value="${p.draftSeconds || 30}" onchange="setParam('quizduel','draftSeconds', this.value, 10)"></label>
       <br><label class="hint" style="margin-top:8px;display:block"><input type="checkbox" ${teamMode ? 'checked' : ''} onchange="toggleParam('quizduel','teamMode', false)" style="margin-right:6px">Jouer par équipes</label>
@@ -570,15 +572,19 @@ socket.on('party:end', ({ scores }) => {
   confetti(120);
   clearSession();
   removeEndPartyButton();
-  const podium = scores.slice(0, 3);
-  const [p1, p2, p3] = podium;
+  // Ex aequo : tous les joueurs d'un même rang partagent la marche (2 médailles d'or → pas d'argent).
+  const atRank = (r) => scores.filter((p, i) => (p.rank || i + 1) === r);
+  const step = (r, cls, medal) => {
+    const group = atRank(r);
+    return group.length ? `<div class="podium-step ${cls}">${medal}<br>${group.map(p => p.name).join('<br>')}<br>${group[0].score}${group.length > 1 ? '<br><small>ex aequo</small>' : ''}</div>` : '';
+  };
   app.innerHTML = `
     <div class="logo title-font">🏆 RÉSULTATS 🏆</div>
     <div class="card wide">
       <div class="podium">
-        ${p2 ? `<div class="podium-step p2">🥈<br>${p2.name}<br>${p2.score}</div>` : ''}
-        ${p1 ? `<div class="podium-step p1">🥇<br>${p1.name}<br>${p1.score}</div>` : ''}
-        ${p3 ? `<div class="podium-step p3">🥉<br>${p3.name}<br>${p3.score}</div>` : ''}
+        ${step(2, 'p2', '🥈')}
+        ${step(1, 'p1', '🥇')}
+        ${step(3, 'p3', '🥉')}
       </div>
       <div class="player-grid" style="margin-top:24px">${scorePills(scores)}</div>
       <button onclick="location.reload()" class="secondary">🔁 Nouvelle soirée</button>
@@ -858,10 +864,9 @@ function renderQuizduel(data) {
       ${roundBadge(`${data.themeName} — Question ${data.questionIndex + 1} / ${data.totalQuestions}`)}
       <div class="card wide">
         <div class="timer-ring" id="miscTimer">--:--</div>
+        ${qzTypeHint(data)}
         <div class="prompt-box">${data.question}</div>
-        <div class="matchup" style="flex-wrap:wrap">
-          ${data.choices.map((c, i) => `<div class="answer-card" id="qzc${i}" style="width:220px">${String.fromCharCode(65 + i)}. ${c}</div>`).join('')}
-        </div>
+        ${qzQuestionBody(data)}
         <div class="progress-wrap"><div class="progress-bar" id="qzprog"></div></div>
         <p class="hint" id="qztxt">0 / 0 réponses reçues</p>
         <button id="qzSkipBtn" class="secondary">⏭️ Révéler maintenant</button>
@@ -869,7 +874,7 @@ function renderQuizduel(data) {
     startMiscTimer('miscTimer', data.deadline);
     document.getElementById('qzSkipBtn').onclick = () => hostAction('skipPhase');
   } else if (data.phase === 'results') {
-    const teamsHtml = data.teams ? `<div class="admin-section"><h2>Classement équipes</h2><div class="player-grid">${data.teams.map(t => `<div class="player-chip">${t.name} : ${t.score} pts</div>`).join('')}</div></div>` : '';
+    const teamsHtml = data.teams ? `<div class="admin-section"><h2>Classement équipes</h2><div class="player-grid">${data.teams.map(t => `<div class="player-chip">${t.rank ? rankLabel(t.rank, data.teams) + ' · ' : ''}${t.name} : ${t.score} pts</div>`).join('')}</div></div>` : '';
     app.innerHTML = `
       <div class="logo small title-font">PARTY CLASH</div>
       ${roundBadge(`Résultats — ${data.themeName}`)}
@@ -877,12 +882,53 @@ function renderQuizduel(data) {
         <p class="hint">Manche ${data.round} / ${data.totalRounds}</p>
         ${teamsHtml}
         <div class="admin-section"><h2>Classement général</h2>
-          <div class="player-grid">${data.gains.map(g => `<div class="player-chip">${g.name} : ${g.total} pts ${g.gained ? `(+${g.gained})` : ''}</div>`).join('')}</div>
+          <div class="player-grid">${data.gains.map(g => `<div class="player-chip">${g.rank ? rankLabel(g.rank, data.gains) + ' · ' : ''}${g.name} : ${g.total} pts ${g.gained ? `(+${g.gained})` : ''}</div>`).join('')}</div>
         </div>
         <button id="qzNextRoundBtn" class="green">➡️ Manche suivante</button>
       </div>`;
     document.getElementById('qzNextRoundBtn').onclick = () => hostAction('nextRound');
   }
+}
+
+// Bandeau sous le minuteur : type de question (hors QCM classique) et mode de points.
+function qzTypeHint(data) {
+  const v = data.view || { type: 'qcm' };
+  const parts = [];
+  if (v.type !== 'qcm' || v.multiple) parts.push(v.multiple ? 'QCM — plusieurs bonnes réponses' : v.typeLabel);
+  if (data.speedScoring === false) parts.push('⚖️ Points fixes (sans rapidité)');
+  return parts.length ? `<p class="hint">${parts.join(' · ')}</p>` : '';
+}
+
+// Corps de la question sur l'écran projeté, selon le type (jamais la réponse).
+function qzQuestionBody(data) {
+  const v = data.view || { type: 'qcm', choices: data.choices };
+  const cards = (list, idPrefix) => `<div class="matchup" style="flex-wrap:wrap">${list}</div>`;
+  if (v.type === 'qcm' || v.type === 'vrai_faux') {
+    return cards(v.choices.map((c, i) => `<div class="answer-card" id="qzc${i}" style="width:220px">${v.type === 'qcm' ? String.fromCharCode(65 + i) + '. ' : ''}${c}</div>`).join(''));
+  }
+  if (v.type === 'texte_libre') return `<p style="font-size:1.2rem">✍️ Écrivez votre réponse sur votre téléphone</p>`;
+  if (v.type === 'curseur') return `<p style="font-size:1.2rem">🎚️ Placez le curseur entre <b>${v.min}</b> et <b>${v.max}</b>${v.unit ? ' ' + v.unit : ''}</p>`;
+  if (v.type === 'puzzle') {
+    return `<p class="hint">Remettez dans l'ordre :</p>` + cards(v.items.map(it => `<div class="answer-card" style="width:220px">${it.text}</div>`).join(''));
+  }
+  if (v.type === 'association') {
+    return `<p class="hint">Associez chaque élément :</p>
+      <div class="matchup" style="align-items:flex-start;gap:24px">
+        <div>${v.lefts.map(l => `<div class="answer-card" style="width:220px;margin:6px 0">${l.text}</div>`).join('')}</div>
+        <div>${v.rights.map(r => `<div class="answer-card" style="width:220px;margin:6px 0">${r.text}</div>`).join('')}</div>
+      </div>`;
+  }
+  return '';
+}
+
+function escHtml(s) {
+  return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+// Libellé de rang avec ex aequo : "1er", "2e ex aequo"…
+function rankLabel(rank, list) {
+  const tied = list.filter(x => x.rank === rank).length > 1;
+  return `${rank === 1 ? '1er' : rank + 'e'}${tied ? ' ex aequo' : ''}`;
 }
 
 function updateQuizduel(data) {
@@ -897,8 +943,11 @@ function updateQuizduel(data) {
 
 function revealQuizduel(data) {
   clearInterval(miscTimerInterval);
-  const el = document.getElementById('qzc' + data.correct);
-  if (el) { el.style.borderColor = 'var(--teal)'; el.style.borderWidth = '4px'; el.style.borderStyle = 'solid'; }
+  const good = data.correctIndexes || (data.correct !== null && data.correct !== undefined ? [data.correct] : []);
+  good.forEach(i => {
+    const el = document.getElementById('qzc' + i);
+    if (el) { el.style.borderColor = 'var(--teal)'; el.style.borderWidth = '4px'; el.style.borderStyle = 'solid'; }
+  });
   if (data.results.some(r => r.correct)) confetti(30);
   const card = document.querySelector('.card');
   const skipBtn = document.getElementById('qzSkipBtn');
@@ -906,7 +955,12 @@ function revealQuizduel(data) {
   const div = document.createElement('div');
   div.style.marginTop = '16px';
   const teamsHtml = data.teams ? `<p style="margin-top:10px"><b>Équipes :</b></p><div class="player-grid">${data.teams.map(t => `<div class="player-chip">${t.name} : ${t.score} pts</div>`).join('')}</div>` : '';
-  div.innerHTML = `<p><b>Score général :</b></p><div class="player-grid">${scorePills(data.scores)}</div>${teamsHtml}`;
+  // Bonne réponse en clair (indispensable pour texte libre, curseur, puzzle, association) + gains de chacun
+  const answerHtml = data.answerDisplay && !(data.questionType === 'qcm' && good.length === 1) && data.questionType !== 'vrai_faux'
+    ? `<p style="font-size:1.2rem">✅ <b>Réponse :</b> ${escHtml(data.answerDisplay)}</p>` : '';
+  const gainsHtml = `<div class="player-grid">${data.results.filter(r => r.answered).map(r =>
+    `<div class="pill">${r.correct ? '✅' : r.partial ? '🟡' : '❌'} ${escHtml(r.name)}${r.answer ? ` — ${escHtml(r.answer)}` : ''} : +${r.points}</div>`).join('')}</div>`;
+  div.innerHTML = `${answerHtml}${gainsHtml}<p><b>Score général :</b></p><div class="player-grid">${scorePills(data.scores)}</div>${teamsHtml}`;
   card.appendChild(div);
   const isLast = data.questionIndex >= data.totalQuestions - 1;
   addButton('secondary', isLast ? '📊 Voir les résultats de la manche' : '➡️ Question suivante', () => hostAction('next'));

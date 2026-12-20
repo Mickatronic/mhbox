@@ -1,0 +1,84 @@
+{
+  "name": "Méli-mélo (tous les types)",
+  "tags": ["culture générale", "démo"],
+  "questions": [
+    {
+      "q": "Quelle est la capitale du Canada ?",
+      "choices": ["Toronto", "Ottawa", "Montréal", "Vancouver"],
+      "correct": 1
+    },
+    {
+      "type": "qcm",
+      "q": "Lesquelles de ces planètes sont des géantes gazeuses ?",
+      "choices": ["Jupiter", "Mars", "Saturne", "Vénus"],
+      "correct": [0, 2]
+    },
+    {
+      "type": "vrai_faux",
+      "q": "La Grande Muraille de Chine est visible à l'œil nu depuis la Lune.",
+      "correct": false
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le cœur d'une crevette se trouve dans sa tête.",
+      "correct": true
+    },
+    {
+      "type": "texte_libre",
+      "q": "Quel élément chimique a pour symbole « O » ?",
+      "answers": ["Oxygène", "Oxygen"]
+    },
+    {
+      "type": "texte_libre",
+      "q": "Dans quelle ville se trouve la tour Eiffel ?",
+      "answers": ["Paris"]
+    },
+    {
+      "type": "curseur",
+      "q": "En quelle année a eu lieu la prise de la Bastille ?",
+      "min": 1700,
+      "max": 1900,
+      "correct": 1789,
+      "tolerance": 0,
+      "step": 1
+    },
+    {
+      "type": "curseur",
+      "q": "Quelle part de la surface de la Terre est recouverte par les océans ?",
+      "min": 0,
+      "max": 100,
+      "correct": 71,
+      "tolerance": 3,
+      "step": 1,
+      "unit": "%"
+    },
+    {
+      "type": "puzzle",
+      "q": "Classe ces planètes de la plus proche à la plus éloignée du Soleil.",
+      "items": ["Mercure", "Vénus", "Terre", "Mars"]
+    },
+    {
+      "type": "puzzle",
+      "q": "Remets ces inventions dans l'ordre chronologique.",
+      "items": ["L'imprimerie", "La machine à vapeur", "Le téléphone", "Internet"]
+    },
+    {
+      "type": "association",
+      "q": "Associe chaque pays à sa capitale.",
+      "pairs": [
+        { "left": "Italie", "right": "Rome" },
+        { "left": "Espagne", "right": "Madrid" },
+        { "left": "Portugal", "right": "Lisbonne" }
+      ]
+    },
+    {
+      "type": "association",
+      "q": "Associe chaque auteur à son œuvre.",
+      "pairs": [
+        { "left": "Victor Hugo", "right": "Les Misérables" },
+        { "left": "Molière", "right": "Le Malade imaginaire" },
+        { "left": "Albert Camus", "right": "L'Étranger" }
+      ]
+    }
+  ]
+}

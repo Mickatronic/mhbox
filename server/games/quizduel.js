@@ -1,13 +1,33 @@
 const { loadPacks, shuffle } = require('../content');
 const { endMiniGame } = require('../hub');
 const { clearTimer, scheduleTimer } = require('../timerUtil');
+const { withRanks } = require('../room');
+const scoring = require('../shared/scoring');
+
+// Une question mal formée dans un paquet est ignorée (avec un avertissement) au lieu de bloquer la partie.
+function validQuestions(pack) {
+  const out = [];
+  (pack.data.questions || []).forEach((raw, i) => {
+    try { out.push(scoring.normalizeQuestion(raw)); } catch (e) {
+      console.warn(`⚠️  Quiz Duel : question ${i + 1} du paquet "${pack.name}" ignorée (${e.message})`);
+    }
+  });
+  return out;
+}
 
 // Chaque paquet de contenu Quiz Duel = un THÈME jouable.
 function loadThemes(packNames) {
   const packs = loadPacks('quizduel');
   const filtered = packNames && packNames.length ? packs.filter(p => packNames.includes(p.name)) : packs;
   const source = filtered.length ? filtered : packs;
-  return source.map(p => ({ name: p.name, questions: p.data.questions || [] })).filter(t => t.questions.length);
+  return source.map(p => ({ name: p.name, questions: validQuestions(p) })).filter(t => t.questions.length);
+}
+
+// Parmi plusieurs candidats ex aequo, on tire au sort (sinon c'est toujours le même qui est désigné).
+function pickAmongTied(items, scoreOf, lowest) {
+  const target = lowest ? Math.min(...items.map(scoreOf)) : Math.max(...items.map(scoreOf));
+  const tied = items.filter(x => scoreOf(x) === target);
+  return tied[Math.floor(Math.random() * tied.length)];
 }
 
 function formTeams(room, teamCount) {
@@ -26,6 +46,8 @@ function start(room, io, config = {}) {
     themesPerPlayer,
     pickerMethod: ['random', 'roundrobin', 'weakest', 'strongest'].includes(config.pickerMethod) ? config.pickerMethod : 'random',
     questionSeconds: Math.max(5, config.questionSeconds || 20),
+    // Points selon la rapidité (par défaut, comme avant) ; désactivé : points fixes, égalités possibles.
+    speedScoring: config.speedScoring !== false,
     pickSeconds: Math.max(5, config.pickSeconds || 15),
     draftSeconds: Math.max(10, config.draftSeconds || 30),
     totalRounds: Math.max(1, config.rounds || room.connectedPlayerIds().length),
@@ -140,8 +162,7 @@ function pickerFor(room, gs) {
       return teams[gs.teamTurnIndex].id;
     }
     if (gs.pickerMethod === 'weakest' || gs.pickerMethod === 'strongest') {
-      const sorted = [...teams].sort((a, b) => a.score - b.score);
-      return gs.pickerMethod === 'weakest' ? sorted[0].id : sorted[sorted.length - 1].id;
+      return pickAmongTied(teams, t => t.score, gs.pickerMethod === 'weakest').id;
     }
     return teams[Math.floor(Math.random() * teams.length)].id;
   }
@@ -156,8 +177,7 @@ function pickerFor(room, gs) {
     return ids.includes(gs.turnOrder[gs.turnIndex]) ? gs.turnOrder[gs.turnIndex] : ids[0];
   }
   if (gs.pickerMethod === 'weakest' || gs.pickerMethod === 'strongest') {
-    const sorted = [...ids].sort((a, b) => (gs.sessionScores.get(a) || 0) - (gs.sessionScores.get(b) || 0));
-    return gs.pickerMethod === 'weakest' ? sorted[0] : sorted[sorted.length - 1];
+    return pickAmongTied(ids, id => gs.sessionScores.get(id) || 0, gs.pickerMethod === 'weakest');
   }
   return ids[Math.floor(Math.random() * ids.length)];
 }
@@ -224,15 +244,18 @@ function startQuestion(room, io) {
   const gs = room.gameState;
   gs.phase = 'question';
   const q = gs.currentQuestions[gs.questionIndex];
+  gs.prepared = scoring.prepareQuestion(q); // vue sans la réponse + identifiants opaques (puzzle, paires)
   gs.answers = {};
   gs.roundActive = true;
   gs.startTime = Date.now();
   gs.deadline = gs.startTime + gs.questionSeconds * 1000;
+  const view = gs.prepared.view;
   room.activate(io, {
     type: 'quizduel', phase: 'question',
     themeName: gs.chosenTheme, questionIndex: gs.questionIndex, totalQuestions: gs.currentQuestions.length,
-    round: gs.round, totalRounds: gs.totalRounds,
-    question: q.q, choices: q.choices, deadline: gs.deadline
+    round: gs.round, totalRounds: gs.totalRounds, speedScoring: gs.speedScoring,
+    // question/choices : champs historiques (QCM) ; view : la question complète selon son type
+    question: view.question, choices: view.choices || null, view, deadline: gs.deadline
   });
   scheduleTimer(gs, gs.questionSeconds * 1000, () => revealQuestion(room, io));
 }
@@ -243,20 +266,29 @@ function revealQuestion(room, io) {
   clearTimer(gs);
   gs.roundActive = false;
   const q = gs.currentQuestions[gs.questionIndex];
+  const { secret } = gs.prepared;
   const results = room.playerList().map(p => {
     const a = gs.answers[p.id];
-    const correct = a && a.choice === q.correct;
-    let points = 0;
-    if (correct) points = 100 + Math.max(0, 100 - Math.floor(a.time / 100));
+    const { isCorrect, ratio } = a ? scoring.checkAnswer(q, secret, a.submission) : { isCorrect: false, ratio: 0 };
+    const points = a ? scoring.computePoints(ratio, a.time, { speed: gs.speedScoring }) : 0;
     if (points) {
       room.addScore(p.id, points);
       gs.sessionScores.set(p.id, (gs.sessionScores.get(p.id) || 0) + points);
       if (gs.teamMode) { const team = teamOf(gs, p.id); if (team) team.score += points; }
     }
-    return { id: p.id, name: p.name, choice: a ? a.choice : null, correct: !!correct, points };
+    return {
+      id: p.id, name: p.name,
+      choice: a && Number.isInteger(a.submission.choice) ? a.submission.choice : null,
+      answered: !!a, answer: a ? scoring.submissionDisplay(q, secret, a.submission) : '',
+      correct: isCorrect, partial: !isCorrect && points > 0, ratio, points
+    };
   });
+  const correctIndexes = scoring.correctChoiceIndexes(q);
   room.reveal(io, {
-    type: 'quizduel', correct: q.correct, results, scores: room.leaderboard(),
+    type: 'quizduel', questionType: q.type,
+    correct: correctIndexes.length ? correctIndexes[0] : null, // champ historique (QCM à une réponse)
+    correctIndexes, answerDisplay: scoring.correctAnswerDisplay(q),
+    results, scores: room.leaderboard(), speedScoring: gs.speedScoring,
     questionIndex: gs.questionIndex, totalQuestions: gs.currentQuestions.length,
     teams: gs.teamMode ? gs.teams.map(t => ({ id: t.id, name: t.name, score: t.score })) : null
   });
@@ -266,18 +298,30 @@ function revealQuestion(room, io) {
 function showRoundResults(room, io) {
   const gs = room.gameState;
   gs.phase = 'results';
-  const gains = room.playerList()
+  const gains = withRanks(room.playerList()
     .map(p => ({
       id: p.id, name: p.name,
       gained: (gs.sessionScores.get(p.id) || 0) - (gs.roundStartScores.get(p.id) || 0),
       total: p.score
-    }))
-    .sort((a, b) => b.total - a.total);
-  const teamStandings = gs.teamMode ? [...gs.teams].sort((a, b) => b.score - a.score).map(t => ({ id: t.id, name: t.name, score: t.score })) : null;
+    })), g => g.total);
+  const teamStandings = gs.teamMode ? withRanks(gs.teams.map(t => ({ id: t.id, name: t.name, score: t.score })), t => t.score) : null;
   room.activate(io, {
     type: 'quizduel', phase: 'results', themeName: gs.chosenTheme, round: gs.round, totalRounds: gs.totalRounds,
-    gains, teams: teamStandings
+    gains, teams: teamStandings, speedScoring: gs.speedScoring
   });
+}
+
+// Ne garde que les champs attendus, bornés (un client ne peut pas envoyer n'importe quoi).
+function sanitizeSubmission(payload) {
+  const p = payload || {};
+  const sub = {};
+  if (Number.isInteger(p.choice)) sub.choice = p.choice;
+  if (Array.isArray(p.choices)) sub.choices = p.choices.filter(Number.isInteger).slice(0, 6);
+  if (typeof p.text === 'string') sub.text = p.text.slice(0, 200);
+  if ((typeof p.value === 'number' || (typeof p.value === 'string' && p.value.trim())) && Number.isFinite(Number(p.value))) sub.value = Number(p.value);
+  if (Array.isArray(p.order)) sub.order = p.order.slice(0, 8).map(String);
+  if (Array.isArray(p.pairs)) sub.pairs = p.pairs.slice(0, 8).map(x => ({ leftId: String(x && x.leftId), rightId: String(x && x.rightId) }));
+  return sub;
 }
 
 function onPlayerAction(room, io, playerId, action, payload) {
@@ -294,7 +338,7 @@ function onPlayerAction(room, io, playerId, action, payload) {
     chooseTheme(room, io, payload.theme);
   } else if (action === 'answer' && gs.phase === 'question' && gs.roundActive) {
     if (gs.answers[playerId] !== undefined) return;
-    gs.answers[playerId] = { choice: payload.choice, time: Date.now() - gs.startTime };
+    gs.answers[playerId] = { submission: sanitizeSubmission(payload), time: Date.now() - gs.startTime };
     const received = Object.keys(gs.answers).length, expected = room.connectedPlayerIds().length;
     io.to(room.hostRoom()).emit('game:update', { type: 'quizduel', kind: 'progress', received, expected });
     if (received >= expected) revealQuestion(room, io);

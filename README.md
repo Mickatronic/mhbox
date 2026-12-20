@@ -50,6 +50,18 @@ L'hôte compose une **playlist de mini-jeux** au lancement, le score est cumulé
   aux questions mais les points s'additionnent aussi au score de l'équipe, et c'est l'équipe
   (pas un joueur isolé) qui est désignée pour choisir le thème.
 
+  **Types de questions** (moteur partagé `server/shared/scoring.js`, prévu pour Quorio) : QCM
+  (2 à 6 choix, une ou plusieurs bonnes réponses), Vrai/Faux, réponse à écrire (casse et accents
+  ignorés), curseur (tolérance puis crédit dégressif), remettre dans l'ordre et associer les
+  paires (crédit partiel). Un paquet sans champ `type` reste un QCM : les anciens paquets
+  fonctionnent tels quels. Exemple de chaque type : paquet *Méli-mélo (tous les types)*. La bonne
+  réponse n'est jamais envoyée aux téléphones avant la révélation.
+
+  **Points selon la rapidité** (option au lancement, activée par défaut) : une bonne réponse
+  rapporte 100 points + jusqu'à 100 points de bonus de vitesse. Désactivée, chaque bonne réponse
+  vaut 100 points quelle que soit la vitesse : les égalités sont possibles, et les classements
+  et le podium affichent les ex aequo.
+
   Chronos configurables séparément pour le choix des thèmes préférés, la désignation du thème,
   et chaque question. 32 thèmes fournis (cinéma, histoire, sport, sciences, mythologie, jeux
   vidéo, etc.), chacun avec quelques questions de départ à compléter via `/admin` — le format

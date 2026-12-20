@@ -188,22 +188,99 @@ function renderEditor(gameType, file, itemType, name, tags, items) {
     wrap.appendChild(row);
   }
 
+  // Quiz Duel : une question = un type (QCM par défaut, format historique) + ses champs propres.
+  const QUIZ_TYPES = [
+    ['qcm', 'QCM'], ['vrai_faux', 'Vrai / Faux'], ['texte_libre', 'Réponse à écrire'],
+    ['curseur', 'Curseur'], ['puzzle', 'Remettre dans l\'ordre'], ['association', 'Associer les paires'],
+  ];
+
   function addQuizBlock(q) {
     q = q || { q: '', choices: ['', '', '', ''], correct: 0 };
     const block = document.createElement('div');
     block.className = 'quiz-block';
-    const rid = 'r' + Math.random().toString(36).slice(2);
     block.innerHTML = `
-      <div class="qb-top"><b>Question</b><button class="del">✕</button></div>
-      <input type="text" class="qb-question" placeholder="Intitulé de la question" value="${escapeAttr(q.q)}">
-      ${[0, 1, 2, 3].map(i => `
-        <div class="qb-choice">
-          <input type="radio" name="${rid}" ${q.correct === i ? 'checked' : ''} value="${i}">
-          <input type="text" class="qb-choice-input" placeholder="Choix ${i + 1}" value="${escapeAttr(q.choices[i] || '')}">
-        </div>`).join('')}
-      <p class="hint">Coche le bouton radio du bon choix.</p>
-    `;
+      <div class="qb-top"><b>Question</b>
+        <select class="qb-type" style="width:auto;margin:0 8px">${QUIZ_TYPES.map(([v, l]) => `<option value="${v}">${l}</option>`).join('')}</select>
+        <button class="del">✕</button></div>
+      <input type="text" class="qb-question" placeholder="Intitulé de la question" value="${escapeAttr(q.q || '')}">
+      <div class="qb-fields"></div>`;
     block.querySelector('.del').onclick = () => block.remove();
+    const typeSel = block.querySelector('.qb-type');
+    const fields = block.querySelector('.qb-fields');
+    typeSel.value = q.type || 'qcm';
+
+    function choiceRow(text, checked) {
+      const row = document.createElement('div');
+      row.className = 'qb-choice';
+      row.innerHTML = `<input type="checkbox" class="qb-correct" ${checked ? 'checked' : ''} title="Bonne réponse">
+        <input type="text" class="qb-choice-input" placeholder="Choix" value="${escapeAttr(text || '')}"><button class="del">✕</button>`;
+      row.querySelector('.del').onclick = () => row.remove();
+      return row;
+    }
+    function pairRow(left, right) {
+      const row = document.createElement('div');
+      row.className = 'qb-choice';
+      row.innerHTML = `<input type="text" class="qb-left" placeholder="Élément" value="${escapeAttr(left || '')}">
+        <input type="text" class="qb-right" placeholder="Associé à" value="${escapeAttr(right || '')}"><button class="del">✕</button>`;
+      row.querySelector('.del').onclick = () => row.remove();
+      return row;
+    }
+    const num = (cls, label, val) => `<label class="hint" style="display:inline-block;margin-right:10px">${label}
+      <input type="text" class="${cls}" style="width:80px;display:inline-block" value="${val === undefined || val === null ? '' : escapeAttr(val)}"></label>`;
+
+    function draw(type, src) {
+      fields.innerHTML = '';
+      if (type === 'qcm') {
+        const list = document.createElement('div');
+        const correct = Array.isArray(src.correct) ? src.correct : [src.correct];
+        const choices = Array.isArray(src.choices) && src.choices.length ? src.choices : ['', '', '', ''];
+        choices.forEach((c, i) => list.appendChild(choiceRow(c, correct.includes(i))));
+        const add = document.createElement('button');
+        add.className = 'secondary'; add.textContent = '➕ Choix';
+        add.onclick = () => { if (list.children.length < 6) list.appendChild(choiceRow('', false)); };
+        fields.append(list, add);
+        fields.insertAdjacentHTML('beforeend', '<p class="hint">Coche la ou les bonnes réponses (2 à 6 choix).</p>');
+        block._collect = () => {
+          const rows = [...list.children];
+          const correctIdx = rows.map((r, i) => (r.querySelector('.qb-correct').checked ? i : -1)).filter(i => i >= 0);
+          return { type: 'qcm', choices: rows.map(r => r.querySelector('.qb-choice-input').value.trim()), correct: correctIdx.length === 1 ? correctIdx[0] : correctIdx };
+        };
+      } else if (type === 'vrai_faux') {
+        const rid = 'vf' + Math.random().toString(36).slice(2);
+        fields.innerHTML = `<label class="hint"><input type="radio" name="${rid}" value="1" ${src.correct !== false ? 'checked' : ''}> Vrai</label>
+          <label class="hint" style="margin-left:16px"><input type="radio" name="${rid}" value="0" ${src.correct === false ? 'checked' : ''}> Faux</label>`;
+        block._collect = () => ({ type, correct: fields.querySelector('input:checked').value === '1' });
+      } else if (type === 'texte_libre') {
+        fields.innerHTML = `<textarea class="qb-answers" rows="3" placeholder="Une réponse acceptée par ligne">${escapeAttr((src.answers || []).join('\n'))}</textarea>
+          <p class="hint">La casse, les accents et les espaces en trop ne comptent pas.</p>`;
+        block._collect = () => ({ type, answers: fields.querySelector('.qb-answers').value.split('\n').map(a => a.trim()).filter(Boolean) });
+      } else if (type === 'curseur') {
+        fields.innerHTML = num('qb-min', 'Min', src.min ?? 0) + num('qb-max', 'Max', src.max ?? 100) + num('qb-correct-val', 'Bonne valeur', src.correct === undefined || typeof src.correct !== 'number' ? '' : src.correct)
+          + num('qb-tol', 'Tolérance ±', src.tolerance ?? 0) + num('qb-step', 'Pas', src.step ?? 1) + num('qb-unit', 'Unité', src.unit || '')
+          + '<p class="hint">Points complets dans la tolérance, puis dégressifs (crédit partiel).</p>';
+        const val = (cls) => fields.querySelector('.' + cls).value.trim();
+        block._collect = () => {
+          const out = { type, min: Number(val('qb-min')), max: Number(val('qb-max')), correct: val('qb-correct-val') === '' ? NaN : Number(val('qb-correct-val')), tolerance: Number(val('qb-tol')) || 0, step: Number(val('qb-step')) || 1 };
+          if (val('qb-unit')) out.unit = val('qb-unit');
+          return out;
+        };
+      } else if (type === 'puzzle') {
+        fields.innerHTML = `<textarea class="qb-items" rows="4" placeholder="Un élément par ligne, DANS LE BON ORDRE">${escapeAttr((src.items || []).join('\n'))}</textarea>
+          <p class="hint">Les éléments seront mélangés pour les joueurs (2 à 8).</p>`;
+        block._collect = () => ({ type, items: fields.querySelector('.qb-items').value.split('\n').map(a => a.trim()).filter(Boolean) });
+      } else if (type === 'association') {
+        const list = document.createElement('div');
+        const pairs = Array.isArray(src.pairs) && src.pairs.length ? src.pairs : [{}, {}, {}];
+        pairs.forEach(pr => list.appendChild(pairRow(pr.left, pr.right)));
+        const add = document.createElement('button');
+        add.className = 'secondary'; add.textContent = '➕ Paire';
+        add.onclick = () => { if (list.children.length < 8) list.appendChild(pairRow('', '')); };
+        fields.append(list, add);
+        block._collect = () => ({ type, pairs: [...list.children].map(r => ({ left: r.querySelector('.qb-left').value.trim(), right: r.querySelector('.qb-right').value.trim() })).filter(p => p.left || p.right) });
+      }
+    }
+    draw(typeSel.value, q);
+    typeSel.onchange = () => draw(typeSel.value, {});
     wrap.appendChild(block);
   }
 
@@ -242,13 +319,10 @@ function renderEditor(gameType, file, itemType, name, tags, items) {
         forbidden: r.querySelector('.tb-forbidden').value.split(',').map(f => f.trim()).filter(Boolean)
       })).filter(c => c.word);
     } else if (itemType === 'quiz') {
-      newItems = [...wrap.children].map(block => {
-        const qText = block.querySelector('.qb-question').value.trim();
-        const choiceInputs = [...block.querySelectorAll('.qb-choice-input')];
-        const radios = [...block.querySelectorAll('input[type=radio]')];
-        const correct = radios.findIndex(r => r.checked);
-        return { q: qText, choices: choiceInputs.map(c => c.value.trim()), correct: correct >= 0 ? correct : 0 };
-      }).filter(q => q.q && q.choices.every(Boolean));
+      // Blocs sans intitulé ignorés ; le serveur valide le reste et signale les erreurs.
+      newItems = [...wrap.children]
+        .map(block => ({ q: block.querySelector('.qb-question').value.trim(), ...block._collect() }))
+        .filter(q => q.q);
     }
 
     api(`/content/${gameType}/${file}`, { method: 'PUT', body: JSON.stringify({ name: name2, tags: tags2, items: newItems }) })

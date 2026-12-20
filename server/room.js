@@ -7,6 +7,13 @@ function makeCode() {
 
 const ROOM_TTL_MS = 6 * 60 * 60 * 1000; // 6h d'inactivité -> nettoyage
 
+// Trie par score décroissant et ajoute `rank` : même score = même rang (classement "1, 1, 3").
+function withRanks(list, scoreOf) {
+  const sorted = [...list].sort((a, b) => scoreOf(b) - scoreOf(a));
+  sorted.forEach((x, i) => { x.rank = i > 0 && scoreOf(x) === scoreOf(sorted[i - 1]) ? sorted[i - 1].rank : i + 1; });
+  return sorted;
+}
+
 class Room {
   constructor(code, hostToken) {
     this.code = code;
@@ -47,7 +54,8 @@ class Room {
   playerList() {
     return [...this.players.values()].map(p => ({ id: p.id, name: p.name, score: p.score, connected: p.connected }));
   }
-  leaderboard() { return this.playerList().sort((a, b) => b.score - a.score); }
+  // Classement trié, avec un rang qui gère les ex aequo (1, 1, 3…).
+  leaderboard() { return withRanks(this.playerList(), p => p.score); }
   addScore(playerId, points) { const p = this.players.get(playerId); if (p) p.score += points; }
 
   // --- Émissions "mémorisées" pour permettre une reconnexion propre ---
@@ -117,4 +125,4 @@ class GameManager {
   }
 }
 
-module.exports = { Room, GameManager };
+module.exports = { Room, GameManager, withRanks };

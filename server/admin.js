@@ -3,6 +3,7 @@ const path = require('path');
 const crypto = require('crypto');
 const express = require('express');
 const { registry } = require('./games');
+const { normalizeQuestion, toStoredQuestion } = require('./shared/scoring');
 
 const router = express.Router();
 
@@ -183,13 +184,13 @@ router.put('/content/:gameType/:file', (req, res) => {
       })
       .filter(c => c.word);
   } else if (schema.itemType === 'quiz') {
-    items = items
-      .map(q => ({
-        q: String(q.q || '').trim(),
-        choices: Array.isArray(q.choices) ? q.choices.slice(0, 4).map(c => String(c || '').trim()) : [],
-        correct: Number.isInteger(q.correct) ? q.correct : 0
-      }))
-      .filter(q => q.q && q.choices.length === 4 && q.choices.every(Boolean));
+    // Validation par type de question (moteur partagé) : on refuse l'enregistrement s'il y a
+    // une question invalide, plutôt que de la supprimer sans prévenir.
+    const errors = [];
+    items = items.map((q, i) => {
+      try { return toStoredQuestion(normalizeQuestion(q)); } catch (e) { errors.push(`Question ${i + 1} : ${e.message}`); return null; }
+    });
+    if (errors.length) return res.status(400).json({ error: errors.join(' · ') });
   }
 
   const data = { name, tags, [schema.field]: items };
