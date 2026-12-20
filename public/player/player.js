@@ -47,6 +47,9 @@ function attemptResume() {
   const prefillName = params.get('name') || '';
   const session = loadSession();
 
+  // Code à 6 caractères = séance de cours (les soirées ont des codes à 4 lettres).
+  if (prefillCode.length === 6) { location.href = `/seance/join?code=${encodeURIComponent(prefillCode)}`; return; }
+
   if (!session || !session.playerId) {
     // Un lien de partage contenant déjà le code ET le pseudo permet de rejoindre directement.
     if (prefillCode && prefillName) { doJoin(prefillCode, prefillName); return; }
@@ -65,18 +68,25 @@ function attemptResume() {
   });
 }
 
+function escAttr(v) {
+  return String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+
 function renderJoin(error, prefillCode, prefillName) {
   app.innerHTML = `
     <div class="logo title-font">PARTY CLASH</div>
     <div class="card">
-      <input type="text" id="code" placeholder="CODE DE LA PARTIE" maxlength="4" autocapitalize="characters" value="${prefillCode || ''}">
-      <input type="text" id="name" placeholder="Ton pseudo" maxlength="16" value="${prefillName || ''}">
+      <input type="text" id="code" placeholder="CODE DE LA PARTIE" maxlength="6" autocapitalize="characters" value="${escAttr(prefillCode)}">
+      <input type="text" id="name" placeholder="Ton pseudo" maxlength="16" value="${escAttr(prefillName)}">
       <button id="joinBtn" class="green">Rejoindre 🎮</button>
-      ${error ? `<p class="error-msg">${error}</p>` : ''}
-    </div>`;
+      ${error ? `<p class="error-msg">${escAttr(error)}</p>` : ''}
+      <p class="join-hint">Code à 6 caractères donné en cours ? Saisis-le simplement ici, pas besoin de pseudo.</p>
+    </div>
+    <a class="espace-link" href="/espace">Espace organisateur</a>`;
   document.getElementById('joinBtn').onclick = () => {
     const code = document.getElementById('code').value.trim().toUpperCase();
     const name = document.getElementById('name').value.trim();
+    if (code.length === 6) { location.href = `/seance/join?code=${encodeURIComponent(code)}`; return; }
     if (!code || !name) return renderJoin('Entre un code et un pseudo !', code, name);
     doJoin(code, name);
   };

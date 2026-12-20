@@ -5,10 +5,14 @@
   "main": "server/index.js",
   "scripts": {
     "start": "node server/index.js",
-    "test": "node tests/test_quiplash_v3.js && node tests/test_quiplash_timer.js && node tests/test_end_party.js && node tests/test_undercover.js && node tests/test_others.js && node tests/test_timesup.js && node tests/test_timesup_single.js && node tests/test_timesup_forbidden.js && node tests/test_timesup_local.js && node tests/test_blancmanger.js && node tests/test_quizduel_v2.js && node tests/test_quizduel_teams.js && node tests/test_reconnect.js && node tests/test_resync_midgame.js"
+    "test": "node tests/run.js",
+    "test:db": "docker compose -f docker-compose.test.yml up -d --wait"
   },
   "dependencies": {
     "express": "^4.19.2",
+    "express-session": "^1.19.0",
+    "pg": "^8.23.1",
+    "qrcode": "^1.5.4",
     "socket.io": "^4.7.5"
   },
   "devDependencies": {

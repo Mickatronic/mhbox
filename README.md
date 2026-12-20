@@ -100,16 +100,78 @@ L'hôte compose une **playlist de mini-jeux** au lancement, le score est cumulé
 
 Podium animé + confettis à la fin de soirée. 2 à 10 joueurs selon les jeux choisis.
 
-## Tester le moteur de jeu
+## ⏱️ Séance de cours (ex-Chronopeda)
+
+MHBox embarque aussi un outil pour piloter une séance de TP ou une épreuve, accessible depuis
+**`/espace`** (portail organisateur) ou directement sur **`/seance`**.
+
+- **Minuteur projetable** (`/seance/display`) : compte à rebours ou chronomètre, heure de fin,
+  pause/reprise, ajout/retrait de minutes, alertes à 50/25/10/5 % du temps restant.
+- **Badges de contraintes** (sans Internet, sans IA, calculatrice autorisée…) : catalogue
+  modifiable, activés séance par séance.
+- **TP réutilisables** avec checklist d'étapes, **classes & élèves** (import CSV `Nom;Prénom`).
+- **Suivi en direct** : l'élève rejoint avec le code à 6 caractères (ou QR code / lien), coche
+  ses étapes, peut se dire bloqué, lever la main, commenter, indiquer qu'il a terminé. Le prof voit
+  tout en temps réel (avec un indicateur en ligne/hors ligne) ; la projection peut afficher une
+  synthèse de classe en mode nominatif, anonymisé ou statistique.
+- **Export CSV** des résultats (détail par étape).
+
+**Rejoindre** : les élèves vont sur la même page que les joueurs (`/`). Un code à **4 lettres**
+= soirée jeux, un code à **6 caractères** = séance de cours (redirection automatique vers
+`/seance/join`).
+
+**Comptes** : au premier démarrage, un compte `admin` est créé avec le mot de passe
+`ADMIN_PASSWORD` (ou `changeme123`, avec changement obligatoire à la première connexion). D'autres
+comptes se créent dans l'onglet *Compte*. **Un compte connecté peut aussi lancer une soirée jeux**
+sur `/host` sans ressaisir `HOST_PASSWORD`.
+
+**Sécurité** (renforcée lors de l'intégration) : les commandes du minuteur/badges exigent une
+session enseignant ; chaque élève agit uniquement sous l'identité attachée à son socket (jeton de
+reconnexion privé, impossible de cocher pour un autre ni de reprendre le nom d'un élève connecté) ;
+la projection et les élèves ne reçoivent jamais la liste nominative complète ; tout texte saisi par
+un élève est échappé ; l'export CSV est protégé contre l'injection de formules.
+
+**Données** : base **PostgreSQL** (service `postgres` du `docker-compose.yml`, volume
+`mhbox_pgdata`), configurée par `DATABASE_URL`. Les sessions de connexion y sont aussi stockées :
+un redémarrage ne déconnecte plus personne. Variables utiles : `PUBLIC_URL` (lien encodé dans les
+QR codes), `SESSION_SECRET` (sinon généré et conservé en base). Voir
+[Base de données](#base-de-données-postgresql).
+
+> Les soirées jeux, elles, restent entièrement en mémoire comme avant.
+
+## Base de données (PostgreSQL)
+
+- **Connexion** : variable `DATABASE_URL` (ex. `postgres://mhbox:motdepasse@localhost:5432/mhbox`).
+  Le mot de passe peut aussi être fourni à part dans `PGPASSWORD` (c'est ce que fait le
+  `docker-compose.yml`, ce qui évite d'encoder les caractères spéciaux dans l'URL).
+  Taille du pool : `PG_POOL_MAX` (10 par défaut).
+- **Migrations versionnées** : fichiers `server/migrations/NNN_nom.sql`, appliqués automatiquement
+  au démarrage dans l'ordre, chacun dans une transaction, et notés dans la table
+  `schema_migrations`. Un verrou PostgreSQL empêche deux instances de migrer en même temps.
+  Pour faire évoluer le schéma : ajouter `002_ma_modif.sql` (ne jamais modifier une migration
+  déjà déployée).
+- **Démarrage** : le serveur attend PostgreSQL (jusqu'à ~30 s), applique les migrations, crée le
+  compte `admin` et les badges par défaut si la base est vide, puis ouvre le port.
+- **Sauvegarde** : `docker exec mhbox-postgres pg_dump -U mhbox mhbox > sauvegarde.sql`.
+
+## Tester
 
 Des tests automatisés simulent un hôte + plusieurs joueurs via Socket.IO pour vérifier
-que chaque mini-jeu fonctionne de bout en bout (rôles, votes, scoring, transitions) :
+que chaque mini-jeu fonctionne de bout en bout (rôles, votes, scoring, transitions), ainsi que
+le module Séance (REST, temps réel, contrôles d'accès). Ils tournent sur un **PostgreSQL de test
+jetable** : `npm test` crée une base vide, démarre le serveur dessus (port 3000), lance tous les
+fichiers de test puis supprime la base.
 
 ```bash
-npm install               # installe aussi socket.io-client (devDependency)
-npm start &                # lance le serveur sur le port 3000
-npm test                   # joue automatiquement une partie complète de chaque mini-jeu
+npm install                                        # installe aussi socket.io-client et pg
+docker compose -f docker-compose.test.yml up -d    # PostgreSQL de test (en RAM, port 15432)
+npm test                                           # toute la suite
+node tests/run.js test_seance                      # un seul fichier
+docker compose -f docker-compose.test.yml down     # arrêter le PostgreSQL de test
 ```
+
+Autre serveur PostgreSQL : `TEST_DATABASE_URL=postgres://user:mdp@hote:port/postgres` (le compte
+doit pouvoir créer des bases). `KEEP_TEST_DB=1` conserve la base après les tests pour l'inspecter.
 
 ## Lancer une soirée : le parcours
 
@@ -152,21 +214,31 @@ stocké dans le navigateur, pas sur l'URL.
 
 ## Sécurité : mots de passe hôte et admin
 
-Deux mots de passe séparés, tous deux via variables d'environnement Dokploy (onglet
-*Environment*) :
+Deux mots de passe séparés, tous deux via variables d'environnement (fichier `.env` non
+versionné en local, onglet *Environment* sur Dokploy) :
 
 - `HOST_PASSWORD` — pour lancer/piloter une soirée sur `/host`.
 - `ADMIN_PASSWORD` — pour gérer le contenu sur `/admin`.
 
-Si l'une n'est pas définie, une valeur par défaut `changeme123` est utilisée avec un
-avertissement dans les logs du conteneur. **Change les deux avant de mettre le site en
-public.**
+Avec le `docker-compose.yml` fourni, elles sont **obligatoires** (le déploiement échoue si
+elles manquent dans `.env`), tout comme `POSTGRES_PASSWORD`. Hors Docker, si l'une n'est pas
+définie, une valeur par défaut `changeme123` est utilisée avec un avertissement dans les logs.
 
 ## Lancer en local (test rapide)
 
+Avec Docker (application + PostgreSQL) :
+
+```bash
+cp .env.example .env      # puis remplir les mots de passe
+# décommenter "ports: - 3000:3000" dans docker-compose.yml
+docker compose up -d --build
+```
+
+Sans Docker pour l'application (PostgreSQL déjà disponible quelque part) :
+
 ```bash
 npm install
-npm start
+DATABASE_URL=postgres://mhbox:motdepasse@localhost:5432/mhbox npm start
 # Écran host  : http://localhost:3000/host
 # Manette     : http://localhost:3000/
 ```
@@ -177,10 +249,14 @@ npm start
 2. Dans Dokploy : **Create Application → Docker Compose** (pas "Application" simple,
    pour bien utiliser le `docker-compose.yml` fourni).
 3. Renseigne l'URL du repo, branche, et le chemin du `docker-compose.yml` à la racine.
-4. Dokploy détecte le service `party-clash` exposé sur le port interne `3000`.
-5. Configure ton domaine (ex : `party.hvlt.fr`) dans l'onglet **Domains**, avec le port `3000`
+4. Dans l'onglet **Environment**, renseigne les variables de `.env.example`
+   (`POSTGRES_PASSWORD`, `HOST_PASSWORD`, `ADMIN_PASSWORD`, éventuellement `PUBLIC_URL`).
+   Dokploy les écrit dans le `.env` lu par `docker-compose.yml`.
+5. Dokploy détecte le service `party-clash` exposé sur le port interne `3000` ; le service
+   `postgres` n'est pas exposé (réseau interne uniquement, données dans le volume `mhbox_pgdata`).
+6. Configure ton domaine (ex : `party.hvlt.fr`) dans l'onglet **Domains**, avec le port `3000`
    — Dokploy/Traefik gère le HTTPS automatiquement.
-6. Déploie. L'écran host est sur `https://party.hvlt.fr/host`, les joueurs rejoignent sur
+7. Déploie. L'écran host est sur `https://party.hvlt.fr/host`, les joueurs rejoignent sur
    `https://party.hvlt.fr/`.
 
 > ⚠️ Le jeu utilise Socket.IO en WebSocket : vérifie juste que le proxy (Traefik, géré par
@@ -233,6 +309,10 @@ fichiers à la main (ou scripter un import en masse), chaque jeu lit tous les fi
 ```
 server/
   index.js          → serveur Express + Socket.IO, dispatch générique vers le jeu actif
+  db.js              → pool PostgreSQL, migrations au démarrage, données initiales
+  migrations/        → schéma versionné (001_initial.sql, 002_…)
+  session.js         → sessions de connexion des comptes, stockées dans PostgreSQL
+  seance/index.js    → module Séance de cours (REST /api/seance + namespace Socket.IO /seance)
   hostAuth.js        → API auth hôte (mot de passe pour lancer une soirée)
   admin.js           → API admin (auth + CRUD des paquets de contenu, avec tags)
   room.js            → Room générique (joueurs à identité stable, cache de resynchronisation)
@@ -274,8 +354,10 @@ au registre dans `server/games/index.js`, puis ajouter le rendu correspondant da
 `host.js`/`player.js` (fonctions `renderMonjeu`/`pMonjeuActivate` suivant le même pattern
 que les jeux existants).
 
-Aucune base de données : les parties vivent en mémoire le temps de la soirée
-(comme une vraie partie Jackbox). Simple à héberger, pas de volume de données à gérer.
+Les parties de soirée vivent en mémoire le temps de la soirée (comme une vraie partie
+Jackbox). Seul l'espace *Séance de cours* utilise la base PostgreSQL (`server/db.js`), avec ses routes
+dans `server/seance/` (REST `/api/seance/*`, namespace Socket.IO `/seance` isolé des jeux) et ses
+pages dans `public/seance/`.
 
 ## Idées d'évolution
 
@@ -283,4 +365,4 @@ Aucune base de données : les parties vivent en mémoire le temps de la soirée
   seul quand il est éliminé).
 - Dessine & Passe : scoring plus fin (comparaison floue mot final / mot de départ).
 - Timer serveur (plutôt que client) pour un chrono robuste même si l'écran host se recharge.
-- Persister les scores multi-soirées avec un petit SQLite/PostgreSQL si besoin.
+- Persister les scores multi-soirées dans PostgreSQL si besoin.

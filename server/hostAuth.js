@@ -37,7 +37,8 @@ router.use(express.json());
 
 router.get('/session', (req, res) => {
   const token = parseCookies(req.headers.cookie)[COOKIE_NAME];
-  res.json({ authenticated: isValidToken(token) });
+  const viaAccount = Boolean(req.session && req.session.teacherId);
+  res.json({ authenticated: isValidToken(token) || viaAccount });
 });
 
 router.post('/login', (req, res) => {

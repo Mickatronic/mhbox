@@ -9,32 +9,59 @@ const { registry } = require('./games');
 const { startNextGame, endPartyNow } = require('./hub');
 const adminRouter = require('./admin');
 const hostAuth = require('./hostAuth');
+const db = require('./db');
+const { createSessionMiddleware } = require('./session');
+const { createSeanceModule } = require('./seance');
 
 const app = express();
 const server = http.createServer(app);
 const io = new Server(server);
 const games = new GameManager();
+const PUBLIC_DIR = path.join(__dirname, '..', 'public');
+const page = (...p) => (req, res) => res.sendFile(path.join(PUBLIC_DIR, ...p));
 
-app.use('/api/admin', adminRouter);
-app.use('/api/host', hostAuth.router);
-app.use(express.static(path.join(__dirname, '..', 'public')));
-app.get('/host', (req, res) => res.sendFile(path.join(__dirname, '..', 'public', 'host', 'index.html')));
-app.get('/', (req, res) => res.sendFile(path.join(__dirname, '..', 'public', 'player', 'index.html')));
-app.get('/admin', (req, res) => res.sendFile(path.join(__dirname, '..', 'public', 'admin', 'index.html')));
+app.set('trust proxy', 1); // derrière Traefik/Dokploy : protocole et hôte réels pour les liens/QR codes
 
-app.get('/api/games', (req, res) => {
-  const list = Object.entries(registry).map(([type, entry]) => ({ type, label: entry.label, desc: entry.desc, minPlayers: entry.minPlayers }));
-  res.json(list);
-});
+// Montage des routes : appelé une fois PostgreSQL prêt (migrations faites, secret de session lu).
+function mountRoutes({ sessionMiddleware, sessionForHandshake }) {
+  app.use(sessionMiddleware); // comptes enseignants (séances de cours) — sans effet tant qu'on n'est pas connecté
+  io.engine.use(sessionForHandshake);
 
-app.get('/api/packs/:gameType', (req, res) => {
-  // Time's Up : ses propres paquets (avec mots interdits) + ceux de Tête en l'air
-  if (req.params.gameType === 'timesup') {
-    return res.json(require('./games/timesup').allPacks().map(p => ({ name: p.name, tags: p.tags, count: p.cards.length })));
-  }
-  if (!/^[a-z]+$/.test(req.params.gameType)) return res.json([]);
-  res.json(loadPacks(req.params.gameType).map(p => ({ name: p.name, tags: p.data.tags || [] })));
-});
+  const seance = createSeanceModule(io);
+  app.use('/api/seance', seance.router);
+  app.use('/api/admin', adminRouter);
+  app.use('/api/host', hostAuth.router);
+  app.use(express.static(PUBLIC_DIR));
+  app.get('/host', page('host', 'index.html'));
+  app.get('/', page('player', 'index.html'));
+  app.get('/admin', page('admin', 'index.html'));
+  app.get('/espace', page('espace', 'index.html'));
+  app.get('/seance', page('seance', 'teacher.html'));
+  app.get('/seance/login', page('seance', 'login.html'));
+  app.get('/seance/display', page('seance', 'display.html'));
+  app.get('/seance/join', page('seance', 'student.html'));
+
+  app.get('/api/games', (req, res) => {
+    const list = Object.entries(registry).map(([type, entry]) => ({ type, label: entry.label, desc: entry.desc, minPlayers: entry.minPlayers }));
+    res.json(list);
+  });
+
+  app.get('/api/packs/:gameType', (req, res) => {
+    // Time's Up : ses propres paquets (avec mots interdits) + ceux de Tête en l'air
+    if (req.params.gameType === 'timesup') {
+      return res.json(require('./games/timesup').allPacks().map(p => ({ name: p.name, tags: p.tags, count: p.cards.length })));
+    }
+    if (!/^[a-z]+$/.test(req.params.gameType)) return res.json([]);
+    res.json(loadPacks(req.params.gameType).map(p => ({ name: p.name, tags: p.data.tags || [] })));
+  });
+
+  // Erreur imprévue dans une route (ex. base indisponible) : réponse 500 propre, sans planter.
+  app.use((err, req, res, next) => {
+    console.error(`❌ ${req.method} ${req.originalUrl} :`, err);
+    if (res.headersSent) return next(err);
+    res.status(500).json({ error: 'server_error' });
+  });
+}
 
 // Une erreur dans un module de jeu ne doit jamais faire tomber tout le serveur
 // (une exception non rattrapée dans un handler socket.io arrête le process Node).
@@ -48,7 +75,10 @@ function broadcastPlayers(room) {
 
 // Vérifie l'auth hôte une fois à la connexion du socket (cookie posé par /api/host/login)
 io.use((socket, next) => {
-  socket.data.isHostAuthed = hostAuth.isAuthenticatedFromCookieHeader(socket.handshake.headers.cookie);
+  // Mot de passe hôte OU compte enseignant connecté (un compte MHBox peut aussi lancer une soirée)
+  const sess = socket.request.session;
+  socket.data.isHostAuthed = hostAuth.isAuthenticatedFromCookieHeader(socket.handshake.headers.cookie)
+    || Boolean(sess && sess.teacherId);
   next();
 });
 
@@ -162,4 +192,23 @@ io.on('connection', (socket) => {
 });
 
 const PORT = process.env.PORT || 3000;
-server.listen(PORT, () => console.log(`Party Clash lancé sur le port ${PORT}`));
+
+async function start() {
+  await db.init(); // attend PostgreSQL, applique les migrations versionnées, crée le compte admin
+  mountRoutes(await createSessionMiddleware());
+  server.listen(PORT, () => console.log(`Party Clash lancé sur le port ${PORT}`));
+}
+
+start().catch((e) => {
+  console.error('❌ Démarrage impossible :', e.message);
+  process.exit(1);
+});
+
+// Arrêt propre (docker stop) : on ferme le serveur HTTP puis les connexions PostgreSQL.
+for (const sig of ['SIGTERM', 'SIGINT']) {
+  process.once(sig, () => {
+    io.close();
+    server.close(() => db.pool.end().finally(() => process.exit(0)));
+    setTimeout(() => process.exit(0), 5000).unref();
+  });
+}

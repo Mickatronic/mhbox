@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>MHBox — Espace organisateur</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="/shared/style.css">
+<style>
+  .espace-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; width: 100%; max-width: 980px; margin-top: 10px; }
+  .espace-card { display: flex; flex-direction: column; gap: 6px; padding: 22px; border-radius: var(--card-radius);
+    background: rgba(255,255,255,0.08); border: 2px solid rgba(255,255,255,0.12); color: var(--white); text-decoration: none;
+    text-align: left; transition: transform .15s ease, border-color .15s ease; }
+  .espace-card:hover { transform: translateY(-3px); border-color: var(--yellow); }
+  .espace-card .emoji { font-size: 2.4rem; }
+  .espace-card h2 { margin: 0; font-size: 1.4rem; }
+  .espace-card p { margin: 0; opacity: .75; font-size: .95rem; }
+  .espace-card .sub { margin-top: 8px; display: flex; gap: 12px; flex-wrap: wrap; font-size: .9rem; }
+  .espace-card .sub a { color: var(--yellow); }
+  .espace-card.soon { opacity: .45; pointer-events: none; }
+  .tag { display: inline-block; font-size: .75rem; padding: 2px 8px; border-radius: 999px; background: rgba(255,255,255,.15); margin-left: 6px; vertical-align: middle; }
+</style>
+</head>
+<body>
+<div id="app">
+  <div class="logo title-font">MHBOX</div>
+  <p style="opacity:.8;margin-top:-6px">Choisis ce que tu veux lancer.</p>
+  <div class="espace-grid">
+    <a class="espace-card" href="/host">
+      <span class="emoji">🎉</span>
+      <h2>Soirée jeux</h2>
+      <p>Playlist de mini-jeux sur grand écran, les joueurs rejoignent depuis leur téléphone.</p>
+    </a>
+    <div class="espace-card">
+      <span class="emoji">⏱️</span>
+      <h2>Séance de cours</h2>
+      <p>Minuteur projetable, badges de contraintes, TP avec checklist et suivi des élèves en direct.</p>
+      <div class="sub">
+        <a href="/seance">Espace enseignant</a>
+        <a href="/seance/display" target="_blank" rel="noopener">Projection ↗</a>
+      </div>
+    </div>
+    <div class="espace-card soon">
+      <span class="emoji">📝</span>
+      <h2>Quiz <span class="tag">bientôt</span></h2>
+      <p>Quiz en direct ou en devoir, 8 types de questions, historique et export des résultats.</p>
+    </div>
+    <a class="espace-card" href="/admin">
+      <span class="emoji">🗂️</span>
+      <h2>Contenu des jeux</h2>
+      <p>Créer et modifier les paquets de questions, mots et cartes des mini-jeux.</p>
+    </a>
+  </div>
+  <a class="espace-link" href="/">← Rejoindre une partie ou une séance</a>
+</div>
+</body>
+</html>

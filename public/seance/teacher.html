@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Enseignant — Pilotage de séance</title>
+<link rel="stylesheet" href="/seance/style.css" />
+<style>
+  body { overflow-y: auto; }
+  .live-readout { font-family: var(--font-display); font-size: 2.4rem; }
+  .live-sub { color: var(--text-dim); font-size: 0.85rem; margin-top: 2px; }
+  .live-end { color: var(--text-dim); font-size: 0.95rem; }
+  .timer-controls { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-top: 14px; }
+  .minute-input { width: 70px; }
+  .session-picker { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 10px; }
+  .session-picker select { flex: 1 1 260px; }
+  .checkbox-row { display: flex; gap: 16px; flex-wrap: wrap; }
+  .checkbox-row label { display: flex; align-items: center; gap: 6px; font-size: 0.88rem; color: var(--text-dim); }
+  .join-info { display: flex; gap: 24px; align-items: center; flex-wrap: wrap; }
+  .roster-name { font-weight: 600; }
+  .empty-hint { color: var(--text-dim); font-size: 0.9rem; padding: 10px 0; }
+  .tp-checklist-editor .row { align-items: flex-start; }
+  .icon-input { width: 56px; text-align: center; font-size: 1.2rem; }
+</style>
+</head>
+<body>
+<div class="app-shell">
+  <div class="app-header">
+    <h1>Pilotage de séance</h1>
+    <div class="row" style="margin:0; gap:8px;">
+      <a class="btn small" href="/espace">🏠 Espace</a>
+      <a class="btn small" href="/host">🎉 Soirée jeux</a>
+      <span class="hint" id="me-label" style="color:var(--text-dim); font-size:0.85rem; align-self:center;"></span>
+      <button class="btn small" id="btn-logout">Déconnexion</button>
+    </div>
+  </div>
+
+  <div class="tabs">
+    <button class="tab-btn active" data-tab="seance">Séance</button>
+    <button class="tab-btn" data-tab="tps">TP</button>
+    <button class="tab-btn" data-tab="classes">Classes &amp; étudiants</button>
+    <button class="tab-btn" data-tab="badges">Badges</button>
+    <button class="tab-btn" data-tab="compte">Compte</button>
+  </div>
+
+  <!-- ============ SÉANCE ============ -->
+  <div class="tab-panel active" id="tab-seance">
+    <div class="panel">
+      <h2>Séances</h2>
+      <div class="session-picker">
+        <select id="session-select"><option value="">— Choisir une séance —</option></select>
+        <button class="btn" id="btn-new-session">+ Nouvelle séance</button>
+      </div>
+      <div id="new-session-form" style="display:none;">
+        <div class="row">
+          <div class="field"><label>TP</label><select id="ns-tp"></select></div>
+          <div class="field"><label>Classe</label><select id="ns-class"></select></div>
+        </div>
+        <div class="row">
+          <div class="field"><label>Mode</label>
+            <select id="ns-mode"><option value="countdown">Compte à rebours</option><option value="stopwatch">Chronomètre</option></select>
+          </div>
+          <div class="field"><label>Durée (minutes)</label><input id="ns-duration" type="number" min="1" value="60" /></div>
+          <div class="field" style="justify-content:flex-end;"><button class="btn primary" id="btn-create-session">Créer</button></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="session-detail" style="display:none;">
+      <div class="panel">
+        <h2>Rejoindre (élèves)</h2>
+        <div class="join-info">
+          <div>
+            <div class="hint" style="color:var(--text-dim); font-size:0.8rem;">Code</div>
+            <div class="code-display" id="session-code">------</div>
+          </div>
+          <div>
+            <div class="hint" style="color:var(--text-dim); font-size:0.8rem;">Lien</div>
+            <input id="session-link" readonly style="width:280px; background:var(--dial-face); border:1px solid var(--panel-border); color:var(--text); border-radius:8px; padding:8px;" />
+          </div>
+          <div class="qr-box"><img id="session-qr" width="110" height="110" alt="QR code" /></div>
+          <a class="btn" id="btn-open-display" target="_blank">Ouvrir la projection ↗</a>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2>Configuration</h2>
+        <div class="row">
+          <div class="field"><label>Titre</label><input id="cfg-title" type="text" /></div>
+          <div class="field"><label>Consigne</label><input id="cfg-instruction" type="text" /></div>
+        </div>
+        <div class="row">
+          <div class="field"><label>Mode</label>
+            <select id="cfg-mode"><option value="countdown">Compte à rebours</option><option value="stopwatch">Chronomètre</option></select>
+          </div>
+          <div class="field"><label>Durée (minutes)</label><input id="cfg-duration" type="number" min="1" /></div>
+          <div class="field" style="justify-content:flex-end;"><button class="btn" id="btn-apply-config">Appliquer</button></div>
+        </div>
+        <div class="field">
+          <label>Alertes automatiques (temps restant)</label>
+          <div class="checkbox-row" id="alert-thresholds">
+            <label><input type="checkbox" value="50" /> 50% restant</label>
+            <label><input type="checkbox" value="25" /> 25% restant</label>
+            <label><input type="checkbox" value="10" /> 10% restant</label>
+            <label><input type="checkbox" value="5" /> 5% restant</label>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2>Minuteur</h2>
+        <div class="live-readout tabular" id="live-time">--:--</div>
+        <div class="live-sub tabular" id="live-elapsed">écoulé : --:--</div>
+        <div class="live-end" id="live-end"></div>
+        <div class="timer-controls">
+          <button class="btn primary" id="btn-start">Démarrer</button>
+          <button class="btn" id="btn-pause">Pause</button>
+          <button class="btn" id="btn-resume">Reprendre</button>
+          <input class="minute-input field" id="minute-step" type="number" min="1" value="5" />
+          <button class="btn" id="btn-add">+ ajouter (min)</button>
+          <button class="btn" id="btn-remove">− retirer (min)</button>
+          <button class="btn danger" id="btn-reset">Réinitialiser</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2>Contraintes / badges</h2>
+        <div id="session-badges-grid"></div>
+      </div>
+
+      <div class="panel">
+        <h2>Vue projection — synthèse</h2>
+        <div class="row" style="align-items:center;">
+          <label style="display:flex; align-items:center; gap:8px; font-size:0.9rem;">
+            <input type="checkbox" id="cfg-synthesis" /> Afficher la synthèse de classe sur l'écran projeté
+          </label>
+          <div class="field" style="max-width:260px;">
+            <label>Mode d'affichage des noms</label>
+            <select id="cfg-anonymize">
+              <option value="nominatif">Nominatif</option>
+              <option value="anonymise">Anonymisé</option>
+              <option value="statistique">Statistique uniquement</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2>Tableau de bord étudiants</h2>
+        <table class="data-table">
+          <thead><tr><th>Étudiant</th><th>Progression</th><th>Tâches</th><th>Statut</th><th>Dernière activité</th></tr></thead>
+          <tbody id="roster-body"></tbody>
+        </table>
+        <div class="empty-hint" id="roster-empty">Aucun étudiant connecté pour le moment.</div>
+      </div>
+
+      <div class="panel">
+        <h2>Actions</h2>
+        <div class="row">
+          <a class="btn" id="btn-export">Exporter en CSV</a>
+          <button class="btn" id="btn-close-session">Clore la séance</button>
+          <button class="btn danger" id="btn-delete-session">Supprimer la séance</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ TP ============ -->
+  <div class="tab-panel" id="tab-tps">
+    <div class="panel">
+      <h2>Bibliothèque de TP</h2>
+      <table class="data-table">
+        <thead><tr><th>Titre</th><th>Étapes</th><th>Mis à jour</th><th></th></tr></thead>
+        <tbody id="tps-body"></tbody>
+      </table>
+    </div>
+    <div class="panel">
+      <h2 id="tp-form-title">Nouveau TP</h2>
+      <input type="hidden" id="tp-id" />
+      <div class="row">
+        <div class="field" style="flex:2;"><label>Titre</label><input id="tp-title" type="text" /></div>
+      </div>
+      <div class="row">
+        <div class="field" style="flex:2;"><label>Consigne</label><input id="tp-instruction" type="text" /></div>
+      </div>
+      <div class="field tp-checklist-editor">
+        <label>Checklist</label>
+        <div id="tp-checklist-list"></div>
+        <button class="btn small" id="btn-add-checklist-item" type="button">+ Ajouter une étape</button>
+      </div>
+      <div class="row" style="margin-top:12px;">
+        <button class="btn primary" id="btn-save-tp">Enregistrer</button>
+        <button class="btn" id="btn-clear-tp" type="button">Nouveau</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ CLASSES ============ -->
+  <div class="tab-panel" id="tab-classes">
+    <div class="panel">
+      <h2>Classes</h2>
+      <div class="row">
+        <div class="field"><label>Nouvelle classe</label><input id="new-class-name" type="text" placeholder="BTS SIO 1" /></div>
+        <div class="field" style="justify-content:flex-end;"><button class="btn" id="btn-add-class">Ajouter</button></div>
+      </div>
+      <table class="data-table">
+        <thead><tr><th>Classe</th><th>Étudiants</th><th></th></tr></thead>
+        <tbody id="classes-body"></tbody>
+      </table>
+    </div>
+
+    <div class="panel">
+      <h2>Étudiants</h2>
+      <div class="row">
+        <div class="field"><label>Classe</label><select id="students-class-select"></select></div>
+      </div>
+      <div class="row">
+        <div class="field"><label>Prénom</label><input id="new-student-first" type="text" /></div>
+        <div class="field"><label>Nom</label><input id="new-student-last" type="text" /></div>
+        <div class="field" style="justify-content:flex-end;"><button class="btn" id="btn-add-student">Ajouter</button></div>
+      </div>
+      <table class="data-table">
+        <thead><tr><th>Prénom</th><th>Nom</th><th></th></tr></thead>
+        <tbody id="students-body"></tbody>
+      </table>
+    </div>
+
+    <div class="panel">
+      <h2>Import CSV</h2>
+      <p class="hint" style="color:var(--text-dim); font-size:0.85rem;">Format : une ligne par étudiant, "Nom;Prénom" (avec ou sans en-tête). Les délimiteurs ";" et "," sont acceptés. L'import s'applique à la classe sélectionnée ci-dessus.</p>
+      <div class="row">
+        <div class="field" style="flex:2;"><label>Fichier CSV</label><input id="csv-file" type="file" accept=".csv,text/csv" /></div>
+      </div>
+      <div class="row">
+        <div class="field" style="flex:2;"><label>Ou coller le contenu CSV</label><textarea id="csv-text" rows="4"></textarea></div>
+      </div>
+      <button class="btn" id="btn-import-csv">Importer</button>
+      <span class="hint" id="import-result" style="color:var(--text-dim); font-size:0.85rem; margin-left:10px;"></span>
+    </div>
+  </div>
+
+  <!-- ============ BADGES ============ -->
+  <div class="tab-panel" id="tab-badges">
+    <div class="panel">
+      <h2>Catalogue de badges</h2>
+      <p class="hint" style="color:var(--text-dim); font-size:0.85rem; margin-bottom:14px;">Active/désactive, modifie l'icône, ou réordonne les badges au sein de chaque catégorie.</p>
+      <div id="badges-editor"></div>
+    </div>
+    <div class="panel">
+      <h2>Ajouter un badge personnalisé</h2>
+      <div class="row">
+        <div class="field" style="max-width:70px;"><label>Icône</label><input id="nb-icon" class="icon-input" type="text" value="🏷️" /></div>
+        <div class="field" style="flex:2;"><label>Libellé</label><input id="nb-label" type="text" placeholder="Ex : Portable en mode avion" /></div>
+        <div class="field"><label>Catégorie</label>
+          <select id="nb-category">
+            <option value="numerique">Numérique &amp; outils</option>
+            <option value="discipline">Discipline en classe</option>
+            <option value="organisation">Organisation de la séance</option>
+            <option value="personnalise">Personnalisé</option>
+          </select>
+        </div>
+      </div>
+      <div class="row">
+        <div class="field"><label>Type</label>
+          <select id="nb-kind">
+            <option value="toggle">Simple (actif / inactif)</option>
+            <option value="tristate">Autorisé / Interdit</option>
+          </select>
+        </div>
+        <div class="field" id="nb-color-field"><label>Couleur</label>
+          <select id="nb-color">
+            <option value="red">Rouge (interdit)</option>
+            <option value="green">Vert (autorisé)</option>
+            <option value="orange">Orange (restriction)</option>
+            <option value="blue">Bleu (information)</option>
+          </select>
+        </div>
+        <div class="field" style="justify-content:flex-end;"><button class="btn primary" id="btn-add-badge">Ajouter</button></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ COMPTE ============ -->
+  <div class="tab-panel" id="tab-compte">
+    <div class="panel">
+      <h2>Changer mon mot de passe</h2>
+      <div class="row">
+        <div class="field"><label>Mot de passe actuel</label><input id="pwd-old" type="password" /></div>
+        <div class="field"><label>Nouveau mot de passe</label><input id="pwd-new" type="password" /></div>
+        <div class="field" style="justify-content:flex-end;"><button class="btn" id="btn-change-password">Mettre à jour</button></div>
+      </div>
+      <span class="hint" id="pwd-result" style="color:var(--text-dim); font-size:0.85rem;"></span>
+    </div>
+    <div class="panel">
+      <h2>Comptes enseignants</h2>
+      <table class="data-table"><thead><tr><th>Identifiant</th><th></th></tr></thead><tbody id="teachers-body"></tbody></table>
+      <div class="row" style="margin-top:10px;">
+        <div class="field"><label>Nouvel identifiant</label><input id="new-teacher-username" type="text" /></div>
+        <div class="field"><label>Mot de passe</label><input id="new-teacher-password" type="password" /></div>
+        <div class="field" style="justify-content:flex-end;"><button class="btn" id="btn-add-teacher">Créer</button></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="/seance/teacher.js"></script>
+</body>
+</html>

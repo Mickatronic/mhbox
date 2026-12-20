@@ -403,3 +403,8 @@ label.hint { display: block; text-align: left; }
   display: inline-block;
   box-shadow: 0 4px 0 #1c5fd1;
 }
+
+/* Lien discret vers l'espace organisateur + aide code séance (écran Rejoindre) */
+.join-hint { font-size: 0.85rem; opacity: 0.7; margin: 10px 0 0; }
+.espace-link { margin-top: 18px; color: rgba(255,255,255,0.55); font-size: 0.9rem; text-decoration: none; }
+.espace-link:hover { color: var(--yellow); }

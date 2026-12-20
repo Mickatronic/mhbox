@@ -1,0 +1,19 @@
+# PostgreSQL jetable pour les tests (données en RAM, rien n'est conservé).
+#   docker compose -f docker-compose.test.yml up -d
+#   npm test
+#   docker compose -f docker-compose.test.yml down
+services:
+  postgres-test:
+    image: postgres:17
+    container_name: mhbox-postgres-test
+    environment:
+      POSTGRES_PASSWORD: test
+    ports:
+      - "127.0.0.1:15432:5432"
+    tmpfs:
+      - /var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 2s
+      timeout: 3s
+      retries: 15

@@ -1,18 +1,52 @@
+# Les mots de passe sont lus dans le fichier .env (non versionné) : copier .env.example en .env.
+# Sur Dokploy, renseigner les mêmes variables dans l'onglet "Environment" du service compose.
 services:
+  postgres:
+    image: postgres:17
+    container_name: mhbox-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-mhbox}
+      POSTGRES_USER: ${POSTGRES_USER:-mhbox}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD manquant dans .env}
+    volumes:
+      - mhbox_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 10s
+    # Pas de port publié : la base n'est joignable que par l'application (réseau interne compose).
+
   party-clash:
     build:
       context: .
       dockerfile: Dockerfile
     container_name: party-clash
     restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
     environment:
-      - PORT=3000
-      - NODE_ENV=production
-      - HOST_PASSWORD=P@ssword59
-      - ADMIN_PASSWORD=P@ssword59
+      PORT: 3000
+      NODE_ENV: production
+      HOST_PASSWORD: ${HOST_PASSWORD:?HOST_PASSWORD manquant dans .env}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?ADMIN_PASSWORD manquant dans .env}
+      # Base PostgreSQL (comptes, classes, TP, séances, sessions de connexion).
+      # Le mot de passe passe par PGPASSWORD : pas besoin de l'encoder dans l'URL.
+      DATABASE_URL: postgres://${POSTGRES_USER:-mhbox}@postgres:5432/${POSTGRES_DB:-mhbox}
+      PGPASSWORD: ${POSTGRES_PASSWORD}
+      # URL publique utilisée dans les QR codes des séances (sinon déduite de la requête).
+      PUBLIC_URL: ${PUBLIC_URL:-}
+      # Secret des cookies de session (sinon généré aléatoirement et gardé en base).
+      SESSION_SECRET: ${SESSION_SECRET:-}
     expose:
       - "3000"
     # Dokploy branchera son propre Traefik / domaine sur ce service.
     # En local (hors Dokploy) tu peux décommenter la ligne ci-dessous :
     # ports:
     #   - "3000:3000"
+
+volumes:
+  mhbox_pgdata:

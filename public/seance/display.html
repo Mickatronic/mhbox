@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Projection — Pilotage de séance</title>
+<link rel="stylesheet" href="/seance/style.css" />
+<style>
+  body { display: flex; flex-direction: column; height: 100vh; }
+
+  .topbar {
+    display: flex; align-items: baseline; justify-content: space-between;
+    padding: 22px 40px 8px; flex: 0 0 auto;
+  }
+  .session-title { font-size: 1.9rem; font-weight: 700; letter-spacing: -0.01em; }
+  .wall-clock { font-family: var(--font-display); font-size: 1.6rem; color: var(--text-dim); }
+
+  .instruction { padding: 0 40px 10px; color: var(--text-dim); font-size: 1.15rem; min-height: 1.4em; }
+
+  .main { flex: 1 1 auto; display: flex; align-items: center; justify-content: center; gap: 50px; padding: 0 40px; overflow: hidden; }
+
+  .dial-wrap { position: relative; width: min(38vw, 460px); aspect-ratio: 1/1; flex: 0 0 auto; }
+  .dial-wrap svg { width: 100%; height: 100%; display: block; }
+  .dial-center { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; }
+  .dial-time { font-family: var(--font-display); font-weight: 500; font-size: clamp(2.2rem, 5vw, 3.8rem); letter-spacing: -0.02em; }
+  .dial-elapsed { font-family: var(--font-display); font-size: 0.95rem; color: var(--text-dim); }
+  .dial-label { font-size: 0.9rem; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.14em; margin-top: 2px; }
+  .dial-end { font-size: 0.9rem; color: var(--text-dim); margin-top: 4px; }
+  .dial-status { font-size: 0.9rem; color: var(--text-dim); margin-top: 2px; }
+
+  .side-col { display: flex; flex-direction: column; gap: 14px; max-width: 460px; flex: 1 1 auto; height: 100%; justify-content: center; overflow-y: auto; }
+  .badges-grid { display: flex; flex-direction: column; gap: 10px; }
+  .badge-category-group { display: flex; flex-wrap: wrap; gap: 8px; }
+  .badges-grid .badge-tile { display: none; }
+  .badges-grid .badge-tile.active { display: flex; }
+  .no-badges { color: var(--text-dim); font-size: 1rem; padding: 4px 0; }
+
+  .synthesis-panel { border-top: 1px solid var(--panel-border); padding-top: 14px; }
+  .synthesis-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 12px; }
+  .stat-box { background: var(--panel); border: 1px solid var(--panel-border); border-radius: 10px; padding: 10px 12px; }
+  .stat-box .n { font-family: var(--font-display); font-size: 1.5rem; }
+  .stat-box .l { font-size: 0.78rem; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.04em; }
+  .task-bar-row { display: flex; align-items: center; gap: 8px; font-size: 0.85rem; margin-bottom: 6px; }
+  .task-bar-row .task-label { flex: 0 0 40%; color: var(--text-dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .task-bar-row .progress-bar { flex: 1 1 auto; width: auto; height: 10px; }
+  .finished-list { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .finished-list .pill { font-size: 0.8rem; }
+
+  .alert-flash {
+    position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+    background: rgba(229,72,77,0.16); opacity: 0; pointer-events: none; transition: opacity 0.4s;
+    font-family: var(--font-display); font-size: clamp(2rem, 6vw, 4rem); font-weight: 600;
+    color: #ffdfe0; text-align: center; z-index: 10;
+  }
+  .alert-flash.show { opacity: 1; animation: pulse 1s ease-in-out 2; }
+  @keyframes pulse { 0%, 100% { background: rgba(229,72,77,0.10); } 50% { background: rgba(229,72,77,0.30); } }
+
+  .theme-toggle {
+    position: fixed; bottom: 16px; right: 20px; background: transparent; border: 1px solid var(--panel-border);
+    color: var(--text-dim); border-radius: 8px; padding: 6px 10px; font-size: 0.8rem; z-index: 5;
+  }
+  .conn-dot { position: fixed; bottom: 18px; left: 20px; display: flex; align-items: center; gap: 6px; font-size: 0.8rem; color: var(--text-dim); }
+  .conn-dot .d { width: 8px; height: 8px; border-radius: 50%; background: var(--green); }
+  .conn-dot.offline .d { background: var(--red); }
+
+  #picker-screen { display: none; max-width: 480px; margin: auto; text-align: center; }
+</style>
+</head>
+<body>
+  <div id="picker-screen" class="panel">
+    <h1 class="session-title" style="margin-bottom: 14px;">Choisir une séance à projeter</h1>
+    <select id="picker-select" style="width:100%; margin-bottom:12px; background:var(--dial-face); border:1px solid var(--panel-border); color:var(--text); border-radius:8px; padding:10px;"></select>
+    <button class="btn primary" id="picker-go" style="width:100%;">Projeter</button>
+  </div>
+
+  <div id="display-content" style="display:none; flex-direction: column; height: 100%;">
+    <div class="topbar">
+      <div class="session-title" id="title">Séance de TP</div>
+      <div class="wall-clock tabular" id="clock">--:--:--</div>
+    </div>
+    <div class="instruction" id="instruction"></div>
+
+    <div class="main">
+      <div class="dial-wrap">
+        <svg viewBox="0 0 200 200">
+          <circle cx="100" cy="100" r="88" fill="none" stroke="var(--dial-track)" stroke-width="10"/>
+          <circle id="arc" cx="100" cy="100" r="88" fill="none" stroke="var(--accent)" stroke-width="10"
+                  stroke-linecap="round" transform="rotate(-90 100 100)"
+                  stroke-dasharray="552.9" stroke-dashoffset="552.9"/>
+          <g id="ticks"></g>
+        </svg>
+        <div class="dial-center">
+          <div class="dial-time tabular" id="time">--:--:--</div>
+          <div class="dial-elapsed tabular" id="elapsed"></div>
+          <div class="dial-label" id="mode-label">Compte à rebours</div>
+          <div class="dial-end" id="end-time"></div>
+          <div class="dial-status" id="status-label"></div>
+        </div>
+      </div>
+
+      <div class="side-col">
+        <div class="badges-grid" id="badges"></div>
+        <div class="no-badges" id="no-badges">Aucune contrainte active</div>
+
+        <div class="synthesis-panel" id="synthesis-panel" style="display:none;">
+          <div class="synthesis-stats">
+            <div class="stat-box"><div class="n" id="syn-connected">0</div><div class="l">Connectés</div></div>
+            <div class="stat-box"><div class="n" id="syn-finished">0</div><div class="l">Ont terminé</div></div>
+            <div class="stat-box" style="grid-column: span 2;"><div class="n" id="syn-avg">0%</div><div class="l">Progression moyenne</div></div>
+          </div>
+          <div id="syn-tasks"></div>
+          <div class="finished-list" id="syn-finished-list"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="alert-flash" id="alert-flash"></div>
+  <button class="theme-toggle" id="theme-toggle">Thème clair</button>
+  <div class="conn-dot" id="conn"><span class="d"></span> Connecté</div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/seance/display.js"></script>
+</body>
+</html>

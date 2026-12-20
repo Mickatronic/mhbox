@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Séance — Espace étudiant</title>
+<link rel="stylesheet" href="/seance/style.css" />
+<style>
+  body { overflow-y: auto; }
+  .student-wrap { padding-top: 24px; padding-bottom: 40px; }
+  .top-info { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+  .top-info .time { font-family: var(--font-display); font-size: 1.3rem; }
+  .top-info .status { color: var(--text-dim); font-size: 0.85rem; }
+  .badges-mini { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
+  .badges-mini .badge-tile { padding: 5px 10px; font-size: 0.78rem; }
+  h1.session-title { font-size: 1.3rem; margin: 0 0 4px; }
+  p.session-instruction { color: var(--text-dim); margin: 0 0 18px; }
+  .join-form .field { margin-bottom: 12px; }
+  .task-item .label { flex: 1; }
+  textarea#comment { width: 100%; min-height: 60px; }
+</style>
+</head>
+<body>
+<div class="student-wrap">
+
+  <div id="join-screen">
+    <div class="panel">
+      <h1 class="session-title">Rejoindre une séance</h1>
+      <div id="join-form-inner">
+        <div class="field">
+          <label for="code-input">Code de la séance</label>
+          <input id="code-input" type="text" maxlength="6" style="text-transform:uppercase; letter-spacing:0.1em; font-family: var(--font-display);" />
+        </div>
+        <button class="btn primary" id="btn-fetch-session">Continuer</button>
+        <div class="error-msg" id="join-error"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="name-screen" style="display:none;">
+    <div class="panel join-form">
+      <h1 class="session-title" id="name-session-title"></h1>
+      <p class="session-instruction" id="name-session-instruction"></p>
+      <div class="field" id="student-select-field">
+        <label for="student-select">Ton nom</label>
+        <select id="student-select"></select>
+      </div>
+      <div class="field" id="student-name-field" style="display:none;">
+        <label for="student-name-input">Ton prénom et nom</label>
+        <input id="student-name-input" type="text" placeholder="Prénom Nom" />
+      </div>
+      <button class="btn primary" id="btn-join">Rejoindre la séance</button>
+    </div>
+  </div>
+
+  <div id="task-screen" style="display:none;">
+    <div class="top-info">
+      <div>
+        <h1 class="session-title" id="task-session-title"></h1>
+        <p class="session-instruction" id="task-session-instruction"></p>
+      </div>
+      <div style="text-align:right;">
+        <div class="time tabular" id="task-time">--:--</div>
+        <div class="status" id="task-status"></div>
+      </div>
+    </div>
+    <div class="badges-mini" id="task-badges"></div>
+
+    <div class="panel">
+      <h2>Checklist</h2>
+      <div id="task-list"></div>
+    </div>
+
+    <div class="panel">
+      <h2>Un commentaire pour l'enseignant ?</h2>
+      <textarea id="comment" placeholder="Ex : bloqué sur la config VLAN, étape 2"></textarea>
+      <div class="row" style="margin-top:8px;">
+        <button class="btn small" id="btn-send-comment">Envoyer</button>
+      </div>
+    </div>
+
+    <div class="action-row">
+      <button class="btn action-toggle" id="btn-blocked">🚧 Je suis bloqué</button>
+      <button class="btn action-toggle" id="btn-hand">🙋 Lever la main</button>
+      <button class="btn action-toggle" id="btn-finished">✅ J'ai terminé le TP</button>
+    </div>
+  </div>
+
+</div>
+<script src="/socket.io/socket.io.js"></script>
+<script src="/seance/student.js"></script>
+</body>
+</html>
