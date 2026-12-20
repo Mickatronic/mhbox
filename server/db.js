@@ -1,4 +1,4 @@
-// Base PostgreSQL unique de MHBox (comptes, séances de cours, et plus tard quiz).
+// Base PostgreSQL unique de MHBox (comptes, séances de cours, quiz et arcade Quorio).
 // Les soirées jeux restent en mémoire : seule la partie "pédagogique" a besoin de persistance.
 //
 // Configuration : DATABASE_URL (ex. postgres://mhbox@postgres:5432/mhbox). Le mot de passe peut
@@ -132,10 +132,11 @@ const DEFAULT_BADGES = [
 async function seed(client) {
   // Premier compte : identifiant "admin", mot de passe = ADMIN_PASSWORD (même variable que /admin).
   // Sans variable définie, on retombe sur la valeur par défaut et on force le changement au 1er login.
-  if ((await client.query('SELECT COUNT(*) AS n FROM teachers')).rows[0].n === 0) {
+  if ((await client.query('SELECT COUNT(*) AS n FROM users')).rows[0].n === 0) {
     const pwd = process.env.ADMIN_PASSWORD || 'changeme123';
     const { salt, hash } = hashPassword(pwd);
-    await client.query('INSERT INTO teachers (username, salt, hash, must_change_password, created_at) VALUES ($1, $2, $3, $4, $5)',
+    await client.query(`INSERT INTO users (username, salt, hash, must_change_password, role, avatar, created_at)
+                        VALUES ($1, $2, $3, $4, 'admin', '🦉', $5)`,
       ['admin', salt, hash, !process.env.ADMIN_PASSWORD, new Date().toISOString()]);
     console.log(`👤 Compte créé automatiquement : admin / ${process.env.ADMIN_PASSWORD ? '(ADMIN_PASSWORD)' : 'changeme123 — à changer à la première connexion'}`);
   }
@@ -185,11 +186,15 @@ const CATEGORIES = [
   { id: 'personnalise', label: 'Personnalisé' },
 ];
 
-// Codes de séance à 6 caractères : jamais confondus avec les codes de soirée (4 lettres).
+// Codes de séance à 6 caractères : jamais confondus avec les codes de soirée (4 lettres), ni avec
+// les codes PIN des quiz en classe (6 chiffres) : au moins une lettre.
 function genCode(len = 6) {
   const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
-  let code = '';
-  for (let i = 0; i < len; i++) code += alphabet[crypto.randomInt(alphabet.length)];
+  let code;
+  do {
+    code = '';
+    for (let i = 0; i < len; i++) code += alphabet[crypto.randomInt(alphabet.length)];
+  } while (!/[A-Z]/.test(code));
   return code;
 }
 

@@ -39,10 +39,13 @@ function parseCookies(req) {
   return cookies;
 }
 
+// Accès au contenu des jeux : mot de passe ADMIN_PASSWORD, ou compte MHBox avec le rôle admin.
+const isAdminAccount = (req) => Boolean(req.session && req.session.role === 'admin');
+
 function requireAdmin(req, res, next) {
   const token = parseCookies(req)[COOKIE_NAME];
   const expiry = token && sessions.get(token);
-  if (expiry && expiry > Date.now()) return next();
+  if ((expiry && expiry > Date.now()) || isAdminAccount(req)) return next();
   res.status(401).json({ error: 'Non authentifié.' });
 }
 
@@ -51,7 +54,7 @@ router.use(express.json());
 router.get('/session', (req, res) => {
   const token = parseCookies(req)[COOKIE_NAME];
   const expiry = token && sessions.get(token);
-  res.json({ authenticated: !!(expiry && expiry > Date.now()) });
+  res.json({ authenticated: !!(expiry && expiry > Date.now()) || isAdminAccount(req) });
 });
 
 router.post('/login', (req, res) => {

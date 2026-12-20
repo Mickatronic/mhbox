@@ -13,14 +13,19 @@
 //   Puzzle       : { "type": "puzzle", "q": "…", "items": ["1er", "2e", "3e"] }  (dans le bon ordre)
 //   Association  : { "type": "association", "q": "…", "pairs": [{ "left": "France", "right": "Paris" }, …] }
 //
-// Les types "nuage_mots" et "question_ouverte" de Quorio ne sont pas notés : ils seront ajoutés
-// avec Quiz Live / l'espace Quiz, ils n'ont pas de sens dans un duel.
+// Types non notés (mode classe Quorio uniquement, refusés par défaut : ils n'ont pas de sens
+// dans un duel ou un défi) — normalizeQuestion(raw, { ungraded: true }) :
+//   Nuage de mots    : { "type": "nuage_mots", "q": "Un mot pour décrire…" }
+//   Question ouverte : { "type": "question_ouverte", "q": "Explique…" }
 const crypto = require('crypto');
 
 const QUESTION_TYPES = ['qcm', 'vrai_faux', 'texte_libre', 'curseur', 'puzzle', 'association'];
+const UNGRADED_TYPES = ['nuage_mots', 'question_ouverte'];
+const ALL_TYPES = [...QUESTION_TYPES, ...UNGRADED_TYPES];
 const TYPE_LABELS = {
   qcm: 'QCM', vrai_faux: 'Vrai / Faux', texte_libre: 'Réponse à écrire',
   curseur: 'Curseur', puzzle: 'Remettre dans l\'ordre', association: 'Associer les paires',
+  nuage_mots: 'Nuage de mots', question_ouverte: 'Question ouverte',
 };
 
 const str = (v) => String(v === undefined || v === null ? '' : v).trim();
@@ -36,11 +41,15 @@ function normalizeText(s) {
  * Valide une question brute et renvoie sa forme canonique (avec `type` toujours présent).
  * Lève une Error en français si la question est inutilisable.
  */
-function normalizeQuestion(raw) {
+function normalizeQuestion(raw, { ungraded = false } = {}) {
   if (!raw || typeof raw !== 'object') throw new Error('question invalide');
   const type = raw.type || 'qcm';
   const q = str(raw.q);
   if (!q) throw new Error('le texte de la question est requis');
+  if (UNGRADED_TYPES.includes(type)) {
+    if (!ungraded) throw new Error(`type de question non noté, impossible ici : ${TYPE_LABELS[type]}`);
+    return { type, q };
+  }
   if (!QUESTION_TYPES.includes(type)) throw new Error(`type de question inconnu : ${type}`);
 
   if (type === 'qcm') {
@@ -147,6 +156,7 @@ function prepareQuestion(q) {
  */
 function checkAnswer(q, secret, submission) {
   const sub = submission || {};
+  if (UNGRADED_TYPES.includes(q.type)) return { isCorrect: false, ratio: 0 };
   if (q.type === 'qcm' || q.type === 'vrai_faux') {
     const correct = q.type === 'vrai_faux' ? [q.correct ? 0 : 1] : q.correct;
     const given = [...new Set((Array.isArray(sub.choices) ? sub.choices : [sub.choice]).map(Number).filter(Number.isInteger))];
@@ -205,6 +215,15 @@ function computePoints(ratio, elapsedMs, { speed = true } = {}) {
   return Math.round(base * ratio);
 }
 
+// Étage 3, mode en ligne (défis de l'arcade) : la vitesse compte toujours, et une question déjà vue
+// rapporte moins qu'une question découverte. Refaire un thème en boucle rapporte donc de moins en
+// moins tant qu'on n'a pas exploré ses autres questions : on récompense la couverture du thème.
+const ONLINE_SEEN_FACTOR = 0.5;
+function onlinePoints(ratio, elapsedMs, { seenBefore = false } = {}) {
+  const pts = computePoints(ratio, elapsedMs, { speed: true });
+  return seenBefore ? Math.round(pts * ONLINE_SEEN_FACTOR) : pts;
+}
+
 // Bonne réponse en texte, pour l'écran de révélation.
 function correctAnswerDisplay(q) {
   if (q.type === 'qcm') return q.correct.map((i) => q.choices[i]).join(', ');
@@ -215,6 +234,9 @@ function correctAnswerDisplay(q) {
   if (q.type === 'association') return q.pairs.map((p) => `${p.left} → ${p.right}`).join(' ; ');
   return '';
 }
+
+// Libellé lisible d'un type pour l'écran (y compris les types non notés).
+const isGraded = (q) => QUESTION_TYPES.includes(q.type);
 
 // Index des bons choix à surligner (QCM, Vrai/Faux), sinon [].
 function correctChoiceIndexes(q) {
@@ -230,12 +252,12 @@ function submissionDisplay(q, secret, sub) {
     const labels = q.type === 'vrai_faux' ? ['Vrai', 'Faux'] : q.choices;
     return (Array.isArray(sub.choices) ? sub.choices : [sub.choice]).map((i) => labels[i]).filter(Boolean).join(', ');
   }
-  if (q.type === 'texte_libre') return str(sub.text).slice(0, 80);
+  if (q.type === 'texte_libre' || UNGRADED_TYPES.includes(q.type)) return str(sub.text).slice(0, 80);
   if (q.type === 'curseur') return Number.isFinite(Number(sub.value)) ? `${Number(sub.value)}${q.unit ? ' ' + q.unit : ''}` : '';
   return ''; // puzzle / association : trop long pour l'écran, seul le score est affiché
 }
 
 module.exports = {
-  QUESTION_TYPES, TYPE_LABELS, normalizeText, normalizeQuestion, toStoredQuestion, prepareQuestion,
+  QUESTION_TYPES, UNGRADED_TYPES, ALL_TYPES, ONLINE_SEEN_FACTOR, isGraded, onlinePoints, TYPE_LABELS, normalizeText, normalizeQuestion, toStoredQuestion, prepareQuestion,
   checkAnswer, computePoints, correctAnswerDisplay, correctChoiceIndexes, submissionDisplay,
 };

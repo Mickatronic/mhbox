@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connexion — MHBox</title>
+<link rel="stylesheet" href="/hub/hub.css">
+<style>
+  .auth { min-height: calc(100vh - 64px); display: grid; grid-template-columns: 1.1fr 1fr; }
+  .auth__art { position: relative; overflow: hidden; background: var(--ink); color: var(--bg); padding: 56px; display: flex; flex-direction: column; justify-content: flex-end; gap: 16px; }
+  .auth__art h1 { font-size: clamp(2.2rem, 4.5vw, 3.6rem); max-width: 520px; }
+  .auth__art p { color: color-mix(in srgb, var(--bg) 65%, transparent); max-width: 460px; font-size: 1.1rem; }
+  .floaty { position: absolute; display: grid; place-items: center; width: 92px; height: 92px; border-radius: 22px; font-size: 2.6rem;
+    border: 2px solid #000; box-shadow: 4px 4px 0 #000; animation: hb-float 6s ease-in-out infinite; }
+  @keyframes hb-float { 50% { transform: translateY(-14px) rotate(var(--r, 0deg)); } }
+  .auth__form { display: grid; place-items: center; padding: 40px 20px; }
+  .auth__card { width: min(420px, 100%); }
+  @media (max-width: 880px) { .auth { grid-template-columns: 1fr; } .auth__art { min-height: 260px; padding: 32px; } .floaty { display: none; } }
+</style>
+</head>
+<body class="hb">
+<main class="auth">
+  <section class="auth__art" aria-hidden="false">
+    <div class="floaty" style="top:12%;left:10%;background:var(--a0);--r:-6deg">🧠</div>
+    <div class="floaty" style="top:18%;right:14%;background:var(--accent);--r:8deg;animation-delay:-2s">🏆</div>
+    <div class="floaty" style="top:44%;left:38%;background:var(--a1);--r:4deg;animation-delay:-4s">⚡</div>
+    <span class="hb-eyebrow" style="color:var(--accent)">Quorio · arcade de quiz</span>
+    <h1>Un compte, tout le hub.</h1>
+    <p>Défie la communauté sur des centaines de questions, grimpe dans les classements, crée tes propres questionnaires. Les profs y retrouvent aussi leurs séances et leurs quiz de classe.</p>
+  </section>
+  <section class="auth__form">
+    <div class="auth__card hb-stack" style="--gap:22px">
+      <div class="hb-seg" role="tablist">
+        <button data-mode="connexion" aria-pressed="true">Se connecter</button>
+        <button data-mode="inscription" aria-pressed="false">Créer un compte</button>
+      </div>
+      <form id="f-login" class="hb-stack">
+        <h2>Content de te revoir 👋</h2>
+        <label class="hb-field"><span class="hb-label">Pseudo ou e-mail</span><input class="hb-input" name="login" autocomplete="username" required></label>
+        <label class="hb-field"><span class="hb-label">Mot de passe</span><input class="hb-input" name="password" type="password" autocomplete="current-password" required></label>
+        <button class="hb-btn hb-btn--primary hb-btn--lg hb-btn--block" type="submit">Se connecter</button>
+      </form>
+      <form id="f-register" class="hb-stack" hidden>
+        <h2>Rejoins la partie 🎲</h2>
+        <label class="hb-field"><span class="hb-label">Pseudo</span><input class="hb-input" name="username" minlength="3" maxlength="20" pattern="[\p{L}\p{N}_.\-]{3,20}" autocomplete="username" required>
+          <span class="hb-hint">3 à 20 caractères, visible dans les classements.</span></label>
+        <label class="hb-field"><span class="hb-label">E-mail <span class="hb-muted">(facultatif)</span></span><input class="hb-input" name="email" type="email" autocomplete="email"></label>
+        <label class="hb-field"><span class="hb-label">Mot de passe</span><input class="hb-input" name="password" type="password" minlength="8" autocomplete="new-password" required>
+          <span class="hb-hint">8 caractères minimum.</span></label>
+        <button class="hb-btn hb-btn--accent hb-btn--lg hb-btn--block" type="submit">Créer mon compte</button>
+        <p class="hb-hint">Les comptes prof sont créés par un administrateur depuis « Mon compte ».</p>
+      </form>
+    </div>
+  </section>
+</main>
+<script src="/hub/hub.js"></script>
+<script>
+(async () => {
+  const params = new URLSearchParams(location.search);
+  const STAFF_PATHS = ['/quiz', '/seance', '/host', '/admin'];
+  const nextFor = (me) => {
+    const n = params.get('next') || '';
+    const safe = n.startsWith('/') && !n.startsWith('//') ? n : '';
+    if (safe && (HB.isStaff(me) || !STAFF_PATHS.some((p) => safe.startsWith(p)))) return safe;
+    return HB.isStaff(me) ? '/espace' : '/arcade';
+  };
+  await HB.topbar('');
+  const setMode = (mode) => {
+    HB.$$('[data-mode]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.mode === mode)));
+    HB.$('#f-login').hidden = mode !== 'connexion';
+    HB.$('#f-register').hidden = mode !== 'inscription';
+  };
+  HB.$$('[data-mode]').forEach((b) => b.addEventListener('click', () => setMode(b.dataset.mode)));
+  setMode(params.get('mode') === 'inscription' ? 'inscription' : 'connexion');
+  const me = await HB.me();
+  if (me.authenticated && !params.get('next')) location.replace(nextFor(me));
+
+  HB.$('#f-login').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const f = new FormData(e.target);
+    try {
+      const u = await HB.api('/api/auth/login', { method: 'POST', body: { login: f.get('login'), password: f.get('password') } });
+      if (u.mustChangePassword) { location.href = '/compte?changer=1'; return; }
+      location.href = nextFor({ authenticated: true, role: u.role });
+    } catch (err) { HB.toast(err.message, 'error'); }
+  });
+  HB.$('#f-register').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const f = new FormData(e.target);
+    try {
+      const u = await HB.api('/api/auth/register', { method: 'POST', body: { username: f.get('username'), email: f.get('email'), password: f.get('password') } });
+      sessionStorage.setItem('hb-welcome', '1');
+      location.href = nextFor({ authenticated: true, role: u.role });
+    } catch (err) { HB.toast(err.message, 'error'); }
+  });
+})();
+</script>
+</body>
+</html>

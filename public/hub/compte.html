@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mon compte — MHBox</title>
+<link rel="stylesheet" href="/hub/hub.css">
+<style>
+  .avatars { display: grid; grid-template-columns: repeat(auto-fill, minmax(48px, 1fr)); gap: 8px; }
+  .avatars button { height: 48px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--bg-elev); font-size: 1.5rem; cursor: pointer; }
+  .avatars button[aria-pressed="true"] { border: 2px solid var(--line-strong); background: var(--accent); box-shadow: 2px 2px 0 var(--line-strong); }
+  .swatches { display: flex; gap: 8px; flex-wrap: wrap; }
+  .swatches button { width: 36px; height: 36px; border-radius: 50%; border: 2px solid transparent; cursor: pointer; }
+  .swatches button[aria-pressed="true"] { border-color: var(--line-strong); box-shadow: 0 0 0 3px var(--bg-elev) inset; }
+</style>
+</head>
+<body class="hb">
+<main class="hb-container hb-container--narrow hb-page hb-stack" style="--gap:22px" id="main"></main>
+<script src="/hub/hub.js"></script>
+<script>
+(async () => {
+  const me = await HB.topbar('compte');
+  const main = HB.$('#main');
+  if (!me.authenticated) { location.replace('/connexion?next=/compte'); return; }
+  const avatars = await HB.api('/api/auth/avatars');
+  const COLORS = ['#E3E5FF', '#FFD9C7', '#D7F5EA', '#FFF0CC', '#F3D9FF', '#D6F0FF', '#FFE0EC', '#EAE6DC', '#D6FF3D', '#FFB020'];
+  const state = { avatar: me.avatar, color: me.color };
+  const must = me.mustChangePassword || new URLSearchParams(location.search).has('changer');
+
+  main.innerHTML = `
+    <section class="hb-hero hb-row" style="--gap:20px">
+      <span class="hb-hero__deco">${HB.esc(me.avatar)}</span>
+      <span id="preview">${HB.avatar(me, 'xl')}</span>
+      <div class="hb-stack" style="--gap:6px">
+        <span class="hb-eyebrow" style="color:var(--accent)">${HB.ROLE_LABELS[me.role]}</span>
+        <h1>${HB.esc(me.username)}</h1>
+        <div class="hb-row"><a class="hb-btn hb-btn--accent hb-btn--sm" href="/arcade#/joueur/${encodeURIComponent(me.username)}">Voir mon profil public</a>
+          <button class="hb-btn hb-btn--sm" id="logout">Se déconnecter</button></div>
+      </div>
+    </section>
+    ${must ? '<div class="hb-card" style="border:2px solid var(--warn)"><strong>🔐 Choisis un nouveau mot de passe</strong><p class="hb-soft hb-small">Ton compte utilise un mot de passe provisoire.</p></div>' : ''}
+    <section class="hb-card hb-stack">
+      <h3>Profil</h3>
+      <div class="hb-field"><span class="hb-label">Avatar</span><div class="avatars">${avatars.map((a) => `<button type="button" data-av="${a}" aria-pressed="${a === me.avatar}">${a}</button>`).join('')}</div></div>
+      <div class="hb-field"><span class="hb-label">Couleur de fond</span><div class="swatches">${COLORS.map((c) => `<button type="button" data-color="${c}" style="background:${c}" aria-label="${c}" aria-pressed="${c.toLowerCase() === String(me.color).toLowerCase()}"></button>`).join('')}</div></div>
+      <label class="hb-field"><span class="hb-label">Bio</span><input class="hb-input" id="bio" maxlength="160" value="${HB.esc(me.bio)}" placeholder="Une phrase sur toi (visible sur ton profil)"></label>
+      <label class="hb-field"><span class="hb-label">E-mail <span class="hb-muted">(jamais affiché)</span></span><input class="hb-input" id="email" type="email" value="${HB.esc(me.email)}"></label>
+      <div><button class="hb-btn hb-btn--primary" id="save">Enregistrer le profil</button></div>
+    </section>
+    <section class="hb-card">
+      <form class="hb-stack" id="pwd"><h3>Mot de passe</h3>
+        <div class="hb-row" style="align-items:flex-end">
+          <label class="hb-field hb-grow"><span class="hb-label">Actuel</span><input class="hb-input" name="old" type="password" autocomplete="current-password" required></label>
+          <label class="hb-field hb-grow"><span class="hb-label">Nouveau</span><input class="hb-input" name="new" type="password" minlength="8" autocomplete="new-password" required></label>
+          <button class="hb-btn" type="submit">Changer</button></div></form>
+    </section>
+    <section id="admin"></section>`;
+
+  HB.$('#logout').addEventListener('click', HB.logout);
+  const paintPreview = () => { HB.$('#preview').innerHTML = HB.avatar({ ...me, ...state }, 'xl'); };
+  main.addEventListener('click', (e) => {
+    const av = e.target.closest('[data-av]'); const col = e.target.closest('[data-color]');
+    if (av) { state.avatar = av.dataset.av; HB.$$('[data-av]').forEach((b) => b.setAttribute('aria-pressed', String(b === av))); paintPreview(); }
+    if (col) { state.color = col.dataset.color; HB.$$('[data-color]').forEach((b) => b.setAttribute('aria-pressed', String(b === col))); paintPreview(); }
+  });
+  HB.$('#save').addEventListener('click', async () => {
+    try {
+      await HB.api('/api/auth/me', { method: 'PUT', body: { ...state, bio: HB.$('#bio').value, email: HB.$('#email').value } });
+      HB.toast('Profil enregistré', 'ok');
+    } catch (err) { HB.toast(err.message, 'error'); }
+  });
+  HB.$('#pwd').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const f = new FormData(e.target);
+    try {
+      await HB.api('/api/auth/change-password', { method: 'POST', body: { oldPassword: f.get('old'), newPassword: f.get('new') } });
+      e.target.reset(); HB.toast('Mot de passe changé', 'ok');
+      if (must) setTimeout(() => { location.href = HB.isStaff(me) ? '/espace' : '/arcade'; }, 800);
+    } catch (err) { HB.toast(err.message, 'error'); }
+  });
+
+  // ---------- Administration des comptes ----------
+  if (me.role !== 'admin') return;
+  const box = HB.$('#admin');
+  async function paintAdmin() {
+    const users = await HB.api('/api/auth/users');
+    box.innerHTML = `<div class="hb-card hb-stack">
+      <div class="hb-row hb-row--between"><h3>Comptes et rôles</h3><span class="hb-chip">${HB.plural(users.length, 'compte')}</span></div>
+      <p class="hb-soft hb-small">Admin : tout. Prof : séances, quiz en classe, soirées, modération de l'arcade. Joueur : arcade. Un changement de rôle déconnecte le compte concerné.</p>
+      <form class="hb-row" id="new-user" style="align-items:flex-end">
+        <label class="hb-field hb-grow"><span class="hb-label">Nouveau compte</span><input class="hb-input" name="username" placeholder="Pseudo" required minlength="3" maxlength="20"></label>
+        <label class="hb-field hb-grow"><span class="hb-label">Mot de passe provisoire</span><input class="hb-input" name="password" type="text" minlength="8" required></label>
+        <label class="hb-field"><span class="hb-label">Rôle</span><select class="hb-select" name="role"><option value="prof">Prof</option><option value="joueur">Joueur</option><option value="admin">Admin</option></select></label>
+        <button class="hb-btn hb-btn--primary" type="submit">Créer</button></form>
+      <div class="hb-table-wrap"><table class="hb-table"><thead><tr><th>Compte</th><th>Rôle</th><th>Dernière visite</th><th></th></tr></thead><tbody>
+      ${users.map((u) => `<tr><td><div class="hb-row" style="--gap:10px">${HB.avatar(u, 'sm')}<div><strong>${HB.esc(u.username)}</strong><div class="hb-muted hb-small">${HB.esc(u.email || '')}</div></div></div></td>
+        <td>${u.id === me.id ? `<span class="hb-chip hb-chip--ink">${HB.ROLE_LABELS[u.role]}</span>`
+          : `<select class="hb-select" style="width:auto;min-height:36px" data-role="${u.id}">${['joueur', 'prof', 'admin'].map((r) => `<option value="${r}" ${r === u.role ? 'selected' : ''}>${HB.ROLE_LABELS[r]}</option>`).join('')}</select>`}</td>
+        <td class="hb-muted hb-small">${u.last_seen_at ? HB.relTime(u.last_seen_at) : 'jamais'}</td>
+        <td>${u.id === me.id ? '' : `<button class="hb-btn hb-btn--ghost hb-btn--sm" data-del="${u.id}" data-name="${HB.esc(u.username)}">Supprimer</button>`}</td></tr>`).join('')}
+      </tbody></table></div></div>`;
+    HB.$('#new-user').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const f = new FormData(e.target);
+      try { await HB.api('/api/auth/users', { method: 'POST', body: Object.fromEntries(f) }); HB.toast('Compte créé : il devra changer son mot de passe à la première connexion.', 'ok'); paintAdmin(); }
+      catch (err) { HB.toast(err.message, 'error'); }
+    });
+    HB.$$('[data-role]', box).forEach((s) => s.addEventListener('change', async () => {
+      try { await HB.api(`/api/auth/users/${s.dataset.role}`, { method: 'PATCH', body: { role: s.value } }); HB.toast('Rôle modifié', 'ok'); }
+      catch (err) { HB.toast(err.message, 'error'); paintAdmin(); }
+    }));
+    HB.$$('[data-del]', box).forEach((b) => b.addEventListener('click', async () => {
+      if (!(await HB.confirm(`Supprimer le compte « ${b.dataset.name} » ? Ses quiz et ses défis seront supprimés ; ses questionnaires restent, sans auteur.`, { confirmLabel: 'Supprimer', danger: true }))) return;
+      try { await HB.api(`/api/auth/users/${b.dataset.del}`, { method: 'DELETE' }); HB.toast('Compte supprimé', 'ok'); paintAdmin(); }
+      catch (err) { HB.toast(err.message, 'error'); }
+    }));
+  }
+  paintAdmin();
+})();
+</script>
+</body>
+</html>

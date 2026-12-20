@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Charte graphique — MHBox Studio</title>
+<link rel="stylesheet" href="/hub/hub.css">
+<style>
+  .sw { border-radius: 16px; overflow: hidden; border: 1px solid var(--line); background: var(--bg-elev); }
+  .sw__c { height: 76px; }
+  .sw__l { padding: 10px 12px; font-size: .8rem; }
+  .sw__l strong { display: block; font-size: .9rem; }
+  .spec { display: grid; grid-template-columns: 180px 1fr; gap: 24px; padding: 30px 0; border-top: 1px solid var(--line); }
+  .spec h2 { font-size: 1.3rem; }
+  @media (max-width: 760px) { .spec { grid-template-columns: 1fr; } }
+  code { font-size: .82rem; background: var(--bg-sunken); padding: 2px 6px; border-radius: 6px; }
+</style>
+</head>
+<body class="hb">
+<main class="hb-container hb-page">
+  <header class="hb-stack" style="--gap:10px;padding-bottom:20px">
+    <span class="hb-eyebrow">Charte graphique</span>
+    <h1>MHBox Studio</h1>
+    <p class="hb-soft" style="max-width:720px;font-size:1.1rem">La charte de tout le hub (arcade Quorio, quiz en classe, comptes, accueil). Les jeux de soirée gardent leur style festif.
+      Principe : des surfaces calmes et lisibles, et des éléments de jeu « autocollants » (bordure d'encre, ombre décalée) qui donnent envie de cliquer.
+      Feuille de style : <code>/hub/hub.css</code> · outils : <code>/hub/hub.js</code>. Bouton ◐ en haut : thème sombre.</p>
+  </header>
+
+  <section class="spec"><div><h2>Couleurs</h2><p class="hb-muted hb-small">Papier chaud et encre profonde. L'outremer pour agir, le citron pour célébrer.</p></div>
+    <div class="hb-grid" style="--min:140px;--gap:12px" id="swatches"></div></section>
+
+  <section class="spec"><div><h2>Typographie</h2><p class="hb-muted hb-small">Bricolage Grotesque pour les titres et les chiffres, Figtree pour le texte.</p></div>
+    <div class="hb-stack"><h1>Titre 1 · Prouve-le</h1><h2>Titre 2 · Classement de la semaine</h2><h3>Titre 3 · Questionnaires</h3>
+      <span class="hb-eyebrow">Sur-titre · Quorio arcade</span><p>Texte courant : les défis piochent d'abord dans les questions que tu n'as jamais vues.</p>
+      <p class="hb-soft">Texte secondaire</p><p class="hb-muted hb-small">Texte discret, petites mentions</p>
+      <div class="hb-stat"><span class="hb-stat__value">12 480</span><span class="hb-stat__label">Chiffres tabulaires</span></div></div></section>
+
+  <section class="spec"><div><h2>Boutons</h2><p class="hb-muted hb-small">Un seul bouton principal par écran. Le citron est réservé au jeu (jouer, publier).</p></div>
+    <div class="hb-stack"><div class="hb-row"><button class="hb-btn hb-btn--primary">Principal</button><button class="hb-btn hb-btn--accent">⚡ Jouer</button><button class="hb-btn">Secondaire</button>
+      <button class="hb-btn hb-btn--ok">Valider</button><button class="hb-btn hb-btn--danger">Supprimer</button><button class="hb-btn hb-btn--quiet">Discret</button><button class="hb-btn hb-btn--ghost">Fantôme</button></div>
+      <div class="hb-row"><button class="hb-btn hb-btn--primary hb-btn--sm">Petit</button><button class="hb-btn hb-btn--primary hb-btn--lg">Grand</button><button class="hb-btn" disabled>Désactivé</button></div></div></section>
+
+  <section class="spec"><div><h2>Pastilles et avatars</h2></div>
+    <div class="hb-stack"><div class="hb-row"><span class="hb-chip">Neutre</span><span class="hb-chip hb-chip--brand">Marque</span><span class="hb-chip hb-chip--accent">🔥 12 cette semaine</span>
+      <span class="hb-chip hb-chip--ok hb-badge-official"> officiel</span><span class="hb-chip hb-chip--warn">À rendre</span><span class="hb-chip hb-chip--ko">En direct</span><span class="hb-chip hb-chip--ink">3 / 10</span></div>
+      <div class="hb-row"><span class="hb-avatar hb-avatar--xs">🦊</span><span class="hb-avatar hb-avatar--sm" style="--av:#FFD9C7">🐙</span><span class="hb-avatar" style="--av:#D7F5EA">🐸</span>
+        <span class="hb-avatar hb-avatar--lg" style="--av:#FFF0CC">🦁</span><span class="hb-avatar hb-avatar--xl hb-avatar--sticker" style="--av:#D6FF3D">🚀</span></div></div></section>
+
+  <section class="spec"><div><h2>Formulaires</h2></div>
+    <div class="hb-stack" style="max-width:640px"><label class="hb-field"><span class="hb-label">Libellé</span><input class="hb-input" placeholder="Saisie"><span class="hb-hint">Aide sous le champ.</span></label>
+      <div class="hb-row"><select class="hb-select" style="width:auto"><option>Liste</option></select><label class="hb-check"><input type="checkbox" checked> Case à cocher</label><input type="color" class="hb-color" value="#3D4BFF"></div>
+      <input class="hb-input hb-input--lg" placeholder="Code à 6 chiffres">
+      <div class="hb-choices"><label class="hb-choice"><input type="radio" name="d" checked><span class="hb-choice__icon">📡</span><span><span class="hb-choice__title">En direct</span><br><span class="hb-choice__sub">Projeté en classe</span></span></label>
+        <label class="hb-choice"><input type="radio" name="d"><span class="hb-choice__icon">🏠</span><span><span class="hb-choice__title">Devoir</span><br><span class="hb-choice__sub">Avec date limite</span></span></label></div>
+      <div class="hb-seg"><button aria-pressed="true">Semaine</button><button aria-pressed="false">Mois</button><button aria-pressed="false">Tout temps</button></div></div></section>
+
+  <section class="spec"><div><h2>Progression</h2></div>
+    <div class="hb-stack" style="max-width:640px"><div class="hb-progress"><span style="--v:64%"></span></div><div class="hb-progress hb-progress--accent hb-progress--lg"><span style="--v:38%"></span></div>
+      <div class="hb-row"><span class="hb-ring" style="--v:72">72%</span><span class="hb-ring" style="--v:30;--c:var(--a0);--size:88px">30%</span></div>
+      <div class="hb-timer" id="demo-timer"></div>
+      <div class="hb-stats"><div class="hb-stat"><span class="hb-stat__value">🔥 4</span><span class="hb-stat__label">jours d'affilée</span></div><div class="hb-stat"><span class="hb-stat__value">87 %</span><span class="hb-stat__label">de réussite</span></div></div></div></section>
+
+  <section class="spec"><div><h2>Cartes</h2></div>
+    <div class="hb-grid" style="--min:220px">
+      <div class="hb-card"><h3>Carte calme</h3><p class="hb-soft hb-small" style="margin-top:6px">Pour lire : listes, tableaux, réglages.</p></div>
+      <div class="hb-card hb-card--sticker"><h3>Carte autocollant</h3><p class="hb-soft hb-small" style="margin-top:6px">Pour ce qui se joue ou se lance.</p></div>
+      <a class="hb-theme" href="#" style="--tc:#12B886"><span class="hb-theme__icon">🌍</span><span class="hb-theme__name">Géographie</span><div class="hb-theme__meta"><span class="hb-chip">48 questions</span><span class="hb-chip hb-chip--accent">🔥 12</span></div></a>
+      <div class="hb-hero"><span class="hb-hero__deco">🧠</span><span class="hb-eyebrow" style="color:var(--accent)">Bandeau</span><h3 style="margin-top:6px">Encre, pour les moments forts</h3></div></div></section>
+
+  <section class="spec"><div><h2>Jeu</h2><p class="hb-muted hb-small">Tuiles de réponse à formes (lisibles en daltonisme), retours de correction, classement, podium.</p></div>
+    <div class="hb-stack" style="--gap:20px">
+      <div class="hb-tiles" id="demo-tiles"></div>
+      <div class="hb-grid" style="--min:180px;--gap:12px"><div class="hb-feedback hb-feedback--ok"><h3>Bonne réponse !</h3><div class="hb-feedback__points">+186</div></div>
+        <div class="hb-feedback hb-feedback--partial"><h3>Presque ! 60 %</h3><div class="hb-feedback__points">+60</div></div><div class="hb-feedback hb-feedback--ko"><h3>Raté…</h3><div class="hb-feedback__points">+0</div></div></div>
+      <div class="hb-lb" style="max-width:520px"><div class="hb-lb__row" data-rank="1"><span class="hb-lb__rank"><span>1</span></span><span class="hb-avatar hb-avatar--sm">🦊</span><span class="hb-lb__name">Camille</span><span class="hb-lb__score">2 340</span></div>
+        <div class="hb-lb__row hb-lb__row--me" data-rank="2"><span class="hb-lb__rank"><span>2</span></span><span class="hb-avatar hb-avatar--sm">🐙</span><span class="hb-lb__name">Toi</span><span class="hb-lb__score">2 105</span></div>
+        <div class="hb-lb__row" data-rank="4"><span class="hb-lb__rank"><span>4</span></span><span class="hb-avatar hb-avatar--sm">🐸</span><span class="hb-lb__name">Inès</span><span class="hb-lb__score">1 870</span></div></div>
+      <div class="hb-podium"><div class="hb-podium__step hb-podium__step--2"><div class="hb-podium__name">Inès</div><div class="hb-podium__block">2</div></div>
+        <div class="hb-podium__step hb-podium__step--1"><div class="hb-podium__name">Camille</div><div class="hb-podium__block">1</div></div>
+        <div class="hb-podium__step hb-podium__step--3"><div class="hb-podium__name">Noah</div><div class="hb-podium__block">3</div></div></div></div></section>
+
+  <section class="spec"><div><h2>Retours</h2></div>
+    <div class="hb-row"><button class="hb-btn" id="t-ok">Toast succès</button><button class="hb-btn" id="t-ko">Toast erreur</button><button class="hb-btn" id="m">Fenêtre</button><button class="hb-btn hb-btn--accent" id="c">🎉 Confettis</button></div></section>
+</main>
+<script src="/hub/hub.js"></script>
+<script>
+(async () => {
+  await HB.topbar('');
+  const css = getComputedStyle(document.documentElement);
+  const tokens = [['--brand', 'Outremer', 'Actions, liens'], ['--accent', 'Citron', 'Points, XP, jouer'], ['--ink', 'Encre', 'Texte, bordures'], ['--bg', 'Papier', 'Fond'],
+    ['--ok', 'Menthe', 'Juste'], ['--warn', 'Ambre', 'Partiel, attention'], ['--ko', 'Corail', 'Faux, danger'],
+    ['--a0', 'Tuile 1', 'Triangle'], ['--a1', 'Tuile 2', 'Losange'], ['--a2', 'Tuile 3', 'Rond'], ['--a3', 'Tuile 4', 'Carré'], ['--a4', 'Tuile 5', 'Étoile'], ['--a5', 'Tuile 6', 'Hexagone']];
+  const paint = () => { HB.$('#swatches').innerHTML = tokens.map(([v, n, u]) => `<div class="sw"><div class="sw__c" style="background:var(${v})"></div><div class="sw__l"><strong>${n}</strong><code>${v}</code> ${css.getPropertyValue(v).trim()}<div class="hb-muted">${u}</div></div></div>`).join(''); };
+  paint();
+  HB.$('#hb-theme-toggle').addEventListener('click', () => setTimeout(paint, 0));
+  HB.$('#demo-tiles').innerHTML = ['Paris', 'Lyon', 'Marseille', 'Lille'].map((c, i) => `<button class="hb-tile ${i === 0 ? 'is-correct' : i === 2 ? 'is-wrong' : ''}" data-i="${i}" ${i === 2 ? 'aria-pressed="true"' : ''}>${HB.shape(i)}<span>${c}</span></button>`).join('');
+  const loop = () => HB.timer(HB.$('#demo-timer'), 8000, 8000, () => setTimeout(loop, 600));
+  loop();
+  HB.$('#t-ok').onclick = () => HB.toast('Quiz enregistré', 'ok');
+  HB.$('#t-ko').onclick = () => HB.toast('Ce pseudo est déjà pris.', 'error');
+  HB.$('#m').onclick = () => HB.modal({ title: 'Lancer un défi', html: '<p class="hb-soft">Une fenêtre avec bordure d\'encre et ombre décalée.</p>', actions: [{ label: 'Annuler', kind: 'quiet' }, { label: '⚡ C\'est parti', kind: 'accent' }] });
+  HB.$('#c').onclick = () => HB.confetti();
+})();
+</script>
+</body>
+</html>

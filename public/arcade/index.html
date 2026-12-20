@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Quorio · Arcade — MHBox</title>
+<link rel="stylesheet" href="/hub/hub.css">
+<style>
+  .lvl { display: flex; align-items: center; gap: 18px; }
+  .lvl__badge { width: 74px; height: 74px; flex: none; border-radius: 22px; display: grid; place-items: center; background: var(--accent); color: var(--accent-ink);
+    border: 2px solid #000; box-shadow: 3px 3px 0 #000; font: 800 2rem/1 var(--font-display); transform: rotate(-5deg); }
+  .lvl__badge small { display: block; font: 700 .6rem/1 var(--font-body); letter-spacing: .1em; text-transform: uppercase; margin-bottom: 2px; }
+  .feed li { align-items: flex-start; }
+  .feed__text { font-size: .93rem; }
+  .theme-banner { --tc: var(--brand); position: relative; overflow: hidden; border-radius: var(--r-lg); padding: 28px; border: 2px solid var(--line-strong); box-shadow: var(--sticker);
+    background: linear-gradient(135deg, color-mix(in srgb, var(--tc) 35%, var(--bg-elev)), var(--bg-elev) 70%); }
+  .theme-banner__icon { width: 84px; height: 84px; border-radius: 24px; display: grid; place-items: center; font-size: 2.8rem; background: var(--tc); border: 2px solid var(--line-strong); box-shadow: 3px 3px 0 var(--line-strong); }
+  .play-wrap { max-width: 680px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px; }
+  .dots { display: flex; gap: 6px; flex-wrap: wrap; }
+  .dots i { width: 12px; height: 12px; border-radius: 50%; background: var(--bg-sunken); border: 1.5px solid var(--line); }
+  .dots i.ok { background: var(--ok); border-color: var(--ok); } .dots i.part { background: var(--warn); border-color: var(--warn); }
+  .dots i.ko { background: var(--ko); border-color: var(--ko); } .dots i.cur { background: var(--ink); border-color: var(--ink); transform: scale(1.25); }
+  .q-big { font: 800 clamp(1.4rem, 3.4vw, 2rem)/1.2 var(--font-display); letter-spacing: -.01em; }
+  .result-score { font: 800 clamp(3.5rem, 10vw, 6rem)/1 var(--font-display); letter-spacing: -.03em; }
+  .emoji-pick { display: grid; grid-template-columns: repeat(auto-fill, minmax(42px, 1fr)); gap: 6px; }
+  .emoji-pick button { height: 42px; border-radius: 10px; border: 1.5px solid var(--line); background: var(--bg-elev); font-size: 1.3rem; cursor: pointer; }
+  .emoji-pick button[aria-pressed="true"] { border: 2px solid var(--line-strong); background: var(--accent); }
+  .tab-panel { min-height: 120px; }
+</style>
+</head>
+<body class="hb">
+<main class="hb-container hb-page" id="main"></main>
+<script src="/hub/hub.js"></script>
+<script src="/hub/editor.js"></script>
+<script src="/arcade/arcade.js"></script>
+</body>
+</html>

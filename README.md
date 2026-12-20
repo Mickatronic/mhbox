@@ -112,6 +112,56 @@ L'hôte compose une **playlist de mini-jeux** au lancement, le score est cumulé
 
 Podium animé + confettis à la fin de soirée. 2 à 10 joueurs selon les jeux choisis.
 
+## 🧠 Quorio : quiz en classe et arcade communautaire
+
+Tout le hub (hors jeux de soirée, qui gardent leur style festif) suit la charte **MHBox Studio**,
+visible et testable sur **`/charte`** (feuille de style `public/hub/hub.css`, outils `public/hub/hub.js`).
+
+### Comptes et rôles (`/connexion`, `/compte`)
+
+Un seul compte MHBox pour tout le hub, avec trois rôles :
+
+| Rôle | Obtenu comment | Accès |
+|---|---|---|
+| **joueur** | inscription libre sur `/connexion` | arcade Quorio, rejoindre une partie |
+| **prof** | créé par l'admin (ou rôle changé par l'admin) | + quiz en classe, séances, soirées jeux, modération de l'arcade |
+| **admin** | compte `admin` créé au premier démarrage | + gestion des comptes et des rôles, `/admin` |
+
+Chaque compte a un avatar, une couleur, une bio et un e-mail facultatif (connexion par pseudo ou
+e-mail). Un changement de rôle ou une suppression déconnecte immédiatement le compte concerné.
+Les connexions ratées sont limitées (10 par quart d'heure et par adresse IP).
+
+### Quiz en classe (`/quiz`, rôle prof)
+
+- **Bibliothèque** : éditeur des 8 types de questions (QCM, vrai/faux, réponse libre, curseur,
+  remise dans l'ordre, association, nuage de mots, question ouverte), duplication,
+  **import/export JSON et CSV** (tableur, séparateur `;`), import des exports de l'ancien Quorio.
+- **Lancement** : PIN à 6 chiffres + QR code. Trois façons de jouer :
+  - *en direct, rythme piloté* : la projection (`/quiz/projection`) affiche les questions, la
+    révélation (histogramme, nuage, valeurs du curseur…) et le classement avec les gains ;
+  - *en direct, rythme autonome* : chacun avance seul, la projection montre la progression ;
+  - *devoir maison* : rythme autonome avec date limite, fermeture automatique.
+- **Options** : points selon la rapidité ou points fixes (ex aequo possibles), correction après
+  chaque question ou à la fin, corrigé montré ou non en fin de partie.
+- **Élèves** : sans compte, sur `/` (un code à 6 chiffres redirige vers `/quiz/jouer`). Un jeton
+  permet de reprendre après une coupure.
+- **Historique et résultats** : réussite par question, tableau élève × question, réponses libres,
+  export CSV.
+
+### Arcade (`/arcade`, comptes joueurs)
+
+- **Thèmes** créés par la communauté, alimentés par des **questionnaires** (types notés
+  uniquement). L'auteur devient *expert* du thème ; un prof peut officialiser un questionnaire,
+  désigner des experts et modérer.
+- **Défis** de 5 à 15 questions (ou un questionnaire précis) : les questions jamais vues passent
+  en premier. Points en ligne = 100 + bonus de rapidité jusqu'à 100, **×0,5 si la question a déjà
+  été vue** ; une réponse hors délai vaut 0. Recharger la page ne relance pas le chrono.
+- **Progression** : XP (somme des points), niveaux (Curieux → Légende), série de jours,
+  couverture de chaque thème, record perso.
+- **Classements** : général (semaine, mois, tout temps), par thème, et *fast run* (défis sans
+  faute d'au moins 5 questions, classés au temps cumulé).
+- **Communauté** : fil d'activité, profils publics (`#/joueur/<pseudo>`).
+
 ## ⏱️ Séance de cours (ex-Chronopeda)
 
 MHBox embarque aussi un outil pour piloter une séance de TP ou une épreuve, accessible depuis
@@ -133,8 +183,9 @@ MHBox embarque aussi un outil pour piloter une séance de TP ou une épreuve, ac
 `/seance/join`).
 
 **Comptes** : au premier démarrage, un compte `admin` est créé avec le mot de passe
-`ADMIN_PASSWORD` (ou `changeme123`, avec changement obligatoire à la première connexion). D'autres
-comptes se créent dans l'onglet *Compte*. **Un compte connecté peut aussi lancer une soirée jeux**
+`ADMIN_PASSWORD` (ou `changeme123`, avec changement obligatoire à la première connexion). Les
+comptes prof se créent dans l'onglet *Compte* de la séance ou sur `/compte` (voir
+[Comptes et rôles](#comptes-et-rôles-connexion-compte)). La connexion se fait sur `/connexion`. **Un compte connecté peut aussi lancer une soirée jeux**
 sur `/host` sans ressaisir `HOST_PASSWORD`.
 
 **Sécurité** (renforcée lors de l'intégration) : les commandes du minuteur/badges exigent une
@@ -160,7 +211,7 @@ QR codes), `SESSION_SECRET` (sinon généré et conservé en base). Voir
 - **Migrations versionnées** : fichiers `server/migrations/NNN_nom.sql`, appliqués automatiquement
   au démarrage dans l'ordre, chacun dans une transaction, et notés dans la table
   `schema_migrations`. Un verrou PostgreSQL empêche deux instances de migrer en même temps.
-  Pour faire évoluer le schéma : ajouter `002_ma_modif.sql` (ne jamais modifier une migration
+  Pour faire évoluer le schéma : ajouter `004_ma_modif.sql` (ne jamais modifier une migration
   déjà déployée).
 - **Démarrage** : le serveur attend PostgreSQL (jusqu'à ~30 s), applique les migrations, crée le
   compte `admin` et les badges par défaut si la base est vide, puis ouvre le port.

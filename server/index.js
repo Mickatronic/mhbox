@@ -12,6 +12,10 @@ const hostAuth = require('./hostAuth');
 const db = require('./db');
 const { createSessionMiddleware } = require('./session');
 const { createSeanceModule } = require('./seance');
+const { createAccountsRouter } = require('./accounts');
+const { createQuizLibrary } = require('./quiz/library');
+const { createQuizLive } = require('./quiz/live');
+const { createArcade } = require('./quiz/arcade');
 
 const app = express();
 const server = http.createServer(app);
@@ -27,8 +31,12 @@ function mountRoutes({ sessionMiddleware, sessionForHandshake }) {
   app.use(sessionMiddleware); // comptes enseignants (séances de cours) — sans effet tant qu'on n'est pas connecté
   io.engine.use(sessionForHandshake);
 
+  app.use('/api/auth', createAccountsRouter());     // comptes MHBox (admin / prof / joueur)
   const seance = createSeanceModule(io);
   app.use('/api/seance', seance.router);
+  app.use('/api/quiz', createQuizLibrary());        // Quorio mode classe : bibliothèque, parties, résultats
+  createQuizLive(io);                               // Quorio mode classe : temps réel (namespace /quiz)
+  app.use('/api/arcade', createArcade());           // Quorio arcade : thèmes, défis, classements, profils
   app.use('/api/admin', adminRouter);
   app.use('/api/host', hostAuth.router);
   app.use(express.static(PUBLIC_DIR));
@@ -36,8 +44,15 @@ function mountRoutes({ sessionMiddleware, sessionForHandshake }) {
   app.get('/', page('player', 'index.html'));
   app.get('/admin', page('admin', 'index.html'));
   app.get('/espace', page('espace', 'index.html'));
+  app.get('/connexion', page('hub', 'connexion.html'));
+  app.get('/compte', page('hub', 'compte.html'));
+  app.get('/charte', page('hub', 'charte.html'));
+  app.get('/quiz', page('quiz', 'index.html'));
+  app.get('/quiz/projection', page('quiz', 'projection.html'));
+  app.get('/quiz/jouer', page('quiz', 'jouer.html'));
+  app.get('/arcade', page('arcade', 'index.html'));
   app.get('/seance', page('seance', 'teacher.html'));
-  app.get('/seance/login', page('seance', 'login.html'));
+  app.get('/seance/login', (req, res) => res.redirect('/connexion?next=/seance'));
   app.get('/seance/display', page('seance', 'display.html'));
   app.get('/seance/join', page('seance', 'student.html'));
 

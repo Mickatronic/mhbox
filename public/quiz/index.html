@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiz en classe — MHBox</title>
+<link rel="stylesheet" href="/hub/hub.css">
+<style>
+  .qcard { --tc: var(--brand); display: flex; flex-direction: column; gap: 12px; padding: 0; overflow: hidden; }
+  .qcard__band { height: 10px; background: var(--tc); }
+  .qcard__body { padding: 4px 18px 0; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+  .qcard__title { font: 800 1.2rem/1.2 var(--font-display); }
+  .qcard__foot { display: flex; gap: 8px; padding: 0 18px 18px; flex-wrap: wrap; }
+  .menu { position: absolute; z-index: 30; min-width: 190px; padding: 6px; border-radius: 14px; background: var(--bg-elev); border: 2px solid var(--line-strong); box-shadow: var(--sticker); }
+  .menu button, .menu a { display: block; width: 100%; text-align: left; padding: 9px 12px; border: 0; border-radius: 10px; background: none; color: var(--ink) !important; font: 600 .92rem var(--font-body); cursor: pointer; text-decoration: none; }
+  .menu button:hover, .menu a:hover { background: var(--bg-sunken); }
+  .savebar { position: sticky; bottom: 16px; z-index: 20; display: flex; gap: 10px; justify-content: flex-end; padding: 12px; border-radius: 18px;
+    background: color-mix(in srgb, var(--bg-elev) 92%, transparent); backdrop-filter: blur(8px); border: 1px solid var(--line); box-shadow: var(--sh-2); }
+  .live-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--ko); display: inline-block; animation: hb-pulse 1.2s infinite; }
+  .qbar { display: grid; grid-template-columns: 34px minmax(0, 1fr) 140px 60px; gap: 10px; align-items: center; }
+  .cell { width: 26px; height: 26px; border-radius: 7px; display: inline-grid; place-items: center; font-size: .75rem; font-weight: 800; }
+  .cell--ok { background: var(--ok); color: #fff; } .cell--part { background: var(--warn); color: #2a1b00; } .cell--ko { background: var(--ko); color: #fff; }
+  .cell--none { background: var(--bg-sunken); color: var(--ink-3); } .cell--open { background: var(--brand-soft); color: var(--brand); }
+</style>
+</head>
+<body class="hb">
+<main class="hb-container hb-page" id="main"></main>
+<input type="file" id="import-file" accept=".json,.csv,application/json,text/csv" hidden>
+<script src="/hub/hub.js"></script>
+<script src="/hub/editor.js"></script>
+<script src="/quiz/quiz.js"></script>
+</body>
+</html>

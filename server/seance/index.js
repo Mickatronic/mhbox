@@ -8,6 +8,7 @@ const QRCode = require('qrcode');
 const {
   query, one, all, tx, asId, isUniqueViolation, hashPassword, verifyPassword, genCode, CATEGORIES,
 } = require('../db');
+const { loginHandler } = require('../accounts');
 
 const nowIso = () => new Date().toISOString();
 
@@ -34,19 +35,8 @@ function createSeanceModule(io) {
   // ===================================================================
   // AUTH & COMPTES
   // ===================================================================
-  router.post('/auth/login', route(async (req, res) => {
-    const { username, password } = req.body || {};
-    const teacher = await one('SELECT * FROM teachers WHERE username = $1', [String(username || '')]);
-    if (!teacher || !verifyPassword(String(password || ''), teacher.salt, teacher.hash)) {
-      return res.status(401).json({ error: 'invalid_credentials' });
-    }
-    req.session.regenerate((err) => {
-      if (err) return res.status(500).json({ error: 'session_error' });
-      req.session.teacherId = teacher.id;
-      req.session.username = teacher.username;
-      res.json({ id: teacher.id, username: teacher.username, mustChangePassword: Boolean(teacher.must_change_password) });
-    });
-  }));
+  // Connexion réservée aux comptes prof/admin (même compte MHBox que /connexion).
+  router.post('/auth/login', route((req, res) => loginHandler(req, res, { staffOnly: true })));
 
   router.post('/auth/logout', (req, res) => {
     req.session.destroy(() => res.json({ ok: true }));
@@ -54,25 +44,25 @@ function createSeanceModule(io) {
 
   router.get('/auth/me', route(async (req, res) => {
     if (!req.session || !req.session.teacherId) return res.json({ authenticated: false });
-    const t = await one('SELECT id, username, must_change_password FROM teachers WHERE id = $1', [req.session.teacherId]);
+    const t = await one('SELECT id, username, must_change_password FROM users WHERE id = $1', [req.session.teacherId]);
     if (!t) return res.json({ authenticated: false });
     res.json({ authenticated: true, id: t.id, username: t.username, mustChangePassword: Boolean(t.must_change_password) });
   }));
 
   router.post('/auth/change-password', requireAuth, route(async (req, res) => {
     const { oldPassword, newPassword } = req.body || {};
-    const teacher = await one('SELECT * FROM teachers WHERE id = $1', [req.session.teacherId]);
+    const teacher = await one('SELECT * FROM users WHERE id = $1', [req.session.teacherId]);
     if (!teacher || !verifyPassword(String(oldPassword || ''), teacher.salt, teacher.hash)) {
       return res.status(401).json({ error: 'wrong_password' });
     }
     if (!newPassword || String(newPassword).length < 8) return res.status(400).json({ error: 'password_too_short' });
     const { salt, hash } = hashPassword(String(newPassword));
-    await query('UPDATE teachers SET salt = $1, hash = $2, must_change_password = FALSE WHERE id = $3', [salt, hash, teacher.id]);
+    await query('UPDATE users SET salt = $1, hash = $2, must_change_password = FALSE WHERE id = $3', [salt, hash, teacher.id]);
     res.json({ ok: true });
   }));
 
   router.get('/teachers', requireAuth, route(async (req, res) => {
-    res.json(await all('SELECT id, username, created_at FROM teachers ORDER BY id'));
+    res.json(await all("SELECT id, username, role, created_at FROM users WHERE role IN ('admin', 'prof') ORDER BY id"));
   }));
 
   router.post('/teachers', requireAuth, route(async (req, res) => {
@@ -82,7 +72,7 @@ function createSeanceModule(io) {
     }
     try {
       const { salt, hash } = hashPassword(String(password));
-      const row = await one('INSERT INTO teachers (username, salt, hash, must_change_password, created_at) VALUES ($1, $2, $3, TRUE, $4) RETURNING id',
+      const row = await one("INSERT INTO users (username, salt, hash, must_change_password, role, created_at) VALUES ($1, $2, $3, TRUE, 'prof', $4) RETURNING id",
         [String(username).trim(), salt, hash, nowIso()]);
       res.json({ id: row.id, username: String(username).trim() });
     } catch (e) {
@@ -92,10 +82,11 @@ function createSeanceModule(io) {
   }));
 
   router.delete('/teachers/:id', requireAuth, route(async (req, res) => {
-    const total = (await one('SELECT COUNT(*) AS n FROM teachers')).n;
+    const total = (await one("SELECT COUNT(*) AS n FROM users WHERE role IN ('admin', 'prof')")).n;
     if (total <= 1) return res.status(400).json({ error: 'cannot_delete_last_teacher' });
     if (Number(req.params.id) === req.session.teacherId) return res.status(400).json({ error: 'cannot_delete_self' });
-    await query('DELETE FROM teachers WHERE id = $1', [asId(req.params.id)]);
+    // Seuls les comptes prof se suppriment d'ici : un admin ou un joueur se gère dans /compte.
+    await query("DELETE FROM users WHERE id = $1 AND role = 'prof'", [asId(req.params.id)]);
     res.json({ ok: true });
   }));
 
