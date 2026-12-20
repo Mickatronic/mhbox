@@ -174,8 +174,8 @@ function showAlert(label) {
 }
 
 els.themeToggle.addEventListener('click', () => {
-  const isLight = document.body.getAttribute('data-theme') === 'light';
-  document.body.setAttribute('data-theme', isLight ? '' : 'light');
+  const isLight = document.documentElement.dataset.theme === 'light';
+  document.documentElement.dataset.theme = isLight ? 'dark' : 'light';
   els.themeToggle.textContent = isLight ? 'Thème clair' : 'Thème sombre';
 });
 

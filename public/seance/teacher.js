@@ -10,7 +10,7 @@ function esc(v) {
 async function checkAuth() {
   const res = await fetch('/api/seance/auth/me', { credentials: 'include' });
   const data = await res.json();
-  if (!data.authenticated) { window.location.href = '/seance/login'; return false; }
+  if (!data.authenticated) { window.location.href = '/connexion?next=/seance'; return false; }
   ME = data;
   document.getElementById('me-label').textContent = `Connecté : ${data.username}`;
   if (data.mustChangePassword) {
@@ -24,7 +24,7 @@ async function checkAuth() {
 }
 document.getElementById('btn-logout').addEventListener('click', async () => {
   await fetch('/api/seance/auth/logout', { method: 'POST', credentials: 'include' });
-  window.location.href = '/seance/login';
+  window.location.href = '/connexion?next=/seance';
 });
 
 async function api(path, options = {}) {
@@ -33,7 +33,7 @@ async function api(path, options = {}) {
     headers: { 'Content-Type': 'application/json' },
     ...options,
   });
-  if (res.status === 401) { window.location.href = '/seance/login'; throw new Error('auth'); }
+  if (res.status === 401) { window.location.href = '/connexion?next=/seance'; throw new Error('auth'); }
   if (!res.ok) throw new Error((await res.json().catch(() => ({}))).error || 'error');
   const ct = res.headers.get('content-type') || '';
   return ct.includes('application/json') ? res.json() : res.text();
@@ -105,7 +105,7 @@ function renderSessionSelect() {
   const sel = document.getElementById('session-select');
   const current = sel.value;
   sel.innerHTML = '<option value="">— Choisir une séance —</option>' + sessionsList.map((s) =>
-    `<option value="${s.id}">${esc(s.title)} — ${esc(s.className || 'sans classe')} — ${s.code} (${s.status})</option>`).join('');
+    `<option value="${s.id}">${esc(s.title)} — ${esc(s.className || 'sans classe')} — ${s.code} (${({ idle: 'pas démarrée', running: 'en cours', paused: 'en pause', ended: 'terminée' })[s.status] || s.status})</option>`).join('');
   if (current) sel.value = current;
 }
 

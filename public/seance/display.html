@@ -1,9 +1,10 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" data-theme="dark">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Projection — Pilotage de séance</title>
+<link rel="stylesheet" href="/hub/hub.css" />
 <link rel="stylesheet" href="/seance/style.css" />
 <style>
   body { display: flex; flex-direction: column; height: 100vh; }
@@ -48,9 +49,9 @@
 
   .alert-flash {
     position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
-    background: rgba(229,72,77,0.16); opacity: 0; pointer-events: none; transition: opacity 0.4s;
+    background: rgba(232,56,79,0.16); opacity: 0; pointer-events: none; transition: opacity 0.4s;
     font-family: var(--font-display); font-size: clamp(2rem, 6vw, 4rem); font-weight: 600;
-    color: #ffdfe0; text-align: center; z-index: 10;
+    color: #fff; text-align: center; z-index: 10;
   }
   .alert-flash.show { opacity: 1; animation: pulse 1s ease-in-out 2; }
   @keyframes pulse { 0%, 100% { background: rgba(229,72,77,0.10); } 50% { background: rgba(229,72,77,0.30); } }

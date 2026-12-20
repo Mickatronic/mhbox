@@ -4,6 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Enseignant — Pilotage de séance</title>
+<link rel="stylesheet" href="/hub/hub.css" />
 <link rel="stylesheet" href="/seance/style.css" />
 <style>
   body { overflow-y: auto; }
@@ -26,11 +27,9 @@
 <body>
 <div class="app-shell">
   <div class="app-header">
-    <h1>Pilotage de séance</h1>
-    <div class="row" style="margin:0; gap:8px;">
-      <a class="btn small" href="/espace">🏠 Espace</a>
-      <a class="btn small" href="/host">🎉 Soirée jeux</a>
-      <span class="hint" id="me-label" style="color:var(--text-dim); font-size:0.85rem; align-self:center;"></span>
+    <div><span class="hb-eyebrow">Séance de cours · ex-Chronopeda</span><h1>Pilotage de séance</h1></div>
+    <div class="row" style="margin:0; gap:8px; align-items:center;">
+      <span id="me-label" hidden></span>
       <button class="btn small" id="btn-logout">Déconnexion</button>
     </div>
   </div>
@@ -304,6 +303,8 @@
 </div>
 
 <script src="/socket.io/socket.io.js"></script>
+<script src="/hub/hub.js"></script>
+<script>HB.topbar('seance');</script>
 <script src="/seance/teacher.js"></script>
 </body>
 </html>
