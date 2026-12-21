@@ -66,6 +66,15 @@ function autoplay(sock, strategy) {
 const right = (q) => ({ choice: goodChoice(q) });
 const wrong = (q) => ({ choice: goodChoice(q) === 0 ? 1 : 0 });
 
+// Les questionnaires des joueurs passent en validation : l'admin valide tout ce qui attend.
+async function approveAll() {
+  const admin = client();
+  await admin.post('/api/auth/login', { login: 'admin', password: process.env.ADMIN_PASSWORD || 'changeme123' });
+  const { pending } = (await admin.get('/api/arcade/moderation')).body;
+  for (const q of pending) await admin.post(`/api/arcade/questionnaires/${q.id}/review`, { decision: 'approve' });
+  return pending.length;
+}
+
 async function main() {
   console.log('▶ Préparation : joueurs et thèmes');
   const A = await player('DuelA');
@@ -78,6 +87,7 @@ async function main() {
   await A.post('/api/arcade/questionnaires', { theme_id: small.id, title: 'Deux', questions: QS.slice(0, 2) });
   const botTheme = (await A.post('/api/arcade/themes', { name: `Robot ${uniq()}` })).body;
   await A.post('/api/arcade/questionnaires', { theme_id: botTheme.id, title: 'Trois', questions: QS.slice(0, 3) });
+  check((await approveAll()) >= 3, 'questionnaires validés par l\'admin');
 
   const anon = await connect();
   check(Boolean((await ack(anon, 'duel:search', { themeId: theme.id })).error), 'un duel demande un compte');

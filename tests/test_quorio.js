@@ -335,7 +335,9 @@ async function main() {
     { type: 'curseur', q: 'Nombre de continents ?', min: 1, max: 10, step: 1, correct: 7, tolerance: 0, time: 20 },
   ];
   const qn = await joueur.post('/api/arcade/questionnaires', { theme_id: theme.body.id, title: 'Capitales', questions: communityQs });
-  check(qn.status === 201, 'questionnaire communautaire publié');
+  check(qn.status === 201 && qn.body.status === 'pending', 'questionnaire communautaire envoyé en validation');
+  check((await joueur.get(`/api/arcade/themes/${theme.body.id}`)).body.question_count === 0, 'en attente : ses questions ne sont pas encore jouables');
+  check((await admin.post(`/api/arcade/questionnaires/${qn.body.id}/review`, { decision: 'approve' })).body.status === 'approved', 'l\'admin le valide');
   const td = (await joueur.get(`/api/arcade/themes/${theme.body.id}`)).body;
   check(td.question_count === 6 && td.experts.some((e) => e.username === jName && e.tagged_by === 'auto'), 'l\'auteur devient expert du thème');
   const player2 = client();
@@ -397,7 +399,8 @@ async function main() {
 
   // Modification d'un questionnaire : les questions gardent leur identité (déjà vues conservées).
   const edit = await joueur.put(`/api/arcade/questionnaires/${qn.body.id}`, { title: 'Capitales du monde', questions: communityQs.slice(0, 5) });
-  check(edit.status === 200, 'l\'auteur modifie son questionnaire');
+  check(edit.status === 200 && edit.body.status === 'pending', 'l\'auteur modifie son questionnaire (retour en validation)');
+  await admin.post(`/api/arcade/questionnaires/${qn.body.id}/review`, { decision: 'approve' });
   const prof2After = (await client().get(`/api/arcade/profile/${encodeURIComponent(p2u)}`)).body;
   check(prof2After.themes[0].seen === 5 && prof2After.themes[0].total === 5, 'questions déjà vues conservées après modification');
   check((await player2.delete(`/api/arcade/questionnaires/${qn.body.id}`)).status === 403, 'un autre joueur ne peut pas supprimer le questionnaire');

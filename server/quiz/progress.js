@@ -61,7 +61,7 @@ const ACHIEVEMENTS = [
   { key: 'globetrotter', icon: '🗺️', name: 'Touche-à-tout', desc: 'Jouer dans 5 thèmes différents.', metric: 'themes', target: 5 },
   { key: 'explorer', icon: '🧭', name: 'Explorateur', desc: 'Voir toutes les questions d\'un thème qui en compte au moins 10.', metric: 'explored', target: 1 },
   { key: 'streak_7', icon: '🔥', name: 'Semaine de feu', desc: 'Jouer 7 jours d\'affilée.', metric: 'streak', target: 7 },
-  { key: 'author', icon: '✍️', name: 'Auteur', desc: 'Publier un questionnaire dans l\'arcade.', metric: 'questionnaires', target: 1 },
+  { key: 'author', icon: '✍️', name: 'Auteur', desc: 'Faire valider un questionnaire dans l\'arcade.', metric: 'questionnaires', target: 1 },
   { key: 'official', icon: '✔️', name: 'Reconnu', desc: 'Avoir un questionnaire officialisé par un prof.', metric: 'official', target: 1 },
   { key: 'scholar', icon: '🎓', name: 'Érudit', desc: 'Atteindre le niveau 5.', metric: 'level', target: 5 },
   { key: 'theme_ace', icon: '🌟', name: 'As d\'un thème', desc: 'Atteindre le niveau 9 dans un thème.', metric: 'theme_level', target: 9 },
@@ -87,8 +87,8 @@ async function metricsOf(userId) {
          SELECT q.theme_id, COUNT(*) AS total, COUNT(s.question_id) AS seen
            FROM questionnaire_questions qq JOIN questionnaires q ON q.id = qq.questionnaire_id
            LEFT JOIN user_seen_questions s ON s.question_id = qq.id AND s.user_id = $1
-          GROUP BY q.theme_id) t WHERE t.total >= 10 AND t.seen = t.total) AS explored,
-      (SELECT COUNT(*) FROM questionnaires WHERE created_by = $1) AS questionnaires,
+          WHERE q.status = 'approved' GROUP BY q.theme_id) t WHERE t.total >= 10 AND t.seen = t.total) AS explored,
+      (SELECT COUNT(*) FROM questionnaires WHERE created_by = $1 AND status = 'approved') AS questionnaires,
       (SELECT COUNT(*) FROM questionnaires WHERE created_by = $1 AND is_official) AS official,
       (SELECT COALESCE(SUM(score), 0) FROM challenge_attempts WHERE user_id = $1 AND status = 'completed') AS xp,
       (SELECT COALESCE(MAX(x), 0) FROM (SELECT SUM(score) AS x FROM challenge_attempts

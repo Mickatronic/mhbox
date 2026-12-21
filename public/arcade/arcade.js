@@ -10,6 +10,22 @@
   const PERIODS = [['week', 'Semaine'], ['month', 'Mois'], ['all', 'Tout temps']];
   const userLink = (u, size = 'sm') => `<a href="#/joueur/${encodeURIComponent(u.username)}" class="hb-row" style="--gap:8px;text-decoration:none;color:inherit;flex-wrap:nowrap">${HB.avatar(u, size)}<strong>${esc(u.username)}</strong></a>`;
   let activeTimer = null;
+  const meta = await api('/api/arcade/meta').catch(() => ({ categories: [], patterns: ['dots'], pending_reviews: null }));
+  const catOf = (key) => meta.categories.find((c) => c.key === key) || { key: 'divers', icon: '✨', label: 'Divers' };
+  const PATTERN_LABELS = { dots: 'Pois', grid: 'Quadrillage', diagonal: 'Rayures', waves: 'Vagues', emoji: 'Icône', confetti: 'Confettis' };
+
+  // Motif de fond d'un thème (bannière, cartes) : calque décoratif à la couleur du thème.
+  function patternLayer(t, extra = '') {
+    let style = `--tc:${esc(t.color)}`;
+    if (t.pattern === 'emoji') {
+      // L'icône est saisie par l'utilisateur : échappée pour le SVG, puis tout est encodé (apostrophes
+      // comprises, que encodeURIComponent laisse passer) pour ne jamais sortir de l'attribut style.
+      const icon = esc(t.icon);
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72"><text x="6" y="30" font-size="22">${icon}</text><text x="42" y="66" font-size="22">${icon}</text></svg>`;
+      style += `;--pat:url("data:image/svg+xml,${encodeURIComponent(svg).replace(/['()]/g, (c) => '%' + c.charCodeAt(0).toString(16).toUpperCase())}")`;
+    }
+    return `<span class="pat-layer pat pat--${esc(t.pattern || 'dots')} ${extra}" style='${style}' aria-hidden="true"></span>`;
+  }
 
   function requireLogin(message = 'Connecte-toi pour jouer, apparaître dans les classements et créer des questionnaires.') {
     if (logged()) return true;
@@ -32,7 +48,8 @@
     try {
       if (view === 'duel') return await window.QuorioDuel.render(main, new URLSearchParams(qs || ''), { me, requireLogin });
       if (view === 'theme' && arg) return await renderTheme(arg);
-      if (view === 'themes') return await renderAllThemes();
+      if (view === 'themes') return await renderAllThemes(new URLSearchParams(qs || '').get('cat'));
+      if (view === 'moderation') return await renderModeration();
       if (view === 'defi' && arg) return await renderChallenge(arg);
       if (view === 'resultat' && arg) return await renderResult(arg);
       if (view === 'classement') return await renderLeaderboard();
@@ -49,14 +66,16 @@
   // ================================================================ cartes réutilisables
   function themeCard(t) {
     const coverage = t.seen_count !== null && t.seen_count !== undefined && t.question_count ? Math.round((100 * t.seen_count) / t.question_count) : null;
-    return `<a class="hb-theme" href="#/theme/${t.id}" style="--tc:${esc(t.color)}">
+    return `<a class="hb-theme" href="#/theme/${t.id}" style="--tc:${esc(t.color)}">${patternLayer(t, 'pat-layer--card')}
       <div class="hb-row hb-row--between" style="align-items:flex-start"><span class="hb-theme__icon">${esc(t.icon)}</span>
         ${coverage !== null ? `<span class="hb-ring" style="--v:${coverage};--size:46px;--c:${esc(t.color)}" title="Questions déjà vues">${coverage}%</span>` : ''}</div>
       <span class="hb-theme__name">${esc(t.name)}</span>
-      <div class="hb-theme__meta"><span class="hb-chip">${HB.plural(t.question_count, 'question')}</span>
+      <div class="hb-theme__meta"><span class="hb-chip" title="${esc(catOf(t.category).label)}">${catOf(t.category).icon}</span><span class="hb-chip">${HB.plural(t.question_count, 'question')}</span>
         ${t.player_count ? `<span class="hb-chip">👥 ${t.player_count}</span>` : ''}${t.official_count ? '<span class="hb-chip hb-chip--ok">✔ officiel</span>' : ''}
         ${t.recent_plays ? `<span class="hb-chip hb-chip--accent">🔥 ${t.recent_plays} cette semaine</span>` : ''}</div></a>`;
   }
+  const statusChip = (q) => (q.status === 'pending' ? '<span class="hb-chip hb-chip--warn">⏳ en attente de validation</span>'
+    : q.status === 'rejected' ? '<span class="hb-chip hb-chip--ko">✕ refusé</span>' : '');
   const lbRows = (rows, { value = (r) => `${HB.fmtNum(r.score)} pts`, meId = me.id } = {}) => rows.map((r) => `<a class="hb-lb__row ${r.id === meId ? 'hb-lb__row--me' : ''}" data-rank="${r.rank}" href="#/joueur/${encodeURIComponent(r.username)}">
     <span class="hb-lb__rank"><span>${r.rank}</span></span>${HB.avatar(r, 'sm')}<span class="hb-lb__name">${esc(r.username)}${r.level ? ` <span class="hb-chip" style="font-size:.7rem">niv. ${r.level}</span>` : ''}</span><span class="hb-lb__score">${value(r)}</span></a>`).join('');
   function levelBlock(s, onDark = true) {
@@ -110,6 +129,9 @@
         <div class="hb-row"><a class="hb-btn hb-btn--accent hb-btn--lg" href="/connexion?mode=inscription&next=/arcade">Créer mon compte</a><a class="hb-btn hb-btn--lg" href="#/themes">Parcourir les thèmes</a></div></section>`}
       <div class="hb-split">
         <div class="hb-stack" style="--gap:16px">
+          ${meta.pending_reviews ? `<a class="hb-card hb-card--sticker hb-row" href="#/moderation" style="--gap:12px;text-decoration:none;color:inherit;background:var(--accent);color:var(--accent-ink)">
+            <span style="font-size:1.6rem">🛡️</span><div class="hb-grow"><strong>${HB.plural(meta.pending_reviews, 'questionnaire')} à valider</strong><div class="hb-small">Les contributions des joueurs attendent ta relecture.</div></div><span>→</span></a>` : ''}
+          <div class="hb-row" style="--gap:6px">${meta.categories.filter((c) => themes.some((t) => t.category === c.key)).map((c) => `<a class="hb-chip" href="#/themes?cat=${c.key}" style="text-decoration:none">${c.icon} ${esc(c.label)}</a>`).join('')}</div>
           <div class="hb-row hb-row--between"><h2>Thèmes</h2><div class="hb-row"><a class="hb-btn hb-btn--ghost hb-btn--sm" href="#/themes">Tout voir →</a><button class="hb-btn hb-btn--sm hb-btn--primary" id="new-theme">+ Nouveau thème</button></div></div>
           <div class="hb-grid" style="--min:220px">${themes.slice(0, 9).map(themeCard).join('') || '<div class="hb-empty" style="grid-column:1/-1"><div class="hb-empty__icon">🌱</div>Aucun thème pour l\'instant. Lance le premier !</div>'}</div>
           ${logged() ? '<div class="hb-row"><a class="hb-btn hb-btn--quiet" href="#/mes-questionnaires">📚 Mes questionnaires</a><a class="hb-btn hb-btn--quiet" href="#/creer">✍️ Écrire un questionnaire</a></div>' : ''}
@@ -134,17 +156,22 @@
     return `<li>${HB.avatar(f, 'sm')}<div class="hb-grow"><div class="feed__text">${text}</div><div class="hb-muted hb-small">${HB.relTime(f.at)}</div></div></li>`;
   }
 
-  async function renderAllThemes() {
+  async function renderAllThemes(initialCat) {
     const themes = await api('/api/arcade/themes');
+    let cat = initialCat || '';
+    const cats = meta.categories.filter((c) => themes.some((t) => t.category === c.key));
     main.innerHTML = `<div class="hb-stack" style="--gap:20px"><a href="#/" class="hb-btn hb-btn--ghost hb-btn--sm" style="align-self:flex-start">← Arcade</a>
       <div class="hb-row hb-row--between"><h1>Tous les thèmes</h1><button class="hb-btn hb-btn--primary" id="new-theme">+ Nouveau thème</button></div>
       <div class="hb-row"><input class="hb-input" id="q" placeholder="Rechercher un thème…" style="max-width:320px"><div class="hb-seg" id="sort">
         <button data-s="pop" aria-pressed="true">Populaires</button><button data-s="new" aria-pressed="false">Nouveaux</button><button data-s="az" aria-pressed="false">A → Z</button></div></div>
+      <div class="hb-row" style="--gap:6px" id="cats"><button class="hb-chip cat-chip" data-cat="" aria-pressed="${!cat}">Toutes</button>
+        ${cats.map((c) => `<button class="hb-chip cat-chip" data-cat="${c.key}" aria-pressed="${cat === c.key}">${c.icon} ${esc(c.label)}</button>`).join('')}</div>
       <div class="hb-grid" style="--min:220px" id="grid"></div></div>`;
     let sort = 'pop';
+    $$('#cats button').forEach((b) => b.addEventListener('click', () => { cat = b.dataset.cat; $$('#cats button').forEach((o) => o.setAttribute('aria-pressed', String(o === b))); paint(); }));
     const paint = () => {
       const q = $('#q').value.toLowerCase();
-      const list = themes.filter((t) => t.name.toLowerCase().includes(q) || t.description.toLowerCase().includes(q));
+      const list = themes.filter((t) => (!cat || t.category === cat) && (t.name.toLowerCase().includes(q) || t.description.toLowerCase().includes(q)));
       if (sort === 'new') list.sort((a, b) => new Date(b.created_at) - new Date(a.created_at));
       if (sort === 'az') list.sort((a, b) => a.name.localeCompare(b.name, 'fr'));
       $('#grid').innerHTML = list.map(themeCard).join('') || '<p class="hb-muted">Aucun thème trouvé.</p>';
@@ -157,27 +184,36 @@
 
   function openThemeModal(theme = null) {
     if (!requireLogin('Connecte-toi pour créer un thème.')) return;
-    const state = { icon: theme ? theme.icon : THEME_ICONS[0], color: theme ? theme.color : THEME_COLORS[0] };
+    const state = { icon: theme ? theme.icon : THEME_ICONS[0], color: theme ? theme.color : THEME_COLORS[0], pattern: theme ? theme.pattern : 'dots' };
     const m = HB.modal({
       title: theme ? 'Modifier le thème' : 'Nouveau thème',
       html: `<div class="hb-stack"><label class="hb-field"><span class="hb-label">Nom</span><input class="hb-input" id="t-name" maxlength="60" value="${esc(theme ? theme.name : '')}" placeholder="Ex. Géographie du monde"></label>
         <label class="hb-field"><span class="hb-label">Description</span><input class="hb-input" id="t-desc" maxlength="300" value="${esc(theme ? theme.description : '')}" placeholder="De quoi parle ce thème ?"></label>
         <div class="hb-field"><span class="hb-label">Icône</span><div class="emoji-pick">${THEME_ICONS.map((i) => `<button type="button" data-icon="${i}" aria-pressed="${i === state.icon}">${i}</button>`).join('')}</div></div>
-        <div class="hb-field"><span class="hb-label">Couleur</span><div class="hb-row" style="--gap:8px">${THEME_COLORS.map((c) => `<button type="button" class="hb-avatar" data-tcolor="${c}" style="--av:${c};cursor:pointer;${c === state.color ? 'outline:3px solid var(--ink);outline-offset:2px' : ''}" aria-label="${c}"></button>`).join('')}</div></div></div>`,
+        <div class="hb-field"><span class="hb-label">Couleur</span><div class="hb-row" style="--gap:8px">${THEME_COLORS.map((c) => `<button type="button" class="hb-avatar" data-tcolor="${c}" style="--av:${c};cursor:pointer;${c === state.color ? 'outline:3px solid var(--ink);outline-offset:2px' : ''}" aria-label="${c}"></button>`).join('')}</div></div>
+        <label class="hb-field"><span class="hb-label">Catégorie</span><select class="hb-select" id="t-cat">${meta.categories.map((c) => `<option value="${c.key}" ${(theme ? theme.category : 'divers') === c.key ? 'selected' : ''}>${c.icon} ${esc(c.label)}</option>`).join('')}</select></label>
+        <div class="hb-field"><span class="hb-label">Motif de la bannière</span><div class="pat-pick" id="t-pat"></div></div></div>`,
       actions: [{ label: 'Annuler', kind: 'quiet' }, { label: theme ? 'Enregistrer' : 'Créer le thème', kind: 'primary', onClick: async (close, btn) => {
         btn.disabled = true;
         try {
-          const body = { name: $('#t-name', m.el).value, description: $('#t-desc', m.el).value, icon: state.icon, color: state.color };
+          const body = { name: $('#t-name', m.el).value, description: $('#t-desc', m.el).value, icon: state.icon, color: state.color, category: $('#t-cat', m.el).value, pattern: state.pattern };
           const t = theme ? await api(`/api/arcade/themes/${theme.id}`, { method: 'PUT', body }) : await api('/api/arcade/themes', { method: 'POST', body });
           close(); toast(theme ? 'Thème modifié' : 'Thème créé : ajoute-lui un premier questionnaire !', 'ok');
           if (theme) route(); else location.hash = `#/theme/${t.id}`;
         } catch (err) { btn.disabled = false; toast(err.message, 'error'); }
       } }],
     });
+    // Aperçu des motifs avec l'icône et la couleur choisies.
+    const paintPatterns = () => {
+      $('#t-pat', m.el).innerHTML = meta.patterns.map((p) => `<button type="button" class="pat-pick__btn" data-pat="${p}" aria-pressed="${p === state.pattern}">
+        ${patternLayer({ ...state, pattern: p })}<span>${PATTERN_LABELS[p] || p}</span></button>`).join('');
+    };
+    paintPatterns();
     m.el.addEventListener('click', (e) => {
-      const i = e.target.closest('[data-icon]'); const c = e.target.closest('[data-tcolor]');
-      if (i) { state.icon = i.dataset.icon; $$('[data-icon]', m.el).forEach((b) => b.setAttribute('aria-pressed', String(b === i))); }
-      if (c) { state.color = c.dataset.tcolor; $$('[data-tcolor]', m.el).forEach((b) => { b.style.outline = b === c ? '3px solid var(--ink)' : ''; b.style.outlineOffset = '2px'; }); }
+      const i = e.target.closest('[data-icon]'); const c = e.target.closest('[data-tcolor]'); const pt = e.target.closest('[data-pat]');
+      if (i) { state.icon = i.dataset.icon; $$('[data-icon]', m.el).forEach((b) => b.setAttribute('aria-pressed', String(b === i))); paintPatterns(); }
+      if (c) { state.color = c.dataset.tcolor; $$('[data-tcolor]', m.el).forEach((b) => { b.style.outline = b === c ? '3px solid var(--ink)' : ''; b.style.outlineOffset = '2px'; }); paintPatterns(); }
+      if (pt) { state.pattern = pt.dataset.pat; paintPatterns(); }
     });
   }
 
@@ -186,10 +222,10 @@
     const t = await api(`/api/arcade/themes/${id}`);
     const mine = t.mine;
     main.innerHTML = `<div class="hb-stack" style="--gap:24px"><a href="#/themes" class="hb-btn hb-btn--ghost hb-btn--sm" style="align-self:flex-start">← Thèmes</a>
-      <section class="theme-banner hb-stack" style="--tc:${esc(t.color)};--gap:18px">
+      <section class="theme-banner hb-stack" style="--tc:${esc(t.color)};--gap:18px">${patternLayer(t, 'pat-layer--banner')}
         <div class="hb-row" style="--gap:20px"><span class="theme-banner__icon">${esc(t.icon)}</span><div class="hb-stack hb-grow" style="--gap:6px">
           <h1>${esc(t.name)}</h1>${t.description ? `<p class="hb-soft">${esc(t.description)}</p>` : ''}
-          <div class="hb-row" style="--gap:6px"><span class="hb-chip">${HB.plural(t.question_count, 'question')}</span><span class="hb-chip">${HB.plural(t.questionnaires.length, 'questionnaire')}</span>
+          <div class="hb-row" style="--gap:6px"><a class="hb-chip" href="#/themes?cat=${esc(t.category)}" style="text-decoration:none">${catOf(t.category).icon} ${esc(catOf(t.category).label)}</a><span class="hb-chip">${HB.plural(t.question_count, 'question')}</span><span class="hb-chip">${HB.plural(t.questionnaires.filter((q) => q.status === 'approved').length, 'questionnaire')}</span>
             <span class="hb-chip">👥 ${HB.plural(t.players, 'joueur')}</span><span class="hb-chip">🎯 ${HB.plural(t.plays, 'défi')}</span>${t.creator ? `<span class="hb-chip">créé par ${esc(t.creator)}</span>` : ''}</div></div>
           ${t.can_edit ? `<div class="hb-row"><button class="hb-btn hb-btn--sm" id="edit-theme">Modifier</button>${t.can_moderate ? '<button class="hb-btn hb-btn--sm hb-btn--ghost" id="del-theme">Supprimer</button>' : ''}</div>` : ''}</div>
         <div class="hb-row" style="--gap:14px;align-items:center">
@@ -198,17 +234,20 @@
           <a class="hb-btn hb-btn--primary hb-btn--lg" ${t.question_count >= 3 ? `href="#/duel?theme=${t.id}"` : 'aria-disabled="true" title="3 questions minimum pour un duel"'}>⚔️ Duel</a>
           ${t.question_count >= 3 ? `<a class="hb-btn hb-btn--lg" href="#/duel?theme=${t.id}&ami=1">🤝 Défier un ami</a>` : ''}
           ${mine && mine.in_progress ? `<a class="hb-btn hb-btn--lg" href="#/defi/${mine.in_progress.id}">Reprendre (${mine.in_progress.current_index}/${mine.in_progress.question_count})</a>` : ''}
-          <a class="hb-btn hb-btn--quiet" href="#/creer?theme=${t.id}">✍️ Écrire un questionnaire</a></div></section>
+          <a class="hb-btn hb-btn--quiet" href="#/creer?theme=${t.id}">✍️ Écrire un questionnaire</a>
+          ${logged() ? '<button class="hb-btn hb-btn--quiet" id="import" title="Fichier JSON ou CSV (même format que l\'export de la bibliothèque de quiz)">⬆ Importer</button><input type="file" id="import-file" accept=".json,.csv" hidden>' : ''}</div></section>
       <div class="hb-split"><div class="hb-stack" style="--gap:18px">
         <section class="hb-card hb-stack"><div class="hb-row hb-row--between"><h3>🏆 Classement</h3><div class="hb-seg" id="lb-tabs">
           ${[...PERIODS, ['level', '🎖 Niveaux'], ['fast', '⚡ Fast run']].map(([k, l], i) => `<button data-p="${k}" aria-pressed="${i === 0}">${l}</button>`).join('')}</div></div>
           <div class="tab-panel" id="lb"></div></section>
         <section class="hb-card hb-stack"><h3>📚 Questionnaires</h3>
-          ${t.questionnaires.length ? `<ul class="hb-list">${t.questionnaires.map((q) => `<li><div class="hb-grow"><div class="hb-row" style="--gap:8px"><strong>${esc(q.title)}</strong>${q.is_official ? '<span class="hb-chip hb-chip--ok hb-badge-official"> officiel</span>' : ''}</div>
+          ${t.questionnaires.length ? `<ul class="hb-list">${t.questionnaires.map((q) => `<li><div class="hb-grow"><div class="hb-row" style="--gap:8px"><strong>${esc(q.title)}</strong>${q.is_official ? '<span class="hb-chip hb-chip--ok hb-badge-official"> officiel</span>' : ''}${statusChip(q)}</div>
+              ${q.status === 'rejected' && q.review_note ? `<div class="hb-small" style="color:var(--ko)">Refusé : ${esc(q.review_note)}</div>` : ''}
               <div class="hb-muted hb-small">${HB.plural(q.question_count, 'question')} · par ${q.author ? `<a href="#/joueur/${encodeURIComponent(q.author)}">${esc(q.author)}</a>` : 'compte supprimé'} · ${HB.relTime(q.created_at)}</div></div>
-              <div class="hb-row" style="--gap:6px"><button class="hb-btn hb-btn--sm" data-play-qn="${q.id}">Jouer</button>
-              ${t.can_moderate ? `<button class="hb-btn hb-btn--sm hb-btn--quiet" data-official="${q.id}" data-v="${!q.is_official}">${q.is_official ? 'Retirer « officiel »' : '✔ Officialiser'}</button>` : ''}
-              ${(logged() && q.created_by === me.id) || t.can_moderate ? `<a class="hb-btn hb-btn--sm hb-btn--ghost" href="#/questionnaire/${q.id}">Modifier</a><button class="hb-btn hb-btn--sm hb-btn--ghost" data-del-qn="${q.id}" aria-label="Supprimer">🗑</button>` : ''}</div></li>`).join('')}</ul>`
+              <div class="hb-row" style="--gap:6px">${q.status === 'approved' ? `<button class="hb-btn hb-btn--sm" data-play-qn="${q.id}">Jouer</button>` : ''}
+              ${t.can_moderate && q.status === 'pending' ? '<a class="hb-btn hb-btn--sm hb-btn--accent" href="#/moderation">Relire</a>' : ''}
+              ${t.can_moderate && q.status === 'approved' ? `<button class="hb-btn hb-btn--sm hb-btn--quiet" data-official="${q.id}" data-v="${!q.is_official}">${q.is_official ? 'Retirer « officiel »' : '✔ Officialiser'}</button>` : ''}
+              ${(logged() && q.created_by === me.id) || t.can_moderate ? `<a class="hb-btn hb-btn--sm hb-btn--ghost" href="/api/arcade/questionnaires/${q.id}/export" download title="Exporter en JSON">⬇</a><a class="hb-btn hb-btn--sm hb-btn--ghost" href="#/questionnaire/${q.id}">Modifier</a><button class="hb-btn hb-btn--sm hb-btn--ghost" data-del-qn="${q.id}" aria-label="Supprimer">🗑</button>` : ''}</div></li>`).join('')}</ul>`
             : `<div class="hb-empty"><div class="hb-empty__icon">✍️</div>Pas encore de questions dans ce thème.<br><a href="#/creer?theme=${t.id}">Écris le premier questionnaire</a> et deviens expert du thème.</div>`}</section></div>
         <aside class="hb-stack" style="--gap:18px">
           ${mine ? `<section class="hb-card hb-stack"><h3>Ma progression</h3>${themeLevelBlock(mine.level, t.color)}<div class="hb-row" style="--gap:16px"><span class="hb-ring" style="--v:${mine.coverage};--size:88px;--c:${esc(t.color)};font-size:1.2rem">${mine.coverage}%</span>
@@ -260,6 +299,23 @@
       } catch (err) { toast(err.message, 'error'); }
     });
     if ($('#edit-theme')) $('#edit-theme').addEventListener('click', () => openThemeModal(t));
+    if ($('#import')) {
+      $('#import').addEventListener('click', () => $('#import-file').click());
+      $('#import-file').addEventListener('change', async (e) => {
+        const file = e.target.files[0];
+        e.target.value = '';
+        if (!file) return;
+        try {
+          const r = await api(`/api/arcade/themes/${t.id}/import`, { method: 'POST',
+            body: { format: /\.csv$/i.test(file.name) ? 'csv' : 'json', content: await file.text(), title: file.name.replace(/\.(csv|json)$/i, '') } });
+          toast(`${HB.plural(r.question_count, 'question')} importée${r.question_count > 1 ? 's' : ''} en ${HB.plural(r.questionnaires.length, 'questionnaire')}`
+            + `${r.skipped ? ` (${r.skipped} non notée${r.skipped > 1 ? 's' : ''} ignorée${r.skipped > 1 ? 's' : ''})` : ''}`
+            + `${r.status === 'pending' ? ' : en attente de validation par un prof.' : '.'}`, 'ok');
+          announceAchievements(r.achievements);
+          route();
+        } catch (err) { toast(err.message, 'error'); }
+      });
+    }
     if ($('#del-theme')) $('#del-theme').addEventListener('click', async () => {
       if (!(await HB.confirm(`Supprimer le thème « ${t.name} », ses questionnaires et ses classements ?`, { confirmLabel: 'Supprimer', danger: true }))) return;
       try { await api(`/api/arcade/themes/${t.id}`, { method: 'DELETE' }); toast('Thème supprimé', 'ok'); location.hash = '#/themes'; } catch (err) { toast(err.message, 'error'); }
@@ -406,13 +462,54 @@
   }
 
   // ================================================================ QUESTIONNAIRES
+  // ================================================================ MODÉRATION (profs, admin)
+  async function renderModeration() {
+    if (!staff()) { main.innerHTML = '<div class="hb-empty"><div class="hb-empty__icon">🛡️</div>Réservé aux profs.<br><a href="#/">Retour</a></div>'; return; }
+    const { pending, recent } = await api('/api/arcade/moderation');
+    const qView = (q, i) => `<li><span class="hb-chip">${i + 1}</span><div class="hb-grow"><strong>${esc(q.q)}</strong>
+      <div class="hb-small hb-muted">${HB.TYPE_ICONS[q.type] || ''} ${esc(q.typeLabel || q.type)}${q.choices ? ' · ' + q.choices.map(esc).join(' / ') : ''} · ${q.time} s</div>
+      <div class="hb-small" style="color:var(--ok);font-weight:700">✔ ${esc(q.answer)}</div></div></li>`;
+    main.innerHTML = `<div class="hb-container--narrow hb-stack" style="--gap:20px;margin:0 auto"><a href="#/" class="hb-btn hb-btn--ghost hb-btn--sm" style="align-self:flex-start">← Arcade</a>
+      <div class="hb-row hb-row--between"><h1>🛡️ Contributions à valider</h1><span class="hb-chip hb-num">${pending.length}</span></div>
+      <p class="hb-soft">Les questionnaires des joueurs n'entrent dans les défis et les duels qu'une fois validés. Vérifie l'exactitude des réponses et le ton ; en cas de refus, explique à l'auteur quoi corriger.</p>
+      ${pending.length ? pending.map((p) => `<section class="hb-card hb-stack" data-qn="${p.id}">
+        <div class="hb-row hb-row--between" style="align-items:flex-start"><div class="hb-stack" style="--gap:4px"><h3>${esc(p.title)}</h3>
+          <div class="hb-row hb-small hb-muted" style="--gap:6px"><a href="#/theme/${p.theme_id}">${esc(p.icon)} ${esc(p.theme_name)}</a> · par ${p.author ? `<a href="#/joueur/${encodeURIComponent(p.author)}">${esc(p.author)}</a>` : 'compte supprimé'}
+            ${p.author_approved ? `(${HB.plural(p.author_approved, 'questionnaire')} déjà validé${p.author_approved > 1 ? 's' : ''})` : '(première contribution)'} · ${HB.relTime(p.submitted_at)}</div></div>
+          <span class="hb-chip">${HB.plural(p.questions.length, 'question')}</span></div>
+        <ul class="hb-list">${p.questions.map(qView).join('')}</ul>
+        <div class="hb-row" style="justify-content:flex-end"><a class="hb-btn hb-btn--ghost" href="#/questionnaire/${p.id}">Corriger</a>
+          <button class="hb-btn hb-btn--quiet" data-reject="${p.id}">✕ Refuser</button><button class="hb-btn hb-btn--accent" data-approve="${p.id}">✔ Valider</button></div></section>`).join('')
+        : '<div class="hb-empty"><div class="hb-empty__icon">🎉</div>Rien à valider pour l\'instant.</div>'}
+      ${recent.length ? `<section class="hb-card"><h3 style="margin-bottom:6px">Décisions récentes</h3><ul class="hb-list">${recent.map((r) => `<li>${r.status === 'approved' ? '<span class="hb-chip hb-chip--ok">✔</span>' : r.status === 'rejected' ? '<span class="hb-chip hb-chip--ko">✕</span>' : '<span class="hb-chip hb-chip--warn">⏳</span>'}
+        <div class="hb-grow"><strong>${esc(r.title)}</strong><div class="hb-muted hb-small">${esc(r.icon)} ${esc(r.theme_name)} · ${esc(r.author || '—')} · par ${esc(r.reviewer || '—')} ${HB.relTime(r.reviewed_at)}${r.review_note ? ` · « ${esc(r.review_note)} »` : ''}</div></div></li>`).join('')}</ul></section>` : ''}</div>`;
+    main.firstElementChild.addEventListener('click', async (e) => {
+      const ok = e.target.closest('[data-approve]'); const ko = e.target.closest('[data-reject]');
+      if (ok) {
+        ok.disabled = true;
+        try { await api(`/api/arcade/questionnaires/${ok.dataset.approve}/review`, { method: 'POST', body: { decision: 'approve' } }); toast('Validé : ses questions entrent dans les défis', 'ok'); meta.pending_reviews = Math.max(0, (meta.pending_reviews || 1) - 1); route(); }
+        catch (err) { ok.disabled = false; toast(err.message, 'error'); }
+      }
+      if (ko) {
+        const m = HB.modal({ title: 'Refuser ce questionnaire', html: `<label class="hb-field"><span class="hb-label">Message pour l'auteur</span>
+            <textarea class="hb-textarea" id="note" rows="4" maxlength="500" placeholder="Ex. la question 3 a deux bonnes réponses possibles…"></textarea></label>`,
+          actions: [{ label: 'Annuler', kind: 'quiet' }, { label: 'Refuser', kind: 'primary', onClick: async (close, btn) => {
+            btn.disabled = true;
+            try { await api(`/api/arcade/questionnaires/${ko.dataset.reject}/review`, { method: 'POST', body: { decision: 'reject', note: $('#note', m.el).value } }); close(); toast('Refusé, l\'auteur verra ton message', 'ok'); meta.pending_reviews = Math.max(0, (meta.pending_reviews || 1) - 1); route(); }
+            catch (err) { btn.disabled = false; toast(err.message, 'error'); }
+          } }] });
+      }
+    });
+  }
+
   async function renderMine() {
     if (!requireLogin()) { main.innerHTML = ''; return; }
     const list = await api('/api/arcade/questionnaires/mine');
     main.innerHTML = `<div class="hb-stack" style="--gap:20px"><a href="#/" class="hb-btn hb-btn--ghost hb-btn--sm" style="align-self:flex-start">← Arcade</a>
       <div class="hb-row hb-row--between"><h1>Mes questionnaires</h1><a class="hb-btn hb-btn--primary" href="#/creer">✍️ Nouveau questionnaire</a></div>
       ${list.length ? `<div class="hb-card" style="--pad:6px 18px"><ul class="hb-list">${list.map((q) => `<li><span class="hb-theme__icon" style="--tc:${esc(q.color)};width:44px;height:44px;font-size:1.3rem">${esc(q.icon)}</span>
-        <div class="hb-grow"><strong>${esc(q.title)}</strong> ${q.is_official ? '<span class="hb-chip hb-chip--ok">✔ officiel</span>' : ''}<div class="hb-muted hb-small"><a href="#/theme/${q.theme_id}">${esc(q.theme_name)}</a> · ${HB.plural(q.question_count, 'question')} · ${HB.plural(q.times_answered, 'réponse')} de joueurs</div></div>
+        <div class="hb-grow"><strong>${esc(q.title)}</strong> ${q.is_official ? '<span class="hb-chip hb-chip--ok">✔ officiel</span>' : ''} ${statusChip(q)}
+        ${q.status === 'rejected' && q.review_note ? `<div class="hb-small" style="color:var(--ko)">Refusé : ${esc(q.review_note)} — corrige-le puis enregistre pour le renvoyer.</div>` : ''}<div class="hb-muted hb-small"><a href="#/theme/${q.theme_id}">${esc(q.theme_name)}</a> · ${HB.plural(q.question_count, 'question')} · ${HB.plural(q.times_answered, 'réponse')} de joueurs</div></div>
         <a class="hb-btn hb-btn--sm" href="#/questionnaire/${q.id}">Modifier</a></li>`).join('')}</ul></div>`
         : '<div class="hb-empty"><div class="hb-empty__icon">✍️</div>Tu n\'as encore rien publié. Écris un questionnaire : tu deviendras expert de son thème.</div>'}</div>`;
   }
@@ -428,7 +525,8 @@
       <section class="hb-card hb-card--sticker hb-stack"><div class="hb-row" style="align-items:flex-end">
         <label class="hb-field hb-grow"><span class="hb-label">Titre</span><input class="hb-input" id="title" maxlength="100" value="${esc(qn ? qn.title : '')}" placeholder="Ex. Capitales d'Europe"></label>
         <label class="hb-field"><span class="hb-label">Thème</span><select class="hb-select" id="theme" ${qn ? 'disabled' : ''}>${themes.map((t) => `<option value="${t.id}" ${t.id === selected ? 'selected' : ''}>${esc(t.icon)} ${esc(t.name)}</option>`).join('')}</select></label></div>
-        <p class="hb-hint">Les questions rejoignent la réserve du thème : chaque défi en pioche au hasard. Vérifie bien tes réponses, la communauté compte sur toi !</p></section>
+        <p class="hb-hint">Les questions rejoignent la réserve du thème : chaque défi en pioche au hasard. Vérifie bien tes réponses, la communauté compte sur toi !
+          ${staff() ? '' : '<br>Un prof relit chaque questionnaire (et chaque modification) avant qu\'il entre dans les défis et les duels.'}</p></section>
       <div id="editor"></div>
       <div class="hb-row" style="justify-content:flex-end"><button class="hb-btn hb-btn--accent hb-btn--lg" id="publish">${qn ? 'Enregistrer' : '🚀 Publier'}</button></div></div>`;
     const editor = HB.questionEditor($('#editor'), qn ? qn.questions : [{ type: 'qcm', q: '', choices: ['', '', '', ''], correct: [0], time: 20 }],
@@ -436,10 +534,10 @@
     $('#publish').addEventListener('click', async () => {
       const body = { title: $('#title').value, theme_id: Number($('#theme').value), questions: editor.get() };
       try {
-        if (qn) await api(`/api/arcade/questionnaires/${qn.id}`, { method: 'PUT', body });
-        else announceAchievements((await api('/api/arcade/questionnaires', { method: 'POST', body })).achievements);
-        toast(qn ? 'Questionnaire enregistré' : 'Publié ! Tu es désormais expert de ce thème 🎓', 'ok');
-        if (!qn) HB.confetti(80);
+        const r = qn ? await api(`/api/arcade/questionnaires/${qn.id}`, { method: 'PUT', body }) : await api('/api/arcade/questionnaires', { method: 'POST', body });
+        if (r.status === 'pending') toast(qn ? 'Enregistré et renvoyé en validation : un prof va le relire.' : 'Envoyé ! Un prof va le relire avant qu\'il entre dans les défis.', 'ok');
+        else { toast(qn ? 'Questionnaire enregistré' : 'Publié ! Tu es désormais expert de ce thème 🎓', 'ok'); if (!qn) HB.confetti(80); }
+        announceAchievements(r.achievements);
         location.hash = `#/theme/${body.theme_id}`;
       } catch (err) { toast(err.message, 'error'); }
     });

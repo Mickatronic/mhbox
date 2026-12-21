@@ -157,9 +157,20 @@ Les connexions ratées sont limitées (10 par quart d'heure et par adresse IP).
 
 ### Arcade (`/arcade`, comptes joueurs)
 
-- **Thèmes** créés par la communauté, alimentés par des **questionnaires** (types notés
-  uniquement). L'auteur devient *expert* du thème ; un prof peut officialiser un questionnaire,
-  désigner des experts et modérer.
+- **Thèmes** créés par la communauté, avec une identité visuelle : icône, couleur, **catégorie**
+  (Sciences, Histoire & géo, Sport…, filtre sur l'accueil et la liste des thèmes) et **motif** de
+  bannière (pois, quadrillage, rayures, vagues, icône, confettis). Ils sont alimentés par des
+  **questionnaires** (types notés uniquement) ; un prof peut officialiser un questionnaire, désigner
+  des experts et modérer.
+- **Validation des contributions** : le questionnaire d'un joueur (et chacune de ses
+  modifications) attend la relecture d'un prof avant d'entrer dans les défis et les duels
+  (`/arcade#/moderation`, compteur sur l'accueil). Un refus doit être motivé : l'auteur voit le
+  message, corrige et renvoie. Validé, l'auteur devient *expert* du thème. Les questionnaires des
+  profs et de l'admin sont validés d'office.
+- **Import / export** : bouton « ⬆ Importer » d'un thème (JSON MHBox ou ancien Quorio, CSV du
+  tableur, mêmes formats que la bibliothèque de quiz). Au-delà de 50 questions le fichier est
+  découpé en plusieurs questionnaires ; les types non notés sont ignorés. Chaque questionnaire
+  s'exporte en JSON (ou CSV avec `?format=csv`) par son auteur ou un prof.
 - **Défis** de 5 à 15 questions (ou un questionnaire précis) : les questions jamais vues passent
   en premier. Points en ligne = 100 + bonus de rapidité jusqu'à 100, **×0,5 si la question a déjà
   été vue** ; une réponse hors délai vaut 0. Recharger la page ne relance pas le chrono.

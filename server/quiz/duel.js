@@ -62,7 +62,7 @@ function createDuel(io) {
   const themeOf = (id) => one('SELECT id, name, icon, color FROM themes WHERE id = $1', [asId(id)]);
   async function poolSize(themeId) {
     return (await one(`SELECT COUNT(*) AS n FROM questionnaire_questions qq JOIN questionnaires q ON q.id = qq.questionnaire_id
-                       WHERE q.theme_id = $1`, [themeId])).n;
+                       WHERE q.theme_id = $1 AND q.status = 'approved'`, [themeId])).n;
   }
 
   // Questions d'un duel entre humains ou contre le robot : les moins vues par les joueurs d'abord.
@@ -70,7 +70,7 @@ function createDuel(io) {
     const rows = await all(`SELECT qq.id, qq.data, qq.time_limit,
                               COALESCE((SELECT SUM(s.seen_count) FROM user_seen_questions s WHERE s.question_id = qq.id AND s.user_id = ANY($2)), 0) AS seen
                             FROM questionnaire_questions qq JOIN questionnaires q ON q.id = qq.questionnaire_id
-                            WHERE q.theme_id = $1`, [themeId, userIds]);
+                            WHERE q.theme_id = $1 AND q.status = 'approved'`, [themeId, userIds]);
     return shuffle(rows).sort((a, b) => a.seen - b.seen).slice(0, CFG.questions);
   }
 
@@ -82,7 +82,8 @@ function createDuel(io) {
     for (const c of cands.slice(0, 6)) {
       const answers = await all(`SELECT a.position, a.ratio, a.is_correct, a.response_ms, qq.id, qq.data, qq.time_limit
                                  FROM challenge_answers a JOIN questionnaire_questions qq ON qq.id = a.question_id
-                                 WHERE a.attempt_id = $1 ORDER BY a.position LIMIT $2`, [c.id, CFG.questions]);
+                                 JOIN questionnaires q ON q.id = qq.questionnaire_id
+                                 WHERE a.attempt_id = $1 AND q.status = 'approved' ORDER BY a.position LIMIT $2`, [c.id, CFG.questions]);
       if (answers.length < CFG.minQuestions) continue; // questions supprimées depuis
       const owner = await profileOf(c.user_id, themeId);
       if (owner) return { owner, attemptId: c.id, answers };

@@ -41,6 +41,15 @@ async function playChallenge(c, themeId, count, good = true) {
   return { id, last };
 }
 
+// Les questionnaires des joueurs passent en validation : l'admin valide tout ce qui attend.
+async function approveAll() {
+  const admin = client();
+  await admin.post('/api/auth/login', { login: 'admin', password: process.env.ADMIN_PASSWORD || 'changeme123' });
+  const { pending } = (await admin.get('/api/arcade/moderation')).body;
+  for (const q of pending) await admin.post(`/api/arcade/questionnaires/${q.id}/review`, { decision: 'approve' });
+  return pending.length;
+}
+
 async function main() {
   console.log('▶ Succès à la publication');
   const P = client();
@@ -48,7 +57,10 @@ async function main() {
   await P.post('/api/auth/register', { username: name, password: 'motdepasse1' });
   const theme = (await P.post('/api/arcade/themes', { name: `Progression ${uniq()}`, icon: '🧪', color: '#9B5CFF' })).body;
   const pub = await P.post('/api/arcade/questionnaires', { theme_id: theme.id, title: 'Dix', questions: QS });
-  check(pub.status === 201 && keys(pub.body.achievements).includes('author'), 'publier un questionnaire débloque « Auteur »');
+  check(pub.status === 201 && pub.body.status === 'pending' && !keys(pub.body.achievements).includes('author'), 'questionnaire de joueur : en attente, pas encore « Auteur »');
+  await approveAll();
+  const afterReview = (await P.get(`/api/arcade/profile/${name}`)).body;
+  check(afterReview.achievements.find((a) => a.key === 'author').unlocked_at, 'validé par un prof : « Auteur » débloqué');
 
   console.log('▶ Défi parfait : niveau du thème et succès');
   const { id, last } = await playChallenge(P, theme.id, 10);

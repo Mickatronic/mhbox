@@ -13,6 +13,14 @@ const { levelInfo, themeLevelInfo, streakOf } = P;
 
 const route = (fn) => (req, res, next) => Promise.resolve(fn(req, res, next)).catch(next);
 const COLOR_RE = /^#[0-9a-fA-F]{6}$/;
+// Identité visuelle des thèmes : catégorie (pour ranger l'arcade) et motif de fond de la bannière.
+const CATEGORIES = [
+  ['sciences', '🔬', 'Sciences'], ['histoire-geo', '🌍', 'Histoire & géo'], ['culture', '🎭', 'Arts & culture'],
+  ['divertissement', '🎬', 'Cinéma, musique & jeux'], ['sport', '⚽', 'Sport'], ['tech', '💻', 'Tech & numérique'],
+  ['langues', '🗣️', 'Langues'], ['nature', '🌱', 'Nature & animaux'], ['scolaire', '📚', 'Scolaire'], ['divers', '✨', 'Divers'],
+].map(([key, icon, label]) => ({ key, icon, label }));
+const PATTERNS = ['dots', 'grid', 'diagonal', 'waves', 'emoji', 'confetti'];
+const IMPORT_CHUNK = 50; // questions par questionnaire : un gros fichier importé est découpé
 const LATE_GRACE_MS = 2500;
 const isStaff = (req) => Boolean(req.session && isStaffRole(req.session.role));
 const me = (req) => (req.session && req.session.userId) || null;
@@ -76,7 +84,7 @@ function createArcade() {
       (SELECT 'questionnaire', q.created_at, u.username, u.avatar, u.color, t.id, t.name, t.icon, t.color, NULL, NULL,
               (SELECT COUNT(*)::int FROM questionnaire_questions WHERE questionnaire_id = q.id), q.title
          FROM questionnaires q JOIN users u ON u.id = q.created_by JOIN themes t ON t.id = q.theme_id
-        ORDER BY q.created_at DESC LIMIT 15)
+        WHERE q.status = 'approved' ORDER BY COALESCE(q.reviewed_at, q.created_at) DESC LIMIT 15)
       UNION ALL
       (SELECT 'theme', t.created_at, u.username, u.avatar, u.color, t.id, t.name, t.icon, t.color, NULL, NULL, NULL, NULL
          FROM themes t JOIN users u ON u.id = t.created_by ORDER BY t.created_at DESC LIMIT 10)
@@ -99,30 +107,36 @@ function createArcade() {
   // =================================================================
   // THÈMES
   // =================================================================
+  router.get('/meta', route(async (req, res) => {
+    const pending = isStaff(req) ? (await one("SELECT COUNT(*) AS n FROM questionnaires WHERE status = 'pending'")).n : null;
+    res.json({ categories: CATEGORIES, patterns: PATTERNS, pending_reviews: pending });
+  }));
+
   router.get('/themes', route(async (req, res) => {
     const uid = me(req);
     res.json(await all(`
-      SELECT t.id, t.name, t.description, t.icon, t.color, t.created_at,
-        (SELECT COUNT(*) FROM questionnaire_questions qq JOIN questionnaires q ON q.id = qq.questionnaire_id WHERE q.theme_id = t.id) AS question_count,
-        (SELECT COUNT(*) FROM questionnaires q WHERE q.theme_id = t.id) AS questionnaire_count,
-        (SELECT COUNT(*) FROM questionnaires q WHERE q.theme_id = t.id AND q.is_official) AS official_count,
+      SELECT t.id, t.name, t.description, t.icon, t.color, t.category, t.pattern, t.created_at,
+        (SELECT COUNT(*) FROM questionnaire_questions qq JOIN questionnaires q ON q.id = qq.questionnaire_id WHERE q.theme_id = t.id AND q.status = 'approved') AS question_count,
+        (SELECT COUNT(*) FROM questionnaires q WHERE q.theme_id = t.id AND q.status = 'approved') AS questionnaire_count,
+        (SELECT COUNT(*) FROM questionnaires q WHERE q.theme_id = t.id AND q.is_official AND q.status = 'approved') AS official_count,
         (SELECT COUNT(DISTINCT user_id) FROM challenge_attempts ca WHERE ca.theme_id = t.id AND ca.status = 'completed') AS player_count,
         (SELECT COUNT(*) FROM challenge_attempts ca WHERE ca.theme_id = t.id AND ca.status = 'completed' AND ca.completed_at > now() - interval '7 days') AS recent_plays,
         CASE WHEN $1::int IS NULL THEN NULL ELSE
           (SELECT COUNT(*) FROM user_seen_questions s JOIN questionnaire_questions qq ON qq.id = s.question_id
-             JOIN questionnaires q ON q.id = qq.questionnaire_id WHERE q.theme_id = t.id AND s.user_id = $1) END AS seen_count,
+             JOIN questionnaires q ON q.id = qq.questionnaire_id WHERE q.theme_id = t.id AND q.status = 'approved' AND s.user_id = $1) END AS seen_count,
         CASE WHEN $1::int IS NULL THEN NULL ELSE
           (SELECT MAX(score) FROM challenge_attempts ca WHERE ca.theme_id = t.id AND ca.user_id = $1 AND ca.status = 'completed') END AS my_best
       FROM themes t ORDER BY recent_plays DESC, question_count DESC, lower(t.name)`, [uid]));
   }));
 
   router.post('/themes', requireUser, route(async (req, res) => {
-    const { name, description, icon, color } = req.body || {};
+    const { name, description, icon, color, category, pattern } = req.body || {};
     const n = String(name || '').trim().slice(0, 60);
     if (n.length < 2) return res.status(400).json({ error: 'Donne un nom au thème (2 caractères minimum).' });
     try {
-      const t = await one('INSERT INTO themes (name, description, icon, color, created_by) VALUES ($1, $2, $3, $4, $5) RETURNING *',
-        [n, String(description || '').slice(0, 300), String(icon || '✨').slice(0, 8) || '✨', COLOR_RE.test(color || '') ? color : '#3D4BFF', me(req)]);
+      const t = await one('INSERT INTO themes (name, description, icon, color, created_by, category, pattern) VALUES ($1, $2, $3, $4, $5, $6, $7) RETURNING *',
+        [n, String(description || '').slice(0, 300), String(icon || '✨').slice(0, 8) || '✨', COLOR_RE.test(color || '') ? color : '#3D4BFF', me(req),
+          CATEGORIES.some((c) => c.key === category) ? category : 'divers', PATTERNS.includes(pattern) ? pattern : 'dots']);
       res.status(201).json(t);
     } catch (e) {
       if (!isUniqueViolation(e)) throw e;
@@ -134,20 +148,22 @@ function createArcade() {
     const t = await one(`SELECT t.*, u.username AS creator FROM themes t LEFT JOIN users u ON u.id = t.created_by WHERE t.id = $1`, [asId(req.params.id)]);
     if (!t) return res.status(404).json({ error: 'Thème introuvable.' });
     const uid = me(req);
-    const questionnaires = await all(`SELECT q.id, q.title, q.is_official, q.created_at, q.created_by, u.username AS author, u.avatar AS author_avatar,
+    // Les questionnaires en attente ou refusés ne sont visibles que de leur auteur et des profs.
+    const questionnaires = await all(`SELECT q.id, q.title, q.is_official, q.status, q.review_note, q.created_at, q.created_by, u.username AS author, u.avatar AS author_avatar,
                                         (SELECT COUNT(*) FROM questionnaire_questions WHERE questionnaire_id = q.id) AS question_count
                                       FROM questionnaires q LEFT JOIN users u ON u.id = q.created_by
-                                      WHERE q.theme_id = $1 ORDER BY q.is_official DESC, q.created_at DESC`, [t.id]);
+                                      WHERE q.theme_id = $1 AND (q.status = 'approved' OR q.created_by = $2 OR $3)
+                                      ORDER BY (q.status = 'approved') DESC, q.is_official DESC, q.created_at DESC`, [t.id, uid, isStaff(req)]);
     const experts = await all(`SELECT u.id, u.username, u.avatar, u.color, e.tagged_by FROM theme_experts e JOIN users u ON u.id = e.user_id
                                WHERE e.theme_id = $1 ORDER BY e.tagged_by DESC, lower(u.username)`, [t.id]);
-    const questionCount = questionnaires.reduce((s, q) => s + q.question_count, 0);
+    const questionCount = questionnaires.filter((q) => q.status === 'approved').reduce((s, q) => s + q.question_count, 0);
     const stats = await one(`SELECT COUNT(*) AS plays, COUNT(DISTINCT user_id) AS players FROM challenge_attempts WHERE theme_id = $1 AND status = 'completed'`, [t.id]);
     let mine = null;
     if (uid) {
       const m = await one(`SELECT COUNT(*) AS attempts, COALESCE(SUM(score), 0) AS xp, MAX(score) AS best FROM challenge_attempts
                            WHERE theme_id = $1 AND user_id = $2 AND status = 'completed'`, [t.id, uid]);
       const seen = await one(`SELECT COUNT(*) AS n FROM user_seen_questions s JOIN questionnaire_questions qq ON qq.id = s.question_id
-                              JOIN questionnaires q ON q.id = qq.questionnaire_id WHERE q.theme_id = $1 AND s.user_id = $2`, [t.id, uid]);
+                              JOIN questionnaires q ON q.id = qq.questionnaire_id WHERE q.theme_id = $1 AND q.status = 'approved' AND s.user_id = $2`, [t.id, uid]);
       const inProgress = await one(`SELECT id, current_index, question_count FROM challenge_attempts
                                     WHERE theme_id = $1 AND user_id = $2 AND status = 'in_progress' ORDER BY started_at DESC LIMIT 1`, [t.id, uid]);
       mine = { ...m, level: themeLevelInfo(m.xp), seen: seen.n, coverage: questionCount ? Math.round((100 * seen.n) / questionCount) : 0, in_progress: inProgress,
@@ -161,12 +177,13 @@ function createArcade() {
     const t = await one('SELECT * FROM themes WHERE id = $1', [asId(req.params.id)]);
     if (!t) return res.status(404).json({ error: 'Thème introuvable.' });
     if (t.created_by !== me(req) && !isStaff(req)) return res.status(403).json({ error: 'Seul le créateur du thème ou un prof peut le modifier.' });
-    const { name, description, icon, color } = req.body || {};
+    const { name, description, icon, color, category, pattern } = req.body || {};
     try {
-      res.json(await one('UPDATE themes SET name = $1, description = $2, icon = $3, color = $4 WHERE id = $5 RETURNING *', [
+      res.json(await one('UPDATE themes SET name = $1, description = $2, icon = $3, color = $4, category = $5, pattern = $6 WHERE id = $7 RETURNING *', [
         String(name === undefined ? t.name : name).trim().slice(0, 60) || t.name,
         String(description === undefined ? t.description : description).slice(0, 300),
-        String(icon || t.icon).slice(0, 8), COLOR_RE.test(color || '') ? color : t.color, t.id]));
+        String(icon || t.icon).slice(0, 8), COLOR_RE.test(color || '') ? color : t.color,
+        CATEGORIES.some((c) => c.key === category) ? category : t.category, PATTERNS.includes(pattern) ? pattern : t.pattern, t.id]));
     } catch (e) {
       if (!isUniqueViolation(e)) throw e;
       res.status(409).json({ error: 'Ce thème existe déjà.' });
@@ -257,8 +274,22 @@ function createArcade() {
     if (extra.length) await client.query('DELETE FROM questionnaire_questions WHERE id = ANY($1)', [extra]);
   }
 
+  // Crée un questionnaire : validé d'office pour un prof ou l'admin (qui devient expert du thème),
+  // en attente de validation pour un joueur.
+  async function createQuestionnaire(client, req, themeId, title, parsed) {
+    const status = isStaff(req) ? 'approved' : 'pending';
+    const row = (await client.query(`INSERT INTO questionnaires (theme_id, created_by, title, status, reviewed_by, reviewed_at)
+                                     VALUES ($1, $2, $3, $4, $5, $6) RETURNING *`,
+    [themeId, me(req), title, status, status === 'approved' ? me(req) : null, status === 'approved' ? new Date() : null])).rows[0];
+    await saveQuestions(client, row.id, parsed);
+    if (status === 'approved') {
+      await client.query(`INSERT INTO theme_experts (user_id, theme_id, tagged_by) VALUES ($1, $2, 'auto') ON CONFLICT DO NOTHING`, [me(req), themeId]);
+    }
+    return row;
+  }
+
   router.get('/questionnaires/mine', requireUser, route(async (req, res) => {
-    res.json(await all(`SELECT q.id, q.title, q.is_official, q.created_at, q.theme_id, t.name AS theme_name, t.icon, t.color,
+    res.json(await all(`SELECT q.id, q.title, q.is_official, q.status, q.review_note, q.reviewed_at, q.created_at, q.theme_id, t.name AS theme_name, t.icon, t.color,
                           (SELECT COUNT(*) FROM questionnaire_questions WHERE questionnaire_id = q.id) AS question_count,
                           (SELECT COUNT(*) FROM challenge_answers ca JOIN questionnaire_questions qq ON qq.id = ca.question_id WHERE qq.questionnaire_id = q.id) AS times_answered
                         FROM questionnaires q JOIN themes t ON t.id = q.theme_id WHERE q.created_by = $1 ORDER BY q.created_at DESC`, [me(req)]));
@@ -282,14 +313,8 @@ function createArcade() {
     if (!ttl) return res.status(400).json({ error: 'Donne un titre au questionnaire.' });
     let parsed;
     try { parsed = parseCommunityQuestions(questions); } catch (e) { return res.status(400).json({ error: e.message }); }
-    const qn = await tx(async (client) => {
-      const row = (await client.query('INSERT INTO questionnaires (theme_id, created_by, title) VALUES ($1, $2, $3) RETURNING *', [t.id, me(req), ttl])).rows[0];
-      await saveQuestions(client, row.id, parsed);
-      // L'auteur devient expert du thème.
-      await client.query(`INSERT INTO theme_experts (user_id, theme_id, tagged_by) VALUES ($1, $2, 'auto') ON CONFLICT DO NOTHING`, [me(req), t.id]);
-      return row;
-    });
-    res.status(201).json({ ...qn, achievements: await P.evaluate(me(req)) });
+    const qn = await tx((client) => createQuestionnaire(client, req, t.id, ttl, parsed));
+    res.status(201).json({ ...qn, achievements: qn.status === 'approved' ? await P.evaluate(me(req)) : [] });
   }));
 
   router.put('/questionnaires/:id', requireUser, route(async (req, res) => {
@@ -299,11 +324,16 @@ function createArcade() {
     const { title, questions } = req.body || {};
     let parsed;
     try { parsed = parseCommunityQuestions(questions); } catch (e) { return res.status(400).json({ error: e.message }); }
+    // Un joueur qui modifie son questionnaire le renvoie en validation ; un prof le garde validé.
+    // (Un prof qui corrige le questionnaire d'un joueur ne change pas son statut : il le valide à part.)
+    const status = !isStaff(req) ? 'pending' : qn.created_by === me(req) ? 'approved' : qn.status;
     await tx(async (client) => {
-      await client.query('UPDATE questionnaires SET title = $1 WHERE id = $2', [String(title || qn.title).trim().slice(0, 100) || qn.title, qn.id]);
+      await client.query(`UPDATE questionnaires SET title = $1, status = $2,
+                            submitted_at = CASE WHEN $2 = 'pending' AND status <> 'pending' THEN now() ELSE submitted_at END WHERE id = $3`,
+      [String(title || qn.title).trim().slice(0, 100) || qn.title, status, qn.id]);
       await saveQuestions(client, qn.id, parsed);
     });
-    res.json({ ok: true });
+    res.json({ ok: true, status });
   }));
 
   router.delete('/questionnaires/:id', requireUser, route(async (req, res) => {
@@ -315,11 +345,114 @@ function createArcade() {
   }));
 
   router.patch('/questionnaires/:id/official', requireStaff, route(async (req, res) => {
+    const cur = await one('SELECT status FROM questionnaires WHERE id = $1', [asId(req.params.id)]);
+    if (!cur) return res.status(404).json({ error: 'Questionnaire introuvable.' });
+    if (cur.status !== 'approved') return res.status(409).json({ error: 'Valide d\'abord ce questionnaire.' });
     const r = await one('UPDATE questionnaires SET is_official = $1 WHERE id = $2 RETURNING id, is_official', [Boolean((req.body || {}).is_official), asId(req.params.id)]);
-    if (!r) return res.status(404).json({ error: 'Questionnaire introuvable.' });
     const author = await one('SELECT created_by FROM questionnaires WHERE id = $1', [r.id]);
     if (r.is_official && author && author.created_by) await P.evaluate(author.created_by);
     res.json(r);
+  }));
+
+  // ---- Validation des contributions (profs et admin) ----
+  router.get('/moderation', requireStaff, route(async (req, res) => {
+    const list = await all(`SELECT q.id, q.title, q.submitted_at, q.created_at, q.theme_id, t.name AS theme_name, t.icon, t.color,
+                              u.username AS author, u.avatar AS author_avatar, u.color AS author_color,
+                              (SELECT COUNT(*) FROM questionnaires o WHERE o.created_by = q.created_by AND o.status = 'approved') AS author_approved
+                            FROM questionnaires q JOIN themes t ON t.id = q.theme_id LEFT JOIN users u ON u.id = q.created_by
+                            WHERE q.status = 'pending' ORDER BY q.submitted_at`);
+    for (const q of list) {
+      q.questions = (await all('SELECT data, time_limit FROM questionnaire_questions WHERE questionnaire_id = $1 ORDER BY position', [q.id]))
+        .map((r) => ({ ...fmt.toEditable(r), answer: S.correctAnswerDisplay(r.data), typeLabel: S.TYPE_LABELS[r.data.type] }));
+    }
+    const recent = await all(`SELECT q.id, q.title, q.status, q.review_note, q.reviewed_at, t.name AS theme_name, t.icon, u.username AS author, r.username AS reviewer
+                              FROM questionnaires q JOIN themes t ON t.id = q.theme_id LEFT JOIN users u ON u.id = q.created_by
+                              LEFT JOIN users r ON r.id = q.reviewed_by
+                              WHERE q.reviewed_at IS NOT NULL AND q.reviewed_by IS DISTINCT FROM q.created_by -- pas les validations d'office
+                              ORDER BY q.reviewed_at DESC LIMIT 10`);
+    res.json({ pending: list, recent });
+  }));
+
+  router.post('/questionnaires/:id/review', requireStaff, route(async (req, res) => {
+    const { decision, note } = req.body || {};
+    if (!['approve', 'reject'].includes(decision)) return res.status(400).json({ error: 'Décision attendue : approve ou reject.' });
+    const msg = String(note || '').trim().slice(0, 500);
+    if (decision === 'reject' && !msg) return res.status(400).json({ error: 'Explique à l\'auteur pourquoi le questionnaire est refusé.' });
+    const qn = await one('SELECT * FROM questionnaires WHERE id = $1', [asId(req.params.id)]);
+    if (!qn) return res.status(404).json({ error: 'Questionnaire introuvable.' });
+    const status = decision === 'approve' ? 'approved' : 'rejected';
+    await tx(async (client) => {
+      await client.query('UPDATE questionnaires SET status = $1, review_note = $2, reviewed_by = $3, reviewed_at = now() WHERE id = $4', [status, msg, me(req), qn.id]);
+      // L'auteur d'un questionnaire validé devient expert du thème.
+      if (status === 'approved' && qn.created_by) {
+        await client.query(`INSERT INTO theme_experts (user_id, theme_id, tagged_by) VALUES ($1, $2, 'auto') ON CONFLICT DO NOTHING`, [qn.created_by, qn.theme_id]);
+      }
+    });
+    if (status === 'approved' && qn.created_by) await P.evaluate(qn.created_by);
+    res.json({ ok: true, status });
+  }));
+
+  // ---- Import (JSON MHBox / ancien Quorio, ou CSV) et export d'un questionnaire ----
+  // Corps : { format: 'json' | 'csv', content, title? }. Un fichier de plus de 50 questions est découpé
+  // en plusieurs questionnaires ; les types non notés (nuage de mots, question ouverte) sont ignorés.
+  router.post('/themes/:id/import', requireUser, route(async (req, res) => {
+    const t = await one('SELECT id FROM themes WHERE id = $1', [asId(req.params.id)]);
+    if (!t) return res.status(404).json({ error: 'Thème introuvable.' });
+    const { format, content } = req.body || {};
+    let title = String((req.body || {}).title || '').trim();
+    const parsed = []; let skipped = 0;
+    try {
+      let raw;
+      if (format === 'csv') raw = fmt.csvToQuestions(String(content || ''));
+      else {
+        const data = typeof content === 'string' ? JSON.parse(content) : content;
+        if (!data || typeof data !== 'object') throw new Error('JSON invalide');
+        raw = Array.isArray(data) ? data : data.questions;
+        if (!Array.isArray(data) && data.title) title = String(data.title).trim();
+      }
+      if (!Array.isArray(raw) || !raw.length) throw new Error('aucune question trouvée');
+      if (raw.length > 500) throw new Error('500 questions au maximum par fichier');
+      raw.forEach((r, i) => {
+        const q = fmt.fromQuorio(r);
+        if (q && ['nuage_mots', 'question_ouverte'].includes(q.type)) { skipped++; return; }
+        try {
+          const p = fmt.parseQuestion(q);
+          parsed.push({ data: p.data, time_limit: Math.min(60, p.time_limit) });
+        } catch (e) { throw new Error(`question ${i + 1} : ${e.message}`); }
+      });
+      if (!parsed.length) throw new Error('aucune question notée (QCM, vrai/faux, texte, curseur, puzzle, association)');
+    } catch (e) {
+      return res.status(400).json({ error: `Fichier invalide : ${e.message}` });
+    }
+    title = (title || 'Questionnaire importé').slice(0, 90);
+    const parts = [];
+    for (let i = 0; i < parsed.length; i += IMPORT_CHUNK) parts.push(parsed.slice(i, i + IMPORT_CHUNK));
+    const created = await tx(async (client) => {
+      const out = [];
+      for (let k = 0; k < parts.length; k++) {
+        out.push(await createQuestionnaire(client, req, t.id, parts.length > 1 ? `${title} (${k + 1}/${parts.length})` : title, parts[k]));
+      }
+      return out;
+    });
+    res.status(201).json({
+      questionnaires: created.map((q) => ({ id: q.id, title: q.title, status: q.status })), question_count: parsed.length, skipped,
+      status: created[0].status, achievements: created[0].status === 'approved' ? await P.evaluate(me(req)) : [],
+    });
+  }));
+
+  router.get('/questionnaires/:id/export', requireUser, route(async (req, res) => {
+    const qn = await one('SELECT * FROM questionnaires WHERE id = $1', [asId(req.params.id)]);
+    if (!qn) return res.status(404).json({ error: 'Questionnaire introuvable.' });
+    if (!(await canEditQuestionnaire(req, qn))) return res.status(403).json({ error: 'Réservé à l\'auteur et aux profs.' });
+    const rows = await all('SELECT data, time_limit FROM questionnaire_questions WHERE questionnaire_id = $1 ORDER BY position', [qn.id]);
+    const base = qn.title.replace(/[^\p{L}\p{N} _-]/gu, '').trim().replace(/\s+/g, '_') || 'questionnaire';
+    if (req.query.format === 'csv') {
+      res.setHeader('Content-Type', 'text/csv; charset=utf-8');
+      res.setHeader('Content-Disposition', `attachment; filename="${encodeURIComponent(base)}.csv"`);
+      return res.send(fmt.questionsToCsv(rows));
+    }
+    res.setHeader('Content-Disposition', `attachment; filename="${encodeURIComponent(base)}.json"`);
+    res.json({ title: qn.title, questions: rows.map(fmt.toEditable) });
   }));
 
   // =================================================================
@@ -354,7 +487,7 @@ function createArcade() {
     const pool = await all(`SELECT qq.id, COALESCE(s.seen_count, 0) AS seen FROM questionnaire_questions qq
                             JOIN questionnaires q ON q.id = qq.questionnaire_id
                             LEFT JOIN user_seen_questions s ON s.question_id = qq.id AND s.user_id = $2
-                            WHERE q.theme_id = $1 AND ($3::int IS NULL OR q.id = $3)`, [theme.id, me(req), qnId]);
+                            WHERE q.theme_id = $1 AND q.status = 'approved' AND ($3::int IS NULL OR q.id = $3)`, [theme.id, me(req), qnId]);
     if (!pool.length) return res.status(400).json({ error: 'Ce thème ne contient encore aucune question. Crée le premier questionnaire !' });
     const unseen = shuffle(pool.filter((p) => p.seen === 0));
     const seen = shuffle(pool.filter((p) => p.seen > 0)).sort((a, b) => a.seen - b.seen);
@@ -444,9 +577,9 @@ function createArcade() {
     const xp = (await one("SELECT COALESCE(SUM(score), 0) AS xp FROM challenge_attempts WHERE user_id = $1 AND status = 'completed'", [me(req)])).xp;
     const before = levelInfo(xp - a.score);
     const after = levelInfo(xp);
-    const total = (await one(`SELECT COUNT(*) AS n FROM questionnaire_questions qq JOIN questionnaires q ON q.id = qq.questionnaire_id WHERE q.theme_id = $1`, [a.theme_id])).n;
+    const total = (await one(`SELECT COUNT(*) AS n FROM questionnaire_questions qq JOIN questionnaires q ON q.id = qq.questionnaire_id WHERE q.theme_id = $1 AND q.status = 'approved'`, [a.theme_id])).n;
     const seen = (await one(`SELECT COUNT(*) AS n FROM user_seen_questions s JOIN questionnaire_questions qq ON qq.id = s.question_id
-                             JOIN questionnaires q ON q.id = qq.questionnaire_id WHERE q.theme_id = $1 AND s.user_id = $2`, [a.theme_id, me(req)])).n;
+                             JOIN questionnaires q ON q.id = qq.questionnaire_id WHERE q.theme_id = $1 AND q.status = 'approved' AND s.user_id = $2`, [a.theme_id, me(req)])).n;
     const txp = await P.themeXp(me(req), a.theme_id);
     const themeAfter = themeLevelInfo(txp);
     res.json({ ...meta, answers, theme_rank: better.n + 1, personal_best: prevBest.best === null || a.score > prevBest.best,
@@ -467,8 +600,8 @@ function createArcade() {
     const themes = await all(`
       SELECT t.id, t.name, t.icon, t.color, SUM(ca.score)::int AS xp, MAX(ca.score) AS best, COUNT(*)::int AS attempts,
         (SELECT COUNT(*) FROM user_seen_questions us JOIN questionnaire_questions qq ON qq.id = us.question_id
-           JOIN questionnaires q ON q.id = qq.questionnaire_id WHERE q.theme_id = t.id AND us.user_id = $1) AS seen,
-        (SELECT COUNT(*) FROM questionnaire_questions qq JOIN questionnaires q ON q.id = qq.questionnaire_id WHERE q.theme_id = t.id) AS total,
+           JOIN questionnaires q ON q.id = qq.questionnaire_id WHERE q.theme_id = t.id AND q.status = 'approved' AND us.user_id = $1) AS seen,
+        (SELECT COUNT(*) FROM questionnaire_questions qq JOIN questionnaires q ON q.id = qq.questionnaire_id WHERE q.theme_id = t.id AND q.status = 'approved') AS total,
         EXISTS (SELECT 1 FROM theme_experts e WHERE e.theme_id = t.id AND e.user_id = $1) AS expert
       FROM challenge_attempts ca JOIN themes t ON t.id = ca.theme_id
       WHERE ca.user_id = $1 AND ca.status = 'completed' GROUP BY t.id ORDER BY xp DESC`, [u.id]);
@@ -483,7 +616,7 @@ function createArcade() {
                              WHERE me.user_id = $1 AND me.kind = 'human' ORDER BY d.created_at DESC LIMIT 8`, [u.id]);
     const authored = await all(`SELECT q.id, q.title, q.is_official, t.id AS theme_id, t.name AS theme_name, t.icon,
                                   (SELECT COUNT(*) FROM questionnaire_questions WHERE questionnaire_id = q.id) AS question_count
-                                FROM questionnaires q JOIN themes t ON t.id = q.theme_id WHERE q.created_by = $1 ORDER BY q.created_at DESC`, [u.id]);
+                                FROM questionnaires q JOIN themes t ON t.id = q.theme_id WHERE q.created_by = $1 AND q.status = 'approved' ORDER BY q.created_at DESC`, [u.id]);
     res.json({ ...publicUser(u), member_since: u.created_at, ...levelInfo(s.xp), global_rank: s.attempts ? rankRow.n + 1 : null,
       attempts: s.attempts, accuracy: s.answered ? Math.round((100 * s.correct) / s.answered) : null, streak: await streakOf(u.id),
       themes: themes.map((t) => ({ ...t, theme_level: themeLevelInfo(t.xp) })), experts: expertOnly, recent, authored, duels,
