@@ -115,6 +115,11 @@ async function main() {
   check(rA.reveals.every((r) => r.results[dA.you].points >= 100), 'chaque bonne réponse rapporte au moins 100 points');
   check(rA.end.xp > 0 && rA.end.newCount === 7, `XP gagnée (${rA.end.xp}) et 7 nouvelles questions`);
   check(rA.end.recap.length === 7 && rA.end.recap[0].answer.startsWith('Bon'), 'récapitulatif avec les bonnes réponses à la fin');
+  const achA = rA.end.achievements.map((x) => x.key);
+  check(['first_duel', 'duel_win', 'live_win', 'first_challenge'].every((k) => achA.includes(k)), `succès de A à la fin du duel : ${achA.join(', ')}`);
+  check(!rB.end.achievements.some((x) => x.key === 'duel_win') && rB.end.achievements.some((x) => x.key === 'first_duel'), 'B : « En garde ! » mais pas de victoire');
+  check(rA.end.themeLevel && rA.end.themeLevel.level >= 2 && rA.end.themeLevelUp, `niveau de A dans le thème : ${rA.end.themeLevel.level} (${rA.end.themeLevel.title})`);
+  check(dA.seats[dA.you].level === 1 && dA.seats[dA.you].title === 'Novice', 'au départ, niveau du thème affiché en duel (1, Novice)');
 
   const meA = (await A.get('/api/arcade/me')).body;
   check(meA.duels.wins === 1 && meA.duels.losses === 0, 'bilan de A : 1 victoire');

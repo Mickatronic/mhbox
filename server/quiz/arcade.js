@@ -8,6 +8,8 @@ const { requireUser, requireStaff, isStaffRole, publicUser } = require('../accou
 const { withRanks } = require('../room');
 const S = require('../shared/scoring');
 const fmt = require('./format');
+const P = require('./progress');
+const { levelInfo, themeLevelInfo, streakOf } = P;
 
 const route = (fn) => (req, res, next) => Promise.resolve(fn(req, res, next)).catch(next);
 const COLOR_RE = /^#[0-9a-fA-F]{6}$/;
@@ -15,35 +17,9 @@ const LATE_GRACE_MS = 2500;
 const isStaff = (req) => Boolean(req.session && isStaffRole(req.session.role));
 const me = (req) => (req.session && req.session.userId) || null;
 
-// ---------------------------------------------------------------------
-// Niveaux : l'XP est la somme des points gagnés en défi. Niveau n atteint à 250 × (n-1)² XP.
-// ---------------------------------------------------------------------
-const TITLES = [[1, 'Curieux'], [3, 'Apprenti'], [5, 'Érudit'], [8, 'Expert'], [12, 'Maître'], [18, 'Légende']];
-function levelInfo(xp) {
-  const x = Math.max(0, Number(xp) || 0);
-  const level = Math.floor(Math.sqrt(x / 250)) + 1;
-  const floor = 250 * (level - 1) ** 2;
-  const next = 250 * level ** 2;
-  const title = TITLES.filter(([l]) => level >= l).pop()[1];
-  return { xp: x, level, title, floor, next, progress: Math.round((100 * (x - floor)) / (next - floor)) };
-}
-
 function shuffle(a) {
   for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
   return a;
-}
-
-// Série : nombre de jours consécutifs (jusqu'à aujourd'hui ou hier) avec au moins un défi terminé.
-async function streakOf(userId) {
-  const rows = await all(`SELECT DISTINCT (completed_at AT TIME ZONE 'Europe/Paris')::date::text AS d FROM challenge_attempts
-                          WHERE user_id = $1 AND status = 'completed' AND completed_at > now() - interval '90 days' ORDER BY d DESC`, [userId]);
-  const days = new Set(rows.map((r) => r.d));
-  const fmtDay = (d) => d.toLocaleDateString('sv-SE', { timeZone: 'Europe/Paris' });
-  const day = new Date();
-  if (!days.has(fmtDay(day))) day.setDate(day.getDate() - 1);
-  let n = 0;
-  while (days.has(fmtDay(day))) { n++; day.setDate(day.getDate() - 1); }
-  return n;
 }
 
 // Bilan des duels d'un joueur (victoires, défaites, égalités), éventuellement sur un thème.
@@ -80,7 +56,8 @@ function createArcade() {
     const week = await one(`SELECT COALESCE(SUM(score), 0) AS xp FROM challenge_attempts
                             WHERE user_id = $1 AND status = 'completed' AND completed_at >= date_trunc('week', now())`, [u.id]);
     res.json({ ...publicUser(u), ...levelInfo(s.xp), attempts: s.attempts, accuracy: s.answered ? Math.round((100 * s.correct) / s.answered) : null,
-      weekXp: week.xp, streak: await streakOf(u.id), duels: await duelRecord(u.id) });
+      weekXp: week.xp, streak: await streakOf(u.id), duels: await duelRecord(u.id),
+      achievements: (await P.listFor(u.id)).filter((a) => a.unlocked_at).length, achievements_total: P.ACHIEVEMENTS.length });
   }));
 
   router.get('/feed', route(async (req, res) => {
@@ -173,7 +150,7 @@ function createArcade() {
                               JOIN questionnaires q ON q.id = qq.questionnaire_id WHERE q.theme_id = $1 AND s.user_id = $2`, [t.id, uid]);
       const inProgress = await one(`SELECT id, current_index, question_count FROM challenge_attempts
                                     WHERE theme_id = $1 AND user_id = $2 AND status = 'in_progress' ORDER BY started_at DESC LIMIT 1`, [t.id, uid]);
-      mine = { ...m, seen: seen.n, coverage: questionCount ? Math.round((100 * seen.n) / questionCount) : 0, in_progress: inProgress,
+      mine = { ...m, level: themeLevelInfo(m.xp), seen: seen.n, coverage: questionCount ? Math.round((100 * seen.n) / questionCount) : 0, in_progress: inProgress,
         duels: await duelRecord(uid, t.id) };
     }
     res.json({ ...t, question_count: questionCount, plays: stats.plays, players: stats.players, questionnaires, experts, mine,
@@ -206,7 +183,13 @@ function createArcade() {
     const themeId = asId(req.params.id);
     const period = req.query.period;
     let rows;
-    if (period === 'fast') {
+    if (period === 'level') {
+      // Niveaux du thème : XP cumulée de chacun dans ce thème (défis et duels), tout temps.
+      rows = await all(`SELECT ca.user_id AS id, u.username, u.avatar, u.color, SUM(ca.score)::int AS xp, COUNT(*)::int AS attempts
+                        FROM challenge_attempts ca JOIN users u ON u.id = ca.user_id
+                        WHERE ca.theme_id = $1 AND ca.status = 'completed' GROUP BY ca.user_id, u.id ORDER BY xp DESC`, [themeId]);
+      rows = withRanks(rows.map((r) => { const l = themeLevelInfo(r.xp); return { ...r, level: l.level, title: l.title }; }), (r) => r.xp);
+    } else if (period === 'fast') {
       // Fast run : uniquement les défis sans faute d'au moins 5 questions, sinon cliquer au hasard suffirait.
       rows = await all(`SELECT DISTINCT ON (ca.user_id) ca.user_id AS id, u.username, u.avatar, u.color, ca.duration_ms, ca.score, ca.question_count, ca.completed_at
                         FROM challenge_attempts ca JOIN users u ON u.id = ca.user_id
@@ -306,7 +289,7 @@ function createArcade() {
       await client.query(`INSERT INTO theme_experts (user_id, theme_id, tagged_by) VALUES ($1, $2, 'auto') ON CONFLICT DO NOTHING`, [me(req), t.id]);
       return row;
     });
-    res.status(201).json(qn);
+    res.status(201).json({ ...qn, achievements: await P.evaluate(me(req)) });
   }));
 
   router.put('/questionnaires/:id', requireUser, route(async (req, res) => {
@@ -334,6 +317,8 @@ function createArcade() {
   router.patch('/questionnaires/:id/official', requireStaff, route(async (req, res) => {
     const r = await one('UPDATE questionnaires SET is_official = $1 WHERE id = $2 RETURNING id, is_official', [Boolean((req.body || {}).is_official), asId(req.params.id)]);
     if (!r) return res.status(404).json({ error: 'Questionnaire introuvable.' });
+    const author = await one('SELECT created_by FROM questionnaires WHERE id = $1', [r.id]);
+    if (r.is_official && author && author.created_by) await P.evaluate(author.created_by);
     res.json(r);
   }));
 
@@ -438,8 +423,9 @@ function createArcade() {
       return { status: 200, body: {
         isCorrect: isCorrect && !late, ratio: late ? 0 : ratio, points, late, wasNew: !seenRow, score: upd.score,
         correctText, correctIndexes: S.correctChoiceIndexes(qq.data), completed, index: a.current_index, total: a.question_count,
-      } };
+      }, attemptId: a.id };
     });
+    if (out.body && out.body.completed) out.body.achievements = await P.evaluate(me(req), { attemptId: out.attemptId });
     res.status(out.status).json(out.body);
   }));
 
@@ -461,8 +447,12 @@ function createArcade() {
     const total = (await one(`SELECT COUNT(*) AS n FROM questionnaire_questions qq JOIN questionnaires q ON q.id = qq.questionnaire_id WHERE q.theme_id = $1`, [a.theme_id])).n;
     const seen = (await one(`SELECT COUNT(*) AS n FROM user_seen_questions s JOIN questionnaire_questions qq ON qq.id = s.question_id
                              JOIN questionnaires q ON q.id = qq.questionnaire_id WHERE q.theme_id = $1 AND s.user_id = $2`, [a.theme_id, me(req)])).n;
+    const txp = await P.themeXp(me(req), a.theme_id);
+    const themeAfter = themeLevelInfo(txp);
     res.json({ ...meta, answers, theme_rank: better.n + 1, personal_best: prevBest.best === null || a.score > prevBest.best,
-      level: after, level_up: after.level > before.level, coverage: total ? Math.round((100 * seen) / total) : 0 });
+      level: after, level_up: after.level > before.level, coverage: total ? Math.round((100 * seen) / total) : 0,
+      theme_level: themeAfter, theme_level_up: themeAfter.level > themeLevelInfo(txp - a.score).level,
+      achievements: await P.unlockedByAttempt(me(req), a.id) });
   }));
 
   // =================================================================
@@ -496,7 +486,8 @@ function createArcade() {
                                 FROM questionnaires q JOIN themes t ON t.id = q.theme_id WHERE q.created_by = $1 ORDER BY q.created_at DESC`, [u.id]);
     res.json({ ...publicUser(u), member_since: u.created_at, ...levelInfo(s.xp), global_rank: s.attempts ? rankRow.n + 1 : null,
       attempts: s.attempts, accuracy: s.answered ? Math.round((100 * s.correct) / s.answered) : null, streak: await streakOf(u.id),
-      themes, experts: expertOnly, recent, authored, duels, duel_record: await duelRecord(u.id), is_me: u.id === me(req) });
+      themes: themes.map((t) => ({ ...t, theme_level: themeLevelInfo(t.xp) })), experts: expertOnly, recent, authored, duels,
+      duel_record: await duelRecord(u.id), achievements: await P.listFor(u.id), is_me: u.id === me(req) });
   }));
 
   return router;

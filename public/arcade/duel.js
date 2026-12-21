@@ -167,6 +167,7 @@ window.QuorioDuel = (() => {
     stopTimers();
     view.d = s;
     view.end = null;
+    if (s.phase !== 'ended') view.announced = false;
     view.themeId = s.theme.id;
     if (s.phase === 'ended' && s.end) return onEnd(s.end);
     if (s.phase === 'intro') return paintVs(s);
@@ -186,9 +187,9 @@ window.QuorioDuel = (() => {
     view.main.innerHTML = `<div class="duel duel--center">
       ${themeChip(s.theme)}
       <section class="duel-vs duel-vs--intro">
-        <div class="duel-vs__side duel-in-l">${HB.avatar(me, 'xl')}<strong>${esc(me.name)}</strong><span class="hb-chip">niv. ${me.level}</span></div>
+        <div class="duel-vs__side duel-in-l">${HB.avatar(me, 'xl')}<strong>${esc(me.name)}</strong><span class="hb-chip">niv. ${me.level}${me.title ? ` · ${esc(me.title)}` : ''}</span></div>
         <div class="duel-vs__mid">VS</div>
-        <div class="duel-vs__side duel-in-r">${HB.avatar(o, 'xl')}<strong>${esc(o.name)}</strong><span class="hb-chip">niv. ${o.level}</span>
+        <div class="duel-vs__side duel-in-r">${HB.avatar(o, 'xl')}<strong>${esc(o.name)}</strong><span class="hb-chip">niv. ${o.level}${o.title ? ` · ${esc(o.title)}` : ''}</span>
           <span class="hb-chip hb-chip--accent">${esc(seatLabel(o))}</span></div></section>
       <p class="hb-center hb-soft">${s.total} questions · plus tu réponds vite, plus tu marques · <strong>la dernière compte double</strong></p></div>`;
   }
@@ -296,16 +297,20 @@ window.QuorioDuel = (() => {
         <div class="hb-row" style="justify-content:center"><span class="hb-chip hb-chip--accent">+${HB.fmtNum(e.xp)} XP</span>
           <span class="hb-chip" style="background:rgba(255,255,255,.12);color:inherit">${e.correct[you]}/${e.recap.length} bonnes réponses</span>
           ${e.newCount ? `<span class="hb-chip" style="background:rgba(255,255,255,.12);color:inherit">✨ ${HB.plural(e.newCount, 'nouvelle question')}</span>` : ''}
-          ${e.levelUp && e.level ? `<span class="hb-chip hb-chip--accent">⬆ Niveau ${e.level.level} : ${esc(e.level.title)} !</span>` : ''}</div></section>
+          ${e.levelUp && e.level ? `<span class="hb-chip hb-chip--accent">⬆ Niveau ${e.level.level} : ${esc(e.level.title)} !</span>` : ''}
+          ${e.themeLevelUp && e.themeLevel ? `<span class="hb-chip hb-chip--accent">${esc(e.theme.icon)} Niveau ${e.themeLevel.level} du thème : ${esc(e.themeLevel.title)} !</span>` : ''}</div></section>
       <div class="hb-row" style="justify-content:center">
         <button class="hb-btn hb-btn--accent hb-btn--lg" id="rematch">${live ? '🔁 Revanche' : '⚔️ Rejouer'}</button>
         ${live ? '<button class="hb-btn hb-btn--lg" id="again">Nouvel adversaire</button>' : ''}
         <a class="hb-btn hb-btn--lg hb-btn--quiet" href="#/theme/${e.theme.id}">Retour au thème</a></div>
+      ${window.QuorioUI ? window.QuorioUI.achievementChips(e.achievements) : ''}
+      ${e.themeLevel && window.QuorioUI ? `<section class="hb-card hb-stack" style="--gap:10px"><span class="hb-eyebrow">${esc(e.theme.icon)} Niveau dans le thème</span>${window.QuorioUI.themeLevelBlock(e.themeLevel, e.theme.color)}</section>` : ''}
       <section class="hb-card"><h3 style="margin-bottom:8px">Question par question</h3>
         <table class="duel-recap"><thead><tr><th>${esc(me.name)}</th><th>Question</th><th>${esc(o.name)}</th></tr></thead><tbody>
         ${e.recap.map((r, i) => `<tr><td>${cell(r.results[you])}</td><td><strong>${esc(r.question)}</strong>${i === e.recap.length - 1 ? ' <span class="hb-chip hb-chip--accent">×2</span>' : ''}
           <div class="hb-muted hb-small">${esc(r.answer)}</div></td><td>${cell(r.results[1 - you])}</td></tr>`).join('')}</tbody></table></section></div>`;
-    if (e.outcome === 'win') HB.confetti(e.levelUp ? 160 : 110);
+    if (e.outcome === 'win') HB.confetti(e.levelUp || e.themeLevelUp ? 160 : 110);
+    if (e.achievements && e.achievements.length && !view.announced) { view.announced = true; window.QuorioUI.announceAchievements(e.achievements); }
     if (e.rematchAsked && e.rematchAsked.includes(1 - you)) { $('#rematch').textContent = '🔁 Accepter la revanche'; $('#rematch').classList.add('duel-pulse'); }
     $('#rematch').addEventListener('click', async (ev) => {
       ev.target.disabled = true;

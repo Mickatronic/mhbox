@@ -26,6 +26,12 @@
   .emoji-pick button { height: 42px; border-radius: 10px; border: 1.5px solid var(--line); background: var(--bg-elev); font-size: 1.3rem; cursor: pointer; }
   .emoji-pick button[aria-pressed="true"] { border: 2px solid var(--line-strong); background: var(--accent); }
   .tab-panel { min-height: 120px; }
+  .lvl__badge--theme { background: var(--tc, var(--brand)); color: #fff; text-shadow: 0 1px 0 rgba(0,0,0,.35); }
+  .ach-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }
+  .ach { display: flex; gap: 12px; align-items: flex-start; padding: 12px; border-radius: var(--r-md, 14px); border: 1.5px dashed var(--line); background: var(--bg-sunken); }
+  .ach .ach__icon { font-size: 1.7rem; line-height: 1; filter: grayscale(1); opacity: .45; }
+  .ach--done { border: 2px solid var(--line-strong); background: var(--bg-elev); box-shadow: var(--sticker); }
+  .ach--done .ach__icon { filter: none; opacity: 1; }
   /* ---- Duel ---- */
   .duel { max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; }
   .duel--center { gap: 22px; padding-top: 12px; }

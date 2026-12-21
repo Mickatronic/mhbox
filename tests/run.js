@@ -18,7 +18,7 @@ const PORT = 3000; // les tests visent http://localhost:3000 (tests/helpers.js)
 const ALL_TESTS = [
   'test_seance', 'test_quiplash_v3', 'test_quiplash_timer', 'test_end_party', 'test_undercover',
   'test_others', 'test_timesup', 'test_timesup_single', 'test_timesup_forbidden', 'test_timesup_local',
-  'test_blancmanger', 'test_quizduel_v2', 'test_quizduel_teams', 'test_quizduel_types', 'test_quorio', 'test_duel', 'test_reconnect', 'test_resync_midgame',
+  'test_blancmanger', 'test_quizduel_v2', 'test_quizduel_teams', 'test_quizduel_types', 'test_quorio', 'test_duel', 'test_progress', 'test_reconnect', 'test_resync_midgame',
 ];
 
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));

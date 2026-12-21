@@ -10,7 +10,7 @@
 const crypto = require('crypto');
 const { one, all, tx, asId } = require('../db');
 const S = require('../shared/scoring');
-const { levelInfo } = require('./arcade');
+const P = require('./progress');
 
 const envMs = (k, d) => (process.env[k] !== undefined && process.env[k] !== '' && Number.isFinite(Number(process.env[k])) ? Number(process.env[k]) : d);
 const CFG = {
@@ -49,11 +49,14 @@ function createDuel(io) {
   const broadcast = (d, ev, data) => humans(d).forEach((s) => toUser(s.userId, ev, typeof data === 'function' ? data(s) : data));
 
   // ------------------------------------------------------------------ données
-  async function profileOf(userId) {
+  // Comme dans QuizUp, le niveau affiché en duel est le niveau du joueur dans le thème joué.
+  async function profileOf(userId, themeId) {
     const u = await one(`SELECT u.id, u.username, u.avatar, u.color,
-                           (SELECT COALESCE(SUM(score), 0) FROM challenge_attempts WHERE user_id = u.id AND status = 'completed') AS xp
-                         FROM users u WHERE u.id = $1`, [userId]);
-    return u && { userId: u.id, name: u.username, avatar: u.avatar, color: u.color, level: levelInfo(u.xp).level };
+                           (SELECT COALESCE(SUM(score), 0) FROM challenge_attempts WHERE user_id = u.id AND theme_id = $2 AND status = 'completed') AS xp
+                         FROM users u WHERE u.id = $1`, [userId, themeId]);
+    if (!u) return null;
+    const l = P.themeLevelInfo(u.xp);
+    return { userId: u.id, name: u.username, avatar: u.avatar, color: u.color, level: l.level, title: l.title };
   }
 
   const themeOf = (id) => one('SELECT id, name, icon, color FROM themes WHERE id = $1', [asId(id)]);
@@ -81,7 +84,7 @@ function createDuel(io) {
                                  FROM challenge_answers a JOIN questionnaire_questions qq ON qq.id = a.question_id
                                  WHERE a.attempt_id = $1 ORDER BY a.position LIMIT $2`, [c.id, CFG.questions]);
       if (answers.length < CFG.minQuestions) continue; // questions supprimées depuis
-      const owner = await profileOf(c.user_id);
+      const owner = await profileOf(c.user_id, themeId);
       if (owner) return { owner, attemptId: c.id, answers };
     }
     return null;
@@ -97,7 +100,7 @@ function createDuel(io) {
 
   // ------------------------------------------------------------------ vues envoyées aux écrans
   const publicSeat = (s) => ({
-    kind: s.kind, name: s.name, avatar: s.avatar, color: s.color, level: s.level, score: s.score,
+    kind: s.kind, name: s.name, avatar: s.avatar, color: s.color, level: s.level, title: s.title || null, score: s.score,
     connected: s.kind !== 'human' || (isOnline(s.userId) && !s.left), ghostDate: s.ghostDate || null,
   });
 
@@ -260,6 +263,7 @@ function createDuel(io) {
                                           new_count, status, completed_at, duration_ms, kind)
                                         VALUES ($1, $2, $3, $4, $4, $5, $6, $7, 'completed', now(), $8, 'duel') RETURNING id`,
             [s.userId, d.theme.id, d.questions.map((q) => q.id), d.questions.length, s.xp, s.correct, newCount, duration])).rows[0].id;
+            s.savedAttemptId = attemptId;
             for (let k = 0; k < d.questions.length; k++) {
               const q = d.questions[k];
               const r = s.results[k];
@@ -278,11 +282,17 @@ function createDuel(io) {
     } catch (e) {
       console.error('❌ duel : enregistrement impossible', e);
     }
-    // Progression de niveau de chaque humain (XP totale après le duel).
+    // Progression de chaque humain : niveau global, niveau dans le thème, succès débloqués.
     for (const s of humans(d)) {
-      const xp = (await one("SELECT COALESCE(SUM(score), 0) AS xp FROM challenge_attempts WHERE user_id = $1 AND status = 'completed'", [s.userId])).xp;
-      s.levelAfter = levelInfo(xp);
-      s.levelUp = s.levelAfter.level > levelInfo(xp - s.xp).level;
+      try {
+        const xp = (await one("SELECT COALESCE(SUM(score), 0) AS xp FROM challenge_attempts WHERE user_id = $1 AND status = 'completed'", [s.userId])).xp;
+        s.levelAfter = P.levelInfo(xp);
+        s.levelUp = s.levelAfter.level > P.levelInfo(xp - s.xp).level;
+        const txp = await P.themeXp(s.userId, d.theme.id);
+        s.themeLevelAfter = P.themeLevelInfo(txp);
+        s.themeLevelUp = s.themeLevelAfter.level > P.themeLevelInfo(txp - s.xp).level;
+        s.achievements = s.savedAttemptId ? await P.evaluate(s.userId, { attemptId: s.savedAttemptId }) : [];
+      } catch (e) { console.error('❌ duel : progression', e); }
     }
     d.endInfo = {
       outcomes, scores: d.seats.map((s) => s.score), correct: d.seats.map((s) => s.correct), duelId: d.dbId || null,
@@ -303,7 +313,8 @@ function createDuel(io) {
     const s = d.seats[you];
     return {
       ...d.endInfo, you, outcome: d.endInfo.outcomes[you], xp: s.xp, newCount: s.results.filter((r) => r.wasNew).length,
-      level: s.levelAfter || null, levelUp: Boolean(s.levelUp), theme: d.theme, opponentKind: d.opponentKind,
+      level: s.levelAfter || null, levelUp: Boolean(s.levelUp), themeLevel: s.themeLevelAfter || null, themeLevelUp: Boolean(s.themeLevelUp),
+      achievements: s.achievements || [], theme: d.theme, opponentKind: d.opponentKind,
       seats: d.seats.map(publicSeat), rematchAsked: [...d.rematch].map((uid) => seatOf(d, uid)),
     };
   }
@@ -326,13 +337,13 @@ function createDuel(io) {
 
   async function launchLive(themeId, via, userIds) {
     const specs = [];
-    for (const uid of userIds) specs.push({ kind: 'human', ...(await profileOf(uid)) });
+    for (const uid of userIds) specs.push({ kind: 'human', ...(await profileOf(uid, themeId)) });
     const questions = await pickQuestions(themeId, userIds);
     return launch({ themeId, via, specs, questions });
   }
 
   async function launchSolo(themeId, uid, via = 'random') {
-    const me = { kind: 'human', ...(await profileOf(uid)) };
+    const me = { kind: 'human', ...(await profileOf(uid, themeId)) };
     const ghost = await findGhost(themeId, uid);
     if (ghost) {
       return launch({ themeId, via, questions: ghost.answers, specs: [me, {
@@ -421,7 +432,7 @@ function createDuel(io) {
       if (error) return reply({ error });
       let code;
       do { code = Array.from({ length: 5 }, () => CODE_CHARS[crypto.randomInt(CODE_CHARS.length)]).join(''); } while (friends.has(code));
-      const entry = { code, userId: uid, themeId: theme.id, host: await profileOf(uid) };
+      const entry = { code, userId: uid, themeId: theme.id, host: await profileOf(uid, theme.id) };
       entry.timer = setTimeout(() => { if (friends.get(code) === entry) { leaveWaiting(uid); toUser(uid, 'duel:error', { error: 'Ton défi a expiré : personne ne l\'a accepté.' }); } }, CFG.friendTtlMs);
       friends.set(code, entry);
       waiting.set(uid, { type: 'friend', entry });

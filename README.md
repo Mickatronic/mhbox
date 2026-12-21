@@ -163,9 +163,14 @@ Les connexions ratées sont limitées (10 par quart d'heure et par adresse IP).
 - **Défis** de 5 à 15 questions (ou un questionnaire précis) : les questions jamais vues passent
   en premier. Points en ligne = 100 + bonus de rapidité jusqu'à 100, **×0,5 si la question a déjà
   été vue** ; une réponse hors délai vaut 0. Recharger la page ne relance pas le chrono.
-- **Progression** : XP (somme des points), niveaux (Curieux → Légende), série de jours,
+- **Progression** : XP (somme des points, défis et duels), niveau général (Curieux → Légende),
+  **niveau par thème** façon QuizUp (Novice → Légende du thème, affiché en duel), série de jours,
   couverture de chaque thème, record perso.
-- **Classements** : général (semaine, mois, tout temps), par thème, et *fast run* (défis sans
+- **Succès** (16) : premier défi, sans-faute, éclair, duels gagnés, fantômes battus, explorateur
+  d'un thème, auteur, questionnaire officialisé, niveaux… Calculés depuis l'historique (donc
+  rétroactifs), annoncés en fin de défi ou de duel, grille avec progression sur le profil.
+- **Classements** : général (semaine, mois, tout temps), par thème (dont *niveaux* : XP cumulée
+  dans le thème), et *fast run* (défis sans
   faute d'au moins 5 questions, classés au temps cumulé).
 - **Communauté** : fil d'activité, profils publics (`#/joueur/<pseudo>`).
 - **Duel ⚔️** (façon QuizUp) : 1 contre 1 sur un thème, 7 questions (20 s au plus chacune),

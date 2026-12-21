@@ -65,6 +65,29 @@
       <div class="hb-progress hb-progress--accent hb-progress--lg"><span style="--v:${s.progress}%"></span></div></div></div>`;
   }
 
+  // Niveau dans un thème (façon QuizUp) : badge à la couleur du thème, titre, barre d'XP.
+  function themeLevelBlock(l, color) {
+    return `<div class="lvl"><div class="lvl__badge lvl__badge--theme" style="--tc:${esc(color)}"><span><small>niv.</small>${l.level}</span></div><div class="hb-stack hb-grow" style="--gap:6px">
+      <div class="hb-row hb-row--between"><strong style="font-size:1.05rem">${esc(l.title)}</strong><span class="hb-muted hb-small hb-num">${HB.fmtNum(l.xp)} / ${HB.fmtNum(l.next)} XP</span></div>
+      <div class="hb-progress hb-progress--lg"><span style="--v:${l.progress}%;--bar:${esc(color)}"></span></div>
+      ${l.next_title ? `<span class="hb-muted hb-small">Prochain titre : <strong>${esc(l.next_title.title)}</strong> au niveau ${l.next_title.level}</span>` : '<span class="hb-muted hb-small">Titre maximal atteint 👑</span>'}</div></div>`;
+  }
+  // Annonce des succès débloqués (fin de défi, de duel, publication).
+  function announceAchievements(list) {
+    (list || []).forEach((a, i) => setTimeout(() => toast(`${a.icon} Succès débloqué : ${a.name}`, 'ok'), 400 + i * 900));
+  }
+  const achievementChips = (list) => (list && list.length ? `<section class="hb-card hb-stack" style="--gap:10px"><h3>🏅 Succès débloqué${list.length > 1 ? 's' : ''}</h3>
+    <div class="ach-grid">${list.map((a) => achCard({ ...a, unlocked_at: true })).join('')}</div></section>` : '');
+  function achCard(a) {
+    const done = Boolean(a.unlocked_at);
+    const pct = a.target ? Math.round((100 * (a.current || 0)) / a.target) : 0;
+    return `<div class="ach ${done ? 'ach--done' : ''}" title="${esc(a.desc)}"><span class="ach__icon">${esc(a.icon)}</span>
+      <div class="hb-stack" style="--gap:3px;min-width:0"><strong>${esc(a.name)}</strong><span class="hb-muted hb-small">${esc(a.desc)}</span>
+      ${done ? (a.unlocked_at === true ? '' : `<span class="hb-small" style="color:var(--ok);font-weight:700">✔ ${HB.relTime(a.unlocked_at)}</span>`)
+        : a.target > 1 ? `<div class="hb-progress"><span style="--v:${pct}%"></span></div><span class="hb-muted hb-small hb-num">${a.current} / ${a.target}</span>` : ''}</div></div>`;
+  }
+  window.QuorioUI = { themeLevelBlock, announceAchievements, achievementChips };
+
   // ================================================================ ACCUEIL
   async function renderHome() {
     const [themes, feed, week, stats] = await Promise.all([api('/api/arcade/themes'), api('/api/arcade/feed'), api('/api/arcade/leaderboard?period=week'),
@@ -79,6 +102,7 @@
           <div class="hb-stat"><span class="hb-stat__value">${HB.fmtNum(stats.weekXp)}</span><span class="hb-stat__label">XP cette semaine</span></div>
           <div class="hb-stat"><span class="hb-stat__value">${stats.attempts}</span><span class="hb-stat__label">défis joués</span></div>
           <div class="hb-stat"><span class="hb-stat__value">${stats.accuracy === null ? '—' : stats.accuracy + ' %'}</span><span class="hb-stat__label">de bonnes réponses</span></div>
+          <div class="hb-stat"><a href="#/joueur/${encodeURIComponent(stats.username)}" style="color:inherit;text-decoration:none"><span class="hb-stat__value">🏅 ${stats.achievements}/${stats.achievements_total}</span></a><span class="hb-stat__label">succès</span></div>
           <div class="hb-stat"><span class="hb-stat__value">⚔️ ${stats.duels.wins}</span><span class="hb-stat__label">duel${stats.duels.wins > 1 ? 's' : ''} gagné${stats.duels.wins > 1 ? 's' : ''}</span></div></div></section>`
       : `<section class="hb-hero hb-stack" style="--gap:16px;padding:40px"><span class="hb-hero__deco">🧠</span><span class="hb-eyebrow" style="color:var(--accent)">Quorio · arcade de quiz</span>
         <h1 style="max-width:640px">Prouve que tu es le meilleur de ton thème.</h1>
@@ -177,7 +201,7 @@
           <a class="hb-btn hb-btn--quiet" href="#/creer?theme=${t.id}">✍️ Écrire un questionnaire</a></div></section>
       <div class="hb-split"><div class="hb-stack" style="--gap:18px">
         <section class="hb-card hb-stack"><div class="hb-row hb-row--between"><h3>🏆 Classement</h3><div class="hb-seg" id="lb-tabs">
-          ${[...PERIODS, ['fast', '⚡ Fast run']].map(([k, l], i) => `<button data-p="${k}" aria-pressed="${i === 0}">${l}</button>`).join('')}</div></div>
+          ${[...PERIODS, ['level', '🎖 Niveaux'], ['fast', '⚡ Fast run']].map(([k, l], i) => `<button data-p="${k}" aria-pressed="${i === 0}">${l}</button>`).join('')}</div></div>
           <div class="tab-panel" id="lb"></div></section>
         <section class="hb-card hb-stack"><h3>📚 Questionnaires</h3>
           ${t.questionnaires.length ? `<ul class="hb-list">${t.questionnaires.map((q) => `<li><div class="hb-grow"><div class="hb-row" style="--gap:8px"><strong>${esc(q.title)}</strong>${q.is_official ? '<span class="hb-chip hb-chip--ok hb-badge-official"> officiel</span>' : ''}</div>
@@ -187,7 +211,7 @@
               ${(logged() && q.created_by === me.id) || t.can_moderate ? `<a class="hb-btn hb-btn--sm hb-btn--ghost" href="#/questionnaire/${q.id}">Modifier</a><button class="hb-btn hb-btn--sm hb-btn--ghost" data-del-qn="${q.id}" aria-label="Supprimer">🗑</button>` : ''}</div></li>`).join('')}</ul>`
             : `<div class="hb-empty"><div class="hb-empty__icon">✍️</div>Pas encore de questions dans ce thème.<br><a href="#/creer?theme=${t.id}">Écris le premier questionnaire</a> et deviens expert du thème.</div>`}</section></div>
         <aside class="hb-stack" style="--gap:18px">
-          ${mine ? `<section class="hb-card hb-stack"><h3>Ma progression</h3><div class="hb-row" style="--gap:16px"><span class="hb-ring" style="--v:${mine.coverage};--size:88px;--c:${esc(t.color)};font-size:1.2rem">${mine.coverage}%</span>
+          ${mine ? `<section class="hb-card hb-stack"><h3>Ma progression</h3>${themeLevelBlock(mine.level, t.color)}<div class="hb-row" style="--gap:16px"><span class="hb-ring" style="--v:${mine.coverage};--size:88px;--c:${esc(t.color)};font-size:1.2rem">${mine.coverage}%</span>
             <div class="hb-stack" style="--gap:4px"><strong>${mine.seen} / ${t.question_count} questions vues</strong><span class="hb-muted hb-small">Les défis piochent d'abord dans celles que tu n'as jamais vues : elles rapportent plein pot, les autres moitié moins.</span></div></div>
             <div class="hb-stats"><div class="hb-stat"><span class="hb-stat__value">${mine.best ?? '—'}</span><span class="hb-stat__label">record</span></div><div class="hb-stat"><span class="hb-stat__value">${HB.fmtNum(mine.xp)}</span><span class="hb-stat__label">XP gagnée ici</span></div>
               <div class="hb-stat"><span class="hb-stat__value hb-num">${mine.duels.wins}-${mine.duels.draws}-${mine.duels.losses}</span><span class="hb-stat__label">duels (V-N-D)</span></div></div></section>`
@@ -201,8 +225,12 @@
       const box = $('#lb');
       box.innerHTML = '<p class="hb-muted">Chargement…</p>';
       const r = await api(`/api/arcade/themes/${t.id}/leaderboard?period=${period}`);
-      const value = period === 'fast' ? (x) => HB.fmtMs(x.duration_ms) : (x) => `${HB.fmtNum(x.score)} pts`;
+      // Le niveau du thème s'affiche à droite : on retire la pastille de niveau général de la ligne.
+      if (period === 'level') [...r.top, ...(r.me ? [r.me] : [])].forEach((x) => { x.lvl = x.level; x.level = undefined; });
+      const value = period === 'fast' ? (x) => HB.fmtMs(x.duration_ms)
+        : period === 'level' ? (x) => `niv. ${x.lvl} · <span class="hb-muted hb-small">${esc(x.title)}</span>` : (x) => `${HB.fmtNum(x.score)} pts`;
       box.innerHTML = r.top.length ? `<div class="hb-lb">${lbRows(r.top, { value })}${r.me && !r.top.some((x) => x.id === r.me.id) ? `<div class="hb-center hb-muted">⋯</div>${lbRows([r.me], { value })}` : ''}</div>
+        ${period === 'level' ? '<p class="hb-hint" style="margin-top:10px">Niveaux : XP cumulée dans ce thème, défis et duels compris.</p>' : ''}
         ${period === 'fast' ? '<p class="hb-hint" style="margin-top:10px">Fast run : défis sans aucune faute, 5 questions minimum, classés au temps de réponse cumulé.</p>' : ''}`
         : `<div class="hb-empty" style="padding:24px">${period === 'fast' ? 'Aucun défi parfait pour l\'instant. À toi de jouer !' : 'Aucun défi terminé sur cette période.'}</div>`;
     };
@@ -281,7 +309,7 @@
       if (r.isCorrect) HB.confetti(24);
       const go = async () => {
         document.removeEventListener('keydown', onKey);
-        if (r.completed) { location.hash = `#/resultat/${id}`; return; }
+        if (r.completed) { location.hash = `#/resultat/${id}`; return; }  // succès annoncés sur la page de résultat
         try { q = await api(`/api/arcade/challenges/${id}/question`); paint(); } catch (err) { toast(err.message, 'error'); }
       };
       const onKey = (e) => { if (e.key === 'Enter') { e.preventDefault(); go(); } };
@@ -305,16 +333,21 @@
         <div class="result-score hb-num">${HB.fmtNum(r.score)}<span style="font-size:.35em"> pts</span></div>
         <div class="hb-row" style="justify-content:center">${r.personal_best ? '<span class="hb-chip hb-chip--accent">🎉 Nouveau record perso</span>' : ''}
           <span class="hb-chip" style="background:rgba(255,255,255,.12);color:inherit">🏅 ${HB.rankLabel(r.theme_rank)} du thème</span>
-          ${r.level_up ? `<span class="hb-chip hb-chip--accent">⬆ Niveau ${r.level.level} : ${esc(r.level.title)} !</span>` : ''}</div></section>
+          ${r.level_up ? `<span class="hb-chip hb-chip--accent">⬆ Niveau ${r.level.level} : ${esc(r.level.title)} !</span>` : ''}
+          ${r.theme_level_up ? `<span class="hb-chip hb-chip--accent">${esc(r.icon)} Niveau ${r.theme_level.level} du thème : ${esc(r.theme_level.title)} !</span>` : ''}</div></section>
       <div class="hb-stats"><div class="hb-stat"><span class="hb-stat__value">${r.correct_count}/${r.question_count}</span><span class="hb-stat__label">bonnes réponses</span></div>
         <div class="hb-stat"><span class="hb-stat__value">${HB.fmtMs(r.duration_ms)}</span><span class="hb-stat__label">temps de réponse</span></div>
         <div class="hb-stat"><span class="hb-stat__value">${r.new_count}</span><span class="hb-stat__label">nouvelles questions</span></div>
         <div class="hb-stat"><span class="hb-stat__value">${r.coverage} %</span><span class="hb-stat__label">du thème exploré</span></div></div>
-      <section class="hb-card">${levelBlock(r.level, false)}</section>
+      ${achievementChips(r.achievements)}
+      <div class="hb-grid" style="--min:280px"><section class="hb-card hb-stack" style="--gap:10px"><span class="hb-eyebrow">${esc(r.icon)} Niveau dans le thème</span>${themeLevelBlock(r.theme_level, r.color)}</section>
+        <section class="hb-card hb-stack" style="--gap:10px"><span class="hb-eyebrow">Niveau général</span>${levelBlock(r.level, false)}</section></div>
       <section class="hb-card"><h3 style="margin-bottom:6px">Détail</h3><ul class="hb-list">${r.answers.map((a) => `<li><span class="hb-chip ${a.is_correct ? 'hb-chip--ok' : a.ratio > 0 ? 'hb-chip--warn' : 'hb-chip--ko'}">${a.position + 1}</span>
         <div class="hb-grow"><strong>${esc(a.question_text)}</strong><div class="hb-muted hb-small">${a.is_correct ? '' : `Réponse : ${esc(a.correct_answer)} · `}${HB.fmtMs(a.response_ms)}${a.was_new ? ' · ✨ nouvelle' : ''}</div></div><strong class="hb-num">+${a.points}</strong></li>`).join('')}</ul></section>
       <div class="hb-row" style="justify-content:center"><button class="hb-btn hb-btn--accent hb-btn--lg" id="again">⚡ Rejouer</button><a class="hb-btn hb-btn--lg" href="#/theme/${r.theme_id}">Classement du thème</a></div></div>`;
-    if (r.personal_best || r.level_up) HB.confetti(r.level_up ? 160 : 90);
+    if (r.personal_best || r.level_up || r.theme_level_up) HB.confetti(r.level_up || r.theme_level_up ? 160 : 90);
+    const shownKey = `hb-ach-shown-${id}`;
+    if (r.achievements.length && !sessionStorage.getItem(shownKey)) { sessionStorage.setItem(shownKey, '1'); announceAchievements(r.achievements); HB.confetti(120); }
     $('#again').addEventListener('click', async () => {
       try {
         const c = await api('/api/arcade/challenges', { method: 'POST', body: { theme_id: r.theme_id, count: r.question_count } });
@@ -352,11 +385,13 @@
           <div class="hb-stat"><span class="hb-stat__value">${p.accuracy === null ? '—' : p.accuracy + ' %'}</span><span class="hb-stat__label">de réussite</span></div>
           <div class="hb-stat"><span class="hb-stat__value hb-num">${p.duel_record.wins}-${p.duel_record.draws}-${p.duel_record.losses}</span><span class="hb-stat__label">duels (V-N-D)</span></div></div></section>
       ${p.experts.length ? `<section class="hb-row" style="--gap:8px"><span class="hb-label">🎓 Expert en</span>${p.experts.map((x) => `<a class="hb-chip hb-chip--brand" href="#/theme/${x.id}" style="text-decoration:none">${esc(x.icon)} ${esc(x.name)}</a>`).join('')}</section>` : ''}
+      <section class="hb-card hb-stack"><div class="hb-row hb-row--between"><h3>🏅 Succès</h3><span class="hb-chip hb-num">${p.achievements.filter((a) => a.unlocked_at).length} / ${p.achievements.length}</span></div>
+        <div class="ach-grid">${[...p.achievements].sort((a, b) => Boolean(b.unlocked_at) - Boolean(a.unlocked_at)).map(achCard).join('')}</div></section>
       <div class="hb-split"><div class="hb-stack" style="--gap:18px">
         <section class="hb-card hb-stack"><h3>Thèmes joués</h3>${p.themes.length ? p.themes.map((t) => {
           const cov = t.total ? Math.round((100 * t.seen) / t.total) : 0;
           return `<a href="#/theme/${t.id}" class="hb-row" style="--gap:14px;text-decoration:none;color:inherit;flex-wrap:nowrap"><span class="hb-theme__icon" style="--tc:${esc(t.color)};width:44px;height:44px;font-size:1.4rem">${esc(t.icon)}</span>
-            <div class="hb-grow hb-stack" style="--gap:6px"><div class="hb-row hb-row--between"><strong>${esc(t.name)}${t.expert ? ' 🎓' : ''}</strong><span class="hb-muted hb-small">${HB.fmtNum(t.xp)} XP · record ${t.best}</span></div>
+            <div class="hb-grow hb-stack" style="--gap:6px"><div class="hb-row hb-row--between"><strong>${esc(t.name)}${t.expert ? ' 🎓' : ''} <span class="hb-chip" style="font-size:.72rem">niv. ${t.theme_level.level} · ${esc(t.theme_level.title)}</span></strong><span class="hb-muted hb-small">${HB.fmtNum(t.xp)} XP · record ${t.best}</span></div>
             <div class="hb-progress"><span style="--v:${cov}%;--bar:${esc(t.color)}"></span></div><span class="hb-muted hb-small">${cov} % des questions vues · ${HB.plural(t.attempts, 'défi')}</span></div></a>`;
         }).join('') : '<p class="hb-muted">Pas encore de défi joué.</p>'}</section>
         ${p.authored.length ? `<section class="hb-card"><h3 style="margin-bottom:6px">Questionnaires publiés</h3><ul class="hb-list">${p.authored.map((q) => `<li><span style="font-size:1.4rem">${esc(q.icon)}</span><div class="hb-grow"><strong>${esc(q.title)}</strong> ${q.is_official ? '<span class="hb-chip hb-chip--ok">✔ officiel</span>' : ''}
@@ -402,7 +437,7 @@
       const body = { title: $('#title').value, theme_id: Number($('#theme').value), questions: editor.get() };
       try {
         if (qn) await api(`/api/arcade/questionnaires/${qn.id}`, { method: 'PUT', body });
-        else await api('/api/arcade/questionnaires', { method: 'POST', body });
+        else announceAchievements((await api('/api/arcade/questionnaires', { method: 'POST', body })).achievements);
         toast(qn ? 'Questionnaire enregistré' : 'Publié ! Tu es désormais expert de ce thème 🎓', 'ok');
         if (!qn) HB.confetti(80);
         location.hash = `#/theme/${body.theme_id}`;
