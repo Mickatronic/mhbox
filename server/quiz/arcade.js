@@ -46,6 +46,14 @@ async function streakOf(userId) {
   return n;
 }
 
+// Bilan des duels d'un joueur (victoires, défaites, égalités), éventuellement sur un thème.
+async function duelRecord(userId, themeId = null) {
+  return one(`SELECT COUNT(*) FILTER (WHERE p.outcome = 'win') AS wins, COUNT(*) FILTER (WHERE p.outcome = 'loss') AS losses,
+                COUNT(*) FILTER (WHERE p.outcome = 'draw') AS draws
+              FROM duel_players p JOIN duels d ON d.id = p.duel_id
+              WHERE p.user_id = $1 AND p.kind = 'human' AND ($2::int IS NULL OR d.theme_id = $2)`, [userId, themeId]);
+}
+
 const PERIOD_SQL = {
   week: "AND ca.completed_at >= date_trunc('week', now())",
   month: "AND ca.completed_at >= date_trunc('month', now())",
@@ -72,7 +80,7 @@ function createArcade() {
     const week = await one(`SELECT COALESCE(SUM(score), 0) AS xp FROM challenge_attempts
                             WHERE user_id = $1 AND status = 'completed' AND completed_at >= date_trunc('week', now())`, [u.id]);
     res.json({ ...publicUser(u), ...levelInfo(s.xp), attempts: s.attempts, accuracy: s.answered ? Math.round((100 * s.correct) / s.answered) : null,
-      weekXp: week.xp, streak: await streakOf(u.id) });
+      weekXp: week.xp, streak: await streakOf(u.id), duels: await duelRecord(u.id) });
   }));
 
   router.get('/feed', route(async (req, res) => {
@@ -80,7 +88,13 @@ function createArcade() {
       (SELECT 'challenge' AS kind, ca.completed_at AS at, u.username, u.avatar, u.color, t.id AS theme_id, t.name AS theme_name, t.icon, t.color AS theme_color,
               ca.score, ca.correct_count, ca.question_count, NULL AS title
          FROM challenge_attempts ca JOIN users u ON u.id = ca.user_id JOIN themes t ON t.id = ca.theme_id
-        WHERE ca.status = 'completed' ORDER BY ca.completed_at DESC LIMIT 25)
+        WHERE ca.status = 'completed' AND ca.kind = 'solo' ORDER BY ca.completed_at DESC LIMIT 25)
+      UNION ALL
+      (SELECT CASE WHEN w.outcome = 'draw' THEN 'duel_draw' ELSE 'duel' END, d.created_at, u.username, u.avatar, u.color, t.id, t.name, t.icon, t.color,
+              w.score, l.score, d.question_count, CASE l.kind WHEN 'ghost' THEN '👻 ' || l.name WHEN 'bot' THEN '🤖 ' || l.name ELSE l.name END
+         FROM duels d JOIN duel_players w ON w.duel_id = d.id JOIN duel_players l ON l.duel_id = d.id AND l.seat <> w.seat
+         JOIN users u ON u.id = w.user_id JOIN themes t ON t.id = d.theme_id
+        WHERE w.kind = 'human' AND (w.outcome = 'win' OR (w.outcome = 'draw' AND w.seat = 0)) ORDER BY d.created_at DESC LIMIT 15)
       UNION ALL
       (SELECT 'questionnaire', q.created_at, u.username, u.avatar, u.color, t.id, t.name, t.icon, t.color, NULL, NULL,
               (SELECT COUNT(*)::int FROM questionnaire_questions WHERE questionnaire_id = q.id), q.title
@@ -159,7 +173,8 @@ function createArcade() {
                               JOIN questionnaires q ON q.id = qq.questionnaire_id WHERE q.theme_id = $1 AND s.user_id = $2`, [t.id, uid]);
       const inProgress = await one(`SELECT id, current_index, question_count FROM challenge_attempts
                                     WHERE theme_id = $1 AND user_id = $2 AND status = 'in_progress' ORDER BY started_at DESC LIMIT 1`, [t.id, uid]);
-      mine = { ...m, seen: seen.n, coverage: questionCount ? Math.round((100 * seen.n) / questionCount) : 0, in_progress: inProgress };
+      mine = { ...m, seen: seen.n, coverage: questionCount ? Math.round((100 * seen.n) / questionCount) : 0, in_progress: inProgress,
+        duels: await duelRecord(uid, t.id) };
     }
     res.json({ ...t, question_count: questionCount, plays: stats.plays, players: stats.players, questionnaires, experts, mine,
       can_edit: Boolean(uid && (t.created_by === uid || isStaff(req))), can_moderate: isStaff(req) });
@@ -471,12 +486,17 @@ function createArcade() {
     const recent = await all(`SELECT ca.id, ca.score, ca.correct_count, ca.question_count, ca.duration_ms, ca.completed_at, t.id AS theme_id, t.name AS theme_name, t.icon, t.color
                               FROM challenge_attempts ca JOIN themes t ON t.id = ca.theme_id
                               WHERE ca.user_id = $1 AND ca.status = 'completed' ORDER BY ca.completed_at DESC LIMIT 15`, [u.id]);
+    const duels = await all(`SELECT d.id, d.created_at, d.opponent_kind, t.id AS theme_id, t.name AS theme_name, t.icon, me.score, me.outcome,
+                               o.name AS opponent, o.kind AS opponent_type, o.score AS opponent_score
+                             FROM duel_players me JOIN duels d ON d.id = me.duel_id JOIN duel_players o ON o.duel_id = d.id AND o.seat <> me.seat
+                             JOIN themes t ON t.id = d.theme_id
+                             WHERE me.user_id = $1 AND me.kind = 'human' ORDER BY d.created_at DESC LIMIT 8`, [u.id]);
     const authored = await all(`SELECT q.id, q.title, q.is_official, t.id AS theme_id, t.name AS theme_name, t.icon,
                                   (SELECT COUNT(*) FROM questionnaire_questions WHERE questionnaire_id = q.id) AS question_count
                                 FROM questionnaires q JOIN themes t ON t.id = q.theme_id WHERE q.created_by = $1 ORDER BY q.created_at DESC`, [u.id]);
     res.json({ ...publicUser(u), member_since: u.created_at, ...levelInfo(s.xp), global_rank: s.attempts ? rankRow.n + 1 : null,
       attempts: s.attempts, accuracy: s.answered ? Math.round((100 * s.correct) / s.answered) : null, streak: await streakOf(u.id),
-      themes, experts: expertOnly, recent, authored, is_me: u.id === me(req) });
+      themes, experts: expertOnly, recent, authored, duels, duel_record: await duelRecord(u.id), is_me: u.id === me(req) });
   }));
 
   return router;

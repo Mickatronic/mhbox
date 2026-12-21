@@ -168,6 +168,14 @@ Les connexions ratées sont limitées (10 par quart d'heure et par adresse IP).
 - **Classements** : général (semaine, mois, tout temps), par thème, et *fast run* (défis sans
   faute d'au moins 5 questions, classés au temps cumulé).
 - **Communauté** : fil d'activité, profils publics (`#/joueur/<pseudo>`).
+- **Duel ⚔️** (façon QuizUp) : 1 contre 1 sur un thème, 7 questions (20 s au plus chacune),
+  100 points + bonus de rapidité jusqu'à 100, **dernière question doublée**. Adversaire en direct
+  si quelqu'un cherche un duel sur le même thème ; sinon, après quelques secondes, le **fantôme**
+  d'un joueur (une de ses parties, rejouée avec ses vrais temps de réponse), ou un **robot** dont le
+  niveau suit ta réussite sur le thème. **Défi entre amis** par code ou lien
+  (`/arcade#/duel?code=XXXXX`), **revanche** à la fin. L'XP gagnée suit le barème en ligne (×0,5
+  pour une question déjà vue) ; chaque duel compte comme un défi (niveau, série, fast run) et peut
+  servir de fantôme. Bilan victoires-nuls-défaites sur le thème et le profil.
 
 ## ⏱️ Séance de cours (ex-Chronopeda)
 

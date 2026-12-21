@@ -224,6 +224,13 @@ function onlinePoints(ratio, elapsedMs, { seenBefore = false } = {}) {
   return seenBefore ? Math.round(pts * ONLINE_SEEN_FACTOR) : pts;
 }
 
+// Duel Quorio (façon QuizUp) : les deux adversaires ont les mêmes questions, le score du duel ne
+// tient donc compte que de la justesse et de la vitesse ; la dernière question compte double.
+// (Le facteur « déjà vue » s'applique à l'XP gagnée pendant le duel, pas au score du duel.)
+function duelPoints(ratio, elapsedMs, { last = false } = {}) {
+  return computePoints(ratio, elapsedMs, { speed: true }) * (last ? 2 : 1);
+}
+
 // Bonne réponse en texte, pour l'écran de révélation.
 function correctAnswerDisplay(q) {
   if (q.type === 'qcm') return q.correct.map((i) => q.choices[i]).join(', ');
@@ -258,6 +265,6 @@ function submissionDisplay(q, secret, sub) {
 }
 
 module.exports = {
-  QUESTION_TYPES, UNGRADED_TYPES, ALL_TYPES, ONLINE_SEEN_FACTOR, isGraded, onlinePoints, TYPE_LABELS, normalizeText, normalizeQuestion, toStoredQuestion, prepareQuestion,
+  QUESTION_TYPES, UNGRADED_TYPES, ALL_TYPES, ONLINE_SEEN_FACTOR, isGraded, onlinePoints, duelPoints, TYPE_LABELS, normalizeText, normalizeQuestion, toStoredQuestion, prepareQuestion,
   checkAnswer, computePoints, correctAnswerDisplay, correctChoiceIndexes, submissionDisplay,
 };

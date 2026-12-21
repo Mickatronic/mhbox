@@ -25,16 +25,19 @@
   window.addEventListener('hashchange', route);
   async function route() {
     if (activeTimer) { activeTimer.stop(); activeTimer = null; }
+    window.QuorioDuel.leave();
     window.scrollTo(0, 0);
-    const [view, arg] = location.hash.replace(/^#\/?/, '').split('/').map(decodeURIComponent);
+    const [path, qs] = location.hash.replace(/^#\/?/, '').split('?');
+    const [view, arg] = path.split('/').map(decodeURIComponent);
     try {
+      if (view === 'duel') return await window.QuorioDuel.render(main, new URLSearchParams(qs || ''), { me, requireLogin });
       if (view === 'theme' && arg) return await renderTheme(arg);
       if (view === 'themes') return await renderAllThemes();
       if (view === 'defi' && arg) return await renderChallenge(arg);
       if (view === 'resultat' && arg) return await renderResult(arg);
       if (view === 'classement') return await renderLeaderboard();
       if (view === 'joueur' && arg) return await renderProfile(arg);
-      if (view === 'creer') return await renderQuestionnaireEditor(null, new URLSearchParams(location.hash.split('?')[1] || '').get('theme'));
+      if (view === 'creer') return await renderQuestionnaireEditor(null, new URLSearchParams(qs || '').get('theme'));
       if (view === 'questionnaire' && arg) return await renderQuestionnaireEditor(arg);
       if (view === 'mes-questionnaires') return await renderMine();
       await renderHome();
@@ -75,7 +78,8 @@
           <div class="hb-stat"><span class="hb-stat__value">🔥 ${stats.streak}</span><span class="hb-stat__label">jour${stats.streak > 1 ? 's' : ''} d'affilée</span></div>
           <div class="hb-stat"><span class="hb-stat__value">${HB.fmtNum(stats.weekXp)}</span><span class="hb-stat__label">XP cette semaine</span></div>
           <div class="hb-stat"><span class="hb-stat__value">${stats.attempts}</span><span class="hb-stat__label">défis joués</span></div>
-          <div class="hb-stat"><span class="hb-stat__value">${stats.accuracy === null ? '—' : stats.accuracy + ' %'}</span><span class="hb-stat__label">de bonnes réponses</span></div></div></section>`
+          <div class="hb-stat"><span class="hb-stat__value">${stats.accuracy === null ? '—' : stats.accuracy + ' %'}</span><span class="hb-stat__label">de bonnes réponses</span></div>
+          <div class="hb-stat"><span class="hb-stat__value">⚔️ ${stats.duels.wins}</span><span class="hb-stat__label">duel${stats.duels.wins > 1 ? 's' : ''} gagné${stats.duels.wins > 1 ? 's' : ''}</span></div></div></section>`
       : `<section class="hb-hero hb-stack" style="--gap:16px;padding:40px"><span class="hb-hero__deco">🧠</span><span class="hb-eyebrow" style="color:var(--accent)">Quorio · arcade de quiz</span>
         <h1 style="max-width:640px">Prouve que tu es le meilleur de ton thème.</h1>
         <p class="hb-muted" style="max-width:560px;font-size:1.1rem">Défis chronométrés, classements de la semaine, niveaux, et des questionnaires écrits par la communauté.</p>
@@ -99,6 +103,8 @@
     const theme = `<a href="#/theme/${f.theme_id}">${esc(f.icon)} ${esc(f.theme_name)}</a>`;
     let text = '';
     if (f.kind === 'challenge') text = `${who} a marqué <strong>${HB.fmtNum(f.score)} pts</strong> en ${theme} (${f.correct_count}/${f.question_count})`;
+    else if (f.kind === 'duel') text = `${who} a battu <strong>${esc(f.title)}</strong> en duel ${theme} (${HB.fmtNum(f.score)} – ${HB.fmtNum(f.correct_count)}) ⚔️`;
+    else if (f.kind === 'duel_draw') text = `${who} et <strong>${esc(f.title)}</strong> ont fait match nul en duel ${theme} (${HB.fmtNum(f.score)} partout)`;
     else if (f.kind === 'questionnaire') text = `${who} a publié « ${esc(f.title)} » dans ${theme} · ${HB.plural(f.question_count, 'question')}`;
     else text = `${who} a créé le thème ${theme}`;
     return `<li>${HB.avatar(f, 'sm')}<div class="hb-grow"><div class="feed__text">${text}</div><div class="hb-muted hb-small">${HB.relTime(f.at)}</div></div></li>`;
@@ -165,6 +171,8 @@
         <div class="hb-row" style="--gap:14px;align-items:center">
           <label class="hb-row" style="--gap:8px"><span class="hb-label">Questions :</span><select class="hb-select" id="count" style="width:auto">${[5, 7, 10, 15].map((n) => `<option value="${n}" ${n === 7 ? 'selected' : ''}>${n}</option>`).join('')}</select></label>
           <button class="hb-btn hb-btn--accent hb-btn--lg" id="play" ${t.question_count ? '' : 'disabled'}>⚡ Lancer un défi</button>
+          <a class="hb-btn hb-btn--primary hb-btn--lg" ${t.question_count >= 3 ? `href="#/duel?theme=${t.id}"` : 'aria-disabled="true" title="3 questions minimum pour un duel"'}>⚔️ Duel</a>
+          ${t.question_count >= 3 ? `<a class="hb-btn hb-btn--lg" href="#/duel?theme=${t.id}&ami=1">🤝 Défier un ami</a>` : ''}
           ${mine && mine.in_progress ? `<a class="hb-btn hb-btn--lg" href="#/defi/${mine.in_progress.id}">Reprendre (${mine.in_progress.current_index}/${mine.in_progress.question_count})</a>` : ''}
           <a class="hb-btn hb-btn--quiet" href="#/creer?theme=${t.id}">✍️ Écrire un questionnaire</a></div></section>
       <div class="hb-split"><div class="hb-stack" style="--gap:18px">
@@ -181,7 +189,8 @@
         <aside class="hb-stack" style="--gap:18px">
           ${mine ? `<section class="hb-card hb-stack"><h3>Ma progression</h3><div class="hb-row" style="--gap:16px"><span class="hb-ring" style="--v:${mine.coverage};--size:88px;--c:${esc(t.color)};font-size:1.2rem">${mine.coverage}%</span>
             <div class="hb-stack" style="--gap:4px"><strong>${mine.seen} / ${t.question_count} questions vues</strong><span class="hb-muted hb-small">Les défis piochent d'abord dans celles que tu n'as jamais vues : elles rapportent plein pot, les autres moitié moins.</span></div></div>
-            <div class="hb-stats"><div class="hb-stat"><span class="hb-stat__value">${mine.best ?? '—'}</span><span class="hb-stat__label">record</span></div><div class="hb-stat"><span class="hb-stat__value">${HB.fmtNum(mine.xp)}</span><span class="hb-stat__label">XP gagnée ici</span></div></div></section>`
+            <div class="hb-stats"><div class="hb-stat"><span class="hb-stat__value">${mine.best ?? '—'}</span><span class="hb-stat__label">record</span></div><div class="hb-stat"><span class="hb-stat__value">${HB.fmtNum(mine.xp)}</span><span class="hb-stat__label">XP gagnée ici</span></div>
+              <div class="hb-stat"><span class="hb-stat__value hb-num">${mine.duels.wins}-${mine.duels.draws}-${mine.duels.losses}</span><span class="hb-stat__label">duels (V-N-D)</span></div></div></section>`
             : '<section class="hb-card hb-stack"><h3>Ta progression</h3><p class="hb-soft hb-small">Connecte-toi pour suivre les questions déjà vues, ton record et ton XP dans ce thème.</p></section>'}
           <section class="hb-card hb-stack"><h3>🎓 Experts</h3>
             ${t.experts.length ? `<ul class="hb-list">${t.experts.map((x) => `<li>${userLink(x)}<span class="hb-grow"></span>${x.tagged_by === 'staff' ? '<span class="hb-chip hb-chip--brand">désigné</span>' : '<span class="hb-chip">auteur</span>'}
@@ -340,7 +349,8 @@
         <div class="hb-stats" style="color:var(--ink)"><div class="hb-stat"><span class="hb-stat__value">${p.global_rank ? '#' + p.global_rank : '—'}</span><span class="hb-stat__label">classement général</span></div>
           <div class="hb-stat"><span class="hb-stat__value">🔥 ${p.streak}</span><span class="hb-stat__label">série en cours</span></div>
           <div class="hb-stat"><span class="hb-stat__value">${p.attempts}</span><span class="hb-stat__label">défis</span></div>
-          <div class="hb-stat"><span class="hb-stat__value">${p.accuracy === null ? '—' : p.accuracy + ' %'}</span><span class="hb-stat__label">de réussite</span></div></div></section>
+          <div class="hb-stat"><span class="hb-stat__value">${p.accuracy === null ? '—' : p.accuracy + ' %'}</span><span class="hb-stat__label">de réussite</span></div>
+          <div class="hb-stat"><span class="hb-stat__value hb-num">${p.duel_record.wins}-${p.duel_record.draws}-${p.duel_record.losses}</span><span class="hb-stat__label">duels (V-N-D)</span></div></div></section>
       ${p.experts.length ? `<section class="hb-row" style="--gap:8px"><span class="hb-label">🎓 Expert en</span>${p.experts.map((x) => `<a class="hb-chip hb-chip--brand" href="#/theme/${x.id}" style="text-decoration:none">${esc(x.icon)} ${esc(x.name)}</a>`).join('')}</section>` : ''}
       <div class="hb-split"><div class="hb-stack" style="--gap:18px">
         <section class="hb-card hb-stack"><h3>Thèmes joués</h3>${p.themes.length ? p.themes.map((t) => {
@@ -351,8 +361,13 @@
         }).join('') : '<p class="hb-muted">Pas encore de défi joué.</p>'}</section>
         ${p.authored.length ? `<section class="hb-card"><h3 style="margin-bottom:6px">Questionnaires publiés</h3><ul class="hb-list">${p.authored.map((q) => `<li><span style="font-size:1.4rem">${esc(q.icon)}</span><div class="hb-grow"><strong>${esc(q.title)}</strong> ${q.is_official ? '<span class="hb-chip hb-chip--ok">✔ officiel</span>' : ''}
           <div class="hb-muted hb-small"><a href="#/theme/${q.theme_id}">${esc(q.theme_name)}</a> · ${HB.plural(q.question_count, 'question')}</div></div></li>`).join('')}</ul></section>` : ''}</div>
-        <aside class="hb-card"><h3 style="margin-bottom:6px">Derniers défis</h3><ul class="hb-list">${p.recent.map((a) => `<li><span style="font-size:1.3rem">${esc(a.icon)}</span><div class="hb-grow"><a href="#/theme/${a.theme_id}"><strong>${esc(a.theme_name)}</strong></a>
-          <div class="hb-muted hb-small">${a.correct_count}/${a.question_count} · ${HB.relTime(a.completed_at)}</div></div><strong class="hb-num">${HB.fmtNum(a.score)}</strong></li>`).join('') || '<li class="hb-muted hb-small">Aucun défi.</li>'}</ul></aside></div></div>`;
+        <aside class="hb-stack" style="--gap:18px">${p.duels.length ? `<section class="hb-card"><h3 style="margin-bottom:6px">⚔️ Derniers duels</h3><ul class="hb-list">${p.duels.map((x) => `<li>
+          <span class="hb-chip ${x.outcome === 'win' ? 'hb-chip--ok' : x.outcome === 'loss' ? 'hb-chip--ko' : ''}">${{ win: 'V', loss: 'D', draw: 'N' }[x.outcome]}</span>
+          <div class="hb-grow"><strong>${x.opponent_type === 'ghost' ? '👻 ' : x.opponent_type === 'bot' ? '🤖 ' : ''}${esc(x.opponent)}</strong>
+          <div class="hb-muted hb-small"><a href="#/theme/${x.theme_id}">${esc(x.icon)} ${esc(x.theme_name)}</a> · ${HB.relTime(x.created_at)}</div></div>
+          <strong class="hb-num" style="white-space:nowrap">${HB.fmtNum(x.score)} – ${HB.fmtNum(x.opponent_score)}</strong></li>`).join('')}</ul></section>` : ''}
+        <section class="hb-card"><h3 style="margin-bottom:6px">Derniers défis</h3><ul class="hb-list">${p.recent.map((a) => `<li><span style="font-size:1.3rem">${esc(a.icon)}</span><div class="hb-grow"><a href="#/theme/${a.theme_id}"><strong>${esc(a.theme_name)}</strong></a>
+          <div class="hb-muted hb-small">${a.correct_count}/${a.question_count} · ${HB.relTime(a.completed_at)}</div></div><strong class="hb-num">${HB.fmtNum(a.score)}</strong></li>`).join('') || '<li class="hb-muted hb-small">Aucun défi.</li>'}</ul></section></aside></div></div>`;
   }
 
   // ================================================================ QUESTIONNAIRES

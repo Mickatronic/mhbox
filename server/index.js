@@ -16,6 +16,7 @@ const { createAccountsRouter } = require('./accounts');
 const { createQuizLibrary } = require('./quiz/library');
 const { createQuizLive } = require('./quiz/live');
 const { createArcade } = require('./quiz/arcade');
+const { createDuel } = require('./quiz/duel');
 
 const app = express();
 const server = http.createServer(app);
@@ -37,6 +38,7 @@ function mountRoutes({ sessionMiddleware, sessionForHandshake }) {
   app.use('/api/quiz', createQuizLibrary());        // Quorio mode classe : bibliothèque, parties, résultats
   createQuizLive(io);                               // Quorio mode classe : temps réel (namespace /quiz)
   app.use('/api/arcade', createArcade());           // Quorio arcade : thèmes, défis, classements, profils
+  createDuel(io);                                   // Quorio arcade : duel 1 contre 1 (namespace /duel)
   app.use('/api/admin', adminRouter);
   app.use('/api/host', hostAuth.router);
   app.use(express.static(PUBLIC_DIR));
