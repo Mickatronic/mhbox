@@ -17,6 +17,7 @@ const { createQuizLibrary } = require('./quiz/library');
 const { createQuizLive } = require('./quiz/live');
 const { createArcade } = require('./quiz/arcade');
 const { createDuel } = require('./quiz/duel');
+const { createEpreuveModule } = require('./epreuve');
 
 const app = express();
 const server = http.createServer(app);
@@ -39,6 +40,7 @@ function mountRoutes({ sessionMiddleware, sessionForHandshake }) {
   createQuizLive(io);                               // Quorio mode classe : temps réel (namespace /quiz)
   app.use('/api/arcade', createArcade());           // Quorio arcade : thèmes, défis, classements, profils
   createDuel(io);                                   // Quorio arcade : duel 1 contre 1 (namespace /duel)
+  createEpreuveModule(io);                          // Épreuves : consignes, chrono et passages (namespace /epreuve)
   app.use('/api/admin', adminRouter);
   app.use('/api/host', hostAuth.router);
   app.use(express.static(PUBLIC_DIR));
@@ -57,6 +59,7 @@ function mountRoutes({ sessionMiddleware, sessionForHandshake }) {
   app.get('/seance/login', (req, res) => res.redirect('/connexion?next=/seance'));
   app.get('/seance/display', page('seance', 'display.html'));
   app.get('/seance/join', page('seance', 'student.html'));
+  app.get('/epreuve', page('epreuve', 'index.html'));
 
   app.get('/api/games', (req, res) => {
     const list = Object.entries(registry).map(([type, entry]) => ({ type, label: entry.label, desc: entry.desc, minPlayers: entry.minPlayers }));

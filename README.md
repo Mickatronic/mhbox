@@ -233,6 +233,31 @@ QR codes), `SESSION_SECRET` (sinon généré et conservé en base). Voir
 
 > Les soirées jeux, elles, restent entièrement en mémoire comme avant.
 
+## 📋 Épreuves (ex-Top épreuve)
+
+Outil prof (`/epreuve`, compte prof ou admin) : consignes, chronomètre et planning de passage
+projetés en salle d'examen, pilotés depuis le téléphone. Chaque prof voit ses épreuves, l'admin voit
+tout. L'écran de projection (`/epreuve/#ecran-IDENTIFIANT`) s'ouvre sans compte avec son lien, sans
+le journal des incidents ; il montre les noms saisis : préférez des numéros si la salle est ouverte.
+
+- **Écrit sur table** : une carte par épreuve (cadran qui se vide, couleur selon l'état : en cours,
+  dernier quart d'heure, dernières minutes, tiers temps, terminé), jalons (début, sortie autorisée,
+  fin, fin du tiers temps), règle graduée, en-tête de copie à reporter et interdits illustrés.
+  Pilotage : démarrer maintenant, ±1 / ±5 min, **suspendre** (alarme, incident) : la durée perdue
+  est rendue à la reprise.
+- **Oraux en plusieurs temps** (BTS SIO E6 SISR/SLAM, ou temps libres) : le planning conseillé est
+  posé à l'ouverture du pilotage, sans passer par les réglages. **Chaque candidat peut être démarré à
+  tout moment**, même si un autre est déjà lancé : si la commission est occupée, son entretien attend
+  qu'elle se libère (jamais deux entretiens en même temps). Ajustements à la volée : temps suivant,
+  ±1 / ±5 min, **pause** d'un candidat (temps figé puis rendu), absent, ajout d'un candidat, annuler
+  la dernière action ; réglage fin d'un créneau dans « Ajuster un créneau précisément ». Le bandeau
+  « Commission » dit qui est devant le jury et qui suit.
+- Tiers temps (écrit et pratique, oral, ou les deux), écarts à la circulaire signalés, journal
+  horodaté à copier pour le procès-verbal, message affiché en bas de l'écran, fond sombre, plein écran.
+- Données : table `epreuves` (document JSON + révision, contre les modifications concurrentes) ;
+  temps réel par le namespace Socket.IO `/epreuve`. Le calcul des créneaux est dans
+  `public/epreuve/scheduler.js` (testé par `tests/test_epreuve.js`).
+
 ## Base de données (PostgreSQL)
 
 - **Connexion** : variable `DATABASE_URL` (ex. `postgres://mhbox:motdepasse@localhost:5432/mhbox`).

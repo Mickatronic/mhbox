@@ -125,14 +125,14 @@
     location.href = '/arcade';
   };
 
-  // Barre du haut commune. active : 'arcade' | 'quiz' | 'seance' | 'soiree' | 'espace' | 'compte'
+  // Barre du haut commune. active : 'arcade' | 'quiz' | 'seance' | 'epreuve' | 'soiree' | 'espace' | 'compte'
   HB.topbar = async (active) => {
     const me = await HB.me();
     const staff = HB.isStaff(me);
     const links = [
       ['espace', '/espace', 'Accueil'],
       ['arcade', '/arcade', 'Arcade'],
-      ...(staff ? [['quiz', '/quiz', 'Quiz en classe'], ['seance', '/seance', 'Séances'], ['soiree', '/host', 'Soirée jeux']] : []),
+      ...(staff ? [['quiz', '/quiz', 'Quiz en classe'], ['seance', '/seance', 'Séances'], ['epreuve', '/epreuve', 'Épreuves'], ['soiree', '/host', 'Soirée jeux']] : []),
       ['rejoindre', '/', 'Rejoindre'],
     ];
     const next = encodeURIComponent(location.pathname + location.search + location.hash);
