@@ -7,6 +7,9 @@ let registered = false;
 let checklist = [];
 let taskStatus = {};
 const flags = { blocked: false, hand: false, finished: false };
+let handSeen = false;
+let extraPct = 0;
+let lastState = null;
 
 const els = {
   joinScreen: document.getElementById('join-screen'),
@@ -116,7 +119,9 @@ socket.on('student:registered', (data) => {
   saveToken(data.token);
   taskStatus = data.taskStatus || {};
   flags.blocked = data.blocked; flags.hand = data.handRaised; flags.finished = data.finished;
+  handSeen = Boolean(data.handSeen); extraPct = data.extraPct || 0;
   syncToggleButtons();
+  if (lastState) renderTime(lastState);
   els.joinScreen.style.display = 'none';
   els.nameScreen.style.display = 'none';
   els.taskScreen.style.display = 'block';
@@ -138,22 +143,64 @@ socket.on('state:update', (s) => {
   // seconde, et redessiner à chaque fois pouvait faire « rater » un tap sur téléphone.
   const checklistChanged = JSON.stringify(s.checklist) !== JSON.stringify(checklist);
   checklist = s.checklist;
-  const statusMap = { idle: 'En attente', running: 'En cours', paused: 'En pause', finished: 'Temps écoulé', ended: 'Séance terminée' };
-  if (s.mode === 'countdown') {
-    els.taskTime.textContent = fmt(s.remainingSeconds);
-    els.taskStatus.textContent = `${statusMap[s.status] || ''} — temps restant`;
-  } else {
-    els.taskTime.textContent = fmt(s.elapsedSeconds);
-    els.taskStatus.textContent = `${statusMap[s.status] || ''} — temps écoulé`;
-  }
-  if (s.status === 'ended') els.taskStatus.textContent = statusMap.ended;
+  lastState = s;
+  renderTime(s);
+  renderMessage(s.message);
   const badgesKey = JSON.stringify(s.badges);
   if (badgesKey !== lastBadgesKey) { lastBadgesKey = badgesKey; renderBadgesMini(s.badges); }
   if (checklistChanged) renderTasks();
 });
 let lastBadgesKey = null;
 
-socket.on('alert', ({ label }) => {
+// Temps affiché : celui de l'élève (majoré s'il a un tiers-temps).
+function renderTime(s) {
+  const statusMap = { idle: 'En attente', running: 'En cours', paused: 'En pause', finished: 'Temps écoulé', ended: 'Séance terminée' };
+  const box = document.getElementById('st-extra');
+  if (s.mode === 'countdown') {
+    const own = s.durationSeconds * (1 + extraPct / 100);
+    const left = Math.max(0, own - s.elapsedSeconds);
+    els.taskTime.textContent = fmt(left);
+    const status = left <= 0 ? 'Temps écoulé' : s.status === 'finished' && extraPct ? 'En cours' : statusMap[s.status] || '';
+    els.taskStatus.textContent = `${status} — temps restant`;
+    box.hidden = !extraPct;
+    if (extraPct) {
+      const end = s.status === 'running' ? ` · fin à ${new Date(Date.now() + left * 1000).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })}` : '';
+      box.textContent = `⅓ Tiers-temps : +${extraPct} %, soit ${Math.round(s.durationSeconds * extraPct / 6000)} min de plus${end}`;
+    }
+  } else {
+    els.taskTime.textContent = fmt(s.elapsedSeconds);
+    els.taskStatus.textContent = `${statusMap[s.status] || ''} — temps écoulé`;
+    box.hidden = true;
+  }
+  if (s.status === 'ended') els.taskStatus.textContent = statusMap.ended;
+}
+
+let lastMessageAt = null;
+function renderMessage(m) {
+  const box = document.getElementById('st-message');
+  box.hidden = !m;
+  if (!m) { lastMessageAt = null; return; }
+  document.getElementById('st-message-text').textContent = m.text;
+  if (lastMessageAt !== null && m.at !== lastMessageAt) notify();
+  lastMessageAt = m.at;
+}
+function notify() {
+  if (navigator.vibrate) navigator.vibrate([120, 80, 120]);
+  const box = document.getElementById('st-message');
+  box.classList.remove('flash'); void box.offsetWidth; box.classList.add('flash');
+}
+socket.on('message', ({ text, at }) => { renderMessage({ text, at }); });
+socket.on('student:extra', (d) => { extraPct = d.extraPct || 0; if (lastState) renderTime(lastState); });
+socket.on('student:hand-state', (d) => {
+  flags.hand = d.handRaised; handSeen = d.seen;
+  if (d.resolved) flags.blocked = false;
+  if (d.seen && navigator.vibrate) navigator.vibrate(200);
+  syncToggleButtons();
+});
+
+socket.on('alert', ({ label, key }) => {
+  // La fin du temps normal ne concerne pas l'élève en tiers-temps.
+  if (key === 'end' && extraPct) return;
   if (navigator.vibrate) navigator.vibrate(200);
   els.taskStatus.textContent = label;
 });
@@ -214,10 +261,16 @@ function syncToggleButtons() {
     btn.classList.toggle('active', Boolean(flags[t.flag]));
     btn.classList.toggle(t.cls, Boolean(flags[t.flag]));
   }
+  document.getElementById('btn-hand').textContent = flags.hand ? '🙋 Baisser la main' : '🙋 Lever la main';
+  const info = document.getElementById('hand-info');
+  info.hidden = !flags.hand;
+  info.className = `hand-info ${handSeen ? 'seen' : ''}`;
+  info.textContent = handSeen ? '👀 Ton enseignant arrive !' : '🙋 Main levée : tu es dans la file d\'attente, ton enseignant passe dans l\'ordre d\'arrivée.';
 }
 for (const t of TOGGLES) {
   document.getElementById(t.id).addEventListener('click', () => {
     flags[t.flag] = !flags[t.flag];
+    if (t.flag === 'hand') handSeen = false;
     syncToggleButtons();
     socket.emit(t.event, { value: flags[t.flag] });
   });

@@ -135,7 +135,7 @@ body.hb {
   display: grid; place-items: center; cursor: pointer; font-size: 1rem;
 }
 .hb-iconbtn:hover { border-color: var(--ink-3); }
-@media (max-width: 960px) {
+@media (max-width: 1160px) {
   .hb-topbar__inner { height: auto; padding: 10px 0; flex-wrap: wrap; row-gap: 6px; }
   .hb-nav { order: 3; width: 100%; margin-left: 0; }
   .hb-brand__name small { display: none; }
@@ -432,3 +432,9 @@ body.hb {
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
 .hb-avatar .hb-tile__shape { width: 55%; height: 55%; }
+
+/* Points qui s'envolent (HB.floatPoints) */
+.hb-float { position: absolute; z-index: 60; transform: translate(-50%, 0); pointer-events: none; font: 800 1.4rem/1 var(--font-display);
+  color: var(--brand); text-shadow: 2px 2px 0 var(--bg-elev); animation: hb-float 1.2s var(--ease) forwards; }
+.hb-float.is-opp { color: var(--ko); }
+@keyframes hb-float { 0% { opacity: 0; transform: translate(-50%, 6px) scale(.7); } 20% { opacity: 1; transform: translate(-50%, -14px) scale(1.15); } 100% { opacity: 0; transform: translate(-50%, -54px) scale(1); } }

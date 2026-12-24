@@ -340,13 +340,13 @@
     const paint = () => {
       main.innerHTML = `<div class="play-wrap">
         <div class="hb-row hb-row--between"><a class="hb-row" href="#/theme/${theme.id}" style="--gap:10px;text-decoration:none;color:inherit"><span class="hb-theme__icon" style="--tc:${esc(theme.color)};width:40px;height:40px;font-size:1.3rem">${esc(theme.icon)}</span><strong>${esc(theme.name)}</strong></a>
-          <span class="hb-chip hb-chip--accent hb-num" style="font-size:1rem;padding:6px 12px">${HB.fmtNum(q.score)} pts</span></div>
+          <span class="hb-chip hb-chip--accent hb-num" style="font-size:1rem;padding:6px 12px"><span id="pts">${HB.fmtNum(q.score)}</span> pts</span></div>
         <div class="dots">${Array.from({ length: q.total }, (_, i) => `<i class="${results[i] || (i === q.index ? 'cur' : '')}"></i>`).join('')}</div>
         <div id="timer"></div>
         <div class="hb-row hb-row--between"><span class="hb-eyebrow">Question ${q.index + 1} / ${q.total}</span><span class="hb-chip">${HB.TYPE_ICONS[q.type]} ${esc(q.typeLabel || '')}</span></div>
         <div class="q-big">${esc(q.question)}</div><div id="answer"></div><div id="feedback"></div></div>`;
       const ui = HB.answerUI($('#answer'), q, (sub) => answer(sub, ui));
-      activeTimer = HB.timer($('#timer'), q.remainingMs, q.time * 1000, () => { if (!ui.isLocked()) { ui.lock(); answer(ui.draft(), ui); } });
+      activeTimer = HB.timer($('#timer'), q.remainingMs, q.time * 1000, () => { if (!ui.isLocked()) { ui.lock(); answer(ui.draft(), ui); } }, { tick: true });
     };
 
     async function answer(sub, ui) {
@@ -362,6 +362,8 @@
         <div class="hb-row" style="justify-content:center;--gap:6px">${r.points ? (r.wasNew ? '<span class="hb-chip hb-chip--accent">✨ Nouvelle question · points pleins</span>' : '<span class="hb-chip">Déjà vue · points ×0,5</span>') : ''}</div>
         ${!r.isCorrect ? `<p style="font-weight:700">Réponse : ${esc(r.correctText)}</p>` : ''}
         <button class="hb-btn hb-btn--lg hb-btn--block" id="next" style="--btn-bg:var(--bg-elev);--btn-ink:var(--ink)">${r.completed ? 'Voir mon résultat 🏁' : 'Question suivante →'} <span class="hb-muted hb-small">(Entrée)</span></button></div>`;
+      HB.sfx(r.isCorrect ? 'ok' : 'ko');
+      if (r.points) { HB.countUp($('#pts'), (Number(String($('#pts').textContent).replace(/\D/g, '')) || 0) + r.points); HB.floatPoints($('#pts'), `+${r.points}`, 'is-me'); }
       if (r.isCorrect) HB.confetti(24);
       const go = async () => {
         document.removeEventListener('keydown', onKey);
@@ -402,6 +404,7 @@
         <div class="hb-grow"><strong>${esc(a.question_text)}</strong><div class="hb-muted hb-small">${a.is_correct ? '' : `Réponse : ${esc(a.correct_answer)} · `}${HB.fmtMs(a.response_ms)}${a.was_new ? ' · ✨ nouvelle' : ''}</div></div><strong class="hb-num">+${a.points}</strong></li>`).join('')}</ul></section>
       <div class="hb-row" style="justify-content:center"><button class="hb-btn hb-btn--accent hb-btn--lg" id="again">⚡ Rejouer</button><a class="hb-btn hb-btn--lg" href="#/theme/${r.theme_id}">Classement du thème</a></div></div>`;
     if (r.personal_best || r.level_up || r.theme_level_up) HB.confetti(r.level_up || r.theme_level_up ? 160 : 90);
+    HB.sfx(r.level_up || r.theme_level_up ? 'level' : r.personal_best ? 'win' : 'go');
     const shownKey = `hb-ach-shown-${id}`;
     if (r.achievements.length && !sessionStorage.getItem(shownKey)) { sessionStorage.setItem(shownKey, '1'); announceAchievements(r.achievements); HB.confetti(120); }
     $('#again').addEventListener('click', async () => {

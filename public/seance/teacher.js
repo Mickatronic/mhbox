@@ -167,6 +167,7 @@ function renderSessionDetail() {
 
   renderLiveTimer(s);
   renderSessionBadges(s);
+  renderMessage(s);
 }
 
 function renderLiveTimer(s) {
@@ -175,7 +176,7 @@ function renderLiveTimer(s) {
   const endEl = document.getElementById('live-end');
   if (s.mode === 'countdown') {
     timeEl.textContent = fmt(s.remainingSeconds);
-    endEl.textContent = s.endAt ? `Fin prévue à ${fmtClock(s.endAt)}` : '';
+    endEl.textContent = (s.endAt ? `Fin prévue à ${fmtClock(s.endAt)}` : '') + (s.extraEndAt ? ` · tiers-temps jusqu'à ${fmtClock(s.extraEndAt)}` : '');
   } else {
     timeEl.textContent = fmt(s.elapsedSeconds);
     endEl.textContent = '';
@@ -286,9 +287,61 @@ function renderRoster(data) {
       <td><span class="progress-bar"><span style="width:${r.progressPct}%"></span></span> ${r.progressPct}%</td>
       <td>${r.tasksDone}/${r.tasksTotal}</td>
       <td>${statusPills.join(' ')}</td>
+      <td><button class="btn small extra-btn ${r.extraPct ? 'on' : ''}" data-extra="${r.id}" data-pct="${r.extraPct}" title="Activer / retirer le tiers-temps">${r.extraPct ? `⅓ +${r.extraPct} %${extraEnd(r.extraPct)}` : '+ ⅓ temps'}</button></td>
       <td>${timeAgo(r.lastActivityAt)}</td>`;
     body.appendChild(tr);
   }
+  body.querySelectorAll('[data-extra]').forEach((b) => b.addEventListener('click', () => {
+    socket.emit('student:extra', { sessionId: currentSession.id, studentId: Number(b.dataset.extra), pct: Number(b.dataset.pct) ? 0 : 33 });
+  }));
+  renderHands(data);
+}
+
+// Fin individuelle d'un élève en tiers-temps (compte à rebours démarré seulement).
+function extraEnd(pct) {
+  const s = currentSession;
+  if (!s || s.mode !== 'countdown' || s.status === 'idle') return '';
+  const left = s.durationSeconds * (1 + pct / 100) - s.elapsedSeconds;
+  return ` · fin ${fmtClock(Date.now() + Math.max(0, left) * 1000)}`;
+}
+
+// ---- File des mains levées : ordre d'arrivée et temps d'attente ----
+function waitLabel(ms) {
+  const s = Math.max(0, Math.floor((Date.now() - ms) / 1000));
+  return s < 60 ? `${s} s` : `${Math.floor(s / 60)} min ${String(s % 60).padStart(2, '0')}`;
+}
+function renderHands(data) {
+  const queue = (data.roster || []).filter((r) => r.handRaised).sort((a, b) => (a.handRaisedAt || 0) - (b.handRaisedAt || 0));
+  document.getElementById('hands-count').textContent = queue.length;
+  document.getElementById('hands-empty').style.display = queue.length ? 'none' : 'block';
+  document.getElementById('hands-queue').innerHTML = queue.map((r, i) => `<li class="${r.handSeenAt ? 'seen' : ''} ${r.blocked ? 'blocked' : ''}">
+      <span class="hq-rank">${i + 1}</span>
+      <span class="hq-name">${esc(r.displayName)}${r.blocked ? ' <span class="pill red">Bloqué</span>' : ''}${r.comment ? `<small>💬 ${esc(r.comment)}</small>` : ''}</span>
+      <span class="hq-wait tabular" data-since="${r.handRaisedAt || Date.now()}">${waitLabel(r.handRaisedAt || Date.now())}</span>
+      ${r.handSeenAt ? '<span class="pill blue">J\'arrive</span>' : `<button class="btn small" data-visit="${r.id}">👀 Je passe voir</button>`}
+      <button class="btn small primary" data-resolve="${r.id}">✓ Résolu</button></li>`).join('');
+  document.querySelectorAll('[data-visit]').forEach((b) => b.addEventListener('click', () => socket.emit('hand:visit', { sessionId: currentSession.id, studentId: Number(b.dataset.visit) })));
+  document.querySelectorAll('[data-resolve]').forEach((b) => b.addEventListener('click', () => socket.emit('hand:resolve', { sessionId: currentSession.id, studentId: Number(b.dataset.resolve) })));
+}
+setInterval(() => document.querySelectorAll('.hq-wait').forEach((el) => { el.textContent = waitLabel(Number(el.dataset.since)); }), 1000);
+
+// ---- Message à la classe ----
+const QUICK_MESSAGES = ['Pensez à sauvegarder votre travail', 'Plus que 10 minutes', 'Rangez le matériel', 'Regardez le tableau'];
+document.getElementById('msg-quick').innerHTML = QUICK_MESSAGES.map((m) => `<button class="btn small" type="button">${esc(m)}</button>`).join('');
+document.querySelectorAll('#msg-quick button').forEach((b) => b.addEventListener('click', () => { document.getElementById('msg-text').value = b.textContent; sendMessage(); }));
+function sendMessage() {
+  if (!currentSession) return;
+  socket.emit('message:send', { sessionId: currentSession.id, text: document.getElementById('msg-text').value });
+}
+document.getElementById('btn-msg-send').addEventListener('click', sendMessage);
+document.getElementById('msg-text').addEventListener('keydown', (e) => { if (e.key === 'Enter') sendMessage(); });
+document.getElementById('btn-msg-clear').addEventListener('click', () => {
+  if (!currentSession) return;
+  document.getElementById('msg-text').value = '';
+  socket.emit('message:send', { sessionId: currentSession.id, text: '' });
+});
+function renderMessage(s) {
+  document.getElementById('msg-current').textContent = s.message ? `Bandeau affiché depuis ${fmtClock(s.message.at)} : « ${s.message.text} »` : 'Aucun bandeau affiché.';
 }
 
 // ---- Actions séance ----
@@ -316,6 +369,7 @@ socket.on('state:update', (s) => {
   currentSession = s;
   renderLiveTimer(s);
   renderSessionBadges(s);
+  renderMessage(s);
 });
 socket.on('roster:update', (data) => {
   if (!currentSession) return;

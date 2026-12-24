@@ -271,7 +271,8 @@ function createSeanceModule(io) {
   // ===================================================================
   const getSessionRow = async (id) => {
     const sid = asId(id);
-    return sid ? one('SELECT * FROM sessions WHERE id = $1', [sid]) : null;
+    return sid ? one(`SELECT s.*, COALESCE((SELECT MAX(extra_pct) FROM session_students WHERE session_id = s.id), 0) AS extra_max_pct
+                      FROM sessions s WHERE s.id = $1`, [sid]) : null;
   };
 
   function serializeSession(row) {
@@ -282,6 +283,8 @@ function createSeanceModule(io) {
       alertThresholds: JSON.parse(row.alert_thresholds_json), badges: JSON.parse(row.badges_json),
       displaySynthesis: Boolean(row.display_synthesis), anonymizeMode: row.anonymize_mode,
       createdAt: row.created_at, endedAt: row.ended_at,
+      message: row.message_text ? { text: row.message_text, at: Number(row.message_at) } : null,
+      extraMaxPct: row.extra_max_pct || 0,
     };
   }
 
@@ -302,6 +305,9 @@ function createSeanceModule(io) {
       percentElapsed: percent,
       percentRemaining: percent === null ? null : Math.max(0, 100 - percent),
       endAt: row.mode === 'countdown' && remaining !== null ? Date.now() + remaining * 1000 : null,
+      // Tiers-temps : le minuteur continue jusqu'à la fin du plus long temps majoré.
+      extraEndAt: row.mode === 'countdown' && row.extra_max_pct > 0 && row.status !== 'ended'
+        ? Date.now() + (row.duration_seconds * (1 + row.extra_max_pct / 100) - elapsed) * 1000 : null,
       serverTime: nowIso(),
     };
   }
@@ -448,6 +454,8 @@ function createSeanceModule(io) {
         id: st.id, displayName: st.display_name, joinedAt: st.joined_at, lastActivityAt: st.last_activity_at,
         online: liveStudentSockets.has(st.id),
         blocked: Boolean(st.blocked), handRaised: Boolean(st.hand_raised), finished: Boolean(st.finished),
+        handRaisedAt: st.hand_raised_at ? Number(st.hand_raised_at) : null, handSeenAt: st.hand_seen_at ? Number(st.hand_seen_at) : null,
+        extraPct: st.extra_pct,
         comment: st.comment, tasksDone, tasksTotal: checklist.length,
         progressPct: checklist.length ? Math.round((tasksDone / checklist.length) * 100) : 0,
         taskStatus: statusMap[st.id] || {},
@@ -457,6 +465,7 @@ function createSeanceModule(io) {
       connected: roster.length,
       finished: roster.filter((r) => r.finished).length,
       blocked: roster.filter((r) => r.blocked).length,
+      hands: roster.filter((r) => r.handRaised).length,
       avgProgress: roster.length ? Math.round(roster.reduce((a, r) => a + r.progressPct, 0) / roster.length) : 0,
       taskProgress: checklist.map((t) => ({
         id: t.id, label: t.label, done: roster.filter((r) => r.taskStatus[t.id]).length, total: roster.length,
@@ -504,9 +513,16 @@ function createSeanceModule(io) {
       }
     }
     let ended = false;
+    const extra = row.extra_max_pct || 0;
     if (!fired.includes('end') && remaining <= 0) {
       fired.push('end');
-      alerts.push({ key: 'end', label: 'Temps écoulé !' });
+      alerts.push({ key: 'end', label: extra ? 'Temps écoulé ! (le tiers-temps continue)' : 'Temps écoulé !', extra: Boolean(extra) });
+      ended = !extra;
+    }
+    const totalWithExtra = row.duration_seconds * (1 + extra / 100);
+    if (extra && fired.includes('end') && !fired.includes('end-extra') && computeElapsed(row) >= totalWithExtra) {
+      fired.push('end-extra');
+      alerts.push({ key: 'end-extra', label: 'Fin du tiers-temps !' });
       ended = true;
     }
     if (!alerts.length) return;
@@ -515,7 +531,7 @@ function createSeanceModule(io) {
     const r = ended
       ? await query(`UPDATE sessions SET fired_alerts_json = $1, status = 'finished', started_at = NULL, accumulated_seconds = $2
                      WHERE id = $3 AND status = 'running' AND started_at = $4`,
-      [JSON.stringify(fired), row.duration_seconds, row.id, row.started_at])
+      [JSON.stringify(fired), Math.ceil(totalWithExtra), row.id, row.started_at])
       : await query(`UPDATE sessions SET fired_alerts_json = $1
                      WHERE id = $2 AND status = 'running' AND started_at = $3`,
       [JSON.stringify(fired), row.id, row.started_at]);
@@ -642,6 +658,45 @@ function createSeanceModule(io) {
       await broadcastRoster(row.id);
     });
 
+    // ---- Mains levées, tiers-temps, message ----
+    const studentRow = (row, id) => one('SELECT * FROM session_students WHERE id = $1 AND session_id = $2', [asId(id), row.id]);
+    const toStudent = (sid, ev, data) => { for (const id of liveStudentSockets.get(sid) || []) nsp.to(id).emit(ev, data); };
+
+    // « Je passe voir » : l'élève sait que l'enseignant arrive.
+    teacherOn('hand:visit', async (row, { studentId }) => {
+      const st = await studentRow(row, studentId);
+      if (!st || !st.hand_raised) return;
+      await query('UPDATE session_students SET hand_seen_at = $1 WHERE id = $2', [Date.now(), st.id]);
+      toStudent(st.id, 'student:hand-state', { handRaised: true, seen: true });
+      await broadcastRoster(row.id);
+    });
+    // « Résolu » : la main est baissée et l'élève quitte la file.
+    teacherOn('hand:resolve', async (row, { studentId }) => {
+      const st = await studentRow(row, studentId);
+      if (!st) return;
+      await query('UPDATE session_students SET hand_raised = FALSE, hand_raised_at = NULL, hand_seen_at = NULL, blocked = FALSE WHERE id = $1', [st.id]);
+      toStudent(st.id, 'student:hand-state', { handRaised: false, seen: false, resolved: true });
+      await broadcastRoster(row.id);
+    });
+
+    // Tiers-temps : 0 (aucun) à 100 % ; mémorisé sur l'élève de la classe pour les séances suivantes.
+    teacherOn('student:extra', async (row, { studentId, pct }) => {
+      const st = await studentRow(row, studentId);
+      const v = Math.max(0, Math.min(100, Math.round(Number(pct) || 0)));
+      if (!st) return;
+      await query('UPDATE session_students SET extra_pct = $1 WHERE id = $2', [v, st.id]);
+      if (st.student_id) await query('UPDATE students SET extra_pct = $1 WHERE id = $2', [v, st.student_id]);
+      toStudent(st.id, 'student:extra', { extraPct: v });
+      await broadcastRoster(row.id);
+    });
+
+    // Message de l'enseignant : bandeau projeté et notification sur les téléphones.
+    teacherOn('message:send', async (row, { text }) => {
+      const t = String(text || '').trim().slice(0, 280);
+      await query('UPDATE sessions SET message_text = $1, message_at = $2 WHERE id = $3', [t, t ? Date.now() : null, row.id]);
+      if (t) nsp.to(roomAll(row.id)).emit('message', { text: t, at: Date.now() });
+    });
+
     // ---- Élèves ----
     async function attachStudent(st) {
       socket.data.sessionId = st.session_id;
@@ -653,6 +708,7 @@ function createSeanceModule(io) {
       socket.emit('student:registered', {
         sessionStudentId: st.id, token: st.token, displayName: st.display_name, taskStatus: own,
         blocked: Boolean(st.blocked), handRaised: Boolean(st.hand_raised), finished: Boolean(st.finished),
+        handSeen: Boolean(st.hand_seen_at), extraPct: st.extra_pct,
       });
       const srow = await getSessionRow(st.session_id);
       if (srow) socket.emit('state:update', computeSessionView(srow));
@@ -681,10 +737,10 @@ function createSeanceModule(io) {
         } else {
           // Deux appareils qui choisissent le même nom au même instant : le second tombe sur
           // la contrainte UNIQUE(session_id, student_id) et reçoit le même refus qu'en séquentiel.
-          st = await one(`INSERT INTO session_students (session_id, student_id, display_name, token, joined_at, last_activity_at)
-                          VALUES ($1, $2, $3, $4, $5, $6)
+          st = await one(`INSERT INTO session_students (session_id, student_id, display_name, token, joined_at, last_activity_at, extra_pct)
+                          VALUES ($1, $2, $3, $4, $5, $6, $7)
                           ON CONFLICT (session_id, student_id) DO NOTHING RETURNING *`,
-          [session.id, student.id, name, token, now, now]);
+          [session.id, student.id, name, token, now, now, student.extra_pct || 0]);
           if (!st) return reply({ error: ALREADY_CONNECTED });
         }
       } else {
@@ -734,8 +790,10 @@ function createSeanceModule(io) {
     studentOn('student:blocked', async (sid, { value }) => {
       await query('UPDATE session_students SET blocked = $1 WHERE id = $2', [Boolean(value), sid]);
     });
+    // La main levée garde son heure d'arrivée : c'est l'ordre de la file côté enseignant.
     studentOn('student:hand', async (sid, { value }) => {
-      await query('UPDATE session_students SET hand_raised = $1 WHERE id = $2', [Boolean(value), sid]);
+      if (value) await query('UPDATE session_students SET hand_raised = TRUE, hand_raised_at = COALESCE(hand_raised_at, $1) WHERE id = $2', [Date.now(), sid]);
+      else await query('UPDATE session_students SET hand_raised = FALSE, hand_raised_at = NULL, hand_seen_at = NULL WHERE id = $1', [sid]);
     });
     studentOn('student:finished', async (sid, { value }) => {
       await query('UPDATE session_students SET finished = $1 WHERE id = $2', [Boolean(value), sid]);
@@ -757,7 +815,9 @@ function createSeanceModule(io) {
     if (ticking) return;
     ticking = true;
     try {
-      for (const row of await all("SELECT * FROM sessions WHERE status = 'running'")) {
+      for (const { id } of await all("SELECT id FROM sessions WHERE status = 'running'")) {
+        const row = await getSessionRow(id);
+        if (!row) continue;
         await checkAlerts(row);
         await broadcastSessionState(row.id);
       }

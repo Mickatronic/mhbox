@@ -166,3 +166,27 @@ table.data-table tbody tr:hover td { background: var(--bg); }
 .qr-box { text-align: center; }
 .qr-box img { border-radius: var(--r-sm); background: #fff; padding: 8px; border: 2px solid var(--line-strong); }
 .code-display { font: 800 2rem/1 var(--font-display); letter-spacing: .14em; text-align: center; margin: 8px 0; font-variant-numeric: tabular-nums; }
+
+/* ---- Mains levées, tiers-temps, message (séance+) ---- */
+.hands-panel h2 { display: flex; align-items: center; gap: 10px; }
+.hands-queue { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.hands-queue li { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border: 2px solid var(--line-strong); border-radius: 14px; background: var(--warn-soft); }
+.hands-queue li.seen { background: var(--brand-soft); }
+.hands-queue li.blocked { border-color: var(--ko); }
+.hq-rank { flex: none; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--ink); color: var(--bg); font: 800 1rem/1 var(--font-display); }
+.hands-queue li:first-child .hq-rank { background: var(--warn); color: var(--accent-ink); }
+.hq-name { flex: 1; min-width: 0; font-weight: 700; }
+.hq-name small { display: block; font-weight: 400; color: var(--text-dim); }
+.hq-wait { font-weight: 800; color: #A86400; min-width: 70px; text-align: right; }
+.extra-btn.on { background: var(--brand-soft); color: var(--brand); border-color: var(--brand); white-space: nowrap; }
+.msg-quick { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.st-message, .display-message { display: flex; align-items: center; gap: 10px; padding: 12px 16px; border: 2px solid var(--line-strong); border-radius: 14px;
+  background: var(--warn); color: var(--accent-ink); box-shadow: 3px 3px 0 var(--line-strong); margin: 10px 0; }
+.st-message[hidden], .display-message[hidden], .st-extra[hidden], .hand-info[hidden] { display: none; }
+.display-message { font: 800 clamp(1.3rem, 3.2vw, 2.4rem)/1.2 var(--font-display); justify-content: center; }
+.st-message.flash, .display-message.flash { animation: seance-flash .9s ease 2; }
+@keyframes seance-flash { 30% { transform: scale(1.04); } 60% { transform: none; } }
+.st-extra { margin: 8px 0; padding: 8px 12px; border-radius: 12px; background: var(--brand-soft); color: var(--brand); font-weight: 700; }
+.hand-info { margin-top: 12px; padding: 12px 14px; border-radius: 14px; background: var(--warn-soft); font-weight: 700; text-align: center; }
+.hand-info.seen { background: var(--ok-soft); color: var(--ok); animation: seance-flash .9s ease 2; }
+.display-message { margin: 12px 40px; }

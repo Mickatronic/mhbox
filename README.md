@@ -192,6 +192,10 @@ Les connexions ratées sont limitées (10 par quart d'heure et par adresse IP).
   (`/arcade#/duel?code=XXXXX`), **revanche** à la fin. L'XP gagnée suit le barème en ligne (×0,5
   pour une question déjà vue) ; chaque duel compte comme un défi (niveau, série, fast run) et peut
   servir de fantôme. Bilan victoires-nuls-défaites sur le thème et le profil.
+- **Ambiance** : écran VS animé avec compte à rebours 3-2-1, scores qui défilent et points qui
+  s'envolent, meneur mis en couleur, couronne du vainqueur, **sons** synthétisés dans le navigateur
+  (bonne/mauvaise réponse, tic-tac des 3 dernières secondes, victoire, niveau gagné), aucun fichier
+  audio. Bouton 🔊/🔇 dans la barre de l'arcade, choix mémorisé.
 
 ## ⏱️ Séance de cours (ex-Chronopeda)
 
@@ -207,6 +211,15 @@ MHBox embarque aussi un outil pour piloter une séance de TP ou une épreuve, ac
   ses étapes, peut se dire bloqué, lever la main, commenter, indiquer qu'il a terminé. Le prof voit
   tout en temps réel (avec un indicateur en ligne/hors ligne) ; la projection peut afficher une
   synthèse de classe en mode nominatif, anonymisé ou statistique.
+- **File des mains levées** : ordre d'arrivée et temps d'attente en direct, l'élève bloqué et son
+  commentaire mis en avant. « 👀 Je passe voir » prévient l'élève sur son téléphone (« ton
+  enseignant arrive »), « ✓ Résolu » baisse sa main. Une main relevée repasse en fin de file.
+- **Tiers-temps** (PAP, PAI, aménagement d'examen) : bouton « + ⅓ temps » par élève dans le tableau
+  de bord. L'élève voit son propre compte à rebours et son heure de fin ; le minuteur continue
+  jusqu'à la fin du plus long tiers-temps (alerte « Fin du tiers-temps »). Le réglage est mémorisé
+  sur l'élève de la classe et repris aux séances suivantes.
+- **Message à la classe** : bandeau sur la projection et notification (vibration) sur les
+  téléphones, messages rapides (« Pensez à sauvegarder »…), bouton pour retirer le bandeau.
 - **Export CSV** des résultats (détail par étape).
 
 **Rejoindre** : les élèves vont sur la même page que les joueurs (`/`). Un code à **4 lettres**

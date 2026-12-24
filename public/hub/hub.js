@@ -142,6 +142,7 @@
       <a class="hb-brand" href="/espace"><span class="hb-brand__mark">MH</span><span class="hb-brand__name">MHBox<small>Studio</small></span></a>
       <nav class="hb-nav" aria-label="Navigation principale">${links.map(([k, href, label]) => `<a href="${href}" ${k === active ? 'aria-current="page"' : ''}>${label}</a>`).join('')}</nav>
       <div class="hb-topbar__end">
+        ${active === 'arcade' ? `<button class="hb-iconbtn" id="hb-sound-toggle" title="Sons on / off" aria-label="Activer ou couper les sons">${HB.soundOn() ? '🔊' : '🔇'}</button>` : ''}
         <button class="hb-iconbtn" id="hb-theme-toggle" title="Thème clair / sombre" aria-label="Changer de thème">◐</button>
         ${me.authenticated
           ? `<a class="hb-userchip" href="/compte" title="Mon compte">${HB.avatar(me, 'sm')}<span>${HB.esc(me.username)}</span></a>`
@@ -150,6 +151,8 @@
       </div></div>`;
     document.body.prepend(bar);
     HB.$('#hb-theme-toggle', bar).addEventListener('click', HB.toggleTheme);
+    const snd = HB.$('#hb-sound-toggle', bar);
+    if (snd) snd.addEventListener('click', () => { HB.setSound(!HB.soundOn()); snd.textContent = HB.soundOn() ? '🔊' : '🔇'; HB.sfx('pop'); });
     return me;
   };
 
@@ -167,17 +170,18 @@
 
   // ------------------------------------------------------------ barre de temps
   // HB.timer(el, remainingMs, totalMs, onEnd) → { stop }
-  HB.timer = (el, remainingMs, totalMs, onEnd) => {
+  HB.timer = (el, remainingMs, totalMs, onEnd, opts = {}) => {
     el.innerHTML = '<span></span>';
     el.classList.add('hb-timer');
     const fill = el.firstChild;
     const end = Date.now() + remainingMs;
-    let raf; let stopped = false;
+    let raf; let stopped = false; let lastTick = null;
     const tick = () => {
       if (stopped) return;
       const left = Math.max(0, end - Date.now());
       fill.style.transform = `scaleX(${totalMs ? left / totalMs : 0})`;
       el.classList.toggle('is-low', left < Math.min(5000, totalMs * 0.25));
+      if (opts.tick && left > 0 && left <= 3000) { const sec = Math.ceil(left / 1000); if (sec !== lastTick) { lastTick = sec; HB.sfx('tick'); } }
       if (left <= 0) { stopped = true; if (onEnd) onEnd(); return; }
       raf = requestAnimationFrame(tick);
     };
@@ -283,6 +287,65 @@
       else if (t.getAttribute('aria-pressed') === 'true') t.classList.add('is-wrong');
       else t.classList.add('is-dim');
     });
+  };
+
+  // ------------------------------------------------------------ sons (synthétisés, aucun fichier)
+  // HB.sfx('ok' | 'ko' | 'tick' | 'pop' | 'vs' | 'go' | 'win' | 'lose' | 'draw' | 'level')
+  // Coupés par le bouton 🔊 de la barre (mémorisé), et tant que la page n'a pas reçu de clic.
+  let actx = null;
+  HB.soundOn = () => { try { return localStorage.getItem('hb-sound') !== 'off'; } catch { return true; } };
+  HB.setSound = (on) => { try { localStorage.setItem('hb-sound', on ? 'on' : 'off'); } catch { /* stockage indisponible */ } };
+  const SFX = {
+    ok: [[660, 0, .09], [880, .08, .09], [1320, .16, .16]],
+    ko: [[220, 0, .16, 'sawtooth'], [165, .13, .26, 'sawtooth']],
+    tick: [[1200, 0, .035, 'square']],
+    pop: [[520, 0, .05], [780, .04, .06]],
+    vs: [[110, 0, .35, 'sawtooth'], [220, .05, .3, 'square'], [440, .32, .18]],
+    go: [[880, 0, .1, 'square'], [1760, .09, .18, 'square']],
+    win: [[523, 0, .12], [659, .12, .12], [784, .24, .12], [1047, .36, .35], [784, .5, .1], [1047, .6, .45]],
+    lose: [[392, 0, .2, 'triangle'], [330, .2, .2, 'triangle'], [262, .4, .5, 'triangle']],
+    draw: [[440, 0, .15], [440, .2, .3]],
+    level: [[523, 0, .08], [784, .08, .08], [1047, .16, .08], [1568, .24, .4]],
+  };
+  HB.sfx = (name) => {
+    if (!HB.soundOn() || !SFX[name] || !(navigator.userActivation ? navigator.userActivation.hasBeenActive : true)) return;
+    try {
+      actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+      if (actx.state === 'suspended') actx.resume();
+      const t0 = actx.currentTime + .01;
+      for (const [f, at, dur, type] of SFX[name]) {
+        const o = actx.createOscillator(); const g = actx.createGain();
+        o.type = type || 'sine'; o.frequency.setValueAtTime(f, t0 + at);
+        g.gain.setValueAtTime(.0001, t0 + at);
+        g.gain.exponentialRampToValueAtTime(type === 'sawtooth' || type === 'square' ? .06 : .16, t0 + at + .012);
+        g.gain.exponentialRampToValueAtTime(.0001, t0 + at + dur);
+        o.connect(g).connect(actx.destination); o.start(t0 + at); o.stop(t0 + at + dur + .02);
+      }
+    } catch { /* audio indisponible */ }
+  };
+
+  // Compteur animé : le nombre défile de sa valeur affichée vers la nouvelle.
+  HB.countUp = (el, to, ms = 700) => {
+    if (!el) return;
+    const from = Number(String(el.textContent).replace(/\D/g, '')) || 0;
+    if (from === to || matchMedia('(prefers-reduced-motion: reduce)').matches) { el.textContent = HB.fmtNum(to); return; }
+    const t0 = performance.now();
+    const step = (t) => {
+      const k = Math.min(1, (t - t0) / ms); const e = 1 - (1 - k) ** 3;
+      el.textContent = HB.fmtNum(Math.round(from + (to - from) * e));
+      if (k < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  };
+  // Petit « +120 » qui s'envole au-dessus d'un élément.
+  HB.floatPoints = (el, text, cls = '') => {
+    if (!el || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const r = el.getBoundingClientRect();
+    const f = document.createElement('span');
+    f.className = `hb-float ${cls}`; f.textContent = text;
+    f.style.left = `${r.left + r.width / 2 + scrollX}px`; f.style.top = `${r.top + scrollY}px`;
+    document.body.appendChild(f);
+    setTimeout(() => f.remove(), 1300);
   };
 
   // ------------------------------------------------------------ confettis

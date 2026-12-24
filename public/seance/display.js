@@ -106,7 +106,8 @@ function renderState(state) {
   if (state.mode === 'countdown') {
     els.modeLabel.textContent = 'Compte à rebours';
     els.time.textContent = fmt(state.remainingSeconds);
-    els.endTime.textContent = state.endAt ? `Fin prévue à ${fmtClock(state.endAt)}` : '';
+    els.endTime.textContent = (state.endAt && state.remainingSeconds > 0 ? `Fin prévue à ${fmtClock(state.endAt)}` : '')
+      + (state.extraEndAt ? `${state.remainingSeconds > 0 ? ' · ' : ''}⅓ tiers-temps jusqu'à ${fmtClock(state.extraEndAt)}` : '');
     const pct = state.percentElapsed ?? 0;
     els.arc.setAttribute('stroke-dasharray', CIRC.toFixed(2));
     els.arc.setAttribute('stroke-dashoffset', (CIRC * (1 - pct / 100)).toFixed(2));
@@ -123,6 +124,7 @@ function renderState(state) {
   els.statusLabel.textContent = statusMap[state.status] || '';
 
   els.synthesisPanel.style.display = state.displaySynthesis ? 'block' : 'none';
+  renderMessage(state.message);
   renderBadges(state);
 }
 
@@ -151,6 +153,16 @@ function renderSynthesis(data) {
   });
 }
 
+// --- Message de l'enseignant : bandeau sous la consigne ----------------
+let lastMessageAt = null;
+function renderMessage(m) {
+  const box = document.getElementById('display-message');
+  box.hidden = !m;
+  if (!m) { lastMessageAt = null; return; }
+  document.getElementById('display-message-text').textContent = m.text;
+  if (m.at !== lastMessageAt) { box.classList.remove('flash'); void box.offsetWidth; box.classList.add('flash'); if (lastMessageAt !== null) beep(); }
+  lastMessageAt = m.at;
+}
 // --- Alertes : bannière + bip sonore ---------------------------------
 let audioCtx;
 function beep() {
@@ -210,6 +222,7 @@ socket.on('disconnect', () => { els.conn.classList.add('offline'); els.conn.last
 socket.on('state:update', (s) => { if (String(s.id) === String(sessionId)) renderState(s); });
 socket.on('synthesis:update', (data) => renderSynthesis(data));
 socket.on('alert', ({ label }) => showAlert(label));
+socket.on('message', (m) => renderMessage(m));
 
 (async function init() {
   if (!sessionId) { await showPicker(); return; }

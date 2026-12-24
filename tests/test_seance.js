@@ -123,6 +123,61 @@ async function main() {
   await wait(300);
   check(!rosterLeak, 'les élèves ne reçoivent pas la liste des autres élèves');
 
+  console.log('▶ Séance : file des mains levées, tiers-temps, message');
+  const rosterWhere = (pred) => new Promise((resolve, reject) => {
+    const t = setTimeout(() => { teacher.off('roster:update', h); reject(new Error('timeout roster')); }, 3000);
+    const h = (d) => { if (pred(d.roster)) { clearTimeout(t); teacher.off('roster:update', h); resolve(d.roster); } };
+    teacher.on('roster:update', h);
+  });
+  await wait(50);
+  let rp = rosterWhere((r) => r.filter((x) => x.handRaised).length === 2);
+  sB.emit('student:hand', { value: true });
+  roster = await rp;
+  const queue = roster.filter((x) => x.handRaised).sort((x, y) => x.handRaisedAt - y.handRaisedAt);
+  check(queue[0].displayName.includes('Alice') && queue[1].displayName.includes('invité'), 'file des mains levées dans l\'ordre d\'arrivée');
+  const aliceQ = queue[0];
+  check(Number.isFinite(aliceQ.handRaisedAt) && aliceQ.handSeenAt === null, 'heure de la main levée connue, pas encore vue');
+  const deniedVisit = await emitAck(anon, 'hand:visit', { sessionId, studentId: aliceQ.id });
+  check(deniedVisit && deniedVisit.error === 'auth_required', 'un socket non connecté ne peut pas gérer la file');
+  let hs = once(sA2, 'student:hand-state');
+  await emitAck(teacher, 'hand:visit', { sessionId, studentId: aliceQ.id });
+  check((await hs).seen === true, '« Je passe voir » prévient l\'élève');
+  rp = rosterWhere((r) => !r.find((x) => x.id === aliceQ.id).handRaised);
+  hs = once(sA2, 'student:hand-state');
+  await emitAck(teacher, 'hand:resolve', { sessionId, studentId: aliceQ.id });
+  roster = await rp;
+  const hsr = await hs;
+  check(hsr.resolved && !hsr.handRaised, '« Résolu » baisse la main de l\'élève');
+  check(roster.filter((x) => x.handRaised).length === 1, 'il reste un élève dans la file');
+  sA2.emit('student:hand', { value: true });
+  roster = await rosterWhere((r) => r.find((x) => x.id === aliceQ.id).handRaised);
+  const re = roster.filter((x) => x.handRaised).sort((x, y) => x.handRaisedAt - y.handRaisedAt);
+  check(re[1].id === aliceQ.id, 'une main relevée repasse en fin de file');
+
+  const ex = once(sA2, 'student:extra');
+  const stP = new Promise((r) => { const h = (st) => { if (st.extraMaxPct === 33) { teacher.off('state:update', h); r(st); } }; teacher.on('state:update', h); });
+  await emitAck(teacher, 'student:extra', { sessionId, studentId: aliceQ.id, pct: 33 });
+  check((await ex).extraPct === 33, 'tiers-temps envoyé au téléphone de l\'élève');
+  const st = await stP;
+  check(st.extraMaxPct === 33 && st.extraEndAt > st.endAt, 'la séance connaît la fin du tiers-temps');
+  const sess2 = await api('/sessions', { method: 'POST', body: JSON.stringify({ tpId: tp.body.id, classId: cls.body.id, durationSeconds: 600 }) });
+  const sA3 = await connect();
+  const regA3 = once(sA3, 'student:registered');
+  await emitAck(sA3, 'student:join', { sessionId: sess2.body.id, studentId: alice.id });
+  check((await regA3).extraPct === 33, 'le tiers-temps est repris à la séance suivante');
+  sA3.close();
+  await api(`/sessions/${sess2.body.id}/close`, { method: 'POST' });
+
+  const msgP = once(display, 'message');
+  const msgS = once(sA2, 'message');
+  await emitAck(teacher, 'message:send', { sessionId, text: 'Pensez à sauvegarder' });
+  check((await msgP).text === 'Pensez à sauvegarder' && (await msgS).text === 'Pensez à sauvegarder', 'message envoyé à la projection et aux téléphones');
+  const clr = new Promise((r) => { const h = (s2) => { if (!s2.message) { display.off('state:update', h); r(true); } }; display.on('state:update', h); });
+  await emitAck(teacher, 'message:send', { sessionId, text: '' });
+  check(await clr, 'le bandeau peut être retiré');
+  const deniedMsg = await emitAck(anon, 'message:send', { sessionId, text: 'pirate' });
+  check(deniedMsg && deniedMsg.error === 'auth_required', 'un socket non connecté ne peut pas envoyer de message');
+
   console.log('▶ Séance : export & compte unifié');
   const csv = await api(`/sessions/${sessionId}/export.csv`);
   check(csv.body.includes("'=cmd"), 'export CSV protégé contre l\'injection de formule');

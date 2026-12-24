@@ -25,6 +25,7 @@ window.QuorioDuel = (() => {
       if (!active() || !view.d || seat === view.d.you) return;
       view.oppAnswered = true;
       setOppStatus('a répondu ✓', 'ok');
+      HB.sfx('pop');
     });
     socket.on('duel:reveal', (r) => active() && view.d && onReveal(r));
     socket.on('duel:end', (e) => active() && view.d && onEnd(e));
@@ -191,7 +192,23 @@ window.QuorioDuel = (() => {
         <div class="duel-vs__mid">VS</div>
         <div class="duel-vs__side duel-in-r">${HB.avatar(o, 'xl')}<strong>${esc(o.name)}</strong><span class="hb-chip">niv. ${o.level}${o.title ? ` · ${esc(o.title)}` : ''}</span>
           <span class="hb-chip hb-chip--accent">${esc(seatLabel(o))}</span></div></section>
+      <div class="duel-count" id="vs-count" aria-live="polite"></div>
       <p class="hb-center hb-soft">${s.total} questions · plus tu réponds vite, plus tu marques · <strong>la dernière compte double</strong></p></div>`;
+    HB.sfx('vs');
+    // Compte à rebours jusqu'à la première question (durée envoyée par le serveur).
+    const end = Date.now() + (s.introMs || 3000);
+    let last = null;
+    ticker = setInterval(() => {
+      const el = $('#vs-count');
+      if (!el) return;
+      const n = Math.ceil((end - Date.now()) / 1000);
+      const label = n > 3 ? '' : n > 0 ? String(n) : 'Go !';
+      if (label === last) return;
+      last = label;
+      el.textContent = label;
+      el.classList.remove('is-on'); void el.offsetWidth; if (label) el.classList.add('is-on');
+      if (label) HB.sfx(n > 0 ? 'tick' : 'go');
+    }, 100);
   }
 
   function paintBoard() {
@@ -234,7 +251,7 @@ window.QuorioDuel = (() => {
     view.oppAnswered = false;
     setOppStatus(opp().kind === 'human' ? 'réfléchit…' : `${KIND[opp().kind]} · réfléchit…`);
     ui = HB.answerUI($('#answer'), q, (sub) => send(sub));
-    timer = HB.timer($('#timer'), q.remainingMs, q.time * 1000, () => { if (!ui.isLocked()) { ui.lock(); send(ui.draft()); } });
+    timer = HB.timer($('#timer'), q.remainingMs, q.time * 1000, () => { if (!ui.isLocked()) { ui.lock(); send(ui.draft()); } }, { tick: true });
   }
 
   function waitingFeedback() {
@@ -259,8 +276,12 @@ window.QuorioDuel = (() => {
     const o = r.results[1 - you];
     view.d.seats[you].score = r.scores[you];
     view.d.seats[1 - you].score = r.scores[1 - you];
-    $('#score-me').textContent = HB.fmtNum(r.scores[you]);
-    $('#score-opp').textContent = HB.fmtNum(r.scores[1 - you]);
+    HB.countUp($('#score-me'), r.scores[you]);
+    HB.countUp($('#score-opp'), r.scores[1 - you]);
+    if (m.points) HB.floatPoints($('#score-me'), `+${m.points}`, 'is-me');
+    if (o.points) HB.floatPoints($('#score-opp'), `+${o.points}`, 'is-opp');
+    const lead = Math.sign(r.scores[you] - r.scores[1 - you]);
+    $('.duel-head').dataset.lead = lead > 0 ? 'me' : lead < 0 ? 'opp' : '';
     $('#bar-me').style.setProperty('--v', `${pct(r.scores[you])}%`);
     $('#bar-opp').style.setProperty('--v', `${pct(r.scores[1 - you])}%`);
     const kind = m.isCorrect ? 'ok' : m.ratio > 0 ? 'partial' : 'ko';
@@ -273,6 +294,7 @@ window.QuorioDuel = (() => {
       <div class="hb-row" style="justify-content:center;--gap:6px"><span class="hb-chip">${esc(opp().name)} : +${o.points} · ${oText}</span>
         ${r.xp ? `<span class="hb-chip hb-chip--accent">+${r.xp} XP${r.wasNew ? '' : ' (déjà vue ×0,5)'}</span>` : ''}</div></div>`;
     setOppStatus(opp().kind === 'human' ? '' : KIND[opp().kind]);
+    HB.sfx(m.isCorrect ? 'ok' : 'ko');
     if (m.isCorrect && (!o.isCorrect || m.points > o.points)) HB.confetti(18);
   }
 
@@ -291,9 +313,9 @@ window.QuorioDuel = (() => {
         <span class="hb-eyebrow" style="color:var(--accent)">${esc(e.theme.icon)} ${esc(e.theme.name)} · duel ${esc(KIND[e.opponentKind].replace(/^\S+ /, '').toLowerCase())}</span>
         <h1 class="duel-end__title">${head[0]}</h1>
         <div class="duel-end__score">
-          <div class="duel-end__side">${HB.avatar(me, 'lg')}<strong>${esc(me.name)}</strong><span class="hb-num">${HB.fmtNum(e.scores[you])}</span></div>
+          <div class="duel-end__side ${e.outcome === 'win' ? 'is-winner' : ''}">${e.outcome === 'win' ? '<span class="duel-crown">👑</span>' : ''}${HB.avatar(me, 'lg')}<strong>${esc(me.name)}</strong><span class="hb-num" id="end-me">0</span></div>
           <span class="duel-end__dash">–</span>
-          <div class="duel-end__side">${HB.avatar(o, 'lg')}<strong>${esc(o.name)}</strong><span class="hb-num">${HB.fmtNum(e.scores[1 - you])}</span></div></div>
+          <div class="duel-end__side ${e.outcome === 'loss' ? 'is-winner' : ''}">${e.outcome === 'loss' ? '<span class="duel-crown">👑</span>' : ''}${HB.avatar(o, 'lg')}<strong>${esc(o.name)}</strong><span class="hb-num" id="end-opp">0</span></div></div>
         <div class="hb-row" style="justify-content:center"><span class="hb-chip hb-chip--accent">+${HB.fmtNum(e.xp)} XP</span>
           <span class="hb-chip" style="background:rgba(255,255,255,.12);color:inherit">${e.correct[you]}/${e.recap.length} bonnes réponses</span>
           ${e.newCount ? `<span class="hb-chip" style="background:rgba(255,255,255,.12);color:inherit">✨ ${HB.plural(e.newCount, 'nouvelle question')}</span>` : ''}
@@ -309,6 +331,9 @@ window.QuorioDuel = (() => {
         <table class="duel-recap"><thead><tr><th>${esc(me.name)}</th><th>Question</th><th>${esc(o.name)}</th></tr></thead><tbody>
         ${e.recap.map((r, i) => `<tr><td>${cell(r.results[you])}</td><td><strong>${esc(r.question)}</strong>${i === e.recap.length - 1 ? ' <span class="hb-chip hb-chip--accent">×2</span>' : ''}
           <div class="hb-muted hb-small">${esc(r.answer)}</div></td><td>${cell(r.results[1 - you])}</td></tr>`).join('')}</tbody></table></section></div>`;
+    HB.countUp($('#end-me'), e.scores[you], 1100);
+    HB.countUp($('#end-opp'), e.scores[1 - you], 1100);
+    if (!view.announced) HB.sfx(e.levelUp || e.themeLevelUp ? 'level' : e.outcome);
     if (e.outcome === 'win') HB.confetti(e.levelUp || e.themeLevelUp ? 160 : 110);
     if (e.achievements && e.achievements.length && !view.announced) { view.announced = true; window.QuorioUI.announceAchievements(e.achievements); }
     if (e.rematchAsked && e.rematchAsked.includes(1 - you)) { $('#rematch').textContent = '🔁 Accepter la revanche'; $('#rematch').classList.add('duel-pulse'); }

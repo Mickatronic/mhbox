@@ -101,6 +101,20 @@
   .duel-recap__pts { display: inline-block; min-width: 52px; padding: 4px 8px; border-radius: var(--r-pill); font-weight: 800; }
   .duel-recap__pts--ok { background: var(--ok-soft); color: var(--ok); } .duel-recap__pts--part { background: var(--warn-soft); color: var(--warn); }
   .duel-recap__pts--ko { background: var(--ko-soft); color: var(--ko); }
+  /* Esthétique du duel : compte à rebours, meneur, couronne */
+  .duel-count { min-height: 4.5rem; display: grid; place-items: center; font: 800 4rem/1 var(--font-display); color: var(--accent-ink); }
+  .duel-count.is-on { animation: duel-count .9s var(--ease) both; }
+  @keyframes duel-count { 0% { transform: scale(2.2); opacity: 0; } 35% { transform: scale(1); opacity: 1; } 100% { transform: scale(.9); opacity: .85; } }
+  .duel-vs--intro .duel-vs__mid { animation: duel-vs-pulse 1s var(--ease) infinite alternate; }
+  @keyframes duel-vs-pulse { to { transform: rotate(-6deg) scale(1.12); } }
+  .duel-head[data-lead="me"] .duel-player:not(.duel-player--opp) .duel-player__score,
+  .duel-head[data-lead="opp"] .duel-player--opp .duel-player__score { color: var(--brand); text-shadow: 2px 2px 0 var(--accent); }
+  .duel-head[data-lead="opp"] .duel-player--opp .duel-player__score { color: var(--ko); }
+  .duel-end__side { position: relative; }
+  .duel-end__side.is-winner .hb-avatar { box-shadow: 0 0 0 4px var(--accent), 0 0 28px var(--accent); }
+  .duel-crown { position: absolute; top: -26px; left: 50%; transform: translateX(-50%) rotate(-12deg); font-size: 1.9rem; animation: duel-crown .7s var(--ease) both .3s; }
+  @keyframes duel-crown { from { transform: translate(-50%, -30px) rotate(-40deg); opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { .duel-count.is-on, .duel-vs--intro .duel-vs__mid, .duel-crown { animation: none; } }
   @media (max-width: 560px) { .duel-player .hb-avatar { display: none; } .duel-player__score { font-size: 1.35rem; } .duel-vs { padding: 22px 8px; } }
 </style>
 </head>

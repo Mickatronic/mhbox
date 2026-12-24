@@ -123,6 +123,18 @@
       </div>
 
       <div class="panel">
+        <h2>Message à la classe</h2>
+        <div class="row" style="align-items:flex-end;">
+          <div class="field" style="flex:1;"><label>Affiché en bandeau sur la projection et envoyé sur les téléphones</label>
+            <input id="msg-text" type="text" maxlength="280" placeholder="Ex : pensez à sauvegarder votre travail" /></div>
+          <button class="btn primary" id="btn-msg-send">Envoyer</button>
+          <button class="btn" id="btn-msg-clear">Retirer le bandeau</button>
+        </div>
+        <div class="msg-quick" id="msg-quick"></div>
+        <div class="hint" id="msg-current" style="color:var(--text-dim); font-size:0.85rem; margin-top:8px;"></div>
+      </div>
+
+      <div class="panel">
         <h2>Contraintes / badges</h2>
         <div id="session-badges-grid"></div>
       </div>
@@ -144,10 +156,16 @@
         </div>
       </div>
 
+      <div class="panel hands-panel">
+        <h2>Mains levées <span class="pill orange" id="hands-count">0</span></h2>
+        <ol class="hands-queue" id="hands-queue"></ol>
+        <div class="empty-hint" id="hands-empty">Personne n'attend pour le moment.</div>
+      </div>
+
       <div class="panel">
         <h2>Tableau de bord étudiants</h2>
         <table class="data-table">
-          <thead><tr><th>Étudiant</th><th>Progression</th><th>Tâches</th><th>Statut</th><th>Dernière activité</th></tr></thead>
+          <thead><tr><th>Étudiant</th><th>Progression</th><th>Tâches</th><th>Statut</th><th title="Temps majoré (PAP, PAI, aménagement d'examen)">Tiers-temps</th><th>Dernière activité</th></tr></thead>
           <tbody id="roster-body"></tbody>
         </table>
         <div class="empty-hint" id="roster-empty">Aucun étudiant connecté pour le moment.</div>
