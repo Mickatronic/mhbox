@@ -32,6 +32,7 @@
   const dessin = k => {
     if (k === 'pages') return `<div class="pages">${[1, 2, 3, 4, 5, 6, 7, 8].map(n => `<i class="${n === 1 ? 'une' : ''}"><b>${n}/8</b></i>`).join('')}</div>`;
     if (k === 'temps' && S.phases) return feuilles(-1, null);
+    if (k === 'entete' && S.type === 'ecrit') return enTete(S, true);
     return DESSINS[k] ? `<svg viewBox="0 0 250 176" class="dessin" aria-hidden="true">${DESSINS[k]}</svg>` : '';
   };
   const PICTOS = {
@@ -40,6 +41,30 @@
     preter: '<path d="M8 17h28l-7-7M40 31H12l7 7"/>', ia: '<rect x="11" y="13" width="26" height="22" rx="4"/><path d="M24 13V6M19 22v4M29 22v4M6 22v6M42 22v6M18 41h12"/>'
   };
   const picto = k => `<svg viewBox="0 0 48 48" aria-hidden="true">${PICTOS[k] || ''}<path d="M6 42L42 6" class="barre"/></svg>`;
+
+  /* ---------- En-tête de copie (modèle national CCYC) ----------
+     Dessin de l'en-tête de la copie d'examen : les zones personnelles restent vides et numérotées,
+     les zones de l'épreuve sont pré-remplies, une lettre par case, avec la valeur à recopier. */
+  const LIB_COPIE = { 'Examen': 'Concours / Examen', 'Spécialité ou option': 'Section / Spécialité / Série', 'Épreuve': 'Épreuve / Sous-épreuve', 'Matière': 'Matière', 'Session': 'Session', 'Repère': 'Repère de l’épreuve', 'Académie': 'Académie' };
+  const ORDRE_COPIE = Object.keys(LIB_COPIE);
+  const cases = (n, v = '') => { const l = [...String(v).toUpperCase()].slice(0, n); return `<span class="cc__cases" style="--n:${n}">${Array.from({ length: n }, (_, i) => `<i>${l[i] && l[i] !== ' ' ? esc(l[i]) : ''}</i>`).join('')}</span>`; };
+  const pastille = n => `<b class="cc__n">${n}</b>`;
+  function enTete(s, grand) {
+    const ex = Object.entries(s.copie || {}).filter(([, v]) => v).sort((a, b) => ORDRE_COPIE.indexOf(a[0]) - ORDRE_COPIE.indexOf(b[0]));
+    const feuille = `<div class="cc__feuille">
+      <div class="cc__haut"><span>Modèle CCYC : ©DNE</span><span>Copie d’examen</span></div>
+      <div class="cc__perso">
+        <div class="cc__l">${pastille(1)}<span class="cc__lib">Nom de famille<small>(naissance) suivi, s’il y a lieu, du nom d’usage</small></span>${cases(22)}</div>
+        <div class="cc__l">${pastille(2)}<span class="cc__lib">Prénom(s)</span>${cases(22)}</div>
+        <div class="cc__l cc__l--2"><div class="cc__l">${pastille(3)}<span class="cc__lib">N° candidat</span>${cases(10)}</div><div class="cc__l"><span class="cc__lib">N° d’inscription</span>${cases(10)}</div></div>
+        <div class="cc__l">${pastille(4)}<span class="cc__lib">Né(e) le</span>${cases(2)}<em>/</em>${cases(2)}<em>/</em>${cases(4)}</div>
+        <p class="cc__aide">(Les numéros figurent sur la convocation, si besoin demander à un surveillant.)</p>
+      </div>
+      ${ex.length ? `<div class="cc__examen">${pastille(5)}<div class="cc__grille">${ex.map(([k, v]) => `<div class="cc__l"><span class="cc__lib">${esc(LIB_COPIE[k] || k)}</span>${cases(Math.min(18, Math.max(String(v).length, 4)), v)}</div>`).join('')}</div></div>` : ''}
+      <p class="cc__pli">Il est interdit aux candidats de signer leur composition ou d’y mettre un signe quelconque pouvant indiquer sa provenance.</p></div>`;
+    const leg = [['Votre nom de famille de naissance, en majuscules, une lettre par case'], ['Votre premier prénom, en majuscules'], ['Les numéros de votre convocation'], ['Votre date de naissance'], ex.length ? ['Recopiez ces informations telles qu’elles sont affichées'] : null].map((x, i) => x && `<li>${pastille(i + 1)}<span>${x[0]}</span></li>`).filter(Boolean).join('');
+    return `<figure class="cc ${grand ? 'cc--grand' : ''}">${feuille}${grand ? `<ol class="cc__legende">${leg}</ol>` : ''}</figure>`;
+  }
 
   /* ---------- Règle graduée ---------- */
   function regle(a, b, t, marques = []) {
@@ -122,7 +147,7 @@
   function htmlConsignes(s, t) {
     const i = consigneActive(s), c = s.consignes[i], d = debutDe(s), r = d - t;
     return `<main class="consignes">
-      ${c ? `<section class="consigne ${c.img === 'temps' ? 'large' : ''}">${dessin(c.img)}<div><h2>${esc(c.t)}</h2>${c.d ? `<p>${esc(c.d)}</p>` : ''}</div></section>` : ''}
+      ${c ? `<section class="consigne ${c.img === 'temps' || (c.img === 'entete' && s.type === 'ecrit') ? 'large' : ''} ${c.img === 'entete' ? 'cons-entete' : ''}">${dessin(c.img)}<div><h2>${esc(c.t)}</h2>${c.d ? `<p>${esc(c.d)}</p>` : ''}</div></section>` : ''}
       <ol class="fil">${s.consignes.map((x, k) => `<li class="${k === i ? 'on' : ''}"><b>${k + 1}</b>${esc(x.t)}</li>`).join('')}</ol>
       <aside class="depart"><span>${r > 0 ? 'Début dans' : 'Début prévu à'}</span><strong>${r > 1440 ? Math.ceil(r / 1440) + '<small>jours</small>' : r > 0 ? parts(r) : hm(d)}</strong>${r > 0 ? `<span>à ${hm(d)}</span>` : ''}</aside></main>`;
   }
@@ -158,10 +183,8 @@
           <ol class="jalons">${jalons.map(j => `<li class="${t >= j.h ? 'fait' : ''}"><span class="ico">${j.ico}</span><b>${hm(j.h)}</b><span>${j.lib}</span></li>`).join('')}</ol>
           ${regle(e.debut, e.tt ? ft : f, t, marques)}</div></section>`;
     }).join('');
-    const cop = Object.entries(s.copie).filter(([, v]) => v);
     return `<main class="ecrit2 n${s.epreuves.length}"><div class="cartesE">${cartes}</div><div class="bas2">
-      <section class="copieM"><h3>À reporter sur la copie</h3><div class="feuilleC"><div class="feuilleC__cadre"><span>NOM, prénoms, n° de candidat</span><b>comme sur la convocation</b></div>
-        <dl>${cop.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl><p class="feuilleC__pied">Numérotez chaque page : <b>1/8, 2/8…</b> · aucun signe distinctif</p></div></section>
+      <section class="copieM"><h3>À reporter sur la copie</h3>${enTete(s, false)}<p class="cc__rappel"><b class="cc__n">1</b>–<b class="cc__n">4</b> comme sur la convocation · <b class="cc__n">5</b> à recopier · numérotez chaque page : <b>1/8, 2/8…</b></p></section>
       ${s.interdits.length ? `<section class="interdits2"><h3>Interdit pendant l’épreuve</h3><ul>${s.interdits.map(k => `<li>${picto(k)}<span>${esc(M.INTERDITS[k])}</span></li>`).join('')}</ul></section>` : ''}</div></main>`;
   }
 
@@ -290,7 +313,7 @@
       ${blocPlanning(s)}
       <section class="nonimp"><h2>Les temps de l’épreuve</h2><div class="rangs">${s.phases.map((p, i) => `<div class="rang phase ${coul(i)}"><b class="num">${i + 1}</b><div class="champs">${champ('Nom', `phases.${i}.nom`, p.nom)}${champ('Durée (min)', `phases.${i}.min`, p.min, 'number', 'min="1" max="480"')}${champ('Marge technique (min)', `phases.${i}.marge`, p.marge, 'number', 'min="0" max="60"')}${coche('Devant la commission', `phases.${i}.jury`, p.jury)}${coche('Occupe un poste', `phases.${i}.poste`, p.poste)}<label class="demi">Autorisé, une ligne par règle<textarea data-k="phases.${i}.oui" data-t="lignes" rows="3">${lignes(p.oui)}</textarea></label><label class="demi">Interdit, une ligne par règle<textarea data-k="phases.${i}.non" data-t="lignes" rows="3">${lignes(p.non)}</textarea></label></div><button class="bt danger" data-a="retirer" data-l="phases" data-v="${i}">Retirer</button></div>`).join('')}</div><button class="bt" data-a="ajouter" data-l="phases">Ajouter un temps</button><p class="note">Faites valider les règles par votre commission. L’annexe E6 interdit la communication avec un tiers, mais ne dit rien de l’IA : à trancher avant de projeter.</p></section>` :
         `<section><h2>Épreuves</h2><div class="rangs">${s.epreuves.map((e, i) => `<div class="rang">${champ('Nom', `epreuves.${i}.nom`, e.nom)}${champ('Début', `epreuves.${i}.debut`, e.debut, 'heure')}${champ('Durée (min)', `epreuves.${i}.min`, e.min, 'number', 'min="1" max="600"')}${coche('Tiers temps', `epreuves.${i}.tt`, e.tt)}<span class="calcul">Fin ${hm(e.debut + e.min)}${e.tt ? ', tiers temps ' + hm(finMax(e)) : ''}</span>${s.epreuves.length > 1 ? `<button class="bt danger" data-a="retirer" data-l="epreuves" data-v="${i}">Retirer</button>` : ''}</div>`).join('')}</div>${s.epreuves.length < 3 ? '<button class="bt" data-a="ajouter" data-l="epreuves">Ajouter une épreuve</button>' : ''}<div class="champs">${champ('Sortie autorisée après (min)', 'sortie', s.sortie, 'number', 'min="0" max="600"')}</div></section>
-        <section><h2>À reporter sur la copie</h2><div class="champs">${Object.entries(s.copie).map(([k, v]) => champ(k, 'copie.' + k, v)).join('')}</div></section>
+        <section><h2>En-tête de copie</h2><p class="note court">Les cases de l’épreuve sont pré-remplies sur l’écran, une lettre par case. Un champ vide n’est pas affiché.</p><div class="champs">${Object.keys(s.copie).sort((a, b) => ORDRE_COPIE.indexOf(a) - ORDRE_COPIE.indexOf(b)).map(k => champ(esc(LIB_COPIE[k] || k), 'copie.' + k, s.copie[k])).join('')}${'Matière' in s.copie ? '' : '<button class="bt" data-a="matiere">Ajouter « Matière »</button>'}</div><div class="apercu-cc">${enTete(s, true)}</div></section>
         <section><h2>Interdictions affichées</h2><div class="champs">${Object.entries(M.INTERDITS).map(([k, l]) => `<label class="coche"><input type="checkbox" data-a="interdit" data-v="${k}" ${s.interdits.includes(k) ? 'checked' : ''}>${l}</label>`).join('')}</div></section>`}
       <section class="nonimp"><h2>Consignes avant le départ</h2><div class="rangs">${s.consignes.map((c, i) => `<div class="rang cons"><b class="num">${i + 1}</b><div class="champs">${champ('Consigne', `consignes.${i}.t`, c.t, 'text', 'class="long"')}<label class="long">Précision<textarea data-k="consignes.${i}.d" data-t="text" rows="2">${esc(c.d)}</textarea></label></div><span class="actions">${i ? `<button class="bt" data-a="monter" data-v="${i}">Monter</button>` : ''}<button class="bt danger" data-a="retirer" data-l="consignes" data-v="${i}">Retirer</button></span></div>`).join('')}</div><button class="bt" data-a="ajouter" data-l="consignes">Ajouter une consigne</button>
         <div class="champs">${champ('Défilement automatique (s), 0 pour manuel', 'auto', s.auto, 'number', 'min="0" max="120"')}${coche('Signal sonore à 5 min et à la fin', 'sons', s.sons)}${coche('Lire les consignes à voix haute', 'voix', s.voix)}</div></section></div>`;
@@ -475,6 +498,7 @@
       sauver();
     },
     entrer: () => Store.entrer(),
+    matiere: () => { S.copie = { ...S.copie, 'Matière': '' }; sauver(); },
     annuler: () => { const a = S.annuler; if (Array.isArray(a)) S.plans = a; else { S.plans = a.plans; S.cands = a.cands; S.empreinte = empreinte(S); } S.annuler = null; noter(S, 'Dernière action annulée'); sauver(); },
     msg: v => { S.message = v; if (v) noter(S, 'Message affiché : ' + v); sauver(); },
     journal: () => copier(S.titre + '\n' + S.journal.map(j => new Date(j.t).toLocaleString('fr-FR') + '\t' + j.m).join('\n'), 'Journal copié')

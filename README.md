@@ -242,7 +242,11 @@ le journal des incidents ; il montre les noms saisis : préférez des numéros s
 
 - **Écrit sur table** : une carte par épreuve (cadran qui se vide, couleur selon l'état : en cours,
   dernier quart d'heure, dernières minutes, tiers temps, terminé), jalons (début, sortie autorisée,
-  fin, fin du tiers temps), règle graduée, en-tête de copie à reporter et interdits illustrés.
+  fin, fin du tiers temps), règle graduée et interdits illustrés. **En-tête de copie** dessiné
+  d'après le modèle national (CCYC ©DNE) : zones personnelles numérotées (nom, prénoms, numéros
+  de la convocation, date de naissance), zones de l'épreuve pré-remplies une lettre par case
+  (examen, spécialité, épreuve, matière, session, repère, académie). Il s'affiche en grand, avec sa
+  légende, pendant la consigne « Remplissez l'en-tête de chaque copie », et en aperçu dans les réglages.
   Pilotage : démarrer maintenant, ±1 / ±5 min, **suspendre** (alarme, incident) : la durée perdue
   est rendue à la reprise.
 - **Oraux en plusieurs temps** (BTS SIO E6 SISR/SLAM, ou temps libres) : le planning conseillé est

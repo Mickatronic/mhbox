@@ -44,7 +44,7 @@ window.Modeles = (function () {
     type: 'ecrit', titre: 'Nouvelle épreuve écrite', consignes: ecrites(), sortie: 60,
     epreuves: [{ nom: 'Épreuve', debut: 480, min: 240, tt: true }],
     interdits: ['tel', 'montre', 'sac', 'parler'],
-    copie: { 'Académie': '', 'Session': String(new Date().getFullYear() + (new Date().getMonth() > 8 ? 1 : 0)), 'Examen': '', 'Spécialité ou option': '', 'Épreuve': '', 'Repère': '' }
+    copie: { 'Examen': '', 'Spécialité ou option': '', 'Épreuve': '', 'Matière': '', 'Session': String(new Date().getFullYear() + (new Date().getMonth() > 8 ? 1 : 0)), 'Repère': '', 'Académie': '' }
   });
 
   const e6 = option => base({

@@ -221,3 +221,56 @@ body.projection .hb-topbar { display: none; }
 .ecrit2.n2 h2, .ecrit2.n3 h2 { font-size: 1.8em; }
 .ecrit2.n2 .carteE .regle, .ecrit2.n3 .carteE .regle { margin-top: 1.4em; font-size: .9em; }
 .ecrit2.n3 .jalons, .ecrit2.n3 .carteE__duree { font-size: .85em; }
+
+/* ================================================================ En-tête de copie (modèle national) */
+.cc { --cb: #1f4e9c; --cf: #e6effb; margin: 0; display: flex; gap: 1.6em; align-items: center; color: #16224f; }
+.cc__feuille { flex: 1; background: #fff; border: .12em solid var(--cb); border-radius: .25em; padding: .5em .8em .4em; font-size: .78em; line-height: 1.15;
+  box-shadow: .25em .25em 0 color-mix(in srgb, var(--cb) 25%, transparent); }
+.cc__haut { display: flex; justify-content: space-between; font-size: .72em; color: var(--cb); font-weight: 700; text-transform: uppercase; letter-spacing: .06em; margin-bottom: .3em; }
+.cc__perso { background: var(--cf); border: .1em solid var(--cb); padding: .45em .6em .3em; display: grid; gap: .32em; }
+.cc__l { display: flex; align-items: center; gap: .45em; flex-wrap: nowrap; min-width: 0; }
+.cc__l--2 { gap: 1.4em; }
+.cc__lib { flex: none; font-weight: 700; color: var(--cb); font-size: .9em; }
+.cc__lib small { display: block; font-weight: 400; font-size: .78em; }
+.cc__perso .cc__lib { width: 8.2em; } .cc__l--2 .cc__l + .cc__l .cc__lib { width: auto; }
+.cc__cases { display: inline-grid; grid-template-columns: repeat(var(--n), 1.15em); flex: none; }
+.cc__cases i { height: 1.35em; border: .08em solid var(--cb); border-left-width: 0; background: #fff; display: grid; place-items: center;
+  font: 700 1em/1 "Segoe Print", "Comic Sans MS", cursive; color: #2456c5; }
+.cc__cases i:first-child { border-left-width: .08em; }
+.cc__l em { font-style: normal; font-weight: 700; color: var(--cb); }
+.cc__aide { font-size: .78em; font-style: italic; color: var(--cb); }
+.cc__examen { display: flex; gap: .5em; align-items: flex-start; border: .1em dashed var(--cb); border-top: 0; padding: .4em .6em; }
+.cc__grille { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .3em 1.2em; flex: 1; }
+.cc__grille .cc__lib { width: 8.6em; }
+.cc__grille .cc__cases { grid-template-columns: repeat(var(--n), 1em); }
+.cc__pli { margin-top: .4em; padding-top: .3em; border-top: .1em dashed #c8203c; font-size: .7em; text-align: center; color: #c8203c; font-weight: 600; }
+.cc__n { display: inline-grid; place-items: center; flex: none; width: 1.45em; height: 1.45em; border-radius: 50%; background: #c8203c; color: #fff; font: 800 .85em/1 Atkinson, sans-serif; }
+.cc__legende { display: grid; gap: .7em; flex: 0 0 18em; font-size: 1.15em; }
+.cc__legende li { display: flex; gap: .6em; align-items: flex-start; line-height: 1.25; }
+.cc__legende .cc__n { font-size: 1em; }
+.cc__rappel { margin-top: .45em; font-size: .95em; color: var(--gris); }
+.cc__rappel .cc__n { font-size: .8em; }
+/* Consigne « Remplissez l'en-tête » : l'en-tête occupe l'écran */
+.consigne.cons-entete.large { gap: .6em; }
+.consigne.cons-entete .cc--grand .cc__feuille { font-size: 1.25em; }
+.consigne.cons-entete.large h2 { font-size: 2.4em; }
+/* Aperçu dans les réglages */
+.apercu-cc { margin-top: 16px; overflow-x: auto; font-size: 15px; }
+.apercu-cc .cc { min-width: 780px; }
+@media (max-aspect-ratio: 1/1) { .cc { flex-direction: column; align-items: stretch; } .cc__legende { flex: none; } .cc__grille { grid-template-columns: 1fr; } }
+/* Correctifs : paragraphes de l'en-tête protégés du style des consignes, valeurs longues contenues */
+.consigne .cc p.cc__aide, .consigne .cc p.cc__pli { margin-top: 0; line-height: 1.15; }
+.consigne .cc p.cc__aide { font-size: .78em; } .consigne .cc p.cc__pli { font-size: .7em; margin-top: .4em; }
+.consigne.cons-entete.large p { font-size: 1.4em; margin-top: .2em; }
+.consigne.cons-entete .cc--grand .cc__feuille { font-size: 1.02em; }
+.cc__grille { gap: .3em .8em; } .cc__grille .cc__lib { width: 7em; }
+.cc__grille .cc__l { overflow: hidden; }
+.consigne.cons-entete .cc p.cc__pli { font-size: .7em; } .consigne.cons-entete .cc p.cc__aide { font-size: .78em; }
+.copieM .cc__feuille { font-size: .68em; }
+.copieM .cc__grille .cc__lib { width: 6.4em; }
+.copieM .cc__grille .cc__cases { grid-template-columns: repeat(var(--n), .9em); }
+/* Écrit seul : carte compacte pour laisser la place à l'en-tête de copie */
+.ecrit2.n1 .cadran { width: 13.5em; } .ecrit2.n1 .cadran__txt strong { font-size: 3em; }
+.ecrit2.n1 .carteE { padding: .8em 1.8em; } .ecrit2.n1 .carteE h2 { font-size: 2em; }
+.ecrit2.n1 .jalons li { font-size: .95em; padding: .3em .7em; } .ecrit2.n1 .carteE .regle { margin-top: 1.4em; }
+.ecrit2.n1 .carteE__duree { font-size: 1.15em; }
