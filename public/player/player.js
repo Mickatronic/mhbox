@@ -535,6 +535,26 @@ function pQuizduelReveal(data) {
   else if (mine) msg = mine.answered ? '❌ Mauvaise réponse !' : '⌛ Pas de réponse';
   if (mine && !mine.correct && data.answerDisplay) msg += ` — Réponse : ${data.answerDisplay}`;
   renderWaiting(msg, icon);
+  if (data.questionVotes && mine) renderQuestionVote();
+}
+
+// Avis facultatif sur la question qui vient d'être corrigée (si l'hôte l'a activé).
+function renderQuestionVote() {
+  const card = app.querySelector('.card');
+  if (!card) return;
+  const box = document.createElement('div');
+  box.className = 'qz-vote';
+  box.innerHTML = `<p class="hint" style="margin:14px 0 8px">Cette question était… <span style="opacity:.7">(facultatif)</span></p>
+    <div style="display:flex;gap:10px;justify-content:center">
+      <button class="green" data-v="1" style="flex:1;max-width:170px">👍 Bonne</button>
+      <button class="secondary" data-v="-1" style="flex:1;max-width:170px">👎 À revoir</button></div>`;
+  card.appendChild(box);
+  box.querySelectorAll('button').forEach(b => b.onclick = () => {
+    const v = Number(b.dataset.v);
+    playerAction('rateQuestion', { value: v });
+    box.querySelectorAll('button').forEach(x => { x.style.opacity = x === b ? '1' : '.4'; });
+    box.querySelector('p').textContent = v === 1 ? 'Merci ! Question notée 👍' : 'Merci ! Question signalée 👎';
+  });
 }
 
 // ============================================================

@@ -290,6 +290,8 @@ function renderGameParams(type) {
       <br><label class="hint">Secondes par question : <input type="text" style="width:60px;display:inline-block;margin:0 0 0 8px" value="${p.questionSeconds || 20}" onchange="setParam('quizduel','questionSeconds', this.value, 5)"></label>
       <br><label class="hint" style="margin-top:8px;display:block"><input type="checkbox" ${p.speedScoring !== false ? 'checked' : ''} onchange="toggleParam('quizduel','speedScoring', true)" style="margin-right:6px">Points selon la rapidité</label>
       <span class="hint" style="display:block;font-size:.85rem;opacity:.8">${p.speedScoring !== false ? 'Une bonne réponse rapide rapporte plus (jusqu\'à 200 pts).' : 'Chaque bonne réponse vaut 100 pts, quelle que soit la vitesse : les égalités sont possibles.'}</span>
+      <label class="hint" style="margin-top:8px;display:block"><input type="checkbox" ${p.questionVotes ? 'checked' : ''} onchange="toggleParam('quizduel','questionVotes', false)" style="margin-right:6px">Vote 👍 / 👎 sur chaque question</label>
+      <span class="hint" style="display:block;font-size:.85rem;opacity:.8">${p.questionVotes ? 'Pendant la correction, chacun peut dire sur son téléphone si la question était bonne ou à revoir. Les avis sont visibles dans /admin.' : 'Désactivé : pas de vote sur les questions.'}</span>
       <br><label class="hint">Secondes pour choisir le thème : <input type="text" style="width:60px;display:inline-block;margin:0 0 0 8px" value="${p.pickSeconds || 15}" onchange="setParam('quizduel','pickSeconds', this.value, 5)"></label>
       <br><label class="hint">Secondes pour choisir ses thèmes préférés (tour 1) : <input type="text" style="width:60px;display:inline-block;margin:0 0 0 8px" value="${p.draftSeconds || 30}" onchange="setParam('quizduel','draftSeconds', this.value, 10)"></label>
       <br><label class="hint" style="margin-top:8px;display:block"><input type="checkbox" ${teamMode ? 'checked' : ''} onchange="toggleParam('quizduel','teamMode', false)" style="margin-right:6px">Jouer par équipes</label>
@@ -938,6 +940,9 @@ function updateQuizduel(data) {
   } else if (data.kind === 'progress') {
     const bar = document.getElementById('qzprog'), txt = document.getElementById('qztxt');
     if (bar) { bar.style.width = Math.round(data.received / data.expected * 100) + '%'; txt.textContent = `${data.received} / ${data.expected} réponses reçues`; }
+  } else if (data.kind === 'votes') {
+    const el = document.getElementById('qzVotes');
+    if (el) el.innerHTML = `Avis sur la question : <b>👍 ${data.up}</b> · <b>👎 ${data.down}</b>`;
   }
 }
 
@@ -960,7 +965,8 @@ function revealQuizduel(data) {
     ? `<p style="font-size:1.2rem">✅ <b>Réponse :</b> ${escHtml(data.answerDisplay)}</p>` : '';
   const gainsHtml = `<div class="player-grid">${data.results.filter(r => r.answered).map(r =>
     `<div class="pill">${r.correct ? '✅' : r.partial ? '🟡' : '❌'} ${escHtml(r.name)}${r.answer ? ` — ${escHtml(r.answer)}` : ''} : +${r.points}</div>`).join('')}</div>`;
-  div.innerHTML = `${answerHtml}${gainsHtml}<p><b>Score général :</b></p><div class="player-grid">${scorePills(data.scores)}</div>${teamsHtml}`;
+  const votesHtml = data.questionVotes ? '<p id="qzVotes" class="hint" style="font-size:1.05rem">Votez sur vos téléphones : cette question était-elle bonne ? 👍 / 👎</p>' : '';
+  div.innerHTML = `${answerHtml}${gainsHtml}${votesHtml}<p><b>Score général :</b></p><div class="player-grid">${scorePills(data.scores)}</div>${teamsHtml}`;
   card.appendChild(div);
   const isLast = data.questionIndex >= data.totalQuestions - 1;
   addButton('secondary', isLast ? '📊 Voir les résultats de la manche' : '➡️ Question suivante', () => hostAction('next'));

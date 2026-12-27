@@ -46,8 +46,25 @@ function logout() {
 // ============================================================
 // DASHBOARD
 // ============================================================
+let ratings = [];
 function loadDashboard() {
-  api('/content').then(data => { overview = data; renderDashboard(); });
+  Promise.all([api('/content'), api('/ratings/quizduel').catch(() => [])])
+    .then(([data, r]) => { overview = data; ratings = r; renderDashboard(); });
+}
+
+// Avis des joueurs sur les questions de Quiz Duel (vote 👍/👎 activé au lancement par l'hôte).
+function ratingsSection() {
+  const title = '<h2>👍 / 👎 Avis des joueurs (Quiz Duel)</h2>';
+  if (!ratings.length) return `<div class="admin-section">${title}
+    <p class="hint">Aucun avis pour l'instant. Coche « Vote 👍 / 👎 sur chaque question » au lancement d'un Quiz Duel.</p></div>`;
+  const rows = ratings.slice(0, 40).map(r => `<div class="pack-row">
+      <div><span class="pr-name">${escapeAttr(r.question)}</span><div class="hint">${escapeAttr(r.pack)}</div></div>
+      <div class="pr-actions"><span class="pill" title="Bonne question">👍 ${r.up}</span>
+        <span class="pill" title="À revoir" style="${r.down > r.up ? 'background:#e63946;color:#fff' : ''}">👎 ${r.down}</span>
+        <button class="secondary" onclick="openEditor('quizduel','${escapeAttr(r.file)}')">✏️ Corriger</button></div></div>`).join('');
+  const n = ratings.length;
+  return `<div class="admin-section">${title}
+    <p class="hint">Les questions les plus contestées en premier (${n} question${n > 1 ? 's' : ''} notée${n > 1 ? 's' : ''}).</p>${rows}</div>`;
 }
 
 function renderDashboard() {
@@ -66,6 +83,7 @@ function renderDashboard() {
     </div>`).join('');
 
   shell(`
+    ${ratingsSection()}
     ${sections}
     <button class="secondary" onclick="logout()" style="margin-top:10px">Se déconnecter</button>
   `);
@@ -202,6 +220,7 @@ function renderEditor(gameType, file, itemType, name, tags, items) {
       <div class="qb-top"><b>Question</b>
         <select class="qb-type" style="width:auto;margin:0 8px">${QUIZ_TYPES.map(([v, l]) => `<option value="${v}">${l}</option>`).join('')}</select>
         <button class="del">✕</button></div>
+      ${ratingBadge(file, q.q)}
       <input type="text" class="qb-question" placeholder="Intitulé de la question" value="${escapeAttr(q.q || '')}">
       <div class="qb-fields"></div>`;
     block.querySelector('.del').onclick = () => block.remove();
@@ -329,6 +348,13 @@ function renderEditor(gameType, file, itemType, name, tags, items) {
       .then(() => { document.getElementById('saveMsg').textContent = '✅ Enregistré !'; loadDashboardSilently(); })
       .catch(e => { document.getElementById('saveMsg').textContent = '❌ ' + e.message; });
   };
+}
+
+function ratingBadge(file, question) {
+  const r = ratings.find(x => x.file === file && x.question === question);
+  if (!r) return '';
+  const warn = r.down > r.up ? ' — <b style="color:#e63946">question à revoir</b>' : '';
+  return `<div class="hint" style="margin:4px 0">Avis des joueurs : 👍 ${r.up} · 👎 ${r.down}${warn}</div>`;
 }
 
 function loadDashboardSilently() {

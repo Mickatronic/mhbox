@@ -31,7 +31,7 @@ function loadThemes(packNames) {
   const packs = loadPacks('quizduel');
   const filtered = packNames && packNames.length ? packs.filter(p => packNames.includes(p.name)) : packs;
   const source = filtered.length ? filtered : packs;
-  return source.map(p => ({ name: p.name, questions: validQuestions(p) })).filter(t => t.questions.length);
+  return source.map(p => ({ name: p.name, file: p.file, questions: validQuestions(p) })).filter(t => t.questions.length);
 }
 
 // Parmi plusieurs candidats ex aequo, on tire au sort (sinon c'est toujours le même qui est désigné).
@@ -59,6 +59,9 @@ function start(room, io, config = {}) {
     questionSeconds: Math.max(5, config.questionSeconds || 20),
     // Points selon la rapidité (par défaut, comme avant) ; désactivé : points fixes, égalités possibles.
     speedScoring: config.speedScoring !== false,
+    // Vote 👍/👎 des joueurs sur chaque question, pendant la correction (option de l'hôte).
+    questionVotes: !!config.questionVotes,
+    votes: new Map(),
     pickSeconds: Math.max(5, config.pickSeconds || 15),
     draftSeconds: Math.max(10, config.draftSeconds || 30),
     totalRounds: Math.max(1, config.rounds || room.connectedPlayerIds().length),
@@ -257,6 +260,7 @@ function startQuestion(room, io) {
   const q = gs.currentQuestions[gs.questionIndex];
   gs.prepared = scoring.prepareQuestion(q); // vue sans la réponse + identifiants opaques (puzzle, paires)
   gs.answers = {};
+  gs.votes = new Map();
   gs.roundActive = true;
   gs.startTime = Date.now();
   gs.deadline = gs.startTime + gs.questionSeconds * 1000;
@@ -299,7 +303,7 @@ function revealQuestion(room, io) {
     type: 'quizduel', questionType: q.type,
     correct: correctIndexes.length ? correctIndexes[0] : null, // champ historique (QCM à une réponse)
     correctIndexes, answerDisplay: scoring.correctAnswerDisplay(q),
-    results, scores: room.leaderboard(), speedScoring: gs.speedScoring,
+    results, scores: room.leaderboard(), speedScoring: gs.speedScoring, questionVotes: gs.questionVotes,
     questionIndex: gs.questionIndex, totalQuestions: gs.currentQuestions.length,
     teams: gs.teamMode ? gs.teams.map(t => ({ id: t.id, name: t.name, score: t.score })) : null
   });
@@ -322,6 +326,33 @@ function showRoundResults(room, io) {
   });
 }
 
+// --- Avis sur la question en cours : un vote par joueur, modifiable tant que la correction est affichée ---
+async function rateQuestion(room, io, playerId, payload) {
+  const gs = room.gameState;
+  const value = payload && (payload.value === 1 || payload.value === -1) ? payload.value : 0;
+  if (!gs.questionVotes || !value || gs.phase !== 'question' || gs.roundActive || !room.players.has(playerId)) return;
+  const prev = gs.votes.get(playerId) || 0;
+  if (prev === value) return;
+  gs.votes.set(playerId, value);
+  const theme = gs.themes.find(t => t.name === gs.chosenTheme);
+  const q = gs.currentQuestions[gs.questionIndex];
+  const up = (value === 1) - (prev === 1), down = (value === -1) - (prev === -1);
+  const tally = { up: 0, down: 0 };
+  gs.votes.forEach(v => { if (v === 1) tally.up++; else tally.down++; });
+  io.to(room.hostRoom()).emit('game:update', { type: 'quizduel', kind: 'votes', ...tally, voters: gs.votes.size });
+  if (!theme || !q) return;
+  try {
+    await require('../db').query(`INSERT INTO question_ratings (game_type, pack_file, question, pack_name, up, down)
+                    VALUES ('quizduel', $1, $2, $3, GREATEST($4, 0), GREATEST($5, 0))
+                    ON CONFLICT (game_type, pack_file, question) DO UPDATE SET
+                      up = GREATEST(question_ratings.up + $4, 0), down = GREATEST(question_ratings.down + $5, 0),
+                      pack_name = EXCLUDED.pack_name, updated_at = now()`,
+    [theme.file, q.q, theme.name, up, down]);
+  } catch (e) {
+    console.error('❌ Quiz Duel : avis non enregistré', e.message);
+  }
+}
+
 // Ne garde que les champs attendus, bornés (un client ne peut pas envoyer n'importe quoi).
 function sanitizeSubmission(payload) {
   const p = payload || {};
@@ -338,7 +369,9 @@ function sanitizeSubmission(payload) {
 function onPlayerAction(room, io, playerId, action, payload) {
   const gs = room.gameState;
   if (!gs) return;
-  if (action === 'pickThemes' && gs.phase === 'draft') {
+  if (action === 'rateQuestion') {
+    rateQuestion(room, io, playerId, payload);
+  } else if (action === 'pickThemes' && gs.phase === 'draft') {
     onDraftPick(room, io, playerId, payload);
   } else if (action === 'chooseTheme' && gs.phase === 'pick') {
     if (gs.teamMode) {

@@ -97,6 +97,22 @@ function itemCount(schema, data) {
   return (data[schema.field] || []).length;
 }
 
+// Avis des joueurs (👍 / 👎) sur les questions, les plus contestées d'abord.
+router.get('/ratings/:gameType', async (req, res) => {
+  try {
+    const { all } = require('./db');
+    const params = [req.params.gameType];
+    let filter = '';
+    if (req.query.file) { params.push(String(req.query.file)); filter = ' AND pack_file = $2'; }
+    const rows = await all('SELECT pack_file, pack_name, question, up, down, updated_at FROM question_ratings'
+      + ' WHERE game_type = $1' + filter + ' ORDER BY (down - up) DESC, down DESC, updated_at DESC LIMIT 500', params);
+    res.json(rows.map(r => ({ file: r.pack_file, pack: r.pack_name, question: r.question, up: r.up, down: r.down, updatedAt: r.updated_at })));
+  } catch (e) {
+    console.error('❌ admin ratings', e.message);
+    res.status(500).json({ error: 'Avis indisponibles.' });
+  }
+});
+
 router.get('/content', (req, res) => {
   const out = [];
   Object.keys(SCHEMAS).forEach(gameType => {

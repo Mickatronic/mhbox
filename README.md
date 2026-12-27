@@ -58,7 +58,10 @@ L'hôte compose une **playlist de mini-jeux** au lancement, le score est cumulé
   réponse n'est jamais envoyée aux téléphones avant la révélation.
 
   **Thèmes fournis** : 35 paquets (≈ 2 650 questions), dont un pour rire : *🤪 Insolite : vrai
-  ou faux ?* (une centaine de faits étonnants et d'idées reçues). L'ordre des réponses d'un QCM est **mélangé à chaque
+  ou faux ?* (une centaine de faits étonnants et d'idées reçues).
+  **Avis sur les questions** (option de l'hôte au lancement, désactivée par défaut) : pendant la
+  correction, chaque téléphone propose 👍 *Bonne* / 👎 *À revoir* ; le compteur s'affiche sur la TV
+  et les avis cumulés apparaissent dans `/admin` (questions les plus contestées en premier). L'ordre des réponses d'un QCM est **mélangé à chaque
   question** (les réponses chiffrées sont triées dans l'ordre croissant). Un test
   (`test_quizduel_types`) refuse un paquet de moins de 10 questions, avec des doublons ou dont les
   mauvaises réponses se répètent d'une question à l'autre.

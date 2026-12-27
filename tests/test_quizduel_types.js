@@ -3,7 +3,7 @@
 const fs = require('fs');
 const path = require('path');
 const scoring = require('../server/shared/scoring');
-const { connectHost, connectPlayer } = require('./helpers');
+const { connectHost, connectPlayer, URL } = require('./helpers');
 
 let failures = 0;
 function check(cond, label) {
@@ -205,6 +205,53 @@ async function speedParty() {
   const rev = await revealP;
   const pts = Object.fromEntries(rev.results.map((r) => [r.name, r.points]));
   check(pts.Alice > pts.Bob && pts.Alice <= 200 && pts.Bob >= 100, `réponse plus rapide = plus de points (Alice ${pts.Alice}, Bob ${pts.Bob})`);
+  check(rev.questionVotes === false, 'vote sur les questions désactivé par défaut');
+  let voteUpdate = false;
+  host.on('game:update', (d) => { if (d.kind === 'votes') voteUpdate = true; });
+  players[0].emit('player:action', { code, action: 'rateQuestion', payload: { value: 1 } });
+  await wait(300);
+  check(!voteUpdate, 'sans l\'option, un vote est ignoré');
+  [host, ...players].forEach((s) => s.close());
+}
+
+// Option de l'hôte : vote 👍/👎 sur chaque question pendant la correction, enregistré et visible dans /admin.
+async function votesParty() {
+  console.log('▶ Partie avec vote sur les questions');
+  const { host, code, players } = await setupParty(
+    { packNames: [PACK_NAME], themesPerPlayer: 0, questionSeconds: 15, pickSeconds: 8, rounds: 1, questionVotes: true },
+    ['Alice', 'Bob'],
+  );
+  const [alice, bob] = players;
+  const rate = (sock, value) => sock.emit('player:action', { code, action: 'rateQuestion', payload: { value } });
+  const votes = [];
+  host.on('game:update', (d) => { if (d.kind === 'votes') votes.push(d); });
+  const qAct = nextEvent(host, 'game:activate', (d) => d.phase === 'question');
+  host.emit('host:action', { code, action: 'skipPhase' });
+  const act = await qAct;
+  rate(alice, 1); // trop tôt : la question n'est pas encore corrigée
+  await wait(200);
+  check(votes.length === 0, 'pas de vote avant la correction');
+  const revealP = nextEvent(host, 'game:reveal', (d) => d.type === 'quizduel');
+  host.emit('host:action', { code, action: 'skipPhase' });
+  const rev = await revealP;
+  check(rev.questionVotes === true, 'la correction annonce le vote aux téléphones et à la TV');
+  rate(alice, 1);
+  rate(bob, -1);
+  rate(bob, -1); // même avis : ignoré
+  await wait(250);
+  rate(bob, 1); // Bob change d'avis
+  rate(alice, 5); // valeur invalide : ignorée
+  await wait(400);
+  const last = votes[votes.length - 1] || {};
+  check(votes.length === 3 && last.up === 2 && last.down === 0, `compteur en direct sur la TV (👍 ${last.up} · 👎 ${last.down})`);
+
+  const login = await fetch(URL + '/api/admin/login', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ password: process.env.ADMIN_PASSWORD || 'changeme123' }) });
+  const cookie = login.headers.get('set-cookie').split(';')[0];
+  const anon = await fetch(URL + '/api/admin/ratings/quizduel');
+  check(anon.status === 401, 'avis réservés à l\'admin');
+  const list = await (await fetch(URL + '/api/admin/ratings/quizduel?file=meli-melo-tous-les-types.json', { headers: { Cookie: cookie } })).json();
+  const row = list.find((r) => r.question === act.question);
+  check(row && row.up === 2 && row.down === 0 && row.pack === PACK_NAME, 'avis enregistrés en base et visibles dans /admin');
   [host, ...players].forEach((s) => s.close());
 }
 
@@ -253,6 +300,7 @@ async function main() {
   contentTests();
   await noSpeedParty();
   await speedParty();
+  await votesParty();
   if (failures) { console.log(`\n❌ ${failures} vérification(s) en échec`); process.exit(1); }
   console.log('\n✅ Quiz Duel multi-types : tout est OK');
   process.exit(0);
