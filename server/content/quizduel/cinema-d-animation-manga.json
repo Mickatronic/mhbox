@@ -1,5 +1,5 @@
 {
-  "name": "Cinema d'animation & Manga",
+  "name": "Cinéma d'animation & Manga",
   "tags": [
     "manga",
     "thème"
@@ -32,6 +32,126 @@
         "Pikachu",
         "Astro Boy",
         "Totoro"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quel réalisateur a cofondé le studio Ghibli avec Isao Takahata ?",
+      "choices": [
+        "Hayao Miyazaki",
+        "Akira Toriyama",
+        "Katsuhiro Ōtomo",
+        "Osamu Tezuka"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quel film de Miyazaki a remporté l'Oscar du meilleur film d'animation en 2003 ?",
+      "choices": [
+        "Le Voyage de Chihiro",
+        "Princesse Mononoké",
+        "Mon voisin Totoro",
+        "Le Château ambulant"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quel pirate au chapeau de paille rêve de devenir le roi des pirates ?",
+      "choices": [
+        "Monkey D. Luffy",
+        "Roronoa Zoro",
+        "Naruto Uzumaki",
+        "Portgas D. Ace"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quel ninja blond rêve de devenir Hokage ?",
+      "choices": [
+        "Naruto Uzumaki",
+        "Sasuke Uchiwa",
+        "Kakashi Hatake",
+        "Monkey D. Luffy"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Dans quel sens lit-on un manga traditionnel ?",
+      "choices": [
+        "De droite à gauche",
+        "De gauche à droite",
+        "De bas en haut",
+        "Page impaire d'abord"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quel studio a réalisé Toy Story (1995), premier long métrage entièrement en images de synthèse ?",
+      "choices": [
+        "Pixar",
+        "DreamWorks",
+        "Illumination",
+        "Blue Sky"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quel ogre vert vit dans un marais ?",
+      "choices": [
+        "Shrek",
+        "Le Grinch",
+        "Hulk",
+        "Gru"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quelles petites créatures jaunes travaillent pour Gru ?",
+      "choices": [
+        "Les Minions",
+        "Les Schtroumpfs",
+        "Les Lapins Crétins",
+        "Les Trolls"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Comment s'appelle le Pokémon jaune électrique le plus célèbre ?",
+      "choices": [
+        "Pikachu",
+        "Rondoudou",
+        "Évoli",
+        "Salamèche"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Dans Dragon Ball, quel est le nom saiyan de Son Goku ?",
+      "choices": [
+        "Kakarot",
+        "Vegeta",
+        "Gohan",
+        "Broly"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Dans quel film Disney entend-on « Libérée, délivrée » ?",
+      "choices": [
+        "La Reine des neiges",
+        "Raiponce",
+        "Vaiana",
+        "Encanto"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Dans Mon voisin Totoro, quel véhicule étrange transporte les héroïnes ?",
+      "choices": [
+        "Le Chatbus",
+        "Le Train-dragon",
+        "Le Bateau-nuage",
+        "Le Tapis volant"
       ],
       "correct": 0
     }

@@ -34,6 +34,126 @@
         "Illumination"
       ],
       "correct": 0
+    },
+    {
+      "q": "Comment s'appelle le chien de Tintin ?",
+      "choices": [
+        "Milou",
+        "Idéfix",
+        "Rantanplan",
+        "Snoopy"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Comment s'appelle le petit chien d'Obélix ?",
+      "choices": [
+        "Idéfix",
+        "Milou",
+        "Pif",
+        "Rantanplan"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Qui est le créateur de Tintin ?",
+      "choices": [
+        "Hergé",
+        "René Goscinny",
+        "André Franquin",
+        "Morris"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quel cow-boy « tire plus vite que son ombre » ?",
+      "choices": [
+        "Lucky Luke",
+        "Blueberry",
+        "Buffalo Bill",
+        "Jolly Jumper"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Qui dirige le village des Schtroumpfs ?",
+      "choices": [
+        "Le Grand Schtroumpf",
+        "Gargamel",
+        "Le Schtroumpf à lunettes",
+        "La Schtroumpfette"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quel employé gaffeur a été créé par Franquin ?",
+      "choices": [
+        "Gaston Lagaffe",
+        "Spirou",
+        "Achille Talon",
+        "Boule"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Comment s'appelle le maître de Garfield ?",
+      "choices": [
+        "Jon",
+        "Odie",
+        "Nermal",
+        "Arlene"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Dans Les Simpson, comment s'appelle le père de famille ?",
+      "choices": [
+        "Homer",
+        "Bart",
+        "Ned",
+        "Abraham"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quel super-héros est l'alter ego de Peter Parker ?",
+      "choices": [
+        "Spider-Man",
+        "Batman",
+        "Superman",
+        "Iron Man"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quelle ville Batman protège-t-il ?",
+      "choices": [
+        "Gotham City",
+        "Metropolis",
+        "Star City",
+        "Central City"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Dans Astérix, qui prépare la potion magique ?",
+      "choices": [
+        "Panoramix",
+        "Abraracourcix",
+        "Assurancetourix",
+        "Agecanonix"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quels frères bandits Lucky Luke poursuit-il sans cesse ?",
+      "choices": [
+        "Les Dalton",
+        "Les Rapetou",
+        "Les Pieds Nickelés",
+        "Les Bidochon"
+      ],
+      "correct": 0
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "name": "Merveilles de la technologie - Mega Pack Famille 100 Questions",
+  "name": "Merveilles de la technologie",
   "tags": [
     "technologie",
     "thème",
@@ -892,7 +892,7 @@
       "correct": 0
     },
     {
-      "q": "Quel savant italien du XVIIe siècle a perfectionné la lunette astronomique et affirmé que la Terre tournie autour du Soleil ?",
+      "q": "Quel savant italien du XVIIe siècle a perfectionné la lunette astronomique et affirmé que la Terre tournait autour du Soleil ?",
       "choices": [
         "Galilée",
         "Nicolas Copernic",
@@ -1061,5 +1061,5 @@
       ],
       "correct": 0
     }
-]
+  ]
 }

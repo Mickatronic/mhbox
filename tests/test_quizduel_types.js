@@ -66,8 +66,11 @@ function unitTests() {
 function buildSubmission(q, view, quality) {
   const good = quality === 'good';
   if (q.type === 'qcm') {
-    if (!good) return { choice: q.choices.findIndex((c, i) => !q.correct.includes(i)) };
-    return q.correct.length === 1 ? { choice: q.correct[0] } : { choices: q.correct };
+    // Le jeu mélange l'ordre des réponses : on retrouve les bonnes par leur texte.
+    const choices = (view && view.choices) || q.choices;
+    const goodIdx = q.correct.map((i) => choices.indexOf(q.choices[i])).sort((a, b) => a - b);
+    if (!good) return { choice: choices.findIndex((c, i) => !goodIdx.includes(i)) };
+    return goodIdx.length === 1 ? { choice: goodIdx[0] } : { choices: goodIdx };
   }
   if (q.type === 'vrai_faux') return { choice: (q.correct ? 0 : 1) ^ (good ? 0 : 1) };
   if (q.type === 'texte_libre') return { text: good ? `  ${q.answers[0].toUpperCase()} ` : 'zzz' };
@@ -205,8 +208,49 @@ async function speedParty() {
   [host, ...players].forEach((s) => s.close());
 }
 
+// Ordre des réponses et qualité des paquets de questions (server/content/quizduel).
+function contentTests() {
+  console.log('▶ Quiz Duel : ordre des réponses et qualité des paquets');
+  const { arrangeChoices } = require('../server/games/quizduel');
+  const base = scoring.normalizeQuestion({ q: 'Capitale ?', choices: ['Paris', 'Lyon', 'Nice', 'Lille'], correct: 2 });
+  const firsts = new Set();
+  let keeps = true;
+  for (let i = 0; i < 60; i++) { const r = arrangeChoices(base); firsts.add(r.choices[0]); keeps = keeps && r.choices[r.correct[0]] === 'Nice'; }
+  check(keeps && firsts.size > 1, 'les réponses sont mélangées et la bonne réponse suit');
+  const multi = arrangeChoices(scoring.normalizeQuestion({ type: 'qcm', q: 'Géantes ?', choices: ['Jupiter', 'Mars', 'Saturne', 'Vénus'], correct: [0, 2] }));
+  check(multi.correct.map((i) => multi.choices[i]).sort().join() === 'Jupiter,Saturne', 'plusieurs bonnes réponses : correspondance gardée');
+  const years = arrangeChoices(scoring.normalizeQuestion({ q: 'Année ?', choices: ['1918', '1914', '1939', '1905'], correct: 1 }));
+  check(years.choices.join() === '1905,1914,1918,1939' && years.choices[years.correct[0]] === '1914', 'réponses chiffrées triées dans l\'ordre croissant');
+
+  const dir = path.join(__dirname, '..', 'server', 'content', 'quizduel');
+  const norm = (t) => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]/g, '');
+  const problems = [];
+  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json'))) {
+    const pack = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
+    const qs = pack.questions;
+    if (qs.length < 10) problems.push(`${f} : seulement ${qs.length} questions`);
+    if (/pack\s+(famille|expert)|\d+\s+questions/i.test(pack.name)) problems.push(`${f} : nom de paquet technique « ${pack.name} »`);
+    const keys = qs.map((q) => norm(String(q.q).replace(/^\[[^\]]*\]\s*/, '').replace(/\s*(\(\d+\)|#\d+)\s*$/, '')));
+    if (new Set(keys).size !== keys.length) problems.push(`${f} : questions en double`);
+    const wrong = {};
+    let mcq = 0;
+    for (const q of qs) {
+      try { scoring.normalizeQuestion(q); } catch (e) { problems.push(`${f} : ${e.message} (${q.q})`); }
+      if (!Array.isArray(q.choices)) continue;
+      mcq++;
+      const ok = [].concat(q.correct);
+      q.choices.forEach((c, i) => { if (!ok.includes(i)) wrong[norm(c)] = (wrong[norm(c)] || 0) + 1; });
+    }
+    const top = Math.max(0, ...Object.values(wrong));
+    if (mcq >= 20 && top > mcq * 0.2) problems.push(`${f} : un même leurre revient dans ${top} questions sur ${mcq}`);
+  }
+  problems.forEach((p) => console.log(`     ⚠ ${p}`));
+  check(problems.length === 0, 'paquets Quiz Duel : au moins 10 questions, pas de doublon, leurres variés, noms propres');
+}
+
 async function main() {
   unitTests();
+  contentTests();
   await noSpeedParty();
   await speedParty();
   if (failures) { console.log(`\n❌ ${failures} vérification(s) en échec`); process.exit(1); }

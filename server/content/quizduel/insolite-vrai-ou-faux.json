@@ -1,0 +1,615 @@
+{
+  "name": "🤪 Insolite : vrai ou faux ?",
+  "tags": [
+    "humour",
+    "insolite",
+    "thème"
+  ],
+  "questions": [
+    {
+      "type": "vrai_faux",
+      "q": "Les wombats font des crottes en forme de cube.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "La pieuvre a trois cœurs.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "La pieuvre a le sang bleu.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Sur Vénus, une journée dure plus longtemps qu'une année.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "La tour Eiffel grandit de quelques centimètres en été.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Pour les botanistes, la banane est une baie, mais pas la fraise.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Pour les botanistes, la tomate est un fruit.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "La cacahuète n'est pas une noix mais une légumineuse, cousine du pois.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "On a retrouvé du miel encore comestible dans des tombes égyptiennes vieilles de plusieurs millénaires.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Les loutres de mer se tiennent parfois par la patte pour ne pas dériver en dormant.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Un éclair est plus chaud que la surface du Soleil.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "À l'origine, les carottes n'étaient pas orange.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Au XIXe siècle, le ketchup a été vendu comme médicament aux États-Unis.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le chat ne perçoit pas le goût sucré.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "La girafe a le même nombre de vertèbres dans le cou que l'être humain.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Les flamants roses doivent leur couleur à ce qu'ils mangent.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "L'éléphant est incapable de sauter.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "La France est le pays qui compte le plus de fuseaux horaires au monde.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "L'Australie est plus large que la Lune.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "La Russie a une superficie plus grande que celle de Pluton.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Il y a plus d'arbres sur Terre que d'étoiles dans la Voie lactée.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Les requins existaient déjà avant les arbres.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Cléopâtre a vécu plus près de notre époque que de la construction de la grande pyramide de Khéops.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le tyrannosaure a vécu plus près de notre époque que de celle du stégosaure.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "L'université d'Oxford est plus ancienne que l'Empire aztèque.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Les oiseaux sont des descendants des dinosaures.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Chez les hippocampes, c'est le mâle qui porte les petits.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Les dauphins s'appellent entre eux avec des sifflements qui leur servent de « prénom ».",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Les koalas ont des empreintes digitales très proches des nôtres.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Les rats émettent une sorte de rire quand on les chatouille.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Un bébé naît avec plus d'os qu'un adulte.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Il est presque impossible de se chatouiller soi-même.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "L'odeur de la terre après la pluie porte un nom : le pétrichor.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le mont Everest grandit encore de quelques millimètres par an.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le Soleil représente plus de 99 % de la masse du système solaire.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Une cuillère de matière d'étoile à neutrons pèserait des milliards de tonnes.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Sur certaines plages tropicales, une partie du sable blanc vient des crottes du poisson-perroquet.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le Canada compte plus de lacs que tout le reste du monde réuni.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "La statue de la Liberté était à l'origine de la couleur du cuivre, avant de verdir.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le mot « robot » vient de la langue tchèque.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "En nombre de pneus produits, Lego est l'un des plus grands fabricants de pneus au monde.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "La Joconde n'a pas de sourcils visibles.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le fruit kiwi doit son nom à un oiseau de Nouvelle-Zélande.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le chocolat est toxique pour les chiens.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le tardigrade, un animal minuscule, peut survivre plusieurs jours dans le vide spatial.",
+      "correct": true
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le poisson rouge n'a que trois secondes de mémoire.",
+      "correct": false
+    },
+    {
+      "type": "vrai_faux",
+      "q": "L'autruche enfouit sa tête dans le sable quand elle a peur.",
+      "correct": false
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Napoléon était particulièrement petit pour son époque.",
+      "correct": false
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le cri du canard ne fait pas d'écho.",
+      "correct": false
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le taureau s'énerve à cause de la couleur rouge de la cape.",
+      "correct": false
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Nous n'utilisons que 10 % de notre cerveau.",
+      "correct": false
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Les chauves-souris sont aveugles.",
+      "correct": false
+    },
+    {
+      "type": "vrai_faux",
+      "q": "En dormant, on avale en moyenne huit araignées par an.",
+      "correct": false
+    },
+    {
+      "type": "vrai_faux",
+      "q": "La foudre ne tombe jamais deux fois au même endroit.",
+      "correct": false
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Les Vikings portaient des casques à cornes au combat.",
+      "correct": false
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le sang est bleu dans les veines et devient rouge au contact de l'air.",
+      "correct": false
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Un chewing-gum avalé reste sept ans dans l'estomac.",
+      "correct": false
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Les cheveux et les ongles continuent de pousser après la mort.",
+      "correct": false
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le dromadaire stocke de l'eau dans sa bosse.",
+      "correct": false
+    },
+    {
+      "type": "vrai_faux",
+      "q": "On perd l'essentiel de la chaleur de son corps par la tête.",
+      "correct": false
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le sucre rend les enfants hyperactifs.",
+      "correct": false
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Marie-Antoinette a réellement dit : « Qu'ils mangent de la brioche ! »",
+      "correct": false
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Albert Einstein était mauvais en mathématiques à l'école.",
+      "correct": false
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Christophe Colomb voulait prouver que la Terre était ronde.",
+      "correct": false
+    },
+    {
+      "type": "vrai_faux",
+      "q": "L'eau des toilettes tourne dans l'autre sens dans l'hémisphère Sud à cause de la rotation de la Terre.",
+      "correct": false
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Chez les moustiques, ce sont les mâles qui piquent.",
+      "correct": false
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Les araignées sont des insectes.",
+      "correct": false
+    },
+    {
+      "type": "vrai_faux",
+      "q": "« Big Ben » est le nom de la célèbre tour de l'horloge à Londres.",
+      "correct": false
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Dans le roman de Mary Shelley, Frankenstein est le nom du monstre.",
+      "correct": false
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Une année de chien équivaut exactement à sept années humaines.",
+      "correct": false
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Les pingouins vivent au pôle Sud.",
+      "correct": false
+    },
+    {
+      "type": "vrai_faux",
+      "q": "La tour de Pise a été construite penchée exprès.",
+      "correct": false
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Tous les requins doivent nager sans arrêt pour respirer.",
+      "correct": false
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Lire dans le noir abîme la vue de façon définitive.",
+      "correct": false
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Les vaches se couchent quand la pluie arrive.",
+      "correct": false
+    },
+    {
+      "q": "Combien d'heures un koala peut-il dormir par jour ?",
+      "choices": [
+        "Jusqu'à 20 heures",
+        "4 heures",
+        "8 heures",
+        "12 heures"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quel animal sécrète une sorte de « sueur » rougeâtre qui protège sa peau du soleil ?",
+      "choices": [
+        "L'hippopotame",
+        "Le crocodile",
+        "Le flamant rose",
+        "Le cochon"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Combien de temps a duré le « règne » de Louis XIX en 1830 ?",
+      "choices": [
+        "Une vingtaine de minutes",
+        "20 jours",
+        "2 ans",
+        "20 ans"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "En combien de compartiments l'estomac d'une vache est-il divisé ?",
+      "choices": [
+        "4",
+        "1",
+        "2",
+        "7"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quel oiseau pond un œuf énorme par rapport à sa taille (environ 20 % de son poids) ?",
+      "choices": [
+        "Le kiwi",
+        "L'autruche",
+        "La poule",
+        "Le pigeon"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Combien de dents peut posséder un escargot ?",
+      "choices": [
+        "Plusieurs milliers",
+        "Aucune",
+        "4",
+        "32"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Que le manchot Adélie offre-t-il à sa partenaire pour la séduire ?",
+      "choices": [
+        "Un caillou",
+        "Un poisson",
+        "Une plume",
+        "Un coquillage"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Avec quelle échelle mesure-t-on le piquant d'un piment ?",
+      "choices": [
+        "L'échelle de Scoville",
+        "L'échelle de Richter",
+        "L'échelle de Beaufort",
+        "L'échelle de Mohs"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Combien d'yeux possède une abeille ?",
+      "choices": [
+        "5",
+        "2",
+        "4",
+        "8"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "De quelle couleur est le sang du homard ?",
+      "choices": [
+        "Bleu",
+        "Rouge",
+        "Vert",
+        "Jaune"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Combien de pattes a un homard ?",
+      "choices": [
+        "10",
+        "6",
+        "8",
+        "12"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quel animal peut dormir debout grâce à un système qui « verrouille » ses pattes ?",
+      "choices": [
+        "Le cheval",
+        "Le chien",
+        "Le chat",
+        "Le lapin"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quel fruit flotte sur l'eau parce qu'il contient environ 25 % d'air ?",
+      "choices": [
+        "La pomme",
+        "La banane",
+        "Le raisin",
+        "La cerise"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quel est le plus petit os du corps humain ?",
+      "choices": [
+        "L'étrier, dans l'oreille",
+        "La rotule",
+        "Une phalange du petit orteil",
+        "Le coccyx"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Environ combien de fois le cœur humain bat-il par jour ?",
+      "choices": [
+        "100 000 fois",
+        "1 000 fois",
+        "10 000 fois",
+        "1 million de fois"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quel pays compte le plus d'îles au monde ?",
+      "choices": [
+        "La Suède",
+        "L'Indonésie",
+        "Les Philippines",
+        "La Grèce"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quel animal a les plus grands yeux du règne animal ?",
+      "choices": [
+        "Le calmar géant",
+        "La baleine bleue",
+        "L'autruche",
+        "Le hibou grand-duc"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Combien de temps un paresseux peut-il mettre pour digérer un repas ?",
+      "choices": [
+        "Jusqu'à un mois",
+        "Une heure",
+        "Une journée",
+        "Un an"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "De quelle couleur est la peau de l'ours polaire sous sa fourrure ?",
+      "choices": [
+        "Noire",
+        "Blanche",
+        "Rose",
+        "Grise"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quelle capitale (siège du gouvernement) est la plus haute du monde ?",
+      "choices": [
+        "La Paz",
+        "Quito",
+        "Bogota",
+        "Katmandou"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Combien de temps a duré la guerre anglo-zanzibarite de 1896, la plus courte de l'histoire ?",
+      "choices": [
+        "Moins d'une heure",
+        "3 jours",
+        "2 semaines",
+        "6 mois"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Combien de muscles le chat a-t-il dans chaque oreille ?",
+      "choices": [
+        "Une trentaine",
+        "2",
+        "6",
+        "Aucun"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Combien de temps vit un éphémère une fois adulte ?",
+      "choices": [
+        "De quelques heures à quelques jours",
+        "Un mois",
+        "Un an",
+        "Dix ans"
+      ],
+      "correct": 0
+    }
+  ]
+}

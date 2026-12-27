@@ -1,5 +1,5 @@
 {
-  "name": "Jeux de societe & Casse-tete",
+  "name": "Jeux de société & Casse-tête",
   "tags": [
     "jeux",
     "thème"
@@ -32,6 +32,126 @@
         "9",
         "12",
         "4"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Aux échecs, quelle pièce ne se déplace qu'en diagonale ?",
+      "choices": [
+        "Le fou",
+        "La tour",
+        "Le cavalier",
+        "Le roi"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Aux échecs, quelle pièce se déplace en « L » ?",
+      "choices": [
+        "Le cavalier",
+        "Le fou",
+        "La dame",
+        "Le pion"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Combien de pièces compte un jeu de dominos classique (double-six) ?",
+      "choices": [
+        "28",
+        "24",
+        "32",
+        "36"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Au Scrabble français, combien de points vaut la lettre Z ?",
+      "choices": [
+        "10",
+        "5",
+        "8",
+        "12"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Combien de cartes compte un jeu de tarot ?",
+      "choices": [
+        "78",
+        "52",
+        "54",
+        "64"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Combien de cases compte une grille de sudoku classique ?",
+      "choices": [
+        "81",
+        "64",
+        "72",
+        "100"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Dans quel jeu doit-on trouver le coupable, l'arme et la pièce du crime ?",
+      "choices": [
+        "Cluedo",
+        "Loup-Garou",
+        "Dixit",
+        "Risk"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Dans quel jeu cherche-t-on à conquérir le monde avec ses armées ?",
+      "choices": [
+        "Risk",
+        "Monopoly",
+        "Catan",
+        "Cluedo"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Aux dames, sur un plateau de 10 × 10, combien de pions a chaque joueur au départ ?",
+      "choices": [
+        "20",
+        "12",
+        "16",
+        "24"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quel jeu de stratégie asiatique se joue avec des pierres noires et blanches sur un plateau de 19 × 19 ?",
+      "choices": [
+        "Le go",
+        "Le shōgi",
+        "Le mah-jong",
+        "L'othello"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Combien de cartes compte un jeu classique, sans les jokers ?",
+      "choices": [
+        "52",
+        "32",
+        "54",
+        "78"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Au jeu des 7 familles, que faut-il réunir ?",
+      "choices": [
+        "Les 6 membres d'une famille",
+        "Les 7 membres d'une famille",
+        "Toutes les cartes rouges",
+        "4 cartes identiques"
       ],
       "correct": 0
     }

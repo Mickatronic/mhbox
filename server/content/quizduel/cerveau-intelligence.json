@@ -34,6 +34,126 @@
         "La mélatonine"
       ],
       "correct": 0
+    },
+    {
+      "q": "Comment appelle-t-on les cellules nerveuses du cerveau ?",
+      "choices": [
+        "Les neurones",
+        "Les globules rouges",
+        "Les plaquettes",
+        "Les hépatocytes"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Environ combien de neurones compte le cerveau humain ?",
+      "choices": [
+        "86 milliards",
+        "1 million",
+        "86 millions",
+        "10 000 milliards"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quel lobe du cerveau traite principalement la vision ?",
+      "choices": [
+        "Le lobe occipital",
+        "Le lobe frontal",
+        "Le lobe temporal",
+        "Le lobe pariétal"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Que signifie le sigle « QI » ?",
+      "choices": [
+        "Quotient intellectuel",
+        "Quantité d'information",
+        "Qualité intellectuelle",
+        "Quotient instinctif"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quelle est la moyenne par construction d'un test de QI ?",
+      "choices": [
+        "100",
+        "50",
+        "120",
+        "150"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Combien de temps dure environ un cycle de sommeil ?",
+      "choices": [
+        "90 minutes",
+        "20 minutes",
+        "3 heures",
+        "6 heures"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Pendant quelle phase du sommeil rêve-t-on le plus ?",
+      "choices": [
+        "Le sommeil paradoxal",
+        "Le sommeil lent léger",
+        "Le sommeil lent profond",
+        "L'endormissement"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quel psychologue a proposé la théorie des intelligences multiples ?",
+      "choices": [
+        "Howard Gardner",
+        "Sigmund Freud",
+        "Jean Piaget",
+        "Carl Jung"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quel psychologue français a créé avec Théodore Simon le premier test d'intelligence en 1905 ?",
+      "choices": [
+        "Alfred Binet",
+        "Jean Piaget",
+        "Jacques Lacan",
+        "Henri Wallon"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quel scientifique russe est connu pour le réflexe conditionné observé chez les chiens ?",
+      "choices": [
+        "Ivan Pavlov",
+        "Sigmund Freud",
+        "B. F. Skinner",
+        "Dmitri Mendeleïev"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Selon la célèbre règle de Miller, combien d'éléments retient-on environ en mémoire immédiate ?",
+      "choices": [
+        "7 (plus ou moins 2)",
+        "3",
+        "20",
+        "50"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "L'hémisphère gauche du cerveau commande principalement quel côté du corps ?",
+      "choices": [
+        "Le côté droit",
+        "Le côté gauche",
+        "Les deux côtés à égalité",
+        "Seulement la tête"
+      ],
+      "correct": 0
     }
   ]
 }

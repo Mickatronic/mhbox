@@ -1,5 +1,5 @@
 {
-  "name": "7e art (cinéma et films) - Mega Pack Famille 100 Questions",
+  "name": "7e art (cinéma et films)",
   "tags": [
     "cinéma",
     "thème",
@@ -40,7 +40,7 @@
       "correct": 3
     },
     {
-      "q": "Dans 'Le Roi Lion', comment s'appellent le suricate et le phacochère amitiés de Simba ?",
+      "q": "Dans 'Le Roi Lion', comment s'appellent le suricate et le phacochère amis de Simba ?",
       "choices": [
         "Tiki et Pluto",
         "Tito et Baloo",

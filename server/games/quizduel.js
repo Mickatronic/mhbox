@@ -15,6 +15,17 @@ function validQuestions(pack) {
   return out;
 }
 
+// Ordre des réponses d'un QCM : mélangé à chaque tirage (sinon la bonne réponse est souvent au
+// même endroit dans un paquet), sauf pour des réponses chiffrées, triées dans l'ordre croissant.
+function arrangeChoices(q) {
+  if (q.type !== 'qcm' || !Array.isArray(q.choices)) return q;
+  const idx = q.choices.map((c, i) => i);
+  const num = (c) => Number(String(c).replace(/\s/g, '').replace(',', '.').replace(/[^\d.-].*$/, ''));
+  const numeric = q.choices.every((c) => /^-?[\d\s]+([.,]\d+)?(\s?\S{0,12})?$/.test(String(c).trim()) && Number.isFinite(num(c)));
+  const order = numeric ? idx.sort((a, b) => num(q.choices[a]) - num(q.choices[b])) : shuffle(idx);
+  return { ...q, choices: order.map((i) => q.choices[i]), correct: q.correct.map((c) => order.indexOf(c)).sort((a, b) => a - b) };
+}
+
 // Chaque paquet de contenu Quiz Duel = un THÈME jouable.
 function loadThemes(packNames) {
   const packs = loadPacks('quizduel');
@@ -233,7 +244,7 @@ function chooseTheme(room, io, themeName) {
   const chosenIdx = shuffle(pool).slice(0, Math.min(3, pool.length));
   chosenIdx.forEach(i => used.add(i));
   gs.usedQuestions.set(themeName, used);
-  gs.currentQuestions = chosenIdx.map(i => theme.questions[i]);
+  gs.currentQuestions = chosenIdx.map(i => arrangeChoices(theme.questions[i]));
   gs.questionIndex = 0;
   gs.roundStartScores = new Map(gs.sessionScores);
   startQuestion(room, io);
@@ -366,4 +377,5 @@ function onHostAction(room, io, socket, action) {
   }
 }
 
-module.exports = { start, onPlayerAction, onHostAction };
+module.exports = {
+  start, onPlayerAction, onHostAction, arrangeChoices };

@@ -34,6 +34,126 @@
         "Orion"
       ],
       "correct": 0
+    },
+    {
+      "q": "Quelle est la plus grande planète du système solaire ?",
+      "choices": [
+        "Jupiter",
+        "Saturne",
+        "Neptune",
+        "La Terre"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quelle planète est célèbre pour ses anneaux spectaculaires ?",
+      "choices": [
+        "Saturne",
+        "Mars",
+        "Mercure",
+        "Vénus"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Combien de planètes compte le système solaire ?",
+      "choices": [
+        "8",
+        "7",
+        "9",
+        "10"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quel statut Pluton a-t-elle reçu en 2006 ?",
+      "choices": [
+        "Planète naine",
+        "Comète",
+        "Satellite",
+        "Étoile"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Qui fut le premier humain à voyager dans l'espace, en 1961 ?",
+      "choices": [
+        "Youri Gagarine",
+        "Neil Armstrong",
+        "John Glenn",
+        "Alexeï Leonov"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quelle est la planète la plus chaude du système solaire ?",
+      "choices": [
+        "Vénus",
+        "Mercure",
+        "Mars",
+        "Jupiter"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Combien de temps met la lumière du Soleil pour atteindre la Terre ?",
+      "choices": [
+        "Environ 8 minutes",
+        "Environ 8 secondes",
+        "Environ 8 heures",
+        "Environ un jour"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quel astronaute français a vécu six mois dans l'ISS lors de la mission Proxima (2016-2017) ?",
+      "choices": [
+        "Thomas Pesquet",
+        "Jean-Loup Chrétien",
+        "Claudie Haigneré",
+        "Patrick Baudry"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quelle est l'étoile la plus proche de la Terre ?",
+      "choices": [
+        "Le Soleil",
+        "Proxima du Centaure",
+        "Sirius",
+        "L'étoile Polaire"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quelle grande galaxie voisine se rapproche de la Voie lactée ?",
+      "choices": [
+        "Andromède",
+        "Le Grand Nuage de Magellan",
+        "La galaxie du Sombrero",
+        "La galaxie du Tourbillon"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quelle mission a posé les premiers humains sur la Lune ?",
+      "choices": [
+        "Apollo 11",
+        "Apollo 13",
+        "Gemini 4",
+        "Soyouz 1"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quelle planète surnomme-t-on « l'étoile du Berger » ?",
+      "choices": [
+        "Vénus",
+        "Mars",
+        "Jupiter",
+        "Mercure"
+      ],
+      "correct": 0
     }
   ]
 }

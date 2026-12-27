@@ -16,22 +16,142 @@
       "correct": 0
     },
     {
-      "q": "Quelle entreprise développe les voitures autonomes Tesla ?",
-      "choices": [
-        "Tesla",
-        "Ford",
-        "Toyota",
-        "BMW"
-      ],
-      "correct": 0
-    },
-    {
       "q": "Comment appelle-t-on un robot à apparence humaine ?",
       "choices": [
         "Un humanoïde",
         "Un cyborg",
         "Un drone",
         "Un automate industriel"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Que signifie le sigle « VR » ?",
+      "choices": [
+        "Réalité virtuelle",
+        "Vision rapide",
+        "Vidéo réelle",
+        "Vitesse de rotation"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Comment appelle-t-on la technologie qui superpose des images virtuelles au monde réel ?",
+      "choices": [
+        "La réalité augmentée",
+        "La réalité virtuelle",
+        "La téléportation",
+        "Le métavers"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quelle technologie de registre partagé est à la base du Bitcoin ?",
+      "choices": [
+        "La blockchain",
+        "Le cloud",
+        "Le Wi-Fi",
+        "Le Bluetooth"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Comment appelle-t-on le stockage de données sur des serveurs distants accessibles par Internet ?",
+      "choices": [
+        "Le cloud",
+        "Le pare-feu",
+        "Le streaming",
+        "Le cache"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Comment appelle-t-on un ordinateur qui calcule avec des qubits ?",
+      "choices": [
+        "Un ordinateur quantique",
+        "Un ordinateur neuronal",
+        "Un ordinateur binaire",
+        "Un ordinateur analogique"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quel petit aéronef sans pilote sert souvent à filmer depuis le ciel ?",
+      "choices": [
+        "Un drone",
+        "Un dirigeable",
+        "Un ULM",
+        "Un planeur"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quel test imaginé par Alan Turing évalue si une machine peut se faire passer pour un humain ?",
+      "choices": [
+        "Le test de Turing",
+        "Le test de Rorschach",
+        "Le test de Voight-Kampff",
+        "Le test de Binet"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Que désigne le sigle « IoT » ?",
+      "choices": [
+        "L'Internet des objets",
+        "L'intelligence des ordinateurs",
+        "Les interfaces ouvertes",
+        "L'informatique optique"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quelle machine fabrique des objets en déposant de la matière couche par couche ?",
+      "choices": [
+        "L'imprimante 3D",
+        "La découpeuse laser",
+        "La fraiseuse",
+        "Le tour à bois"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Comment s'appelle l'assistant vocal d'Apple ?",
+      "choices": [
+        "Siri",
+        "Alexa",
+        "Cortana",
+        "Bixby"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Comment appelle-t-on un programme inspiré du cerveau qui apprend à partir de données ?",
+      "choices": [
+        "Un réseau de neurones",
+        "Un pare-feu",
+        "Un compilateur",
+        "Un tableur"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Comment appelle-t-on les fausses vidéos très réalistes fabriquées par IA ?",
+      "choices": [
+        "Les deepfakes",
+        "Les spoilers",
+        "Les mèmes",
+        "Les GIF"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quel type de voiture roule uniquement grâce à une batterie rechargeable ?",
+      "choices": [
+        "La voiture électrique",
+        "La voiture hybride",
+        "La voiture thermique",
+        "La voiture au GPL"
       ],
       "correct": 0
     }

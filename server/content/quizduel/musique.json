@@ -1,5 +1,5 @@
 {
-  "name": "Musique - Mega Pack Famille 100 Questions",
+  "name": "Musique",
   "tags": [
     "musique",
     "thème",
@@ -213,7 +213,7 @@
       "correct": 1
     },
     {
-      "q": "Quel poète, compositeur et interprète français est célèbre pour ses chansons 'Ne me quitte pas' et 'Asterdam' ?",
+      "q": "Quel poète, compositeur et interprète français est célèbre pour ses chansons 'Ne me quitte pas' et 'Amsterdam' ?",
       "choices": [
         "Georges Brassens",
         "Léo Ferré",
@@ -728,7 +728,7 @@
         "La Colombie",
         "Le Brésil",
         "L'Argentine",
-        "Le Cuba"
+        "Cuba"
       ],
       "correct": 1
     },

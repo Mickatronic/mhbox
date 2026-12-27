@@ -57,6 +57,12 @@ L'hôte compose une **playlist de mini-jeux** au lancement, le score est cumulé
   fonctionnent tels quels. Exemple de chaque type : paquet *Méli-mélo (tous les types)*. La bonne
   réponse n'est jamais envoyée aux téléphones avant la révélation.
 
+  **Thèmes fournis** : 35 paquets (≈ 2 650 questions), dont un pour rire : *🤪 Insolite : vrai
+  ou faux ?* (une centaine de faits étonnants et d'idées reçues). L'ordre des réponses d'un QCM est **mélangé à chaque
+  question** (les réponses chiffrées sont triées dans l'ordre croissant). Un test
+  (`test_quizduel_types`) refuse un paquet de moins de 10 questions, avec des doublons ou dont les
+  mauvaises réponses se répètent d'une question à l'autre.
+
   **Points selon la rapidité** (option au lancement, activée par défaut) : une bonne réponse
   rapporte 100 points + jusqu'à 100 points de bonus de vitesse. Désactivée, chaque bonne réponse
   vaut 100 points quelle que soit la vitesse : les égalités sont possibles, et les classements

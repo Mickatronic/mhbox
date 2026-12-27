@@ -1,5 +1,5 @@
 {
-  "name": "Langues & Expressions - Pack Expert 100 Questions",
+  "name": "Langues & Expressions (expert)",
   "tags": [
     "langues",
     "thème",
@@ -14,1002 +14,1002 @@
     {
       "q": "Le mot français « bougie » vient du nom de quelle ville d'Algérie ?",
       "choices": [
-        "Al-kuḥl",
         "Béjaïa",
-        "Venise",
-        "Indo-persane"
+        "Oran",
+        "Tlemcen",
+        "Constantine"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "q": "Quel mot arabe, à l'origine lié à une poudre d'antimoine, a donné le mot français « alcool » ?",
       "choices": [
-        "Béjaïa",
-        "Venise",
         "Al-kuḥl",
-        "Indo-persane"
+        "Al-jabr",
+        "Al-qāmūs",
+        "Al-kīmiyā'"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "q": "Le mot « ghetto » est historiquement associé à quelle ville italienne ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Indo-persane",
-        "Venise"
+        "Venise",
+        "Florence",
+        "Rome",
+        "Gênes"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "q": "Le mot « pyjama » s'est diffusé en français via l'anglais, mais vient à l'origine de quelle aire linguistique ?",
       "choices": [
-        "Béjaïa",
         "Indo-persane",
-        "Al-kuḥl",
-        "Venise"
+        "Slave",
+        "Celtique",
+        "Germanique"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "q": "Quel mot français vient du latin « tripalium », souvent présenté comme un instrument de contrainte ou de torture ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
         "Travail",
-        "Venise"
+        "Tribunal",
+        "Tripot",
+        "Tribulation"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "q": "Le mot « barbecue » vient probablement d'un mot arawak passé par l'espagnol. Lequel ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Venise",
-        "Barbacoa"
+        "Barbacoa",
+        "Barraca",
+        "Bacalao",
+        "Barbacana"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
-      "q": "Quelle expression désigne une personne qui parle une langue incompréhensible ou mal articulée ?",
+      "q": "Quel verbe signifie parler une langue de façon incompréhensible ou mal articulée ?",
       "choices": [
-        "Béjaïa",
         "Baragouiner",
-        "Al-kuḥl",
-        "Venise"
+        "Pérorer",
+        "Ergoter",
+        "Rabâcher"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "q": "Quel mot français vient de l'italien « bussola », petite boîte, et désigne un instrument de navigation ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
         "Boussole",
-        "Venise"
+        "Bouée",
+        "Balise",
+        "Sextant"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "q": "Quel terme désigne un mot dont deux sens sont opposés selon le contexte, comme « hôte » ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Venise",
-        "Énantiosème"
+        "Énantiosème",
+        "Oxymore",
+        "Antonyme",
+        "Palindrome"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "q": "Comment appelle-t-on la disparition d'un son à l'intérieur d'un mot ?",
       "choices": [
-        "Béjaïa",
         "Syncope",
-        "Al-kuḥl",
-        "Venise"
+        "Apocope",
+        "Aphérèse",
+        "Élision"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "q": "Comment appelle-t-on la disparition d'un son à la fin d'un mot ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
         "Apocope",
-        "Venise"
+        "Syncope",
+        "Aphérèse",
+        "Prothèse"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "q": "Comment appelle-t-on la disparition d'un son au début d'un mot ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Venise",
-        "Aphérèse"
+        "Aphérèse",
+        "Apocope",
+        "Syncope",
+        "Prothèse"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "q": "Comment appelle-t-on l'ajout d'un son à l'intérieur d'un mot ?",
       "choices": [
-        "Béjaïa",
         "Épenthèse",
-        "Al-kuḥl",
-        "Venise"
+        "Prothèse",
+        "Paragoge",
+        "Métathèse"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "q": "Comment appelle-t-on l'inversion de deux sons dans un mot ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
         "Métathèse",
-        "Venise"
+        "Épenthèse",
+        "Syncope",
+        "Assimilation"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "q": "Quelle figure de style consiste à dire moins pour faire entendre plus ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Venise",
-        "Litote"
+        "Litote",
+        "Hyperbole",
+        "Euphémisme",
+        "Oxymore"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "q": "Quelle figure de style consiste à remplacer un mot par une image implicite, sans outil de comparaison ?",
       "choices": [
-        "Béjaïa",
         "Métaphore",
-        "Al-kuḥl",
-        "Venise"
+        "Comparaison",
+        "Métonymie",
+        "Allégorie"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "q": "Quelle figure de style remplace une chose par une autre liée logiquement, comme « boire un verre » ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
         "Métonymie",
-        "Venise"
+        "Métaphore",
+        "Hypallage",
+        "Litote"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "q": "Quelle figure de style attribue à un mot ce qui convient logiquement à un autre, comme « boire un verre triste » ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Venise",
-        "Hypallage"
+        "Hypallage",
+        "Métonymie",
+        "Oxymore",
+        "Zeugma"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "q": "Quelle figure de style consiste à répéter un même mot au début de plusieurs phrases ou vers ?",
       "choices": [
-        "Béjaïa",
         "Anaphore",
-        "Al-kuḥl",
-        "Venise"
+        "Épiphore",
+        "Anadiplose",
+        "Chiasme"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "q": "Quelle figure de style consiste à répéter un même mot à la fin de plusieurs phrases ou vers ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
         "Épiphore",
-        "Venise"
+        "Anaphore",
+        "Anadiplose",
+        "Gradation"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "q": "Quelle figure repose sur une structure croisée de type ABBA ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Venise",
-        "Chiasme"
+        "Chiasme",
+        "Parallélisme",
+        "Antithèse",
+        "Zeugma"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "q": "Quelle figure consiste à rapprocher des mots de sonorités proches mais de sens différents ?",
       "choices": [
-        "Béjaïa",
         "Paronomase",
-        "Al-kuḥl",
-        "Venise"
+        "Antithèse",
+        "Oxymore",
+        "Allitération"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "q": "Quelle figure consiste à employer volontairement un terme impropre devenu usuel, comme « les pieds d'une table » ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
         "Catachrèse",
-        "Venise"
+        "Métaphore",
+        "Néologisme",
+        "Hypallage"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "q": "Quelle figure consiste à atténuer une réalité jugée trop brutale ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Venise",
-        "Euphémisme"
+        "Euphémisme",
+        "Hyperbole",
+        "Litote",
+        "Pléonasme"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "q": "Quelle figure consiste à dire le contraire de ce que l'on veut faire comprendre, souvent avec ironie ?",
       "choices": [
-        "Béjaïa",
         "Antiphrase",
-        "Al-kuḥl",
-        "Venise"
+        "Antithèse",
+        "Hyperbole",
+        "Prétérition"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "q": "Quel terme désigne deux mots presque homonymes mais de sens différent, comme « conjecture » et « conjoncture » ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
         "Paronymes",
-        "Venise"
+        "Homonymes",
+        "Synonymes",
+        "Antonymes"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "q": "Comment appelle-t-on des mots de même forme mais de sens différents, comme « avocat » fruit et métier ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Venise",
-        "Homonymes"
+        "Homonymes",
+        "Paronymes",
+        "Synonymes",
+        "Antonymes"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "q": "Comment appelle-t-on un mot dont le sens inclut celui d'autres mots plus précis, comme « animal » pour « chien » ?",
       "choices": [
-        "Béjaïa",
         "Hyperonyme",
-        "Al-kuḥl",
-        "Venise"
+        "Hyponyme",
+        "Antonyme",
+        "Paronyme"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "q": "Comment appelle-t-on un mot plus précis inclus dans un terme plus général, comme « chêne » pour « arbre » ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
         "Hyponyme",
-        "Venise"
+        "Hyperonyme",
+        "Antonyme",
+        "Paronyme"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "q": "Quel terme désigne le rapport entre un tout et ses parties, comme « voiture » et « roue » ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Venise",
-        "Méronymie"
+        "Méronymie",
+        "Synonymie",
+        "Hyponymie",
+        "Polysémie"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "q": "Quelle langue européenne est généralement considérée comme un isolat linguistique ?",
       "choices": [
-        "Béjaïa",
         "Le basque",
-        "Al-kuḥl",
-        "Venise"
+        "Le gallois",
+        "Le hongrois",
+        "L'albanais"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "q": "Quelle langue romane est souvent citée comme très conservatrice par rapport au latin ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
         "Le sarde",
-        "Venise"
+        "L'espagnol",
+        "Le roumain",
+        "Le français"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "q": "Quelle langue n'appartient pas à la famille indo-européenne ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Venise",
-        "Le finnois"
+        "Le finnois",
+        "Le grec",
+        "L'arménien",
+        "Le lituanien"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "q": "Le hongrois appartient à quelle famille linguistique ?",
       "choices": [
-        "Béjaïa",
         "Ouralienne",
-        "Al-kuḥl",
-        "Venise"
+        "Slave",
+        "Germanique",
+        "Indo-iranienne"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "q": "L'arabe et l'hébreu appartiennent à quelle grande famille linguistique ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
         "Sémitique",
-        "Venise"
+        "Indo-européenne",
+        "Ouralienne",
+        "Bantoue"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "q": "Le sanskrit appartient à quelle grande famille de langues ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Venise",
-        "Indo-européenne"
+        "Indo-européenne",
+        "Sémitique",
+        "Sino-tibétaine",
+        "Dravidienne"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "q": "Quelle langue ancienne est à l'origine directe des langues romanes ?",
       "choices": [
-        "Béjaïa",
         "Le latin",
-        "Al-kuḥl",
-        "Venise"
+        "Le grec ancien",
+        "Le celte",
+        "L'étrusque"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "q": "Quel alphabet est l'ancêtre lointain de l'alphabet grec puis latin ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
         "Phénicien",
-        "Venise"
+        "Runique",
+        "Cyrillique",
+        "Arabe"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "q": "Quel alphabet a été créé en partie à partir du grec pour les langues slaves ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Venise",
-        "Cyrillique"
+        "Cyrillique",
+        "Latin",
+        "Runique",
+        "Arménien"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "q": "Quel système d'écriture japonais utilise surtout des signes d'origine chinoise ?",
       "choices": [
-        "Béjaïa",
         "Kanji",
-        "Al-kuḥl",
-        "Venise"
+        "Hiragana",
+        "Katakana",
+        "Rōmaji"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "q": "Quel système d'écriture coréen a été créé au XVe siècle sous le roi Sejong ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
         "Hangul",
-        "Venise"
+        "Kanji",
+        "Hanja",
+        "Katakana"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "q": "Quel alphabet est utilisé pour écrire le hindi moderne ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Venise",
-        "Devanagari"
+        "Devanagari",
+        "Cyrillique",
+        "Arabe",
+        "Thaï"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "q": "Quel alphabet est traditionnellement associé au touareg ?",
       "choices": [
-        "Béjaïa",
         "Tifinagh",
-        "Al-kuḥl",
-        "Venise"
+        "Ogham",
+        "Cyrillique",
+        "Guèze"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "q": "Quelle écriture ancienne utilisait des signes en forme de coins sur des tablettes d'argile ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
         "Cunéiforme",
-        "Venise"
+        "Hiéroglyphique",
+        "Runique",
+        "Linéaire B"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "q": "Quelle ancienne écriture égyptienne mêlait signes figuratifs et valeurs phonétiques ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Venise",
-        "Hiéroglyphes"
+        "Hiéroglyphes",
+        "Cunéiforme",
+        "Runes",
+        "Linéaire B"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "q": "Comment appelle-t-on une inscription dont le support a été effacé puis réutilisé ?",
       "choices": [
-        "Béjaïa",
         "Palimpseste",
-        "Al-kuḥl",
-        "Venise"
+        "Incunable",
+        "Codex",
+        "Enluminure"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "q": "Quel texte a permis de grandes avancées dans le déchiffrement des hiéroglyphes ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
         "La pierre de Rosette",
-        "Venise"
+        "Le disque de Phaistos",
+        "Le codex Sinaiticus",
+        "La palette de Narmer"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "q": "Quel linguiste suisse est associé à la distinction entre signifiant et signifié ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Venise",
-        "Ferdinand de Saussure"
+        "Ferdinand de Saussure",
+        "Roman Jakobson",
+        "Noam Chomsky",
+        "Claude Lévi-Strauss"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "q": "Quel linguiste est associé à la grammaire générative ?",
       "choices": [
-        "Béjaïa",
         "Noam Chomsky",
-        "Al-kuḥl",
-        "Venise"
+        "Ferdinand de Saussure",
+        "Roman Jakobson",
+        "Émile Benveniste"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "q": "En linguistique, que désigne la « diachronie » ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
         "L'étude d'une langue dans son évolution historique",
-        "Venise"
+        "L'étude d'un état de langue à un moment donné",
+        "L'étude des sons d'une langue",
+        "L'étude des dialectes d'une région"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "q": "En linguistique, que désigne la « synchronie » ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Venise",
-        "L'étude d'un état de langue à un moment donné"
+        "L'étude d'un état de langue à un moment donné",
+        "L'étude d'une langue dans son évolution historique",
+        "L'étude du sens des mots",
+        "La comparaison de deux langues"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "q": "Comment appelle-t-on l'étude des sons d'une langue du point de vue de leur fonction ?",
       "choices": [
-        "Béjaïa",
         "Phonologie",
-        "Al-kuḥl",
-        "Venise"
+        "Phonétique",
+        "Morphologie",
+        "Syntaxe"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "q": "Comment appelle-t-on l'étude de la formation des mots ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
         "Morphologie",
-        "Venise"
+        "Syntaxe",
+        "Phonologie",
+        "Sémantique"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "q": "Comment appelle-t-on l'étude de l'organisation des mots dans la phrase ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Venise",
-        "Syntaxe"
+        "Syntaxe",
+        "Morphologie",
+        "Sémantique",
+        "Phonologie"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "q": "Comment appelle-t-on l'étude du sens des mots et des énoncés ?",
       "choices": [
-        "Béjaïa",
         "Sémantique",
-        "Al-kuḥl",
-        "Venise"
+        "Syntaxe",
+        "Pragmatique",
+        "Morphologie"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "q": "Comment appelle-t-on l'étude du langage en contexte d'usage ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
         "Pragmatique",
-        "Venise"
+        "Sémantique",
+        "Phonologie",
+        "Stylistique"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "q": "Quel terme désigne la variation d'une langue selon les régions ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Venise",
-        "Dialecte"
+        "Dialecte",
+        "Idiolecte",
+        "Sociolecte",
+        "Argot"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "q": "Quel terme désigne la manière de parler propre à un individu ?",
       "choices": [
-        "Béjaïa",
         "Idiolecte",
-        "Al-kuḥl",
-        "Venise"
+        "Dialecte",
+        "Sociolecte",
+        "Patois"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "q": "Quel terme désigne une variété de langue liée à un groupe social ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
         "Sociolecte",
-        "Venise"
+        "Idiolecte",
+        "Dialecte",
+        "Créole"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "q": "Quel terme désigne la coexistence de deux variétés de langue selon les situations sociales ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Venise",
-        "Diglossie"
+        "Diglossie",
+        "Bilinguisme",
+        "Dialectologie",
+        "Créolisation"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "q": "Quel mot désigne une langue née du contact durable entre plusieurs langues, devenue langue maternelle ?",
       "choices": [
-        "Béjaïa",
         "Créole",
-        "Al-kuḥl",
-        "Venise"
+        "Pidgin",
+        "Patois",
+        "Espéranto"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "q": "Quel mot désigne une langue de contact simplifiée qui n'est pas forcément langue maternelle ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
         "Pidgin",
-        "Venise"
+        "Créole",
+        "Espéranto",
+        "Argot"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "q": "Quel terme désigne un mot récemment créé ou récemment entré dans l'usage ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Venise",
-        "Néologisme"
+        "Néologisme",
+        "Archaïsme",
+        "Barbarisme",
+        "Anglicisme"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "q": "Quel terme désigne un mot ancien sorti de l'usage courant ?",
       "choices": [
-        "Béjaïa",
         "Archaïsme",
-        "Al-kuḥl",
-        "Venise"
+        "Néologisme",
+        "Solécisme",
+        "Hapax"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "q": "Quel terme désigne une faute de construction grammaticale ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
         "Solécisme",
-        "Venise"
+        "Barbarisme",
+        "Pléonasme",
+        "Archaïsme"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "q": "Quel terme désigne une forme de mot fautive ou inexistante dans la langue standard ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Venise",
-        "Barbarisme"
+        "Barbarisme",
+        "Solécisme",
+        "Néologisme",
+        "Pléonasme"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "q": "Quel procédé transforme un nom propre en nom commun, comme « un tartuffe » ?",
       "choices": [
-        "Béjaïa",
         "Antonomase",
-        "Al-kuḥl",
-        "Venise"
+        "Métonymie",
+        "Antiphrase",
+        "Catachrèse"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "q": "Quel procédé consiste à créer un mot avec les initiales prononcées comme un mot, comme « ovni » ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
         "Acronyme",
-        "Venise"
+        "Sigle",
+        "Abréviation",
+        "Apocope"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "q": "Quelle différence distingue souvent un sigle comme SNCF d'un acronyme comme ovni ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Venise",
-        "Le sigle s'épelle, l'acronyme se prononce comme un mot"
+        "Le sigle s'épelle, l'acronyme se prononce comme un mot",
+        "L'acronyme s'épelle, le sigle se prononce comme un mot",
+        "Le sigle s'écrit toujours en minuscules",
+        "L'acronyme ne s'emploie qu'en anglais"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "q": "Comment appelle-t-on un mot formé de morceaux de deux mots, comme « franglais » ?",
       "choices": [
-        "Béjaïa",
         "Mot-valise",
-        "Al-kuḥl",
-        "Venise"
+        "Néologisme",
+        "Acronyme",
+        "Calque"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "q": "Quel mot désigne une phrase dont les initiales des vers ou lignes forment un mot ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
         "Acrostiche",
-        "Venise"
+        "Anagramme",
+        "Palindrome",
+        "Calligramme"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "q": "Quel type de poème dessine visuellement ce qu'il évoque ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Venise",
-        "Calligramme"
+        "Calligramme",
+        "Acrostiche",
+        "Sonnet",
+        "Haïku"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "q": "Quel mot désigne une suite qui se lit dans les deux sens en donnant deux mots différents, comme « Noël » et « Léon » ?",
       "choices": [
-        "Béjaïa",
         "Anacyclique",
-        "Al-kuḥl",
-        "Venise"
+        "Palindrome",
+        "Homophone",
+        "Pangramme"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "q": "Quel mot désigne une phrase contenant toutes les lettres de l'alphabet ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
         "Pangramme",
-        "Venise"
+        "Lipogramme",
+        "Palindrome",
+        "Tautogramme"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "q": "Quel texte exclut volontairement une lettre précise ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Venise",
-        "Lipogramme"
+        "Lipogramme",
+        "Pangramme",
+        "Tautogramme",
+        "Acrostiche"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "q": "Quel roman de Georges Perec est célèbre pour ne pas utiliser la lettre « e » ?",
       "choices": [
-        "Béjaïa",
         "La Disparition",
-        "Al-kuḥl",
-        "Venise"
+        "Les Choses",
+        "W ou le souvenir d'enfance",
+        "La Vie mode d'emploi"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "q": "Comment appelle-t-on la prononciation en deux syllabes de deux voyelles normalement groupées ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
         "Diérèse",
-        "Venise"
+        "Synérèse",
+        "Élision",
+        "Hiatus"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "q": "Comment appelle-t-on la prononciation en une seule syllabe de deux voyelles normalement séparées ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Venise",
-        "Synérèse"
+        "Synérèse",
+        "Diérèse",
+        "Élision",
+        "Enjambement"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "q": "En versification française, comment appelle-t-on un vers de douze syllabes ?",
       "choices": [
-        "Béjaïa",
         "Alexandrin",
-        "Al-kuḥl",
-        "Venise"
+        "Octosyllabe",
+        "Décasyllabe",
+        "Hendécasyllabe"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "q": "Comment appelle-t-on un vers de dix syllabes ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
         "Décasyllabe",
-        "Venise"
+        "Alexandrin",
+        "Octosyllabe",
+        "Hexasyllabe"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "q": "Comment appelle-t-on une rime où seule la voyelle finale correspond ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Venise",
-        "Rime pauvre"
+        "Rime pauvre",
+        "Rime riche",
+        "Rime suffisante",
+        "Rime embrassée"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "q": "Comment appelle-t-on une rime comportant au moins trois sons communs ?",
       "choices": [
-        "Béjaïa",
         "Rime riche",
-        "Al-kuḥl",
-        "Venise"
+        "Rime pauvre",
+        "Rime suffisante",
+        "Rime croisée"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "q": "Quel terme désigne la répétition d'un son consonantique ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
         "Allitération",
-        "Venise"
+        "Assonance",
+        "Anaphore",
+        "Paronomase"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "q": "Quel terme désigne la répétition d'un son vocalique ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Venise",
-        "Assonance"
+        "Assonance",
+        "Allitération",
+        "Anaphore",
+        "Épiphore"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "q": "Quel mot français vient du persan et signifiait à l'origine un jardin clos ?",
       "choices": [
-        "Béjaïa",
         "Paradis",
-        "Al-kuḥl",
-        "Venise"
+        "Bazar",
+        "Kiosque",
+        "Caravane"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "q": "Quel mot français est issu du nahuatl, comme chocolat et cacao ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
         "Tomate",
-        "Venise"
+        "Banane",
+        "Ananas",
+        "Café"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "q": "Quel mot vient du turc « yoğurt » ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Venise",
-        "Yaourt"
+        "Yaourt",
+        "Kéfir",
+        "Sorbet",
+        "Lait caillé"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "q": "Quel mot japonais désigne une bande dessinée japonaise ?",
       "choices": [
-        "Béjaïa",
         "Manga",
-        "Al-kuḥl",
-        "Venise"
+        "Anime",
+        "Kanji",
+        "Origami"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "q": "Quel mot japonais désigne un poème bref de 17 syllabes en tradition classique ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
         "Haïku",
-        "Venise"
+        "Tanka",
+        "Sonnet",
+        "Kôan"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "q": "Quel mot anglais signifie littéralement « remue-méninges » en français ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Venise",
-        "Brainstorming"
+        "Brainstorming",
+        "Workshop",
+        "Feedback",
+        "Benchmark"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "q": "Quel emprunt anglais est officiellement souvent remplacé en français par « courriel » au Québec ?",
       "choices": [
-        "Béjaïa",
         "E-mail",
-        "Al-kuḥl",
-        "Venise"
+        "Newsletter",
+        "Chat",
+        "Spam"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
-      "q": "Quel mot arabe signifiant originellement « magasin » a donné un mot français courant ?",
+      "q": "Quel mot français vient de l'arabe makhāzin (« entrepôts ») ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
         "Magasin",
-        "Venise"
+        "Entrepôt",
+        "Hangar",
+        "Échoppe"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
-      "q": "Quel mot d'origine arabe désigne une technique de calcul et a donné « algorithme » via le nom d'un savant ?",
+      "q": "De quel savant persan du IXe siècle le mot « algorithme » tire-t-il son nom ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Venise",
-        "Al-Khwârizmî"
+        "Al-Khwârizmî",
+        "Avicenne",
+        "Averroès",
+        "Omar Khayyām"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "q": "Quel terme latin signifie littéralement « que tu aies le corps » ?",
       "choices": [
-        "Béjaïa",
         "Habeas corpus",
-        "Al-kuḥl",
-        "Venise"
+        "Nota bene",
+        "Ad hoc",
+        "Mea culpa"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "q": "Quelle expression latine signifie « après cela, donc à cause de cela » et désigne un raisonnement fallacieux ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
         "Post hoc ergo propter hoc",
-        "Venise"
+        "Cum hoc ergo propter hoc",
+        "Ad hominem",
+        "Reductio ad absurdum"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "q": "Quel terme latin signifie « toutes choses égales par ailleurs » ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Venise",
-        "Ceteris paribus"
+        "Ceteris paribus",
+        "Mutatis mutandis",
+        "Statu quo",
+        "A priori"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "q": "Quel terme grec signifie littéralement « amour de la sagesse » ?",
       "choices": [
-        "Béjaïa",
         "Philosophie",
-        "Al-kuḥl",
-        "Venise"
+        "Philologie",
+        "Théologie",
+        "Sophistique"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "q": "Quel terme grec signifie littéralement « écriture de la vie » ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
         "Biographie",
-        "Venise"
+        "Autobiographie",
+        "Bibliographie",
+        "Géographie"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "q": "Quel mot grec signifie « peuple » dans démocratie ?",
       "choices": [
-        "Béjaïa",
-        "Al-kuḥl",
-        "Venise",
-        "Demos"
+        "Demos",
+        "Kratos",
+        "Logos",
+        "Ethos"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "q": "Quel mot grec signifie « pouvoir » dans démocratie ?",
       "choices": [
-        "Béjaïa",
         "Kratos",
-        "Al-kuḥl",
-        "Venise"
+        "Demos",
+        "Logos",
+        "Polis"
       ],
-      "correct": 1
+      "correct": 0
     }
   ]
 }

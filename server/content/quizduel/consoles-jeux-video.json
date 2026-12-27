@@ -1,5 +1,5 @@
 {
-  "name": "Consoles & Jeux Video",
+  "name": "Consoles & Jeux vidéo",
   "tags": [
     "jeux vidéo",
     "thème"
@@ -32,6 +32,126 @@
         "Final Fantasy",
         "Metroid",
         "Kirby"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quel hérisson bleu est la mascotte de Sega ?",
+      "choices": [
+        "Sonic",
+        "Crash Bandicoot",
+        "Spyro",
+        "Knuckles"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quel jeu de construction en blocs est le jeu vidéo le plus vendu de l'histoire ?",
+      "choices": [
+        "Minecraft",
+        "Tetris",
+        "GTA V",
+        "Fortnite"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quelle console portable Nintendo est sortie en 1989 ?",
+      "choices": [
+        "La Game Boy",
+        "La Game Gear",
+        "La Nintendo DS",
+        "La PSP"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Comment s'appelle la princesse que Mario doit souvent délivrer ?",
+      "choices": [
+        "Peach",
+        "Zelda",
+        "Daisy",
+        "Harmonie"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quel est le nom de l'ennemi juré de Mario ?",
+      "choices": [
+        "Bowser",
+        "Wario",
+        "Ganon",
+        "Dr Eggman"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quelle entreprise fabrique la Xbox ?",
+      "choices": [
+        "Microsoft",
+        "Sony",
+        "Nintendo",
+        "Sega"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Dans quel jeu des fantômes poursuivent-ils une boule jaune dans un labyrinthe ?",
+      "choices": [
+        "Pac-Man",
+        "Space Invaders",
+        "Pong",
+        "Tetris"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quel « battle royale » d'Epic Games est célèbre pour ses danses ?",
+      "choices": [
+        "Fortnite",
+        "PUBG",
+        "Apex Legends",
+        "Warzone"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Comment s'appelle le frère de Mario ?",
+      "choices": [
+        "Luigi",
+        "Toad",
+        "Yoshi",
+        "Wario"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quelle console Nintendo, sortie en 2017, se joue aussi bien en portable que sur la télé ?",
+      "choices": [
+        "La Nintendo Switch",
+        "La Wii U",
+        "La 3DS",
+        "La GameCube"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Quel créateur français a imaginé Rayman ?",
+      "choices": [
+        "Michel Ancel",
+        "Frédéric Raynal",
+        "David Cage",
+        "Éric Chahi"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Dans Tetris, quelles formes tombent du haut de l'écran ?",
+      "choices": [
+        "Des pièces de quatre carrés",
+        "Des pentagones",
+        "Des boules",
+        "Des triangles"
       ],
       "correct": 0
     }
