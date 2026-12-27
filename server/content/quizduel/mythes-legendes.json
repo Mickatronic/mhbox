@@ -1,5 +1,6 @@
 {
   "name": "Mythes & Légendes",
+  "icon": "🐉",
   "tags": [
     "mythologie",
     "thème",
@@ -15,7 +16,8 @@
         "Arès",
         "Hermès"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Zeus règne sur l'Olympe après avoir renversé son père Cronos ; il lance la foudre."
     },
     {
       "q": "Quel dieu grec règne sur les mers ?",
@@ -25,7 +27,8 @@
         "Poséidon",
         "Arès"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Poséidon manie un trident et peut provoquer des tempêtes et des tremblements de terre."
     },
     {
       "q": "Qui règne sur les Enfers grecs ?",
@@ -35,7 +38,8 @@
         "Poséidon",
         "Hadès"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Hadès, frère de Zeus, règne sur le royaume des morts ; il enlève Perséphone pour l'épouser."
     },
     {
       "q": "Quel héros accomplit douze travaux ?",
@@ -45,7 +49,8 @@
         "Achille",
         "Jason"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Héraclès accomplit ses douze travaux pour expier le meurtre de sa famille, commis dans un accès de folie."
     },
     {
       "q": "Qui tue la Méduse ?",
@@ -55,7 +60,8 @@
         "Persée",
         "Achille"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Persée a tranché la tête de Méduse en la regardant dans le reflet de son bouclier."
     },
     {
       "q": "Quel héros affronte le Minotaure ?",
@@ -65,7 +71,8 @@
         "Orphée",
         "Thésée"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Thésée tue le Minotaure puis retrouve la sortie du labyrinthe grâce au fil d'Ariane."
     },
     {
       "q": "Quel monstre vit dans un labyrinthe ?",
@@ -75,7 +82,8 @@
         "Hydre",
         "Cyclope"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le labyrinthe a été construit par Dédale pour le roi Minos, en Crète."
     },
     {
       "q": "Quelle créature a un œil unique ?",
@@ -85,7 +93,8 @@
         "Le Cyclope",
         "Centaure"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Ulysse aveugle le cyclope Polyphème pour s'échapper de sa caverne."
     },
     {
       "q": "Quel chien garde les Enfers ?",
@@ -95,7 +104,8 @@
         "Anubis",
         "Cerbère"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Cerbère, le chien à trois têtes, empêche les morts de quitter les Enfers."
     },
     {
       "q": "Quelle créature renaît de ses cendres ?",
@@ -105,7 +115,8 @@
         "Kraken",
         "Basilic"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le phénix s'embrase en fin de vie et renaît de ses cendres ; il symbolise le renouveau."
     },
     {
       "q": "Quel dieu nordique manie Mjöllnir ?",
@@ -115,7 +126,8 @@
         "Thor",
         "Baldr"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Mjöllnir revient toujours dans la main de Thor après avoir été lancé."
     },
     {
       "q": "Quel dieu nordique borgne dirige Asgard ?",
@@ -125,7 +137,8 @@
         "Freyr",
         "Odin"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Odin a sacrifié un œil pour boire à la source de la sagesse ; il est accompagné de deux corbeaux."
     },
     {
       "q": "Quel dieu nordique est rusé et changeant ?",
@@ -135,7 +148,8 @@
         "Heimdall",
         "Thor"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Loki est un dieu farceur qui change de forme ; il est le père de Fenrir et de Jörmungand."
     },
     {
       "q": "Quel loup géant annonce le Ragnarök ?",
@@ -145,7 +159,8 @@
         "Fenrir",
         "Garm"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Fenrir, enchaîné par les dieux, doit se libérer au Ragnarök et dévorer Odin."
     },
     {
       "q": "Quel serpent entoure le monde ?",
@@ -155,7 +170,8 @@
         "Kraken",
         "Jörmungand"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Jörmungand, le serpent de Midgard, est si grand qu'il entoure la Terre en se mordant la queue."
     },
     {
       "q": "Quel pont relie Midgard à Asgard ?",
@@ -165,7 +181,8 @@
         "Yggdrasil",
         "Helheim"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Bifröst est un pont arc-en-ciel gardé par le dieu Heimdall."
     },
     {
       "q": "Quel arbre soutient les mondes nordiques ?",
@@ -175,7 +192,8 @@
         "Yggdrasil",
         "Valhalla"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Yggdrasil, le frêne du monde, relie les neuf mondes de la mythologie nordique."
     },
     {
       "q": "Quel lieu accueille les guerriers morts ?",
@@ -185,7 +203,8 @@
         "Niflheim",
         "Valhalla"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Les Valkyries conduisent au Valhalla les guerriers morts au combat, qui y festoient en attendant le Ragnarök."
     },
     {
       "q": "Quel dieu égyptien a une tête de chacal ?",
@@ -195,7 +214,8 @@
         "Horus",
         "Osiris"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Anubis guidait les morts et veillait à la momification ; il pesait le cœur des défunts."
     },
     {
       "q": "Quel dieu égyptien est associé au soleil ?",
@@ -205,7 +225,8 @@
         "Râ",
         "Anubis"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Râ traversait le ciel sur sa barque solaire le jour et le monde souterrain la nuit."
     },
     {
       "q": "Quel dieu égyptien est souvent représenté en faucon ?",
@@ -215,7 +236,8 @@
         "Sobek",
         "Horus"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Horus, fils d'Isis et d'Osiris, combat son oncle Seth ; son œil est un symbole protecteur."
     },
     {
       "q": "Quel dieu égyptien règne sur les morts ?",
@@ -225,7 +247,8 @@
         "Horus",
         "Amon"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Osiris, tué par son frère Seth puis ramené à la vie par Isis, devient le juge des morts."
     },
     {
       "q": "Quel animal fantastique a un corps de lion et une tête d’aigle ?",
@@ -235,7 +258,8 @@
         "Le Griffon",
         "Le Minotaure"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le griffon, mi-aigle mi-lion, gardait des trésors dans les légendes antiques."
     },
     {
       "q": "Quel monstre marin géant vient des légendes nordiques ?",
@@ -245,7 +269,8 @@
         "Basilic",
         "Le Kraken"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le kraken des légendes scandinaves serait inspiré du calmar géant, qui existe vraiment."
     },
     {
       "q": "Quelle créature possède une corne unique ?",
@@ -255,7 +280,8 @@
         "Harpie",
         "Sirène"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La licorne, cheval blanc à une corne, est l'animal national de l'Écosse."
     },
     {
       "q": "Quelle créature mi-femme mi-poisson séduit les marins ?",
@@ -265,7 +291,8 @@
         "La Sirène",
         "La Gorgone"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Dans l'Odyssée, les sirènes étaient des femmes-oiseaux ; la version mi-poisson est apparue au Moyen Âge."
     },
     {
       "q": "Quelle créature mi-homme mi-cheval est célèbre ?",
@@ -275,7 +302,8 @@
         "Le Titan",
         "Le Centaure"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le centaure Chiron, sage et savant, a éduqué de nombreux héros comme Achille."
     },
     {
       "q": "Quel monstre a plusieurs têtes qui repoussent ?",
@@ -285,7 +313,8 @@
         "Cerbère",
         "Sphinx"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Chaque fois qu'Héraclès coupait une tête de l'hydre de Lerne, deux autres repoussaient."
     },
     {
       "q": "Quel peuple légendaire vit dans l’Atlantide ?",
@@ -295,7 +324,8 @@
         "Les Atlantes",
         "Les Hyperboréens"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Platon a décrit l'Atlantide et ses habitants, puissants mais punis par les dieux pour leur orgueil."
     },
     {
       "q": "Quelle cité engloutie fascine encore aujourd’hui ?",
@@ -305,7 +335,8 @@
         "Alexandrie",
         "L’Atlantide"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Selon Platon, l'Atlantide aurait été engloutie en une nuit ; son existence n'a jamais été prouvée."
     },
     {
       "q": "Quel roi légendaire dirige Camelot ?",
@@ -315,7 +346,8 @@
         "Merlin",
         "Perceval"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Arthur réunit ses chevaliers autour de la Table ronde, où personne n'est placé au-dessus des autres."
     },
     {
       "q": "Quel magicien conseille Arthur ?",
@@ -325,7 +357,8 @@
         "Merlin",
         "Taliesin"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Merlin, enchanteur et prophète, a guidé Arthur depuis sa naissance."
     },
     {
       "q": "Quelle épée est liée au roi Arthur ?",
@@ -335,7 +368,8 @@
         "Andúril",
         "Excalibur"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Selon les versions, Excalibur est l'épée tirée du rocher ou celle confiée par la Dame du Lac."
     },
     {
       "q": "Quel chevalier cherche le Graal ?",
@@ -345,7 +379,8 @@
         "Tristan",
         "Galahad"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Chez Chrétien de Troyes, Perceval est le premier chevalier à partir en quête du Graal."
     },
     {
       "q": "Quel chevalier est amoureux de Guenièvre ?",
@@ -355,7 +390,8 @@
         "Lancelot",
         "Perceval"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "L'amour de Lancelot et de la reine Guenièvre provoque la chute du royaume d'Arthur."
     },
     {
       "q": "Quel objet est recherché dans les légendes arthuriennes ?",
@@ -365,7 +401,8 @@
         "Toison d’or",
         "Le Graal"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le Graal, coupe mystérieuse, aurait recueilli le sang du Christ selon les récits médiévaux."
     },
     {
       "q": "Quel héros grec entreprend une longue odyssée ?",
@@ -375,7 +412,8 @@
         "Ajax",
         "Hector"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Ulysse met dix ans à rentrer à Ithaque après la guerre de Troie, d'où le mot « odyssée »."
     },
     {
       "q": "Quel guerrier grec est presque invulnérable ?",
@@ -385,17 +423,19 @@
         "Achille",
         "Thésée"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Achille, héros de l'Iliade, est le plus redoutable guerrier grec de la guerre de Troie."
     },
     {
-      "q": "Quel talon rend Achille vulnérable ?",
+      "q": "Dans quel fleuve des Enfers Thétis plonge-t-elle le bébé Achille pour le rendre invulnérable ?",
       "choices": [
-        "Sa main",
-        "Son épaule",
-        "Son dos",
-        "Son talon"
+        "Le Léthé",
+        "L'Achéron",
+        "Le Nil",
+        "Le Styx"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Sa mère Thétis l'a tenu par le talon en le plongeant dans le Styx : c'est son seul point faible."
     },
     {
       "q": "Qui dirige l’expédition de la Toison d’or ?",
@@ -405,7 +445,8 @@
         "Persée",
         "Cadmos"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Jason et les Argonautes partent à bord de l'Argo chercher la Toison d'or en Colchide."
     },
     {
       "q": "Quel musicien tente de ramener Eurydice ?",
@@ -415,7 +456,8 @@
         "Orphée",
         "Pan"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Orphée ne doit pas se retourner en sortant des Enfers ; il le fait et perd Eurydice pour toujours."
     },
     {
       "q": "Quelle femme monstrueuse change les gens en pierre ?",
@@ -425,7 +467,8 @@
         "Héra",
         "Méduse"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Méduse, l'une des trois Gorgones, a des serpents à la place des cheveux."
     },
     {
       "q": "Qui ouvre une boîte remplie de malheurs ?",
@@ -435,7 +478,8 @@
         "Hélène",
         "Psyché"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Pandore ouvre une jarre (devenue une « boîte » plus tard) qui libère les maux ; seule l'espérance reste au fond."
     },
     {
       "q": "Quel dieu grec est messager des dieux ?",
@@ -445,7 +489,8 @@
         "Hermès",
         "Dionysos"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Hermès porte des sandales ailées ; il guide aussi les âmes vers les Enfers."
     },
     {
       "q": "Quel dieu grec est associé à la guerre ?",
@@ -455,17 +500,19 @@
         "Apollon",
         "Arès"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Arès, dieu de la guerre brutale, était peu aimé des Grecs ; Athéna incarnait la stratégie."
     },
     {
-      "q": "Quel dieu grec est associé à la sagesse via Athéna ?",
+      "q": "Quelle déesse grecque de la sagesse est née tout armée de la tête de Zeus ?",
       "choices": [
         "Aphrodite",
         "Athéna",
         "Héra",
         "Artémis"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Athéna est sortie tout armée du crâne de Zeus ; la ville d'Athènes porte son nom."
     },
     {
       "q": "Quelle déesse grecque est liée à l’amour ?",
@@ -475,7 +522,8 @@
         "Aphrodite",
         "Déméter"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Aphrodite est née de l'écume de la mer ; son fils Éros lance des flèches qui rendent amoureux."
     },
     {
       "q": "Quel dieu grec est lié au vin ?",
@@ -485,7 +533,8 @@
         "Hermès",
         "Dionysos"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Dionysos est le dieu du vin, de la fête et du théâtre ; les Romains l'appelaient Bacchus."
     },
     {
       "q": "Quel dieu forgeron fabrique les armes divines ?",
@@ -495,7 +544,8 @@
         "Apollon",
         "Cronos"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Héphaïstos, boiteux, forge les armes des dieux dans un volcan ; il est l'époux d'Aphrodite."
     },
     {
       "q": "Quel titan dévore ses enfants ?",
@@ -505,7 +555,8 @@
         "Cronos",
         "Océan"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Cronos avalait ses enfants par peur d'être renversé ; Zeus, sauvé par sa mère, l'a vaincu."
     },
     {
       "q": "Quel titan porte le ciel sur ses épaules ?",
@@ -515,7 +566,8 @@
         "Hypérion",
         "Atlas"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Atlas a été condamné par Zeus à porter la voûte céleste ; il a donné son nom à l'océan Atlantique et aux montagnes de l'Atlas."
     },
     {
       "q": "Quel titan vole le feu pour les hommes ?",
@@ -525,7 +577,8 @@
         "Cronos",
         "Épiméthée"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Prométhée a volé le feu aux dieux ; Zeus l'a puni en faisant dévorer son foie par un aigle chaque jour."
     },
     {
       "q": "Quel dieu japonais des tempêtes est frère d’Amaterasu ?",
@@ -535,7 +588,8 @@
         "Susanoo",
         "Tsukuyomi"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Susanoo, chassé du ciel, tue le serpent à huit têtes Yamata no Orochi."
     },
     {
       "q": "Quelle déesse japonaise est associée au soleil ?",
@@ -545,7 +599,8 @@
         "Konohanasakuya",
         "Amaterasu"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Amaterasu, déesse du soleil, est l'ancêtre légendaire de la famille impériale japonaise."
     },
     {
       "q": "Quel renard magique apparaît dans le folklore japonais ?",
@@ -555,7 +610,8 @@
         "Le Kappa",
         "Le Yokaï"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le kitsune gagne des queues en vieillissant, jusqu'à neuf ; il peut prendre forme humaine."
     },
     {
       "q": "Quelle créature aquatique japonaise vit dans les rivières ?",
@@ -565,27 +621,30 @@
         "Le Kappa",
         "L’Oni"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le kappa a un creux plein d'eau sur la tête : s'il le renverse, il perd sa force."
     },
     {
-      "q": "Quel démon cornu japonais est appelé Oni ?",
+      "q": "Comment appelle-t-on les démons cornus et colériques du folklore japonais ?",
       "choices": [
         "Kami",
         "Kappa",
         "Tengu",
         "Oni"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Les oni ont des cornes et une massue ; au Japon, on les chasse en lançant des haricots lors de la fête de Setsubun."
     },
     {
-      "q": "Quel peuple mythique est associé au Valhalla ?",
+      "q": "Quel peuple historique croyait au Valhalla ?",
       "choices": [
         "Les Celtes",
         "Les Vikings",
         "Les Romains",
         "Les Perses"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les Vikings pensaient que les guerriers morts au combat rejoignaient le Valhalla d'Odin."
     },
     {
       "q": "Quel héros sumérien cherche l’immortalité ?",
@@ -595,17 +654,19 @@
         "Gilgamesh",
         "Sargon"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "L'Épopée de Gilgamesh, gravée sur des tablettes d'argile, est l'un des plus anciens récits du monde."
     },
     {
-      "q": "Quel dragon est tué par saint Georges ?",
+      "q": "Quel saint chevalier est célèbre pour avoir terrassé un dragon ?",
       "choices": [
-        "Le Kraken",
-        "Le Basilic",
-        "Le Griffon",
-        "Le Dragon"
+        "Saint Nicolas",
+        "Saint Michel",
+        "Saint Patrick",
+        "Saint Georges"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Saint Georges terrasse le dragon pour sauver une princesse ; il est le saint patron de l'Angleterre."
     },
     {
       "q": "Quelle créature tue par son regard dans certaines légendes ?",
@@ -615,7 +676,8 @@
         "Le Troll",
         "Le Naga"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le basilic, « petit roi » des serpents, pouvait tuer d'un regard selon les légendes."
     },
     {
       "q": "Quel monstre pose des énigmes à Œdipe ?",
@@ -625,7 +687,8 @@
         "Le Sphinx",
         "Chimère"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le Sphinx de Thèbes tuait ceux qui ne résolvaient pas son énigme ; Œdipe a trouvé la réponse : l'homme."
     },
     {
       "q": "Quelle créature mélange lion, chèvre et serpent ?",
@@ -635,7 +698,8 @@
         "Gorgone",
         "La Chimère"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La Chimère, qui crache du feu, a été vaincue par Bellérophon monté sur Pégase."
     },
     {
       "q": "Quelle créature féminine ailée enlève parfois les humains ?",
@@ -645,7 +709,8 @@
         "Nymphe",
         "Sirène"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les harpies, femmes-oiseaux, volaient la nourriture et emportaient les gens."
     },
     {
       "q": "Comment s’appelle le cheval à huit jambes d’Odin ?",
@@ -655,7 +720,8 @@
         "Sleipnir",
         "Skoll"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Sleipnir est le plus rapide des chevaux ; il est l'enfant de Loki."
     },
     {
       "q": "Quel dieu romain correspond à Zeus ?",
@@ -665,7 +731,8 @@
         "Mercure",
         "Jupiter"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Jupiter, roi des dieux romains, a donné son nom à la plus grande planète du système solaire."
     },
     {
       "q": "Quel dieu romain correspond à Poséidon ?",
@@ -675,7 +742,8 @@
         "Mars",
         "Apollon"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Neptune, dieu romain des mers, a aussi donné son nom à une planète."
     },
     {
       "q": "Quel dieu romain correspond à Hadès ?",
@@ -685,7 +753,8 @@
         "Pluton",
         "Vulcain"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Pluton, dieu romain des Enfers, a donné son nom à une planète naine."
     },
     {
       "q": "Quel dieu romain correspond à Arès ?",
@@ -695,7 +764,8 @@
         "Janus",
         "Mars"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Mars, dieu romain de la guerre, a donné son nom au mois de mars et à la planète rouge."
     },
     {
       "q": "Quel dieu romain ailé transmet les messages ?",
@@ -705,7 +775,8 @@
         "Cupidon",
         "Saturne"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Mercure, messager des dieux, a donné son nom à la planète la plus rapide et au mercredi."
     },
     {
       "q": "Quel dieu romain forgeron correspond à Héphaïstos ?",
@@ -715,7 +786,8 @@
         "Vulcain",
         "Neptune"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Vulcain, dieu romain du feu et de la forge, a donné son nom aux volcans."
     },
     {
       "q": "Quel héros troyen est vaincu par Achille ?",
@@ -725,7 +797,8 @@
         "Priam",
         "Hector"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Achille tue Hector pour venger son ami Patrocle, puis traîne son corps autour de Troie."
     },
     {
       "q": "Quelle guerre est déclenchée par l’enlèvement d’Hélène ?",
@@ -735,7 +808,8 @@
         "La guerre du Péloponnèse",
         "La guerre punique"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Pâris, prince troyen, enlève Hélène, épouse du roi de Sparte : la guerre dure dix ans."
     },
     {
       "q": "Quel cheval permet l’entrée dans Troie ?",
@@ -745,7 +819,8 @@
         "Le cheval de Troie",
         "Bucéphale"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les Grecs se cachent dans un grand cheval de bois que les Troyens font entrer dans la ville."
     },
     {
       "q": "Quel cheval ailé naît du sang de Méduse ?",
@@ -755,7 +830,8 @@
         "Bucéphale",
         "Pégase"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Pégase, cheval ailé, est né du sang de Méduse quand Persée l'a décapitée."
     },
     {
       "q": "Quel roi possède des oreilles d’âne dans la mythologie ?",
@@ -765,7 +841,8 @@
         "Minos",
         "Agamemnon"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Apollon a donné des oreilles d'âne à Midas pour avoir préféré la musique de Pan à la sienne."
     },
     {
       "q": "Quel pouvoir possède Midas ?",
@@ -775,7 +852,8 @@
         "Transformer en or",
         "Devenir invisible"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Midas transforme en or tout ce qu'il touche, même sa nourriture, et regrette vite son vœu."
     },
     {
       "q": "Quel héros tue le lion de Némée ?",
@@ -785,7 +863,8 @@
         "Jason",
         "Héraclès"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La peau du lion de Némée était invulnérable : Héraclès l'a étranglé puis en a fait son vêtement."
     },
     {
       "q": "Quelle prêtresse magicienne transforme des hommes en porcs ?",
@@ -795,7 +874,8 @@
         "Pandore",
         "Hécate"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Circé transforme les compagnons d'Ulysse en porcs ; Ulysse résiste grâce à une herbe donnée par Hermès."
     },
     {
       "q": "Quelle magicienne aide Jason puis se venge ?",
@@ -805,7 +885,8 @@
         "Médée",
         "Ariane"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Médée aide Jason à conquérir la Toison d'or ; abandonnée par lui, elle se venge cruellement."
     },
     {
       "q": "Qui donne un fil à Thésée pour sortir du labyrinthe ?",
@@ -815,7 +896,8 @@
         "Electre",
         "Ariane"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Ariane, fille du roi Minos, donne une pelote de fil à Thésée pour qu'il retrouve la sortie."
     },
     {
       "q": "Quelle créature himalayenne est surnommée l’abominable homme des neiges ?",
@@ -825,7 +907,8 @@
         "Kraken",
         "Troll"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le yéti hanterait les montagnes de l'Himalaya ; aucune preuve de son existence n'a été trouvée."
     },
     {
       "q": "Quel homologue nord-américain du Yéti est célèbre ?",
@@ -835,7 +918,8 @@
         "Bigfoot",
         "Kappa"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Bigfoot, ou Sasquatch, serait un grand primate des forêts d'Amérique du Nord."
     },
     {
       "q": "Quelle forêt allemande inspire de nombreux contes ?",
@@ -845,7 +929,8 @@
         "Ardenne",
         "La Forêt-Noire"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La Forêt-Noire, dans le sud-ouest de l'Allemagne, a inspiré de nombreux contes recueillis par les frères Grimm."
     },
     {
       "q": "Quelle forêt est associée à Merlin ?",
@@ -855,7 +940,8 @@
         "Fangorn",
         "Mirkwood"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La forêt de Brocéliande, souvent associée à la forêt de Paimpont en Bretagne, abriterait le tombeau de Merlin."
     },
     {
       "q": "Quel hors-la-loi légendaire vit à Sherwood ?",
@@ -865,17 +951,19 @@
         "Robin des Bois",
         "Tristan"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Robin des Bois vole aux riches pour donner aux pauvres, dans la forêt de Sherwood, près de Nottingham."
     },
     {
-      "q": "Quel géant bon enfant mange des humains chez Roald Dahl ?",
+      "q": "Quel géant gentil, qui refuse de manger des humains, est le héros d'un roman de Roald Dahl ?",
       "choices": [
         "Shrek",
         "Gandalf",
         "Obélix",
         "Le BGG"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le BGG, « Bon Gros Géant », se nourrit de schnockombres et souffle de beaux rêves aux enfants."
     },
     {
       "q": "Quelle créature des contes garde parfois un trésor ?",
@@ -885,27 +973,30 @@
         "Le Sphinx",
         "Le Kappa"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Dans les légendes, le dragon veille sur un trésor, comme Fafnir chez les Nordiques ou Smaug chez Tolkien."
     },
     {
-      "q": "Quel peuple est fréquemment associé aux elfes ?",
+      "q": "De quelle mythologie viennent à l'origine les elfes, repris ensuite par Tolkien ?",
       "choices": [
         "La mythologie romaine",
         "La mythologie égyptienne",
         "La mythologie nordique",
         "La mythologie maya"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les álfar, ou elfes, viennent des mythes nordiques ; Tolkien s'en est inspiré pour ses Elfes."
     },
     {
-      "q": "Quel peuple nain forge des objets magiques chez les Nordiques ?",
+      "q": "Quels êtres forgent Mjöllnir et d'autres objets magiques dans la mythologie nordique ?",
       "choices": [
         "Les Elfes",
         "Les Titans",
         "Les Cyclopes",
         "Les Nains"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Les nains nordiques vivent sous terre et ont forgé Mjöllnir, le marteau de Thor."
     },
     {
       "q": "Quel événement marque la fin du monde nordique ?",
@@ -915,7 +1006,8 @@
         "Le Déluge",
         "L’Apocalypse d’Osiris"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Lors du Ragnarök, les dieux et les géants s'affrontent et le monde est détruit, avant de renaître."
     }
   ]
 }

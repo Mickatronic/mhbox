@@ -124,7 +124,7 @@ router.get('/content', (req, res) => {
     const packs = files.map(f => {
       let data;
       try { data = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf-8')); } catch { data = { name: f }; }
-      return { file: f, name: data.name || f, count: itemCount(schema, data), tags: data.tags || [] };
+      return { file: f, name: data.name || f, count: itemCount(schema, data), tags: data.tags || [], ...(data.icon ? { icon: data.icon } : {}) };
     });
     out.push({ gameType, label, field: schema.field, itemType: schema.itemType, fields: schema.fields, packs });
   });
@@ -142,7 +142,7 @@ router.get('/content/:gameType/:file', (req, res) => {
     schema.fields.forEach(f => out[f] = data[f] || []);
     return res.json(out);
   }
-  res.json({ name: data.name || req.params.file, tags: data.tags || [], items: data[schema.field] || [] });
+  res.json({ name: data.name || req.params.file, tags: data.tags || [], icon: data.icon || '', items: data[schema.field] || [] });
 });
 
 router.post('/content/:gameType', (req, res) => {
@@ -212,7 +212,8 @@ router.put('/content/:gameType/:file', (req, res) => {
     if (errors.length) return res.status(400).json({ error: errors.join(' · ') });
   }
 
-  const data = { name, tags, [schema.field]: items };
+  const icon = String(req.body.icon || '').trim().slice(0, 8);
+  const data = { name, ...(icon ? { icon } : {}), tags, [schema.field]: items };
   fs.writeFileSync(full, JSON.stringify(data, null, 2), 'utf-8');
   res.json({ file: req.params.file, name, tags, items });
 });

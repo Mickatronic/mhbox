@@ -11,10 +11,13 @@ function api(path, opts) {
 }
 
 function shell(inner) {
+  if (window.HVApps) HVApps.mountNav({ label: 'Coulisses · contenu des jeux' });
   app.innerHTML = `
-    <div class="logo title-font" style="font-size:2.6rem">PARTY CLASH — ADMIN</div>
+    <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party · Coulisses</small></span></div>
     <div class="card admin-app">${inner}</div>`;
 }
+let adminTab = null;     // type de jeu affiché, ou 'ratings'
+let adminSearch = '';
 
 // ============================================================
 // AUTH
@@ -60,33 +63,53 @@ function ratingsSection() {
   const rows = ratings.slice(0, 40).map(r => `<div class="pack-row">
       <div><span class="pr-name">${escapeAttr(r.question)}</span><div class="hint">${escapeAttr(r.pack)}</div></div>
       <div class="pr-actions"><span class="pill" title="Bonne question">👍 ${r.up}</span>
-        <span class="pill" title="À revoir" style="${r.down > r.up ? 'background:#e63946;color:#fff' : ''}">👎 ${r.down}</span>
+        <span class="pill" title="À revoir" style="${r.down > r.up ? 'background:var(--ko);color:#fff' : ''}">👎 ${r.down}</span>
         <button class="secondary" onclick="openEditor('quizduel','${escapeAttr(r.file)}')">✏️ Corriger</button></div></div>`).join('');
   const n = ratings.length;
   return `<div class="admin-section">${title}
-    <p class="hint">Les questions les plus contestées en premier (${n} question${n > 1 ? 's' : ''} notée${n > 1 ? 's' : ''}).</p>${rows}</div>`;
+    <p class="hint">Les questions les plus contestées en premier (${n} question${n > 1 ? 's' : ''} notée${n > 1 ? 's' : ''}). « Corriger » ouvre le paquet de la question.</p>${rows}</div>`;
 }
 
+const ITEM_WORD = { quiz: 'question', text: 'élément', pair: 'paire', taboo: 'carte', blancmanger: 'carte' };
+
 function renderDashboard() {
-  const sections = overview.map(section => `
-    <div class="admin-section">
-      <h2>${section.label}</h2>
-      ${section.packs.map(p => `
-        <div class="pack-row">
-          <div><span class="pr-name">${p.name}</span><span class="pr-count">(${p.count} élément${p.count > 1 ? 's' : ''})</span>${p.tags && p.tags.length ? `<div class="hint">${p.tags.join(', ')}</div>` : ''}</div>
-          <div class="pr-actions">
-            <button class="secondary" onclick="openEditor('${section.gameType}','${p.file}')">✏️ Éditer</button>
-            <button class="del" onclick="deletePack('${section.gameType}','${p.file}')" style="background:#e63946;box-shadow:0 4px 0 #a12630">🗑️</button>
-          </div>
-        </div>`).join('') || '<p class="hint">Aucun paquet pour l\'instant.</p>'}
-      <button class="yellow" onclick="createPack('${section.gameType}')">➕ Nouveau paquet</button>
-    </div>`).join('');
+  if (!adminTab || (adminTab !== 'ratings' && !overview.some(s => s.gameType === adminTab))) adminTab = (overview.find(s => s.gameType === 'quizduel') || overview[0] || {}).gameType;
+  const toDo = ratings.filter(r => r.down > r.up).length;
+  const tabs = overview.map(s => `<button class="adm-tab ${adminTab === s.gameType ? 'on' : ''}" onclick="adminTab='${s.gameType}';renderDashboard()">
+      ${s.label}<small>${s.packs.length} paquet${s.packs.length > 1 ? 's' : ''} · ${s.packs.reduce((n, p) => n + p.count, 0)} ${ITEM_WORD[s.itemType] || 'élément'}s</small></button>`).join('')
+    + `<button class="adm-tab ${adminTab === 'ratings' ? 'on' : ''}" onclick="adminTab='ratings';renderDashboard()">👍 / 👎 Avis des joueurs<small>${ratings.length} question${ratings.length > 1 ? 's' : ''} notée${ratings.length > 1 ? 's' : ''}${toDo ? ` · <b style="color:var(--ko)">${toDo} à revoir</b>` : ''}</small></button>`;
+
+  let body;
+  if (adminTab === 'ratings') body = ratingsSection();
+  else {
+    const section = overview.find(s => s.gameType === adminTab);
+    const word = ITEM_WORD[section.itemType] || 'élément';
+    const q = adminSearch.trim().toLowerCase();
+    const packs = section.packs.filter(p => !q || p.name.toLowerCase().includes(q) || (p.tags || []).some(t => t.includes(q)));
+    body = `<div class="adm-head"><h2>${section.label}</h2>
+        <div class="pack-tools"><input type="text" id="admSearch" placeholder="🔎 Chercher un paquet ou un tag…" value="${escapeAttr(adminSearch)}">
+        <button class="green" onclick="createPack('${section.gameType}')">➕ Nouveau paquet</button></div></div>
+      <div class="adm-grid">${packs.map(p => `
+        <div class="adm-pack" onclick="openEditor('${section.gameType}','${p.file}')">
+          <div class="ap-ico">${p.icon || (section.gameType === 'quizduel' ? '❓' : '🗂️')}</div>
+          <div class="ap-name">${escapeAttr(p.name)}</div>
+          <div class="hint" style="margin:2px 0 0">${p.count} ${word}${p.count > 1 ? 's' : ''}${p.count < 10 && section.gameType === 'quizduel' ? ' · <b style="color:var(--amber)">un peu court</b>' : ''}</div>
+          ${p.tags && p.tags.length ? `<div class="ap-tags">${p.tags.map(t => `<span>${escapeAttr(t)}</span>`).join('')}</div>` : ''}
+          <div class="ap-actions"><button class="secondary" onclick="event.stopPropagation();openEditor('${section.gameType}','${p.file}')">✏️ Éditer</button>
+            <button class="del" title="Supprimer" onclick="event.stopPropagation();deletePack('${section.gameType}','${p.file}')">🗑️</button></div>
+        </div>`).join('') || '<p class="hint">Aucun paquet ne correspond.</p>'}</div>`;
+  }
 
   shell(`
-    ${ratingsSection()}
-    ${sections}
-    <button class="secondary" onclick="logout()" style="margin-top:10px">Se déconnecter</button>
+    <div class="adm-top"><div><h1 style="margin:0;font-size:1.7rem">Contenu des jeux</h1>
+      <p class="hint" style="margin:2px 0 0">Choisis un jeu, puis un paquet à modifier. Les changements sont pris en compte à la prochaine partie.</p></div>
+      <button class="secondary" onclick="logout()">Se déconnecter</button></div>
+    <div class="adm-layout"><nav class="adm-tabs">${tabs}</nav><div class="adm-body">${body}</div></div>
   `);
+  const search = document.getElementById('admSearch');
+  if (search) {
+    search.oninput = () => { adminSearch = search.value; const pos = search.selectionStart; renderDashboard(); const s2 = document.getElementById('admSearch'); s2.focus(); s2.setSelectionRange(pos, pos); };
+  }
 }
 
 function createPack(gameType) {
@@ -111,7 +134,7 @@ function openEditor(gameType, file) {
     api(`/content/${gameType}/${file}`).then(({ name, tags, blackCards, whiteCards }) => renderBlancmangerEditor(file, name, tags || [], blackCards || [], whiteCards || []));
     return;
   }
-  api(`/content/${gameType}/${file}`).then(({ name, tags, items }) => renderEditor(gameType, file, section.itemType, name, tags || [], items));
+  api(`/content/${gameType}/${file}`).then(({ name, tags, icon, items }) => renderEditor(gameType, file, section.itemType, name, tags || [], items, icon || ''));
 }
 
 function renderBlancmangerEditor(file, name, tags, blackCards, whiteCards) {
@@ -159,22 +182,35 @@ function renderBlancmangerEditor(file, name, tags, blackCards, whiteCards) {
   };
 }
 
-function renderEditor(gameType, file, itemType, name, tags, items) {
+function renderEditor(gameType, file, itemType, name, tags, items, icon) {
+  const isQuiz = itemType === 'quiz';
   shell(`
-    <span class="back-link" onclick="loadDashboard()">⬅️ Retour</span>
-    <label class="hint">Nom du paquet</label>
-    <input type="text" id="packName" value="${escapeAttr(name)}">
-    <label class="hint">Thèmes / tags (séparés par des virgules — utilisés comme filtres côté hôte)</label>
-    <input type="text" id="packTags" placeholder="ex: culture générale, sport, facile" value="${escapeAttr(tags.join(', '))}">
-    <div id="itemsWrap"></div>
-    <div class="toolbar">
-      <button class="yellow" id="addItemBtn">➕ Ajouter</button>
+    <div class="ed-bar">
+      <span class="back-link" style="margin:0" onclick="loadDashboard()">← Tous les paquets</span>
+      <span class="hint" id="edCount" style="margin:0"></span>
+      <span style="flex:1"></span>
+      <span class="hint" id="saveMsg" style="margin:0"></span>
+      <button class="secondary" id="addItemBtn">➕ Ajouter</button>
       <button class="green" id="saveBtn">💾 Enregistrer</button>
     </div>
-    <p class="hint" id="saveMsg"></p>
+    <div class="ed-head">
+      ${isQuiz ? `<label class="ed-ico"><span class="hint">Icône</span><input type="text" id="packIcon" maxlength="8" value="${escapeAttr(icon)}" placeholder="❓"></label>` : ''}
+      <label style="flex:1"><span class="hint">Nom du paquet (affiché aux joueurs)</span><input type="text" id="packName" value="${escapeAttr(name)}"></label>
+    </div>
+    <label><span class="hint">Tags, séparés par des virgules (servent de filtres au lancement d'une soirée)</span>
+      <input type="text" id="packTags" placeholder="ex: culture générale, sport, facile" value="${escapeAttr(tags.join(', '))}"></label>
+    ${isQuiz ? '<input type="text" id="edSearch" placeholder="🔎 Chercher une question…" style="margin-top:14px">' : ''}
+    <div id="itemsWrap"></div>
   `);
 
   const wrap = document.getElementById('itemsWrap');
+  const updateCount = () => { const n = wrap.children.length; document.getElementById('edCount').textContent = `${n} ${ITEM_WORD[itemType] || 'élément'}${n > 1 ? 's' : ''}`; };
+  new MutationObserver(updateCount).observe(wrap, { childList: true });
+  const edSearch = document.getElementById('edSearch');
+  if (edSearch) edSearch.oninput = () => {
+    const q = edSearch.value.trim().toLowerCase();
+    [...wrap.children].forEach(b => { b.style.display = !q || b.textContent.toLowerCase().includes(q) || [...b.querySelectorAll('input,textarea')].some(i => i.value.toLowerCase().includes(q)) ? '' : 'none'; });
+  };
 
   function addTextRow(value) {
     const row = document.createElement('div');
@@ -222,7 +258,9 @@ function renderEditor(gameType, file, itemType, name, tags, items) {
         <button class="del">✕</button></div>
       ${ratingBadge(file, q.q)}
       <input type="text" class="qb-question" placeholder="Intitulé de la question" value="${escapeAttr(q.q || '')}">
-      <div class="qb-fields"></div>`;
+      <div class="qb-fields"></div>
+      <label><span class="hint">💡 Explication affichée à la correction (facultatif)</span>
+        <textarea class="qb-explication" rows="2" placeholder="Le savais-tu ? Une ou deux phrases qui expliquent la réponse.">${escapeAttr(q.explication || '')}</textarea></label>`;
     block.querySelector('.del').onclick = () => block.remove();
     const typeSel = block.querySelector('.qb-type');
     const fields = block.querySelector('.qb-fields');
@@ -318,7 +356,12 @@ function renderEditor(gameType, file, itemType, name, tags, items) {
   } else if (itemType === 'quiz') {
     items.forEach(q => addQuizBlock(q));
     if (!items.length) addQuizBlock();
-    document.getElementById('addItemBtn').onclick = () => addQuizBlock();
+    document.getElementById('addItemBtn').onclick = () => {
+      addQuizBlock();
+      const last = wrap.lastElementChild;
+      last.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      last.querySelector('.qb-question').focus();
+    };
   }
 
   document.getElementById('saveBtn').onclick = () => {
@@ -340,11 +383,12 @@ function renderEditor(gameType, file, itemType, name, tags, items) {
     } else if (itemType === 'quiz') {
       // Blocs sans intitulé ignorés ; le serveur valide le reste et signale les erreurs.
       newItems = [...wrap.children]
-        .map(block => ({ q: block.querySelector('.qb-question').value.trim(), ...block._collect() }))
+        .map(block => ({ q: block.querySelector('.qb-question').value.trim(), ...block._collect(), explication: block.querySelector('.qb-explication').value.trim() }))
         .filter(q => q.q);
     }
 
-    api(`/content/${gameType}/${file}`, { method: 'PUT', body: JSON.stringify({ name: name2, tags: tags2, items: newItems }) })
+    const icon2 = (document.getElementById('packIcon') || {}).value || '';
+    api(`/content/${gameType}/${file}`, { method: 'PUT', body: JSON.stringify({ name: name2, tags: tags2, icon: icon2, items: newItems }) })
       .then(() => { document.getElementById('saveMsg').textContent = '✅ Enregistré !'; loadDashboardSilently(); })
       .catch(e => { document.getElementById('saveMsg').textContent = '❌ ' + e.message; });
   };
@@ -353,7 +397,7 @@ function renderEditor(gameType, file, itemType, name, tags, items) {
 function ratingBadge(file, question) {
   const r = ratings.find(x => x.file === file && x.question === question);
   if (!r) return '';
-  const warn = r.down > r.up ? ' — <b style="color:#e63946">question à revoir</b>' : '';
+  const warn = r.down > r.up ? ' — <b style="color:var(--ko)">question à revoir</b>' : '';
   return `<div class="hint" style="margin:4px 0">Avis des joueurs : 👍 ${r.up} · 👎 ${r.down}${warn}</div>`;
 }
 

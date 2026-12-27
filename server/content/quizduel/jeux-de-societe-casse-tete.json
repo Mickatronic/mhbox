@@ -1,5 +1,6 @@
 {
   "name": "Jeux de société & Casse-tête",
+  "icon": "🎲",
   "tags": [
     "jeux",
     "thème"
@@ -13,7 +14,8 @@
         "49",
         "81"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Un échiquier compte 8 × 8 = 64 cases, alternativement claires et foncées."
     },
     {
       "q": "Dans quel jeu peut-on acheter la rue de la Paix ?",
@@ -23,7 +25,8 @@
         "Le Risk",
         "Le Trivial Pursuit"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Dans la version française, la rue de la Paix est la case la plus chère du plateau."
     },
     {
       "q": "Combien de faces possède un Rubik's Cube standard ?",
@@ -33,7 +36,8 @@
         "12",
         "4"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Six faces de neuf carrés chacune ; le cube a été inventé par Ernő Rubik en 1974."
     },
     {
       "q": "Aux échecs, quelle pièce ne se déplace qu'en diagonale ?",
@@ -43,7 +47,8 @@
         "Le cavalier",
         "Le roi"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le fou se déplace en diagonale et reste toute la partie sur des cases de la même couleur."
     },
     {
       "q": "Aux échecs, quelle pièce se déplace en « L » ?",
@@ -53,7 +58,8 @@
         "La dame",
         "Le pion"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le cavalier avance de deux cases puis d'une sur le côté, et c'est la seule pièce qui saute par-dessus les autres."
     },
     {
       "q": "Combien de pièces compte un jeu de dominos classique (double-six) ?",
@@ -63,7 +69,8 @@
         "32",
         "36"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le jeu double-six réunit toutes les combinaisons de 0 à 6, soit 28 dominos."
     },
     {
       "q": "Au Scrabble français, combien de points vaut la lettre Z ?",
@@ -73,7 +80,8 @@
         "8",
         "12"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Rare en français, le Z vaut 10 points, comme le K, le W, le X et le Y."
     },
     {
       "q": "Combien de cartes compte un jeu de tarot ?",
@@ -83,7 +91,8 @@
         "54",
         "64"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le tarot compte 56 cartes de quatre couleurs, 21 atouts et l'Excuse, soit 78 cartes."
     },
     {
       "q": "Combien de cases compte une grille de sudoku classique ?",
@@ -93,7 +102,8 @@
         "72",
         "100"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La grille fait 9 × 9 = 81 cases : chaque ligne, colonne et carré de 3 × 3 contient les chiffres de 1 à 9."
     },
     {
       "q": "Dans quel jeu doit-on trouver le coupable, l'arme et la pièce du crime ?",
@@ -103,7 +113,8 @@
         "Dixit",
         "Risk"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Créé en Angleterre en 1949, le Cluedo demande de démasquer le coupable, l'arme et la pièce du crime."
     },
     {
       "q": "Dans quel jeu cherche-t-on à conquérir le monde avec ses armées ?",
@@ -113,7 +124,8 @@
         "Catan",
         "Cluedo"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Risk, créé en France en 1957 sous le nom de La Conquête du monde, se joue sur une carte du globe."
     },
     {
       "q": "Aux dames, sur un plateau de 10 × 10, combien de pions a chaque joueur au départ ?",
@@ -123,7 +135,8 @@
         "16",
         "24"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Aux dames internationales, chaque joueur commence avec 20 pions placés sur les cases foncées."
     },
     {
       "q": "Quel jeu de stratégie asiatique se joue avec des pierres noires et blanches sur un plateau de 19 × 19 ?",
@@ -133,7 +146,8 @@
         "Le mah-jong",
         "L'othello"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Né en Chine il y a plus de 2 500 ans, le go consiste à entourer des territoires avec ses pierres."
     },
     {
       "q": "Combien de cartes compte un jeu classique, sans les jokers ?",
@@ -143,7 +157,8 @@
         "54",
         "78"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Quatre couleurs de 13 cartes, de l'as au roi : 52 cartes sans les jokers."
     },
     {
       "q": "Au jeu des 7 familles, que faut-il réunir ?",
@@ -153,7 +168,8 @@
         "Toutes les cartes rouges",
         "4 cartes identiques"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "On réunit les six membres d'une famille : le grand-père, la grand-mère, le père, la mère, le fils et la fille."
     }
   ]
 }

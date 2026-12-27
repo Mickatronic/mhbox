@@ -1,5 +1,6 @@
 {
   "name": "Nature & Environnement",
+  "icon": "🌿",
   "tags": [
     "environnement",
     "thème",
@@ -20,7 +21,8 @@
         "L'oxygène (O2)",
         "L'hydrogène (H2)"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le CO2 provient surtout de la combustion du charbon, du pétrole et du gaz ; il reste des siècles dans l'atmosphère."
     },
     {
       "q": "Quel gaz à effet de serre naturel émis notamment par l'agriculture et l'élevage a un pouvoir de réchauffement environ 28 fois supérieur au CO2 ?",
@@ -30,7 +32,8 @@
         "Le méthane (CH4)",
         "Le dioxyde de carbone"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le méthane vient notamment de la digestion des ruminants, des rizières et des décharges ; il reste une douzaine d'années dans l'air."
     },
     {
       "q": "Quelle couche située dans la haute atmosphère (stratosphère) nous protège des rayons ultraviolets (UV) nocifs du Soleil ?",
@@ -40,7 +43,8 @@
         "La ionosphère",
         "La troposphère"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La couche d'ozone se situe entre environ 15 et 35 km d'altitude ; sans elle, les UV rendraient la vie difficile sur Terre."
     },
     {
       "q": "Quel protocole international signé en 1987 a permis de bannir les CFC afin de protéger et restaurer la couche d'ozone ?",
@@ -50,7 +54,8 @@
         "L'Accord de Paris",
         "La convention de Rio"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Grâce au protocole de Montréal, le trou de la couche d'ozone se résorbe peu à peu ; il pourrait disparaître vers 2060."
     },
     {
       "q": "Quel accord international majeur sur le climat a été adopté en 2015 lors de la COP21 à Paris ?",
@@ -60,7 +65,8 @@
         "Le pacte de Glasgow",
         "Le protocole de Kyoto"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'accord de Paris vise à limiter le réchauffement « bien en dessous » de 2 °C, si possible à 1,5 °C."
     },
     {
       "q": "Que signifie le sigle 'GIEC' désignant le groupe d'experts de l'ONU chargé d'évaluer l'état des connaissances sur le climat ?",
@@ -70,17 +76,19 @@
         "Groupement International pour l'Écologie Citoyenne",
         "Groupe d'experts Intergouvernemental sur l'Évolution du Climat"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le GIEC, créé en 1988, a reçu le prix Nobel de la paix en 2007 avec Al Gore."
     },
     {
-      "q": "Quel phénomène d'extinction massive du corail est causé par la hausse de la température de l'eau des océans ?",
+      "q": "Quel phénomène, causé par la hausse de la température de l'eau, fait perdre leurs couleurs aux coraux et peut les tuer ?",
       "choices": [
         "La marée noire",
         "Le blanchiment des coraux",
         "L'eutrophisation marine",
         "L'acidification des roches"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Quand l'eau est trop chaude, le corail expulse les algues qui le nourrissent et le colorent : il blanchit et peut mourir."
     },
     {
       "q": "Quel terme désigne la baisse progressive du pH de l'océan causée par l'absorption de CO2 atmosphérique ?",
@@ -90,7 +98,8 @@
         "L'acidification des océans",
         "La salinisation"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "L'océan absorbe environ un quart du CO2 émis par l'homme, ce qui rend l'eau plus acide et fragilise coquillages et coraux."
     },
     {
       "q": "Comment appelle-t-on le dégel des sols gelés en permanence dans les régions arctiques libérant du méthane ?",
@@ -100,7 +109,8 @@
         "Le phénomène El Niño",
         "Le recul des banquises"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le pergélisol couvre environ un quart des terres de l'hémisphère Nord ; en dégelant, il libère CO2 et méthane."
     },
     {
       "q": "Quel terme physique désigne le pouvoir réfléchissant d'une surface (ex: la neige blanche qui renvoie les rayons du soleil) ?",
@@ -110,7 +120,8 @@
         "L'albédo",
         "La convection"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La neige fraîche renvoie jusqu'à 90 % de la lumière ; l'océan sombre en absorbe la majeure partie."
     },
     {
       "q": "Quelle énergie renouvelable exploite la force du vent à l'aide de pales orientables ?",
@@ -120,7 +131,8 @@
         "L'énergie hydraulique",
         "L'énergie solaire"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Une grande éolienne terrestre peut alimenter plusieurs milliers de foyers."
     },
     {
       "q": "Quelle énergie renouvelable capte le rayonnement du Soleil pour fabriquer de l'électricité ou du chauffage ?",
@@ -130,7 +142,8 @@
         "L'énergie houlomotrice",
         "La biomasse"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les panneaux photovoltaïques produisent de l'électricité ; les panneaux thermiques chauffent de l'eau."
     },
     {
       "q": "Quelle énergie renouvelable exploite la force de l'eau des fleuves et des barrages pour faire tourner des turbines ?",
@@ -140,7 +153,8 @@
         "La géothermie",
         "L'énergie marémotrice"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'hydroélectricité est la première source d'électricité renouvelable au monde ; le barrage des Trois-Gorges, en Chine, est le plus puissant."
     },
     {
       "q": "Quelle énergie verte provient de la chaleur naturelle piégée dans le sous-sol de la Terre ?",
@@ -150,7 +164,8 @@
         "La géothermie",
         "La biomasse"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "En Islande, la géothermie chauffe la grande majorité des habitations."
     },
     {
       "q": "Quelle source d'énergie renouvelable englobe le bois, la paille, le biogaz et les matières organiques compostables ?",
@@ -160,7 +175,8 @@
         "La géothermie",
         "La biomasse"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La biomasse est renouvelable si les plantes sont replantées au rythme où on les utilise."
     },
     {
       "q": "Comment appelle-t-on le gaz renouvelable produit par la fermentation de déchets organiques en l'absence d'oxygène ?",
@@ -170,7 +186,8 @@
         "Le gaz naturel",
         "Le propane"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le biogaz, issu de la méthanisation des déchets, peut servir à produire de la chaleur, de l'électricité ou du carburant."
     },
     {
       "q": "Quelle énergie marine exploite le mouvement d'aller-retour des marées pour produire de l'électricité ?",
@@ -180,7 +197,8 @@
         "L'énergie marémotrice",
         "L'énergie thermique des mers"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "L'usine marémotrice de la Rance, en Bretagne, a été mise en service en 1966 ; c'était une première mondiale."
     },
     {
       "q": "Quel terme qualifie les énergies non renouvelables issues de la décomposition d'organismes fossilisés (pétrole, charbon, gaz) ?",
@@ -190,7 +208,8 @@
         "Énergies renouvelables",
         "Énergies fissiles"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les énergies fossiles se sont formées pendant des millions d'années : on les consomme bien plus vite qu'elles ne se reforment."
     },
     {
       "q": "Quel combustible fossile solide, principalement composé de carbone, est le plus émetteur de CO2 par kilowattheure produit ?",
@@ -200,7 +219,8 @@
         "Le charbon",
         "L'uranium"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le charbon émet environ deux fois plus de CO2 que le gaz pour produire la même quantité d'électricité."
     },
     {
       "q": "Comment appelle-t-on l'isolation thermique globale d'un bâtiment pour réduire sa consommation de chauffage et de climatisation ?",
@@ -210,7 +230,8 @@
         "L'empreinte bioclimatique",
         "La rénovation énergétique"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Isoler toiture, murs et fenêtres réduit fortement la facture de chauffage ; le DPE classe les logements de A à G."
     },
     {
       "q": "Comment appelle-t-on l'ensemble des êtres vivants et de leur milieu de vie en interaction permanente ?",
@@ -220,7 +241,8 @@
         "Un biome",
         "Un biotope"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Un écosystème peut être une forêt, une mare ou un récif : les êtres vivants y dépendent les uns des autres."
     },
     {
       "q": "Quelle est la plus grande forêt tropicale humide de la planète, souvent qualifiée de poumon vert terrestre ?",
@@ -230,7 +252,8 @@
         "La forêt de Bornéo",
         "La forêt de Taïga sibérienne"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'Amazonie s'étend sur neuf pays, surtout au Brésil, et abrite environ 10 % des espèces connues."
     },
     {
       "q": "Quel processus biologique vital réalisé par les plantes vertes transforme le CO2 et l'eau en dioxygène grâce à la lumière ?",
@@ -240,17 +263,19 @@
         "La transpiration végétale",
         "La germination"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La photosynthèse a produit l'oxygène de notre atmosphère au fil de milliards d'années."
     },
     {
-      "q": "Quel insecte pollinisateur irremplaçable est essentiel pour la reproduction d'environ 80 % des espèces de plantes à fleurs ?",
+      "q": "Quel insecte est le pollinisateur le plus connu, indispensable à de nombreuses cultures de fruits et légumes ?",
       "choices": [
         "La coccinelle",
         "Le scarabée",
         "La libellule",
         "L'abeille"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Abeilles domestiques et sauvages pollinisent une grande partie des cultures ; leur déclin inquiète les agriculteurs."
     },
     {
       "q": "Quel type d'arbre ou de plante garde ses feuilles vertes toute l'année, contrairement aux feuillus caducs ?",
@@ -260,7 +285,8 @@
         "Un feuillu caduc",
         "Une plante annuelle"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le sapin et le pin gardent leurs aiguilles l'hiver ; le mélèze, lui, est un conifère qui les perd."
     },
     {
       "q": "Comment appelle-t-on le phénomène d'abattage massif ou de destruction incontrôlée des forêts par l'homme ?",
@@ -270,7 +296,8 @@
         "Le reboisement",
         "L'afforestation"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La déforestation, surtout pour l'agriculture et l'élevage, détruit des millions d'hectares de forêt chaque année."
     },
     {
       "q": "Quel est le plus grand récif corallien du monde, visible depuis l'espace et situé au large de l'Australie ?",
@@ -280,7 +307,8 @@
         "Le récif de la Mer Rouge",
         "Le récif de Mésoamérique"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La Grande Barrière s'étend sur plus de 2 300 km ; c'est la plus grande structure construite par des êtres vivants."
     },
     {
       "q": "Comment appelle-t-on les espèces végétales ou animales introduites hors de leur habitat naturel qui prolifèrent au détriment de la faune locale ?",
@@ -290,7 +318,8 @@
         "Des espèces parapluies",
         "Des espèces invasives (ou exotiques envahissantes)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le frelon asiatique, arrivé en France vers 2004, est une espèce invasive qui menace les abeilles."
     },
     {
       "q": "Que signifie le terme 'espèce endémique' en biologie ?",
@@ -300,7 +329,8 @@
         "Une espèce présente uniquement dans une région géographique spécifique",
         "Une espèce qui migre chaque année"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le lémurien n'existe à l'état sauvage qu'à Madagascar : c'est une espèce endémique."
     },
     {
       "q": "Quelle organisation internationale utilise un symbole de Panda géant pour protéger la nature et la vie sauvage ?",
@@ -310,7 +340,8 @@
         "Le WWF (World Wide Fund for Nature)",
         "L'OIT"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le panda du WWF a été dessiné en 1961, inspiré de Chi Chi, un panda du zoo de Londres."
     },
     {
       "q": "Environ combien de temps met une bouteille en plastique jetable abandonnée dans la nature pour se décomposer ?",
@@ -320,7 +351,8 @@
         "Environ 1 an",
         "Environ 10 ans"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le plastique ne disparaît pas vraiment : il se fragmente en morceaux de plus en plus petits."
     },
     {
       "q": "Combien de temps met un sac en plastique à usage unique pour se dégrader dans l'environnement ?",
@@ -330,7 +362,8 @@
         "Environ 1000 ans",
         "Environ 6 mois"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Un sac plastique n'est utilisé que quelques minutes en moyenne ; ils sont interdits en caisse en France depuis 2016."
     },
     {
       "q": "Quel type de pollution marine est causé par le déversement accidentel de pétrole par un navire pétrolier ?",
@@ -340,7 +373,8 @@
         "Une marée noire",
         "L'eutrophisation"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La marée noire de l'Erika en 1999 a souillé environ 400 km de côtes françaises."
     },
     {
       "q": "Comment appelle-t-on les accumulations géantes de déchets plastiques flottants concentrés par les courants marins dans l'Océan Pacifique ?",
@@ -350,7 +384,8 @@
         "La fosse des Mariannes",
         "Le 7e continent de plastique (ou gyre de plastique)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le « vortex de déchets » du Pacifique Nord couvre environ 1,6 million de km², soit trois fois la France."
     },
     {
       "q": "Comment appelle-t-on les minuscules particules de plastique de moins de 5 millimètres qui contaminent les océans et la chaîne alimentaire ?",
@@ -360,7 +395,8 @@
         "Les microfibres textiles",
         "Les résidus de polymères"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les microplastiques viennent de déchets fragmentés, de fibres textiles ou de cosmétiques ; on en trouve même dans l'eau potable."
     },
     {
       "q": "Quel logo circulaire universel composé de trois flèches vertes en boucle symbolise le recyclage ?",
@@ -370,7 +406,8 @@
         "L'Éco-Emballage",
         "Le Point Vert"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le logo du recyclage a été créé en 1970 par un étudiant américain, Gary Anderson."
     },
     {
       "q": "Que vise la règle environnementale des '3R' pour réduire notre impact quotidien ?",
@@ -380,7 +417,8 @@
         "Rationaliser, Recharger, Réchauffer",
         "Ramasser, Trier, Rejeter"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le meilleur déchet est celui qu'on ne produit pas : on réduit d'abord, on réutilise ensuite, on recycle enfin."
     },
     {
       "q": "Comment appelle-t-on le compostage de déchets organiques de cuisine grâce au travail naturel de vers de terre ?",
@@ -390,7 +428,8 @@
         "La méthanisation ménagère",
         "L'humification"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les vers de terre transforment les épluchures en compost très riche, même en appartement."
     },
     {
       "q": "Quel secteur économique est le premier consommateur d'eau douce au niveau mondial ?",
@@ -400,7 +439,8 @@
         "Le secteur de la santé",
         "L'usage domestique"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'agriculture utilise environ 70 % de l'eau douce prélevée dans le monde."
     },
     {
       "q": "Quel terme désigne la quantité totale d'eau douce nécessaire pour fabriquer un produit (ex: 15 000 litres pour 1 kg de bœuf) ?",
@@ -410,7 +450,8 @@
         "La consommation brute",
         "L'empreinte eau (ou eau virtuelle)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "L'eau virtuelle comprend l'eau de pluie et d'irrigation utilisée pour les cultures et l'alimentation des animaux."
     },
     {
       "q": "Quel pourcentage environ de la surface de la Terre est recouvert par les océans et les mers ?",
@@ -420,7 +461,8 @@
         "Environ 50 %",
         "Environ 71 %"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Les océans couvrent environ 71 % de la surface du globe, d'où le surnom de « planète bleue »."
     },
     {
       "q": "Quel pourcentage de l'eau présente sur Terre est constitué d'eau douce liquide exploitable par les êtres vivants ?",
@@ -430,7 +472,8 @@
         "Environ 50 %",
         "Environ 10 %"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Près de 97 % de l'eau terrestre est salée ; l'essentiel de l'eau douce est gelé dans les glaciers."
     },
     {
       "q": "Quel organisme microscopique végétal aquatique produit plus de 50 % de l'oxygène de la planète grâce à la photosynthèse ?",
@@ -440,7 +483,8 @@
         "Le zooplancton",
         "Les micro-méduses"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le phytoplancton produit une grande partie de l'oxygène que nous respirons, à côté des forêts."
     },
     {
       "q": "Quel est le plus grand océan de la planète en superficie ?",
@@ -450,7 +494,8 @@
         "L'océan Atlantique",
         "L'océan Indien"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'océan Pacifique couvre environ un tiers de la surface de la Terre, plus que toutes les terres réunies."
     },
     {
       "q": "Quel est le plus grand animal vivant actuellement sur Terre, surpassant en taille tous les dinosaures disparus ?",
@@ -460,7 +505,8 @@
         "Le requin-baleine",
         "La baleine bleue (ou rorqual bleu)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La baleine bleue peut dépasser 30 mètres et 150 tonnes ; son cœur pèse autant qu'une petite voiture."
     },
     {
       "q": "Comment appelle-t-on la zone littorale de forêt de palétuviers poussant dans la vase des zones tropicales ?",
@@ -470,7 +516,8 @@
         "La mangrove",
         "La toundra littoral"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les racines des palétuviers protègent les côtes de l'érosion et servent de nurserie aux poissons."
     },
     {
       "q": "Quel est le rôle écologique majeur des zones humides (marais, tourbières, lagunes) ?",
@@ -480,7 +527,8 @@
         "Éponges naturelles, purification de l'eau et réserves de biodiversité",
         "Zones sans aucun micro-organisme"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les zones humides stockent l'eau lors des crues et la restituent pendant les sécheresses."
     },
     {
       "q": "Comment appelle-t-on la suraccumulation d'éléments nutritifs (ex: nitrates, phosphates) provoquant la prolifération d'algues qui asphyxient un plan d'eau ?",
@@ -490,7 +538,8 @@
         "L'eutrophisation",
         "La désalinisation"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "L'eutrophisation provoque les marées vertes, comme les algues qui envahissent certaines plages bretonnes."
     },
     {
       "q": "Quel courant marin chaud de l'Atlantique Nord adoucit le climat de l'Europe occidentale ?",
@@ -500,7 +549,8 @@
         "Le courant de Humboldt",
         "Le courant de Benguela"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le Gulf Stream transporte les eaux chaudes du golfe du Mexique vers l'Europe."
     },
     {
       "q": "Quel mammifère marin joueur et social est un prédateur apex connu pour voyager en groupe (pod) ?",
@@ -510,7 +560,8 @@
         "Le manchot empereur",
         "L'orque (ou épaulard)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Les orques chassent en groupe et transmettent leurs techniques de chasse comme une culture."
     },
     {
       "q": "Quel est le plus grand animal terrestre actuel sur Terre ?",
@@ -520,7 +571,8 @@
         "Le rhinocéros blanc",
         "La girafe"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Un éléphant d'Afrique mâle peut peser jusqu'à 6 tonnes."
     },
     {
       "q": "Quel est l'oiseau le plus rapide du monde en piqué, pouvant dépasser les 300 km/h ?",
@@ -530,7 +582,8 @@
         "Le faucon pèlerin",
         "Le colibri"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "En piqué, le faucon pèlerin dépasse 300 km/h, ce qui en fait l'animal le plus rapide du monde."
     },
     {
       "q": "Quel mammifère est le seul à être capable d'un vol actif et prolongé grâce à ses ailes membranées ?",
@@ -540,7 +593,8 @@
         "La chauve-souris",
         "Le lémur volant"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les chauves-souris représentent environ une espèce de mammifère sur cinq."
     },
     {
       "q": "Quel petit reptile est capable de changer la couleur de sa peau pour se camoufler ou exprimer des émotions ?",
@@ -550,7 +604,8 @@
         "Le caméléon",
         "Le gecko"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le caméléon change de couleur grâce à des cristaux dans sa peau qui modifient la réflexion de la lumière."
     },
     {
       "q": "Quel mammifère semi-aquatique australien pond des œufs tout en allaitant ses petits ?",
@@ -560,7 +615,8 @@
         "L'ornithorynque",
         "Le wombat"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "L'ornithorynque a un bec de canard, une queue de castor, et le mâle a un éperon venimeux."
     },
     {
       "q": "Quel arbre géant de Californie détient le record du plus grand volume d'arbre vivant sur Terre ?",
@@ -570,7 +626,8 @@
         "L'eucalyptus géant",
         "Le baobab"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le séquoia géant Général Sherman, en Californie, est le plus grand arbre du monde par son volume."
     },
     {
       "q": "Quel arbre asiatique très résistant est considéré comme la plus ancienne espèce d'arbre vivante, inchangée depuis plus de 200 millions d'années ?",
@@ -580,7 +637,8 @@
         "Le Cèdre du Liban",
         "Le Banyan"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le ginkgo a survécu à la bombe d'Hiroshima ; ses feuilles en éventail jaunissent à l'automne."
     },
     {
       "q": "Quel mammifère marsupial herbivore d'Australie se nourrit presque exclusivement de feuilles d'eucalyptus ?",
@@ -590,7 +648,8 @@
         "Le wombat",
         "Le diable de Tasmanie"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le koala dort jusqu'à 20 heures par jour pour économiser l'énergie que lui fournit l'eucalyptus, peu nourrissant."
     },
     {
       "q": "Quel est le plus petit oiseau du monde, capable de voler en arrière et de battre des ailes 80 fois par seconde ?",
@@ -600,7 +659,8 @@
         "Le martinet",
         "Le moineau"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le colibri d'Elena, à Cuba, ne mesure qu'environ 5 cm : c'est le plus petit oiseau du monde."
     },
     {
       "q": "Quel grand félin au pelage tacheté est le mammifère terrestre le plus rapide sur de courtes distances (jusqu'à 110 km/h) ?",
@@ -610,7 +670,8 @@
         "Le guépard",
         "Le puma"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le guépard ne tient sa vitesse maximale que quelques centaines de mètres."
     },
     {
       "q": "Comment appelle-t-on la mesure de la surface productive nécessaire pour pourvoir aux besoins d'un individu et absorber ses déchets ?",
@@ -620,7 +681,8 @@
         "La dette environnementale",
         "Le bilan carbone"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'empreinte écologique se mesure en hectares ; si tout le monde vivait comme un Français, il faudrait près de trois Terres."
     },
     {
       "q": "Quel terme désigne la capacité à répondre aux besoins du présent sans compromettre celle des générations futures ?",
@@ -630,7 +692,8 @@
         "La croissance verte",
         "Le développement durable"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le développement durable a été défini en 1987 dans le rapport Brundtland de l'ONU."
     },
     {
       "q": "Quel modèle économique vise à produire des biens tout en limitant la consommation de matières premières et la production de déchets ?",
@@ -640,7 +703,8 @@
         "L'économie financière",
         "L'économie linéaire"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'économie circulaire réutilise et recycle les ressources au lieu de « fabriquer, consommer, jeter »."
     },
     {
       "q": "Comment appelle-t-on la pratique consistant pour une entreprise à se donner une image écologique trompeuse ?",
@@ -650,7 +714,8 @@
         "L'éco-conception",
         "Le bilan éco-responsable"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le greenwashing met en avant de fausses qualités écologiques pour séduire les consommateurs."
     },
     {
       "q": "Quel jour symbolique de l'année marque le moment où l'humanité a consommé l'ensemble des ressources que la Terre peut régénérer en un an ?",
@@ -660,7 +725,8 @@
         "Le jour de la Terre",
         "Le sommet de l'environnement"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le jour du dépassement mondial tombe désormais en général fin juillet ou début août."
     },
     {
       "q": "Quelle date est consacrée chaque année à la 'Journée Mondiale de la Terre' depuis 1970 ?",
@@ -670,7 +736,8 @@
         "Le 22 avril",
         "Le 5 juin"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le Jour de la Terre est né aux États-Unis le 22 avril 1970 ; il est aujourd'hui célébré dans le monde entier."
     },
     {
       "q": "Comment appelle-t-on le nettoyage manuel citoyen des plages, forêts ou rivières pour ramasser les déchets jetés ?",
@@ -680,7 +747,8 @@
         "Une battue écologique",
         "Un éco-chantier"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les World Cleanup Days mobilisent chaque année des millions de bénévoles dans le monde."
     },
     {
       "q": "Quel terme suédois désigne l'activité sportive combinant la course à pied et le ramassage des déchets ?",
@@ -690,7 +758,8 @@
         "L'éco-running",
         "Le trail vert"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le plogging, né en Suède vers 2016, vient de « plocka upp » (ramasser) et de « jogging »."
     },
     {
       "q": "Quelle méthode agricole naturelle s'inspire des écosystèmes sauvages pour créer des cultures durables et autonomes ?",
@@ -700,7 +769,8 @@
         "L'agriculture intensive",
         "La monoculture"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La permaculture a été théorisée dans les années 1970 par les Australiens Bill Mollison et David Holmgren."
     },
     {
       "q": "Comment s'appelle l'intégration d'arbres et d'arbustes dans les champs agricoles pour protéger les sols et la biodiversité ?",
@@ -710,7 +780,8 @@
         "L'agroforesterie",
         "La permaculture"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les arbres plantés dans les champs protègent du vent, retiennent l'eau et abritent les oiseaux."
     },
     {
       "q": "Comment appelle-t-on l'usure de la roche et du sol causée par le vent, la pluie, la glace ou l'action humaine ?",
@@ -720,7 +791,8 @@
         "La tectonique",
         "La sédimentation"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Grand Canyon a été creusé par l'érosion du fleuve Colorado pendant des millions d'années."
     },
     {
       "q": "Quel type de roche se forme par le refroidissement et la solidification du magma ou de la lave ?",
@@ -730,7 +802,8 @@
         "Une roche métamorphique",
         "Une roche calcaire"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le granite (refroidi en profondeur) et le basalte (refroidi en surface) sont des roches magmatiques."
     },
     {
       "q": "Quel type de roche est issu de l'accumulation et du tassement de sédiments au fond des eaux sur des millions d'années ?",
@@ -740,7 +813,8 @@
         "Une roche sédimentaire",
         "Une roche plutonique"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le calcaire et le grès sont des roches sédimentaires ; on y trouve souvent des fossiles."
     },
     {
       "q": "Comment appelle-t-on les plaques rigides de la lithosphère terrestre qui bougent à la surface du manteau terrestre ?",
@@ -750,7 +824,8 @@
         "Les failles géologiques",
         "Les boucliers continentaux"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les plaques se déplacent de quelques centimètres par an, à peu près à la vitesse de pousse des ongles."
     },
     {
       "q": "Quel instrument enregistre les vibrations du sol causées par un séisme ou un tremblement de terre ?",
@@ -760,7 +835,8 @@
         "Un baromètre",
         "Un hygromètre"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le sismographe enregistre les vibrations du sol sous forme de courbe : le sismogramme."
     },
     {
       "q": "Quelle échelle de magnitude mesure la quantité d'énergie libérée par un séisme ?",
@@ -770,7 +846,8 @@
         "L'échelle de Beaufort",
         "L'échelle de Mohs"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'échelle de Richter est logarithmique : un séisme de magnitude 7 libère environ 32 fois plus d'énergie qu'un 6."
     },
     {
       "q": "Quelle échelle météorologique mesure la force du vent en 13 degrés (de 0 à 12) ?",
@@ -780,7 +857,8 @@
         "L'échelle de Beaufort",
         "L'échelle de Saffir-Simpson"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "L'échelle de Beaufort va du calme plat (0) à l'ouragan (12), au-delà de 118 km/h."
     },
     {
       "q": "Comment appelle-t-on une vague géante provoquée par un séisme ou un glissement de terrain sous-marin ?",
@@ -790,7 +868,8 @@
         "Un raz-de-marée thermique",
         "Une marée d'équinoxe"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Tsunami signifie « vague de port » en japonais ; en pleine mer, la vague est presque invisible."
     },
     {
       "q": "Quel phénomène lumineux féerique se produit dans le ciel des régions polaires lorsque des particules solaires frappent la haute atmosphère ?",
@@ -800,7 +879,8 @@
         "Un rayon vert",
         "Une aurore polaire (boréale ou australe)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Les aurores sont boréales au nord et australes au sud ; elles sont surtout vertes à cause de l'oxygène."
     },
     {
       "q": "Quel est le plus grand désert chaud du monde en superficie ?",
@@ -810,7 +890,8 @@
         "Le désert du Kalahari",
         "Le désert de Gobi"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le Sahara couvre environ 9 millions de km², presque la taille des États-Unis."
     },
     {
       "q": "Quel désert d'Amérique du Sud situé au Chili est considéré comme le plus sec de la planète ?",
@@ -820,17 +901,19 @@
         "Le désert du Colorado",
         "Le Sahara"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Certaines stations météo de l'Atacama n'ont jamais enregistré de pluie ; la NASA y teste ses rovers martiens."
     },
     {
-      "q": "Quel est le plus long fleuve du monde, serpentant à travers l'Amérique du Sud ?",
+      "q": "Quel fleuve d'Amérique du Sud, au coude-à-coude avec le Nil pour le titre du plus long, est de loin le plus puissant du monde par son débit ?",
       "choices": [
         "L'Amazone",
         "Le Yangtsé",
         "Le Nil",
         "Le Mississippi"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'Amazone déverse environ 20 % de toute l'eau douce qui arrive dans les océans."
     },
     {
       "q": "Quel est le plus grand lac d'eau douce du monde en volume, contenant environ 20 % de l'eau douce liquide de la planète ?",
@@ -840,7 +923,8 @@
         "Le lac Victoria",
         "Le lac Supérieur"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le lac Baïkal, en Sibérie, est le plus profond du monde, à plus de 1 600 m."
     },
     {
       "q": "Quel est le sommet le plus élevé du monde au-dessus du niveau de la mer, situé dans l'Himalaya (8 848 m) ?",
@@ -850,7 +934,8 @@
         "L'Everest",
         "Le Mont Blanc"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le sommet de l'Everest se trouve à la frontière entre le Népal et la Chine ; il a été atteint pour la première fois en 1953."
     },
     {
       "q": "Quel est le sommet le plus haut de la chaîne des Alpes et d'Europe occidentale (4 808 m) ?",
@@ -860,7 +945,8 @@
         "Le Mont Rose",
         "Le Mont Blanc"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "L'altitude du mont Blanc varie de quelques mètres selon l'épaisseur de la neige à son sommet."
     },
     {
       "q": "Quel nom porte la chaîne de montagnes s'étendant tout le long de la côte ouest de l'Amérique du Sud ?",
@@ -870,7 +956,8 @@
         "Les Montagnes Rocheuses",
         "L'Himalaya"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La cordillère des Andes mesure environ 7 000 km : c'est la plus longue chaîne de montagnes émergée du monde."
     },
     {
       "q": "Comment appelle-t-on un arbre qui perd toutes ses feuilles chaque année à l'automne ?",
@@ -880,7 +967,8 @@
         "Un conifère",
         "Un arbre persistant"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le chêne, le hêtre et l'érable perdent leurs feuilles à l'automne pour économiser l'eau l'hiver."
     },
     {
       "q": "Quel est le groupe d'animaux le plus diversifié et le plus abondant sur Terre en nombre d'espèces connues ?",
@@ -890,7 +978,8 @@
         "Les insectes",
         "Les mammifères"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "On a décrit environ un million d'espèces d'insectes, soit plus de la moitié des espèces animales connues."
     },
     {
       "q": "Comment appelle-t-on le sommeil hivernal profond et prolongé chez certains animaux comme la marmotte ou le lérot ?",
@@ -900,7 +989,8 @@
         "L'estivation",
         "La diapause"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Pendant l'hibernation, la température et le rythme cardiaque de la marmotte chutent fortement."
     },
     {
       "q": "Comment appelle-t-on la léthargie estivale observée chez certains animaux pour résister aux fortes chaleurs et à la sécheresse ?",
@@ -910,7 +1000,8 @@
         "L'engourdissement",
         "L'hibernation"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Certains escargots et poissons des marais s'enferment dans la boue ou leur coquille pour survivre à la sécheresse."
     },
     {
       "q": "Quel terme scientifique désigne la science qui étudie le comportement des animaux dans leur milieu naturel ?",
@@ -920,7 +1011,8 @@
         "L'écologie",
         "La zoologie"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Konrad Lorenz, pionnier de l'éthologie, a reçu le prix Nobel en 1973 pour ses travaux sur les oies."
     },
     {
       "q": "Quel terme scientifique désigne la science qui étudie les oiseaux ?",
@@ -930,7 +1022,8 @@
         "L'entomologie",
         "L'ornithologie"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le mot vient du grec ornis, oiseau ; les ornithologues baguent les oiseaux pour suivre leurs migrations."
     },
     {
       "q": "Quel terme scientifique désigne la science qui étudie les insectes ?",
@@ -940,7 +1033,8 @@
         "L'ornithologie",
         "La mycologie"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'entomologie vient du grec entomon, insecte ; Jean-Henri Fabre en est un célèbre représentant."
     },
     {
       "q": "Quel terme scientifique désigne la science qui étudie les champignons ?",
@@ -950,7 +1044,8 @@
         "La mycologie",
         "L'entomologie"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La mycologie vient du grec mukês, champignon ; le pharmacien peut aider à identifier les champignons cueillis."
     },
     {
       "q": "Quel terme scientifique désigne la science qui étudie les poissons ?",
@@ -960,7 +1055,8 @@
         "L'éthologie",
         "L'herpétologie"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'ichtyologie vient du grec ikhthus, poisson."
     },
     {
       "q": "Quel gaz toxique incolore produit par la combustion incomplète (ex: chaudière mal réglée) est surnommé le tueur silencieux ?",
@@ -970,7 +1066,8 @@
         "Le méthane",
         "Le dioxyde de carbone (CO2)"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le monoxyde de carbone ne se voit pas et ne se sent pas : un détecteur est indispensable."
     },
     {
       "q": "Quelle organisation non gouvernementale environnementale internationale est célèbre pour ses actions choc en mer avec le navire Rainbow Warrior ?",
@@ -980,7 +1077,8 @@
         "Greenpeace",
         "WWF"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le Rainbow Warrior a été coulé en 1985 par les services secrets français en Nouvelle-Zélande."
     },
     {
       "q": "Quel biome froid du grand Nord arctique est caractérisé par une végétation rase (mousses, lichens) et l'absence d'arbres géants ?",
@@ -990,7 +1088,8 @@
         "La pampa",
         "La steppe"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Dans la toundra, le sol reste gelé en profondeur toute l'année, ce qui empêche les arbres de pousser."
     },
     {
       "q": "Quel biome de forêt boréale de conifères s'étend au sud de la toundra à travers la Russie et le Canada ?",
@@ -1000,7 +1099,8 @@
         "La savane",
         "La taïga"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La taïga est la plus grande forêt du monde ; elle abrite des ours, des loups et des élans."
     },
     {
       "q": "Comment s'appelle le plus grand mammifère carnivore terrestre vivant dans les régions arctiques ?",
@@ -1010,7 +1110,8 @@
         "Le loup arctique",
         "Le grizzly"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'ours polaire peut peser plus de 600 kg ; sa peau est noire sous son pelage transparent."
     },
     {
       "q": "Quel cétacé à dents des mers froides est surnommé 'licorne des mers' en raison de sa longue défense torsadée ?",
@@ -1020,7 +1121,8 @@
         "Le lemming",
         "Le narval"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La « corne » du narval est en fait une dent qui peut mesurer près de 3 mètres."
     },
     {
       "q": "Comment appelle-t-on la transformation progressive de terres fertiles en désert sous l'effet de la sécheresse et des activités humaines ?",
@@ -1030,7 +1132,8 @@
         "La surchauffe",
         "La désertification"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La désertification menace surtout la bande du Sahel, au sud du Sahara."
     },
     {
       "q": "Comment appelle-t-on la culture de plantes directement dans de l'eau enrichie en sels minéraux, sans utiliser de terre ?",
@@ -1040,17 +1143,19 @@
         "La jachère",
         "L'agroforesterie"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'hydroponie permet de cultiver hors-sol en consommant beaucoup moins d'eau."
     },
     {
-      "q": "Quel est le type de pollution lumineuse causé par un excès d'éclairage artificiel nocturne gênant la faune et les astronomes ?",
+      "q": "Comment appelle-t-on l'excès d'éclairage artificiel nocturne qui gêne la faune et les astronomes ?",
       "choices": [
         "Le halo urbain",
         "La pollution visuelle",
         "La pollution électromagnétique",
         "La pollution lumineuse"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La pollution lumineuse désoriente les oiseaux migrateurs et les insectes ; elle empêche de voir les étoiles en ville."
     },
     {
       "q": "Quel rapace nocturne possède des aigrettes de plumes sur la tête ressemblant à des oreilles, contrairement à la chouette ?",
@@ -1060,7 +1165,8 @@
         "L'effraie",
         "Le hibou"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le hibou a des aigrettes en forme d'oreilles ; la chouette a la tête ronde."
     }
   ]
 }

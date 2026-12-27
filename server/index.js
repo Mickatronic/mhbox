@@ -72,7 +72,11 @@ function mountRoutes({ sessionMiddleware, sessionForHandshake }) {
       return res.json(require('./games/timesup').allPacks().map(p => ({ name: p.name, tags: p.tags, count: p.cards.length })));
     }
     if (!/^[a-z]+$/.test(req.params.gameType)) return res.json([]);
-    res.json(loadPacks(req.params.gameType).map(p => ({ name: p.name, tags: p.data.tags || [] })));
+    const icon = req.params.gameType === 'quizduel' ? require('./games/quizduel').themeIcon : null;
+    res.json(loadPacks(req.params.gameType).map(p => ({
+      name: p.name, tags: p.data.tags || [],
+      ...(icon ? { icon: icon(p), count: (p.data.questions || []).length } : {}),
+    })));
   });
 
   // Erreur imprévue dans une route (ex. base indisponible) : réponse 500 propre, sans planter.

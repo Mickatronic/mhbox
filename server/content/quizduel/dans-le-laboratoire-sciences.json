@@ -1,5 +1,6 @@
 {
   "name": "Dans le laboratoire (sciences)",
+  "icon": "🧪",
   "tags": [
     "sciences",
     "thème",
@@ -19,7 +20,8 @@
         "Ag",
         "Au"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le symbole Au vient du latin aurum ; l'or est si malléable qu'un gramme peut être étiré en un fil de plusieurs kilomètres."
     },
     {
       "q": "Quel est le symbole chimique de l'argent ?",
@@ -29,7 +31,8 @@
         "Ar",
         "Au"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Ag vient du latin argentum ; l'argent est le meilleur conducteur d'électricité parmi les métaux."
     },
     {
       "q": "Quelle est la formule chimique de la molécule d'eau ?",
@@ -39,7 +42,8 @@
         "NaCl",
         "O2"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Une molécule d'eau compte deux atomes d'hydrogène liés à un atome d'oxygène."
     },
     {
       "q": "Quel gaz, indispensable à notre respiration, compose environ 21% de l'air ambiant ?",
@@ -49,7 +53,8 @@
         "L'oxygène (Dioxygène)",
         "L'azote"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "L'air contient environ 78 % d'azote, 21 % d'oxygène et 1 % d'autres gaz, comme l'argon."
     },
     {
       "q": "Quel gaz très léger donne une voix très aiguë lorsqu'on en inhale dans un ballon ?",
@@ -59,7 +64,8 @@
         "L'hydrogène",
         "L'hélium"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le son se propage plus vite dans l'hélium que dans l'air, ce qui rend la voix aiguë (à ne pas faire, c'est dangereux)."
     },
     {
       "q": "Quel est le nom scientifique du sel de table que l'on met dans nos plats ?",
@@ -69,7 +75,8 @@
         "Le chlorure de sodium (NaCl)",
         "Le sulfate de cuivre"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le chlorure de sodium associe un atome de sodium (Na) et un atome de chlore (Cl)."
     },
     {
       "q": "Quel est l'élément chimique le plus abondant dans l'Univers ?",
@@ -79,17 +86,19 @@
         "L'hydrogène",
         "Le carbone"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "L'hydrogène représente environ 74 % de la matière visible de l'Univers ; c'est le carburant des étoiles."
     },
     {
-      "q": "Quel élément chimique noir forme aussi bien le graphite des crayons de papier que le diamant ?",
+      "q": "Quel élément chimique forme aussi bien le graphite des crayons de papier que le diamant ?",
       "choices": [
         "Le carbone",
         "Le plomb",
         "Le silicium",
         "Le soufre"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Dans le graphite, les atomes de carbone sont en couches qui glissent ; dans le diamant, ils forment un réseau très rigide."
     },
     {
       "q": "Quel gaz les plantes absorbent-elles pour réaliser la photosynthèse sous la lumière du Soleil ?",
@@ -99,7 +108,8 @@
         "L'azote (N2)",
         "L'ozone (O3)"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les plantes absorbent le CO2 et rejettent du dioxygène grâce à la photosynthèse."
     },
     {
       "q": "Comment appelle-t-on la transformation d'un liquide en gaz (comme l'eau bouillante qui devient vapeur) ?",
@@ -109,7 +119,8 @@
         "La vaporisation (ou évaporation)",
         "La fusion"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "L'évaporation se fait à la surface à toute température ; l'ébullition se produit dans tout le liquide à 100 °C pour l'eau."
     },
     {
       "q": "Qui a formulé la théorie de la relativité générale et la célèbre équation E=mc² ?",
@@ -119,7 +130,8 @@
         "Isaac Newton",
         "Niels Bohr"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Einstein a publié la relativité restreinte (et E = mc²) en 1905, puis la relativité générale en 1915."
     },
     {
       "q": "Quel physicien a découvert les lois de la gravitation en voyant tomber une pomme d'un arbre ?",
@@ -129,7 +141,8 @@
         "Isaac Newton",
         "Galilée"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "L'histoire de la pomme est peut-être embellie, mais Newton l'a lui-même racontée à la fin de sa vie."
     },
     {
       "q": "Quelle est la vitesse approximative de la lumière dans le vide ?",
@@ -139,7 +152,8 @@
         "1 000 km par heure",
         "150 000 km par seconde"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La lumière parcourt environ 300 000 km par seconde : elle met à peu près 8 minutes pour venir du Soleil."
     },
     {
       "q": "Quel savant italien a défendu l'héliocentrisme en affirmant que 'Et pourtant, elle tourne' ?",
@@ -149,7 +163,8 @@
         "Copernic",
         "Galilée"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La phrase « Et pourtant, elle tourne » est probablement une légende ; Galilée a dû renier ses idées en 1633."
     },
     {
       "q": "Quelle force invisible attire les objets vers le centre de la Terre et nous empêche de flotter ?",
@@ -159,7 +174,8 @@
         "La force centrifuge",
         "La gravité (ou pesanteur)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La pesanteur donne aux objets une accélération d'environ 9,8 m/s² à la surface de la Terre."
     },
     {
       "q": "Comment appelle-t-on une unité de mesure de la température utilisée dans les pays anglophones ?",
@@ -169,7 +185,8 @@
         "Le Kelvin",
         "Le Pascal"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Sur l'échelle Fahrenheit, l'eau gèle à 32 °F et bout à 212 °F ; elle est utilisée surtout aux États-Unis."
     },
     {
       "q": "À quelle température l'eau douce gèle-t-elle et devient-elle de la glace sous pression normale ?",
@@ -179,7 +196,8 @@
         "10 °C",
         "100 °C"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'eau salée gèle à une température plus basse que l'eau douce : c'est pourquoi on sale les routes."
     },
     {
       "q": "À quelle température l'eau douce se met-elle à bouillir sous pression atmosphérique normale ?",
@@ -189,7 +207,8 @@
         "120 °C",
         "100 °C"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "En altitude, la pression est plus faible et l'eau bout en dessous de 100 °C."
     },
     {
       "q": "Quel type d'énergie est produite par la force du vent à l'aide de pales qui tournent ?",
@@ -199,7 +218,8 @@
         "L'énergie éolienne",
         "L'énergie solaire"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les éoliennes transforment l'énergie du vent en électricité grâce à un générateur placé dans la nacelle."
     },
     {
       "q": "Quel ingénieur d'origine serbe est célèbre pour ses travaux révolutionnaires sur le courant alternatif ?",
@@ -209,7 +229,8 @@
         "Thomas Edison",
         "James Watt"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Nikola Tesla a développé le courant alternatif ; l'unité de champ magnétique, le tesla, porte son nom."
     },
     {
       "q": "Combien de planètes principales compte officiellement notre système solaire (depuis la réclassification de Pluton) ?",
@@ -219,7 +240,8 @@
         "8",
         "10"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "En 2006, Pluton a été reclassée planète naine : le système solaire compte désormais 8 planètes."
     },
     {
       "q": "Quelle est la plus grande planète de notre système solaire ?",
@@ -229,7 +251,8 @@
         "Neptune",
         "La Terre"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Jupiter est si grande que plus de 1 300 Terres pourraient tenir à l'intérieur."
     },
     {
       "q": "Quelle planète surnommée 'la planète rouge' fascine les scientifiques pour ses rovers d'exploration ?",
@@ -239,7 +262,8 @@
         "Jupiter",
         "Mercure"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Mars doit sa couleur rouge à l'oxyde de fer, c'est-à-dire de la rouille, présent dans son sol."
     },
     {
       "q": "Quelle est la planète la plus proche du Soleil ?",
@@ -249,7 +273,8 @@
         "Mars",
         "La Terre"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Mercure fait le tour du Soleil en 88 jours seulement ; elle n'a pas d'atmosphère pour retenir la chaleur."
     },
     {
       "q": "Quelle planète géante gazeuse est célèbre pour ses magnifiques anneaux très visibles ?",
@@ -259,7 +284,8 @@
         "Uranus",
         "Neptune"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les anneaux de Saturne sont faits de milliards de morceaux de glace et de roche."
     },
     {
       "q": "Combien de temps la Terre met-elle pour faire un tour complet autour du Soleil ?",
@@ -269,7 +295,8 @@
         "24 heures",
         "30 jours"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La Terre met environ 365,25 jours à faire le tour du Soleil, d'où une année bissextile tous les 4 ans."
     },
     {
       "q": "Combien de temps la Terre met-elle pour faire une rotation complète sur elle-même ?",
@@ -279,7 +306,8 @@
         "7 jours",
         "24 heures (1 jour)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La Terre tourne sur elle-même en environ 24 heures : c'est ce qui crée l'alternance du jour et de la nuit."
     },
     {
       "q": "Comment appelle-t-on l'astre rocheux qui tourne en orbite autour de la Terre ?",
@@ -289,7 +317,8 @@
         "Phobos",
         "Europe"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La Lune se trouve à environ 384 000 km de la Terre et nous montre toujours la même face."
     },
     {
       "q": "Quel cosmonaute soviétique est le premier homme à être allé dans l'Espace en 1961 ?",
@@ -299,17 +328,19 @@
         "Thomas Pesquet",
         "Buzz Aldrin"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le 12 avril 1961, Gagarine a fait un tour de la Terre en 108 minutes à bord de Vostok 1."
     },
     {
-      "q": "Quel astronautes américain est le premier homme à avoir posé le pied sur la Lune en 1969 ?",
+      "q": "Quel astronaute américain est le premier homme à avoir posé le pied sur la Lune en 1969 ?",
       "choices": [
         "Neil Armstrong",
         "Buzz Aldrin",
         "Iouri Gagarine",
         "John Glenn"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Neil Armstrong a posé le pied sur la Lune le 21 juillet 1969 (heure française) lors de la mission Apollo 11."
     },
     {
       "q": "Sous quel acronyme à 3 lettres désigne-t-on la molécule en forme de double hélice qui contient notre code génétique ?",
@@ -319,7 +350,8 @@
         "L'ATP",
         "L'ORL"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La double hélice de l'ADN a été décrite en 1953 par Watson et Crick, grâce aux images de Rosalind Franklin."
     },
     {
       "q": "Quel processus permet aux plantes vertes de fabriquer leur nourriture grâce à la lumière du Soleil ?",
@@ -329,7 +361,8 @@
         "La germination",
         "La fermentation"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La photosynthèse transforme l'eau et le CO2 en sucre et en oxygène grâce à l'énergie de la lumière."
     },
     {
       "q": "Quel naturaliste britannique a élaboré la théorie de l'évolution par la sélection naturelle ?",
@@ -339,7 +372,8 @@
         "Gregor Mendel",
         "Charles Darwin"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Darwin a publié L'Origine des espèces en 1859, après son voyage autour du monde à bord du Beagle."
     },
     {
       "q": "Comment s'appelle l'appareil optique muni de lentilles qui permet d'observer l'infiniment petit (cellules, bactéries) ?",
@@ -349,7 +383,8 @@
         "Un microscope",
         "Un périscope"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le microscope optique grossit jusqu'à environ 1 000 fois ; le microscope électronique va bien au-delà."
     },
     {
       "q": "Comment s'appelle l'appareil d'observation utilisé par les astronomes pour regarder les étoiles et galaxies ?",
@@ -359,7 +394,8 @@
         "Un télescope (ou lunette astronomique)",
         "Un binoculaire"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La lunette utilise des lentilles, le télescope des miroirs ; Galilée a tourné sa lunette vers le ciel en 1609."
     },
     {
       "q": "Comment s'appelle la matière verte contenue dans les feuilles des plantes qui capte la lumière ?",
@@ -369,7 +405,8 @@
         "La carotène",
         "La sève"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La chlorophylle absorbe surtout le rouge et le bleu et renvoie le vert : c'est pour cela que les feuilles sont vertes."
     },
     {
       "q": "Quel type d'organisme unicellulaire microscopique peut être neutralisé par des antibiotiques ?",
@@ -379,7 +416,8 @@
         "Les champignons",
         "Les virus"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les antibiotiques agissent sur les bactéries, mais pas sur les virus comme ceux de la grippe ou du rhume."
     },
     {
       "q": "Quelle scientifique d'origine polonaise a reçu deux prix Nobel pour ses travaux sur la radioactivité (radium et polonium) ?",
@@ -389,7 +427,8 @@
         "Irène Joliot-Curie",
         "Rosalind Franklin"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Marie Curie a découvert le polonium (nommé d'après la Pologne) et le radium avec Pierre Curie."
     },
     {
       "q": "Quel moine botaniste est considéré comme le père fondateur de la génétique grâce à ses expériences sur les petits pois ?",
@@ -399,7 +438,8 @@
         "Alexander Fleming",
         "Gregor Mendel"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "En croisant des petits pois, Mendel a découvert les lois de l'hérédité, reconnues seulement après sa mort."
     },
     {
       "q": "Comment s'appelle la chenille lorsqu'elle s'enferme dans un cocon avant de devenir un papillon ?",
@@ -409,17 +449,19 @@
         "Un asticot",
         "Une chrysalide (ou nymphe)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Dans la chrysalide, le corps de la chenille se réorganise entièrement pour devenir un papillon."
     },
     {
-      "q": "Quel ingénieur américain a inventé la première ampoule électrique à filament incandesciste commercialisable ?",
+      "q": "Quel ingénieur américain a inventé la première ampoule électrique à filament incandescent commercialisable ?",
       "choices": [
         "Alexander Graham Bell",
         "Benjamin Franklin",
         "Thomas Edison",
         "Nikola Tesla"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Edison a breveté en 1879 une ampoule à filament durable ; d'autres inventeurs comme Swan y travaillaient aussi."
     },
     {
       "q": "Quel savant américain s'est illustré en faisant voler un cerf-volant sous un orage pour étudier la foudre ?",
@@ -429,7 +471,8 @@
         "James Watt",
         "Michael Faraday"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'expérience de Franklin, vers 1752, a montré que la foudre est électrique ; il a ensuite inventé le paratonnerre."
     },
     {
       "q": "Quel inventeur d'origine écossaise a déposé le brevet du téléphone en 1876 ?",
@@ -439,7 +482,8 @@
         "Alexander Graham Bell",
         "Guglielmo Marconi"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Bell a déposé son brevet du téléphone en 1876, quelques heures avant son concurrent Elisha Gray."
     },
     {
       "q": "Quel mathématicien antique s'est écrié 'Eurêka !' dans son bain en découvrant la poussée des liquides ?",
@@ -449,7 +493,8 @@
         "Thalès",
         "Euclide"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Selon la légende, Archimède a compris en entrant dans son bain qu'un corps immergé déplace un volume d'eau égal au sien."
     },
     {
       "q": "Quel théorème géométrique célèbre affirme que dans un triangle rectangle : a² + b² = c² ?",
@@ -459,7 +504,8 @@
         "Le théorème d'Archimède",
         "Le théorème de Thalès"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le théorème de Pythagore relie les côtés d'un triangle rectangle : l'hypoténuse au carré égale la somme des carrés des deux autres côtés."
     },
     {
       "q": "Combien vaut approximativement le nombre mathématique Pi (π) utilisé pour calculer le périmètre d'un cercle ?",
@@ -469,7 +515,8 @@
         "3,14",
         "1,61"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Pi est un nombre infini qui ne se répète jamais : 3,14159… On le fête le 14 mars (3/14 à l'américaine)."
     },
     {
       "q": "Quel instrument de laboratoire en verre gradué en forme de cône sert à mélanger des liquides chimiques ?",
@@ -479,7 +526,8 @@
         "Un erlenmeyer",
         "Une éprouvette"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "L'erlenmeyer doit son nom au chimiste allemand Emil Erlenmeyer ; sa forme évite les éclaboussures."
     },
     {
       "q": "Quel instrument de laboratoire en forme de petit tube vertical gradué sert à mesurer un volume précis de liquide ?",
@@ -489,7 +537,8 @@
         "Un erlenmeyer",
         "Un entonnoir"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'éprouvette graduée mesure un volume de liquide plus précisément qu'un bécher."
     },
     {
       "q": "Quel petit bec à gaz produit une flamme dans les laboratoires de chimie pour chauffer des tubes à essai ?",
@@ -499,7 +548,8 @@
         "Un briquet",
         "Un chalumeau"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le bec Bunsen, perfectionné par Robert Bunsen vers 1855, mélange gaz et air pour une flamme très chaude."
     },
     {
       "q": "Quel est le pH d'une solution neutre comme l'eau pure à 25°C ?",
@@ -509,7 +559,8 @@
         "0",
         "7"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Une solution de pH inférieur à 7 est acide, supérieur à 7 basique ; le citron a un pH d'environ 2."
     },
     {
       "q": "Comment appelle-t-on la roche en fusion liquide située sous la surface de la Terre avant qu'elle ne sorte du volcan ?",
@@ -519,7 +570,8 @@
         "La lave",
         "Le magma"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le magma s'accumule dans des chambres magmatiques à plusieurs kilomètres sous le volcan."
     },
     {
       "q": "Comment s'appelle le magma une fois qu'il a jailli du volcan et qu'il coule à l'air libre ?",
@@ -529,17 +581,19 @@
         "La pierre ponce",
         "La lave"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La lave peut dépasser 1 000 °C quand elle sort du volcan."
     },
     {
-      "q": "Sur quelle échelle graduée de 1 à 9 (ou plus) mesure-t-on la magnitude et la puissance des séismes (tremblements de terre) ?",
+      "q": "Quelle échelle, créée en 1935, est la plus connue pour exprimer la magnitude des séismes ?",
       "choices": [
         "L'échelle de Richter",
         "L'échelle de Beaufort",
         "L'échelle de Mercalli",
         "L'échelle de Fujita"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'échelle de Richter, créée en 1935, est ouverte ; chaque degré correspond à environ 32 fois plus d'énergie."
     },
     {
       "q": "Quelle échelle mesure la force des vents en mer et sur terre de 0 à 12 ?",
@@ -549,7 +603,8 @@
         "L'échelle de Richter",
         "L'échelle de Scoville"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'échelle de Beaufort, inventée par un amiral britannique en 1805, va du calme (0) à l'ouragan (12)."
     },
     {
       "q": "Quel phénomène lumineux magnifique aux teintes vertes et violettes se produit dans le ciel des zones polaires ?",
@@ -559,7 +614,8 @@
         "Un arc-en-ciel nocturne",
         "Une éclipse solaire"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les aurores polaires naissent quand les particules du vent solaire frappent la haute atmosphère."
     },
     {
       "q": "Quel phénomène céleste se produit lorsque la Lune passe exactement entre la Terre et le Soleil ?",
@@ -569,17 +625,19 @@
         "Une pluie de météores",
         "Une éclipse lunaire"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Une éclipse totale de Soleil ne dure que quelques minutes en un point donné."
     },
     {
-      "q": "Quel minerai est le matériau le plus dur de la Terre, capable de rayer tous les autres ?",
+      "q": "Quel minéral naturel est le plus dur de la Terre, capable de rayer tous les autres ?",
       "choices": [
         "Le diamant",
         "Le quartz",
         "Le corindon (rubis)",
         "Le rubis"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le diamant est le minéral naturel le plus dur : il est noté 10 sur l'échelle de Mohs."
     },
     {
       "q": "Comment s'appelle le supercontinent unique qui regroupait toutes les terres émergées il y a 250 millions d'années ?",
@@ -589,7 +647,8 @@
         "La Lauragie",
         "L'Atlantide"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La Pangée s'est fragmentée il y a environ 200 millions d'années ; les continents continuent de dériver."
     },
     {
       "q": "Quel type de roche se forme par le refroidissement de la lave ou du magma liquide ?",
@@ -599,7 +658,8 @@
         "Les roches métamorphiques",
         "Les roches magmatiques (ou volcaniques)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le granite (refroidi lentement en profondeur) et le basalte (refroidi en surface) sont des roches magmatiques."
     },
     {
       "q": "Comment appelle-t-on l'étude et le déchiffrage des fossiles pour comprendre la vie ancienne sur Terre ?",
@@ -609,7 +669,8 @@
         "L'anthropologie",
         "La paléontologie"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La paléontologie étudie les fossiles, comme ceux des dinosaures, pour reconstituer l'histoire de la vie."
     },
     {
       "q": "En informatique, de quel chiffre binaire est composée la plus petite unité d'information (le bit) ?",
@@ -619,7 +680,8 @@
         "Des A et des B",
         "Des 0 et des 1"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Un bit vaut 0 ou 1 : c'est le langage de base de tous les ordinateurs."
     },
     {
       "q": "Combien de bits y a-t-il dans un 'octet' (ou 'byte' en anglais) ?",
@@ -629,7 +691,8 @@
         "16 bits",
         "10 bits"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Un octet compte 8 bits, ce qui permet de coder 256 valeurs différentes."
     },
     {
       "q": "Quel scientifique britannique est considéré comme le père de l'informatique moderne et a décrypté la machine Enigma ?",
@@ -639,7 +702,8 @@
         "Bill Gates",
         "Tim Berners-Lee"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Alan Turing a contribué à casser le code Enigma ; le prix Turing est le « Nobel » de l'informatique."
     },
     {
       "q": "Quel britannique a inventé le 'World Wide Web' (le Web / WWW) au CERN en 1989 ?",
@@ -649,7 +713,8 @@
         "Bill Gates",
         "Steve Jobs"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Tim Berners-Lee a créé le Web en 1989 au CERN, près de Genève, pour partager des documents entre chercheurs."
     },
     {
       "q": "Comment s'appelle le composant électronique principal considéré comme le 'cerveau' d'un ordinateur ?",
@@ -659,7 +724,8 @@
         "Le processeur (CPU)",
         "La mémoire RAM"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le processeur exécute des milliards d'opérations par seconde ; sa vitesse se mesure en gigahertz."
     },
     {
       "q": "Quel est le premier satellite artificiel envoyé dans l'Espace par l'URSS en 1957 ?",
@@ -669,7 +735,8 @@
         "Explorer 1",
         "Hubble"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Spoutnik 1 était une sphère de 58 cm qui émettait un simple « bip » radio."
     },
     {
       "q": "Quel rover de la NASA s'est posé sur Mars en 2021 accompagné du petit hélicoptère Ingenuity ?",
@@ -679,7 +746,8 @@
         "Perseverance",
         "Spirit"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Perseverance s'est posé dans le cratère Jezero ; Ingenuity a été le premier hélicoptère à voler sur une autre planète."
     },
     {
       "q": "Quel astronome a donné son nom au célèbre télescope spatial lancé en 1990 ?",
@@ -689,7 +757,8 @@
         "Edwin Hubble",
         "Galilée"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Edwin Hubble a montré que l'Univers est en expansion ; le télescope Hubble a été lancé en 1990."
     },
     {
       "q": "Quel gaz à effet de serre produit massivement par l'activité humaine est le principal responsable du réchauffement climatique ?",
@@ -699,7 +768,8 @@
         "Le néon",
         "L'hélium"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les activités humaines rejettent des dizaines de milliards de tonnes de CO2 par an, surtout en brûlant charbon, pétrole et gaz."
     },
     {
       "q": "Quelle couche de l'atmosphère terrestre nous protège des rayons ultraviolets (UV) néfastes du Soleil ?",
@@ -709,17 +779,19 @@
         "La stratosphère",
         "L'ionosphère"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La couche d'ozone se trouve dans la stratosphère, entre environ 15 et 35 km d'altitude."
     },
     {
-      "q": "Quel est le nom scientifique du phénomène de réfraction de la lumière du Soleil dans les gouttes de pluie ?",
+      "q": "Quel phénomène lumineux est produit par la réfraction et la réflexion de la lumière du Soleil dans les gouttes de pluie ?",
       "choices": [
         "La mirage",
         "L'effet de serre",
         "L'arc-en-ciel",
         "Le halo solaire"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La lumière blanche se décompose dans les gouttes d'eau en sept couleurs principales, du rouge au violet."
     },
     {
       "q": "Comment s'appelle l'état de la matière entre le solide et le gaz où la substance prend la forme de son récipient ?",
@@ -729,7 +801,8 @@
         "Le plasma",
         "Le fluide visqueux"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Un liquide a un volume fixe mais pas de forme propre : il épouse la forme de son récipient."
     },
     {
       "q": "Quel métal brillant est le seul métal qui reste sous forme LIQUIDE à température ambiante ?",
@@ -739,7 +812,8 @@
         "Le mercure",
         "Le zinc"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le mercure est liquide dès −39 °C ; il était autrefois utilisé dans les thermomètres."
     },
     {
       "q": "Quelle particule subatomique de charge négative gravite autour du noyau de l'atome ?",
@@ -749,7 +823,8 @@
         "L'électron",
         "Le proton"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "L'électron, découvert en 1897 par J. J. Thomson, est environ 1 800 fois plus léger qu'un proton."
     },
     {
       "q": "Quelles deux particules composent le noyau central d'un atome ?",
@@ -759,7 +834,8 @@
         "Les photons et les électrons",
         "Les quarks et les gluons"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le noyau contient presque toute la masse de l'atome mais occupe une toute petite partie de son volume."
     },
     {
       "q": "Quel animal marin très intelligent possède trois cœurs et du sang bleu ?",
@@ -769,7 +845,8 @@
         "Le requin",
         "La baleine"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La pieuvre a trois cœurs et un sang bleu, coloré par l'hémocyanine, une protéine riche en cuivre."
     },
     {
       "q": "Quel est le nom de la force qui permet aux bateaux en acier de flotter sur l'eau ?",
@@ -779,7 +856,8 @@
         "La force d'attraction",
         "La poussée d'Archimède"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Un bateau flotte car il déplace un volume d'eau dont le poids égale le sien : c'est la poussée d'Archimède."
     },
     {
       "q": "Comment appelle-t-on le petit instrument à aiguille aimantée qui indique toujours le Nord magnétique ?",
@@ -789,7 +867,8 @@
         "Un sextant",
         "Un baromètre"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'aiguille aimantée de la boussole s'aligne sur le champ magnétique terrestre ; les Chinois l'utilisaient il y a mille ans."
     },
     {
       "q": "Quel appareil mesure la pression atmosphérique pour aider à prévoir la météo ?",
@@ -799,7 +878,8 @@
         "Un thermomètre",
         "Un baromètre"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Une baisse de pression annonce souvent du mauvais temps, une hausse du beau temps."
     },
     {
       "q": "Quel appareil météo permet de mesurer la vitesse du vent ?",
@@ -809,7 +889,8 @@
         "Un pluviomètre",
         "Un baromètre"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'anémomètre à coupelles tourne plus ou moins vite selon la force du vent."
     },
     {
       "q": "Quel mathématicien français a inventé l'une des premières machines à calculer mécaniques (la Pascaline) ?",
@@ -819,7 +900,8 @@
         "Gaspard Monge",
         "Pierre de Fermat"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Blaise Pascal a inventé la Pascaline à 19 ans pour aider son père, collecteur d'impôts."
     },
     {
       "q": "Dans quelle galaxie se trouve notre planète Terre et tout le système solaire ?",
@@ -829,7 +911,8 @@
         "Andromède",
         "La Voie lactée"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La Voie lactée compte des centaines de milliards d'étoiles ; le système solaire se trouve dans l'un de ses bras."
     },
     {
       "q": "Comment s'appelle l'explosion spectaculaire d'une étoile en fin de vie ?",
@@ -839,7 +922,8 @@
         "Une supernova",
         "Une comète"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Une supernova peut briller plus qu'une galaxie entière pendant quelques semaines."
     },
     {
       "q": "Quel objet céleste d'une densité extrême possède une gravité si forte que même la lumière ne peut s'en échapper ?",
@@ -849,7 +933,8 @@
         "Une étoile à neutrons",
         "Un trou noir"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le premier « portrait » d'un trou noir a été publié en 2019 ; il se trouve au cœur de la galaxie M87."
     },
     {
       "q": "Quel mathématicien grec est considéré comme le père de la géométrie classique ?",
@@ -859,7 +944,8 @@
         "Pythagore",
         "Euclide"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Les Éléments d'Euclide, écrits vers 300 av. J.-C., ont servi de manuel de géométrie pendant plus de 2 000 ans."
     },
     {
       "q": "Quel gaz présent dans la haute atmosphère filtre les rayons UV nocifs du soleil ?",
@@ -869,17 +955,19 @@
         "L'argon",
         "Le dioxyde de carbone"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'ozone est formé de trois atomes d'oxygène ; certains gaz (CFC) l'ont détruit, d'où le « trou » au-dessus de l'Antarctique."
     },
     {
-      "q": "Combien de cœurs possède un ver de terre (lumbrifère) en moyenne ?",
+      "q": "Combien de paires d'arcs aortiques, souvent appelés « cœurs », possède un ver de terre ?",
       "choices": [
-        "Aucun cœur",
-        "5 paires de cœurs (10 cœurs)",
-        "1 seul cœur",
-        "3 cœurs"
+        "Aucune",
+        "5 paires",
+        "1 seule",
+        "3 paires"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le ver de terre a cinq paires d'arcs aortiques, des vaisseaux qui se contractent pour faire circuler son sang."
     },
     {
       "q": "Comment appelle-t-on le phénomène où l'eau passe directement de l'état solide (glace) à l'état gazeux (vapeur) ?",
@@ -889,7 +977,8 @@
         "La fusion",
         "La condensation"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "On voit la sublimation quand le givre disparaît par grand froid sans fondre, ou avec la glace carbonique."
     },
     {
       "q": "Quel scientifique français est célèbre pour avoir découvert la pasteurisation et les micro-organismes ?",
@@ -899,7 +988,8 @@
         "Antoine Lavoisier",
         "Louis Pasteur"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La pasteurisation consiste à chauffer un aliment pour détruire les microbes, sans trop modifier son goût."
     },
     {
       "q": "Quel chimiste français a énoncé la maxime : 'Rien ne se perd, rien ne se crée, tout se transforme' ?",
@@ -909,17 +999,19 @@
         "Antoine Lavoisier",
         "Joseph Proust"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Lavoisier a montré que la masse se conserve lors des réactions chimiques ; il a été guillotiné en 1794."
     },
     {
-      "q": "Quel type de lumière invsible se situe juste au-delà du rouge dans le spectre lumineux et produit de la chaleur ?",
+      "q": "Quel type de lumière invisible se situe juste au-delà du rouge dans le spectre lumineux et produit de la chaleur ?",
       "choices": [
         "L'ultraviolet",
         "Les rayons X",
         "Les rayons gamma",
         "L'infrarouge"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "L'infrarouge, découvert par William Herschel en 1800, est utilisé dans les télécommandes et les caméras thermiques."
     },
     {
       "q": "Quel type de lumière invisible provoque le bronzage (et les coups de soleil) ?",
@@ -929,7 +1021,8 @@
         "L'ultraviolet (UV)",
         "La lumière bleue"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les UVB brûlent la peau et les UVA la vieillissent : la crème solaire filtre les deux."
     },
     {
       "q": "Quel instrument de mesure sert à évaluer l'humidité contenue dans l'air ?",
@@ -939,7 +1032,8 @@
         "Un anémomètre",
         "Un altimètre"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'hygromètre mesure l'humidité de l'air ; un taux entre 40 et 60 % est conseillé dans une maison."
     },
     {
       "q": "Quel scientifique britannique a découvert la gravité et les 3 lois du mouvement ?",
@@ -949,7 +1043,8 @@
         "Robert Hooke",
         "Isaac Newton"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Newton a publié en 1687 ses trois lois du mouvement et la gravitation universelle dans les Principia."
     },
     {
       "q": "Quelle particule élémentaire de la lumière ne possède aucune masse au repos ?",
@@ -959,7 +1054,8 @@
         "Le proton",
         "Le neutron"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le photon, grain de lumière, n'a pas de masse et se déplace toujours à la vitesse de la lumière."
     },
     {
       "q": "Quel scientifique a créé le premier tableau périodique des éléments chimiques classés par masse atomique ?",
@@ -969,7 +1065,8 @@
         "Antoine Lavoisier",
         "Dmitri Mendeleïev"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Mendeleïev a publié son tableau en 1869 en laissant des cases vides pour des éléments qu'il avait prédits."
     },
     {
       "q": "Quelle particule subatomique de charge neutre se trouve dans le noyau de l'atome avec le proton ?",
@@ -979,7 +1076,8 @@
         "Le positron",
         "L'électron"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le neutron a été découvert en 1932 par James Chadwick."
     },
     {
       "q": "Quel savant grec a mesuré pour la première fois la circonférence de la Terre avec une précision étonnante dans l'Antiquité ?",
@@ -989,7 +1087,8 @@
         "Ptolémée",
         "Pythagore"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Ératosthène a comparé les ombres à Syène et à Alexandrie pour calculer la circonférence de la Terre."
     },
     {
       "q": "Comment s'appelle l'unité internationale de mesure de la force (symbolisée par 'N') ?",
@@ -999,7 +1098,8 @@
         "Le Newton",
         "Le Joule"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Un newton est à peu près la force exercée par une masse de 100 g sur Terre."
     },
     {
       "q": "Comment s'appelle l'unité de mesure de la puissance électrique (symbolisée par 'W') ?",
@@ -1009,7 +1109,8 @@
         "Le Volt",
         "Le Watt"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Une ampoule LED consomme environ 5 à 10 watts, contre 60 W pour une ancienne ampoule à incandescence."
     },
     {
       "q": "Comment s'appelle l'unité de mesure de la résistance électrique (symbolisée par Ω) ?",
@@ -1019,7 +1120,8 @@
         "L'Ohm",
         "Le Watt"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "L'ohm doit son nom au physicien allemand Georg Ohm, qui a énoncé la loi U = R × I."
     },
     {
       "q": "Quel instrument de mesure sert à évaluer l'altitude par rapport au niveau de la mer ?",
@@ -1029,7 +1131,8 @@
         "L'altimètre",
         "L'hygromètre"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "L'altimètre mesure souvent la pression de l'air, qui diminue quand on monte en altitude."
     },
     {
       "q": "Quel état de la matière ultra-chaud et ionisé compose les étoiles et le Soleil ?",
@@ -1039,7 +1142,8 @@
         "L'état gazeux",
         "L'état liquide"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le plasma est un gaz si chaud que ses atomes perdent leurs électrons ; on le trouve aussi dans les éclairs."
     },
     {
       "q": "Quel physicien a inventé le premier baromètre à mercure pour mesurer la pression de l'air en 1643 ?",
@@ -1049,7 +1153,8 @@
         "Robert Boyle",
         "Galilée"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "En 1643, Torricelli a montré que l'air pèse en retournant un tube rempli de mercure dans une cuve."
     },
     {
       "q": "Quel mammifère est le seul capable d'un vol actif et prolongé grâce à des ailes en membrane ?",
@@ -1059,7 +1164,8 @@
         "La chauve-souris",
         "Le colibri"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les chauves-souris représentent près d'un cinquième des espèces de mammifères ; les écureuils volants ne font que planer."
     }
   ]
 }

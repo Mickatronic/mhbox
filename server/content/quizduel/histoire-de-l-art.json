@@ -1,5 +1,6 @@
 {
   "name": "Histoire de l'art",
+  "icon": "🖼️",
   "tags": [
     "art",
     "thème",
@@ -19,7 +20,8 @@
         "Pablo Picasso",
         "Claude Monet"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le tableau Impression, soleil levant (1872), qui montre le port du Havre, a donné son nom au mouvement impressionniste."
     },
     {
       "q": "Quel peintre espagnol est l'auteur du chef-d'œuvre engagé 'Guernica' dénonçant la guerre ?",
@@ -29,7 +31,8 @@
         "Joan Miró",
         "Salvador Dalí"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Picasso a peint Guernica en 1937 pour le pavillon espagnol de l'Exposition internationale de Paris."
     },
     {
       "q": "Quel maître de la Renaissance italienne a peint le portrait mythique de 'La Joconde' (Mona Lisa) ?",
@@ -39,7 +42,8 @@
         "Raphaël",
         "Sandro Botticelli"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Léonard de Vinci a travaillé sur La Joconde pendant des années ; elle a été volée au Louvre en 1911 puis retrouvée."
     },
     {
       "q": "Quel artiste néerlandais passionné et tourmenté a peint 'La Nuit étoilée' et les 'Tournesols' ?",
@@ -49,7 +53,8 @@
         "Vincent van Gogh",
         "Rembrandt"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Van Gogh n'a vendu presque aucun tableau de son vivant ; il a peint environ 900 toiles en dix ans."
     },
     {
       "q": "Quel peintre hollandais surnommé le 'Maître de la lumière' a réalisé 'La Jeune Fille à la perle' ?",
@@ -59,7 +64,8 @@
         "Rembrandt",
         "Johannes Vermeer"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "On connaît seulement 35 à 37 tableaux de Vermeer, qui a passé toute sa vie à Delft."
     },
     {
       "q": "Quel génie italien a réalisé les célèbres fresques du plafond de la Chapelle Sixtine au Vatican ?",
@@ -69,7 +75,8 @@
         "Michel-Ange",
         "Caravage"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Michel-Ange se considérait avant tout comme sculpteur ; il a pourtant peint le plafond de la Sixtine en quatre ans."
     },
     {
       "q": "Quel peintre surréaliste espagnol est célèbre pour ses montres molles dans le tableau 'La Persistance de la mémoire' ?",
@@ -79,7 +86,8 @@
         "Salvador Dalí",
         "Rene Magritte"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Dalí aurait eu l'idée des montres molles en regardant fondre un camembert."
     },
     {
       "q": "Quel artiste surréaliste belge a peint une pipe accompagnée de la célèbre phrase 'Ceci n'est pas une pipe' ?",
@@ -89,7 +97,8 @@
         "Paul Delvaux",
         "James Ensor"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le tableau La Trahison des images (1929) rappelle qu'une peinture de pipe n'est pas une vraie pipe."
     },
     {
       "q": "Quel peintre expressionniste norvégien est l'auteur du tableau très célèbre 'Le Cri' ?",
@@ -99,7 +108,8 @@
         "Egon Schiele",
         "Wassily Kandinsky"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Munch a réalisé plusieurs versions du Cri, en peinture, au pastel et en lithographie."
     },
     {
       "q": "Quel peintre autrichien de l'Art nouveau est l'auteur du somptueux tableau doré 'Le Baiser' ?",
@@ -109,7 +119,8 @@
         "Gustav Klimt",
         "Oskar Kokoschka"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Klimt utilisait de vraies feuilles d'or, inspiré par les mosaïques byzantines de Ravenne."
     },
     {
       "q": "Quelle antique sculpture grecque sans bras représentant la déesse de l'amour est exposée au Musée du Louvre ?",
@@ -119,7 +130,8 @@
         "La Victoire de Samothrace",
         "Le Penseur"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La Vénus de Milo a été découverte en 1820 sur l'île de Milos, dans les Cyclades."
     },
     {
       "q": "Quelle célèbre sculpture grecque de la période hellénistique représentant une déesse ailée sans tête trône au Louvre ?",
@@ -129,7 +141,8 @@
         "La Victoire de Samothrace",
         "La Déesse de la fertilité"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La Victoire de Samothrace, haute de 2,75 m, domine l'escalier Daru du Louvre."
     },
     {
       "q": "Quel sculpteur français du XIXe siècle a créé le célèbre bronze 'Le Penseur' et 'Le Baiser' ?",
@@ -139,7 +152,8 @@
         "Camille Claudel",
         "Antoine Bourdelle"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Penseur faisait d'abord partie de La Porte de l'Enfer, inspirée de Dante."
     },
     {
       "q": "Quel artiste de la Renaissance florentine a sculpté la colossale statue en marbre blanc de 'David' ?",
@@ -149,7 +163,8 @@
         "Donatello",
         "Michel-Ange"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Michel-Ange a sculpté le David entre 1501 et 1504 dans un seul bloc de marbre ; l'original est à la Galleria dell'Accademia de Florence."
     },
     {
       "q": "Quel sculpteur du XIXe siècle est l’auteur de la statue géante 'La Liberté éclairant le monde' offerte aux États-Unis ?",
@@ -159,7 +174,8 @@
         "Gustave Eiffel",
         "Auguste Bartholdi"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Bartholdi a conçu la statue de la Liberté ; Gustave Eiffel a imaginé sa structure intérieure."
     },
     {
       "q": "Quel mouvement artistique inventé au début du XXe siècle par Picasso et Braque décompose les objets en formes géométriques ?",
@@ -169,7 +185,8 @@
         "Le Surréalisme",
         "Le Fauvisme"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le cubisme montre les objets sous plusieurs angles à la fois ; Les Demoiselles d'Avignon (1907) en annoncent les débuts."
     },
     {
       "q": "Quel mouvement artistique du milieu du XIXe siècle mené par Gustave Courbet s'attachait à peindre la réalité quotidienne sans idéalisation ?",
@@ -179,7 +196,8 @@
         "Le Classicisme",
         "Le Baroque"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Courbet a peint des scènes ordinaires en grand format, comme Un enterrement à Ornans."
     },
     {
       "q": "Quel mouvement d'avant-garde des années 1960 et 1970 avec Andy Warhol s'inspire de la culture populaire et de la publicité ?",
@@ -189,7 +207,8 @@
         "Le Dadaïsme",
         "Le Pop Art"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le pop art, né en Grande-Bretagne puis aux États-Unis, a transformé les objets de consommation en œuvres d'art."
     },
     {
       "q": "Quel peintre russe est considéré comme l'un des grands pionniers de la peinture abstraite pure ?",
@@ -199,7 +218,8 @@
         "Wassily Kandinsky",
         "Kazimir Malevitch"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Kandinsky estimait que les couleurs et les formes pouvaient toucher l'âme comme la musique."
     },
     {
       "q": "Quel peintre néerlandais est célèbre pour ses compositions abstraites en grille avec des lignes noires et des carrés de couleurs primaires ?",
@@ -209,7 +229,8 @@
         "Wassily Kandinsky",
         "Paul Klee"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les compositions de Mondrian n'utilisent que des lignes noires, du blanc et les trois couleurs primaires."
     },
     {
       "q": "Dans quel musée parisien, ancienne gare ferroviaire, peut-on admirer la plus grande collection de tableaux impressionnistes ?",
@@ -219,7 +240,8 @@
         "Le Musée d'Orsay",
         "Le Musée de l'Orangerie"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le musée d'Orsay a ouvert en 1986 dans la gare construite pour l'Exposition universelle de 1900."
     },
     {
       "q": "Dans quel célèbre bâtiment parisien d'architecture moderne conçu par Renzo Piano et Richard Rogers réside le Musée national d'Art moderne ?",
@@ -229,7 +251,8 @@
         "Le Grand Palais",
         "Le Palais de Tokyo"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Centre Pompidou, inauguré en 1977, affiche ses tuyaux colorés à l'extérieur du bâtiment."
     },
     {
       "q": "Dans quel musée new-yorkais à la façade en colimaçon blanche conçue par Frank Lloyd Wright sont exposées des œuvres d'art moderne ?",
@@ -239,7 +262,8 @@
         "Le Whitney Museum",
         "Le Metropolitan Museum of Art (Met)"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "On visite le Guggenheim de New York en suivant une longue rampe en spirale."
     },
     {
       "q": "Quel célèbre bâtiment espagnol de style art nouveau avec ses tours uniques est l'œuvre inachevée de l'architecte Antoni Gaudí à Barcelone ?",
@@ -249,7 +273,8 @@
         "La cathédrale de Séville",
         "Le Palais Güell"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Gaudí a consacré plus de 40 ans à la Sagrada Família, toujours en construction plus d'un siècle après sa mort."
     },
     {
       "q": "Quel palais royal baroque somptueux a été construit sous le règne de Louis XIV par les architectes Le Vau et Mansart ?",
@@ -259,7 +284,8 @@
         "Le Château de Fontainebleau",
         "Le Palais du Louvre"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le Vau, Mansart et le jardinier Le Nôtre ont fait de Versailles le modèle des palais européens."
     },
     {
       "q": "Quelle peintre mexicaine du XXe siècle est célèbre dans le monde entier pour ses autoportraits intenses et colorés ?",
@@ -269,7 +295,8 @@
         "Georgia O'Keeffe",
         "Tamara de Lempicka"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Frida Kahlo a peint de nombreux autoportraits, souvent après un grave accident de bus qui l'a laissée alitée."
     },
     {
       "q": "Quelle sculptrice française talentueuse fut la brillante élève et la muse d'Auguste Rodin ?",
@@ -279,7 +306,8 @@
         "Louise Bourgeois",
         "Camille Claudel"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Camille Claudel a été internée pendant trente ans ; un musée lui est consacré à Nogent-sur-Seine."
     },
     {
       "q": "Quelle peintre impressionniste américaine a fait carrière en France et a beaucoup peint la relation maternelle et l'enfance ?",
@@ -289,7 +317,8 @@
         "Berthe Morisot",
         "Suzanne Valadon"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Mary Cassatt, née à Pittsburgh, a exposé avec les impressionnistes sur invitation de Degas."
     },
     {
       "q": "Quelle artiste française est célèbre pour ses gigantesques sculptures d'araignées intitulées 'Maman' ?",
@@ -299,7 +328,8 @@
         "Marina Abramović",
         "Camille Claudel"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Maman, araignée géante de plus de 9 m, rend hommage à la mère de Louise Bourgeois, restauratrice de tapisseries."
     },
     {
       "q": "Quelle artiste franco-américaine est célèbre pour ses 'Nanas', sculptures colorées et monumentales aux formes généreuses ?",
@@ -309,7 +339,8 @@
         "Sonia Delaunay",
         "Annette Messager"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Niki de Saint Phalle a aussi créé la fontaine Stravinsky, à côté du Centre Pompidou, avec Jean Tinguely."
     },
     {
       "q": "Quelle grande période culturelle et artistique de redécouverte de l'Antiquité a fleuri en Europe entre le XIVe et le XVIe siècle ?",
@@ -319,7 +350,8 @@
         "Le Baroque",
         "Le Romantisme"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La Renaissance est née en Italie, notamment à Florence, grâce au mécénat de familles comme les Médicis."
     },
     {
       "q": "Quel style artistique dramatique et théâtral avec de forts contrastes de lumière (clair-obscur) a dominé le XVIIe siècle ?",
@@ -329,7 +361,8 @@
         "Le Neoclassicisme",
         "Le Gothique"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le baroque cherche à émouvoir avec du mouvement, des courbes et des effets spectaculaires."
     },
     {
       "q": "Quel maître baroque italien est célèbre pour ses peintures réalistes et sa maîtrise saisissante du clair-obscur ?",
@@ -339,7 +372,8 @@
         "Le Bernin",
         "Le Caravage"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le Caravage prenait souvent des gens du peuple comme modèles, même pour des scènes religieuses."
     },
     {
       "q": "Quel maître néerlandais a peint le grand tableau 'La Ronde de nuit' conservé au Rijksmuseum d'Amsterdam ?",
@@ -349,17 +383,19 @@
         "Rembrandt",
         "Rubens"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La Ronde de nuit (1642) représente une compagnie de gardes civils d'Amsterdam en mouvement."
     },
     {
-      "q": "Quel artiste français de la Renaissance est célèbre pour avoir peint les fresques de la 'Naissance de Vénus' ?",
+      "q": "Quel peintre italien de la Renaissance a peint 'La Naissance de Vénus', où la déesse sort d'une coquille Saint-Jacques ?",
       "choices": [
         "Ghirlandaio",
         "Raphaël",
         "Sandro Botticelli",
         "Fra Angelico"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Botticelli a peint La Naissance de Vénus vers 1485, sur toile, pour la famille Médicis ; elle est exposée aux Offices."
     },
     {
       "q": "Quel artiste américain de Pop Art est célèbre pour ses sérigraphies colorées de Marilyn Monroe et de boîtes de soupe Campbell's ?",
@@ -369,7 +405,8 @@
         "Roy Lichtenstein",
         "Jean-Michel Basquiat"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Warhol produisait ses œuvres en série dans son atelier new-yorkais surnommé la Factory."
     },
     {
       "q": "Quel artiste new-yorkais d'origine haïtienne et portoricaine a débuté dans le graffiti avant de devenir une icône du néo-expressionnisme ?",
@@ -379,7 +416,8 @@
         "Banksy",
         "Keith Haring"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Basquiat signait ses graffitis « SAMO » ; il est mort à 27 ans en 1988."
     },
     {
       "q": "Quel célèbre graffeur et street-artiste britannique garde son identité secrète et réalise des pochoirs satiriques dans le monde entier ?",
@@ -389,7 +427,8 @@
         "Shepard Fairey",
         "Invader"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Banksy a fait s'autodétruire La Petite Fille au ballon juste après sa vente aux enchères en 2018."
     },
     {
       "q": "Quel artiste américain a créé des bonhommes dansants et des silhouettes simplifiées au feutre dans le métro new-yorkais des années 80 ?",
@@ -399,7 +438,8 @@
         "Kenny Scharf",
         "Keith Haring"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Keith Haring dessinait à la craie sur les panneaux publicitaires noirs inutilisés du métro de New York."
     },
     {
       "q": "Quel artiste street-art français est célèbre pour poser des mosaïques en pixels inspirées de jeux vidéo sur les murs des villes ?",
@@ -409,7 +449,8 @@
         "C215",
         "Invader"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Invader a posé des milliers de mosaïques inspirées de Space Invaders, jusque dans la Station spatiale internationale."
     },
     {
       "q": "Quel tableau d'Eugène Delacroix montre une femme coiffée d'un bonnet phrygien guidant le peuple avec un drapeau français ?",
@@ -419,7 +460,8 @@
         "La Liberté guidant le peuple",
         "Le Radeau de la Méduse"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Delacroix a peint La Liberté guidant le peuple en 1830, en hommage aux Trois Glorieuses."
     },
     {
       "q": "Quel immense tableau de Théodore Géricault dépeint les rescapés d'un naufrage de la marine royale française en 1816 ?",
@@ -429,7 +471,8 @@
         "La Barque de Dante",
         "Le Sacre de Napoléon"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Sur les quelque 150 passagers du radeau de la Méduse, seuls une quinzaine ont survécu après 13 jours."
     },
     {
       "q": "Quel tableau monumental d'Édouard Manet scandalisa le public au Salon des Refusés de 1863 en montrant une femme nue pique-niquant avec des hommes habillés ?",
@@ -439,7 +482,8 @@
         "Le Déjeuner sur l'herbe",
         "Olympia"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Refusé au Salon officiel, Le Déjeuner sur l'herbe a été exposé au Salon des Refusés, voulu par Napoléon III."
     },
     {
       "q": "Quel peintre impressionniste français aimait peindre les ballerines et les scènes de danse à l'Opéra de Paris ?",
@@ -449,7 +493,8 @@
         "Camille Pissarro",
         "Alfred Sisley"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Degas a peint et sculpté les danseuses, dont la célèbre Petite Danseuse de quatorze ans."
     },
     {
       "q": "Quel peintre impressionniste est célèbre pour ses scènes joyeuses comme 'Le Bal du Moulin de la Galette' ?",
@@ -459,7 +504,8 @@
         "Paul Cézanne",
         "Edgar Degas"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Renoir a peint ce bal de Montmartre en 1876 ; le tableau est au musée d'Orsay."
     },
     {
       "q": "Quel peintre d'Aix-en-Provence est souvent appelé le 'Père de l'art moderne' pour ses séries sur la Montagne Sainte-Victoire ?",
@@ -469,7 +515,8 @@
         "Paul Cézanne",
         "Henri Matisse"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Cézanne a peint plus de 80 fois la montagne Sainte-Victoire ; Picasso l'appelait « notre père à tous »."
     },
     {
       "q": "Quel peintre inventeur du pointillisme (ou néo-impressionnisme) a composé 'Un dimanche après-midi à l'Île de la Grande Jatte' ?",
@@ -479,7 +526,8 @@
         "Georges Seurat",
         "Paul Signac"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Seurat posait de petits points de couleurs pures que l'œil mélange à distance."
     },
     {
       "q": "Quel peintre français était le chef de file du Fauvisme, célèbre pour ses aplats de couleurs vives et ses gouaches découpées ?",
@@ -489,7 +537,8 @@
         "André Derain",
         "Raoul Dufy"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Au Salon de 1905, un critique a qualifié ces peintres de « fauves » à cause de leurs couleurs violentes."
     },
     {
       "q": "Quel peintre postimpressionniste a quitté la France pour s'installer à Tahiti et peindre les paysages et habitants polynésiens ?",
@@ -499,7 +548,8 @@
         "Henri Rousseau",
         "Paul Cézanne"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Gauguin a vécu à Tahiti puis aux îles Marquises, où il est mort en 1903."
     },
     {
       "q": "Quel peintre français autodidacte surnommé 'Le Douanier' est célèbre pour ses tableaux naïfs représentant la jungle et la nature ?",
@@ -509,7 +559,8 @@
         "Serafina de Senlis",
         "Henri Rousseau"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Henri Rousseau était employé à l'octroi de Paris, d'où son surnom ; il n'a jamais vu la jungle qu'il peignait."
     },
     {
       "q": "Quelle tapisserie médiévale brodée de 70 mètres de long raconte la conquête de l'Angleterre par Guillaume le Conquérant en 1066 ?",
@@ -519,7 +570,8 @@
         "La Dame à la licorne",
         "La Tapisserie de Bayeux"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La tapisserie de Bayeux est en fait une broderie de laine sur une toile de lin."
     },
     {
       "q": "Quel ensemble de six tapisseries du Moyen Âge conservé au Musée de Cluny représente les cinq sens et la formule 'À mon seul désir' ?",
@@ -529,7 +581,8 @@
         "Les Neuf Preux",
         "La Dame à la licorne"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Les six tapisseries de La Dame à la licorne ont été tissées vers 1500 ; George Sand a contribué à les faire connaître."
     },
     {
       "q": "Dans quelle grotte française de Dordogne trouve-t-on de spectaculaires peintures rupestres de la Préhistoire surnommées la 'Chapelle Sixtine du Périgord' ?",
@@ -539,7 +592,8 @@
         "La Grotte de Niaux",
         "La Grotte Cosquer"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Lascaux a été découverte en 1940 par des adolescents ; elle est fermée au public, mais des répliques se visitent."
     },
     {
       "q": "Quelle grotte française située en Ardèche abrite les plus anciennes peintures rupestres connues d'animaux (36 000 ans) ?",
@@ -549,7 +603,8 @@
         "La Grotte de Lascaux",
         "La Grotte de Pech Merle"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La grotte Chauvet, découverte en 1994, abrite des lions, des rhinocéros et des chevaux peints il y a 36 000 ans."
     },
     {
       "q": "Quel artiste abstrait français est le maître du 'Noir' (ou 'Outrenoir'), utilisant la lumière reflétée sur la peinture noire ?",
@@ -559,7 +614,8 @@
         "Yves Klein",
         "Jean Dubuffet"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Soulages a inventé l'« outrenoir » en 1979 ; un musée lui est consacré à Rodez, sa ville natale."
     },
     {
       "q": "Quel artiste français a créé la célèbre nuance de bleu intense brevetée sous le nom de IKB (International Klein Blue) ?",
@@ -569,7 +625,8 @@
         "Niki de Saint Phalle",
         "Pierre Soulages"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Yves Klein a déposé en 1960 la formule de son bleu, l'International Klein Blue."
     },
     {
       "q": "Quel est le nom de la pyramide en verre construite dans la cour du Louvre par l'architecte Ieoh Ming Pei ?",
@@ -579,7 +636,8 @@
         "Le Prisme du Louvre",
         "La Pyramide de Cristal"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La pyramide du Louvre, inaugurée en 1989, est faite de 673 losanges et triangles de verre."
     },
     {
       "q": "Quel peintre espagnol de la Cour du Roi a réalisé le célèbre tableau 'Les Ménines' (Las Meninas) ?",
@@ -589,7 +647,8 @@
         "El Greco",
         "Bartolomé Esteban Murillo"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Dans Les Ménines (1656), Velázquez s'est peint lui-même au travail devant sa toile."
     },
     {
       "q": "Quel artiste néerlandais du XXe siècle est célèbre pour ses gravures de pavages géométriques et ses constructions impossibles ?",
@@ -599,7 +658,8 @@
         "Theo van Doesburg",
         "M. C. Escher"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Escher dessinait des escaliers sans fin et des mains qui se dessinent l'une l'autre."
     },
     {
       "q": "Quel peintre américain est le symbole de l'Expressionnisme abstrait et de la technique du 'dripping' (projection de peinture) ?",
@@ -609,7 +669,8 @@
         "Jasper Johns",
         "Jackson Pollock"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Pollock posait ses toiles au sol et y faisait couler ou projeter de la peinture."
     },
     {
       "q": "Quel peintre abstrait américain est réputé pour ses grands aplats de couleurs vibrantes superposées (Color Field Painting) ?",
@@ -619,7 +680,8 @@
         "Barnett Newman",
         "Mark Rothko"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Rothko voulait que ses grands rectangles de couleur provoquent une émotion presque religieuse."
     },
     {
       "q": "Quel célèbre peintre français né à Albi est l'auteur des affiches mythiques du Moulin Rouge à la Belle Époque ?",
@@ -629,7 +691,8 @@
         "Alphonse Mucha",
         "Théophile-Alexandre Steinlen"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Toulouse-Lautrec, issu d'une famille noble d'Albi, a immortalisé le cabaret et ses danseuses comme La Goulue."
     },
     {
       "q": "Quel artiste tchèque est la figure emblématique de l'Art nouveau grâce à ses affiches théâtrales pour Sarah Bernhardt ?",
@@ -639,7 +702,8 @@
         "Hector Guimard",
         "Émile Gallé"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Mucha a connu le succès en 1895 avec une affiche pour la pièce Gismonda, jouée par Sarah Bernhardt."
     },
     {
       "q": "Quel architecte français a dessiné les fameuses entrées de métro parisien en fonte de style Art nouveau ?",
@@ -649,7 +713,8 @@
         "Viollet-le-Duc",
         "Charles Garnier"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les bouches de métro de Guimard, en forme de plantes, datent du début du XXe siècle."
     },
     {
       "q": "Quel architecte a conçu l'Opéra Garnier à Paris sous le Second Empire ?",
@@ -659,17 +724,19 @@
         "Charles Garnier",
         "Baron Haussmann"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "L'Opéra Garnier a été inauguré en 1875 ; Charles Garnier avait 35 ans quand il a remporté le concours."
     },
     {
-      "q": "Quel photographe français pionnier du XXe siècle est indissociable du concept du 'mouvement décisif' ?",
+      "q": "Quel photographe français pionnier du XXe siècle est indissociable du concept d'« instant décisif » ?",
       "choices": [
         "Henri Cartier-Bresson",
         "Brassaï",
         "Robert Doisneau",
         "Willy Ronis"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Cartier-Bresson a cofondé l'agence Magnum ; il cherchait à saisir le moment où tout se met en place."
     },
     {
       "q": "Quel célèbre photographe humaniste français a capturé 'Le Baiser de l'Hôtel de Ville' en 1950 ?",
@@ -679,7 +746,8 @@
         "Robert Doisneau",
         "Édouard Boubat"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le Baiser de l'Hôtel de Ville a été en partie mis en scène avec des figurants, a reconnu Doisneau plus tard."
     },
     {
       "q": "Quel peintre américain a représenté la solitude urbaine dans son célèbre tableau 'Nighthawks' (Les Oiseaux de nuit) ?",
@@ -689,7 +757,8 @@
         "Edward Hopper",
         "Norman Rockwell"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Nighthawks (1942) montre quatre personnages silencieux dans un diner new-yorkais la nuit."
     },
     {
       "q": "Quel tableau emblématique du peintre américain Grant Wood montre un fermier tenant une fourche aux côtés de sa fille ?",
@@ -699,7 +768,8 @@
         "Christina's World",
         "Nighthawks"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "American Gothic (1930) représente un fermier et sa fille ; les modèles étaient la sœur et le dentiste du peintre."
     },
     {
       "q": "Quel sculpteur suisse du XXe siècle est célèbre pour ses silhouettes humaines allongées, étirées et filiformes ?",
@@ -709,7 +779,8 @@
         "Alexander Calder",
         "Jean Tinguely"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'Homme qui marche I de Giacometti a été l'une des sculptures les plus chères jamais vendues."
     },
     {
       "q": "Quel artiste américain est le grand maître de la sculpture en mouvement avec ses 'Mobiles' en fil de fer et plaques de métal ?",
@@ -719,7 +790,8 @@
         "Alexander Calder",
         "Jeff Koons"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les mobiles de Calder sont suspendus et bougent avec le moindre courant d'air."
     },
     {
       "q": "Quel sculpteur d'origine roumaine a réalisé des œuvres épurées et abstraites comme 'Le Baiser' ou 'L'Oiseau dans l'espace' ?",
@@ -729,7 +801,8 @@
         "Jean Arp",
         "Ossip Zadkine"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Brâncuși a travaillé dans un atelier parisien qui a été reconstitué près du Centre Pompidou."
     },
     {
       "q": "Quel artiste plasticien américain contemporain est célèbre pour ses sculptures kitchs comme le 'Balloon Dog' en acier inoxydable ?",
@@ -739,7 +812,8 @@
         "Jeff Koons",
         "Takashi Murakami"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les Balloon Dogs de Koons ressemblent à des chiens en ballons de baudruche, mais en acier poli."
     },
     {
       "q": "Quel artiste britannique contemporain s'est fait connaître en conservant des animaux (comme un requin) dans du formol ?",
@@ -749,7 +823,8 @@
         "Damien Hirst",
         "Tracey Emin"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "L'œuvre de Damien Hirst avec un requin dans du formol s'intitule « L'Impossibilité physique de la mort dans l'esprit d'un vivant »."
     },
     {
       "q": "Quel artiste contemporain japonais combine la culture manga, le pop art et les fleurs souriantes dans le style 'Superflat' ?",
@@ -759,7 +834,8 @@
         "Hiroshi Sugimoto",
         "Tatsuo Miyajima"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Murakami a collaboré avec Louis Vuitton et le rappeur Kanye West."
     },
     {
       "q": "Quelle artiste japonaise excentrique est célèbre dans le monde entier pour ses œuvres recouvertes de pois (polka dots) et ses citrouilles ?",
@@ -769,7 +845,8 @@
         "Mariko Mori",
         "Chiharu Shiota"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Yayoi Kusama crée des pièces couvertes de pois et des salles de miroirs « infinies »."
     },
     {
       "q": "Quel peintre néoclassique français a peint 'Le Serment des Horaces' et 'Le Sacre de Napoléon' ?",
@@ -779,7 +856,8 @@
         "Jean-Auguste-Dominique Ingres",
         "Jacques-Louis David"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le Sacre de Napoléon mesure environ 10 m de large ; David y a placé la mère de l'empereur, pourtant absente."
     },
     {
       "q": "Quel peintre romantique allemand est célèbre pour son tableau 'Le Voyageur contemplant une mer de nuages' ?",
@@ -789,7 +867,8 @@
         "Max Liebermann",
         "Karl Friedrich Schinkel"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le voyageur de dos devant les nuages est devenu le symbole du romantisme allemand."
     },
     {
       "q": "Quel peintre britannique était surnommé le 'Peintre de la lumière' pour ses paysages marins pré-impressionnistes à la vapeur ?",
@@ -799,7 +878,8 @@
         "William Blake",
         "J. M. W. Turner"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Turner peignait la lumière, la vapeur et les tempêtes ; son tableau Pluie, vapeur et vitesse montre un train."
     },
     {
       "q": "Quel peintre rococo français du XVIIIe siècle est l'auteur de 'L'Escarpolette' (Les Hasards heureux de l'escarpolette) ?",
@@ -809,7 +889,8 @@
         "François Boucher",
         "Antoine Watteau"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Dans L'Escarpolette (vers 1767), une jeune femme sur une balançoire perd sa chaussure."
     },
     {
       "q": "Quel peintre français du XVIIIe siècle est réputé pour ses scènes champêtres et ses 'Fêtes galantes' comme 'Pèlerinage à l'île de Cythère' ?",
@@ -819,7 +900,8 @@
         "Maurice Quentin de La Tour",
         "François Boucher"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Watteau a inventé le genre des fêtes galantes, scènes d'élégants dans des parcs."
     },
     {
       "q": "Quel artiste peintre français du XVIIe siècle est célèbre pour ses représentations paysagères idéalisées à Rome ?",
@@ -829,7 +911,8 @@
         "Nicolas Poussin",
         "Le Lorrain (Claude Gellée)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Claude Gellée, dit le Lorrain, peignait des ports et des paysages baignés par le soleil couchant."
     },
     {
       "q": "Quel peintre français de la Renaissance de l'École de Fontainebleau est célèbre pour ses portraits délicats à la cour des Valois ?",
@@ -839,7 +922,8 @@
         "François Clouet",
         "Antoine Caron"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "François Clouet a peint les rois François Ier, Henri II et Charles IX."
     },
     {
       "q": "Quel mouvement artistique né en Italie en 1909 sous la conduite de Marinetti célébrait la vitesse, la technologie et la machine ?",
@@ -849,7 +933,8 @@
         "Le Constructivisme",
         "Le Futurisme"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le Manifeste du futurisme a été publié à la une du Figaro, à Paris, en 1909."
     },
     {
       "q": "Quel mouvement artistique provoquant est né en 1916 au Cabaret Voltaire de Zurich pour rejeter la guerre et la logique ?",
@@ -859,17 +944,19 @@
         "Le Cubisme",
         "Le Dadaïsme (Dada)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Les dadaïstes se moquaient de l'art et de la société qu'ils jugeaient responsables de la guerre."
     },
     {
-      "q": "Quel artiste dadaïste est l'inventeur du concept du 'Readymade' (ex: l'urinoir intitule 'Fontaine' en 1917) ?",
+      "q": "Quel artiste dadaïste est l'inventeur du concept du 'Readymade' (ex: l'urinoir intitulé 'Fontaine' en 1917) ?",
       "choices": [
         "Man Ray",
         "Marcel Duchamp",
         "Max Ernst",
         "Francis Picabia"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Fontaine est un urinoir signé « R. Mutt », refusé par une exposition qui se voulait pourtant ouverte à tous."
     },
     {
       "q": "Quel photographe et artiste surréaliste américain a créé les 'Rayographies' et photographié les grands artistes de Paris ?",
@@ -879,7 +966,8 @@
         "Marcel Duchamp",
         "Brassaï"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Man Ray posait des objets directement sur du papier photo : ce sont les rayographies."
     },
     {
       "q": "Quel poète français a écrit le 'Manifeste du surréalisme' en 1924 ?",
@@ -889,17 +977,19 @@
         "Louis Aragon",
         "Paul Éluard"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "André Breton définit le surréalisme comme l'expression de la pensée en dehors de tout contrôle de la raison."
     },
     {
-      "q": "Quel peintre né aux Équateurs (aujourd'hui en Biélorussie) a peint des scènes poétiques avec des amoureux volants et des violonistes ?",
+      "q": "Quel peintre né à Vitebsk (aujourd'hui en Biélorussie) a peint des scènes poétiques avec des amoureux volants et des violonistes ?",
       "choices": [
         "Sonia Delaunay",
         "Jules Pascin",
         "Chaim Soutine",
         "Marc Chagall"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Chagall a aussi peint le plafond de l'Opéra Garnier en 1964."
     },
     {
       "q": "Quel peintre d'origine italienne a marqué l'École de Paris par ses portraits étirés et ses nus mélancoliques aux yeux amande ?",
@@ -909,7 +999,8 @@
         "Amedeo Modigliani",
         "Giorgio de Chirico"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Modigliani est mort à 35 ans, pauvre, à Paris ; ses tableaux valent aujourd'hui des fortunes."
     },
     {
       "q": "Quel peintre italien est le fondateur de la 'Peinture métaphysique' préfigurant le surréalisme avec ses places désertes ?",
@@ -919,7 +1010,8 @@
         "Giacomo Balla",
         "Giorgio de Chirico"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "De Chirico peignait des places italiennes vides, aux ombres longues et étranges."
     },
     {
       "q": "Quelle célèbre école d'architecture, d'art et de design a été fondée en Allemagne par Walter Gropius en 1919 ?",
@@ -929,7 +1021,8 @@
         "Le Bauhaus",
         "De Stijl"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le Bauhaus a été fermé par les nazis en 1933 ; ses enseignants ont diffusé ses idées dans le monde entier."
     },
     {
       "q": "Quel grand architecte franco-suisse a conçu la Villa Savoye à Poissy et la Cité Radieuse à Marseille ?",
@@ -939,7 +1032,8 @@
         "Robert Mallet-Stevens",
         "Auguste Perret"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Corbusier a défini cinq points de l'architecture moderne, dont les pilotis et le toit-terrasse."
     },
     {
       "q": "Quel architecte américain a conçu la célèbre 'Maison sur la cascade' (Fallingwater) intégrée à la nature ?",
@@ -949,7 +1043,8 @@
         "Louis Kahn",
         "Frank Lloyd Wright"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La Maison sur la cascade, construite en 1935 en Pennsylvanie, enjambe littéralement un cours d'eau."
     },
     {
       "q": "Quel architecte germano-américain est célèbre pour sa devise 'Less is more' et le Seagram Building à New York ?",
@@ -959,7 +1054,8 @@
         "Marcel Breuer",
         "Walter Gropius"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Mies van der Rohe a aussi dessiné la célèbre chaise Barcelona."
     },
     {
       "q": "Quel architecte français contemporain a conçu l'Institut du Monde Arabe et la Philharmonie de Paris ?",
@@ -969,17 +1065,19 @@
         "Dominique Perrault",
         "Bernard Tschumi"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'Institut du monde arabe a une façade de diaphragmes qui s'ouvrent et se ferment selon la lumière."
     },
     {
-      "q": "Quel célèbre pont suspendu à haubans au-dessus du Tarn a été conçu par l'architecte Norman Foster ?",
+      "q": "Quel célèbre pont à haubans au-dessus du Tarn a été conçu par l'architecte Norman Foster ?",
       "choices": [
         "Le Viaduc de Millau",
         "Le Pont de Normandie",
         "Le Pont de Ré",
         "Le Pont de Tancarville"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le viaduc de Millau, inauguré en 2004, a été conçu par Norman Foster et l'ingénieur Michel Virlogeux ; c'est le pont le plus haut du monde."
     },
     {
       "q": "Quel peintre expressionniste abstrait américain réalisait des toiles fendues d'une ligne verticale appelée 'Zip' ?",
@@ -989,7 +1087,8 @@
         "Mark Rothko",
         "Ad Reinhardt"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Barnett Newman divisait ses toiles par de fines bandes verticales qu'il appelait des « zips »."
     },
     {
       "q": "Quel peintre français du XVIIIe siècle est célèbre pour ses portraits de la reine Marie-Antoinette ?",
@@ -999,7 +1098,8 @@
         "Rosalba Carriera",
         "Élisabeth Vigée Le Brun"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Élisabeth Vigée Le Brun a réalisé une trentaine de portraits de Marie-Antoinette."
     },
     {
       "q": "Quel peintre espagnol de la période romantique a peint 'El Tres de Mayo' dénonçant les exécutions de 1808 ?",
@@ -1009,7 +1109,8 @@
         "Diego Velázquez",
         "Francisco Goya"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le Tres de Mayo montre les fusillades de Madrid par l'armée napoléonienne, au lendemain du soulèvement de 1808."
     }
   ]
 }

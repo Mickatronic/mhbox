@@ -1,5 +1,6 @@
 {
-  "name": "🤪 Insolite : vrai ou faux ?",
+  "name": "Insolite : vrai ou faux ?",
+  "icon": "🤪",
   "tags": [
     "humour",
     "insolite",
@@ -9,377 +10,452 @@
     {
       "type": "vrai_faux",
       "q": "Les wombats font des crottes en forme de cube.",
-      "correct": true
+      "correct": true,
+      "explication": "Leur intestin a des parois plus ou moins élastiques qui façonnent des crottes cubiques : elles ne roulent pas et servent à marquer le territoire."
     },
     {
       "type": "vrai_faux",
       "q": "La pieuvre a trois cœurs.",
-      "correct": true
+      "correct": true,
+      "explication": "Deux cœurs envoient le sang vers les branchies, un troisième vers le reste du corps."
     },
     {
       "type": "vrai_faux",
       "q": "La pieuvre a le sang bleu.",
-      "correct": true
+      "correct": true,
+      "explication": "Son sang transporte l'oxygène grâce à l'hémocyanine, une protéine à base de cuivre (et non de fer comme notre hémoglobine)."
     },
     {
       "type": "vrai_faux",
       "q": "Sur Vénus, une journée dure plus longtemps qu'une année.",
-      "correct": true
+      "correct": true,
+      "explication": "Vénus tourne sur elle-même en 243 jours terrestres, mais fait le tour du Soleil en 225 jours seulement."
     },
     {
       "type": "vrai_faux",
       "q": "La tour Eiffel grandit de quelques centimètres en été.",
-      "correct": true
+      "correct": true,
+      "explication": "Le fer se dilate à la chaleur : par forte chaleur, la tour peut gagner jusqu'à une quinzaine de centimètres."
     },
     {
       "type": "vrai_faux",
       "q": "Pour les botanistes, la banane est une baie, mais pas la fraise.",
-      "correct": true
+      "correct": true,
+      "explication": "La banane vient d'un seul ovaire et contient ses graines : c'est une baie. La partie charnue de la fraise est un réceptacle, ses vrais fruits sont les petits grains."
     },
     {
       "type": "vrai_faux",
       "q": "Pour les botanistes, la tomate est un fruit.",
-      "correct": true
+      "correct": true,
+      "explication": "Elle se forme à partir de la fleur et contient des graines : botaniquement c'est un fruit, même si on la cuisine comme un légume."
     },
     {
       "type": "vrai_faux",
       "q": "La cacahuète n'est pas une noix mais une légumineuse, cousine du pois.",
-      "correct": true
+      "correct": true,
+      "explication": "La cacahuète appartient à la famille des fabacées, comme le pois et le haricot ; ses gousses mûrissent sous terre."
     },
     {
       "type": "vrai_faux",
       "q": "On a retrouvé du miel encore comestible dans des tombes égyptiennes vieilles de plusieurs millénaires.",
-      "correct": true
+      "correct": true,
+      "explication": "Très pauvre en eau et acide, le miel empêche les microbes de se développer : celui retrouvé dans des tombes avait environ 3 000 ans."
     },
     {
       "type": "vrai_faux",
       "q": "Les loutres de mer se tiennent parfois par la patte pour ne pas dériver en dormant.",
-      "correct": true
+      "correct": true,
+      "explication": "Les loutres de mer forment aussi des « radeaux » et s'enroulent dans les algues pour ne pas être emportées par le courant."
     },
     {
       "type": "vrai_faux",
       "q": "Un éclair est plus chaud que la surface du Soleil.",
-      "correct": true
+      "correct": true,
+      "explication": "Un éclair chauffe l'air à environ 30 000 °C, contre à peu près 5 500 °C à la surface du Soleil."
     },
     {
       "type": "vrai_faux",
       "q": "À l'origine, les carottes n'étaient pas orange.",
-      "correct": true
+      "correct": true,
+      "explication": "Les carottes étaient surtout violettes ou jaunes ; les variétés orange ont été sélectionnées aux Pays-Bas au XVIIe siècle."
     },
     {
       "type": "vrai_faux",
       "q": "Au XIXe siècle, le ketchup a été vendu comme médicament aux États-Unis.",
-      "correct": true
+      "correct": true,
+      "explication": "Dans les années 1830, un médecin américain l'a vanté contre l'indigestion et la diarrhée, et on en vendait même en pilules."
     },
     {
       "type": "vrai_faux",
       "q": "Le chat ne perçoit pas le goût sucré.",
-      "correct": true
+      "correct": true,
+      "explication": "Le gène qui code le récepteur du goût sucré ne fonctionne pas chez le chat, un carnivore strict."
     },
     {
       "type": "vrai_faux",
       "q": "La girafe a le même nombre de vertèbres dans le cou que l'être humain.",
-      "correct": true
+      "correct": true,
+      "explication": "Comme nous, la girafe n'a que sept vertèbres cervicales, mais chacune peut mesurer plus de 25 cm."
     },
     {
       "type": "vrai_faux",
       "q": "Les flamants roses doivent leur couleur à ce qu'ils mangent.",
-      "correct": true
+      "correct": true,
+      "explication": "Les algues et petites crevettes qu'ils mangent contiennent des pigments, les caroténoïdes, qui colorent leurs plumes."
     },
     {
       "type": "vrai_faux",
       "q": "L'éléphant est incapable de sauter.",
-      "correct": true
+      "correct": true,
+      "explication": "Trop lourd et les os des pattes orientés vers le sol, l'éléphant garde toujours au moins un pied posé par terre."
     },
     {
       "type": "vrai_faux",
       "q": "La France est le pays qui compte le plus de fuseaux horaires au monde.",
-      "correct": true
+      "correct": true,
+      "explication": "Grâce à ses territoires d'outre-mer, la France s'étend sur 12 fuseaux horaires (13 en comptant la Terre Adélie)."
     },
     {
       "type": "vrai_faux",
       "q": "L'Australie est plus large que la Lune.",
-      "correct": true
+      "correct": true,
+      "explication": "L'Australie mesure environ 4 000 km d'est en ouest, alors que le diamètre de la Lune est d'environ 3 475 km."
     },
     {
       "type": "vrai_faux",
       "q": "La Russie a une superficie plus grande que celle de Pluton.",
-      "correct": true
+      "correct": true,
+      "explication": "La Russie couvre environ 17 millions de km², un peu plus que toute la surface de Pluton (environ 16,6 millions de km²)."
     },
     {
       "type": "vrai_faux",
       "q": "Il y a plus d'arbres sur Terre que d'étoiles dans la Voie lactée.",
-      "correct": true
+      "correct": true,
+      "explication": "Une étude de 2015 compte environ 3 000 milliards d'arbres, contre 100 à 400 milliards d'étoiles dans notre galaxie."
     },
     {
       "type": "vrai_faux",
       "q": "Les requins existaient déjà avant les arbres.",
-      "correct": true
+      "correct": true,
+      "explication": "Les premiers requins sont apparus il y a environ 450 millions d'années, les premiers arbres il y a environ 385 millions d'années."
     },
     {
       "type": "vrai_faux",
       "q": "Cléopâtre a vécu plus près de notre époque que de la construction de la grande pyramide de Khéops.",
-      "correct": true
+      "correct": true,
+      "explication": "La pyramide de Khéops date d'environ 2560 av. J.-C. ; Cléopâtre est morte en 30 av. J.-C., environ 2 500 ans plus tard."
     },
     {
       "type": "vrai_faux",
       "q": "Le tyrannosaure a vécu plus près de notre époque que de celle du stégosaure.",
-      "correct": true
+      "correct": true,
+      "explication": "Le stégosaure vivait il y a environ 150 millions d'années, le T. rex il y a 68 à 66 millions d'années : plus de 80 millions d'années les séparent."
     },
     {
       "type": "vrai_faux",
       "q": "L'université d'Oxford est plus ancienne que l'Empire aztèque.",
-      "correct": true
+      "correct": true,
+      "explication": "On enseignait déjà à Oxford vers 1096 ; Tenochtitlan, la capitale aztèque, n'a été fondée qu'en 1325."
     },
     {
       "type": "vrai_faux",
       "q": "Les oiseaux sont des descendants des dinosaures.",
-      "correct": true
+      "correct": true,
+      "explication": "Les oiseaux descendent de petits dinosaures théropodes à plumes : on les classe même parmi les dinosaures."
     },
     {
       "type": "vrai_faux",
       "q": "Chez les hippocampes, c'est le mâle qui porte les petits.",
-      "correct": true
+      "correct": true,
+      "explication": "La femelle dépose ses œufs dans une poche ventrale du mâle, qui les porte jusqu'à l'éclosion."
     },
     {
       "type": "vrai_faux",
       "q": "Les dauphins s'appellent entre eux avec des sifflements qui leur servent de « prénom ».",
-      "correct": true
+      "correct": true,
+      "explication": "Chaque grand dauphin possède un sifflement « signature » unique, que les autres imitent pour l'appeler."
     },
     {
       "type": "vrai_faux",
       "q": "Les koalas ont des empreintes digitales très proches des nôtres.",
-      "correct": true
+      "correct": true,
+      "explication": "Leurs empreintes sont si proches des nôtres qu'on peut les confondre, même au microscope."
     },
     {
       "type": "vrai_faux",
       "q": "Les rats émettent une sorte de rire quand on les chatouille.",
-      "correct": true
+      "correct": true,
+      "explication": "Chatouillés, les rats poussent de petits cris ultrasoniques assimilés à un rire et reviennent chercher le jeu."
     },
     {
       "type": "vrai_faux",
       "q": "Un bébé naît avec plus d'os qu'un adulte.",
-      "correct": true
+      "correct": true,
+      "explication": "Un nouveau-né a environ 300 os et cartilages ; beaucoup se soudent en grandissant pour arriver à 206 chez l'adulte."
     },
     {
       "type": "vrai_faux",
       "q": "Il est presque impossible de se chatouiller soi-même.",
-      "correct": true
+      "correct": true,
+      "explication": "Le cervelet prévoit nos propres mouvements et atténue la sensation : sans surprise, pas de chatouille."
     },
     {
       "type": "vrai_faux",
       "q": "L'odeur de la terre après la pluie porte un nom : le pétrichor.",
-      "correct": true
+      "correct": true,
+      "explication": "Le mot a été inventé en 1964 ; l'odeur vient surtout de la géosmine, une molécule produite par des bactéries du sol."
     },
     {
       "type": "vrai_faux",
       "q": "Le mont Everest grandit encore de quelques millimètres par an.",
-      "correct": true
+      "correct": true,
+      "explication": "La plaque indienne pousse toujours contre l'Asie et soulève l'Himalaya de quelques millimètres par an."
     },
     {
       "type": "vrai_faux",
       "q": "Le Soleil représente plus de 99 % de la masse du système solaire.",
-      "correct": true
+      "correct": true,
+      "explication": "Le Soleil concentre environ 99,86 % de la masse du système solaire, Jupiter une grande partie du reste."
     },
     {
       "type": "vrai_faux",
       "q": "Une cuillère de matière d'étoile à neutrons pèserait des milliards de tonnes.",
-      "correct": true
+      "correct": true,
+      "explication": "La matière y est tellement comprimée qu'un morceau gros comme un sucre pèserait environ un milliard de tonnes."
     },
     {
       "type": "vrai_faux",
       "q": "Sur certaines plages tropicales, une partie du sable blanc vient des crottes du poisson-perroquet.",
-      "correct": true
+      "correct": true,
+      "explication": "Le poisson-perroquet broie le corail pour manger les algues et rejette du sable fin : des centaines de kilos par an pour un seul poisson."
     },
     {
       "type": "vrai_faux",
       "q": "Le Canada compte plus de lacs que tout le reste du monde réuni.",
-      "correct": true
+      "correct": true,
+      "explication": "Le Canada abriterait plus de 60 % des lacs de la planète, héritage des glaciers de la dernière glaciation."
     },
     {
       "type": "vrai_faux",
       "q": "La statue de la Liberté était à l'origine de la couleur du cuivre, avant de verdir.",
-      "correct": true
+      "correct": true,
+      "explication": "La statue est en cuivre : en s'oxydant, il s'est couvert d'une patine verte en une trentaine d'années."
     },
     {
       "type": "vrai_faux",
       "q": "Le mot « robot » vient de la langue tchèque.",
-      "correct": true
+      "correct": true,
+      "explication": "Il vient du tchèque « robota » (travail forcé), popularisé par la pièce R.U.R. de Karel Čapek en 1920."
     },
     {
       "type": "vrai_faux",
       "q": "En nombre de pneus produits, Lego est l'un des plus grands fabricants de pneus au monde.",
-      "correct": true
+      "correct": true,
+      "explication": "Lego fabrique des centaines de millions de petits pneus par an pour ses jouets, plus que n'importe quel fabricant en nombre."
     },
     {
       "type": "vrai_faux",
       "q": "La Joconde n'a pas de sourcils visibles.",
-      "correct": true
+      "correct": true,
+      "explication": "Des analyses en haute définition ont trouvé une trace de sourcil, peut-être effacée par des restaurations anciennes."
     },
     {
       "type": "vrai_faux",
       "q": "Le fruit kiwi doit son nom à un oiseau de Nouvelle-Zélande.",
-      "correct": true
+      "correct": true,
+      "explication": "Appelé « groseille de Chine », il a été rebaptisé kiwi par les exportateurs néo-zélandais à la fin des années 1950."
     },
     {
       "type": "vrai_faux",
       "q": "Le chocolat est toxique pour les chiens.",
-      "correct": true
+      "correct": true,
+      "explication": "Il contient de la théobromine, que le chien élimine très lentement : elle peut l'intoxiquer, surtout le chocolat noir."
     },
     {
       "type": "vrai_faux",
       "q": "Le tardigrade, un animal minuscule, peut survivre plusieurs jours dans le vide spatial.",
-      "correct": true
+      "correct": true,
+      "explication": "En 2007, des tardigrades ont passé 10 jours exposés au vide spatial et beaucoup ont survécu."
     },
     {
       "type": "vrai_faux",
       "q": "Le poisson rouge n'a que trois secondes de mémoire.",
-      "correct": false
+      "correct": false,
+      "explication": "Le poisson rouge se souvient pendant des mois : on peut même le dresser à réagir à un son ou une couleur."
     },
     {
       "type": "vrai_faux",
       "q": "L'autruche enfouit sa tête dans le sable quand elle a peur.",
-      "correct": false
+      "correct": false,
+      "explication": "Elle baisse la tête vers le sol pour retourner ses œufs ou se plaque au sol pour se cacher : de loin, on croit qu'elle l'enfouit."
     },
     {
       "type": "vrai_faux",
       "q": "Napoléon était particulièrement petit pour son époque.",
-      "correct": false
+      "correct": false,
+      "explication": "Il mesurait environ 1,68 m, dans la moyenne de l'époque ; la légende vient des caricatures anglaises et des pouces français mal convertis."
     },
     {
       "type": "vrai_faux",
       "q": "Le cri du canard ne fait pas d'écho.",
-      "correct": false
+      "correct": false,
+      "explication": "Le cri du canard fait bien un écho, comme l'a montré une étude acoustique britannique en 2003 ; il est juste difficile à entendre."
     },
     {
       "type": "vrai_faux",
       "q": "Le taureau s'énerve à cause de la couleur rouge de la cape.",
-      "correct": false
+      "correct": false,
+      "explication": "Le taureau voit mal le rouge : c'est le mouvement de la cape qui le fait charger."
     },
     {
       "type": "vrai_faux",
       "q": "Nous n'utilisons que 10 % de notre cerveau.",
-      "correct": false
+      "correct": false,
+      "explication": "L'imagerie cérébrale montre que toutes les zones du cerveau servent, même si elles ne sont pas toutes actives en même temps."
     },
     {
       "type": "vrai_faux",
       "q": "Les chauves-souris sont aveugles.",
-      "correct": false
+      "correct": false,
+      "explication": "Les chauves-souris voient, et beaucoup s'orientent en plus grâce à l'écholocation."
     },
     {
       "type": "vrai_faux",
       "q": "En dormant, on avale en moyenne huit araignées par an.",
-      "correct": false
+      "correct": false,
+      "explication": "Cette « statistique » n'a aucune base : une araignée évite un dormeur qui respire et vibre."
     },
     {
       "type": "vrai_faux",
       "q": "La foudre ne tombe jamais deux fois au même endroit.",
-      "correct": false
+      "correct": false,
+      "explication": "Elle frappe souvent les mêmes points élevés : l'Empire State Building reçoit environ 20 à 25 éclairs par an."
     },
     {
       "type": "vrai_faux",
       "q": "Les Vikings portaient des casques à cornes au combat.",
-      "correct": false
+      "correct": false,
+      "explication": "Les casques à cornes viennent des costumes de l'opéra de Wagner au XIXe siècle ; aucun casque viking retrouvé n'en porte."
     },
     {
       "type": "vrai_faux",
       "q": "Le sang est bleu dans les veines et devient rouge au contact de l'air.",
-      "correct": false
+      "correct": false,
+      "explication": "Le sang est toujours rouge, plus sombre dans les veines ; les veines paraissent bleues à cause de la façon dont la peau filtre la lumière."
     },
     {
       "type": "vrai_faux",
       "q": "Un chewing-gum avalé reste sept ans dans l'estomac.",
-      "correct": false
+      "correct": false,
+      "explication": "Comme les autres aliments non digérés, il traverse le tube digestif en quelques jours."
     },
     {
       "type": "vrai_faux",
       "q": "Les cheveux et les ongles continuent de pousser après la mort.",
-      "correct": false
+      "correct": false,
+      "explication": "La peau se déshydrate et se rétracte après la mort, ce qui donne l'impression que cheveux et ongles ont poussé."
     },
     {
       "type": "vrai_faux",
       "q": "Le dromadaire stocke de l'eau dans sa bosse.",
-      "correct": false
+      "correct": false,
+      "explication": "Sa bosse est une réserve de graisse ; il résiste à la soif grâce à des reins très économes et peut boire plus de 100 litres d'un coup."
     },
     {
       "type": "vrai_faux",
       "q": "On perd l'essentiel de la chaleur de son corps par la tête.",
-      "correct": false
+      "correct": false,
+      "explication": "La tête perd de la chaleur à peu près comme le reste du corps découvert ; le mythe vient d'une étude militaire mal menée."
     },
     {
       "type": "vrai_faux",
       "q": "Le sucre rend les enfants hyperactifs.",
-      "correct": false
+      "correct": false,
+      "explication": "Les études en double aveugle ne trouvent aucun effet du sucre sur le comportement : c'est surtout l'attente des parents qui compte."
     },
     {
       "type": "vrai_faux",
       "q": "Marie-Antoinette a réellement dit : « Qu'ils mangent de la brioche ! »",
-      "correct": false
+      "correct": false,
+      "explication": "La phrase figure dans les Confessions de Rousseau, attribuée à « une grande princesse » alors que Marie-Antoinette était encore une enfant en Autriche."
     },
     {
       "type": "vrai_faux",
       "q": "Albert Einstein était mauvais en mathématiques à l'école.",
-      "correct": false
+      "correct": false,
+      "explication": "Einstein excellait en maths et maîtrisait le calcul intégral avant 16 ans ; le mythe vient peut-être de l'échelle de notes suisse."
     },
     {
       "type": "vrai_faux",
       "q": "Christophe Colomb voulait prouver que la Terre était ronde.",
-      "correct": false
+      "correct": false,
+      "explication": "On savait que la Terre était ronde depuis l'Antiquité ; Colomb cherchait une route vers l'Asie par l'ouest et sous-estimait la taille de la Terre."
     },
     {
       "type": "vrai_faux",
       "q": "L'eau des toilettes tourne dans l'autre sens dans l'hémisphère Sud à cause de la rotation de la Terre.",
-      "correct": false
+      "correct": false,
+      "explication": "La force de Coriolis est bien trop faible à cette échelle : c'est la forme de la cuvette et l'arrivée d'eau qui décident."
     },
     {
       "type": "vrai_faux",
       "q": "Chez les moustiques, ce sont les mâles qui piquent.",
-      "correct": false
+      "correct": false,
+      "explication": "Seules les femelles piquent : elles ont besoin des protéines du sang pour produire leurs œufs, les mâles se nourrissent de nectar."
     },
     {
       "type": "vrai_faux",
       "q": "Les araignées sont des insectes.",
-      "correct": false
+      "correct": false,
+      "explication": "Ce sont des arachnides : huit pattes et deux parties du corps, contre six pattes et trois parties pour les insectes."
     },
     {
       "type": "vrai_faux",
       "q": "« Big Ben » est le nom de la célèbre tour de l'horloge à Londres.",
-      "correct": false
+      "correct": false,
+      "explication": "Big Ben est la grosse cloche de 13,7 tonnes ; la tour s'appelle Elizabeth Tower depuis 2012."
     },
     {
       "type": "vrai_faux",
       "q": "Dans le roman de Mary Shelley, Frankenstein est le nom du monstre.",
-      "correct": false
+      "correct": false,
+      "explication": "Frankenstein est le nom du savant, Victor Frankenstein ; sa créature n'a pas de nom dans le roman."
     },
     {
       "type": "vrai_faux",
       "q": "Une année de chien équivaut exactement à sept années humaines.",
-      "correct": false
+      "correct": false,
+      "explication": "Un chien vieillit très vite les premières années (environ 15 ans humains la première) puis plus lentement, selon sa taille."
     },
     {
       "type": "vrai_faux",
       "q": "Les pingouins vivent au pôle Sud.",
-      "correct": false
+      "correct": false,
+      "explication": "Les pingouins vivent dans l'hémisphère Nord ; ceux du pôle Sud sont des manchots, qui ne volent pas."
     },
     {
       "type": "vrai_faux",
       "q": "La tour de Pise a été construite penchée exprès.",
-      "correct": false
+      "correct": false,
+      "explication": "Commencée en 1173, elle s'est mise à pencher dès le troisième étage à cause d'un sol trop mou ; les bâtisseurs ont tenté de compenser."
     },
     {
       "type": "vrai_faux",
       "q": "Tous les requins doivent nager sans arrêt pour respirer.",
-      "correct": false
+      "correct": false,
+      "explication": "Beaucoup de requins, comme le requin-nourrice, pompent l'eau sur leurs branchies et peuvent se reposer au fond."
     },
     {
       "type": "vrai_faux",
       "q": "Lire dans le noir abîme la vue de façon définitive.",
-      "correct": false
+      "correct": false,
+      "explication": "Lire avec peu de lumière fatigue les yeux et peut donner mal à la tête, mais n'abîme pas la vue durablement."
     },
     {
       "type": "vrai_faux",
       "q": "Les vaches se couchent quand la pluie arrive.",
-      "correct": false
+      "correct": false,
+      "explication": "Une vache se couche pour ruminer ou se reposer, quel que soit le temps : ce n'est pas un baromètre fiable."
     },
     {
       "q": "Combien d'heures un koala peut-il dormir par jour ?",
@@ -389,7 +465,8 @@
         "8 heures",
         "12 heures"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les feuilles d'eucalyptus sont pauvres en énergie et difficiles à digérer : le koala économise ses forces en dormant 18 à 22 heures."
     },
     {
       "q": "Quel animal sécrète une sorte de « sueur » rougeâtre qui protège sa peau du soleil ?",
@@ -399,7 +476,8 @@
         "Le flamant rose",
         "Le cochon"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Cette sécrétion rouge-orangé n'est pas de la sueur : elle agit comme une crème solaire et un antibactérien naturels."
     },
     {
       "q": "Combien de temps a duré le « règne » de Louis XIX en 1830 ?",
@@ -409,7 +487,8 @@
         "2 ans",
         "20 ans"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le 2 août 1830, Charles X abdique ; son fils Louis-Antoine renonce à son tour une vingtaine de minutes plus tard."
     },
     {
       "q": "En combien de compartiments l'estomac d'une vache est-il divisé ?",
@@ -419,7 +498,8 @@
         "2",
         "7"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La panse, le bonnet, le feuillet et la caillette permettent à la vache de digérer l'herbe en la ruminant."
     },
     {
       "q": "Quel oiseau pond un œuf énorme par rapport à sa taille (environ 20 % de son poids) ?",
@@ -429,7 +509,8 @@
         "La poule",
         "Le pigeon"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'œuf du kiwi pèse jusqu'à environ 20 % du poids de la femelle, un record parmi les oiseaux."
     },
     {
       "q": "Combien de dents peut posséder un escargot ?",
@@ -439,7 +520,8 @@
         "4",
         "32"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Sa langue râpeuse, la radula, porte des milliers de minuscules dents qui s'usent et se renouvellent sans cesse."
     },
     {
       "q": "Que le manchot Adélie offre-t-il à sa partenaire pour la séduire ?",
@@ -449,7 +531,8 @@
         "Une plume",
         "Un coquillage"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les cailloux servent à bâtir le nid et sont rares : le mâle offre le plus beau à la femelle qu'il courtise."
     },
     {
       "q": "Avec quelle échelle mesure-t-on le piquant d'un piment ?",
@@ -459,7 +542,8 @@
         "L'échelle de Beaufort",
         "L'échelle de Mohs"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Inventée en 1912 par le pharmacien Wilbur Scoville, elle mesure la quantité de capsaïcine, la molécule qui brûle."
     },
     {
       "q": "Combien d'yeux possède une abeille ?",
@@ -469,7 +553,8 @@
         "4",
         "8"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Deux grands yeux à facettes sur les côtés et trois petits yeux simples (les ocelles) sur le dessus de la tête."
     },
     {
       "q": "De quelle couleur est le sang du homard ?",
@@ -479,7 +564,8 @@
         "Vert",
         "Jaune"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Comme la pieuvre, le homard a un sang à hémocyanine, une protéine au cuivre qui bleuit au contact de l'oxygène."
     },
     {
       "q": "Combien de pattes a un homard ?",
@@ -489,7 +575,8 @@
         "8",
         "12"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le homard est un décapode : dix pattes, dont la première paire porte ses grosses pinces."
     },
     {
       "q": "Quel animal peut dormir debout grâce à un système qui « verrouille » ses pattes ?",
@@ -499,7 +586,8 @@
         "Le chat",
         "Le lapin"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Un système de ligaments bloque ses articulations : le cheval somnole debout, mais se couche pour le sommeil profond."
     },
     {
       "q": "Quel fruit flotte sur l'eau parce qu'il contient environ 25 % d'air ?",
@@ -509,7 +597,8 @@
         "Le raisin",
         "La cerise"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Avec environ 25 % d'air, la pomme est moins dense que l'eau, d'où le jeu de la pêche aux pommes."
     },
     {
       "q": "Quel est le plus petit os du corps humain ?",
@@ -519,7 +608,8 @@
         "Une phalange du petit orteil",
         "Le coccyx"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'étrier mesure environ 3 mm ; avec le marteau et l'enclume, il transmet les vibrations du tympan à l'oreille interne."
     },
     {
       "q": "Environ combien de fois le cœur humain bat-il par jour ?",
@@ -529,7 +619,8 @@
         "10 000 fois",
         "1 million de fois"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "À environ 70 battements par minute, cela fait près de 100 000 battements par jour."
     },
     {
       "q": "Quel pays compte le plus d'îles au monde ?",
@@ -539,7 +630,8 @@
         "Les Philippines",
         "La Grèce"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La Suède compte plus de 260 000 îles, la plupart minuscules et inhabitées."
     },
     {
       "q": "Quel animal a les plus grands yeux du règne animal ?",
@@ -549,7 +641,8 @@
         "L'autruche",
         "Le hibou grand-duc"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Ses yeux atteignent environ 27 cm de diamètre, plus gros qu'un ballon de basket, pour voir dans les profondeurs."
     },
     {
       "q": "Combien de temps un paresseux peut-il mettre pour digérer un repas ?",
@@ -559,7 +652,8 @@
         "Une journée",
         "Un an"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Son métabolisme est extrêmement lent : un repas de feuilles peut mettre jusqu'à un mois à traverser son estomac."
     },
     {
       "q": "De quelle couleur est la peau de l'ours polaire sous sa fourrure ?",
@@ -569,7 +663,8 @@
         "Rose",
         "Grise"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Sa peau noire absorbe la chaleur ; ses poils sont transparents et creux, et paraissent blancs en reflétant la lumière."
     },
     {
       "q": "Quelle capitale (siège du gouvernement) est la plus haute du monde ?",
@@ -579,7 +674,8 @@
         "Bogota",
         "Katmandou"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "À environ 3 600 m d'altitude, La Paz est le siège du gouvernement bolivien ; la capitale constitutionnelle est Sucre."
     },
     {
       "q": "Combien de temps a duré la guerre anglo-zanzibarite de 1896, la plus courte de l'histoire ?",
@@ -589,7 +685,8 @@
         "2 semaines",
         "6 mois"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le 27 août 1896, la marine britannique bombarde le palais du sultan : il se rend après 38 à 45 minutes."
     },
     {
       "q": "Combien de muscles le chat a-t-il dans chaque oreille ?",
@@ -599,7 +696,8 @@
         "6",
         "Aucun"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Une trentaine de muscles par oreille permettent au chat de les orienter presque à 180° vers un bruit."
     },
     {
       "q": "Combien de temps vit un éphémère une fois adulte ?",
@@ -609,7 +707,8 @@
         "Un an",
         "Dix ans"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'adulte n'a même pas de bouche fonctionnelle : il vit juste le temps de se reproduire, après des mois ou des années à l'état de larve."
     }
   ]
 }

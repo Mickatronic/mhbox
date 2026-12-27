@@ -1,5 +1,6 @@
 {
   "name": "Culture générale",
+  "icon": "💡",
   "tags": [
     "culture générale"
   ],
@@ -12,7 +13,8 @@
         "Canberra",
         "Perth"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Canberra a été construite pour départager Sydney et Melbourne, qui voulaient toutes deux être capitale."
     },
     {
       "q": "Combien de côtés a un hexagone ?",
@@ -22,7 +24,8 @@
         "7",
         "8"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Hexa vient du grec « six » ; les alvéoles des abeilles sont hexagonales."
     },
     {
       "q": "Qui a peint la Joconde ?",
@@ -32,7 +35,8 @@
         "Raphaël",
         "Donatello"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Léonard de Vinci a peint la Joconde au début du XVIe siècle ; elle est exposée au Louvre."
     },
     {
       "q": "Quel est le plus grand océan du monde ?",
@@ -42,7 +46,8 @@
         "Pacifique",
         "Arctique"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le Pacifique couvre environ un tiers de la surface de la Terre, plus que toutes les terres émergées réunies."
     },
     {
       "q": "En quelle année a eu lieu la Révolution française ?",
@@ -52,7 +57,8 @@
         "1804",
         "1815"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La Révolution commence en 1789 avec la réunion des États généraux et la prise de la Bastille le 14 juillet."
     },
     {
       "q": "Quel est l'élément chimique dont le symbole est 'O' ?",
@@ -62,7 +68,8 @@
         "Osmium",
         "Argon"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'oxygène représente environ 21 % de l'air que nous respirons."
     },
     {
       "q": "Quelle planète est surnommée la planète rouge ?",
@@ -72,7 +79,8 @@
         "Jupiter",
         "Saturne"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le sol de Mars est riche en oxyde de fer, autrement dit de la rouille, d'où sa couleur."
     },
     {
       "q": "Combien de joueurs y a-t-il dans une équipe de football sur le terrain ?",
@@ -82,7 +90,8 @@
         "11",
         "12"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Chaque équipe aligne 11 joueurs sur le terrain, dont un gardien de but."
     },
     {
       "q": "Quel pays a inventé le sushi ?",
@@ -92,7 +101,8 @@
         "Japon",
         "Thaïlande"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les sushis viennent d'une ancienne technique asiatique de conservation du poisson dans le riz, devenue un plat japonais."
     },
     {
       "q": "Quelle est la monnaie utilisée au Japon ?",
@@ -102,7 +112,8 @@
         "Yen",
         "Ringgit"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le yen est la monnaie du Japon depuis 1871 ; son symbole est ¥."
     },
     {
       "q": "Quel est le plus long fleuve du monde ?",
@@ -112,7 +123,8 @@
         "Yangtsé",
         "Mississippi"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le Nil mesure environ 6 650 km, mais certaines mesures récentes donnent l'Amazone un peu plus long."
     },
     {
       "q": "Combien de temps met la lumière du Soleil pour atteindre la Terre ?",
@@ -122,7 +134,8 @@
         "1 heure",
         "1 jour"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La lumière met environ 8 minutes 20 secondes pour parcourir les 150 millions de km qui nous séparent du Soleil."
     }
   ]
 }

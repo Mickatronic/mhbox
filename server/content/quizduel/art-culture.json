@@ -1,5 +1,6 @@
 {
   "name": "Art & Culture",
+  "icon": "🎭",
   "tags": [
     "art",
     "thème",
@@ -17,7 +18,8 @@
         "Claude Monet",
         "Vincent van Gogh"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Van Gogh a peint La Nuit étoilée en 1889 depuis sa chambre de l'asile de Saint-Rémy-de-Provence."
     },
     {
       "q": "Dans quel célèbre musée parisien aux pyramides de verre peut-on admirer 'La Joconde' ?",
@@ -27,7 +29,8 @@
         "Le Centre Pompidou",
         "Le Musée d'Orsay"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La pyramide de verre de l'architecte Ieoh Ming Pei sert d'entrée au Louvre depuis 1989."
     },
     {
       "q": "Quel artiste espagnol est célèbre pour ses montres molles dans le mouvement surréaliste ?",
@@ -37,7 +40,8 @@
         "Joan Miró",
         "Diego Velázquez"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les montres molles de La Persistance de la mémoire (1931) sont devenues le symbole du surréalisme de Dalí."
     },
     {
       "q": "Qui a peint la fresque de la Création d'Adam sur le plafond de la Chapelle Sixtine au Vatican ?",
@@ -47,7 +51,8 @@
         "Michel-Ange",
         "Léonard de Vinci"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Michel-Ange a peint le plafond de la chapelle Sixtine entre 1508 et 1512, souvent allongé sur un échafaudage."
     },
     {
       "q": "Quel peintre impressionniste français adorait peindre les nymphéas et son jardin de Giverny ?",
@@ -57,7 +62,8 @@
         "Paul Cézanne",
         "Claude Monet"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Monet a peint environ 250 tableaux de nymphéas dans son jardin d'eau de Giverny."
     },
     {
       "q": "Quel célèbre tableau de Pablo Picasso dénonce le bombardement d'une ville espagnole en 1937 ?",
@@ -67,7 +73,8 @@
         "Guernica",
         "La Vie"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Guernica (1937) dénonce le bombardement de la ville basque par l'aviation allemande et italienne alliée de Franco."
     },
     {
       "q": "Qui est l'auteur de la célèbre sculpture 'Le Penseur', représentant un homme nu assis le poing sous le menton ?",
@@ -77,7 +84,8 @@
         "Auguste Rodin",
         "Edgar Degas"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le Penseur devait à l'origine surmonter La Porte de l'Enfer, inspirée de la Divine Comédie de Dante."
     },
     {
       "q": "Dans quel tableau d'Edvard Munch voit-on un personnage androïde défiguré par l'angoisse tenant sa tête à deux mains ?",
@@ -87,7 +95,8 @@
         "L'Angoisse",
         "Le Désespoir"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Munch a peint plusieurs versions du Cri ; le ciel rouge évoque une angoisse ressentie au coucher du soleil."
     },
     {
       "q": "Quel peintre street-art contemporain anonyme britannique est célèbre pour son pochoir 'La Petite Fille au ballon' ?",
@@ -97,7 +106,8 @@
         "Keith Haring",
         "JR"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "En 2018, La Petite Fille au ballon s'est autodétruite à moitié juste après sa vente aux enchères."
     },
     {
       "q": "Quelle artiste mexicaine au sourcil unique est célèbre pour ses nombreux auto-portraits colorés ?",
@@ -107,7 +117,8 @@
         "Frida Kahlo",
         "Maria Izquierdo"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Frida Kahlo a peint de nombreux autoportraits, souvent depuis son lit après un grave accident de bus."
     },
     {
       "q": "Dans la bande dessinée 'Astérix', quel est le métier du personnage d'Assurancetourix ?",
@@ -117,7 +128,8 @@
         "Le Druide",
         "Le Chef du village"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Assurancetourix chante si faux qu'on finit souvent par le bâillonner et l'attacher à un arbre pendant le banquet."
     },
     {
       "q": "Qui a écrit le célèbre conte 'Le Petit Prince' avec son renard et sa rose ?",
@@ -127,7 +139,8 @@
         "Antoine de Saint-Exupéry",
         "Victor Hugo"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Antoine de Saint-Exupéry, aviateur, a publié Le Petit Prince en 1943 ; c'est l'un des livres les plus traduits au monde."
     },
     {
       "q": "Dans 'Les Misérables' de Victor Hugo, quel est le numéro de bagne / nom du héros principal ?",
@@ -137,7 +150,8 @@
         "Gavroche",
         "Javert"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Jean Valjean, forçat n° 24601, a fait 19 ans de bagne pour avoir volé un pain."
     },
     {
       "q": "Quel romancier français est le père de la science-fiction avec 'Vingt Mille Lieues sous les mers' et 'Le Tour du monde en 80 jours' ?",
@@ -147,7 +161,8 @@
         "H.G. Wells",
         "Jules Verne"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Jules Verne a imaginé le sous-marin Nautilus et le tour du monde de Phileas Fogg."
     },
     {
       "q": "Dans les aventures de Tintin, comment s'appelle le fidèle petit chien blanc qui l'accompagne partout ?",
@@ -157,17 +172,19 @@
         "Rantanplan",
         "Milou"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Milou, fox-terrier blanc, accompagne Tintin depuis 1929 et parle à sa manière dans les bulles."
     },
     {
-      "q": "Qui a écrit les pièces de théâtre tragiques 'Cyrano de Bergerac' et sa célèbre tirade du nez ?",
+      "q": "Qui a écrit la pièce 'Cyrano de Bergerac' (1897), avec sa célèbre tirade du nez ?",
       "choices": [
         "Edmond Rostand",
         "Molière",
         "Jean Racine",
         "Pierre Corneille"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Edmond Rostand a triomphé en 1897 avec Cyrano de Bergerac, héros au long nez et poète bretteur."
     },
     {
       "q": "Dans les contes de Charles Perrault, quelle chaussure oublie Cendrillon en s'enfuyant du bal à minuit ?",
@@ -177,7 +194,8 @@
         "Un sabot en bois",
         "Une chaussure en cuir"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Chez Perrault, la pantoufle est de verre ; le débat avec le « vair » (une fourrure) est une légende tardive."
     },
     {
       "q": "Quel célèbre détective britannique créé par Arthur Conan Doyle vit au 221B Baker Street à Londres ?",
@@ -187,7 +205,8 @@
         "Arsène Lupin",
         "Sherlock Holmes"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Sherlock Holmes et le docteur Watson habitent au 221B Baker Street ; un musée s'y trouve aujourd'hui."
     },
     {
       "q": "Qui est le créateur de la bande dessinée 'Gaston Lagaffe', le héros paresseux de la rédaction ?",
@@ -197,7 +216,8 @@
         "André Franquin",
         "Hergé"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "André Franquin a créé Gaston Lagaffe en 1957 dans le journal Spirou."
     },
     {
       "q": "Dans 'Les Trois Mousquetaires' d'Alexandre Dumas, qui rejoint Athos, Porthos et Aramis ?",
@@ -207,7 +227,8 @@
         "Planchet",
         "Rochelle"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "D'Artagnan, jeune Gascon, veut devenir mousquetaire du roi : « Un pour tous, tous pour un ! »."
     },
     {
       "q": "Quel compositeur prodige autrichien a écrit sa première symphonie à l'âge de 8 ans ?",
@@ -217,7 +238,8 @@
         "Wolfgang Amadeus Mozart",
         "Frédéric Chopin"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Mozart a composé sa première symphonie à 8 ans, lors d'un séjour à Londres en 1764."
     },
     {
       "q": "Quel célèbre compositeur allemand est devenu complètement sourd à la fin de sa vie mais a quand même composé la 9e Symphonie ?",
@@ -227,7 +249,8 @@
         "Richard Wagner",
         "Franz Schubert"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Beethoven, presque totalement sourd, a créé sa 9e Symphonie en 1824 ; son final est l'hymne européen."
     },
     {
       "q": "Quel ballet féerique composé par Tchaïkovski met en scène des jouets qui s'animent le soir de Noël ?",
@@ -237,7 +260,8 @@
         "Giselle",
         "La Belle au bois dormant"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Dans Casse-Noisette (1892), le jouet de Clara prend vie et l'emmène au royaume des friandises."
     },
     {
       "q": "Dans un orchestre symphonique, à quelle famille d'instruments appartiennent le violon, le violoncelle et la contrebasse ?",
@@ -247,7 +271,8 @@
         "Les Percussions",
         "Les Cuivres"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les cordes, frottées avec un archet ou pincées, forment la plus grande famille de l'orchestre."
     },
     {
       "q": "Quel instrument à vent en bois possède des clés et une anche simple (très joué en jazz et en classique) ?",
@@ -257,7 +282,8 @@
         "La Flûte traversière",
         "Le Trombone"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La clarinette, à anche simple, est apparue au début du XVIIIe siècle ; elle brille en classique comme en jazz."
     },
     {
       "q": "Quel opéra très célèbre de Georges Bizet met en scène une bohémienne séductrice à Séville ?",
@@ -267,7 +293,8 @@
         "La Traviata",
         "La Flûte enchantée"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Carmen (1875) contient des airs célèbres comme « L'amour est un oiseau rebelle » (la Habanera)."
     },
     {
       "q": "Quel compositeur italien est le roi des 'Quatre Saisons', un ensemble de 4 concertos pour violon ?",
@@ -277,7 +304,8 @@
         "Giuseppe Verdi",
         "Antonio Vivaldi"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Les Quatre Saisons (vers 1725) décrivent en musique le printemps, l'été, l'automne et l'hiver."
     },
     {
       "q": "Quel instrument de musique à percussion possède des lames en bois ou en métal que l'on frappe avec des mailloches ?",
@@ -287,7 +315,8 @@
         "Le Piano",
         "La Cymbale"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le xylophone a des lames de bois, le vibraphone des lames de métal ; on les frappe avec des mailloches."
     },
     {
       "q": "Comment appelle-t-on la personne qui dirige un orchestre avec une baguette ?",
@@ -297,7 +326,8 @@
         "Le Métronome",
         "Le Premier violon"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le chef d'orchestre donne le tempo, les départs et les nuances à tous les musiciens."
     },
     {
       "q": "Quel opéra féerique de Mozart met en scène le personnage du oiseleur Papageno ?",
@@ -307,7 +337,8 @@
         "Don Giovanni",
         "Così fan tutte"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Papageno, l'oiseleur couvert de plumes, est l'un des personnages comiques de La Flûte enchantée (1791)."
     },
     {
       "q": "En quelle année la Tour Eiffel a-t-elle été inaugurée pour l'Exposition Universelle de Paris ?",
@@ -317,7 +348,8 @@
         "1914",
         "1855"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La tour Eiffel a été inaugurée en 1889 pour l'Exposition universelle qui célébrait le centenaire de la Révolution."
     },
     {
       "q": "Dans quelle ville italienne peut-on voir la célèbre tour penchée du Campo dei Miracoli ?",
@@ -327,7 +359,8 @@
         "Florence",
         "Rome"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La tour de Pise, clocher de la cathédrale, penche depuis sa construction à cause d'un sol meuble."
     },
     {
       "q": "Quel célèbre mausolée indien en marbre blanc a été construit par un empereur par amour pour son épouse ?",
@@ -337,7 +370,8 @@
         "Le Palais des Vents",
         "Le Taj Mahal"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "L'empereur moghol Shah Jahan a fait construire le Taj Mahal en mémoire de son épouse Mumtaz Mahal."
     },
     {
       "q": "Dans quel pays d'Amérique du Sud se trouve la mystérieuse cité inca du Machu Picchu ?",
@@ -347,7 +381,8 @@
         "Pérou",
         "Colombie"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le Machu Picchu, construit au XVe siècle à 2 400 m d'altitude, a été révélé au monde en 1911."
     },
     {
       "q": "Quelle immense muraille fortifiée s'étire sur plus de 20 000 km pour protéger un empire d'Asie ?",
@@ -357,7 +392,8 @@
         "La Grande Muraille de Chine",
         "La Muraille de Pékin"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "En comptant toutes ses sections, la Grande Muraille dépasse 20 000 km."
     },
     {
       "q": "Quel grand amphithéâtre antique au cœur de Rome accueillait les combats de gladiateurs ?",
@@ -367,7 +403,8 @@
         "Le Parthenon",
         "Le Panthéon"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le Colisée pouvait accueillir environ 50 000 spectateurs pour les combats de gladiateurs."
     },
     {
       "q": "Quel monument new-yorkais tenant une torche a été offert par la France aux États-Unis ?",
@@ -377,7 +414,8 @@
         "Le Chrysler Building",
         "L'Empire State Building"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La statue de la Liberté, conçue par Bartholdi avec une structure de Gustave Eiffel, a été inaugurée en 1886."
     },
     {
       "q": "Sur quel rocher rocheux en Normandie se dresse une célèbre abbaye entourée par les plus grandes marées d'Europe ?",
@@ -387,7 +425,8 @@
         "Le Château de Chantilly",
         "La Cité de Carcassonne"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Autour du Mont-Saint-Michel, la mer peut monter très vite : le marnage atteint environ 14 m lors des grandes marées."
     },
     {
       "q": "Quel roi de France surnommé le 'Roi-Soleil' a fait construire le somptueux Château de Versailles ?",
@@ -397,7 +436,8 @@
         "Henri IV",
         "Louis XIV"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Louis XIV a transformé le pavillon de chasse de son père en château, où la cour s'installe en 1682."
     },
     {
       "q": "Dans quelle ville espagnole peut-on visiter la cathédrale de la Sagrada Família conçue par Antoni Gaudí ?",
@@ -407,7 +447,8 @@
         "Séville",
         "Barcelone"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La Sagrada Família, commencée en 1882, est toujours en construction ; Gaudí y a travaillé plus de 40 ans."
     },
     {
       "q": "Dans la mythologie grecque, qui est le roi des dieux et le maître du foudre sur le mont Olympe ?",
@@ -417,7 +458,8 @@
         "Zeus",
         "Poséidon"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Zeus, fils de Cronos, règne sur l'Olympe et lance la foudre sur ceux qui le défient."
     },
     {
       "q": "Quel héros de la mythologie grecque possédait une force surhumaine et a accompli 12 travaux ?",
@@ -427,7 +469,8 @@
         "Thésée",
         "Achille"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les douze travaux d'Héraclès, comme vaincre l'hydre de Lerne, lui permettent d'expier un crime."
     },
     {
       "q": "Dans la mythologie nordique, quelle est l'arme magique du dieu Thor ?",
@@ -437,7 +480,8 @@
         "Un marteau (Mjöllnir)",
         "Une hache double"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Mjöllnir revient toujours dans la main de Thor après avoir été lancé."
     },
     {
       "q": "Quel monstre à corps d'homme et tête de taureau était enfermé dans le Labyrinthe en Crète ?",
@@ -447,7 +491,8 @@
         "La Chimère",
         "Le Cyclope"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le Minotaure, enfermé dans le labyrinthe construit par Dédale, est tué par Thésée."
     },
     {
       "q": "Selon la légende du Roi Arthur, comment s'appelle la célèbre épée magique retirée du rocher ?",
@@ -457,7 +502,8 @@
         "Gram",
         "Durandal"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Selon les versions, Excalibur est l'épée tirée du rocher ou celle confiée par la Dame du Lac."
     },
     {
       "q": "Dans la mythologie égyptienne, quel dieu à tête de chacal est le maître des embaumeurs et des momies ?",
@@ -467,17 +513,19 @@
         "Anubis",
         "Osiris"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Anubis, à tête de chacal, présidait à la momification et guidait les morts vers l'au-delà."
     },
     {
-      "q": "Quel serpent géant de la mythologie grecque pouvait tout changer en pierre d'un simple regard ?",
+      "q": "Quelle Gorgone à la chevelure de serpents changeait en pierre tous ceux qui croisaient son regard ?",
       "choices": [
         "L'Hydre de Lerne",
         "La Salamandre",
         "Méduse (Gorgone)",
         "Le Basilic"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Persée a coupé la tête de Méduse en la regardant à travers le reflet de son bouclier."
     },
     {
       "q": "Quel guerrier légendaire grec avait pour seul point faible son talon ?",
@@ -487,7 +535,8 @@
         "Hector",
         "Agamemnon"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Plongé enfant dans le Styx par sa mère, Achille était invulnérable sauf au talon par lequel elle le tenait."
     },
     {
       "q": "Quelle boisson divine conférait l'immortalité aux dieux grecs sur l'Olympe ?",
@@ -497,17 +546,19 @@
         "Le Céleste",
         "L'Hydromel"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'ambroisie (nourriture) et le nectar (boisson) entretenaient l'immortalité des dieux."
     },
     {
-      "q": "Comment s'appelle le navire à bord duquel Ulysse réalise son long voyage de retour vers Ithaque ?",
+      "q": "De quelle île Ulysse est-il le roi, île qu'il met dix ans à rejoindre après la guerre de Troie ?",
       "choices": [
-        "Le Galion",
-        "Le Pégase",
-        "L'Argo",
-        "L'Odyssée (son périple)"
+        "Ithaque",
+        "Troie",
+        "Sparte",
+        "La Crète"
       ],
-      "correct": 3
+      "correct": 0,
+      "explication": "Ulysse, roi d'Ithaque, met dix ans à rentrer chez lui après la guerre de Troie : c'est l'Odyssée d'Homère."
     },
     {
       "q": "Quel dramaturge français du XVIIe siècle a écrit 'Le Malade imaginaire' et 'L'Avare' ?",
@@ -517,7 +568,8 @@
         "Jean Racine",
         "Molière (Jean-Baptiste Poquelin)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Molière, de son vrai nom Jean-Baptiste Poquelin, est mort en 1673 après une représentation du Malade imaginaire."
     },
     {
       "q": "Comment s'appelle la tenue traditionnelle rigide en tulle portée par les ballerines de danse classique ?",
@@ -527,7 +579,8 @@
         "Le Corselet",
         "Le Tutu"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le tutu, fait de couches de tulle, laisse voir le travail des jambes de la danseuse."
     },
     {
       "q": "Quel artiste américain est le roi du Pop-Art avec ses sérigraphies colorées de Marilyn Monroe et de boîtes de soupe Campbell ?",
@@ -537,7 +590,8 @@
         "Jasper Johns",
         "Keith Haring"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Andy Warhol a reproduit en série des images de la culture populaire, de Marilyn Monroe aux soupes Campbell."
     },
     {
       "q": "Dans quelle ville se déroule chaque année le plus grand festival de théâtre de rue et de spectacle vivant en France ?",
@@ -547,7 +601,8 @@
         "Cannes",
         "La Rochelle"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le festival d'Avignon, créé par Jean Vilar en 1947, s'accompagne d'un immense festival « off »."
     },
     {
       "q": "Quelle célèbre couturière française a révolutionné la mode féminine avec sa 'petite robe noire' et son parfum N°5 ?",
@@ -557,17 +612,19 @@
         "Christian Dior",
         "Jeanne Lanvin"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Coco Chanel a libéré la silhouette féminine ; le N°5 a été lancé en 1921."
     },
     {
-      "q": "Au théâtre, quelles sont les deux expressions traditionnelles utilisées pour se porter chance avant une représentation ?",
+      "q": "Au théâtre, quel mot grossier se souhaite-t-on traditionnellement pour se porter chance avant de monter sur scène ?",
       "choices": [
-        "'Bravo !'",
-        "'Merde !' et 'Bons feux !'",
-        "'Chapeau !'",
-        "'Bonne chance !'"
+        "Merde !",
+        "Bonne chance !",
+        "Courage !",
+        "Bravo !"
       ],
-      "correct": 1
+      "correct": 0,
+      "explication": "On se dit « merde » au théâtre : autrefois, beaucoup de crottin devant l'entrée signifiait beaucoup de calèches, donc de spectateurs."
     },
     {
       "q": "Quel style de danse urbaine né dans les années 70 aux USA comprend le breakdance, le popping et le locking ?",
@@ -577,17 +634,19 @@
         "Le Claquettes",
         "Le Tango"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le hip-hop est né dans le Bronx, à New York, au début des années 1970, avec le rap, le DJing et le graffiti."
     },
     {
-      "q": "Dans la comédie 'Roméo et Juliette' de Shakespeare, de quelles deux familles rivales sont issus les amants ?",
+      "q": "Dans la tragédie 'Roméo et Juliette' de Shakespeare, de quelles familles rivales sont issus les deux amants ?",
       "choices": [
         "Les Médicis et les Borgia",
         "Les Capulet et les Montaigu",
         "Les York et les Lancastre",
         "Les Tudor et les Stuart"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Roméo Montaigu et Juliette Capulet s'aiment malgré la haine de leurs familles à Vérone."
     },
     {
       "q": "Quel masque traditionnel vénitien possède un long bec d'oiseau ?",
@@ -597,7 +656,8 @@
         "Le Pantalon",
         "Le masque du Médecin de la peste"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le masque à long bec du médecin de peste était censé filtrer l'air grâce à des herbes placées dans le bec."
     },
     {
       "q": "Comment s'appelle la célèbre technique japonaise de pliage de papier pour créer des animaux ou formes ?",
@@ -607,7 +667,8 @@
         "Le Bonsaï",
         "L'Origami"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "L'origami (de « oru », plier, et « kami », papier) crée des formes sans colle ni ciseaux."
     },
     {
       "q": "Quel symbole d'or récompense le meilleur film du Festival de Cannes ?",
@@ -617,7 +678,8 @@
         "Le Lion d'or",
         "La Palme d'or"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La Palme d'or est remise depuis 1955 ; avant, le prix s'appelait le Grand Prix du Festival."
     },
     {
       "q": "Qui est l'auteur de la célèbre sculpture de la 'Vénus de Milo' sans bras conservée au Louvre ?",
@@ -627,7 +689,8 @@
         "Michel-Ange",
         "Bernin"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La Vénus de Milo, sculptée vers 100 av. J.-C., a été découverte en 1820 sur l'île grecque de Milos."
     },
     {
       "q": "Quelle langue ancienne parlée par les Romains est à l'origine du français, de l'italien et de l'espagnol ?",
@@ -637,7 +700,8 @@
         "Le Sanscrit",
         "Le Gallois"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le latin, langue de Rome, a donné naissance aux langues romanes : français, italien, espagnol, portugais, roumain."
     },
     {
       "q": "Quel poète français a écrit le recueil de poèmes 'Les Fleurs du mal' en 1857 ?",
@@ -647,7 +711,8 @@
         "Paul Verlaine",
         "Arthur Rimbaud"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les Fleurs du mal (1857) ont valu à Baudelaire un procès pour outrage à la morale publique."
     },
     {
       "q": "Dans quel musée madrilène peut-on admirer les chefs-d'œuvre de Velázquez et Goya ?",
@@ -657,7 +722,8 @@
         "Le Musée du Prado",
         "Le Musée Reina Sofía"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le Prado, ouvert en 1819, possède Les Ménines de Velázquez et de nombreux tableaux de Goya."
     },
     {
       "q": "Quel musée new-yorkais possède une architecture en spirale blanche dessinée par Frank Lloyd Wright ?",
@@ -667,7 +733,8 @@
         "Le MoMA",
         "Le Whitney"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le musée Guggenheim de New York a ouvert en 1959 ; on y visite les œuvres le long d'une rampe en spirale."
     },
     {
       "q": "Quel mouvement artistique du début du XXe siècle initié par Picasso et Braque décompose les objets en formes géométriques ?",
@@ -677,7 +744,8 @@
         "Le Cubisme",
         "L'Art nouveau"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le cubisme montre les objets sous plusieurs angles à la fois ; Les Demoiselles d'Avignon (1907) en est une étape clé."
     },
     {
       "q": "Qui a sculpté la statue géante en marbre blanc de 'David' exposée à Florence ?",
@@ -687,7 +755,8 @@
         "Michel-Ange",
         "Bernin"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Michel-Ange a sculpté le David, haut de plus de 5 m, entre 1501 et 1504 dans un seul bloc de marbre."
     },
     {
       "q": "Quel festival américain de musique et d'art au milieu du désert du Nevada est célèbre pour ses structures géantes brûlées ?",
@@ -697,7 +766,8 @@
         "Lollapalooza",
         "Coachella"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Burning Man se tient chaque été dans le désert de Black Rock ; une grande effigie y est brûlée à la fin."
     },
     {
       "q": "Quel célèbre bâtiment de Sydney en Australie ressemble à des voiles de bateau blanches sur le port ?",
@@ -707,7 +777,8 @@
         "Le Harbour Bridge",
         "Le Queen Victoria Building"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'Opéra de Sydney, inauguré en 1973, est classé au patrimoine mondial de l'UNESCO."
     },
     {
       "q": "Dans quelle ville se trouve le célèbre tableau 'La Jeune Fille à la perle' de Johannes Vermeer ?",
@@ -717,7 +788,8 @@
         "La Haye (Musée Mauritshuis)",
         "Utrecht"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La Jeune Fille à la perle (vers 1665) est exposée au Mauritshuis de La Haye."
     },
     {
       "q": "Quel artiste impressionniste est célèbre pour ses peintures de danseuses de l'Opéra de Paris ?",
@@ -727,7 +799,8 @@
         "Paul Gauguin",
         "Camille Pissarro"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Degas a peint et sculpté les danseuses de l'Opéra, comme la Petite Danseuse de quatorze ans."
     },
     {
       "q": "Quelle célèbre tapisserie médiévale de 70 mètres de long raconte la conquête de l'Angleterre par Guillaume le Conquérant ?",
@@ -737,7 +810,8 @@
         "La Tapisserie de Bayeux",
         "La Tapisserie d'Aubusson"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La tapisserie de Bayeux est en fait une broderie de laine sur lin, longue d'environ 70 m."
     },
     {
       "q": "Dans quel conte des Mille et Une Nuits le héros ouvre-t-il la caverne des voleurs avec 'Sésame, ouvre-toi' ?",
@@ -747,7 +821,8 @@
         "Ali Baba et les 40 voleurs",
         "Aladdin et la lampe merveilleuse"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Ali Baba découvre la caverne au trésor des quarante voleurs grâce à la formule « Sésame, ouvre-toi »."
     },
     {
       "q": "Quel est le vrai nom de Molière, le plus célèbre dramaturge français ?",
@@ -757,7 +832,8 @@
         "François-Marie Arouet",
         "Pierre Carlet"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Jean-Baptiste Poquelin a pris le nom de Molière vers 1644, au début de sa carrière de comédien."
     },
     {
       "q": "Quel musée parisien installé dans une ancienne gare ferroviaire est célèbre pour sa collection impressionniste ?",
@@ -767,7 +843,8 @@
         "Le Musée Rodin",
         "Le Musée Marmottan"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le musée d'Orsay a ouvert en 1986 dans l'ancienne gare d'Orsay, construite pour l'Exposition de 1900."
     },
     {
       "q": "Qui a écrit la fable 'Le Corbeau et le Renard' et 'La Cigale et la Fourmi' ?",
@@ -777,7 +854,8 @@
         "Charles Perrault",
         "Jean de La Fontaine"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Jean de La Fontaine a publié plus de 240 fables, souvent inspirées d'Ésope."
     },
     {
       "q": "Quel peintre français a passé la fin de sa vie en Polynésie française à peindre les femmes de Tahiti ?",
@@ -787,7 +865,8 @@
         "Vincent van Gogh",
         "Paul Cézanne"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Gauguin a vécu à Tahiti puis aux Marquises, où il est mort en 1903."
     },
     {
       "q": "Quelle célèbre salle de spectacle parisienne au toit rouge est le berceau du French Cancan ?",
@@ -797,7 +876,8 @@
         "Les Folies Bergère",
         "Le Moulin Rouge"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le Moulin Rouge a ouvert en 1889 à Montmartre ; Toulouse-Lautrec en a peint les danseuses."
     },
     {
       "q": "Quel artiste français utilisait des ciseaux pour créer des 'gouaches découpées' colorées à la fin de sa vie ?",
@@ -807,7 +887,8 @@
         "Georges Braque",
         "Pablo Picasso"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Âgé et malade, Matisse découpait des feuilles peintes à la gouache, comme pour sa série Jazz."
     },
     {
       "q": "Quel monument de Londres héberge la fameuse cloche de 13 tonnes qui sonne les heures ?",
@@ -817,7 +898,8 @@
         "Le Palais de Buckingham",
         "L'Abbaye de Westminster"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Big Ben est le surnom de la grande cloche de 13,7 tonnes ; la tour s'appelle Elizabeth Tower depuis 2012."
     },
     {
       "q": "Dans quel pays peut-on admirer les géants de pierre appelés 'Moaï' sur l'Île de Pâques ?",
@@ -827,7 +909,8 @@
         "Pérou",
         "Chili"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "L'île de Pâques appartient au Chili ; elle compte près d'un millier de moaï sculptés par les Rapa Nui."
     },
     {
       "q": "Quel célèbre peintre de la Renaissance italienne a dessiné 'L'Homme de Vitruve' représentant les proportions du corps humain ?",
@@ -837,7 +920,8 @@
         "Léonard de Vinci",
         "Raphaël"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "L'Homme de Vitruve (vers 1490) illustre les proportions idéales décrites par l'architecte romain Vitruve."
     },
     {
       "q": "Quel écrivain britannique est l'auteur des romans d'aventures 'Oliver Twist' et 'Un chant de Noël' ?",
@@ -847,7 +931,8 @@
         "Oscar Wilde",
         "Charles Dickens"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Charles Dickens a dénoncé la misère de l'Angleterre victorienne dans Oliver Twist (1838)."
     },
     {
       "q": "Quel mouvement artistique prônait un retour aux formes géométriques et aux couleurs primaires (jaune, rouge, bleu) avec Piet Mondrian ?",
@@ -857,17 +942,19 @@
         "L'Art Déco",
         "De Stijl (ou Neoplasticisme)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Piet Mondrian et le mouvement De Stijl utilisent lignes droites noires et couleurs primaires."
     },
     {
-      "q": "Comment s'appelle la célèbre comédie musicale dans laquelle on entend 'La Seine' et chantée par Vanessa Paradis et Matthieu Chedid ?",
+      "q": "Dans quel film d'animation français (2011) entend-on « La Seine », chantée par Vanessa Paradis et -M- ?",
       "choices": [
         "Notre-Dame de Paris",
         "Un monstre à Paris",
         "Starmania",
         "Les Dix Commandements"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Un monstre à Paris (2011) a été réalisé par Bibo Bergeron, avec des chansons de -M-."
     },
     {
       "q": "Quel château de la Loire possède un célèbre escalier à double révolution attribué à Léonard de Vinci ?",
@@ -877,7 +964,8 @@
         "Le Château de Chenonceau",
         "Le Château d'Amboise"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'escalier à double révolution de Chambord permet de monter et descendre sans jamais se croiser."
     },
     {
       "q": "Dans la mythologie grecque, quelle créature fantastique est un cheval blanc ailé ?",
@@ -887,7 +975,8 @@
         "La Licorne",
         "Le Griffon"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Pégase est né du sang de Méduse ; le héros Bellérophon l'a chevauché."
     },
     {
       "q": "Qui est l'auteur du roman 'Notre-Dame de Paris' qui met en scène Quasimodo et Esmeralda ?",
@@ -897,7 +986,8 @@
         "Émile Zola",
         "Victor Hugo"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Notre-Dame de Paris (1831) a contribué à faire restaurer la cathédrale, alors en mauvais état."
     },
     {
       "q": "Quel mouvement culturel et intellectuel du XVIIIe siècle porté par Diderot et Voltaire prônait la connaissance et la raison ?",
@@ -907,7 +997,8 @@
         "Les Lumières",
         "Le Baroquisme"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les Lumières ont donné l'Encyclopédie de Diderot et d'Alembert, qui voulait rassembler tous les savoirs."
     },
     {
       "q": "Quel célèbre opéra de Sydney a été conçu par l'architecte danois Jørn Utzon ?",
@@ -917,7 +1008,8 @@
         "Le Metropolitan Opera",
         "L'Opéra de Sydney"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Jørn Utzon a remporté le concours en 1957 et a reçu le prix Pritzker d'architecture en 2003."
     },
     {
       "q": "Quel peintre impressionniste français est célèbre pour ses scènes de bals et de ginguettes comme 'Le Bal du moulin de la Galette' ?",
@@ -927,7 +1019,8 @@
         "Auguste Renoir",
         "Edgar Degas"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le Bal du moulin de la Galette (1876) de Renoir montre une guinguette de Montmartre un dimanche."
     },
     {
       "q": "Quel poète français contemporain à Rimbaud a écrit 'Chansons sans paroles' et 'Sagesse' ?",
@@ -937,7 +1030,8 @@
         "Stephane Mallarmé",
         "Guillaume Apollinaire"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Paul Verlaine a eu une relation tumultueuse avec Arthur Rimbaud, qu'il a blessé d'un coup de revolver en 1873."
     },
     {
       "q": "Dans quelle ville italienne peut-on naviguer en gondole sur le Grand Canal ?",
@@ -947,7 +1041,8 @@
         "Florence",
         "Venise"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Venise compte plus de 150 canaux ; le Grand Canal traverse la ville en forme de S."
     },
     {
       "q": "Quel instrument de musique traditionnel écossais est alimenté par une poche d'air sous le bras du joueur ?",
@@ -957,7 +1052,8 @@
         "Le Biniou",
         "L'Accordéon"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le joueur de cornemuse souffle dans une poche en peau qui alimente plusieurs tuyaux en continu."
     },
     {
       "q": "Quel célèbre peintre autrichien a réalisé le magnifique tableau doré 'Le Baiser' ?",
@@ -967,7 +1063,8 @@
         "Egon Schiele",
         "Gustav Klimt"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le Baiser (1907-1908) de Klimt, couvert de feuilles d'or, est exposé au Belvédère de Vienne."
     },
     {
       "q": "Dans 'Alice au pays des merveilles', quel animal repère Alice en train de regarder sa montre à gousset ?",
@@ -977,7 +1074,8 @@
         "Le Lièvre de Mars",
         "Le Chat du Cheshire"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Lapin blanc, toujours en retard, entraîne Alice dans son terrier vers le pays des merveilles."
     },
     {
       "q": "Quel monument romain antique situé dans le Gard est un pont-aqueduc à trois niveaux ?",
@@ -987,7 +1085,8 @@
         "La Maison Carrée",
         "Le Théâtre d'Orange"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le pont du Gard, haut d'environ 49 m, faisait partie de l'aqueduc qui alimentait Nîmes en eau."
     },
     {
       "q": "Quelle célèbre chanteuse d'opéra américaine/grecque était surnommée 'La Callas' ?",
@@ -997,7 +1096,8 @@
         "Maria Callas",
         "Montserrat Caballé"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Maria Callas, née à New York de parents grecs, est l'une des plus grandes sopranos du XXe siècle."
     },
     {
       "q": "Quel style architectural du Moyen Âge se caractérise par des arcs en ogive et de grands vitraux lumineux ?",
@@ -1007,7 +1107,8 @@
         "L'Art roman",
         "L'Art gothique"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "L'art gothique, né au XIIe siècle, élève les cathédrales grâce aux arcs en ogive et aux arcs-boutants."
     },
     {
       "q": "Quel est le nom de la déesse romaine de l'amour et de la beauté (équivalente d'Aphrodite chez les Grecs) ?",
@@ -1017,7 +1118,8 @@
         "Vénus",
         "Junon"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Vénus, déesse romaine de l'amour, correspond à l'Aphrodite des Grecs."
     },
     {
       "q": "Dans la bande dessinée 'Snoopy' (Peanuts), de quelle race est le chien Snoopy ?",
@@ -1027,7 +1129,8 @@
         "Un Beagle",
         "Un Dalmatien"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Snoopy, le beagle de Charlie Brown, rêve d'être un pilote de la Première Guerre mondiale."
     },
     {
       "q": "Qui a peint 'La Naissance de Vénus' où la déesse sort d'un coquillage géant ?",
@@ -1037,7 +1140,8 @@
         "Léonard de Vinci",
         "Caravage"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Botticelli a peint La Naissance de Vénus vers 1485 ; le tableau est exposé aux Offices, à Florence."
     },
     {
       "q": "Quel dramaturge anglais a écrit 'Hamlet' et la célèbre tirade 'Être ou ne pas être' ?",
@@ -1047,17 +1151,19 @@
         "Christopher Marlowe",
         "George Bernard Shaw"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Hamlet, prince de Danemark, médite sur la vie et la mort dans le monologue « To be or not to be »."
     },
     {
-      "q": "Quel célèbre musée de cire londonien possède aussi une antenne très populaire à Paris (Musée Grévin) ?",
+      "q": "Quel célèbre musée de cire a été fondé à Londres en 1835 par une sculptrice née à Strasbourg ?",
       "choices": [
         "Tate Modern",
         "Ripley's",
         "Madame Tussauds",
         "The National Gallery"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Marie Tussaud, née à Strasbourg, a fondé son musée de cire à Londres ; le musée Grévin parisien est indépendant."
     }
   ]
 }

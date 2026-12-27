@@ -39,15 +39,26 @@
       <div class="app__links"><span class="hb-chip hb-chip--accent">Jouer maintenant →</span></div></a>`,
     `<a class="app" href="/" style="--tc:var(--a3)"><span class="app__icon">📱</span><h3>Rejoindre</h3><p>Entre le code affiché au tableau : soirée, séance ou quiz en classe.</p></a>`,
   ];
+  // Applis prof : toujours affichées ; verrouillées (🔒) tant qu'on n'est pas connecté avec un compte prof.
+  const lock = (href) => staff ? href : `/connexion?next=${encodeURIComponent(href)}`;
+  const locked = staff ? '' : `<div class="app__links"><span class="hb-chip">🔒 Compte prof — ${me.authenticated ? 'demande le rôle prof à un admin' : 'se connecter'}</span></div>`;
+  if (!staff) {
+    apps.push(
+      `<a class="app" href="${lock('/seance')}" style="--tc:var(--a2)"><span class="app__icon">⏱️</span><h3>Séance de cours · Chronopéda</h3><p>Minuteur projetable, TP avec checklist, mains levées, tiers-temps et suivi des élèves en direct.</p>${locked}</a>`,
+      `<a class="app" href="${lock('/quiz')}" style="--tc:var(--a1)"><span class="app__icon">📝</span><h3>Quiz en classe</h3><p>8 types de questions, direct projeté ou devoir maison, historique et export des résultats.</p>${locked}</a>`,
+      `<a class="app" href="${lock('/epreuve')}" style="--tc:var(--a4)"><span class="app__icon">📋</span><h3>Épreuves</h3><p>Consignes, chronomètre et tiers temps projetés, planning de passage des oraux.</p>${locked}</a>`,
+      `<a class="app" href="/host" style="--tc:var(--a0)"><span class="app__icon">🎉</span><h3>Soirée HVLT</h3><p>Quiz Duel et mini-jeux sur grand écran, les téléphones servent de manettes.</p></a>`,
+    );
+  }
   if (staff) {
     apps.push(
       `<a class="app" href="/quiz" style="--tc:var(--a1)"><span class="app__icon">📝</span><h3>Quiz en classe</h3><p>8 types de questions, direct projeté ou devoir maison, historique et export des résultats.</p></a>`,
-      `<div class="app" style="--tc:var(--a2)"><span class="app__icon">⏱️</span><h3>Séance de cours</h3><p>Minuteur projetable, badges de contraintes, TP avec checklist et suivi des élèves en direct.</p>
+      `<div class="app" style="--tc:var(--a2)"><span class="app__icon">⏱️</span><h3>Séance de cours · Chronopéda</h3><p>Minuteur projetable, badges de contraintes, TP avec checklist et suivi des élèves en direct.</p>
         <div class="app__links"><a class="hb-btn hb-btn--sm hb-btn--primary" href="/seance">Espace enseignant</a><a class="hb-btn hb-btn--sm" href="/seance/display" target="_blank" rel="noopener">Projection ↗</a></div></div>`,
       `<a class="app" href="/epreuve" style="--tc:var(--a4)"><span class="app__icon">📋</span><h3>Épreuves</h3><p>Consignes, chronomètre et tiers temps projetés en salle, planning de passage des oraux (BTS SIO E6…), pilotage depuis le téléphone.</p></a>`,
-      `<a class="app" href="/host" style="--tc:var(--a0)"><span class="app__icon">🎉</span><h3>Soirée jeux</h3><p>Playlist de mini-jeux sur grand écran, les joueurs rejoignent depuis leur téléphone.</p></a>`,
+      `<a class="app" href="/host" style="--tc:var(--a0)"><span class="app__icon">🎉</span><h3>Soirée HVLT</h3><p>Quiz Duel et mini-jeux sur grand écran, les téléphones servent de manettes.</p></a>`,
     );
-    if (me.role === 'admin') apps.push(`<a class="app" href="/admin" style="--tc:var(--a4)"><span class="app__icon">🗂️</span><h3>Contenu des jeux</h3><p>Paquets de questions, mots et cartes des mini-jeux de soirée.</p></a>`);
+    if (me.role === 'admin') apps.push(`<a class="app" href="/admin" style="--tc:var(--a4)"><span class="app__icon">🗂️</span><h3>Coulisses : contenu des jeux</h3><p>Paquets de questions, explications, icônes des thèmes et avis des joueurs.</p></a>`);
     apps.push(`<a class="app" href="/compte" style="--tc:var(--a5)"><span class="app__icon">⚙️</span><h3>Mon compte${me.role === 'admin' ? ' et rôles' : ''}</h3><p>${me.role === 'admin' ? 'Profil, mot de passe, création des comptes prof et gestion des rôles.' : 'Profil, avatar et mot de passe.'}</p></a>`);
   } else if (!me.authenticated) {
     apps.push(`<a class="app" href="/connexion" style="--tc:var(--a1)"><span class="app__icon">🔑</span><h3>Se connecter</h3><p>Prof ou joueur : un seul compte pour tout MHBox.</p></a>`);

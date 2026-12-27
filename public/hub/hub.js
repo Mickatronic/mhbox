@@ -132,7 +132,11 @@
     const links = [
       ['espace', '/espace', 'Accueil'],
       ['arcade', '/arcade', 'Arcade'],
-      ...(staff ? [['quiz', '/quiz', 'Quiz en classe'], ['seance', '/seance', 'Séances'], ['epreuve', '/epreuve', 'Épreuves'], ['soiree', '/host', 'Soirée jeux']] : []),
+      // Toutes les applis restent visibles : celles réservées aux profs mènent à la connexion.
+      ['seance', staff ? '/seance' : '/connexion?next=/seance', 'Séances'],
+      ['quiz', staff ? '/quiz' : '/connexion?next=/quiz', 'Quiz en classe'],
+      ['epreuve', staff ? '/epreuve' : '/connexion?next=/epreuve', 'Épreuves'],
+      ['soiree', '/host', 'Soirée HVLT'],
       ['rejoindre', '/', 'Rejoindre'],
     ];
     const next = encodeURIComponent(location.pathname + location.search + location.hash);

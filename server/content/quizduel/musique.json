@@ -1,5 +1,6 @@
 {
   "name": "Musique",
+  "icon": "🎵",
   "tags": [
     "musique",
     "thème",
@@ -20,7 +21,8 @@
         "The Beatles",
         "Queen"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Bohemian Rhapsody dure près de 6 minutes et enchaîne ballade, opéra et hard rock, sans refrain."
     },
     {
       "q": "Quel célèbre groupe originaire de Liverpool est composé de John, Paul, George et Ringo ?",
@@ -30,7 +32,8 @@
         "The Who",
         "The Rolling Stones"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les Beatles ont sorti 12 albums studio entre 1963 et 1970 ; ils sont le groupe qui a vendu le plus de disques au monde."
     },
     {
       "q": "Quel artiste américain est surnommé le 'Roi de la Pop' (King of Pop) et est l'auteur de l'album 'Thriller' ?",
@@ -40,7 +43,8 @@
         "Stevie Wonder",
         "Elvis Presley"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Thriller (1982) est l'album le plus vendu de l'histoire, avec environ 70 millions d'exemplaires."
     },
     {
       "q": "Quel chanteur américain originaire de Memphis est universellement surnommé le 'King' du Rock 'n' Roll ?",
@@ -50,7 +54,8 @@
         "Elvis Presley",
         "Chuck Berry"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Elvis Presley a vendu plus d'un milliard de disques ; sa maison de Graceland, à Memphis, se visite."
     },
     {
       "q": "Quel groupe de rock britannique emmené par Mick Jagger et Keith Richards chante 'Satisfaction' ?",
@@ -60,7 +65,8 @@
         "The Beatles",
         "The Rolling Stones"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Les Rolling Stones, formés à Londres en 1962, tournent encore plus de soixante ans plus tard."
     },
     {
       "q": "Quel groupe de rock progressif britannique est l'auteur du mythique album 'The Dark Side of the Moon' (1973) ?",
@@ -70,7 +76,8 @@
         "Pink Floyd",
         "King Crimson"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "The Dark Side of the Moon est resté plus de 900 semaines dans le classement des ventes américain."
     },
     {
       "q": "Quel groupe de hard rock britannique est célèbre pour l'hymne 'Stairway to Heaven' ?",
@@ -80,7 +87,8 @@
         "Led Zeppelin",
         "Black Sabbath"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Stairway to Heaven (1971) dure 8 minutes et commence en douceur avant d'exploser."
     },
     {
       "q": "Quel groupe de hard rock australien emmené par Angus Young interprète 'Highway to Hell' et 'Back in Black' ?",
@@ -90,7 +98,8 @@
         "Iron Maiden",
         "Guns N' Roses"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Angus Young joue en uniforme d'écolier ; Back in Black est l'un des albums rock les plus vendus."
     },
     {
       "q": "Quelle chanteuse américaine est surnommée la 'Reine de la Pop' et a chanté 'Like a Virgin' et 'Material Girl' ?",
@@ -100,7 +109,8 @@
         "Whitney Houston",
         "Britney Spears"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Madonna a vendu plus de 300 millions de disques ; elle est la chanteuse qui en a vendu le plus."
     },
     {
       "q": "Quel groupe suédois a remporté l'Eurovision en 1974 avec 'Waterloo' et a enchaîné les tubes comme 'Dancing Queen' ?",
@@ -110,7 +120,8 @@
         "ABBA",
         "Ace of Base"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "ABBA tire son nom des initiales d'Agnetha, Björn, Benny et Anni-Frid."
     },
     {
       "q": "Quel compositeur allemand est devenu progressivement sourd tout en composant sa célèbre 9e Symphonie et l''Hymne à la joie' ?",
@@ -120,7 +131,8 @@
         "Wolfgang Amadeus Mozart",
         "Johann Sebastian Bach"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'Ode à la joie, finale de la 9e Symphonie, est devenue l'hymne de l'Union européenne."
     },
     {
       "q": "Quel virtuose autrichien enfant prodige a composé 'La Flûte enchantée' et 'Une petite musique de nuit' ?",
@@ -130,7 +142,8 @@
         "Wolfgang Amadeus Mozart",
         "Joseph Haydn"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Mozart a composé plus de 600 œuvres avant de mourir à 35 ans."
     },
     {
       "q": "Quel maître allemand de la musique baroque est le compositeur des 'Concertos brandebourgeois' et des 'Variations Goldberg' ?",
@@ -140,7 +153,8 @@
         "Georg Friedrich Händel",
         "Antonio Vivaldi"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Bach a eu vingt enfants ; plusieurs de ses fils sont devenus des compositeurs célèbres."
     },
     {
       "q": "Quel compositeur italien du Baroque a écrit le célèbre cycle de concertos pour violon 'Les Quatre Saisons' ?",
@@ -150,7 +164,8 @@
         "Arcangelo Corelli",
         "Antonio Vivaldi"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Les Quatre Saisons (vers 1725) imitent le chant des oiseaux, l'orage ou le froid de l'hiver."
     },
     {
       "q": "Quel compositeur et pianiste polonais romantique est surnommé le 'poète du piano' pour ses nocturnes et valses ?",
@@ -160,7 +175,8 @@
         "Franz Liszt",
         "Frédéric Chopin"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Chopin a quitté la Pologne à 20 ans et a vécu à Paris ; il a composé presque uniquement pour le piano."
     },
     {
       "q": "Quel compositeur français du XIXe siècle a composé le célèbre opéra 'Carmen' ?",
@@ -170,7 +186,8 @@
         "Jacques Offenbach",
         "Jules Massenet"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Carmen a été un échec à sa création en 1875 ; Bizet est mort trois mois plus tard, sans connaître son succès."
     },
     {
       "q": "Quel compositeur français impressionniste est l'auteur du fascinant 'Boléro' au crescendo hypnotique ?",
@@ -180,7 +197,8 @@
         "Gabriel Fauré",
         "Erik Satie"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Boléro (1928) répète le même thème pendant environ 15 minutes en ajoutant peu à peu les instruments."
     },
     {
       "q": "Quel compositeur russe a écrit la musique des ballets féeriques 'Le Lac des cygnes' et 'Casse-Noisette' ?",
@@ -190,7 +208,8 @@
         "Sergueï Prokofiev",
         "Piotr Ilitch Tchaïkovski"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le Lac des cygnes (1877) est l'un des ballets les plus joués au monde."
     },
     {
       "q": "Quel compositeur italien du XIXe siècle est l'auteur des opéras mythiques 'La Traviata', 'Aïda' et 'Rigoletto' ?",
@@ -200,7 +219,8 @@
         "Giuseppe Verdi",
         "Giacomo Puccini"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Verdi est devenu un symbole de l'unité italienne ; « Viva Verdi » était aussi un slogan politique."
     },
     {
       "q": "Quel compositeur italien a écrit les opéras passionnés 'La Bohème', 'Tosca' et 'Madame Butterfly' ?",
@@ -210,7 +230,8 @@
         "Giuseppe Verdi",
         "Gioachino Rossini"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Madame Butterfly se déroule à Nagasaki ; Puccini est l'un des compositeurs d'opéra les plus joués."
     },
     {
       "q": "Quel poète, compositeur et interprète français est célèbre pour ses chansons 'Ne me quitte pas' et 'Amsterdam' ?",
@@ -220,7 +241,8 @@
         "Jacques Brel",
         "Charles Aznavour"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Jacques Brel, chanteur belge, a écrit Ne me quitte pas en 1959."
     },
     {
       "q": "Quel monstre sacré de la chanson française a interprété 'La Vie en rose' et 'Non, je ne regrette rien' ?",
@@ -230,7 +252,8 @@
         "Juliette Gréco",
         "Charles Trenet"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Édith Piaf, « la Môme », a écrit les paroles de La Vie en rose en 1945."
     },
     {
       "q": "Quel monument de la chanson française d'origine arménienne a chanté 'La Bohème' et 'Emmenez-moi' ?",
@@ -240,7 +263,8 @@
         "Serge Gainsbourg",
         "Henri Salvador"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Charles Aznavour a écrit plus de 1 000 chansons et vendu des millions de disques dans le monde."
     },
     {
       "q": "Quel auteur-compositeur et poète séducteur a chanté 'La Javanaise' et 'Le Poinçonneur des Lilas' ?",
@@ -250,7 +274,8 @@
         "Nino Ferrer",
         "Claude Nougaro"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La Javanaise (1963) joue sur les sons « av » ; Gainsbourg l'a écrite pour Juliette Gréco."
     },
     {
       "q": "Quel rockeur et idole des jeunes français a embrasé les foules avec 'Allumer le feu' et 'L'Envie' ?",
@@ -260,7 +285,8 @@
         "Eddy Mitchell",
         "Michel Sardou"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Johnny Hallyday a vendu plus de 100 millions de disques en près de soixante ans de carrière."
     },
     {
       "q": "Quel poète sétois à la guitare et à la moustache a écrit 'Les Copains d'abord' et 'Chanson pour l'Auvergnat' ?",
@@ -270,7 +296,8 @@
         "Léo Ferré",
         "Jacques Brel"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Georges Brassens, né à Sète, chantait avec sa guitare, accompagné d'une contrebasse."
     },
     {
       "q": "Quel auteur-compositeur français a marqué les années 80 et 90 avec 'Envole-moi', 'Au bout de mes rêves' et 'Comme toi' ?",
@@ -280,7 +307,8 @@
         "Laurent Voulzy",
         "Jean-Jacques Goldman"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Goldman a aussi écrit pour Céline Dion l'album D'eux, le plus vendu en langue française."
     },
     {
       "q": "Quel chanteur du Sud-Ouest est l'auteur des poétiques chansons 'Petite Marie' et 'Je l'aime à mourir' ?",
@@ -290,7 +318,8 @@
         "Jean-Jacques Goldman",
         "Maxime Le Forestier"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Francis Cabrel, d'Astaffort dans le Lot-et-Garonne, a sorti Je l'aime à mourir en 1979."
     },
     {
       "q": "Quelle chanteuse québécoise à la voix monumentale interprète l'hymne 'My Heart Will Go On' du film Titanic ?",
@@ -300,7 +329,8 @@
         "Véronique Sanson",
         "Lara Fabian"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "My Heart Will Go On a remporté l'Oscar de la meilleure chanson originale en 1998."
     },
     {
       "q": "Quelle autrice-interprète franco-canadienne mystérieuse est célèbre pour ses concerts géants et des titres comme 'Désenchantée' ?",
@@ -310,7 +340,8 @@
         "France Gall",
         "Patricia Kaas"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Mylène Farmer, née au Québec, a écrit Désenchantée (1991) avec le compositeur Laurent Boutonnat."
     },
     {
       "q": "Combien de cordes possède une guitare classique ou acoustique standard ?",
@@ -320,7 +351,8 @@
         "8",
         "12"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les six cordes de la guitare sont accordées en mi, la, ré, sol, si, mi."
     },
     {
       "q": "Combien de touches noires et blanches possède un piano acoustique standard complet ?",
@@ -330,7 +362,8 @@
         "76 touches",
         "61 touches"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Un piano compte 52 touches blanches et 36 touches noires, soit 88 au total."
     },
     {
       "q": "À quelle famille d'instruments de musique appartient la flûte traversière bien qu'elle soit en métal ?",
@@ -340,7 +373,8 @@
         "Les cuivres",
         "Les bois"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La flûte traversière est un bois car le son est produit sans anche ni vibration des lèvres, comme dans les flûtes en bois d'autrefois."
     },
     {
       "q": "À quelle famille d'instruments appartiennent la trompette, le trombone et le tuba ?",
@@ -350,7 +384,8 @@
         "Les cuivres",
         "Les cordes frottees"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les cuivres produisent le son grâce à la vibration des lèvres du musicien dans l'embouchure."
     },
     {
       "q": "Quel instrument à cordes frottées est le plus aigu de l'orchestre symphonique ?",
@@ -360,7 +395,8 @@
         "Le violon",
         "La contrebasse"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le violon est le plus petit et le plus aigu des instruments à cordes frottées de l'orchestre."
     },
     {
       "q": "Quel instrument à vent à anche simple a été inventé par le Belge Adolphe Sax vers 1840 ?",
@@ -370,7 +406,8 @@
         "La clarinette",
         "Le basson"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Adolphe Sax, né à Dinant en Belgique, a breveté le saxophone en 1846 ; il est en métal mais appartient aux bois."
     },
     {
       "q": "Quel outil mécanique ou électronique émet des battements réguliers pour aider le musicien à garder le tempo ?",
@@ -380,7 +417,8 @@
         "Le diapason",
         "L'accordeur"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le métronome mécanique a été breveté par Maelzel en 1815 ; Beethoven a été l'un des premiers à l'utiliser."
     },
     {
       "q": "Quelle petite fourche métallique émet une note de référence précise (le La 440 Hz) quand on la fait vibrer ?",
@@ -390,7 +428,8 @@
         "La sourdine",
         "Le métronome"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le diapason donne le la à 440 Hz, la note sur laquelle l'orchestre s'accorde."
     },
     {
       "q": "En musique, quel terme italien indique qu'un morceau doit être joué 'doucement' ou à faible volume ?",
@@ -400,7 +439,8 @@
         "Crescendo",
         "Piano"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Piano signifie « doucement » ; le nom de l'instrument vient de « pianoforte », qui joue doux et fort."
     },
     {
       "q": "En musique, quel terme italien indique une augmentation progressive du volume sonore ?",
@@ -410,7 +450,8 @@
         "Diminuendo",
         "Crescendo"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Crescendo signifie « en croissant » ; l'inverse est decrescendo, ou diminuendo."
     },
     {
       "q": "Quel trompettiste et chanteur américain à la voix éraillée est célèbre pour 'What a Wonderful World' ?",
@@ -420,7 +461,8 @@
         "Louis Armstrong",
         "Miles Davis"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Louis Armstrong, surnommé Satchmo, est l'un des pères du jazz de La Nouvelle-Orléans."
     },
     {
       "q": "Quel trompettiste de jazz de légende a révolutionné la musique avec son album emblématique 'Kind of Blue' en 1959 ?",
@@ -430,7 +472,8 @@
         "Duke Ellington",
         "John Coltrane"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Kind of Blue (1959) est l'album de jazz le plus vendu de l'histoire."
     },
     {
       "q": "Quelle chanteuse américaine mythique de jazz était surnommée 'First Lady of Song' et excellait dans le scat ?",
@@ -440,7 +483,8 @@
         "Ella Fitzgerald",
         "Billie Holiday"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Ella Fitzgerald a gagné 13 Grammy Awards ; le scat consiste à improviser avec des syllabes sans signification."
     },
     {
       "q": "Quelle grande voix engagée du jazz et de la soul a chanté 'Feeling Good' et 'My Baby Just Cares for Me' ?",
@@ -450,7 +494,8 @@
         "Ella Fitzgerald",
         "Etta James"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Nina Simone, pianiste de formation classique, a été une militante des droits civiques."
     },
     {
       "q": "Quelle chanteuse américaine surnommée la 'Reine de la Soul' est célèbre pour son hymne 'Respect' ?",
@@ -460,7 +505,8 @@
         "Whitney Houston",
         "Diana Ross"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Aretha Franklin a été la première femme à entrer au Rock and Roll Hall of Fame, en 1987."
     },
     {
       "q": "Quel parrain du Funk (Godfather of Soul) a enflammé les scènes avec 'I Got You (I Feel Good)' ?",
@@ -470,7 +516,8 @@
         "James Brown",
         "Ray Charles"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "James Brown est l'un des inventeurs du funk ; il était célèbre pour ses danses endiablées."
     },
     {
       "q": "Quel chanteur et pianiste aveugle de légende a fusionné le Rhythm and Blues et la Soul avec 'Georgia on My Mind' ?",
@@ -480,7 +527,8 @@
         "Ray Charles",
         "Stevie Wonder"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Ray Charles, aveugle depuis l'enfance, a mélangé gospel, blues et jazz."
     },
     {
       "q": "Quel génie aveugle de la Motown a composé les tubes funky 'Superstition' et 'I Just Called to Say I Love You' ?",
@@ -490,7 +538,8 @@
         "Ray Charles",
         "Marvin Gaye"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Stevie Wonder, aveugle de naissance, a signé chez Motown à 11 ans."
     },
     {
       "q": "Quel chanteur de soul d'exception a marqué l'histoire de la musique avec l'album 'What's Going On' ?",
@@ -500,7 +549,8 @@
         "Al Green",
         "Otis Redding"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "What's Going On (1971) parle de la guerre du Vietnam, de la pauvreté et de l'écologie."
     },
     {
       "q": "Quel géant du saxophone tenor de jazz est célèbre pour son album spirituel 'A Love Supreme' ?",
@@ -510,7 +560,8 @@
         "Charlie Parker",
         "John Coltrane"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "A Love Supreme (1965) est une prière en quatre parties ; Coltrane jouait du saxophone ténor et soprano."
     },
     {
       "q": "Quel duo français de musique électronique au look de robots a marqué le monde entier avec 'Get Lucky' et 'One More Time' ?",
@@ -520,7 +571,8 @@
         "Justice",
         "Daft Punk"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Get Lucky (2013), avec Pharrell Williams et Nile Rodgers, a été un tube mondial."
     },
     {
       "q": "Quel DJ français superstar internationale est l'auteur de tubes planétaires comme 'Titanium' et 'When Love Takes Over' ?",
@@ -530,7 +582,8 @@
         "Martin Solveig",
         "David Guetta"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "David Guetta a collaboré avec Sia sur Titanium et Kelly Rowland sur When Love Takes Over."
     },
     {
       "q": "Quel artiste belge a conquis le public international avec ses albums 'Cheese', 'Racine carrée' et 'Multitude' ?",
@@ -540,7 +593,8 @@
         "Loïc Nottet",
         "Damso"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Stromae, de son vrai nom Paul Van Haver, joue sur les mots : son nom est le verlan de « maestro »."
     },
     {
       "q": "Quelle chanteuse belge a rencontré un immense succès populaire avec les titres 'Balance ton quoi' et 'Tout oublier' ?",
@@ -550,7 +604,8 @@
         "Stromae",
         "Lous and the Yakuza"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Angèle est la sœur du rappeur Roméo Elvis ; elle s'est fait connaître avec La Loi de Murphy."
     },
     {
       "q": "Quel rappeur américain originaire de Detroit est le plus gros vendeur de disques de l'histoire du hip-hop ('Lose Yourself') ?",
@@ -560,7 +615,8 @@
         "Tupac Shakur",
         "Jay-Z"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Lose Yourself, chanson du film 8 Mile, a remporté l'Oscar de la meilleure chanson en 2003."
     },
     {
       "q": "Quel rappeur américain engagé originaire de Compton a remporté le prestigieux Prix Pulitzer de la musique pour 'DAMN.' ?",
@@ -570,7 +626,8 @@
         "Kanye West",
         "Drake"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "En 2018, Kendrick Lamar est devenu le premier rappeur à remporter le prix Pulitzer de la musique."
     },
     {
       "q": "Quelle superstar internationale originaire de la Barbade a chanté 'Umbrella' et 'Diamonds' ?",
@@ -580,7 +637,8 @@
         "Nicki Minaj",
         "Alicia Keys"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Rihanna, née à la Barbade, a aussi fondé la marque de cosmétiques Fenty Beauty."
     },
     {
       "q": "Quelle superstar américaine, ancienne membre des Destiny's Child, est surnommée 'Queen Bey' ?",
@@ -590,7 +648,8 @@
         "Ciara",
         "Solange"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Beyoncé est l'artiste la plus récompensée de l'histoire des Grammy Awards."
     },
     {
       "q": "Quelle autrice-compositrice américaine a battu tous les records de tournée mondiale avec son 'Eras Tour' ?",
@@ -600,7 +659,8 @@
         "Lady Gaga",
         "Taylor Swift"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "L'Eras Tour (2023-2024) est la tournée la plus lucrative de tous les temps, avec plus de 2 milliards de dollars."
     },
     {
       "q": "Quelle jeune artiste américaine à l'univers mélancolique a interprété 'Bad Guy' et l'hymne de James Bond 'No Time to Die' ?",
@@ -610,7 +670,8 @@
         "Lorde",
         "Billie Eilish"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Billie Eilish a enregistré ses premiers albums dans une chambre avec son frère Finneas."
     },
     {
       "q": "Quel compositeur américain de légende a écrit les musiques de 'Star Wars', 'Indiana Jones', 'E.T.' et 'Harry Potter' ?",
@@ -620,7 +681,8 @@
         "Ennio Morricone",
         "John Williams"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "John Williams a reçu plus de 50 nominations aux Oscars, un record pour une personne vivante."
     },
     {
       "q": "Quel célèbre compositeur italien a créé les musiques inoubliables des films de Sergio Leone comme 'Le Bon, la Brute et le Truand' ?",
@@ -630,7 +692,8 @@
         "Andrea Morricone",
         "Nicola Piovani"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Ennio Morricone a composé plus de 500 musiques de films, dont celle d'Il était une fois dans l'Ouest."
     },
     {
       "q": "Quel compositeur d'origine allemande a signé les bandes originales épiques de 'Gladiator', 'The Dark Knight' et 'Inception' ?",
@@ -640,7 +703,8 @@
         "Howard Shore",
         "James Horner"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Hans Zimmer a aussi composé la musique du Roi Lion, qui lui a valu un Oscar en 1995."
     },
     {
       "q": "Quel compositeur canadien a écrit la bande originale envoûtante de la trilogie cinématographique 'Le Seigneur des Anneaux' ?",
@@ -650,7 +714,8 @@
         "James Horner",
         "Hans Zimmer"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Howard Shore a reçu trois Oscars pour la trilogie du Seigneur des Anneaux."
     },
     {
       "q": "Quel compositeur américain est le collaborateur musical fétiche du réalisateur Tim Burton ('L'Étrange Noël de Monsieur Jack') ?",
@@ -660,7 +725,8 @@
         "Danny Elfman",
         "John Williams"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Danny Elfman a aussi composé le générique des Simpson."
     },
     {
       "q": "Dans quel film musical d'animation de Disney entend-on la célèbre chanson 'Libérée, délivrée' (Let It Go) ?",
@@ -670,7 +736,8 @@
         "Raiponce",
         "Encanto"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Libérée, délivrée » est la version française de « Let It Go », chantée par Anaïs Delva."
     },
     {
       "q": "Quelle comédie musicale culte américaine adaptée au cinéma en 1978 met en scène John Travolta et Olivia Newton-John ?",
@@ -680,7 +747,8 @@
         "Grease",
         "La La Land"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Grease se déroule dans un lycée américain des années 1950."
     },
     {
       "q": "Quel film musical moderne de Damien Chazelle sorti en 2016 réunit Ryan Gosling et Emma Stone autour du jazz ?",
@@ -690,7 +758,8 @@
         "La La Land",
         "Moulin Rouge!"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La La Land a remporté six Oscars ; le film rend hommage aux comédies musicales de Jacques Demy."
     },
     {
       "q": "Quel compositeur français a créé les célèbres musiques des films 'Les Demoiselles de Rochefort' et 'Les Parapluies de Cherbourg' ?",
@@ -700,7 +769,8 @@
         "Georges Delerue",
         "Vladimir Cosma"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Michel Legrand a reçu trois Oscars ; Les Parapluies de Cherbourg est entièrement chanté."
     },
     {
       "q": "Quel compositeur prolifique d'origine roumaine a signé les musiques de 'La Boum', 'Le Rabbin Jacob' et 'Le Dîner de cons' ?",
@@ -710,7 +780,8 @@
         "Michel Legrand",
         "Eric Serra"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Vladimir Cosma a composé la musique de nombreuses comédies françaises, dont celle du Grand Blond."
     },
     {
       "q": "Quel chantre jamaïcain est la figure légendaire mondiale du Reggae et l'interprète de 'One Love' et 'No Woman, No Cry' ?",
@@ -720,7 +791,8 @@
         "Bob Marley",
         "Burning Spear"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Bob Marley, avec les Wailers, a fait connaître le reggae dans le monde entier ; il est mort à 36 ans."
     },
     {
       "q": "De quel pays est originaire le style musical festif et envoûtant de la Samba et de la Bossa Nova ?",
@@ -730,7 +802,8 @@
         "L'Argentine",
         "Cuba"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La samba est la musique du carnaval de Rio ; la bossa nova est née dans les années 1950."
     },
     {
       "q": "De quel pays sud-américain est originaire la danse et la musique passionnée du Tango ?",
@@ -740,7 +813,8 @@
         "L'Argentine",
         "Le Chili"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le tango est né à la fin du XIXe siècle dans les quartiers populaires de Buenos Aires et de Montevideo."
     },
     {
       "q": "Quel genre musical d'origine afro-cubaine signifie littéralement 'sauce' en espagnol ?",
@@ -750,7 +824,8 @@
         "La Salsa",
         "La Bachata"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La salsa est née à New York dans les années 1960 à partir de rythmes cubains et portoricains."
     },
     {
       "q": "Quel style de musique traditionnelle du Cap-Vert a été popularisé dans le monde entier par la 'Diva aux pieds nus' Cesária Évora ?",
@@ -760,7 +835,8 @@
         "Le Zouik",
         "Le Sega"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Cesária Évora chantait pieds nus ; la morna exprime la nostalgie, la « sodade »."
     },
     {
       "q": "Quel style de chant mélancolique traditionnel portugais est accompagné par des guitares acoustiques ?",
@@ -770,7 +846,8 @@
         "Flamenco",
         "Le Tango"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le fado est inscrit au patrimoine culturel immatériel de l'UNESCO ; Amália Rodrigues en est la reine."
     },
     {
       "q": "Quel genre musical et chorégraphique traditionnel est emblématique de l'Andalousie dans le sud de l'Espagne ?",
@@ -780,7 +857,8 @@
         "Le Fado",
         "Le Flamenco"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le flamenco associe chant, guitare, danse et claquements de mains ; il est classé à l'UNESCO."
     },
     {
       "q": "Quel instrument de musique traditionnel à percussions en bois est originaire d'Afrique de l'Ouest (ex: Mali, Guinée) ?",
@@ -790,17 +868,19 @@
         "Le Cajón",
         "Le Conga"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le djembé se joue à mains nues ; sa peau est souvent en peau de chèvre."
     },
     {
-      "q": "Quel instrument à cordes traditionnel australien est taillé dans une branche d'eucalyptus creusée par les termites ?",
+      "q": "Quel instrument à vent traditionnel des Aborigènes d'Australie est taillé dans une branche d'eucalyptus creusée par les termites ?",
       "choices": [
         "La Kora",
         "Le Ukulélé",
         "Le Sitar",
         "Le Didgeridoo"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le didgeridoo produit un son grave et continu grâce à la respiration circulaire."
     },
     {
       "q": "De quel archipel du Pacifique le petit instrument à quatre cordes pincées appelé Ukulélé est-il la spécialité ?",
@@ -810,7 +890,8 @@
         "Fidji",
         "Tahiti"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le ukulélé a été apporté à Hawaï par des immigrés portugais à la fin du XIXe siècle."
     },
     {
       "q": "Combien de musiciens composent un 'Quatuor à cordes' classique ?",
@@ -820,7 +901,8 @@
         "6 musiciens",
         "5 musiciens"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Haydn est considéré comme le père du quatuor à cordes ; il en a composé 68."
     },
     {
       "q": "Quels instruments composent la formation traditionnelle d'un quatuor à cordes ?",
@@ -830,7 +912,8 @@
         "1 violon, 1 alto, 1 violoncelle, 1 contrebasse",
         "2 violons, 1 alto, 1 violoncelle"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le quatuor à cordes réunit deux violons, un alto et un violoncelle."
     },
     {
       "q": "Quel festival de musique mythique s'est déroulé aux États-Unis en août 1969 sous le symbole 'Peace and Music' ?",
@@ -840,7 +923,8 @@
         "Woodstock",
         "Isle of Wight"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Woodstock a rassemblé environ 400 000 personnes, avec Jimi Hendrix, Janis Joplin et The Who."
     },
     {
       "q": "Quel groupe de grunge américain emmené par Kurt Cobain a révolutionné le rock en 1991 avec 'Smells Like Teen Spirit' ?",
@@ -850,7 +934,8 @@
         "Pearl Jam",
         "Nirvana"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Nevermind (1991) a fait du grunge un phénomène mondial ; Kurt Cobain est mort en 1994."
     },
     {
       "q": "Quel est le nom du célèbre théâtre et salle de spectacle londonien dédié à l'opéra et au ballet à Covent Garden ?",
@@ -860,7 +945,8 @@
         "Metropolitan Opera",
         "Royal Opera House"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le Royal Opera House accueille aussi le Royal Ballet."
     },
     {
       "q": "Dans quelle ville italienne mythique se trouve le célèbrissime théâtre d'opéra 'La Scala' ?",
@@ -870,17 +956,19 @@
         "Florence",
         "Rome"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La Scala de Milan a été inaugurée en 1778 ; elle a créé de nombreux opéras de Verdi et Puccini."
     },
     {
-      "q": "Comment appelle-t-on le livret contenant le texte et le scénario d'un opéra ?",
+      "q": "Comment appelle-t-on le texte (paroles et intrigue) d'un opéra ?",
       "choices": [
         "Le manuscrit",
         "Le livret",
         "La partition",
         "Le conducteur"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'auteur du livret s'appelle le librettiste ; Lorenzo Da Ponte a écrit ceux de trois opéras de Mozart."
     },
     {
       "q": "Comment appelle-t-on la personne qui dirige l'orchestre symphonique à l'aide d'une baguette ?",
@@ -890,7 +978,8 @@
         "Le premier violon",
         "Le maître de chapelle"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le chef d'orchestre indique le tempo et les nuances ; certains dirigent sans baguette."
     },
     {
       "q": "Comment appelle-t-on l'artisan spécialisé dans la fabrication et la réparation des instruments à cordes (violons, guitares) ?",
@@ -900,17 +989,19 @@
         "Le facteur d'orgues",
         "Le luthier"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le luthier fabrique violons et guitares ; Stradivarius était un célèbre luthier de Crémone."
     },
     {
-      "q": "Quel nom porte la clé de sol, la clé de fa et la clé d'ut placées au début d'une portée musicale ?",
+      "q": "Quelle clé, placée au début de la portée, sert le plus souvent à écrire les notes aiguës, comme la main droite au piano ?",
       "choices": [
-        "Les altérations",
-        "Les armatures",
-        "Les clés musicales",
-        "Les mesures"
+        "La clé de fa",
+        "La clé d'ut",
+        "La clé de sol",
+        "La clé de la"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La clé de sol se place sur la deuxième ligne de la portée ; la clé de fa sert pour les notes graves."
     },
     {
       "q": "Combien de lignes horizontales parallèles compose une 'portée' musicale standard ?",
@@ -920,7 +1011,8 @@
         "7 lignes",
         "5 lignes"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Les notes se placent sur les cinq lignes ou dans les interlignes ; on ajoute de petites lignes pour les notes extrêmes."
     },
     {
       "q": "Quel symbole musical augmente la hauteur d'une note d'un demi-ton ?",
@@ -930,7 +1022,8 @@
         "Le dièse (#)",
         "Le bécarre"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le dièse monte d'un demi-ton : do dièse se trouve entre do et ré."
     },
     {
       "q": "Quel symbole musical abaisse la hauteur d'une note d'un demi-ton ?",
@@ -940,7 +1033,8 @@
         "Le dièse (#)",
         "Le bécarre"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le bémol baisse d'un demi-ton : si bémol se trouve entre la et si."
     },
     {
       "q": "Quel symbole musical annule l'effet d'un dièse ou d'un bémol sur une note ?",
@@ -950,7 +1044,8 @@
         "Le dièse",
         "Le bécarre"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le bécarre ramène la note à sa hauteur naturelle."
     },
     {
       "q": "Combien de temps vaut une 'ronde' en solfège par rapport à une noire ?",
@@ -960,7 +1055,8 @@
         "1 temps",
         "2 temps"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Une ronde vaut deux blanches, ou quatre noires."
     },
     {
       "q": "Combien de noires équivalent à la durée d'une 'blanche' ?",
@@ -970,7 +1066,8 @@
         "3 noires",
         "8 noires"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Une blanche vaut deux noires, ou quatre croches."
     },
     {
       "q": "Quel groupe de pop-rock britannique guidé par Chris Martin est l'auteur des tubes 'Viva La Vida' et 'Yellow' ?",
@@ -980,7 +1077,8 @@
         "Radiohead",
         "Muse"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Coldplay a vendu plus de 100 millions d'albums ; Yellow (2000) les a fait connaître."
     },
     {
       "q": "Quel groupe de rock britannique spectaculaire emmené par Matthew Bellamy chante 'Starlight' et 'Uprising' ?",
@@ -990,7 +1088,8 @@
         "Radiohead",
         "Placebo"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Muse est célèbre pour ses concerts spectaculaires et la voix aiguë de Matthew Bellamy."
     },
     {
       "q": "Quel groupe de rock alternatif de Manchester mené par les frères Gallagher chantait 'Wonderwall' ?",
@@ -1000,7 +1099,8 @@
         "The Verve",
         "Oasis"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Oasis, avec Liam et Noel Gallagher, a connu un énorme succès avec l'album (What's the Story) Morning Glory?."
     },
     {
       "q": "Quelle autrice-compositrice britannique à la voix soul d'exception a chanté 'Rehab' et 'Back to Black' ?",
@@ -1010,7 +1110,8 @@
         "Adele",
         "Amy Winehouse"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Back to Black (2006) a remporté cinq Grammy ; Amy Winehouse est morte en 2011, à 27 ans."
     },
     {
       "q": "Quelle chanteuse britannique détient des records mondiaux de ventes avec ses albums '21' et '25' et le titre 'Hello' ?",
@@ -1020,7 +1121,8 @@
         "Ellie Goulding",
         "Dua Lipa"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'album 21 d'Adele est l'un des plus vendus du XXIe siècle ; Hello a battu des records de streaming à sa sortie."
     },
     {
       "q": "Quel chanteur et auteur britannique rouquin est célèbre pour 'Shape of You' et 'Thinking Out Loud' ?",
@@ -1030,7 +1132,8 @@
         "Sam Smith",
         "George Ezra"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Shape of You (2017) est l'une des chansons les plus écoutées de l'histoire de Spotify."
     },
     {
       "q": "Quel célèbre chanteur britannique au style flamboyant a composé 'Rocket Man' et la musique du 'Roi Lion' ?",
@@ -1040,7 +1143,8 @@
         "George Michael",
         "Elton John"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Elton John a composé la musique du Roi Lion avec le parolier Tim Rice, dont « L'Histoire de la vie »."
     },
     {
       "q": "Quel caméléon de la musique britannique a incarné Ziggy Stardust et chanté 'Space Oddity' et 'Heroes' ?",
@@ -1050,7 +1154,8 @@
         "Freddie Mercury",
         "Elton John"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "David Bowie changeait sans cesse de personnage ; Space Oddity (1969) raconte le voyage du Major Tom."
     },
     {
       "q": "Quel poète et troubadour américain a reçu le Prix Nobel de littérature en 2016 pour l'ensemble de ses chansons ?",
@@ -1060,7 +1165,8 @@
         "Neil Young",
         "Bob Dylan"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Bob Dylan est le premier musicien à avoir reçu le prix Nobel de littérature, notamment pour Blowin' in the Wind."
     }
   ]
 }

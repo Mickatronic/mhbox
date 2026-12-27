@@ -214,6 +214,84 @@ async function speedParty() {
   [host, ...players].forEach((s) => s.close());
 }
 
+// Pilotage automatique (par défaut) : correction → question suivante → podium → manche suivante,
+// sans aucune action de l'hôte ; pause / reprise ; explication et icône transmises.
+async function autoParty() {
+  console.log('▶ Partie en pilotage automatique');
+  const { host, code, players, firstActivate } = await setupParty(
+    { packNames: [PACK_NAME], themesPerPlayer: 0, questionSeconds: 5, pickSeconds: 5, rounds: 2, revealSeconds: 3, podiumSeconds: 3 },
+    ['Alice', 'Bob'],
+  );
+  const [alice, bob] = players;
+  check(firstActivate.phase === 'pick' && firstActivate.icons && firstActivate.icons[PACK_NAME], 'icône du thème envoyée au choix du thème');
+  // Le thème est choisi au hasard à la fin du temps imparti (5 s) : aucune action de l'hôte ensuite.
+  let act = await nextEvent(host, 'game:activate', (d) => d.phase === 'question', 8000);
+  check(act.themeIcon && act.autoMode === true, 'question : icône du thème et mode automatique');
+  for (let i = 0; i < 3; i++) {
+    const q = byText.get(act.question);
+    const revealP = nextEvent(host, 'game:reveal', (d) => d.type === 'quizduel', 8000);
+    alice.emit('player:action', { code, action: 'answer', payload: buildSubmission(q, act.view, 'good') });
+    bob.emit('player:action', { code, action: 'answer', payload: buildSubmission(q, act.view, 'bad') });
+    const rev = await revealP;
+    if (i === 0) {
+      check(rev.autoMode && rev.nextAt > Date.now() && typeof rev.explication === 'string', 'correction : prochaine étape programmée, champ explication présent');
+      check(rev.explication === (q.explication || ''), 'correction : explication de la question transmise');
+      const al = rev.results.find((r) => r.name === 'Alice');
+      check(al && ('choices' in al), 'correction : choix de chaque joueur transmis (cases vertes / rouges)');
+    }
+    if (i < 2) act = await nextEvent(host, 'game:activate', (d) => d.phase === 'question', 6000);
+  }
+  const results = await nextEvent(host, 'game:activate', (d) => d.phase === 'results', 6000);
+  check(results.isFinal === false && results.nextAt && results.gains[0].rank === 1, 'podium de la manche affiché tout seul, avec les rangs');
+  // Pause pendant le podium : rien ne bouge, puis reprise.
+  const paused = nextEvent(host, 'game:update', (d) => d.kind === 'paused' && d.paused);
+  host.emit('host:action', { code, action: 'pause' });
+  await paused;
+  let moved = false;
+  const watch = (d) => { if (d.phase === 'pick') moved = true; };
+  host.on('game:activate', watch);
+  await wait(3600);
+  check(!moved, 'pause : le podium reste affiché');
+  host.off('game:activate', watch);
+  const pick2 = nextEvent(host, 'game:activate', (d) => d.phase === 'pick' && d.round === 2, 6000);
+  host.emit('host:action', { code, action: 'resume' });
+  await pick2;
+  check(true, 'reprise : la manche suivante démarre seule');
+  // Un double « suivant » (clic de l'hôte + minuteur) ne saute pas de question.
+  act = await nextEvent(host, 'game:activate', (d) => d.phase === 'question', 8000);
+  host.emit('host:action', { code, action: 'next' }); // ignoré : question pas encore corrigée
+  await wait(200);
+  const revealP = nextEvent(host, 'game:reveal', (d) => d.type === 'quizduel');
+  host.emit('host:action', { code, action: 'skipPhase' });
+  const rev = await revealP;
+  const nextQ = nextEvent(host, 'game:activate', (d) => d.phase === 'question');
+  host.emit('host:action', { code, action: 'next' });
+  const q2 = await nextQ;
+  check(q2.questionIndex === rev.questionIndex + 1, '« suivant » avant la correction ignoré, pas de question sautée');
+  [host, ...players].forEach((sk) => sk.close());
+}
+
+// Mode manuel : rien ne s'enchaîne sans l'hôte.
+async function manualParty() {
+  console.log('▶ Partie en mode manuel');
+  const { host, code, players } = await setupParty(
+    { packNames: [PACK_NAME], themesPerPlayer: 0, questionSeconds: 15, pickSeconds: 8, rounds: 1, autoMode: false, revealSeconds: 3 },
+    ['Alice', 'Bob'],
+  );
+  const qAct = nextEvent(host, 'game:activate', (d) => d.phase === 'question');
+  host.emit('host:action', { code, action: 'skipPhase' });
+  await qAct;
+  const revealP = nextEvent(host, 'game:reveal', (d) => d.type === 'quizduel');
+  host.emit('host:action', { code, action: 'skipPhase' });
+  const rev = await revealP;
+  check(rev.autoMode === false && !rev.nextAt, 'mode manuel : pas d\'étape programmée');
+  let moved = false;
+  host.on('game:activate', () => { moved = true; });
+  await wait(3600);
+  check(!moved, 'mode manuel : la correction reste affichée tant que l\'hôte ne clique pas');
+  [host, ...players].forEach((sk) => sk.close());
+}
+
 // Option de l'hôte : vote 👍/👎 sur chaque question pendant la correction, enregistré et visible dans /admin.
 async function votesParty() {
   console.log('▶ Partie avec vote sur les questions');
@@ -301,6 +379,8 @@ async function main() {
   await noSpeedParty();
   await speedParty();
   await votesParty();
+  await autoParty();
+  await manualParty();
   if (failures) { console.log(`\n❌ ${failures} vérification(s) en échec`); process.exit(1); }
   console.log('\n✅ Quiz Duel multi-types : tout est OK');
   process.exit(0);

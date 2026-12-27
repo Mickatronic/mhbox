@@ -1,5 +1,6 @@
 {
   "name": "Sport",
+  "icon": "🏅",
   "tags": [
     "sport",
     "thème",
@@ -21,7 +22,8 @@
         "4 ans",
         "5 ans"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les Jeux d'été et d'hiver ont lieu tous les 4 ans, en alternance tous les 2 ans depuis 1994."
     },
     {
       "q": "Combien de joueurs d'une même équipe se trouvent simultanément sur le terrain en basket-ball ?",
@@ -31,7 +33,8 @@
         "7 joueurs",
         "11 joueurs"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Au basket, chaque équipe a 5 joueurs sur le terrain et peut effectuer des changements illimités."
     },
     {
       "q": "Quel pays a remporté la Coupe du Monde de football masculin de la FIFA en 2018 ?",
@@ -41,7 +44,8 @@
         "L'Allemagne",
         "La France"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La France a battu la Croatie 4-2 en finale à Moscou, vingt ans après son premier titre."
     },
     {
       "q": "Combien de joueurs composent une équipe de football sur le terrain lors d'un match officiel ?",
@@ -51,7 +55,8 @@
         "10 joueurs",
         "12 joueurs"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Une équipe de football compte 10 joueurs de champ et un gardien de but."
     },
     {
       "q": "Combien de joueurs composent une équipe de rugby à XV sur le terrain ?",
@@ -61,7 +66,8 @@
         "15 joueurs",
         "18 joueurs"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le rugby à XV compte 8 avants et 7 arrières ; il existe aussi le rugby à XIII et à 7."
     },
     {
       "q": "Quel pays a remporté la première Coupe du monde de football de l'histoire en 1930 ?",
@@ -71,7 +77,8 @@
         "L'Argentine",
         "L'Italie"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'Uruguay, pays organisateur, a battu l'Argentine 4-2 en finale à Montevideo."
     },
     {
       "q": "Quelle nation détient le record du nombre de victoires en Coupe du monde de football masculin avec 5 étoiles ?",
@@ -81,7 +88,8 @@
         "Le Brésil",
         "L'Argentine"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le Brésil a gagné en 1958, 1962, 1970, 1994 et 2002."
     },
     {
       "q": "Quel célèbre footballeur argentin porteur du numéro 10 est surnommé 'El Pibe de Oro' ?",
@@ -91,7 +99,8 @@
         "Gabriel Batistuta",
         "Mario Kempes"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Maradona a mené l'Argentine au titre mondial en 1986, avec la célèbre « main de Dieu »."
     },
     {
       "q": "Quel légendaire joueur brésilien surnommé 'Le Roi' est le seul à avoir remporté 3 Coupes du monde ?",
@@ -101,7 +110,8 @@
         "Ronaldinho",
         "Garrincha"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Pelé a gagné la Coupe du monde en 1958, 1962 et 1970, et marqué plus de 1 000 buts selon son décompte."
     },
     {
       "q": "Dans quel sport décerne-t-on le 'Maillot Jaune' au leader du classement général ?",
@@ -111,7 +121,8 @@
         "L'athlétisme",
         "La natation"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le maillot jaune a été créé en 1919, de la couleur du journal L'Auto qui organisait le Tour."
     },
     {
       "q": "Sur quel type de surface se joue le tournoi du Grand Chelem de Roland-Garros ?",
@@ -121,7 +132,8 @@
         "Le béton/dur",
         "La moquette"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La terre battue de Roland-Garros est faite de brique pilée posée sur du calcaire."
     },
     {
       "q": "Sur quel type de surface se joue le prestigieux tournoi de tennis de Wimbledon ?",
@@ -131,7 +143,8 @@
         "Le résine dure",
         "Le parquet"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Wimbledon est le plus ancien tournoi de tennis du monde (1877) ; les joueurs y portent du blanc."
     },
     {
       "q": "Combien de tournois constituent le 'Grand Chelem' en tennis ?",
@@ -141,7 +154,8 @@
         "3 tournois",
         "6 tournois"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Gagner les quatre tournois du Grand Chelem la même année s'appelle réaliser le Grand Chelem."
     },
     {
       "q": "Quels sont les 4 tournois du Grand Chelem de tennis ?",
@@ -151,7 +165,8 @@
         "Open d'Australie, Masters de Miami, Wimbledon, US Open",
         "Roland-Garros, Davis Cup, Wimbledon, US Open"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'Open d'Australie se joue en janvier, Roland-Garros en mai-juin, Wimbledon en juillet et l'US Open en septembre."
     },
     {
       "q": "Quel joueur espagnol détient le record historique de victoires à Roland-Garros avec 14 titres ?",
@@ -161,7 +176,8 @@
         "Carlos Alcaraz",
         "Roger Federer"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Rafael Nadal, surnommé le « roi de la terre battue », a gagné 14 fois à Roland-Garros entre 2005 et 2022."
     },
     {
       "q": "Combien de points vaut un lancer franc réussi au basket-ball ?",
@@ -171,7 +187,8 @@
         "3 points",
         "1,5 point"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Un panier vaut 2 points, ou 3 au-delà de la ligne à 3 points ; un lancer franc vaut 1 point."
     },
     {
       "q": "À quelle distance exacte de la ligne de départ se situe la ligne d'arrivée d'un marathon officiel ?",
@@ -181,7 +198,8 @@
         "50,000 km",
         "45,500 km"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La distance de 42,195 km a été fixée aux JO de Londres en 1908 pour finir devant la loge royale."
     },
     {
       "q": "Quel sprinter jamaïcain détient le record du monde du 100 mètres en 9,58 secondes ?",
@@ -191,7 +209,8 @@
         "Yohan Blake",
         "Asafa Powell"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Usain Bolt a établi ce record à Berlin en 2009 ; il a remporté 8 titres olympiques."
     },
     {
       "q": "Dans quel sport le terme 'Strike' désigne-t-il le fait de faire tomber toutes les quilles du premier coup ?",
@@ -201,7 +220,8 @@
         "Le Curling",
         "Le Baseball"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Un « spare » consiste à faire tomber toutes les quilles en deux lancers ; le score maximal est de 300."
     },
     {
       "q": "Combien de quilles sont alignées au bowling ?",
@@ -211,7 +231,8 @@
         "12 quilles",
         "9 quilles"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les 10 quilles sont disposées en triangle au bout d'une piste d'environ 18 m."
     },
     {
       "q": "Combien de joueurs par équipe s'affrontent sur le terrain lors d'un match de handball ?",
@@ -221,7 +242,8 @@
         "8 joueurs",
         "11 joueurs"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Au handball, une équipe aligne 6 joueurs de champ et un gardien."
     },
     {
       "q": "Combien de joueurs composent une équipe de volley-ball sur le terrain ?",
@@ -231,7 +253,8 @@
         "7 joueurs",
         "9 joueurs"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Au volley, les 6 joueurs tournent à chaque reprise du service."
     },
     {
       "q": "Dans quel sport utilise-t-on les termes 'Ippon', 'Waza-ari' et 'Yuko' ?",
@@ -241,7 +264,8 @@
         "Le Taekwondo",
         "Le Kendo"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'ippon met fin au combat de judo ; le yuko a été supprimé en 2017."
     },
     {
       "q": "Quelle ceinture symbolise le premier grade d'expert dans la plupart des arts martiaux comme le judo ou le karaté ?",
@@ -251,7 +275,8 @@
         "La ceinture rouge",
         "La ceinture blanche"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Au judo, la ceinture noire correspond au 1er dan ; les dans supérieurs vont jusqu'au rouge."
     },
     {
       "q": "Quel nageur américain surnommé 'La Balle de Baltimore' est l'athlète le plus titré des JO avec 28 médailles ?",
@@ -261,7 +286,8 @@
         "Caeleb Dressel",
         "Ryan Lochte"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Michael Phelps a remporté 23 médailles d'or olympiques, dont 8 rien qu'aux JO de Pékin en 2008."
     },
     {
       "q": "Combien de nageurs composent une équipe lors d'un relais en natation ?",
@@ -271,7 +297,8 @@
         "5 nageurs",
         "2 nageurs"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "En relais 4 × 100 m, chaque nageur parcourt 100 m ; il existe aussi des relais mixtes."
     },
     {
       "q": "Quels sont les 4 styles de nage officiels pratiqués en compétition de natation ?",
@@ -281,7 +308,8 @@
         "Le crawl, le dos, le papillon, la nage libre",
         "Le crawl, le dos crawlé, la brasse, le papillon"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le relais quatre nages enchaîne dos, brasse, papillon et nage libre."
     },
     {
       "q": "Combien de trous comporte un parcours de golf standard complet ?",
@@ -291,7 +319,8 @@
         "12 trous",
         "24 trous"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Un parcours standard de 18 trous a souvent un par total de 72."
     },
     {
       "q": "Au golf, quel terme désigne le fait de réaliser un trou en un coup sous le par ?",
@@ -301,7 +330,8 @@
         "Un Bogey",
         "Un Albatros"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Birdie signifie « petit oiseau » en anglais ; le par est le nombre de coups prévu pour un trou."
     },
     {
       "q": "Au golf, comment appelle-t-on le fait de réaliser un trou en deux coups sous le par ?",
@@ -311,17 +341,19 @@
         "Un Bogey",
         "Un Par"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'eagle vaut deux coups sous le par ; l'albatros, trois."
     },
     {
-      "q": "Dans quel sport de raquette volant-il à plus de 300 km/h au lieu d'une balle ?",
+      "q": "Dans quel sport de raquette frappe-t-on un projectile qui peut dépasser les 400 km/h, record de tous les sports de raquette ?",
       "choices": [
         "Le Badminton",
         "Le Squash",
         "Le Tennis de table",
         "Padel"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Au badminton, le volant peut dépasser 400 km/h au départ du smash, mais il ralentit très vite."
     },
     {
       "q": "Quel objet léger à plumes ou synthétique est frappé au badminton ?",
@@ -331,7 +363,8 @@
         "Un palet",
         "Un cochonnet"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le volant est traditionnellement fait de 16 plumes d'oie plantées dans un bouchon de liège."
     },
     {
       "q": "Dans quel sport utilise-t-on le terme 'Puck' ou 'Palet' sur de la glace ?",
@@ -341,7 +374,8 @@
         "Le Patinage artistique",
         "Le Bobsleigh"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le palet de hockey, en caoutchouc vulcanisé, est souvent congelé avant le match pour moins rebondir."
     },
     {
       "q": "Combien de joueurs par équipe s'affrontent sur la glace au hockey sur glace ?",
@@ -351,7 +385,8 @@
         "7 joueurs",
         "11 joueurs"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Au hockey sur glace, chaque équipe compte 5 joueurs et un gardien sur la glace."
     },
     {
       "q": "Quel symbole représentant les 5 continents réunis constitue le drapeau olympique ?",
@@ -361,7 +396,8 @@
         "Les 5 étoiles dorées",
         "La couronne d'olivier"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les anneaux ont été dessinés par Pierre de Coubertin en 1913."
     },
     {
       "q": "Quelles sont les 5 couleurs des anneaux du drapeau olympique sur fond blanc ?",
@@ -371,7 +407,8 @@
         "Bleu, Violet, Orange, Vert, Rouge",
         "Noir, Blanc, Rouge, Jaune, Vert"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Ces couleurs, avec le blanc du fond, permettaient de retrouver au moins une couleur de chaque drapeau national."
     },
     {
       "q": "Dans quelle ville antique de Grèce les premiers Jeux Olympiques ont-ils vu le jour ?",
@@ -381,7 +418,8 @@
         "Sparte",
         "Corinthe"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les Jeux antiques étaient organisés à Olympie en l'honneur de Zeus, à partir de 776 av. J.-C."
     },
     {
       "q": "Quel baron français est le rénovateur des Jeux Olympiques modernes à la fin du XIXe siècle ?",
@@ -391,7 +429,8 @@
         "Henri de Baillet-Latour",
         "Avery Brundage"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Pierre de Coubertin a fondé le CIO en 1894 à la Sorbonne."
     },
     {
       "q": "En quelle année les premiers Jeux Olympiques modernes de l'ère contemporaine ont-ils eu lieu à Athènes ?",
@@ -401,7 +440,8 @@
         "1924",
         "1888"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les premiers Jeux modernes ont réuni environ 240 athlètes, uniquement des hommes."
     },
     {
       "q": "Quel est le nom du trophée remis au vainqueur du championnat de football américain (NFL) lors du Super Bowl ?",
@@ -411,7 +451,8 @@
         "Le Larry O'Brien Trophy",
         "Le Commissioner's Trophy"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le trophée porte le nom de Vince Lombardi, entraîneur légendaire des Green Bay Packers."
     },
     {
       "q": "Dans quel sport d'équipe la 'Stanley Cup' est-elle le trophée le plus convoité ?",
@@ -421,7 +462,8 @@
         "Le Baseball (MLB)",
         "Le Football américain (NFL)"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La coupe Stanley, offerte en 1892, est le plus vieux trophée du sport professionnel nord-américain."
     },
     {
       "q": "Dans quel sport s'illustre la ligue professionnelle américaine de la NBA ?",
@@ -431,7 +473,8 @@
         "Le Football américain",
         "Le Hockey sur glace"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La NBA a été fondée en 1946 ; les Celtics et les Lakers détiennent le plus de titres."
     },
     {
       "q": "Quel célèbre basketteur américain numéro 23 des Chicago Bulls est considéré comme le plus grand de tous les temps ?",
@@ -441,7 +484,8 @@
         "Kobe Bryant",
         "Magic Johnson"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Michael Jordan a remporté 6 titres NBA avec les Bulls dans les années 1990."
     },
     {
       "q": "Dans quel sport de combat les combattants s'affrontent-ils dans un ring délimité par des cordes avec des gants ?",
@@ -451,7 +495,8 @@
         "La Lutte libre",
         "Le Krav Maga"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La boxe anglaise n'autorise que les coups de poing, contrairement à la boxe française."
     },
     {
       "q": "Quel légendaire boxeur poids lourd américain est l'auteur de la célèbre formule 'Vole comme le papillon, pique comme l'abeille' ?",
@@ -461,7 +506,8 @@
         "Joe Frazier",
         "George Foreman"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Muhammad Ali a refusé d'aller combattre au Vietnam, ce qui lui a coûté plus de trois ans de carrière."
     },
     {
       "q": "Combien de rounds de 3 minutes comporte un match de boxe anglaise professionnelle pour un titre mondial ?",
@@ -471,7 +517,8 @@
         "15 rounds",
         "8 rounds"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les combats de championnat du monde se disputent en 12 rounds de 3 minutes depuis les années 1980."
     },
     {
       "q": "Dans quel sport automobile s'affrontent des monoplaces sur des circuits urbains ou permanents ?",
@@ -481,7 +528,8 @@
         "Le NASCAR",
         "Le Karting"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La Formule 1 existe depuis 1950 ; les monoplaces dépassent 350 km/h."
     },
     {
       "q": "Quel pilote allemand de Formule 1 a remporté 7 titres mondiaux avec Benetton et Ferrari ?",
@@ -491,7 +539,8 @@
         "Ayrton Senna",
         "Sebastian Vettel"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Michael Schumacher a remporté 2 titres avec Benetton puis 5 consécutifs avec Ferrari."
     },
     {
       "q": "Quel pilote britannique détient le record du nombre de victoires en Grand Prix de Formule 1 et 7 titres mondiaux ?",
@@ -501,7 +550,8 @@
         "Max Verstappen",
         "Alain Prost"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Lewis Hamilton a dépassé les 100 victoires en Grand Prix ; il a égalé les 7 titres de Schumacher."
     },
     {
       "q": "Quelle course automobile légendaire d'endurance d'une durée d'une journée entière a lieu chaque année dans la Sarthe ?",
@@ -511,7 +561,8 @@
         "Le Grand Prix de Monaco",
         "Les 24 Heures de Daytona"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les 24 Heures du Mans existent depuis 1923 ; les pilotes se relaient au volant jour et nuit."
     },
     {
       "q": "Dans quel sport s'affrontent des équipes lors du prestigieux tournoi des 'Six Nations' ?",
@@ -521,7 +572,8 @@
         "Le Cricket",
         "Le Polo"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Tournoi des Six Nations se dispute chaque hiver ; l'Italie l'a rejoint en 2000."
     },
     {
       "q": "Quelles sont les 6 nations qui participent au Tournoi des Six Nations en rugby ?",
@@ -531,7 +583,8 @@
         "France, Nouvelle-Zélande, Australie, Afrique du Sud, Angleterre, Écosse",
         "France, Angleterre, Allemagne, Italie, Espagne, Irlande"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Gagner tous ses matchs dans le Tournoi s'appelle réaliser le Grand Chelem."
     },
     {
       "q": "Quel est le surnom de la célèbre équipe nationale de rugby à XV de Nouvelle-Zélande ?",
@@ -541,7 +594,8 @@
         "Les Springboks",
         "Les Pumas"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les All Blacks doivent leur surnom à leur tenue entièrement noire."
     },
     {
       "q": "Quel nom porte la danse rituelle guerrière maorie exécutée par l'équipe de rugby de Nouvelle-Zélande avant le match ?",
@@ -551,7 +605,8 @@
         "Le Cibi",
         "Le Siva Tau"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le haka le plus connu, « Ka Mate », a été composé au XIXe siècle par un chef maori."
     },
     {
       "q": "Quel est le surnom de l'équipe nationale de rugby à XV d'Afrique du Sud, championne du monde ?",
@@ -561,7 +616,8 @@
         "Les All Blacks",
         "Les XV de la Rose"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les Springboks sont l'équipe la plus titrée en Coupe du monde, avec quatre titres dont 2019 et 2023."
     },
     {
       "q": "Quel est le surnom de l'équipe nationale de rugby d'Australie ?",
@@ -571,7 +627,8 @@
         "Les Canucks",
         "Les Pumas"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le wallaby est un petit kangourou ; l'équipe australienne a gagné deux Coupes du monde."
     },
     {
       "q": "Combien de points rapporte un essai marqué au rugby à XV (sans la transformation) ?",
@@ -581,7 +638,8 @@
         "2 points",
         "7 points"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'essai vaut 5 points depuis 1992 ; il en valait 4 auparavant."
     },
     {
       "q": "Combien de points rapporte la transformation réussie d'un essai au rugby à XV ?",
@@ -591,17 +649,19 @@
         "1 point",
         "5 points"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La transformation vaut 2 points ; une pénalité ou un drop en valent 3."
     },
     {
-      "q": "Quel terme désigne un score nul de zéro partout au tennis de table ou au tennis (ex: 15-0) ?",
+      "q": "Au tennis, quel mot anglais l'arbitre utilise-t-il pour annoncer un score de zéro (ex : « 15-… ») ?",
       "choices": [
-        "Love (au tennis)",
+        "Love",
         "Zero",
         "Blank",
         "Nil"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Love » viendrait du français « l'œuf », le zéro ayant la forme d'un œuf."
     },
     {
       "q": "Combien de joueurs s'affrontent sur la table lors d'une partie de tennis de table en simple ?",
@@ -611,7 +671,8 @@
         "3 joueurs",
         "6 joueurs"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "En double, deux équipes de deux joueurs s'affrontent."
     },
     {
       "q": "Quel terme anglais désigne le tennis de table dans le langage courant ?",
@@ -621,7 +682,8 @@
         "Le Badminton",
         "Le Raquetball"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le nom ping-pong vient du bruit de la balle sur la table et la raquette."
     },
     {
       "q": "Dans quel sport fait-on glisser de lourdes pierres en granite sur la glace vers une cible circulaire ?",
@@ -631,7 +693,8 @@
         "Le Bobsleigh",
         "Le Skeleton"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les pierres de curling pèsent environ 20 kg ; les joueurs balaient la glace pour guider leur trajectoire."
     },
     {
       "q": "Dans quel sport de glisse dévale-t-on une piste glacée à plusieurs à bord d'un engin caréné orientable ?",
@@ -641,7 +704,8 @@
         "Le Skeleton",
         "Le Snowboard"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Un bobsleigh à quatre peut dépasser 150 km/h dans les virages relevés de la piste."
     },
     {
       "q": "Dans quel sport de glisse hivernale dévale-t-on la piste de glace la tête la première sur une petite planche ?",
@@ -651,17 +715,19 @@
         "Le Bobsleigh",
         "Le Ski cross"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Au skeleton, on descend à plat ventre la tête en avant ; en luge, sur le dos les pieds devant."
     },
     {
-      "q": "Quel combiné nordique associe le ski de fond et une autre discipline hivernale ?",
+      "q": "Le combiné nordique associe le ski de fond et quelle autre discipline ?",
       "choices": [
         "Le saut à ski",
-        "Le tir à la carabine (Biathlon)",
+        "Le tir à la carabine",
         "Le patinage de vitesse",
         "Le slalom géant"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le combiné nordique associe un saut à ski puis une course de ski de fond."
     },
     {
       "q": "Quelle discipline olympique d'hiver combine le ski de fond et le tir à la carabine ?",
@@ -671,27 +737,30 @@
         "Le Combiné nordique",
         "Le Patrouilleur"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le biathlon combine l'effort intense du ski de fond et le calme nécessaire au tir."
     },
     {
-      "q": "Quel athlète français est le biathlète le plus titré de l'histoire des Jeux Olympiques d'hiver avec 5 médailles d'or ?",
+      "q": "Quel biathlète français a remporté 5 médailles d'or olympiques, un record pour un Français aux Jeux d'hiver ?",
       "choices": [
         "Martin Fourcade",
         "Quentin Fillon Maillet",
         "Raphaël Poirée",
         "Vincent Jay"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Martin Fourcade a remporté 5 médailles d'or olympiques, à Sotchi en 2014 et à Pyeongchang en 2018."
     },
     {
-      "q": "Quel judoka français poids lourds détient le record du nombre de titres mondiaux et de médailles d'or olympiques ?",
+      "q": "Quel judoka français poids lourd détient le record de titres de champion du monde, avec 11 couronnes ?",
       "choices": [
         "Teddy Riner",
         "David Douillet",
         "David Larose",
         "Stephane Traineau"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Teddy Riner a été 11 fois champion du monde ; il a aussi remporté trois titres olympiques individuels."
     },
     {
       "q": "Dans quelle ville se sont déroulés les Jeux Olympiques d'été de 2024 ?",
@@ -701,7 +770,8 @@
         "Londres",
         "Los Angeles"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les JO de Paris 2024 ont eu lieu un siècle après ceux de 1924, déjà à Paris."
     },
     {
       "q": "Dans quelle ville se dérouleront les Jeux Olympiques d'été de 2028 ?",
@@ -711,7 +781,8 @@
         "Paris",
         "Rome"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Los Angeles accueillera les Jeux pour la troisième fois, après 1932 et 1984."
     },
     {
       "q": "Dans quelle ville australienne se dérouleront les Jeux Olympiques d'été de 2032 ?",
@@ -721,7 +792,8 @@
         "Melbourne",
         "Perth"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Brisbane, dans le Queensland, sera la troisième ville australienne à accueillir les Jeux, après Melbourne et Sydney."
     },
     {
       "q": "Dans quel sport d'eau utilise-t-on un rameur et un gouvernail (barreur) dans une embarcation étroite ?",
@@ -731,7 +803,8 @@
         "La Voile",
         "Le Rafting"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "En aviron, les rameurs avancent dos à la direction ; le barreur, assis face à eux, dirige le bateau."
     },
     {
       "q": "Quelle est la différence principale entre le Canoë et le Kayak ?",
@@ -741,7 +814,8 @@
         "Le canoë se pratique uniquement en mer",
         "Il n'y a aucune différence technique"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le kayak vient des Inuits ; le canoë des peuples amérindiens."
     },
     {
       "q": "Combien de joueurs par équipe s'affrontent sur le terrain lors d'un match de baseball ?",
@@ -751,17 +825,19 @@
         "7 joueurs",
         "6 joueurs"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Au baseball, l'équipe en défense aligne 9 joueurs ; un match compte 9 manches."
     },
     {
-      "q": "Dans quel sport d'origine britannique utilise-t-on une petite balle en cuir, une guichet (wicket) et une batte plate ?",
+      "q": "Dans quel sport d'origine britannique utilise-t-on une petite balle en cuir, un guichet (wicket) et une batte plate ?",
       "choices": [
         "Le Cricket",
         "Le Baseball",
         "Le Polo",
         "Le Croquet"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Un match de cricket test peut durer jusqu'à cinq jours."
     },
     {
       "q": "Combien d'épreuves physiques composent le 'Décathlon' en athlétisme masculin ?",
@@ -771,7 +847,8 @@
         "5 épreuves",
         "12 épreuves"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le décathlon se dispute en deux jours et comprend 100 m, saut en longueur, poids, hauteur, 400 m, 110 m haies, disque, perche, javelot et 1 500 m."
     },
     {
       "q": "Combien d'épreuves physiques composent l''Heptathlon' en athlétisme féminin ?",
@@ -781,7 +858,8 @@
         "10 épreuves",
         "8 épreuves"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'heptathlon féminin associe courses, sauts et lancers sur deux jours."
     },
     {
       "q": "Quelles sont les 3 disciplines qui enchaînent un 'Triathlon' olympique traditionnel ?",
@@ -791,7 +869,8 @@
         "Cyclisme, Canoë, Course à pied",
         "Natation, Tir à l'arc, Course"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le triathlon olympique enchaîne 1,5 km de natation, 40 km de vélo et 10 km de course."
     },
     {
       "q": "Dans quelle ville américaine se dispute chaque année le célèbre marathon créé en 1897, le plus ancien marathon annuel au monde ?",
@@ -801,7 +880,8 @@
         "Chicago",
         "Los Angeles"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le marathon de Boston a été créé en 1897, un an après le premier marathon olympique."
     },
     {
       "q": "Quel escrimeur utilise une arme dont les touches ne se font qu'avec la pointe et sur tout le corps ?",
@@ -811,7 +891,8 @@
         "Le Sabre",
         "La Rapière"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "À l'épée, l'arme la plus lourde, tout le corps est une cible valable."
     },
     {
       "q": "En escrime, quelle arme permet de toucher avec la pointe et le tranchant de la lame au-dessus de la ceinture ?",
@@ -821,27 +902,30 @@
         "L'Épée",
         "Le Dague"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Au sabre, la cible se limite au haut du corps, au-dessus de la ceinture, tête et bras compris."
     },
     {
-      "q": "Dans quel sport la piste d'élan et la zone d'assaut s'appellent-elles 'la piste d'escrime' ?",
+      "q": "En escrime, comment appelle-t-on le mouvement d'attaque où l'on projette la jambe avant pour allonger son geste ?",
       "choices": [
-        "L'Escrime",
-        "Le Tir à l'arc",
-        "La Boxe",
-        "La Lutte"
+        "La fente",
+        "La parade",
+        "La riposte",
+        "Le salut"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La fente est le mouvement d'attaque de base de l'escrime : la jambe avant se projette vers l'avant."
     },
     {
-      "q": "Quel gymnaste surpasse toutes les disciplines par ses saltos et détient des dizaines de médailles d'or mondiales chez les dames ?",
+      "q": "Quelle gymnaste américaine est la plus titrée de l'histoire, avec plus de 30 médailles mondiales et olympiques ?",
       "choices": [
         "Simone Biles",
         "Nadia Comăneci",
         "Gabby Douglas",
         "Aliya Mustafina"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Simone Biles a donné son nom à plusieurs figures de gymnastique tant elles sont difficiles."
     },
     {
       "q": "Quelle gymnaste roumaine est entrée dans l'histoire aux JO de Montréal en 1976 en obtenant la première note parfaite de 10,0 de l'histoire ?",
@@ -851,7 +935,8 @@
         "Svetlana Khorkina",
         "Larisa Latynina"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Nadia Comăneci avait 14 ans ; le tableau d'affichage, prévu pour trois chiffres, a affiché « 1.00 »."
     },
     {
       "q": "Dans quelle discipline équestre le cheval réalise-t-il des figures de haute école comme le piaffer et le passage ?",
@@ -861,7 +946,8 @@
         "Le Concours complet (CCE)",
         "Le Reining"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le dressage est l'une des trois disciplines équestres olympiques, avec le saut d'obstacles et le concours complet."
     },
     {
       "q": "Combien de joueurs composent une équipe de polo à cheval sur le terrain ?",
@@ -871,7 +957,8 @@
         "6 joueurs",
         "5 joueurs"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Au polo, chaque équipe compte 4 cavaliers, et les chevaux sont changés à chaque période, appelée chukker."
     },
     {
       "q": "Quel terme anglais désigne le fait de marquer un point directement au service au tennis sans que l'adversaire ne touche la balle ?",
@@ -881,7 +968,8 @@
         "Un Lift",
         "Un Passing"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'ace est un service si bon que l'adversaire ne peut pas toucher la balle."
     },
     {
       "q": "Au tennis, combien de jeux un joueur doit-il gagner au minimum pour remporter un set standard (avec 2 jeux d'écart) ?",
@@ -891,7 +979,8 @@
         "4 jeux",
         "10 jeux"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Un set se gagne à 6 jeux avec 2 jeux d'écart ; à 6-6, on joue souvent un jeu décisif."
     },
     {
       "q": "Comment appelle-t-on le jeu décisif joué à 6-6 dans un set au tennis ?",
@@ -901,7 +990,8 @@
         "L'Avantage",
         "Le Break"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le tie-break se joue en 7 points, avec 2 points d'écart."
     },
     {
       "q": "Dans quel sport aquatique deux équipes tentent de marquer des buts en lançant un ballon à une main dans une piscine ?",
@@ -911,7 +1001,8 @@
         "Le Kayak-polo",
         "Le Plongeon"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Au water-polo, les joueurs n'ont pas le droit de toucher le fond du bassin ni de prendre le ballon à deux mains, sauf le gardien."
     },
     {
       "q": "Combien de joueurs composent une équipe sur l'eau au water-polo ?",
@@ -921,7 +1012,8 @@
         "8 joueurs",
         "11 joueurs"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Au water-polo, chaque équipe aligne 6 joueurs de champ et un gardien."
     },
     {
       "q": "Quel coureur cycliste belge surnommé 'Le Cannibale' a remporté 5 Tours de France et 5 Tours d'Italie ?",
@@ -931,7 +1023,8 @@
         "Jacques Anquetil",
         "Miguel Indurain"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Eddy Merckx a remporté 525 courses ; il est considéré comme le plus grand coureur cycliste de l'histoire."
     },
     {
       "q": "Quel champion cycliste français est le dernier Français à avoir remporté le Tour de France (en 1985) ?",
@@ -941,7 +1034,8 @@
         "Richard Virenque",
         "Julian Alaphilippe"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Bernard Hinault, « le Blaireau », a gagné 5 Tours de France ; depuis 1985, aucun Français ne l'a remporté."
     },
     {
       "q": "Combien d'étapes comporte traditionnellement le Tour de France cycliste disputé durant 3 semaines en juillet ?",
@@ -951,17 +1045,19 @@
         "25 étapes",
         "18 étapes"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Tour de France compte 21 étapes et deux jours de repos ; il se termine traditionnellement à Paris."
     },
     {
-      "q": "Quel est le nom de la course cycliste sur route qui boucle le calendrier italien au printemps ('La Primavera') ?",
+      "q": "Quel est le nom de la course cycliste sur route qui ouvre au printemps la saison des grandes classiques ('La Primavera') ?",
       "choices": [
         "Milan-San Remo",
         "Le Tour de Lombardie",
         "Paris-Roubaix",
         "Liège-Bastogne-Liège"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Milan-San Remo, créée en 1907, est la plus longue des grandes classiques, avec près de 300 km."
     },
     {
       "q": "Quelle légendaire course cycliste sur pavés surnommée 'L'Enfer du Nord' se termine dans un vélodrome mythique ?",
@@ -971,17 +1067,19 @@
         "Liège-Bastogne-Liège",
         "Amstel Gold Race"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Paris-Roubaix traverse des secteurs pavés du Nord et se termine sur le vélodrome de Roubaix."
     },
     {
-      "q": "Quel surfeur ou navigatrice traverse les océans en solitaire lors de la course autour du monde sans escale du 'Vendée Globe' ?",
+      "q": "Qu'est-ce qui caractérise la course à la voile du Vendée Globe ?",
       "choices": [
-        "Les skippers / navigateurs",
-        "Les skippers d'aviron",
-        "Les helmsmen de planche",
-        "Les plongeurs de fond"
+        "Un tour du monde en solitaire, sans escale et sans assistance",
+        "Une course en équipage avec escales",
+        "Une traversée de l'Atlantique en double",
+        "Une régate autour de la Vendée"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Vendée Globe se court en solitaire, sans escale et sans assistance ; il a lieu tous les quatre ans."
     },
     {
       "q": "De quelle ville française située en Vendée part et arrive la célèbre course à la voile autour du monde en solitaire 'Le Vendée Globe' ?",
@@ -991,27 +1089,30 @@
         "Saint-Malo",
         "Brest"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Vendée Globe part et arrive aux Sables-d'Olonne ; les foules acclament les skippers dans le chenal."
     },
     {
-      "q": "Quel grand navigateur français est célèbre pour ses victoires multicoques et la création de la Cité de la Voile à Lorient qui porte son nom ?",
+      "q": "Quel grand navigateur français, double vainqueur de la Transat anglaise, a donné son nom à la Cité de la Voile de Lorient ?",
       "choices": [
         "Éric Tabarly",
         "Olivier de Kersauson",
         "Loïck Peyron",
         "Franck Cammas"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Éric Tabarly a remporté la Transat anglaise en 1964 et 1976 ; il a disparu en mer en 1998."
     },
     {
-      "q": "Dans quel sport à moteur les pilotes franchissent-ils des dunes et des pistes sauvages lors du rallye-raid 'Dakar' ?",
+      "q": "Dans quel pays se dispute le rallye-raid Dakar depuis 2020 ?",
       "choices": [
-        "Le Rallye-Raid",
-        "La Formule 1",
-        "Le Moto GP de circuit",
-        "Le Karting indoor"
+        "L'Arabie saoudite",
+        "Le Sénégal",
+        "L'Argentine",
+        "Le Maroc"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Dakar se déroulait à l'origine entre Paris et Dakar ; il est passé par l'Amérique du Sud avant l'Arabie saoudite."
     },
     {
       "q": "Quel footballeur français récompensé par le Ballon d'Or 1998 a inscrit deux buts de la tête en finale de la Coupe du Monde 1998 ?",
@@ -1021,7 +1122,8 @@
         "Michel Platini",
         "Didier Deschamps"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Zidane a marqué deux buts de la tête contre le Brésil en finale (3-0) le 12 juillet 1998 au Stade de France."
     },
     {
       "q": "Quel footballeur français a remporté trois Ballons d'Or consécutifs dans les années 1980 (1983, 1984, 1985) ?",
@@ -1031,7 +1133,8 @@
         "Jean-Pierre Papin",
         "Raymond Kopa"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Michel Platini a remporté trois Ballons d'Or consécutifs avec la Juventus de Turin."
     },
     {
       "q": "Dans quelle ville italienne se situe le mythique stade de football 'San Siro' (ou Giuseppe Meazza) partagé par l'AC Milan et l'Inter ?",
@@ -1041,7 +1144,8 @@
         "Turin",
         "Naples"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le stade San Siro peut accueillir environ 75 000 spectateurs ; il porte le nom de Giuseppe Meazza."
     },
     {
       "q": "Dans quelle ville espagnole se trouve le stade gigantesque 'Camp Nou' ?",
@@ -1051,7 +1155,8 @@
         "Séville",
         "Valence"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Camp Nou du FC Barcelone est le plus grand stade d'Europe, avec près de 100 000 places."
     },
     {
       "q": "Quel nom porte le célèbre stade madrilène antre historique du Real Madrid ?",
@@ -1061,7 +1166,8 @@
         "Le Wanda Metropolitano",
         "Mestalla"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le stade Santiago-Bernabéu porte le nom d'un ancien président du Real Madrid."
     }
   ]
 }

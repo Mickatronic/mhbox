@@ -1,5 +1,6 @@
 {
   "name": "Technos & Futur",
+  "icon": "🤖",
   "tags": [
     "technologie",
     "thème"
@@ -13,7 +14,8 @@
         "Informatique avancée",
         "Intégration algorithmique"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'intelligence artificielle désigne les programmes capables de tâches comme comprendre le langage ou reconnaître des images."
     },
     {
       "q": "Comment appelle-t-on un robot à apparence humaine ?",
@@ -23,7 +25,8 @@
         "Un drone",
         "Un automate industriel"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Un humanoïde reprend la forme humaine (tête, bras, jambes) ; on parle d'androïde s'il imite aussi l'apparence."
     },
     {
       "q": "Que signifie le sigle « VR » ?",
@@ -33,7 +36,8 @@
         "Vidéo réelle",
         "Vitesse de rotation"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La réalité virtuelle plonge l'utilisateur dans un monde entièrement numérique grâce à un casque."
     },
     {
       "q": "Comment appelle-t-on la technologie qui superpose des images virtuelles au monde réel ?",
@@ -43,7 +47,8 @@
         "La téléportation",
         "Le métavers"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La réalité augmentée ajoute des éléments virtuels à la vue réelle, comme dans Pokémon Go."
     },
     {
       "q": "Quelle technologie de registre partagé est à la base du Bitcoin ?",
@@ -53,7 +58,8 @@
         "Le Wi-Fi",
         "Le Bluetooth"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La blockchain est un registre partagé par de nombreux ordinateurs et très difficile à falsifier."
     },
     {
       "q": "Comment appelle-t-on le stockage de données sur des serveurs distants accessibles par Internet ?",
@@ -63,7 +69,8 @@
         "Le streaming",
         "Le cache"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le cloud stocke données et logiciels dans des centres de données, accessibles partout par Internet."
     },
     {
       "q": "Comment appelle-t-on un ordinateur qui calcule avec des qubits ?",
@@ -73,7 +80,8 @@
         "Un ordinateur binaire",
         "Un ordinateur analogique"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Un qubit peut être dans une superposition de 0 et de 1, ce qui accélère certains calculs."
     },
     {
       "q": "Quel petit aéronef sans pilote sert souvent à filmer depuis le ciel ?",
@@ -83,7 +91,8 @@
         "Un ULM",
         "Un planeur"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les drones servent à filmer, livrer, surveiller des cultures ou cartographier des zones difficiles d'accès."
     },
     {
       "q": "Quel test imaginé par Alan Turing évalue si une machine peut se faire passer pour un humain ?",
@@ -93,7 +102,8 @@
         "Le test de Voight-Kampff",
         "Le test de Binet"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Alan Turing l'a proposé en 1950 : une machine le réussit si un humain ne la distingue pas d'une personne en conversation."
     },
     {
       "q": "Que désigne le sigle « IoT » ?",
@@ -103,7 +113,8 @@
         "Les interfaces ouvertes",
         "L'informatique optique"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'Internet des objets relie à Internet des objets du quotidien : montres, thermostats, voitures…"
     },
     {
       "q": "Quelle machine fabrique des objets en déposant de la matière couche par couche ?",
@@ -113,7 +124,8 @@
         "La fraiseuse",
         "Le tour à bois"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'imprimante 3D dépose de la matière, souvent du plastique fondu, couche par couche à partir d'un modèle numérique."
     },
     {
       "q": "Comment s'appelle l'assistant vocal d'Apple ?",
@@ -123,7 +135,8 @@
         "Cortana",
         "Bixby"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Siri est arrivé sur l'iPhone 4S en 2011 ; Google Assistant et Alexa (Amazon) sont ses concurrents."
     },
     {
       "q": "Comment appelle-t-on un programme inspiré du cerveau qui apprend à partir de données ?",
@@ -133,7 +146,8 @@
         "Un compilateur",
         "Un tableur"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Un réseau de neurones artificiels ajuste ses connexions en s'entraînant sur de grandes quantités d'exemples."
     },
     {
       "q": "Comment appelle-t-on les fausses vidéos très réalistes fabriquées par IA ?",
@@ -143,7 +157,8 @@
         "Les mèmes",
         "Les GIF"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Deepfake » combine deep learning (apprentissage profond) et fake (faux) : on peut y faire dire n'importe quoi à quelqu'un."
     },
     {
       "q": "Quel type de voiture roule uniquement grâce à une batterie rechargeable ?",
@@ -153,7 +168,8 @@
         "La voiture thermique",
         "La voiture au GPL"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La voiture électrique n'émet aucun gaz d'échappement en roulant ; sa batterie se recharge sur une borne ou une prise."
     }
   ]
 }

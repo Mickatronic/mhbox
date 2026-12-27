@@ -1,5 +1,6 @@
 {
   "name": "Cinéma d'animation & Manga",
+  "icon": "🍙",
   "tags": [
     "manga",
     "thème"
@@ -13,7 +14,8 @@
         "Madhouse",
         "Production I.G"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Mon voisin Totoro (1988) de Hayao Miyazaki a fait de Totoro le logo du Studio Ghibli."
     },
     {
       "q": "Qui est le créateur de \"Dragon Ball\" ?",
@@ -23,7 +25,8 @@
         "Masashi Kishimoto",
         "Naoko Takeuchi"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Akira Toriyama a publié Dragon Ball de 1984 à 1995 ; il a aussi dessiné les personnages de Dragon Quest."
     },
     {
       "q": "Quel est le nom du chat-robot bleu venu du futur ?",
@@ -33,7 +36,8 @@
         "Astro Boy",
         "Totoro"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Doraemon, créé en 1969 par Fujiko F. Fujio, vient du XXIIe siècle et sort des gadgets de sa poche."
     },
     {
       "q": "Quel réalisateur a cofondé le studio Ghibli avec Isao Takahata ?",
@@ -43,7 +47,8 @@
         "Katsuhiro Ōtomo",
         "Osamu Tezuka"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Miyazaki et Takahata ont fondé le Studio Ghibli en 1985, avec le producteur Toshio Suzuki."
     },
     {
       "q": "Quel film de Miyazaki a remporté l'Oscar du meilleur film d'animation en 2003 ?",
@@ -53,7 +58,8 @@
         "Mon voisin Totoro",
         "Le Château ambulant"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Voyage de Chihiro (2001) avait aussi remporté l'Ours d'or à Berlin en 2002."
     },
     {
       "q": "Quel pirate au chapeau de paille rêve de devenir le roi des pirates ?",
@@ -63,7 +69,8 @@
         "Naruto Uzumaki",
         "Portgas D. Ace"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Luffy, héros de One Piece d'Eiichirō Oda, a un corps élastique depuis qu'il a mangé un fruit du démon."
     },
     {
       "q": "Quel ninja blond rêve de devenir Hokage ?",
@@ -73,7 +80,8 @@
         "Kakashi Hatake",
         "Monkey D. Luffy"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Naruto, créé par Masashi Kishimoto, veut devenir Hokage, le chef de son village de Konoha."
     },
     {
       "q": "Dans quel sens lit-on un manga traditionnel ?",
@@ -83,7 +91,8 @@
         "De bas en haut",
         "Page impaire d'abord"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Au Japon on lit de droite à gauche : les mangas traduits gardent souvent ce sens de lecture."
     },
     {
       "q": "Quel studio a réalisé Toy Story (1995), premier long métrage entièrement en images de synthèse ?",
@@ -93,7 +102,8 @@
         "Illumination",
         "Blue Sky"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Toy Story de Pixar, sorti en 1995, est le premier long métrage entièrement réalisé en images de synthèse."
     },
     {
       "q": "Quel ogre vert vit dans un marais ?",
@@ -103,7 +113,8 @@
         "Hulk",
         "Gru"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Shrek (2001) de DreamWorks a remporté le premier Oscar du meilleur film d'animation."
     },
     {
       "q": "Quelles petites créatures jaunes travaillent pour Gru ?",
@@ -113,7 +124,8 @@
         "Les Lapins Crétins",
         "Les Trolls"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les Minions sont apparus dans Moi, moche et méchant (2010) avant d'avoir leurs propres films."
     },
     {
       "q": "Comment s'appelle le Pokémon jaune électrique le plus célèbre ?",
@@ -123,7 +135,8 @@
         "Évoli",
         "Salamèche"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Pikachu, Pokémon de type électrique, est la mascotte de la franchise depuis les années 1990."
     },
     {
       "q": "Dans Dragon Ball, quel est le nom saiyan de Son Goku ?",
@@ -133,7 +146,8 @@
         "Gohan",
         "Broly"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Venu de la planète Vegeta, Goku est un Saiyan dont le nom de naissance est Kakarot."
     },
     {
       "q": "Dans quel film Disney entend-on « Libérée, délivrée » ?",
@@ -143,7 +157,8 @@
         "Vaiana",
         "Encanto"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Libérée, délivrée » est la version française de « Let It Go », chantée par Elsa dans La Reine des neiges (2013)."
     },
     {
       "q": "Dans Mon voisin Totoro, quel véhicule étrange transporte les héroïnes ?",
@@ -153,7 +168,8 @@
         "Le Bateau-nuage",
         "Le Tapis volant"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Chatbus est un chat géant à douze pattes qui sert de bus aux esprits de la forêt."
     }
   ]
 }

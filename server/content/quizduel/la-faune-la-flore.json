@@ -1,5 +1,6 @@
 {
   "name": "La Faune & la Flore",
+  "icon": "🦊",
   "tags": [
     "nature",
     "thème",
@@ -15,7 +16,8 @@
         "Le rhinocéros",
         "L'hippopotame"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Un éléphant d'Afrique mâle peut dépasser 6 tonnes et 3,5 m au garrot."
     },
     {
       "q": "Combien de pattes possède une araignée ?",
@@ -25,7 +27,8 @@
         "8",
         "4"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les araignées sont des arachnides : huit pattes, contre six pour les insectes."
     },
     {
       "q": "Quel arbre produit les glands ?",
@@ -35,7 +38,8 @@
         "Le noisetier",
         "Le chêne"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le gland est le fruit du chêne ; il nourrit sangliers, geais et écureuils."
     },
     {
       "q": "Quel est le plus grand animal vivant sur Terre ?",
@@ -45,7 +49,8 @@
         "L'éléphant",
         "Le requin blanc"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La baleine bleue peut mesurer plus de 30 m et peser environ 150 tonnes, plus que n'importe quel dinosaure connu."
     },
     {
       "q": "Quel oiseau ne peut pas voler mais nage très bien ?",
@@ -55,7 +60,8 @@
         "Le manchot",
         "La pie"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le manchot a des ailes transformées en nageoires : il « vole » sous l'eau à plus de 20 km/h pour certaines espèces."
     },
     {
       "q": "Quel insecte produit le miel ?",
@@ -65,7 +71,8 @@
         "Le frelon",
         "L'abeille"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Les abeilles transforment le nectar des fleurs en miel, qu'elles stockent dans les alvéoles de la ruche."
     },
     {
       "q": "Quel animal change souvent de couleur pour se camoufler ?",
@@ -75,7 +82,8 @@
         "Le castor",
         "Le bison"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le caméléon change surtout de couleur pour communiquer et réguler sa température, grâce à des cristaux dans sa peau."
     },
     {
       "q": "Quel arbre produit des pommes de pin ?",
@@ -85,7 +93,8 @@
         "Le pin",
         "Le saule"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La pomme de pin est le cône du pin : elle s'ouvre par temps sec pour libérer ses graines."
     },
     {
       "q": "Quel est l'animal terrestre le plus rapide ?",
@@ -95,7 +104,8 @@
         "Le loup",
         "Le guépard"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le guépard atteint environ 100 km/h en pointe, mais seulement sur quelques centaines de mètres."
     },
     {
       "q": "Quelle plante est utilisée pour fabriquer du chocolat ?",
@@ -105,7 +115,8 @@
         "Le théier",
         "Le bananier"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les fèves de cacao poussent dans les cabosses du cacaoyer ; on les fait fermenter puis torréfier."
     },
     {
       "q": "Quel est le seul mammifère capable de vrai vol battu ?",
@@ -115,7 +126,8 @@
         "Le colugo",
         "Le phalanger volant"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La chauve-souris vole grâce à une membrane de peau tendue entre ses doigts très allongés ; d'autres mammifères ne font que planer."
     },
     {
       "q": "Quelle plante carnivore referme brusquement ses feuilles sur les insectes ?",
@@ -125,7 +137,8 @@
         "La drosera",
         "La sarracénie"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Ses feuilles en mâchoire se ferment en une fraction de seconde quand un insecte touche deux fois leurs poils sensibles."
     },
     {
       "q": "Comment appelle-t-on le petit de la grenouille ?",
@@ -135,7 +148,8 @@
         "Le faon",
         "Le levraut"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le têtard vit dans l'eau et respire par des branchies avant sa métamorphose en grenouille."
     },
     {
       "q": "Quel est le plus grand félin du monde ?",
@@ -145,7 +159,8 @@
         "Le jaguar",
         "Le léopard"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le tigre de Sibérie peut dépasser 3 m de long et 300 kg, un peu plus que le lion."
     },
     {
       "q": "Combien de bosses a un dromadaire ?",
@@ -155,7 +170,8 @@
         "3",
         "Aucune"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le dromadaire a une bosse, le chameau de Bactriane en a deux."
     },
     {
       "q": "Quel est le plus grand oiseau du monde ?",
@@ -165,7 +181,8 @@
         "Le condor des Andes",
         "Le casoar"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'autruche mesure jusqu'à 2,7 m et pèse plus de 100 kg ; elle court à environ 70 km/h."
     },
     {
       "q": "Quel animal est l'emblème du WWF ?",
@@ -175,7 +192,8 @@
         "Le tigre",
         "L'ours polaire"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le panda géant figure sur le logo du WWF depuis sa création en 1961."
     },
     {
       "q": "Quel conifère perd ses aiguilles en hiver ?",
@@ -185,7 +203,8 @@
         "L'épicéa",
         "Le pin sylvestre"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le mélèze est un conifère qui jaunit à l'automne et perd ses aiguilles en hiver."
     },
     {
       "q": "De quoi se nourrit presque exclusivement le koala ?",
@@ -195,7 +214,8 @@
         "De fruits",
         "D'insectes"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le koala mange presque uniquement des feuilles d'eucalyptus, toxiques pour la plupart des autres animaux."
     },
     {
       "q": "Comment appelle-t-on un animal qui mange de tout ?",
@@ -205,7 +225,8 @@
         "Carnivore",
         "Insectivore"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Omnivore vient du latin « omnis » (tout) et « vorare » (dévorer) : l'humain, l'ours et le cochon le sont."
     },
     {
       "q": "Comment s'appelle la larve du papillon ?",
@@ -215,7 +236,8 @@
         "Le ver de terre",
         "Le têtard"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La chenille se transforme en chrysalide, puis en papillon : c'est la métamorphose."
     },
     {
       "q": "Quel arbre détient le record de hauteur (plus de 115 m) ?",
@@ -225,7 +247,8 @@
         "Le chêne",
         "Le cèdre du Liban"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le plus haut arbre connu, un séquoia à feuilles d'if surnommé Hyperion, mesure environ 116 m en Californie."
     },
     {
       "q": "Quel mammifère australien pond des œufs ?",
@@ -235,7 +258,8 @@
         "Le koala",
         "Le wombat"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'ornithorynque, avec l'échidné, est l'un des rares mammifères qui pondent des œufs : les monotrèmes."
     },
     {
       "q": "Combien de pattes possède un insecte ?",
@@ -245,7 +269,8 @@
         "8",
         "10"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Un insecte a six pattes et un corps en trois parties : tête, thorax et abdomen."
     },
     {
       "q": "Quelle grande fleur jaune s'oriente vers le soleil quand elle est jeune ?",
@@ -255,7 +280,8 @@
         "Le pissenlit",
         "La tulipe"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Jeune, le tournesol suit le soleil d'est en ouest ; une fois en fleur, il reste tourné vers l'est."
     }
   ]
 }

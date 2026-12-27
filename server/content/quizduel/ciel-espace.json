@@ -1,5 +1,6 @@
 {
   "name": "Ciel & Espace",
+  "icon": "🪐",
   "tags": [
     "astronomie",
     "thème"
@@ -13,7 +14,8 @@
         "Mars",
         "Terre"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Mercure orbite à environ 58 millions de km du Soleil et en fait le tour en 88 jours."
     },
     {
       "q": "Qui a été le premier homme sur la Lune ?",
@@ -23,7 +25,8 @@
         "Youri Gagarine",
         "John Glenn"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le 21 juillet 1969, Neil Armstrong pose le pied sur la Lune : « un petit pas pour l'homme… »."
     },
     {
       "q": "Quel est le nom de notre galaxie ?",
@@ -33,7 +36,8 @@
         "La Voie Céleste",
         "Orion"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Notre galaxie spirale contient des centaines de milliards d'étoiles ; elle doit son nom à sa traînée blanche dans le ciel."
     },
     {
       "q": "Quelle est la plus grande planète du système solaire ?",
@@ -43,7 +47,8 @@
         "Neptune",
         "La Terre"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Jupiter est si grande que plus de 1 000 Terres tiendraient à l'intérieur."
     },
     {
       "q": "Quelle planète est célèbre pour ses anneaux spectaculaires ?",
@@ -53,7 +58,8 @@
         "Mercure",
         "Vénus"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les anneaux de Saturne sont faits de blocs de glace et de roche, de la taille d'un grain à celle d'une maison."
     },
     {
       "q": "Combien de planètes compte le système solaire ?",
@@ -63,7 +69,8 @@
         "9",
         "10"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Mercure, Vénus, la Terre, Mars, Jupiter, Saturne, Uranus et Neptune : huit planètes depuis 2006."
     },
     {
       "q": "Quel statut Pluton a-t-elle reçu en 2006 ?",
@@ -73,7 +80,8 @@
         "Satellite",
         "Étoile"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'Union astronomique internationale a classé Pluton planète naine car elle ne domine pas son orbite."
     },
     {
       "q": "Qui fut le premier humain à voyager dans l'espace, en 1961 ?",
@@ -83,7 +91,8 @@
         "John Glenn",
         "Alexeï Leonov"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le 12 avril 1961, Youri Gagarine fait le tour de la Terre en 108 minutes à bord de Vostok 1."
     },
     {
       "q": "Quelle est la planète la plus chaude du système solaire ?",
@@ -93,7 +102,8 @@
         "Mars",
         "Jupiter"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Son atmosphère épaisse de CO₂ crée un effet de serre extrême : environ 465 °C au sol, plus que Mercure."
     },
     {
       "q": "Combien de temps met la lumière du Soleil pour atteindre la Terre ?",
@@ -103,7 +113,8 @@
         "Environ 8 heures",
         "Environ un jour"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La lumière parcourt environ 300 000 km/s : il lui faut 8 minutes 20 pour franchir 150 millions de km."
     },
     {
       "q": "Quel astronaute français a vécu six mois dans l'ISS lors de la mission Proxima (2016-2017) ?",
@@ -113,7 +124,8 @@
         "Claudie Haigneré",
         "Patrick Baudry"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Thomas Pesquet est ensuite retourné dans l'ISS en 2021, dont il a été le premier commandant français."
     },
     {
       "q": "Quelle est l'étoile la plus proche de la Terre ?",
@@ -123,7 +135,8 @@
         "Sirius",
         "L'étoile Polaire"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Soleil est une étoile ; la suivante, Proxima du Centaure, est à environ 4,2 années-lumière."
     },
     {
       "q": "Quelle grande galaxie voisine se rapproche de la Voie lactée ?",
@@ -133,7 +146,8 @@
         "La galaxie du Sombrero",
         "La galaxie du Tourbillon"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Andromède, à 2,5 millions d'années-lumière, devrait fusionner avec la Voie lactée dans environ 4,5 milliards d'années."
     },
     {
       "q": "Quelle mission a posé les premiers humains sur la Lune ?",
@@ -143,7 +157,8 @@
         "Gemini 4",
         "Soyouz 1"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Apollo 11 a posé Neil Armstrong et Buzz Aldrin sur la Lune ; Michael Collins restait en orbite."
     },
     {
       "q": "Quelle planète surnomme-t-on « l'étoile du Berger » ?",
@@ -153,7 +168,8 @@
         "Jupiter",
         "Mercure"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Très brillante à l'aube ou au crépuscule, Vénus est appelée l'étoile du Berger, même si c'est une planète."
     }
   ]
 }

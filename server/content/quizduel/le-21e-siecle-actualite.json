@@ -1,5 +1,6 @@
 {
   "name": "Le 21e siècle / Actualité",
+  "icon": "📰",
   "tags": [
     "actualité",
     "thème",
@@ -15,7 +16,8 @@
         "2019",
         "2021"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'OMS a qualifié le COVID-19 de pandémie le 11 mars 2020, après son apparition en Chine fin 2019."
     },
     {
       "q": "Quel réseau social a été fondé par Mark Zuckerberg ?",
@@ -25,7 +27,8 @@
         "Facebook",
         "Snapchat"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Mark Zuckerberg a lancé Facebook en 2004 depuis sa chambre d'étudiant à Harvard."
     },
     {
       "q": "Quelle entreprise a créé ChatGPT ?",
@@ -35,7 +38,8 @@
         "Netflix",
         "OpenAI"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "OpenAI a mis ChatGPT en ligne en novembre 2022 ; il a dépassé 100 millions d'utilisateurs en deux mois."
     },
     {
       "q": "Quel service de streaming diffuse Stranger Things ?",
@@ -45,7 +49,8 @@
         "Max",
         "Prime Video"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Stranger Things, lancée en 2016, est l'une des séries les plus regardées de Netflix."
     },
     {
       "q": "Quel milliardaire est associé à SpaceX ?",
@@ -55,7 +60,8 @@
         "Elon Musk",
         "Mark Cuban"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Elon Musk a fondé SpaceX en 2002 ; ses fusées Falcon 9 réutilisables desservent l'ISS."
     },
     {
       "q": "Quel pays a accueilli la Coupe du monde 2022 ?",
@@ -65,7 +71,8 @@
         "Le Japon",
         "Le Qatar"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le Qatar a organisé la Coupe du monde en novembre-décembre 2022, une première en hiver."
     },
     {
       "q": "Quel réseau social est spécialisé dans les vidéos courtes ?",
@@ -75,7 +82,8 @@
         "Reddit",
         "Skype"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "TikTok, lancé à l'international en 2017 par l'entreprise chinoise ByteDance, mise sur les vidéos courtes."
     },
     {
       "q": "Quel smartphone est conçu par Apple ?",
@@ -85,7 +93,8 @@
         "iPhone",
         "Xperia"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Apple conçoit l'iPhone depuis 2007 ; il fonctionne avec le système iOS."
     },
     {
       "q": "Sur quelle famille de modèles d'OpenAI s'appuie Microsoft Copilot ?",
@@ -95,7 +104,8 @@
         "Llama",
         "Watson"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Copilot repose sur les modèles GPT d'OpenAI, dans lequel Microsoft a beaucoup investi."
     },
     {
       "q": "Dans quelle ville se sont tenus les Jeux olympiques d'été de 2024 ?",
@@ -105,7 +115,8 @@
         "Tokyo",
         "Londres"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Paris a accueilli les Jeux d'été pour la troisième fois en 2024, après 1900 et 1924."
     },
     {
       "q": "En quelle année Apple a-t-il présenté le premier iPhone ?",
@@ -115,7 +126,8 @@
         "2009",
         "2011"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Steve Jobs a présenté le premier iPhone le 9 janvier 2007, en annonçant « réinventer le téléphone »."
     },
     {
       "q": "Quel pays a quitté l'Union européenne à la suite du « Brexit » ?",
@@ -125,7 +137,8 @@
         "Le Danemark",
         "L'Irlande"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les Britanniques ont voté à 51,9 % pour quitter l'Union européenne lors du référendum de 2016."
     },
     {
       "q": "En quelle année le Royaume-Uni a-t-il officiellement quitté l'Union européenne ?",
@@ -135,7 +148,8 @@
         "2018",
         "2022"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Royaume-Uni a quitté l'Union européenne le 31 janvier 2020, puis le marché unique fin 2020."
     },
     {
       "q": "Quel monument parisien a été ravagé par un incendie en avril 2019 ?",
@@ -145,7 +159,8 @@
         "La Sainte-Chapelle",
         "L'Opéra Garnier"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le 15 avril 2019, l'incendie a détruit la toiture et la flèche ; la cathédrale a rouvert en décembre 2024."
     },
     {
       "q": "En quelle année les pièces et billets en euros ont-ils été mis en circulation ?",
@@ -155,7 +170,8 @@
         "2000",
         "2005"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les pièces et billets en euros circulent depuis le 1er janvier 2002 ; l'euro existait déjà sur les marchés depuis 1999."
     },
     {
       "q": "En quelle année l'encyclopédie en ligne Wikipédia a-t-elle été lancée ?",
@@ -165,7 +181,8 @@
         "1998",
         "2004"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Wikipédia a été lancée le 15 janvier 2001 par Jimmy Wales et Larry Sanger ; la version française date de mars 2001."
     },
     {
       "q": "Quel réseau social a été renommé « X » en 2023 ?",
@@ -175,7 +192,8 @@
         "Instagram",
         "Snapchat"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Elon Musk a racheté Twitter en 2022 et l'a rebaptisé X en juillet 2023."
     },
     {
       "q": "Sur quelle planète le rover Perseverance s'est-il posé en 2021 ?",
@@ -185,7 +203,8 @@
         "La Lune",
         "Mercure"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Perseverance s'est posé dans le cratère Jezero en février 2021 pour chercher des traces de vie ancienne."
     },
     {
       "q": "Quel télescope spatial, lancé fin 2021, a pris la relève de Hubble ?",
@@ -195,7 +214,8 @@
         "Spitzer",
         "Chandra"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le télescope James Webb, lancé le 25 décembre 2021, observe en infrarouge à 1,5 million de km de la Terre."
     },
     {
       "q": "Quelle équipe a remporté la Coupe du monde de football 2018 ?",
@@ -205,7 +225,8 @@
         "La Belgique",
         "Le Brésil"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La France a battu la Croatie 4-2 en finale à Moscou et décroché sa deuxième étoile."
     },
     {
       "q": "Quelle équipe a remporté la Coupe du monde de football 2022 ?",
@@ -215,7 +236,8 @@
         "La Croatie",
         "Le Maroc"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'Argentine de Lionel Messi a battu la France aux tirs au but après un match nul 3-3."
     },
     {
       "q": "En quelle année Barack Obama a-t-il été élu président des États-Unis pour la première fois ?",
@@ -225,7 +247,8 @@
         "2012",
         "2016"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Barack Obama, élu en novembre 2008, est devenu le premier président afro-américain des États-Unis."
     },
     {
       "q": "Dans quel pays a eu lieu l'accident nucléaire de Fukushima en 2011 ?",
@@ -235,7 +258,8 @@
         "La Corée du Sud",
         "La Russie"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Un séisme suivi d'un tsunami a frappé la centrale de Fukushima en mars 2011."
     },
     {
       "q": "Qui a été élu président de la République française en 2017 ?",
@@ -245,7 +269,8 @@
         "Nicolas Sarkozy",
         "Édouard Philippe"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Emmanuel Macron, élu à 39 ans, est devenu le plus jeune président de la Ve République."
     },
     {
       "q": "Qu'a réalisé Felix Baumgartner en 2012 ?",
@@ -255,7 +280,8 @@
         "La traversée de l'Atlantique à la nage",
         "L'ascension de l'Everest à vélo"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Il a sauté d'environ 39 km d'altitude et dépassé la vitesse du son en chute libre."
     }
   ]
 }

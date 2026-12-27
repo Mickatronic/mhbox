@@ -1,5 +1,6 @@
 {
   "name": "Corps & Âme (santé, biologie et bien-être)",
+  "icon": "🫀",
   "tags": [
     "santé",
     "thème",
@@ -18,7 +19,8 @@
         "186",
         "206"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Un bébé naît avec environ 300 os ; certains se soudent en grandissant pour arriver à 206 chez l'adulte."
     },
     {
       "q": "Quel est l'organe le plus étendu (en surface et en poids) du corps humain ?",
@@ -28,7 +30,8 @@
         "Le cerveau",
         "Le foie"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La peau couvre environ 2 m² et pèse 3 à 4 kg chez l'adulte : c'est notre plus grand organe."
     },
     {
       "q": "Combien de temps dure en moyenne un cycle complet de sommeil chez un adulte ?",
@@ -38,7 +41,8 @@
         "2 heures",
         "45 minutes"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Une nuit compte 4 à 6 cycles d'environ 90 minutes, alternant sommeil léger, profond et paradoxal."
     },
     {
       "q": "Quel muscle du corps humain est réputé pour être le plus puissant par rapport à sa taille ?",
@@ -48,7 +52,8 @@
         "Le masséter (muscle de la mâchoire)",
         "Le biceps"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le masséter, qui ferme la mâchoire, peut exercer une force considérable pour sa petite taille."
     },
     {
       "q": "Combien de dents compose la dentition complète d'un adulte (dents de sagesse comprises) ?",
@@ -58,7 +63,8 @@
         "28",
         "32"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Un adulte a 32 dents : 8 incisives, 4 canines, 8 prémolaires et 12 molaires, dont 4 dents de sagesse."
     },
     {
       "q": "Quel est le plus petit os du corps humain, situé dans l'oreille interne ?",
@@ -68,7 +74,8 @@
         "L'étrier",
         "Le coccyx"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "L'étrier mesure environ 3 mm ; il transmet les vibrations du son vers l'oreille interne."
     },
     {
       "q": "Quel est le plus long et le plus solide os du corps humain ?",
@@ -78,7 +85,8 @@
         "Le fémur (os de la cuisse)",
         "L'humérus"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le fémur représente environ un quart de la taille d'une personne et supporte de très lourdes charges."
     },
     {
       "q": "Environ quelle quantité d'eau le corps humain adulte contient-il en pourcentage de son poids ?",
@@ -88,7 +96,8 @@
         "Environ 30%",
         "Environ 85%"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Chez l'adulte, l'eau représente environ 60 % du poids du corps, un peu plus chez le nourrisson."
     },
     {
       "q": "Combien de battements le cœur humain effectue-t-il en moyenne par minute au repos ?",
@@ -98,7 +107,8 @@
         "Entre 120 et 150 battements",
         "Plus de 160 battements"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Au repos, le cœur d'un adulte bat entre 60 et 100 fois par minute ; les sportifs ont souvent un pouls plus lent."
     },
     {
       "q": "Quel liquide biologique rouge circule dans nos vaisseaux pour transporter l'oxygène aux cellules ?",
@@ -108,7 +118,8 @@
         "Le sang",
         "Le plasma"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Un adulte possède environ 5 litres de sang, qui fait le tour du corps en à peu près une minute."
     },
     {
       "q": "Quel organe a pour rôle principal de filtrer le sang et d'éliminer les déchets sous forme d'urine ?",
@@ -118,7 +129,8 @@
         "Le foie",
         "La rate"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les reins filtrent environ 180 litres de sang par jour et produisent 1 à 2 litres d'urine."
     },
     {
       "q": "Quel est le seul organe du corps humain capable de se régénérer partiellement s'il est endommagé ?",
@@ -128,7 +140,8 @@
         "Le foie",
         "Le cerveau"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le foie peut repousser même quand une grande partie a été retirée, ce qui permet les greffes partielles."
     },
     {
       "q": "Quel pigment naturel donne sa couleur à la peau, aux cheveux et aux yeux ?",
@@ -138,7 +151,8 @@
         "Le carotène",
         "La kératine"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La mélanine protège aussi la peau des UV : c'est elle qui fait bronzer."
     },
     {
       "q": "Comment s'appelle la protéine solide qui compose nos ongles, nos cheveux et la couche externe de notre peau ?",
@@ -148,7 +162,8 @@
         "Le collagène",
         "La kératine"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La kératine est une protéine résistante, aussi présente dans les plumes, les cornes et les sabots des animaux."
     },
     {
       "q": "Quel est le rôle principal des globules rouges dans le sang ?",
@@ -158,7 +173,8 @@
         "Combattre les virus",
         "Transporter l'oxygène"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Les globules rouges contiennent l'hémoglobine, qui fixe l'oxygène et donne au sang sa couleur rouge."
     },
     {
       "q": "Quel est le rôle principal des globules blancs (leucocytes) ?",
@@ -168,7 +184,8 @@
         "Produire de la chaleur",
         "Fabriquer les hormones"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les globules blancs repèrent et détruisent microbes et cellules anormales ; leur nombre augmente pendant une infection."
     },
     {
       "q": "Quelle petite glande située dans le cou en forme de papillon régule notre métabolisme ?",
@@ -178,7 +195,8 @@
         "L'hypophyse",
         "La surrénale"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La thyroïde produit des hormones qui règlent la vitesse à laquelle le corps utilise l'énergie."
     },
     {
       "q": "Quel organe produit l'insuline nécessaire pour réguler le taux de sucre (glycémie) dans le sang ?",
@@ -188,7 +206,8 @@
         "L'estomac",
         "Le pancréas"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "L'insuline, produite par le pancréas, fait baisser la glycémie ; le diabète est lié à un manque ou à une mauvaise action de l'insuline."
     },
     {
       "q": "Comment s'appelle la contraction involontaire et rapide du diaphragme qui provoque une secousse sonore ?",
@@ -198,17 +217,19 @@
         "Le hoquet",
         "L'éternuement"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le hoquet vient d'un spasme du diaphragme ; le « hic » est le bruit des cordes vocales qui se ferment brusquement."
     },
     {
-      "q": "Pourquoi bâille-t-on souvent quand on est fatigué ou ennuyé (et que c'est contagieux) ?",
+      "q": "Selon l'hypothèse la plus étudiée aujourd'hui, à quoi servirait le bâillement ?",
       "choices": [
-        "Pour vider les poumons",
-        "Pour oxygéner et refroidir le cerveau",
-        "Pour étirer l'estomac",
-        "Pour fermer les yeux"
+        "À vider complètement les poumons",
+        "À refroidir le cerveau",
+        "À étirer l'estomac",
+        "À reposer les yeux"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'idée que bâiller apporte de l'oxygène a été réfutée ; l'hypothèse du refroidissement du cerveau est la plus étudiée."
     },
     {
       "q": "Quel est l'organe du corps humain qui consomme à lui seul près de 20% de notre énergie quotidienne ?",
@@ -218,7 +239,8 @@
         "Le cerveau",
         "L'estomac"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le cerveau ne pèse qu'environ 2 % du poids du corps mais consomme près de 20 % de son énergie."
     },
     {
       "q": "Comment s'appellent les cellules nerveuses spécialisées qui composent le cerveau et le système nerveux ?",
@@ -228,7 +250,8 @@
         "Les ostéocytes",
         "Les myocytes"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le cerveau humain compte environ 86 milliards de neurones reliés entre eux par des synapses."
     },
     {
       "q": "Quel est le sens principal stimulé lorsque l'on déguste un plat en ressentant le sucré, le salé ou l'acide ?",
@@ -238,7 +261,8 @@
         "La vue",
         "Le toucher"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La langue détecte les saveurs, mais une grande partie de ce qu'on appelle le goût vient en fait de l'odorat."
     },
     {
       "q": "Quelle saveur fondamentale originaire du Japon s'ajoute au sucré, salé, acide et amer ?",
@@ -248,7 +272,8 @@
         "Le boisé",
         "L'âcre"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'umami, la saveur du glutamate, a été identifié en 1908 par le chimiste japonais Kikunae Ikeda."
     },
     {
       "q": "Comment appelle-t-on l'incapacité totale ou partielle à percevoir les odeurs ?",
@@ -258,7 +283,8 @@
         "L'agueusie",
         "L'acouphène"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'anosmie peut être temporaire, après un rhume par exemple, ou définitive."
     },
     {
       "q": "Quelle partie colorée de l'œil entoure la pupille et contrôle la quantité de lumière qui entre ?",
@@ -268,7 +294,8 @@
         "La rétine",
         "La cornée"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'iris est un muscle coloré qui agrandit ou rétrécit la pupille selon la lumière."
     },
     {
       "q": "Quel trouble de la vision rend difficile la distinction entre certaines couleurs (comme le rouge et le vert) ?",
@@ -278,7 +305,8 @@
         "La presbytie",
         "Le daltonisme"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le daltonisme touche environ 8 % des hommes et moins de 1 % des femmes, car le gène est porté par le chromosome X."
     },
     {
       "q": "Quelle hormone surnommée 'l'hormone du bonheur' ou du plaisir est libérée lors d'une activité agréable ?",
@@ -288,7 +316,8 @@
         "Le cortisol",
         "La mélatonine"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La dopamine joue un rôle clé dans la motivation et la récompense ; les endorphines, elles, calment la douleur."
     },
     {
       "q": "Quelle hormone fabriquée le soir par l'organisme indique au cerveau qu'il est temps de dormir ?",
@@ -298,7 +327,8 @@
         "L'ocytocine",
         "L'insuline"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La mélatonine est sécrétée quand la lumière baisse ; les écrans le soir peuvent retarder sa production."
     },
     {
       "q": "Comment appelle-t-on l'hormone du stress libérée en cas de danger pour accélérer le cœur et préparer à la fuite ?",
@@ -308,7 +338,8 @@
         "L'œstrogène",
         "La prolactine"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'adrénaline, produite par les glandes surrénales, accélère le cœur et la respiration en quelques secondes."
     },
     {
       "q": "Quelle vitamine est naturelle sécrétée par la peau lorsqu'elle est exposée à la lumière du soleil ?",
@@ -318,7 +349,8 @@
         "La Vitamine A",
         "La Vitamine B12"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Sous l'effet des UVB du soleil, la peau fabrique de la vitamine D, indispensable à la fixation du calcium."
     },
     {
       "q": "Quelle vitamine présente dans les agrumes et le kiwi aide à lutter contre la fatigue et stimule l'immunité ?",
@@ -328,17 +360,19 @@
         "La Vitamine K",
         "La Vitamine D"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le kiwi contient même plus de vitamine C que l'orange ; l'humain ne sait pas la fabriquer lui-même."
     },
     {
-      "q": "Combien de pas quotidiens l'Organisation Mondiale de la Santé (OMS) recommande-t-elle de faire pour rester en forme ?",
+      "q": "Quel objectif quotidien de pas, popularisé par une campagne japonaise des années 1960, est souvent conseillé pour rester en forme ?",
       "choices": [
         "5 000 pas",
         "25 000 pas",
         "3 000 pas",
         "10 000 pas"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "L'objectif de 10 000 pas vient d'un podomètre japonais ; l'OMS recommande plutôt au moins 150 minutes d'activité modérée par semaine."
     },
     {
       "q": "Quelle est la température corporelle moyenne normale d'un être humain en bonne santé ?",
@@ -348,7 +382,8 @@
         "37 °C",
         "36 °C"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La température normale tourne autour de 37 °C et varie un peu au cours de la journée."
     },
     {
       "q": "Combien de temps faut-il se laver les mains au savon pour éliminer efficacement les germes et bactéries ?",
@@ -358,7 +393,8 @@
         "Au moins 20 à 30 secondes",
         "10 secondes"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les autorités sanitaires conseillent de frotter ses mains au savon pendant au moins 20 à 30 secondes."
     },
     {
       "q": "Quel groupe sanguin est qualifié de 'donneur universel' (ses globules peuvent être donnés à tous) ?",
@@ -368,7 +404,8 @@
         "AB positif (AB+)",
         "B négatif (B-)"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les globules rouges O négatif n'ont ni antigène A, ni B, ni Rhésus : ils peuvent être transfusés à tous en urgence."
     },
     {
       "q": "Quel groupe sanguin est qualifié de 'receveur universel' (peut recevoir du sang de n'importe quel groupe) ?",
@@ -378,17 +415,19 @@
         "A négatif (A-)",
         "O négatif (O-)"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Une personne AB+ n'a pas d'anticorps anti-A ni anti-B dans son plasma : elle peut recevoir tous les groupes."
     },
     {
-      "q": "Comment s'appelle le petit tube en caoutchouc ou en métal que l'on utilise pour mesurer la pression artérielle ou écouter le cœur ?",
+      "q": "Quel instrument, muni de deux embouts placés dans les oreilles, permet au médecin d'écouter le cœur et les poumons ?",
       "choices": [
         "Le tensiomètre",
         "Le stéthoscope",
         "Le scanner",
         "Le thermomètre"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "René Laennec a inventé le stéthoscope en 1816, d'abord sous la forme d'un simple cylindre en bois."
     },
     {
       "q": "Quel grand scientifique français a mis au point le vaccin contre la rage en 1885 ?",
@@ -398,7 +437,8 @@
         "Alexander Fleming",
         "Louis Pasteur"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "En 1885, Pasteur vaccine le jeune Joseph Meister mordu par un chien enragé : il survit."
     },
     {
       "q": "Quel médecin britannique a découvert la pénicilline, le premier antibiotique de l'histoire ?",
@@ -408,7 +448,8 @@
         "Louis Pasteur",
         "Alexander Fleming"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "En 1928, Fleming remarque qu'une moisissure, le Penicillium, empêche les bactéries de se développer."
     },
     {
       "q": "Dans la pratique du Yoga, quelle position de relaxation se fait assis en croisant les jambes, le dos bien droit ?",
@@ -418,7 +459,8 @@
         "La position du Lotus",
         "La posture du Chien tête en bas"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Dans la position du lotus, chaque pied repose sur la cuisse opposée ; elle sert souvent à la méditation."
     },
     {
       "q": "Quelle méthode de gymnastique douce créée au début du XXe siècle vise à renforcer les muscles profonds et la posture ?",
@@ -428,7 +470,8 @@
         "L'Aquagym",
         "La Zumba"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Joseph Pilates a mis au point sa méthode pendant la Première Guerre mondiale, notamment pour rééduquer des blessés."
     },
     {
       "q": "Comment s'appelle l'état de concentration et de relaxation intense guidé par la parole pour apaiser l'esprit ?",
@@ -438,7 +481,8 @@
         "La sophrologie (ou l'hypnose)",
         "La réflexologie"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La sophrologie, créée dans les années 1960, associe respiration, relaxation et visualisation guidée."
     },
     {
       "q": "Quel type d'étirements doux pratiqués après une séance de sport permet de conserver sa souplesse ?",
@@ -448,7 +492,8 @@
         "Le gainage",
         "Le fractionné"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le stretching consiste à étirer doucement les muscles pour garder ou améliorer sa souplesse."
     },
     {
       "q": "Quelle technique de respiration abdominale lente aide à calmer rapidement le rythme cardiaque et le stress ?",
@@ -458,27 +503,30 @@
         "La respiration superficielle",
         "L'hyperventilation"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La cohérence cardiaque propose souvent 6 respirations par minute pendant 5 minutes, 3 fois par jour."
     },
     {
-      "q": "Comment appelle-t-on les courbatures douloureuses ressenties dans les muscles 24h à 48h après un effort intense ?",
+      "q": "Qu'est-ce qui provoque principalement les courbatures ressenties 24 à 48 h après un effort intense ?",
       "choices": [
         "Des claquages",
         "Des crampes instantanées",
         "Des micro-lésions musculaires",
         "Des entorses"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les courbatures viennent de micro-lésions des fibres musculaires et de l'inflammation qui les répare."
     },
     {
-      "q": "Quelle substance produite par les muscles lors d'un effort très intense sans oxygène provoque une sensation de brûlure ?",
+      "q": "Quelle substance produite par les muscles pendant un effort intense a longtemps été accusée, à tort, de causer les courbatures ?",
       "choices": [
         "L'acide citrique",
         "L'acide gastrique",
         "L'acide lactique",
         "L'acide urique"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le lactate est en fait évacué en une heure environ après l'effort : il n'explique pas les courbatures du lendemain."
     },
     {
       "q": "Quel art martial doux chinois pratiqué souvent en plein air consiste en des mouvements lents et fluides ?",
@@ -488,7 +536,8 @@
         "Le Judo",
         "Le Karate"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le tai-chi est pratiqué par des millions de Chinois, souvent le matin dans les parcs."
     },
     {
       "q": "Quel est l'élément minéral contenu dans l'eau et le lait indispensable pour la solidité des os et des dents ?",
@@ -498,7 +547,8 @@
         "Le potassium",
         "Le fer"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le corps contient environ 1 kg de calcium, dont 99 % se trouve dans les os et les dents."
     },
     {
       "q": "Quel minéral aide à lutter contre la fatigue nerveuse, les crampes musculaires et le stress ?",
@@ -508,7 +558,8 @@
         "Le sodium",
         "Le magnésium"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le magnésium intervient dans des centaines de réactions du corps, notamment la contraction musculaire."
     },
     {
       "q": "Quel médecin spécialisé s'occupe de la santé, du soin et des maladies de la peau ?",
@@ -518,7 +569,8 @@
         "Le cardiologue",
         "Le dermatologue"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le dermatologue soigne la peau, les cheveux et les ongles : acné, eczéma, grains de beauté…"
     },
     {
       "q": "Quel spécialiste s'occupe du diagnostic et du traitement des yeux et de la vision ?",
@@ -528,7 +580,8 @@
         "L'orthophoniste",
         "L'ophtalmologue"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "L'ophtalmologue est un médecin ; l'opticien, lui, fabrique et vend les lunettes."
     },
     {
       "q": "Comment s'appelle le médecin spécialiste des oreilles, du nez et de la gorge ?",
@@ -538,7 +591,8 @@
         "Le pneumologue",
         "Le rhumatologue"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'ORL soigne par exemple les otites, les sinusites et les problèmes d'audition."
     },
     {
       "q": "Quel est le symbole universel de la médecine représentant un serpent enroulé autour d'un bâton ?",
@@ -548,7 +602,8 @@
         "La croix rouge",
         "La coupe d'Hygie"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le bâton d'Esculape porte un seul serpent ; le caducée d'Hermès en a deux et des ailes, d'où des confusions."
     },
     {
       "q": "Comment s'appelle le serment traditionnel prêté par les nouveaux médecins avant d'exercer ?",
@@ -558,17 +613,19 @@
         "Le serment de Galien",
         "Le serment de Socrate"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le serment d'Hippocrate, médecin grec de l'Antiquité, engage notamment à soigner sans nuire."
     },
     {
-      "q": "Dans le film d'animation 'Il était une fois... la Vie', comment sont représentés les anticorps de défense ?",
+      "q": "Dans la série animée 'Il était une fois... la Vie', comment s'appelle le vieux savant à longue barbe blanche ?",
       "choices": [
-        "En petits chiens blancs",
-        "En petits vaisseaux volants qui lancent des briques/lasers",
-        "En ouvriers avec des casques",
-        "En petits policiers bleus"
+        "Maestro",
+        "Le Gros",
+        "Pierrot",
+        "Psi"
       ],
-      "correct": 1
+      "correct": 0,
+      "explication": "Maestro, le vieux sage à barbe blanche, apparaît dans toutes les séries « Il était une fois… » d'Albert Barillé."
     },
     {
       "q": "Pourquoi avons-nous la 'chair de poule' lorsqu'il fait froid ou que nous avons peur ?",
@@ -578,7 +635,8 @@
         "Le sang ne circule plus",
         "Les os se serrent"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La chair de poule est un reste de nos ancêtres poilus : les poils hérissés emprisonnaient une couche d'air isolante."
     },
     {
       "q": "Comment s'appelle l'empreinte unique laissée par le dessin des crêtes sur la pulpe des doigts ?",
@@ -588,7 +646,8 @@
         "L'empreinte palmaire",
         "Le dermo-dessin"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les empreintes digitales se forment avant la naissance et sont différentes même chez les vrais jumeaux."
     },
     {
       "q": "Quelle partie du corps humain n'a AUCUNE irrigation sanguine directe (l'oxygène vient de l'air) ?",
@@ -598,7 +657,8 @@
         "L'ongle",
         "La cornée de l'œil"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La cornée n'a pas de vaisseaux sanguins pour rester transparente : elle reçoit l'oxygène directement de l'air et des larmes."
     },
     {
       "q": "Comment appelle-t-on le réflexe incontrôlable qui nous fait sursauter quand on tape sous la rotule avec un petit marteau ?",
@@ -608,7 +668,8 @@
         "Le réflexe carpien",
         "Le réflexe rotulien"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le marteau étire le tendon sous la rotule ; la moelle épinière déclenche la contraction de la cuisse sans passer par le cerveau."
     },
     {
       "q": "Dans quel organe commence principalement la digestion chimique des aliments grâce à l'acide chlorhydrique ?",
@@ -618,7 +679,8 @@
         "L'intestin grêle",
         "L'estomac"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "L'estomac sécrète un suc très acide qui aide à décomposer les aliments et à tuer de nombreux microbes."
     },
     {
       "q": "Dans quelle partie du tube digestif longue de près de 6 mètres se produit l'absorption des nutriments dans le sang ?",
@@ -628,7 +690,8 @@
         "L'estomac",
         "Le duodénum"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'intestin grêle est tapissé de millions de villosités qui augmentent énormément la surface d'absorption."
     },
     {
       "q": "Quel sucre naturel présent dans les fruits apporte une énergie rapidement assimilable par le corps ?",
@@ -638,7 +701,8 @@
         "Le glucose",
         "Le maltose"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le fructose est le sucre des fruits et du miel ; le sucre de table (saccharose) est composé de glucose et de fructose."
     },
     {
       "q": "Quel sucre naturel est présent dans le lait et nécessite une enzyme spécifique (la lactase) pour être digéré ?",
@@ -648,7 +712,8 @@
         "Le fructose",
         "Le saccharose"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Beaucoup d'adultes produisent moins de lactase : c'est l'intolérance au lactose."
     },
     {
       "q": "Qu'est-ce que la 'microbiote intestinal' (autrefois appelée flore intestinale) ?",
@@ -658,7 +723,8 @@
         "Des milliards de bactéries bénéfiques vivant dans notre intestin",
         "Une couche de graisse protectrice"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le microbiote intestinal compte des dizaines de milliers de milliards de bactéries qui aident à digérer et protègent l'intestin."
     },
     {
       "q": "Quel groupe d'aliments (pain, riz, pâtes, pommes de terre) fournit des 'glucides complexes' pour l'énergie durable ?",
@@ -668,7 +734,8 @@
         "Les produits laitiers",
         "Les protéines"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les féculents libèrent leur énergie progressivement : ils sont la base des repas des sportifs d'endurance."
     },
     {
       "q": "Quel nutriment (présent dans la viande, le poisson, les œufs et les légumineuses) sert à construire les muscles ?",
@@ -678,7 +745,8 @@
         "Les protéines",
         "Les vitamines"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les protéines sont faites d'acides aminés, les briques qui servent à construire et réparer les tissus."
     },
     {
       "q": "Comment s'appelle l'excès de cholestérol 'déposé' dans les artères qui peut finir par les boucher ?",
@@ -688,7 +756,8 @@
         "La plaque d'athérome",
         "La thrombose veineuse"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La plaque d'athérome rétrécit les artères et peut provoquer un infarctus ou un AVC."
     },
     {
       "q": "Quelle boisson est la SEULE indispensable pour une hydratation optimale au quotidien ?",
@@ -698,7 +767,8 @@
         "La tisane sucrée",
         "Le jus de fruit"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'eau est la seule boisson indispensable ; les autres boissons apportent souvent du sucre en plus."
     },
     {
       "q": "Quel est le nom scientifique des 'graisses' contenues dans l'huile, le beurre et les oléagineux ?",
@@ -708,7 +778,8 @@
         "Les glucides",
         "Les minéraux"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les lipides apportent beaucoup d'énergie (9 kcal par gramme) et servent à fabriquer les cellules et certaines hormones."
     },
     {
       "q": "Quel petit organe lymphatique situé au fond de la gorge participe à la défense immunitaire des enfants ?",
@@ -718,7 +789,8 @@
         "Les amygdales",
         "Les ganglions"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les amygdales piègent les microbes qui entrent par la bouche et le nez ; elles peuvent s'enflammer : c'est l'angine."
     },
     {
       "q": "Quelle partie du cerveau contrôle la coordination des mouvements, l'équilibre et la posture ?",
@@ -728,7 +800,8 @@
         "Le tronc cérébral",
         "Le cortex frontal"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le cervelet, situé à l'arrière du cerveau, ajuste en permanence nos mouvements et notre équilibre."
     },
     {
       "q": "Comment appelle-t-on le battement régulier que l'on peut sentir en posant deux doigts sur le poignet ou le cou ?",
@@ -738,7 +811,8 @@
         "Le pouls",
         "Le souffle"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le pouls correspond à la pression du sang dans une artère à chaque battement du cœur."
     },
     {
       "q": "Quelle thérapie par le rire soutient que 'rire 15 minutes par jour' est excellent pour la santé et le cœur ?",
@@ -748,7 +822,8 @@
         "La rigolothérapie (ou gélotologie)",
         "La chromothérapie"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le rire libère des endorphines et détend les muscles ; la gélotologie est l'étude du rire."
     },
     {
       "q": "Quelle médecine douce utilise les huiles essentielles d'extraits de plantes pour le bien-être ?",
@@ -758,7 +833,8 @@
         "L'homéopathie",
         "La gemmothérapie"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'aromathérapie utilise des huiles essentielles, à manier avec prudence car certaines sont très puissantes."
     },
     {
       "q": "Dans la médecine traditionnelle chinoise, comment s'appelle l'énergie vitale qui circule le long des méridiens ?",
@@ -768,7 +844,8 @@
         "Le Prana",
         "Le Yin"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Selon la médecine chinoise, le Qi circule le long de méridiens ; ce concept n'a pas d'équivalent en anatomie moderne."
     },
     {
       "q": "Quelle pratique asiatique consiste à planter de très fines aiguilles sur des points précis du corps ?",
@@ -778,7 +855,8 @@
         "La réflexologie",
         "L'acupuncture"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "L'acupuncture est pratiquée en Chine depuis plus de 2 000 ans ; son efficacité reste discutée selon les troubles."
     },
     {
       "q": "Quel réflexe automatique nous empêche d'avaler un aliment de travers en fermant la voie respiratoire ?",
@@ -788,7 +866,8 @@
         "La contraction du pharynx",
         "Le réflexe nauséeux"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'épiglotte est un clapet qui se rabat sur la trachée quand on avale, pour envoyer les aliments vers l'œsophage."
     },
     {
       "q": "Comment s'appelle l'état dans lequel le corps maintient son équilibre interne (température, hydratation, pH) ?",
@@ -798,7 +877,8 @@
         "La biocénose",
         "L'homéostasie"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "L'homéostasie maintient l'équilibre du corps : on transpire quand il fait chaud, on frissonne quand il fait froid."
     },
     {
       "q": "Quel gaz toxique inodore et incolore produit par des appareils de chauffage défectueux est très dangereux ?",
@@ -808,7 +888,8 @@
         "Le méthane",
         "Le dioxyde de carbone (CO2)"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le monoxyde de carbone prend la place de l'oxygène dans le sang ; un détecteur permet d'éviter les intoxications."
     },
     {
       "q": "Comment s'appelle la réaction allergique saisonnière provoquée par les pollens des arbres et des graminées ?",
@@ -818,17 +899,19 @@
         "L'eczéma",
         "L'urticaire"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le rhume des foins est une réaction exagérée du système immunitaire contre des pollens pourtant inoffensifs."
     },
     {
-      "q": "Quel terme désavoue la croyance qu'un comprimé sans principe actif peut guérir grâce à la force de l'esprit ?",
+      "q": "Comment appelle-t-on l'amélioration ressentie par un patient qui prend un comprimé sans principe actif en croyant être soigné ?",
       "choices": [
         "L'effet rebond",
         "L'effet miroir",
         "L'effet nocebo",
         "L'effet placebo"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Placebo signifie « je plairai » en latin ; l'effet nocebo est l'inverse : des effets négatifs dus à l'inquiétude."
     },
     {
       "q": "Quel examen d'imagerie médicale utilise des rayons X pour visualiser les os cassés ?",
@@ -838,7 +921,8 @@
         "La radiographie (Radio)",
         "L'électrocardiogramme"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les rayons X, découverts par Wilhelm Röntgen en 1895, traversent les tissus mous mais sont arrêtés par les os."
     },
     {
       "q": "Quel examen utilise des ultrasons totalement indolores pour observer les bébés dans le ventre de leur mère ?",
@@ -848,7 +932,8 @@
         "La radiographie",
         "L'échographie"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "L'échographie envoie des ultrasons qui rebondissent sur les organes et forment une image, sans rayons."
     },
     {
       "q": "Comment s'appelle l'enregistrement de l'activité électrique du cœur sur une bande de papier ?",
@@ -858,7 +943,8 @@
         "Un électromyogramme",
         "Un électrocardiogramme (ECG)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "L'électrocardiogramme enregistre l'activité électrique du cœur grâce à des électrodes posées sur la peau."
     },
     {
       "q": "Quel os protège notre cerveau en formant une boîte solide au sommet du squelette ?",
@@ -868,7 +954,8 @@
         "La colonne vertébrale",
         "Le bassin"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le crâne est formé de plusieurs os soudés ; chez le bébé, les fontanelles sont encore souples."
     },
     {
       "q": "Combien de vertèbres composent la colonne vertébrale humaine en moyenne ?",
@@ -878,7 +965,8 @@
         "24 vertèbres",
         "12 vertèbres"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La colonne compte 33 vertèbres en comptant celles soudées du sacrum et du coccyx, dont 24 mobiles."
     },
     {
       "q": "Quel ensemble d'os souples protège le cœur et les poumons dans le torse ?",
@@ -888,7 +976,8 @@
         "Le bassin",
         "La ceinture scapulaire"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La cage thoracique est formée des côtes, du sternum et des vertèbres dorsales ; elle se soulève à chaque inspiration."
     },
     {
       "q": "Quel organe contractile pompe sans arrêt le sang dans tout le corps humain ?",
@@ -898,7 +987,8 @@
         "Le poumon",
         "Le cœur"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le cœur bat environ 100 000 fois par jour et pompe à peu près 7 000 litres de sang."
     },
     {
       "q": "Comment appelle-t-on le passage de l'air dans les poumons qui permet d'inspirer de l'oxygène et d'expirer du CO2 ?",
@@ -908,7 +998,8 @@
         "La respiration",
         "La filtration"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Un adulte respire au repos 12 à 20 fois par minute ; l'oxygène passe dans le sang au niveau des alvéoles."
     },
     {
       "q": "Quel canal musculaire transporte les aliments de la bouche vers l'estomac ?",
@@ -918,7 +1009,8 @@
         "Le pharynx",
         "L'œsophage"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Les muscles de l'œsophage poussent les aliments par ondulations : on peut même avaler la tête en bas."
     },
     {
       "q": "Comment s'appelle la boîte vocale située dans la gorge qui contient les cordes vocales ?",
@@ -928,7 +1020,8 @@
         "Le larynx",
         "La trachée"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le larynx abrite les cordes vocales ; sa saillie chez l'homme s'appelle la pomme d'Adam."
     },
     {
       "q": "Quel fluide produit par les glandes salivaires aide à humidifier les aliments pour faciliter la mastication ?",
@@ -938,7 +1031,8 @@
         "La bile",
         "Le suc gastrique"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les glandes salivaires produisent environ 1 litre de salive par jour, qui commence la digestion de l'amidon."
     },
     {
       "q": "Quel liquide amer jaune-vert est fabriqué par le foie pour aider à digérer les graisses ?",
@@ -948,7 +1042,8 @@
         "Le suc pancréatique",
         "La bile"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La bile est stockée dans la vésicule biliaire puis libérée dans l'intestin pour émulsionner les graisses."
     },
     {
       "q": "Comment appelle-t-on l'évacuation d'eau et de sels minéraux par les pores de la peau pour refroidir le corps ?",
@@ -958,7 +1053,8 @@
         "La chair de poule",
         "La desquamation"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "En s'évaporant, la sueur refroidit la peau ; on peut en perdre plusieurs litres par jour pendant un effort intense."
     },
     {
       "q": "Comment appelle-t-on le petit os plat situé à l'avant du genou (anciennement appelée rotule) ?",
@@ -968,7 +1064,8 @@
         "La clavicule",
         "La patella"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La nomenclature anatomique internationale a remplacé « rotule » par « patella », mais le mot courant reste rotule."
     },
     {
       "q": "Combien de paires de côtes composent la cage thoracique humaine chez l'homme et la femme ?",
@@ -978,7 +1075,8 @@
         "14 paires (28 côtes)",
         "10 paires (20 côtes)"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Hommes et femmes ont le même nombre de côtes : 12 paires, contrairement à une vieille croyance."
     },
     {
       "q": "Quel type de vaisseau sanguin ramène le sang pauvre en oxygène vers le cœur ?",
@@ -988,7 +1086,8 @@
         "Les capillaires",
         "Les lymphatiques"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les veines ramènent le sang vers le cœur ; leurs valvules empêchent le sang de redescendre dans les jambes."
     },
     {
       "q": "Quel type de vaisseau sanguin transporte le sang riche en oxygène du cœur vers les organes ?",
@@ -998,17 +1097,19 @@
         "Les artères",
         "Les veines"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "L'aorte, la plus grosse artère, part du cœur et distribue le sang oxygéné à tout le corps."
     },
     {
-      "q": "Comment s'appelle la couche transparente de la peau à la surface des yeux qu'on peut corriger avec des lentilles ?",
+      "q": "Comment s'appelle la membrane transparente à l'avant de l'œil, sur laquelle on pose les lentilles de contact ?",
       "choices": [
         "La rétine",
         "La sclérotique",
         "Le cristallin",
         "La cornée"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La cornée fait converger la lumière vers l'intérieur de l'œil ; on peut la remodeler au laser pour corriger la vue."
     },
     {
       "q": "Quelle est la principale fonction du gros intestin (côlon) à la fin de la digestion ?",
@@ -1018,7 +1119,8 @@
         "Réabsorber l'eau et former les selles",
         "Sécréter de l'insuline"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le côlon réabsorbe l'eau et abrite une grande partie du microbiote, avant l'évacuation des selles."
     },
     {
       "q": "Comment s'appelle l'état de fatigue extrême du corps et de l'esprit lié au surmenage professionnel ?",
@@ -1028,17 +1130,19 @@
         "Le burn-out",
         "Le surmenage passif"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le burn-out, ou syndrome d'épuisement professionnel, est reconnu par l'OMS comme un phénomène lié au travail."
     },
     {
-      "q": "Quel réflexe involuntary nous fait fermer brusquement les paupières quand un objet s'approche trop vite de nos yeux ?",
+      "q": "Quel réflexe nous fait fermer immédiatement les paupières lorsqu'on touche la surface de l'œil ?",
       "choices": [
-        "Le réflexe cornéen (ou clignement)",
+        "Le réflexe cornéen",
         "Le réflexe tarse",
         "Le réflexe pupillaire",
         "Le réflexe lacrymal"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le réflexe cornéen protège l'œil des poussières ; les médecins le testent pour évaluer certaines atteintes nerveuses."
     },
     {
       "q": "Quelle glande produit les larmes pour nettoyer et humidifier continuellement la surface de l'œil ?",
@@ -1048,7 +1152,8 @@
         "Les glandes sudoripares",
         "Les glandes sébacées"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les glandes lacrymales sont situées au-dessus de l'œil ; les larmes s'écoulent ensuite vers le nez."
     },
     {
       "q": "Quel est le nom du muscle respiratoire principal situé sous les poumons qui s'abaisse à chaque inspiration ?",
@@ -1058,7 +1163,8 @@
         "Le diaphragme",
         "Le trapèze"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le diaphragme se contracte et s'abaisse à l'inspiration, ce qui fait entrer l'air dans les poumons."
     }
   ]
 }

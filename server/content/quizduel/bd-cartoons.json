@@ -1,5 +1,6 @@
 {
   "name": "BD & Cartoons",
+  "icon": "💬",
   "tags": [
     "bd",
     "thème"
@@ -13,7 +14,8 @@
         "Tournesol",
         "Dupont"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le capitaine Haddock apparaît dans Le Crabe aux pinces d'or (1941) et devient vite le compagnon d'aventure inséparable de Tintin."
     },
     {
       "q": "Dans quelle région vivent Astérix et Obélix ?",
@@ -23,7 +25,8 @@
         "Rome",
         "Alésia"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Leur village résiste à l'envahisseur romain en Armorique, l'actuelle Bretagne, vers 50 av. J.-C."
     },
     {
       "q": "Quel studio a produit \"La Reine des Neiges\" ?",
@@ -33,7 +36,8 @@
         "DreamWorks",
         "Illumination"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Sorti en 2013, La Reine des neiges est un film des studios Disney, librement inspiré d'un conte d'Andersen."
     },
     {
       "q": "Comment s'appelle le chien de Tintin ?",
@@ -43,7 +47,8 @@
         "Rantanplan",
         "Snoopy"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Milou, fox-terrier blanc, accompagne Tintin dès sa première aventure, Tintin au pays des Soviets (1929)."
     },
     {
       "q": "Comment s'appelle le petit chien d'Obélix ?",
@@ -53,7 +58,8 @@
         "Pif",
         "Rantanplan"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Idéfix apparaît dans Le Tour de Gaule d'Astérix (1963) ; il hurle quand on abat un arbre."
     },
     {
       "q": "Qui est le créateur de Tintin ?",
@@ -63,7 +69,8 @@
         "André Franquin",
         "Morris"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Hergé, de son vrai nom Georges Remi : ses initiales R.G. inversées se prononcent « Hergé »."
     },
     {
       "q": "Quel cow-boy « tire plus vite que son ombre » ?",
@@ -73,7 +80,8 @@
         "Buffalo Bill",
         "Jolly Jumper"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Créé par Morris en 1946, puis scénarisé par Goscinny, Lucky Luke est plus rapide que son ombre au pistolet."
     },
     {
       "q": "Qui dirige le village des Schtroumpfs ?",
@@ -83,7 +91,8 @@
         "Le Schtroumpf à lunettes",
         "La Schtroumpfette"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Grand Schtroumpf, reconnaissable à son bonnet et son pantalon rouges, a 542 ans."
     },
     {
       "q": "Quel employé gaffeur a été créé par Franquin ?",
@@ -93,7 +102,8 @@
         "Achille Talon",
         "Boule"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Gaston Lagaffe, apparu en 1957 dans le journal Spirou, multiplie les catastrophes à la rédaction."
     },
     {
       "q": "Comment s'appelle le maître de Garfield ?",
@@ -103,7 +113,8 @@
         "Nermal",
         "Arlene"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Jon Arbuckle est le maître du chat paresseux et gourmand créé par Jim Davis en 1978."
     },
     {
       "q": "Dans Les Simpson, comment s'appelle le père de famille ?",
@@ -113,7 +124,8 @@
         "Ned",
         "Abraham"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Homer Simpson, père de Bart, Lisa et Maggie, travaille à la centrale nucléaire de Springfield."
     },
     {
       "q": "Quel super-héros est l'alter ego de Peter Parker ?",
@@ -123,7 +135,8 @@
         "Superman",
         "Iron Man"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Mordu par une araignée radioactive, l'étudiant Peter Parker devient Spider-Man (Marvel, 1962)."
     },
     {
       "q": "Quelle ville Batman protège-t-il ?",
@@ -133,7 +146,8 @@
         "Star City",
         "Central City"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Gotham City est la ville fictive, sombre et corrompue, où Bruce Wayne combat le crime."
     },
     {
       "q": "Dans Astérix, qui prépare la potion magique ?",
@@ -143,7 +157,8 @@
         "Assurancetourix",
         "Agecanonix"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le druide Panoramix connaît seul la recette de la potion magique ; Obélix est tombé dedans quand il était petit."
     },
     {
       "q": "Quels frères bandits Lucky Luke poursuit-il sans cesse ?",
@@ -153,7 +168,8 @@
         "Les Pieds Nickelés",
         "Les Bidochon"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Joe, William, Jack et Averell Dalton, rangés du plus petit au plus grand, s'évadent sans cesse."
     }
   ]
 }

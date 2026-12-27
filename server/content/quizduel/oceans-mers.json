@@ -1,5 +1,6 @@
 {
   "name": "Océans & Mers",
+  "icon": "🌊",
   "tags": [
     "océan",
     "thème",
@@ -17,7 +18,8 @@
         "L'océan Indien",
         "L'océan Arctique"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Pacifique couvre environ 165 millions de km², plus que toutes les terres émergées réunies."
     },
     {
       "q": "Quel est le plus grand animal marin et terrestre confondu ?",
@@ -27,7 +29,8 @@
         "L'éléphant d'Afrique",
         "Le cachalot"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La baleine bleue peut dépasser 30 m et 150 tonnes : c'est le plus grand animal ayant jamais vécu."
     },
     {
       "q": "Quel est le point le plus profond connu des océans ?",
@@ -37,7 +40,8 @@
         "Le Grand Trou bleu",
         "La fosse des Tonga"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le point le plus profond, Challenger Deep, descend à environ 11 000 m sous la surface."
     },
     {
       "q": "Quel océan borde la côte ouest de l'Amérique du Sud ?",
@@ -47,7 +51,8 @@
         "L'océan Indien",
         "L'océan Austral"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Pacifique borde le Chili, le Pérou, l'Équateur et la Colombie."
     },
     {
       "q": "Quelle mer borde Marseille, Barcelone et Alger ?",
@@ -57,7 +62,8 @@
         "La mer Adriatique",
         "L'océan Atlantique"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La Méditerranée est presque fermée : elle communique avec l'Atlantique par le détroit de Gibraltar."
     },
     {
       "q": "Quel animal marin possède huit bras ?",
@@ -67,7 +73,8 @@
         "La méduse",
         "Le homard"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La pieuvre a huit bras couverts de ventouses ; chaque bras possède une partie de son système nerveux."
     },
     {
       "q": "Quel animal est surnommé la licorne des mers ?",
@@ -77,7 +84,8 @@
         "Le béluga",
         "L'espadon"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La longue « corne » du narval est une dent torsadée qui peut mesurer près de 3 m."
     },
     {
       "q": "Quel courant marin chaud influence le climat de l'Europe de l'Ouest ?",
@@ -87,7 +95,8 @@
         "Le courant de Humboldt",
         "Le Kuroshio"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Gulf Stream emporte les eaux chaudes du golfe du Mexique jusqu'aux côtes européennes."
     },
     {
       "q": "Quel phénomène climatique du Pacifique perturbe les températures mondiales ?",
@@ -97,7 +106,8 @@
         "Le blizzard",
         "Le mistral"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "El Niño, qui revient tous les 2 à 7 ans, réchauffe le Pacifique et dérègle la météo de toute la planète."
     },
     {
       "q": "Quel astre influence fortement les marées ?",
@@ -107,7 +117,8 @@
         "Mars",
         "Jupiter"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'attraction de la Lune soulève les océans ; le Soleil joue aussi, mais deux fois moins."
     },
     {
       "q": "Quel océan entoure le pôle Nord ?",
@@ -117,7 +128,8 @@
         "L'océan Indien",
         "L'océan Atlantique"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'océan Arctique est le plus petit des océans ; sa banquise fond de plus en plus en été."
     },
     {
       "q": "Quel océan entoure l'Antarctique ?",
@@ -127,7 +139,8 @@
         "L'océan Indien",
         "La mer de Béring"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'océan Austral, autour de l'Antarctique, est parcouru par le plus puissant courant marin du monde."
     },
     {
       "q": "Quelle mer est connue pour sa forte salinité ?",
@@ -137,17 +150,19 @@
         "La mer du Nord",
         "La mer Blanche"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La mer Morte contient environ dix fois plus de sel que l'océan : on y flotte sans effort."
     },
     {
-      "q": "Quelle mer sépare l'Europe du Nord des pays baltes ?",
+      "q": "Quelle mer borde la Suède, la Finlande et les pays baltes ?",
       "choices": [
         "La mer Baltique",
         "La mer Noire",
         "La mer Égée",
         "La mer d'Irlande"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La mer Baltique est peu salée, car elle reçoit beaucoup d'eau douce des fleuves."
     },
     {
       "q": "Quelle mer se trouve entre l'Afrique du Nord-Est et la péninsule arabique ?",
@@ -157,7 +172,8 @@
         "Le golfe Persique",
         "La mer Caspienne"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La mer Rouge doit peut-être son nom à des algues rougeâtres ; elle est réputée pour ses coraux."
     },
     {
       "q": "Quelle mer est reliée à la Méditerranée par les détroits turcs ?",
@@ -167,7 +183,8 @@
         "La mer d'Aral",
         "La mer Morte"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La mer Noire communique avec la Méditerranée par le Bosphore et les Dardanelles."
     },
     {
       "q": "Quel animal marin peut produire des perles ?",
@@ -177,7 +194,8 @@
         "Le homard",
         "L'étoile de mer"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La perle se forme quand l'huître enrobe de nacre un corps étranger qui l'irrite."
     },
     {
       "q": "Quel animal marin a souvent cinq bras ?",
@@ -187,7 +205,8 @@
         "L'oursin",
         "Le crabe"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'étoile de mer peut régénérer un bras perdu ; certaines espèces en ont plus de vingt."
     },
     {
       "q": "Quel animal est aussi appelé cheval de mer ?",
@@ -197,7 +216,8 @@
         "L'espadon",
         "Le dauphin"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Chez l'hippocampe, c'est le mâle qui porte les œufs dans sa poche et « accouche » des petits."
     },
     {
       "q": "Quel requin est le plus grand poisson vivant ?",
@@ -207,7 +227,8 @@
         "Le requin-pèlerin",
         "Le requin-tigre"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le requin-baleine peut dépasser 12 m, mais il se nourrit de plancton et est inoffensif."
     },
     {
       "q": "Quelle baleine est connue pour ses chants complexes ?",
@@ -217,7 +238,8 @@
         "L'orque",
         "Le narval"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les chants des baleines à bosse peuvent durer des heures et évoluent d'une année à l'autre."
     },
     {
       "q": "Quel mammifère marin peut dormir avec une moitié du cerveau active ?",
@@ -227,7 +249,8 @@
         "La pieuvre",
         "Le homard"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le dauphin endort une moitié de son cerveau à la fois, pour continuer à respirer et à surveiller."
     },
     {
       "q": "Quel crustacé est célèbre pour ses grosses pinces ?",
@@ -237,7 +260,8 @@
         "Le krill",
         "La langouste"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les deux pinces du homard sont différentes : l'une broie, l'autre coupe."
     },
     {
       "q": "Quel crustacé marche souvent de côté ?",
@@ -247,7 +271,8 @@
         "La crevette",
         "La langouste"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La forme de ses pattes permet au crabe de se déplacer plus facilement de côté."
     },
     {
       "q": "Quel animal marin transparent peut piquer avec ses tentacules ?",
@@ -257,7 +282,8 @@
         "La pieuvre",
         "L'hippocampe"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les tentacules de la méduse portent des cellules urticantes ; certaines espèces sont mortelles."
     },
     {
       "q": "Quel poisson orange et blanc est célèbre grâce à Nemo ?",
@@ -267,7 +293,8 @@
         "Le poisson-lune",
         "Le poisson-ange"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le poisson-clown vit protégé dans une anémone de mer, dont il supporte les piqûres."
     },
     {
       "q": "Quel écosystème marin est formé par de nombreux coraux ?",
@@ -277,7 +304,8 @@
         "Un herbier marin",
         "Une banquise"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Un récif corallien est construit par de minuscules animaux, les polypes, qui fabriquent un squelette calcaire."
     },
     {
       "q": "Quel phénomène fait perdre leurs couleurs aux coraux ?",
@@ -287,7 +315,8 @@
         "La marée rouge",
         "L'eutrophisation"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Quand l'eau est trop chaude, le corail expulse les algues qui le colorent et le nourrissent."
     },
     {
       "q": "Quelle forêt côtière tropicale pousse dans l'eau salée ?",
@@ -297,7 +326,8 @@
         "La savane",
         "La taïga"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les mangroves protègent les côtes des tempêtes et servent de nurserie aux poissons."
     },
     {
       "q": "Quelle prairie sous-marine sert de refuge à de nombreuses espèces ?",
@@ -307,7 +337,8 @@
         "La banquise",
         "Le récif corallien"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les herbiers de posidonie de Méditerranée stockent beaucoup de carbone et abritent de nombreux animaux."
     },
     {
       "q": "Quel organisme microscopique marin produit beaucoup d'oxygène ?",
@@ -317,7 +348,8 @@
         "Le krill",
         "Le corail"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le phytoplancton produit une grande partie de l'oxygène que nous respirons."
     },
     {
       "q": "Comment s'appellent les lames cornées qui permettent à certaines baleines de filtrer le krill ?",
@@ -327,7 +359,8 @@
         "Les nageoires",
         "Les évents"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les fanons sont faits de kératine, comme nos ongles ; les baleines filtrent l'eau à travers eux."
     },
     {
       "q": "Quelle baleine à dents chasse notamment des calmars géants ?",
@@ -337,7 +370,8 @@
         "Le béluga",
         "Le narval"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le cachalot plonge à plus de 1 000 m de profondeur pour chasser les calmars géants."
     },
     {
       "q": "Quel reptile marin revient pondre sur les plages ?",
@@ -347,7 +381,8 @@
         "Le phoque",
         "L'otarie"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les tortues femelles reviennent souvent pondre sur la plage où elles sont nées."
     },
     {
       "q": "Quelle tortue marine se nourrit souvent de méduses ?",
@@ -357,7 +392,8 @@
         "La tortue d'Hermann",
         "La tortue géante des Galápagos"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La tortue luth, la plus grande des tortues, peut dépasser 2 m ; elle confond parfois les sacs plastiques avec des méduses."
     },
     {
       "q": "Quel animal marin est parfois appelé vache de mer ?",
@@ -367,7 +403,8 @@
         "Le phoque",
         "L'otarie"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le lamantin, herbivore paisible, broute les plantes des eaux tropicales."
     },
     {
       "q": "Quel sirénien marin est proche du lamantin ?",
@@ -377,7 +414,8 @@
         "Le béluga",
         "Le phoque moine"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le dugong vit dans l'océan Indien et le Pacifique ; il aurait inspiré les légendes de sirènes."
     },
     {
       "q": "Quel oiseau marin a un bec coloré dans l'Atlantique Nord ?",
@@ -387,7 +425,8 @@
         "Le cormoran",
         "Le fou de Bassan"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le macareux moine, avec son bec orange, niche en colonies sur les falaises."
     },
     {
       "q": "Quel oiseau marin plane sur de très longues distances ?",
@@ -397,7 +436,8 @@
         "Le macareux",
         "Le pélican"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'albatros hurleur a la plus grande envergure des oiseaux, plus de 3 m ; il plane pendant des heures."
     },
     {
       "q": "Quel oiseau plongeur noir et blanc vit surtout dans l'hémisphère Sud ?",
@@ -407,7 +447,8 @@
         "Le macareux",
         "Le cormoran"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le manchot ne vole pas, mais il nage très vite ; on le confond souvent avec le pingouin, qui vole."
     },
     {
       "q": "Quel mollusque possède une coquille en spirale célèbre ?",
@@ -417,7 +458,8 @@
         "La moule",
         "La coquille Saint-Jacques"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le nautile est un mollusque très ancien ; sa coquille est divisée en chambres remplies de gaz."
     },
     {
       "q": "Quel animal marin projette de l'encre pour se défendre ?",
@@ -427,7 +469,8 @@
         "Le crabe",
         "L'étoile de mer"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'encre du calmar forme un nuage qui trouble la vue des prédateurs le temps de s'enfuir."
     },
     {
       "q": "Quel autre nom donne-t-on souvent au poulpe ?",
@@ -437,7 +480,8 @@
         "La seiche",
         "Le nautile"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Poulpe et pieuvre désignent le même animal ; « pieuvre » a été popularisé par Victor Hugo."
     },
     {
       "q": "Quel poisson plat se pose souvent sur le sable ?",
@@ -447,7 +491,8 @@
         "Le maquereau",
         "Le requin"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La sole est un poisson plat : ses deux yeux se trouvent du même côté de la tête."
     },
     {
       "q": "Quel paquebot a sombré en 1912 après avoir heurté un iceberg ?",
@@ -457,7 +502,8 @@
         "Le Queen Mary",
         "Le Normandie"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Titanic a coulé dans la nuit du 14 au 15 avril 1912 lors de son voyage inaugural."
     },
     {
       "q": "Quel explorateur français est associé au navire Calypso ?",
@@ -467,7 +513,8 @@
         "Paul-Émile Victor",
         "Alain Bombard"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La Calypso, ancien dragueur de mines, a servi de navire d'exploration au commandant Cousteau."
     },
     {
       "q": "Quel engin permet d'explorer les grandes profondeurs ?",
@@ -477,7 +524,8 @@
         "Un catamaran",
         "Un chalutier"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le bathyscaphe, inventé par Auguste Piccard, résiste aux énormes pressions des profondeurs."
     },
     {
       "q": "Quel submersible a atteint la fosse des Mariannes en 1960 ?",
@@ -487,7 +535,8 @@
         "La Calypso",
         "Le Pourquoi-Pas ?"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Jacques Piccard et Don Walsh ont atteint le fond de la fosse des Mariannes à bord du Trieste le 23 janvier 1960."
     },
     {
       "q": "Comment appelle-t-on les zones océaniques très profondes ?",
@@ -497,7 +546,8 @@
         "Les plateaux continentaux",
         "Les lagons"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Dans les abysses, il fait noir, froid et la pression est énorme ; pourtant la vie y est présente."
     },
     {
       "q": "Quel poisson abyssal utilise un leurre lumineux ?",
@@ -507,7 +557,8 @@
         "Le barracuda",
         "Le mérou"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La baudroie abyssale attire ses proies avec une petite lanterne lumineuse au bout d'un filament."
     },
     {
       "q": "Quel phénomène permet à certains animaux marins de produire de la lumière ?",
@@ -517,7 +568,8 @@
         "L'écholocation",
         "Le mimétisme"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les lucioles, certains champignons et de nombreux animaux marins produisent de la lumière par réaction chimique."
     },
     {
       "q": "Quel poisson des abysses a des crocs si longs qu'ils ne tiennent pas dans sa bouche ?",
@@ -527,7 +579,8 @@
         "Le barracuda",
         "Le poisson-chat"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le poisson-vipère des abysses attire ses proies grâce à des organes lumineux."
     },
     {
       "q": "Quel poisson gélatineux est appelé blobfish en anglais ?",
@@ -537,7 +590,8 @@
         "Le poisson-lune",
         "La baudroie"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le poisson-goutte paraît mou et triste hors de l'eau ; dans les profondeurs, il a une forme normale."
     },
     {
       "q": "Quel requin au museau étrange est surnommé requin gobelin ?",
@@ -547,7 +601,8 @@
         "Le requin-tigre",
         "Le requin-taupe"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le requin-lutin peut projeter sa mâchoire vers l'avant pour attraper ses proies."
     },
     {
       "q": "Quel instrument indique le nord en mer ?",
@@ -557,7 +612,8 @@
         "L'anémomètre",
         "Le sextant"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La boussole était utilisée par les marins chinois dès le XIe siècle."
     },
     {
       "q": "Quel instrument permettait de déterminer la latitude avec les astres ?",
@@ -567,7 +623,8 @@
         "Le baromètre",
         "La longue-vue"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le sextant mesure la hauteur d'un astre au-dessus de l'horizon pour calculer sa position."
     },
     {
       "q": "Quel système moderne donne une position par satellite ?",
@@ -577,7 +634,8 @@
         "Le sonar",
         "Le loch"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le GPS a révolutionné la navigation : il donne la position à quelques mètres près."
     },
     {
       "q": "Comment appelle-t-on la gauche d'un navire en regardant vers l'avant ?",
@@ -587,7 +645,8 @@
         "La proue",
         "La poupe"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Astuce pour s'en souvenir : « bâbord » contient un a, comme « gauche » ; « tribord » contient un i, comme « droite »."
     },
     {
       "q": "Comment appelle-t-on la droite d'un navire en regardant vers l'avant ?",
@@ -597,7 +656,8 @@
         "La proue",
         "La poupe"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Tribord est le côté droit du bateau ; la nuit, il est signalé par un feu vert."
     },
     {
       "q": "Comment appelle-t-on l'avant d'un bateau ?",
@@ -607,7 +667,8 @@
         "Le pont",
         "La quille"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La proue fend les vagues ; on y plaçait autrefois des figures de proue sculptées."
     },
     {
       "q": "Comment appelle-t-on l'arrière d'un bateau ?",
@@ -617,7 +678,8 @@
         "La quille",
         "Le mât"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La poupe porte souvent le nom du bateau et son port d'attache."
     },
     {
       "q": "Quel appareil utilise le son pour détecter sous l'eau ?",
@@ -627,7 +689,8 @@
         "Le périscope",
         "Le baromètre"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le sonar envoie des ondes sonores et écoute leur écho pour repérer le fond, les poissons ou les sous-marins."
     },
     {
       "q": "Quel élément sert principalement à diriger un navire ?",
@@ -637,7 +700,8 @@
         "La quille",
         "Le mât"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le gouvernail, placé à l'arrière, est manœuvré par la barre ou la roue."
     },
     {
       "q": "Quel objet maintient un bateau en place au fond ?",
@@ -647,7 +711,8 @@
         "La bouée",
         "Le cabestan"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'ancre s'accroche au fond grâce à ses pattes ; on la relie au bateau par une chaîne."
     },
     {
       "q": "Quelle mer est célèbre pour les récits de pirates ?",
@@ -657,7 +722,8 @@
         "La mer du Nord",
         "La mer Caspienne"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Aux XVIIe et XVIIIe siècles, les pirates attaquaient les navires chargés d'or et de marchandises dans les Caraïbes."
     },
     {
       "q": "Quel pirate est connu sous le nom de Barbe Noire ?",
@@ -667,7 +733,8 @@
         "Henry Morgan",
         "Jack Rackham"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Barbe Noire, Edward Teach, allumait des mèches dans sa barbe pour terrifier ses adversaires."
     },
     {
       "q": "Quel pavillon pirate est représenté par une tête de mort ?",
@@ -677,7 +744,8 @@
         "Le drapeau à damier",
         "L'Union Jack"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Jolly Roger, drapeau noir à tête de mort et tibias croisés, était hissé pour faire peur aux équipages."
     },
     {
       "q": "Quel explorateur est associé au tour du monde commencé en 1519 ?",
@@ -687,7 +755,8 @@
         "Vasco de Gama",
         "James Cook"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Magellan est mort aux Philippines ; Elcano a terminé le premier tour du monde en 1522."
     },
     {
       "q": "Quel navigateur a exploré le Pacifique au XVIIIe siècle ?",
@@ -697,7 +766,8 @@
         "Jacques Cartier",
         "Marco Polo"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "James Cook a exploré la Nouvelle-Zélande, l'Australie et Hawaï, où il a été tué en 1779."
     },
     {
       "q": "Quel canal relie la Méditerranée à la mer Rouge ?",
@@ -707,7 +777,8 @@
         "Le canal de Corinthe",
         "Le canal du Midi"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le canal de Suez, inauguré en 1869, évite aux navires de contourner l'Afrique."
     },
     {
       "q": "Quel canal relie Atlantique et Pacifique en Amérique centrale ?",
@@ -717,7 +788,8 @@
         "Le canal de Kiel",
         "Le détroit de Magellan"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le canal de Panama, ouvert en 1914, utilise des écluses pour faire franchir l'isthme aux navires."
     },
     {
       "q": "Quel détroit sépare l'Espagne du Maroc ?",
@@ -727,7 +799,8 @@
         "Le Bosphore",
         "Le pas de Calais"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le détroit de Gibraltar ne mesure qu'environ 14 km de large à son point le plus étroit."
     },
     {
       "q": "Quel détroit sépare l'Asie de l'Amérique du Nord ?",
@@ -737,7 +810,8 @@
         "Le détroit de Magellan",
         "Le détroit d'Ormuz"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le détroit de Béring sépare la Russie de l'Alaska d'environ 82 km."
     },
     {
       "q": "Quelle mer intérieure est un immense lac salé ?",
@@ -747,7 +821,8 @@
         "La mer Baltique",
         "La mer d'Irlande"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La mer Caspienne est le plus grand lac du monde ; son eau est légèrement salée."
     },
     {
       "q": "Quel océan se situe entre l'Afrique, l'Asie et l'Australie ?",
@@ -757,7 +832,8 @@
         "L'océan Pacifique",
         "L'océan Arctique"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'océan Indien est le plus chaud des océans ; il baigne Madagascar et l'Inde."
     },
     {
       "q": "Quel océan sépare l'Europe de l'Amérique du Nord ?",
@@ -767,7 +843,8 @@
         "L'océan Indien",
         "L'océan Arctique"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'océan Atlantique s'élargit de quelques centimètres chaque année à cause de la tectonique des plaques."
     },
     {
       "q": "Quelle mer est connue pour les Cyclades ?",
@@ -777,7 +854,8 @@
         "La mer Tyrrhénienne",
         "La mer Ionienne"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La mer Égée compte des milliers d'îles, dont Santorin et Mykonos dans les Cyclades."
     },
     {
       "q": "Quelle mer borde Dunkerque ?",
@@ -787,7 +865,8 @@
         "La mer d'Irlande",
         "La mer Celtique"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La mer du Nord borde la France, la Belgique, les Pays-Bas, l'Allemagne, le Danemark, la Norvège et le Royaume-Uni."
     },
     {
       "q": "Quelle vague géante peut suivre un séisme sous-marin ?",
@@ -797,7 +876,8 @@
         "Une marée d'équinoxe",
         "Un geyser"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "En pleine mer, un tsunami se déplace à plus de 700 km/h ; il grossit en approchant des côtes."
     },
     {
       "q": "Quel nom donne-t-on à une tempête tropicale de l'Atlantique Nord ?",
@@ -807,7 +887,8 @@
         "Une mousson",
         "Un blizzard"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Ouragan, typhon et cyclone désignent le même phénomène selon l'océan où il se forme."
     },
     {
       "q": "Quel nom donne-t-on à une tempête tropicale du Pacifique nord-ouest ?",
@@ -817,7 +898,8 @@
         "Une tornade",
         "Un mistral"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le typhon se forme dans le Pacifique nord-ouest et touche souvent le Japon, les Philippines et la Chine."
     },
     {
       "q": "Comment appelle-t-on les vagues régulières venant du large ?",
@@ -827,7 +909,8 @@
         "Le mascaret",
         "L'étale"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La houle est produite par des vents lointains ; elle peut voyager sur des milliers de kilomètres."
     },
     {
       "q": "Quel espace marin calme est séparé de l'océan par un récif ?",
@@ -837,7 +920,8 @@
         "Un estuaire",
         "Un delta"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le lagon est protégé par un récif ; Bora-Bora en Polynésie française est célèbre pour le sien."
     },
     {
       "q": "Quelle zone de déchets plastiques est célèbre dans le Pacifique Nord ?",
@@ -847,7 +931,8 @@
         "La fosse des Mariannes",
         "Le courant de Humboldt"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Ce vortex de déchets, concentré par les courants, couvre environ trois fois la superficie de la France."
     },
     {
       "q": "Comment appelle-t-on les fragments de plastique de moins de 5 mm qui polluent les océans ?",
@@ -857,7 +942,8 @@
         "Les polymères",
         "Les sédiments"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les microplastiques viennent des déchets fragmentés, des pneus et des fibres textiles synthétiques."
     },
     {
       "q": "Quel petit crustacé nourrit beaucoup de baleines ?",
@@ -867,7 +953,8 @@
         "Le crabe",
         "La langouste"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le krill, petit crustacé semblable à une crevette, forme des essaims géants dans l'océan Austral."
     },
     {
       "q": "Quel poisson remonte les rivières pour se reproduire ?",
@@ -877,7 +964,8 @@
         "La sardine",
         "Le maquereau"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le saumon retrouve la rivière où il est né grâce à son odorat ; il remonte même les cascades."
     },
     {
       "q": "Quel poisson devient de la morue lorsqu'il est salé et séché ?",
@@ -887,7 +975,8 @@
         "Le hareng",
         "Le lieu noir"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La morue salée et séchée s'appelle le stockfisch ou la morue ; fraîche, on l'appelle cabillaud."
     },
     {
       "q": "Quel poisson gras vit en bancs et se vend souvent en boîte ?",
@@ -897,7 +986,8 @@
         "Le requin",
         "Le turbot"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La sardine vit en bancs de milliers d'individus ; les boîtes de sardines sont une spécialité bretonne."
     },
     {
       "q": "Quel poisson est très utilisé dans les sushis ?",
@@ -907,7 +997,8 @@
         "La carpe",
         "Le brochet"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le thon rouge peut dépasser 300 kg ; il a été surpêché pour les sushis et sashimis."
     },
     {
       "q": "Quel coquillage s'accroche souvent aux rochers ?",
@@ -917,7 +1008,8 @@
         "L'étoile de mer",
         "La crevette"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La moule s'accroche aux rochers grâce à des filaments solides, le byssus."
     },
     {
       "q": "Quel animal marin couvert de piquants vit sur les rochers ?",
@@ -927,7 +1019,8 @@
         "L'anémone de mer",
         "La moule"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les piquants de l'oursin lui servent à se protéger et à se déplacer ; on mange ses gonades orange."
     },
     {
       "q": "Quel animal marin change couleur et texture pour se camoufler ?",
@@ -937,7 +1030,8 @@
         "Le crabe",
         "La méduse"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La seiche change de couleur en quelques fractions de seconde grâce à des cellules pigmentées, les chromatophores."
     },
     {
       "q": "Quelle grande raie peut atteindre plusieurs mètres d'envergure ?",
@@ -947,7 +1041,8 @@
         "L'espadon",
         "Le requin-marteau"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La raie manta peut atteindre 7 m d'envergure ; elle se nourrit de plancton."
     },
     {
       "q": "Quel requin a une tête en forme de marteau ?",
@@ -957,7 +1052,8 @@
         "Le requin-baleine",
         "Le requin-pèlerin"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La tête en marteau, avec ses yeux écartés, aide ce requin à repérer ses proies."
     },
     {
       "q": "Quel requin est rendu célèbre par Les Dents de la mer ?",
@@ -967,7 +1063,8 @@
         "Le requin-marteau",
         "Le requin-baleine"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les Dents de la mer (1975), de Steven Spielberg, a donné une image terrifiante, et injuste, du grand requin blanc."
     },
     {
       "q": "Quel mammifère marin à longues défenses vit souvent sur la banquise ?",
@@ -977,7 +1074,8 @@
         "L'éléphant de mer",
         "Le lamantin"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le morse utilise ses défenses pour se hisser sur la glace et se défendre."
     },
     {
       "q": "Quel mammifère marin utilise des pierres pour ouvrir des coquillages ?",
@@ -987,7 +1085,8 @@
         "Le phoque",
         "Le morse"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La loutre de mer flotte sur le dos et casse les coquillages avec un caillou posé sur son ventre."
     },
     {
       "q": "Quel phoque antarctique chasse notamment les manchots ?",
@@ -997,7 +1096,8 @@
         "Le morse",
         "Le phoque gris"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le phoque léopard est un redoutable prédateur de l'Antarctique."
     },
     {
       "q": "Quel requin des eaux arctiques est le vertébré connu qui vit le plus longtemps (plusieurs siècles) ?",
@@ -1007,7 +1107,8 @@
         "Le grand requin blanc",
         "Le requin-marteau"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le requin du Groenland vivrait au moins 270 ans, peut-être jusqu'à 400 ans."
     }
   ]
 }

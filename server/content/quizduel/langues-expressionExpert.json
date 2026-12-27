@@ -1,5 +1,6 @@
 {
   "name": "Langues & Expressions (expert)",
+  "icon": "📜",
   "tags": [
     "langues",
     "thème",
@@ -19,7 +20,8 @@
         "Tlemcen",
         "Constantine"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Au Moyen Âge, Béjaïa (Bougie en français) exportait de la cire d'abeille utilisée pour fabriquer des chandelles."
     },
     {
       "q": "Quel mot arabe, à l'origine lié à une poudre d'antimoine, a donné le mot français « alcool » ?",
@@ -29,7 +31,8 @@
         "Al-qāmūs",
         "Al-kīmiyā'"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Al-kuḥl désignait une fine poudre de khôl ; les alchimistes ont étendu le mot à l'« esprit » extrait par distillation."
     },
     {
       "q": "Le mot « ghetto » est historiquement associé à quelle ville italienne ?",
@@ -39,7 +42,8 @@
         "Rome",
         "Gênes"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le premier ghetto a été créé à Venise en 1516, dans un quartier où se trouvait une fonderie (« getto »)."
     },
     {
       "q": "Le mot « pyjama » s'est diffusé en français via l'anglais, mais vient à l'origine de quelle aire linguistique ?",
@@ -49,7 +53,8 @@
         "Celtique",
         "Germanique"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le mot vient du persan « pāy-jāma », « vêtement de jambe » ; les Britanniques l'ont rapporté d'Inde."
     },
     {
       "q": "Quel mot français vient du latin « tripalium », souvent présenté comme un instrument de contrainte ou de torture ?",
@@ -59,7 +64,8 @@
         "Tripot",
         "Tribulation"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le lien entre « travail » et le tripalium, un instrument à trois pieux, est l'étymologie classique, aujourd'hui discutée."
     },
     {
       "q": "Le mot « barbecue » vient probablement d'un mot arawak passé par l'espagnol. Lequel ?",
@@ -69,7 +75,8 @@
         "Bacalao",
         "Barbacana"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les Arawaks des Caraïbes appelaient barbacoa une claie de bois servant à griller ou fumer la viande."
     },
     {
       "q": "Quel verbe signifie parler une langue de façon incompréhensible ou mal articulée ?",
@@ -79,7 +86,8 @@
         "Ergoter",
         "Rabâcher"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Baragouiner » viendrait du breton « bara » (pain) et « gwin » (vin), mots entendus par les soldats français."
     },
     {
       "q": "Quel mot français vient de l'italien « bussola », petite boîte, et désigne un instrument de navigation ?",
@@ -89,7 +97,8 @@
         "Balise",
         "Sextant"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La bussola italienne était la petite boîte contenant l'aiguille aimantée."
     },
     {
       "q": "Quel terme désigne un mot dont deux sens sont opposés selon le contexte, comme « hôte » ?",
@@ -99,7 +108,8 @@
         "Antonyme",
         "Palindrome"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Hôte » désigne à la fois celui qui reçoit et celui qui est reçu ; « louer » en est un autre exemple."
     },
     {
       "q": "Comment appelle-t-on la disparition d'un son à l'intérieur d'un mot ?",
@@ -109,7 +119,8 @@
         "Aphérèse",
         "Élision"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Exemple de syncope : « samedi » vient de « sambati dies », dont des sons ont disparu au milieu."
     },
     {
       "q": "Comment appelle-t-on la disparition d'un son à la fin d'un mot ?",
@@ -119,7 +130,8 @@
         "Aphérèse",
         "Prothèse"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Ciné » pour « cinéma » ou « prof » pour « professeur » sont des apocopes."
     },
     {
       "q": "Comment appelle-t-on la disparition d'un son au début d'un mot ?",
@@ -129,7 +141,8 @@
         "Syncope",
         "Prothèse"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Bus » pour « autobus » ou « blème » pour « problème » sont des aphérèses."
     },
     {
       "q": "Comment appelle-t-on l'ajout d'un son à l'intérieur d'un mot ?",
@@ -139,7 +152,8 @@
         "Paragoge",
         "Métathèse"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'épenthèse ajoute un son pour faciliter la prononciation, comme le « b » de « chambre » (du latin camera)."
     },
     {
       "q": "Comment appelle-t-on l'inversion de deux sons dans un mot ?",
@@ -149,7 +163,8 @@
         "Syncope",
         "Assimilation"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Formage » est devenu « fromage » par métathèse : le r a changé de place."
     },
     {
       "q": "Quelle figure de style consiste à dire moins pour faire entendre plus ?",
@@ -159,7 +174,8 @@
         "Euphémisme",
         "Oxymore"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Va, je ne te hais point » (Corneille, Le Cid) est la litote la plus célèbre : il faut comprendre « je t'aime »."
     },
     {
       "q": "Quelle figure de style consiste à remplacer un mot par une image implicite, sans outil de comparaison ?",
@@ -169,7 +185,8 @@
         "Métonymie",
         "Allégorie"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La métaphore compare sans « comme » : « Cet homme est un lion »."
     },
     {
       "q": "Quelle figure de style remplace une chose par une autre liée logiquement, comme « boire un verre » ?",
@@ -179,7 +196,8 @@
         "Hypallage",
         "Litote"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Dans « boire un verre », on boit le contenu, pas le contenant : c'est une métonymie."
     },
     {
       "q": "Quelle figure de style attribue à un mot ce qui convient logiquement à un autre, comme « boire un verre triste » ?",
@@ -189,7 +207,8 @@
         "Oxymore",
         "Zeugma"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'hypallage déplace un adjectif : ce n'est pas le verre qui est triste, mais le buveur."
     },
     {
       "q": "Quelle figure de style consiste à répéter un même mot au début de plusieurs phrases ou vers ?",
@@ -199,7 +218,8 @@
         "Anadiplose",
         "Chiasme"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Rome, l'unique objet de mon ressentiment ! / Rome… » : Corneille répète « Rome » en tête de vers."
     },
     {
       "q": "Quelle figure de style consiste à répéter un même mot à la fin de plusieurs phrases ou vers ?",
@@ -209,7 +229,8 @@
         "Anadiplose",
         "Gradation"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'épiphore est le symétrique de l'anaphore : le mot revient à la fin des phrases."
     },
     {
       "q": "Quelle figure repose sur une structure croisée de type ABBA ?",
@@ -219,7 +240,8 @@
         "Antithèse",
         "Zeugma"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Il faut manger pour vivre et non pas vivre pour manger » est un chiasme célèbre (Molière, L'Avare)."
     },
     {
       "q": "Quelle figure consiste à rapprocher des mots de sonorités proches mais de sens différents ?",
@@ -229,7 +251,8 @@
         "Oxymore",
         "Allitération"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Qui se ressemble s'assemble » joue sur deux mots aux sonorités proches : c'est une paronomase."
     },
     {
       "q": "Quelle figure consiste à employer volontairement un terme impropre devenu usuel, comme « les pieds d'une table » ?",
@@ -239,7 +262,8 @@
         "Néologisme",
         "Hypallage"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La catachrèse est une métaphore si usée qu'on ne la remarque plus : les ailes d'un moulin, le bras d'un fauteuil."
     },
     {
       "q": "Quelle figure consiste à atténuer une réalité jugée trop brutale ?",
@@ -249,7 +273,8 @@
         "Litote",
         "Pléonasme"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Dire « il nous a quittés » au lieu de « il est mort » est un euphémisme."
     },
     {
       "q": "Quelle figure consiste à dire le contraire de ce que l'on veut faire comprendre, souvent avec ironie ?",
@@ -259,7 +284,8 @@
         "Hyperbole",
         "Prétérition"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Bravo, c'est malin ! » après une bêtise est une antiphrase ironique."
     },
     {
       "q": "Quel terme désigne deux mots presque homonymes mais de sens différent, comme « conjecture » et « conjoncture » ?",
@@ -269,7 +295,8 @@
         "Synonymes",
         "Antonymes"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les paronymes se ressemblent : « collision » et « collusion », « éminent » et « imminent »."
     },
     {
       "q": "Comment appelle-t-on des mots de même forme mais de sens différents, comme « avocat » fruit et métier ?",
@@ -279,7 +306,8 @@
         "Synonymes",
         "Antonymes"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Avocat », du latin advocatus pour le métier et du nahuatl ahuacatl pour le fruit, est un homonyme parfait."
     },
     {
       "q": "Comment appelle-t-on un mot dont le sens inclut celui d'autres mots plus précis, comme « animal » pour « chien » ?",
@@ -289,7 +317,8 @@
         "Antonyme",
         "Paronyme"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'hyperonyme est le mot général : « fleur » est l'hyperonyme de « rose » et de « tulipe »."
     },
     {
       "q": "Comment appelle-t-on un mot plus précis inclus dans un terme plus général, comme « chêne » pour « arbre » ?",
@@ -299,7 +328,8 @@
         "Antonyme",
         "Paronyme"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'hyponyme est le mot plus précis ; « chêne », « hêtre » et « bouleau » sont des hyponymes d'« arbre »."
     },
     {
       "q": "Quel terme désigne le rapport entre un tout et ses parties, comme « voiture » et « roue » ?",
@@ -309,7 +339,8 @@
         "Hyponymie",
         "Polysémie"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La méronymie relie une partie à son tout : « pétale » et « fleur », « page » et « livre »."
     },
     {
       "q": "Quelle langue européenne est généralement considérée comme un isolat linguistique ?",
@@ -319,7 +350,8 @@
         "Le hongrois",
         "L'albanais"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le basque n'a aucune parenté démontrée avec une autre langue : il était parlé avant l'arrivée des langues indo-européennes."
     },
     {
       "q": "Quelle langue romane est souvent citée comme très conservatrice par rapport au latin ?",
@@ -329,7 +361,8 @@
         "Le roumain",
         "Le français"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le sarde, parlé en Sardaigne, a gardé de nombreux traits du latin, comme le « k » de « kentu » (cent)."
     },
     {
       "q": "Quelle langue n'appartient pas à la famille indo-européenne ?",
@@ -339,7 +372,8 @@
         "L'arménien",
         "Le lituanien"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le finnois fait partie des langues finno-ougriennes, comme l'estonien et le hongrois."
     },
     {
       "q": "Le hongrois appartient à quelle famille linguistique ?",
@@ -349,7 +383,8 @@
         "Germanique",
         "Indo-iranienne"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le hongrois est apparenté de loin au finnois et à l'estonien, au sein de la famille ouralienne."
     },
     {
       "q": "L'arabe et l'hébreu appartiennent à quelle grande famille linguistique ?",
@@ -359,7 +394,8 @@
         "Ouralienne",
         "Bantoue"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les langues sémitiques, comme l'arabe, l'hébreu et l'amharique, construisent leurs mots autour de racines de trois consonnes."
     },
     {
       "q": "Le sanskrit appartient à quelle grande famille de langues ?",
@@ -369,7 +405,8 @@
         "Sino-tibétaine",
         "Dravidienne"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le sanskrit, langue sacrée de l'Inde, est cousin du latin et du grec, ce qui a mis en évidence la famille indo-européenne."
     },
     {
       "q": "Quelle langue ancienne est à l'origine directe des langues romanes ?",
@@ -379,7 +416,8 @@
         "Le celte",
         "L'étrusque"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le français, l'espagnol, l'italien, le portugais et le roumain viennent du latin parlé, dit latin vulgaire."
     },
     {
       "q": "Quel alphabet est l'ancêtre lointain de l'alphabet grec puis latin ?",
@@ -389,7 +427,8 @@
         "Cyrillique",
         "Arabe"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'alphabet phénicien, apparu vers 1050 av. J.-C., ne notait que les consonnes ; les Grecs y ont ajouté les voyelles."
     },
     {
       "q": "Quel alphabet a été créé en partie à partir du grec pour les langues slaves ?",
@@ -399,7 +438,8 @@
         "Runique",
         "Arménien"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'alphabet cyrillique tire son nom de saint Cyrille ; il est utilisé en russe, en bulgare ou en serbe."
     },
     {
       "q": "Quel système d'écriture japonais utilise surtout des signes d'origine chinoise ?",
@@ -409,7 +449,8 @@
         "Katakana",
         "Rōmaji"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le japonais mélange les kanji (d'origine chinoise) et deux syllabaires : les hiragana et les katakana."
     },
     {
       "q": "Quel système d'écriture coréen a été créé au XVe siècle sous le roi Sejong ?",
@@ -419,7 +460,8 @@
         "Hanja",
         "Katakana"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le roi Sejong a promulgué le hangul en 1446 pour que tout le peuple puisse apprendre à lire facilement."
     },
     {
       "q": "Quel alphabet est utilisé pour écrire le hindi moderne ?",
@@ -429,7 +471,8 @@
         "Arabe",
         "Thaï"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le devanagari s'écrit avec une ligne horizontale au-dessus des lettres ; il sert aussi pour le sanskrit et le népalais."
     },
     {
       "q": "Quel alphabet est traditionnellement associé au touareg ?",
@@ -439,7 +482,8 @@
         "Cyrillique",
         "Guèze"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le tifinagh, écriture des langues berbères, est utilisé depuis l'Antiquité et enseigné aujourd'hui au Maroc."
     },
     {
       "q": "Quelle écriture ancienne utilisait des signes en forme de coins sur des tablettes d'argile ?",
@@ -449,7 +493,8 @@
         "Runique",
         "Linéaire B"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le cunéiforme, inventé en Mésopotamie vers 3300 av. J.-C., s'écrivait avec un roseau taillé appuyé dans l'argile."
     },
     {
       "q": "Quelle ancienne écriture égyptienne mêlait signes figuratifs et valeurs phonétiques ?",
@@ -459,7 +504,8 @@
         "Runes",
         "Linéaire B"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les hiéroglyphes combinent des signes qui représentent des sons et des signes qui représentent des idées."
     },
     {
       "q": "Comment appelle-t-on une inscription dont le support a été effacé puis réutilisé ?",
@@ -469,7 +515,8 @@
         "Codex",
         "Enluminure"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Au Moyen Âge, on grattait les parchemins coûteux pour les réutiliser ; l'imagerie moderne révèle les textes effacés."
     },
     {
       "q": "Quel texte a permis de grandes avancées dans le déchiffrement des hiéroglyphes ?",
@@ -479,7 +526,8 @@
         "Le codex Sinaiticus",
         "La palette de Narmer"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La pierre de Rosette porte le même texte en hiéroglyphes, en démotique et en grec ; Champollion l'a déchiffrée en 1822."
     },
     {
       "q": "Quel linguiste suisse est associé à la distinction entre signifiant et signifié ?",
@@ -489,7 +537,8 @@
         "Noam Chomsky",
         "Claude Lévi-Strauss"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Pour Saussure, le signifiant est la forme sonore du mot et le signifié le concept qu'il évoque."
     },
     {
       "q": "Quel linguiste est associé à la grammaire générative ?",
@@ -499,7 +548,8 @@
         "Roman Jakobson",
         "Émile Benveniste"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Chomsky a proposé dans les années 1950 que les humains naissent avec une capacité innée pour le langage."
     },
     {
       "q": "En linguistique, que désigne la « diachronie » ?",
@@ -509,7 +559,8 @@
         "L'étude des sons d'une langue",
         "L'étude des dialectes d'une région"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La diachronie suit l'évolution d'une langue à travers le temps, du latin au français par exemple."
     },
     {
       "q": "En linguistique, que désigne la « synchronie » ?",
@@ -519,7 +570,8 @@
         "L'étude du sens des mots",
         "La comparaison de deux langues"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La synchronie étudie une langue telle qu'elle est à un moment précis, sans tenir compte de son histoire."
     },
     {
       "q": "Comment appelle-t-on l'étude des sons d'une langue du point de vue de leur fonction ?",
@@ -529,7 +581,8 @@
         "Morphologie",
         "Syntaxe"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La phonologie s'intéresse aux sons qui changent le sens, comme le « p » et le « b » de « pain » et « bain »."
     },
     {
       "q": "Comment appelle-t-on l'étude de la formation des mots ?",
@@ -539,7 +592,8 @@
         "Phonologie",
         "Sémantique"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La morphologie étudie comment les mots se construisent avec des préfixes, des racines et des suffixes."
     },
     {
       "q": "Comment appelle-t-on l'étude de l'organisation des mots dans la phrase ?",
@@ -549,7 +603,8 @@
         "Sémantique",
         "Phonologie"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La syntaxe étudie l'ordre des mots et leurs relations dans la phrase."
     },
     {
       "q": "Comment appelle-t-on l'étude du sens des mots et des énoncés ?",
@@ -559,7 +614,8 @@
         "Pragmatique",
         "Morphologie"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La sémantique étudie le sens des mots et des phrases, indépendamment de la situation."
     },
     {
       "q": "Comment appelle-t-on l'étude du langage en contexte d'usage ?",
@@ -569,7 +625,8 @@
         "Phonologie",
         "Stylistique"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La pragmatique étudie le sens en situation : « Tu as l'heure ? » est une demande, pas une simple question."
     },
     {
       "q": "Quel terme désigne la variation d'une langue selon les régions ?",
@@ -579,7 +636,8 @@
         "Sociolecte",
         "Argot"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le picard ou le gascon sont des exemples de variétés régionales de langues."
     },
     {
       "q": "Quel terme désigne la manière de parler propre à un individu ?",
@@ -589,7 +647,8 @@
         "Sociolecte",
         "Patois"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Chacun a son idiolecte : son vocabulaire, ses tics de langage et sa façon de prononcer."
     },
     {
       "q": "Quel terme désigne une variété de langue liée à un groupe social ?",
@@ -599,7 +658,8 @@
         "Dialecte",
         "Créole"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le sociolecte varie selon le milieu social, la profession ou la génération."
     },
     {
       "q": "Quel terme désigne la coexistence de deux variétés de langue selon les situations sociales ?",
@@ -609,7 +669,8 @@
         "Dialectologie",
         "Créolisation"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "En Suisse alémanique, on utilise l'allemand standard à l'écrit et le dialecte suisse à l'oral : c'est une diglossie."
     },
     {
       "q": "Quel mot désigne une langue née du contact durable entre plusieurs langues, devenue langue maternelle ?",
@@ -619,7 +680,8 @@
         "Patois",
         "Espéranto"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les créoles antillais, haïtien ou réunionnais sont nés du contact entre le français et des langues africaines notamment."
     },
     {
       "q": "Quel mot désigne une langue de contact simplifiée qui n'est pas forcément langue maternelle ?",
@@ -629,7 +691,8 @@
         "Espéranto",
         "Argot"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Un pidgin est une langue d'échange simplifiée ; s'il devient la langue maternelle d'une génération, il devient un créole."
     },
     {
       "q": "Quel terme désigne un mot récemment créé ou récemment entré dans l'usage ?",
@@ -639,7 +702,8 @@
         "Barbarisme",
         "Anglicisme"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Divulgâcher » (pour spoiler) ou « télétravail » ont été des néologismes avant d'entrer dans les dictionnaires."
     },
     {
       "q": "Quel terme désigne un mot ancien sorti de l'usage courant ?",
@@ -649,7 +713,8 @@
         "Solécisme",
         "Hapax"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Occire » (tuer) ou « nonobstant » (malgré) sont des archaïsmes."
     },
     {
       "q": "Quel terme désigne une faute de construction grammaticale ?",
@@ -659,7 +724,8 @@
         "Pléonasme",
         "Archaïsme"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Je m'en rappelle » au lieu de « je me le rappelle » est un solécisme : la faute porte sur la construction."
     },
     {
       "q": "Quel terme désigne une forme de mot fautive ou inexistante dans la langue standard ?",
@@ -669,7 +735,8 @@
         "Néologisme",
         "Pléonasme"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Ils croivent » au lieu de « ils croient » est un barbarisme : la forme du mot n'existe pas."
     },
     {
       "q": "Quel procédé transforme un nom propre en nom commun, comme « un tartuffe » ?",
@@ -679,7 +746,8 @@
         "Antiphrase",
         "Catachrèse"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Un « tartuffe » vient du personnage hypocrite de Molière ; « un harpagon » désigne un avare."
     },
     {
       "q": "Quel procédé consiste à créer un mot avec les initiales prononcées comme un mot, comme « ovni » ?",
@@ -689,7 +757,8 @@
         "Abréviation",
         "Apocope"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Ovni » (objet volant non identifié) et « radar » se prononcent comme des mots : ce sont des acronymes."
     },
     {
       "q": "Quelle différence distingue souvent un sigle comme SNCF d'un acronyme comme ovni ?",
@@ -699,7 +768,8 @@
         "Le sigle s'écrit toujours en minuscules",
         "L'acronyme ne s'emploie qu'en anglais"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "On dit « S-N-C-F » lettre par lettre (sigle), mais on prononce « ovni » d'une traite (acronyme)."
     },
     {
       "q": "Comment appelle-t-on un mot formé de morceaux de deux mots, comme « franglais » ?",
@@ -709,7 +779,8 @@
         "Acronyme",
         "Calque"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Franglais » fusionne « français » et « anglais » ; « courriel » vient de « courrier électronique »."
     },
     {
       "q": "Quel mot désigne une phrase dont les initiales des vers ou lignes forment un mot ?",
@@ -719,7 +790,8 @@
         "Palindrome",
         "Calligramme"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'acrostiche est souvent utilisé dans des poèmes dédiés : les initiales forment le prénom de la personne."
     },
     {
       "q": "Quel type de poème dessine visuellement ce qu'il évoque ?",
@@ -729,7 +801,8 @@
         "Sonnet",
         "Haïku"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Apollinaire a rendu célèbres les calligrammes, comme son poème « Il pleut » écrit en lignes qui tombent."
     },
     {
       "q": "Quel mot désigne une suite qui se lit dans les deux sens en donnant deux mots différents, comme « Noël » et « Léon » ?",
@@ -739,7 +812,8 @@
         "Homophone",
         "Pangramme"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Noël » lu à l'envers donne « Léon » ; un palindrome, lui, donne le même mot dans les deux sens."
     },
     {
       "q": "Quel mot désigne une phrase contenant toutes les lettres de l'alphabet ?",
@@ -749,7 +823,8 @@
         "Palindrome",
         "Tautogramme"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Portez ce vieux whisky au juge blond qui fume » est un pangramme célèbre."
     },
     {
       "q": "Quel texte exclut volontairement une lettre précise ?",
@@ -759,7 +834,8 @@
         "Tautogramme",
         "Acrostiche"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le lipogramme est un défi d'écriture : éviter une lettre pendant tout un texte."
     },
     {
       "q": "Quel roman de Georges Perec est célèbre pour ne pas utiliser la lettre « e » ?",
@@ -769,7 +845,8 @@
         "W ou le souvenir d'enfance",
         "La Vie mode d'emploi"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La Disparition (1969) compte environ 300 pages sans un seul « e », la lettre la plus fréquente du français."
     },
     {
       "q": "Comment appelle-t-on la prononciation en deux syllabes de deux voyelles normalement groupées ?",
@@ -779,7 +856,8 @@
         "Élision",
         "Hiatus"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La diérèse sépare deux voyelles : « li-on » au lieu de « lion », souvent pour obtenir le bon nombre de syllabes."
     },
     {
       "q": "Comment appelle-t-on la prononciation en une seule syllabe de deux voyelles normalement séparées ?",
@@ -789,7 +867,8 @@
         "Élision",
         "Enjambement"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La synérèse groupe deux voyelles en une syllabe : « lion » prononcé en une seule syllabe."
     },
     {
       "q": "En versification française, comment appelle-t-on un vers de douze syllabes ?",
@@ -799,7 +878,8 @@
         "Décasyllabe",
         "Hendécasyllabe"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'alexandrin doit son nom au Roman d'Alexandre (XIIe siècle) ; c'est le vers de Racine et de Corneille."
     },
     {
       "q": "Comment appelle-t-on un vers de dix syllabes ?",
@@ -809,7 +889,8 @@
         "Octosyllabe",
         "Hexasyllabe"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le décasyllabe était le vers des chansons de geste du Moyen Âge, comme La Chanson de Roland."
     },
     {
       "q": "Comment appelle-t-on une rime où seule la voyelle finale correspond ?",
@@ -819,7 +900,8 @@
         "Rime suffisante",
         "Rime embrassée"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Exemple de rime pauvre : « ami » et « joli », qui n'ont en commun que le son final « i »."
     },
     {
       "q": "Comment appelle-t-on une rime comportant au moins trois sons communs ?",
@@ -829,7 +911,8 @@
         "Rime suffisante",
         "Rime croisée"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Exemple de rime riche : « cheval » et « rival », qui partagent les sons « v », « a » et « l »."
     },
     {
       "q": "Quel terme désigne la répétition d'un son consonantique ?",
@@ -839,7 +922,8 @@
         "Anaphore",
         "Paronomase"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Pour qui sont ces serpents qui sifflent sur vos têtes ? » (Racine) est une allitération en « s »."
     },
     {
       "q": "Quel terme désigne la répétition d'un son vocalique ?",
@@ -849,7 +933,8 @@
         "Anaphore",
         "Épiphore"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'assonance répète un son voyelle, comme le « an » dans « Les sanglots longs des violons de l'automne » (Verlaine)."
     },
     {
       "q": "Quel mot français vient du persan et signifiait à l'origine un jardin clos ?",
@@ -859,7 +944,8 @@
         "Kiosque",
         "Caravane"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le vieux perse « pairidaeza » désignait un jardin entouré de murs, devenu le jardin d'Éden."
     },
     {
       "q": "Quel mot français est issu du nahuatl, comme chocolat et cacao ?",
@@ -869,7 +955,8 @@
         "Ananas",
         "Café"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Tomate » vient du nahuatl tomatl ; « chocolat » et « avocat » ont aussi une origine aztèque."
     },
     {
       "q": "Quel mot vient du turc « yoğurt » ?",
@@ -879,7 +966,8 @@
         "Sorbet",
         "Lait caillé"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le yaourt vient des peuples turcs d'Asie centrale ; « yoğurt » est lié au verbe « épaissir »."
     },
     {
       "q": "Quel mot japonais désigne une bande dessinée japonaise ?",
@@ -889,7 +977,8 @@
         "Kanji",
         "Origami"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le mot manga a été popularisé au XIXe siècle par l'artiste Hokusai pour ses recueils de croquis."
     },
     {
       "q": "Quel mot japonais désigne un poème bref de 17 syllabes en tradition classique ?",
@@ -899,7 +988,8 @@
         "Sonnet",
         "Kôan"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le haïku traditionnel compte 17 mores (5-7-5) et évoque souvent une saison ; Bashō en est le maître."
     },
     {
       "q": "Quel mot anglais signifie littéralement « remue-méninges » en français ?",
@@ -909,7 +999,8 @@
         "Feedback",
         "Benchmark"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le brainstorming a été inventé par le publicitaire américain Alex Osborn dans les années 1940."
     },
     {
       "q": "Quel emprunt anglais est officiellement souvent remplacé en français par « courriel » au Québec ?",
@@ -919,7 +1010,8 @@
         "Chat",
         "Spam"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Courriel » a été proposé au Québec dans les années 1990 et adopté officiellement en France en 2003."
     },
     {
       "q": "Quel mot français vient de l'arabe makhāzin (« entrepôts ») ?",
@@ -929,7 +1021,8 @@
         "Hangar",
         "Échoppe"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'arabe makhzan (pluriel makhāzin) signifie « entrepôt » ; au Maroc, le Makhzen désigne le pouvoir royal."
     },
     {
       "q": "De quel savant persan du IXe siècle le mot « algorithme » tire-t-il son nom ?",
@@ -939,7 +1032,8 @@
         "Averroès",
         "Omar Khayyām"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Al-Khwârizmî, savant de Bagdad, a aussi donné son nom à l'algèbre via son traité « al-jabr »."
     },
     {
       "q": "Quel terme latin signifie littéralement « que tu aies le corps » ?",
@@ -949,7 +1043,8 @@
         "Ad hoc",
         "Mea culpa"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'habeas corpus, loi anglaise de 1679, interdit de détenir une personne sans la présenter à un juge."
     },
     {
       "q": "Quelle expression latine signifie « après cela, donc à cause de cela » et désigne un raisonnement fallacieux ?",
@@ -959,7 +1054,8 @@
         "Ad hominem",
         "Reductio ad absurdum"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Ce sophisme confond succession et cause : « Le coq chante, puis le soleil se lève, donc le coq fait lever le soleil. »"
     },
     {
       "q": "Quel terme latin signifie « toutes choses égales par ailleurs » ?",
@@ -969,7 +1065,8 @@
         "Statu quo",
         "A priori"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les économistes utilisent « ceteris paribus » pour étudier l'effet d'un seul facteur en supposant que le reste ne bouge pas."
     },
     {
       "q": "Quel terme grec signifie littéralement « amour de la sagesse » ?",
@@ -979,7 +1076,8 @@
         "Théologie",
         "Sophistique"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Philo » signifie aimer et « sophia » la sagesse ; Pythagore aurait été le premier à se dire philosophe."
     },
     {
       "q": "Quel terme grec signifie littéralement « écriture de la vie » ?",
@@ -989,7 +1087,8 @@
         "Bibliographie",
         "Géographie"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Bios » signifie la vie et « graphein » écrire : une biographie raconte la vie de quelqu'un."
     },
     {
       "q": "Quel mot grec signifie « peuple » dans démocratie ?",
@@ -999,7 +1098,8 @@
         "Logos",
         "Ethos"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Démos », le peuple, se retrouve dans « démographie », l'étude des populations."
     },
     {
       "q": "Quel mot grec signifie « pouvoir » dans démocratie ?",
@@ -1009,7 +1109,8 @@
         "Logos",
         "Polis"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Kratos », le pouvoir, se retrouve dans « aristocratie » (pouvoir des meilleurs) ou « bureaucratie »."
     }
   ]
 }

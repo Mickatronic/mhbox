@@ -1,5 +1,6 @@
 {
   "name": "Politique",
+  "icon": "🏛️",
   "tags": [
     "politique",
     "thème",
@@ -20,7 +21,8 @@
         "3 mandats",
         "2 mandats"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Depuis la révision de 2008, nul ne peut exercer plus de deux mandats présidentiels consécutifs."
     },
     {
       "q": "Qui a été le premier président de la Ve République française, en fonction de 1959 à 1969 ?",
@@ -30,7 +32,8 @@
         "François Mitterrand",
         "Georges Pompidou"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Charles de Gaulle a fondé la Ve République en 1958 et démissionné en 1969 après l'échec d'un référendum."
     },
     {
       "q": "Quelle est la durée officielle du mandat du Président de la République française depuis le passage au quinquennat en 2000 ?",
@@ -40,7 +43,8 @@
         "6 ans",
         "4 ans"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le référendum de 2000 a réduit le mandat présidentiel de 7 à 5 ans ; il s'applique depuis 2002."
     },
     {
       "q": "Quel palais parisien est la résidence officielle et le lieu de travail du Président de la République française ?",
@@ -50,7 +54,8 @@
         "Le Palais de l'Élysée",
         "Le Palais Matignon"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "L'Élysée, rue du Faubourg-Saint-Honoré, accueille le président de la République depuis 1848."
     },
     {
       "q": "Quel hôtel particulier parisien sert de résidence officielle et de bureau au Premier ministre français ?",
@@ -60,7 +65,8 @@
         "Le Palais de l'Élysée",
         "L'Hôtel de Matignon"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "L'hôtel de Matignon, rue de Varenne, est la résidence du Premier ministre depuis 1935."
     },
     {
       "q": "Quelles sont les deux chambres d'assemblées qui composent le Parlement français ?",
@@ -70,7 +76,8 @@
         "L'Assemblée nationale et le Sénat",
         "Le Parlement d'Europe et le Sénat"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le Parlement est bicaméral : il compte deux chambres qui votent les lois et contrôlent le gouvernement."
     },
     {
       "q": "Dans quel palais parisien siège l'Assemblée nationale française ?",
@@ -80,7 +87,8 @@
         "Le Palais Bourbon",
         "Le Palais-Royal"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le palais Bourbon, face à la place de la Concorde, a été construit pour une fille de Louis XIV."
     },
     {
       "q": "Dans quel célèbre palais parisien et son jardin rattaché siège le Sénat français ?",
@@ -90,7 +98,8 @@
         "Le Palais Bourbon",
         "Le Palais d'Iéna"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le palais du Luxembourg a été bâti pour Marie de Médicis ; son jardin est ouvert au public."
     },
     {
       "q": "Combien de députés siègent à l'Assemblée nationale française ?",
@@ -100,7 +109,8 @@
         "500 députés",
         "650 députés"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les 577 députés sont élus au suffrage universel direct pour 5 ans."
     },
     {
       "q": "Combien de sénateurs siègent au Sénat français ?",
@@ -110,7 +120,8 @@
         "348 sénateurs",
         "250 sénateurs"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les 348 sénateurs sont élus pour 6 ans par environ 160 000 grands électeurs."
     },
     {
       "q": "Quel organisme est chargé de vérifier la conformité des lois avec la Constitution française et de veiller à la régularité des élections ?",
@@ -120,7 +131,8 @@
         "Le Conseil d'État",
         "La Cour de cassation"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le Conseil constitutionnel peut censurer une loi contraire à la Constitution avant ou après sa promulgation."
     },
     {
       "q": "Combien de membres (surnommés les 'Sages') composent le Conseil constitutionnel français ?",
@@ -130,7 +142,8 @@
         "9 membres",
         "7 membres"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les 9 membres sont nommés pour 9 ans par le président de la République et les présidents des deux assemblées."
     },
     {
       "q": "En quelle année le droit de vote a-t-il été accordé aux femmes en France par ordonnance du Comité français de libération nationale ?",
@@ -140,7 +153,8 @@
         "1936",
         "1918"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'ordonnance du 21 avril 1944 accorde le droit de vote aux femmes ; elles votent pour la première fois en 1945."
     },
     {
       "q": "En quelle année l'âge de la majorité civile et du droit de vote est-il passé de 21 ans à 18 ans sous Valéry Giscard d'Estaing ?",
@@ -150,7 +164,8 @@
         "1968",
         "1974"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La loi du 5 juillet 1974 abaisse la majorité à 18 ans, quelques semaines après l'élection de Giscard."
     },
     {
       "q": "Quel article de la Constitution de la Ve République permet au Gouvernement d'engager sa responsabilité pour faire adopter un texte sans vote ?",
@@ -160,7 +175,8 @@
         "L'article 16",
         "L'article 49.3"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le 49.3 permet de faire adopter un texte sans vote, sauf si une motion de censure renverse le gouvernement."
     },
     {
       "q": "Quel article de la Constitution donne au Président de la République le pouvoir de dissoudre l'Assemblée nationale ?",
@@ -170,7 +186,8 @@
         "L'article 16",
         "L'article 5"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le président peut dissoudre l'Assemblée après avoir consulté le Premier ministre et les présidents des assemblées."
     },
     {
       "q": "Comment appelle-t-on la période politique où le Président de la République et le Premier ministre appartiennent à des camps opposés ?",
@@ -180,7 +197,8 @@
         "La bipartition",
         "La motion de censure"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La Ve République a connu trois cohabitations : 1986-1988, 1993-1995 et 1997-2002."
     },
     {
       "q": "Comment appelle-t-on le vote par lequel les députés peuvent renverser le Gouvernement ?",
@@ -190,7 +208,8 @@
         "Un référendum",
         "Une motion de censure"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Une seule motion de censure a abouti sous la Ve République avant 2024 : celle de 1962 contre Georges Pompidou."
     },
     {
       "q": "Quel texte constitutionnel de 1789, posant les bases de la démocratie française, figure au préambule de la Constitution actuelle ?",
@@ -200,7 +219,8 @@
         "La Déclaration des Droits de l'Homme et du Citoyen",
         "Le Code Civil"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La Déclaration des droits de l'homme et du citoyen a valeur constitutionnelle depuis 1971."
     },
     {
       "q": "En quelle année la loi de séparation des Églises et de l'État instaurant la laïcité a-t-elle été votée en France ?",
@@ -210,7 +230,8 @@
         "1789",
         "1945"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La loi de 1905 garantit la liberté de culte et la neutralité de l'État vis-à-vis des religions."
     },
     {
       "q": "Dans quelle ville française siège officiellement le Parlement européen pour ses sessions plénières ?",
@@ -220,7 +241,8 @@
         "Strasbourg",
         "Genève"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le Parlement européen se réunit à Strasbourg pour ses sessions plénières, et aussi à Bruxelles."
     },
     {
       "q": "Dans quelle ville belge se trouvent la plupart des commissions et réunions de travail de l'Union européenne ?",
@@ -230,7 +252,8 @@
         "Anvers",
         "Bruges"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La Commission européenne et le Conseil de l'UE siègent à Bruxelles, souvent appelée capitale de l'Europe."
     },
     {
       "q": "Quel traité signé en 1992 a officiellement fondé l'Union européenne et jeté les bases de la monnaie unique (l'Euro) ?",
@@ -240,7 +263,8 @@
         "L'Accord de Schengen",
         "Le traité de Lisbonne"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le traité de Maastricht a créé la citoyenneté européenne et prévu l'euro, lancé en 1999."
     },
     {
       "q": "Quel traité fondateur signé en 1957 a créé la Communauté économique européenne (CEE) entre six pays européens ?",
@@ -250,7 +274,8 @@
         "Le traité de Paris",
         "Le traité de Versailles"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les six pays fondateurs étaient la France, l'Allemagne, l'Italie, la Belgique, les Pays-Bas et le Luxembourg."
     },
     {
       "q": "Combien d'États membres composent l'Union européenne ?",
@@ -260,7 +285,8 @@
         "28 pays",
         "25 pays"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'Union européenne compte 27 pays depuis le départ du Royaume-Uni."
     },
     {
       "q": "Quel pays a officiellement quitté l'Union européenne en 2020 à la suite du processus démocratique du Brexit ?",
@@ -270,7 +296,8 @@
         "La Suisse",
         "La Norvège"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les Britanniques ont voté pour le Brexit en 2016 ; la sortie effective a eu lieu le 31 janvier 2020."
     },
     {
       "q": "Dans quelle ville américaine se trouve le siège officiel de l'Organisation des Nations Unies (ONU) ?",
@@ -280,7 +307,8 @@
         "San Francisco",
         "New York"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le siège de l'ONU, à New York, est un territoire international."
     },
     {
       "q": "Dans quelle ville suisse siège le Conseil des Droits de l'Homme de l'ONU et de nombreuses agences internationales ?",
@@ -290,7 +318,8 @@
         "Zurich",
         "Lausanne"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Genève accueille l'Office des Nations unies, l'OMS et de nombreuses organisations internationales."
     },
     {
       "q": "Combien de membres permanents disposant d'un droit de veto siègent au Conseil de sécurité de l'ONU ?",
@@ -300,7 +329,8 @@
         "3 membres",
         "7 membres"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Un seul veto d'un membre permanent suffit à bloquer une résolution du Conseil de sécurité."
     },
     {
       "q": "Quels sont les 5 pays membres permanents du Conseil de sécurité de l'ONU ?",
@@ -310,7 +340,8 @@
         "États-Unis, Russie, Chine, Inde, Brésil",
         "États-Unis, Royaume-Uni, Allemagne, Italie, France"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Ces cinq pays sont les principaux vainqueurs de la Seconde Guerre mondiale."
     },
     {
       "q": "Que signifie le sigle 'OTAN' désignant l'alliance militaire défensive créée en 1949 ?",
@@ -320,7 +351,8 @@
         "Office Transit d'Assistance des Nations",
         "Organisation Territoriale de l'Alliance Nationale"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'OTAN repose sur la défense collective : une attaque contre un membre est une attaque contre tous."
     },
     {
       "q": "Où se trouve le siège politique de l'OTAN ?",
@@ -330,7 +362,8 @@
         "Washington (États-Unis)",
         "Paris (France)"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le siège de l'OTAN est à Bruxelles depuis 1967, après le retrait de la France du commandement intégré."
     },
     {
       "q": "Où siège la Cour internationale de justice (CIJ), l'organe judiciaire principal de l'ONU ?",
@@ -340,7 +373,8 @@
         "Genève (Suisse)",
         "La Haye (Pays-Bas)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La CIJ règle les différends entre États ; elle siège au palais de la Paix."
     },
     {
       "q": "Quelle organisation internationale siégeant à Vienne contrôle l'utilisation pacifique de l'énergie nucléaire ?",
@@ -350,7 +384,8 @@
         "L'AIEA (Agence Internationale de l'Énergie Atomique)",
         "L'UNICEF"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "L'AIEA, créée en 1957, inspecte les installations nucléaires ; elle a reçu le Nobel de la paix en 2005."
     },
     {
       "q": "Quel groupe rassemble les chefs d'État ou de gouvernement de 7 grands pays industrialisés démocratiques ?",
@@ -360,7 +395,8 @@
         "Le G7",
         "L'OCDE"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le G7 réunit les États-Unis, le Japon, l'Allemagne, le Royaume-Uni, la France, l'Italie et le Canada."
     },
     {
       "q": "Quel président américain a prononcé le discours de Gettysburg et a aboli l'esclavage aux États-Unis en 1865 ?",
@@ -370,7 +406,8 @@
         "George Washington",
         "Franklin D. Roosevelt"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le discours de Gettysburg (1863), très court, définit la démocratie comme « le gouvernement du peuple, par le peuple, pour le peuple »."
     },
     {
       "q": "Quel premier président des États-Unis est considéré comme le 'Père de la Nation' américaine ?",
@@ -380,7 +417,8 @@
         "John Adams",
         "Thomas Jefferson"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "George Washington, chef de l'armée pendant la guerre d'indépendance, a été président de 1789 à 1797."
     },
     {
       "q": "Quel homme d'État britannique est célèbre pour ses discours poignants et sa direction du Royaume-Uni durant la Seconde Guerre mondiale ?",
@@ -390,7 +428,8 @@
         "Anthony Eden",
         "Neville Chamberlain"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Churchill a promis « du sang, de la peine, des larmes et de la sueur » ; il a reçu le Nobel de littérature en 1953."
     },
     {
       "q": "Quel leader sud-africain, symbole de la lutte contre l'Apartheid, est devenu le premier président noir d'Afrique du Sud en 1994 ?",
@@ -400,7 +439,8 @@
         "Steve Biko",
         "Nelson Mandela"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Mandela a passé 27 ans en prison avant d'être libéré en 1990 et de recevoir le prix Nobel de la paix en 1993."
     },
     {
       "q": "Quelle figure indienne a mené la lutte pour l'indépendance de son pays face à l'Empire britannique en prônant la non-violence (Ahimsa) ?",
@@ -410,7 +450,8 @@
         "Indira Gandhi",
         "Mahatma Gandhi"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Gandhi a mené la marche du sel en 1930 ; l'Inde est devenue indépendante en 1947."
     },
     {
       "q": "Quel chancelier allemand a œuvré pour la réunification de l'Allemagne en 1990 après la chute du mur de Berlin ?",
@@ -420,7 +461,8 @@
         "Helmut Kohl",
         "Willy Brandt"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Helmut Kohl a été chancelier de 1982 à 1998, le plus long mandat depuis Bismarck."
     },
     {
       "q": "Quelle femme d'État surnommée 'La Dame de Fer' a été Première ministre du Royaume-Uni de 1979 à 1990 ?",
@@ -430,7 +472,8 @@
         "Indira Gandhi",
         "Angela Merkel"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Margaret Thatcher a été la première femme Première ministre britannique."
     },
     {
       "q": "Quelle personnalité politique française a défendu et fait voter la loi dépénalisant l'interruption volontaire de grossesse (IVG) en 1974 ?",
@@ -440,7 +483,8 @@
         "Simone Veil",
         "Françoise Giroud"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La loi Veil, adoptée fin 1974, a été promulguée le 17 janvier 1975."
     },
     {
       "q": "Quel garde des Sceaux sous François Mitterrand a fait voter l'abolition de la peine de mort en France en 1981 ?",
@@ -450,7 +494,8 @@
         "Michel Rocard",
         "Jacques Delors"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Robert Badinter a porté la loi d'abolition de la peine de mort, promulguée le 9 octobre 1981."
     },
     {
       "q": "Quel président français est à l'origine de l'abolition de la peine de mort et des grandes lois de décentralisation en 1981 ?",
@@ -460,17 +505,19 @@
         "Georges Pompidou",
         "Valéry Giscard d'Estaing"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Mitterrand, président de 1981 à 1995, a lancé la décentralisation avec les lois Defferre de 1982."
     },
     {
-      "q": "Quel président français est célèbre pour son discours de 2003 à l'ONU refusant l'engagement de la France dans la guerre en Irak ?",
+      "q": "Quel président français a refusé en 2003 d'engager la France dans la guerre en Irak, position défendue à l'ONU par Dominique de Villepin ?",
       "choices": [
         "François Hollande",
         "François Mitterrand",
         "Jacques Chirac",
         "Nicolas Sarkozy"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Jacques Chirac s'est opposé à l'intervention américaine ; Dominique de Villepin a défendu cette position à l'ONU."
     },
     {
       "q": "Qui fut la première femme nommée Première ministre en France (en 1991 sous François Mitterrand) ?",
@@ -480,7 +527,8 @@
         "Édith Cresson",
         "Elisabeth Borne"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Édith Cresson a été Première ministre de mai 1991 à avril 1992."
     },
     {
       "q": "Quel homme politique de la Révolution française, surnommé 'l'Incorruptible', a dirigé le Comité de Salut Public durant la Terreur ?",
@@ -490,7 +538,8 @@
         "Georges Danton",
         "Lafayette"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Robespierre a été guillotiné le 28 juillet 1794 (10 thermidor), ce qui a mis fin à la Terreur."
     },
     {
       "q": "Quel homme politique français est le fondateur de l'école publique, laïque, gratuite et obligatoire sous la IIIe République ?",
@@ -500,7 +549,8 @@
         "Adolphe Thiers",
         "Léon Gambetta"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Jules Ferry a fait voter en 1881 et 1882 les lois sur l'école gratuite, obligatoire et laïque."
     },
     {
       "q": "Quel grand orateur socialiste français et fondateur du journal L'Humanité s'est opposé à la Première Guerre mondiale avant d'être assassiné en 1914 ?",
@@ -510,7 +560,8 @@
         "Léon Blum",
         "Jean Jaurès"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Jean Jaurès a été assassiné au café du Croissant à Paris, le 31 juillet 1914, trois jours avant la guerre."
     },
     {
       "q": "Comment appelle-t-on un système politique où le pouvoir est exercé par le peuple ou par ses représentants élus ?",
@@ -520,7 +571,8 @@
         "L'oligarchie",
         "La démocratie"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Démocratie vient du grec démos (le peuple) et kratos (le pouvoir)."
     },
     {
       "q": "Comment appelle-t-on le mode de gouvernement où le pouvoir suprême est détenu par une seule personne ayant un pouvoir absolu ?",
@@ -530,7 +582,8 @@
         "La féodalité",
         "L'autocratie ou la dictature"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Dans une autocratie, une seule personne concentre tous les pouvoirs sans contrôle."
     },
     {
       "q": "Comment appelle-t-on un régime où le pouvoir est exercé par un petit groupe privilégié ou une élite restreinte ?",
@@ -540,7 +593,8 @@
         "La théocratie",
         "La méritocratie"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Oligarchie vient du grec oligos (peu nombreux) et arkhê (commandement)."
     },
     {
       "q": "Comment appelle-t-on un régime politique dans lequel l'autorité religieuse détient le pouvoir politique ?",
@@ -550,7 +604,8 @@
         "La monarchie constitutionnelle",
         "L'oligarchie"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'Iran ou le Vatican sont des exemples d'États où le pouvoir est lié à l'autorité religieuse."
     },
     {
       "q": "Comment appelle-t-on la forme de gouvernement où le chef de l'État est un roi ou une reine mais dont les pouvoirs sont limités par une constitution ?",
@@ -560,7 +615,8 @@
         "La monarchie absolue",
         "La république fédérale"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le Royaume-Uni, l'Espagne, la Belgique ou la Suède sont des monarchies constitutionnelles."
     },
     {
       "q": "Comment appelle-t-on une consultation directe des citoyens qui répondent par 'oui' ou par 'non' à une question posée sur un texte ou une loi ?",
@@ -570,7 +626,8 @@
         "Une primaire publique",
         "Un plébiscite d'investiture"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le référendum de 2005 sur la Constitution européenne a vu le « non » l'emporter en France."
     },
     {
       "q": "Quel terme désigne l'abstention volontaire ou l'action de ne pas aller voter lors d'une élection ?",
@@ -580,7 +637,8 @@
         "Le vote blanc",
         "Le vote nul"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'abstention peut dépasser 50 % pour certaines élections, comme les européennes ou les législatives."
     },
     {
       "q": "Quelle est la différence légale entre un 'vote blanc' et un 'vote nul' ?",
@@ -590,7 +648,8 @@
         "Les deux sont rigoureusement identiques",
         "Le vote nul est comptabilisé dans les suffrages exprimés"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Depuis 2014, les votes blancs sont comptés à part, mais ils ne sont toujours pas pris en compte dans les suffrages exprimés."
     },
     {
       "q": "Quel terme désigne l'enregistrement officiel et obligatoire d'un citoyen sur les listes électorales pour pouvoir voter ?",
@@ -600,7 +659,8 @@
         "L'investiture",
         "L'inscription électorale"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "On peut s'inscrire sur les listes électorales en ligne ; les jeunes de 18 ans sont inscrits automatiquement."
     },
     {
       "q": "Combien de parrainages d'élus un candidat à l'élection présidentielle française doit-il obtenir pour valider sa candidature ?",
@@ -610,7 +670,8 @@
         "250 parrainages",
         "500 parrainages"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Les parrainages doivent venir d'élus d'au moins 30 départements différents ; ils sont rendus publics."
     },
     {
       "q": "Comment appelle-t-on le mode de scrutin où les sièges sont répartis en proportion exacte ou approximative du nombre de voix obtenues par chaque liste ?",
@@ -620,7 +681,8 @@
         "Le scrutin uninominal",
         "Le scrutin proportionnel"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La proportionnelle est utilisée en France pour les élections européennes."
     },
     {
       "q": "Comment appelle-t-on une élection où les citoyens élisent des 'grands électeurs' qui désignent ensuite les représentants (ex: Sénat en France) ?",
@@ -630,7 +692,8 @@
         "Le suffrage censitaire",
         "Le suffrage capacitaire"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les sénateurs sont élus par des grands électeurs : députés, conseillers régionaux, départementaux et municipaux."
     },
     {
       "q": "Comment s'appelait le système historique où le droit de vote était réservé uniquement aux citoyens payant un certain niveau d'impôt ?",
@@ -640,7 +703,8 @@
         "Le suffrage universel",
         "Le suffrage restreint"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le suffrage censitaire a été remplacé en France par le suffrage universel masculin en 1848."
     },
     {
       "q": "Comment appelle-t-on la séparation des pouvoirs théorisée par Montesquieu dans 'L'Esprit des Lois' ?",
@@ -650,7 +714,8 @@
         "Pouvoirs National, Régional et Municipal",
         "Pouvoirs Militaire, Civil et Religieux"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Montesquieu a publié De l'esprit des lois en 1748 : « Il faut que le pouvoir arrête le pouvoir. »"
     },
     {
       "q": "Quel pouvoir a pour rôle principal de proposer, débattre et voter les lois d'un pays ?",
@@ -660,7 +725,8 @@
         "Le pouvoir législatif",
         "Le pouvoir exécutif"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "En France, le pouvoir législatif appartient au Parlement : l'Assemblée nationale et le Sénat."
     },
     {
       "q": "Quel pouvoir est chargé de faire appliquer les lois et de diriger la politique nationale d'un pays ?",
@@ -670,7 +736,8 @@
         "Le pouvoir législatif",
         "Le pouvoir consulaire"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'exécutif est formé du président de la République et du gouvernement dirigé par le Premier ministre."
     },
     {
       "q": "Quel pouvoir est chargé de veiller au respect des lois et de sanctionner leur non-respect ?",
@@ -680,7 +747,8 @@
         "Le pouvoir judiciaire",
         "Le pouvoir administratif"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le pouvoir judiciaire est exercé par les juges, indépendants des autres pouvoirs."
     },
     {
       "q": "Quel terme politique et économique désigne l'absence totale de gouvernement, de lois d'État ou d'autorité imposée ?",
@@ -690,7 +758,8 @@
         "L'anarchie",
         "Le libéralisme"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Anarchie vient du grec an-arkhia, « absence de chef » ; Proudhon en a été un grand théoricien."
     },
     {
       "q": "Quel concept philosophique et économique prône la liberté individuelle, la libre entreprise et la limitation de l'intervention de l'État ?",
@@ -700,7 +769,8 @@
         "L'étatisme",
         "Le socialisme"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le libéralisme est né au XVIIIe siècle avec des penseurs comme John Locke et Adam Smith."
     },
     {
       "q": "Quelle doctrine politique et économique vise la propriété collective des moyens de production et la suppression des classes sociales ?",
@@ -710,7 +780,8 @@
         "Le libéralisme",
         "Le fascisme"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le communisme vise une société sans classes ; il a inspiré les régimes de l'URSS ou de la Chine."
     },
     {
       "q": "Quel auteur allemand a écrit en 1848 'Le Manifeste du Parti Communiste' avec Friedrich Engels et a publié 'Le Capital' ?",
@@ -720,7 +791,8 @@
         "Karl Marx",
         "Adam Smith"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le Manifeste du parti communiste se termine par « Prolétaires de tous les pays, unissez-vous ! »."
     },
     {
       "q": "Quel penseur écossais du XVIIIe siècle est considéré comme le père de l'économie politique moderne avec 'La Richesse des Nations' ?",
@@ -730,7 +802,8 @@
         "David Ricardo",
         "Thomas Malthus"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Adam Smith a développé l'idée de la « main invisible » du marché dans La Richesse des nations (1776)."
     },
     {
       "q": "Quel économiste britannique du XXe siècle a théorisé l'intervention de l'État pour relancer l'économie lors des crises (keynésianisme) ?",
@@ -740,7 +813,8 @@
         "John Maynard Keynes",
         "Adam Smith"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Keynes a publié sa Théorie générale en 1936 ; il conseillait de soutenir la demande en période de crise."
     },
     {
       "q": "Comment appelle-t-on la politique économique visant à protéger les entreprises nationales contre la concurrence étrangère en imposant des taxes douanières ?",
@@ -750,7 +824,8 @@
         "Le protectionnisme",
         "Le libre-échange"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le protectionnisme augmente les droits de douane pour rendre les produits importés plus chers."
     },
     {
       "q": "Comment appelle-t-on le système d'échanges internationaux fondé sur la suppression des barrières douanières et des quotas entre pays ?",
@@ -760,7 +835,8 @@
         "L'autarcie",
         "L'embargo"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le libre-échange favorise les exportations mais met les industries nationales en concurrence."
     },
     {
       "q": "Quel terme géopolitique désigne l'interdiction de commercer ou d'échanger des biens décrétée par un ou plusieurs pays contre une nation ?",
@@ -770,7 +846,8 @@
         "Un tarif douanier",
         "Un boycott citoyen"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les États-Unis ont maintenu un embargo contre Cuba depuis 1962."
     },
     {
       "q": "Quel est le sigle de l'Organisation des Pays Exportateurs de Pétrole qui régule la production mondiale de pétrole ?",
@@ -780,7 +857,8 @@
         "L'OMC",
         "L'OPEP"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "L'OPEP a été créée en 1960 à Bagdad ; elle regroupe de grands producteurs comme l'Arabie saoudite."
     },
     {
       "q": "Quelle institution financière internationale basée à Washington accorde des prêts et une aide financière d'urgence aux pays en crise d'endettement ?",
@@ -790,7 +868,8 @@
         "La Réserve Fédérale",
         "La BCE"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le FMI, créé en 1944 à Bretton Woods, aide les pays en difficulté en échange de réformes."
     },
     {
       "q": "Quelle organisation mondiale siégeant à Genève est chargée de fixer les règles du commerce international entre les nations ?",
@@ -800,7 +879,8 @@
         "Le FMI",
         "L'OMC (Organisation Mondiale du Commerce)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "L'OMC, créée en 1995, compte plus de 160 membres et règle les litiges commerciaux."
     },
     {
       "q": "Comment s'appelle l'hymne national de la République française, composé par Rouget de Lisle en 1792 ?",
@@ -810,7 +890,8 @@
         "L'Hymne à la Joie",
         "Le Chant du Départ"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La Marseillaise, composée à Strasbourg, doit son nom aux volontaires marseillais qui la chantaient à Paris."
     },
     {
       "q": "Quel buste féminin coiffé d'un bonnet phrygien est l'un des symboles républicains majeurs présents dans toutes les mairies de France ?",
@@ -820,7 +901,8 @@
         "La Justice",
         "La Liberté"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le bonnet phrygien de Marianne était porté par les esclaves affranchis dans l'Antiquité : c'est un symbole de liberté."
     },
     {
       "q": "Quelle est la devise officielle gravée au fronton des édifices publics en France ?",
@@ -830,7 +912,8 @@
         "Unité, Travail, Progrès",
         "Liberté, Égalité, Fraternité"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La devise « Liberté, Égalité, Fraternité » figure dans la Constitution de 1958."
     },
     {
       "q": "Quel hymne européen tiré de la 9e Symphonie de Beethoven a été adopté comme hymne officiel de l'Union européenne ?",
@@ -840,7 +923,8 @@
         "L'Hymne à la joie",
         "Le Chœur des Esclaves"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "L'Ode à la joie a été choisie comme hymne européen en 1985, sans les paroles."
     },
     {
       "q": "Combien d'étoiles jaunes disposées en cercle figurent sur le drapeau officiel de l'Union européenne ?",
@@ -850,7 +934,8 @@
         "27 étoiles",
         "12 étoiles"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le nombre de 12 étoiles est fixe et ne dépend pas du nombre de pays : il symbolise la perfection et l'unité."
     },
     {
       "q": "Quel régime politique comporte un Président de la République qui est à la fois chef de l'État et chef du gouvernement (ex: États-Unis) ?",
@@ -860,7 +945,8 @@
         "Un régime semi-présidentiel",
         "Un régime présidentiel"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Aux États-Unis, le président est élu pour 4 ans et n'a pas de Premier ministre."
     },
     {
       "q": "Quel régime politique réunit un monarque avec des fonctions purement cérémonielles et un Premier ministre chef du gouvernement (ex: Royaume-Uni) ?",
@@ -870,7 +956,8 @@
         "Une autocratie",
         "Une république fédérale"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Au Royaume-Uni, le roi règne mais ne gouverne pas : le Premier ministre dirige le gouvernement."
     },
     {
       "q": "Comment appelle-t-on la division administrative d'un État en plusieurs entités régionales autonomes ayant leurs propres lois (ex: USA, Allemagne) ?",
@@ -880,7 +967,8 @@
         "La centralisation",
         "Le jacobinisme"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Aux États-Unis, chaque État a ses propres lois, sa police et parfois la peine de mort."
     },
     {
       "q": "Quel terme désigne la politique d'extension du contrôle ou de la domination politique d'un État sur d'autres territoires ou peuples ?",
@@ -890,7 +978,8 @@
         "Le souverainisme",
         "L'isolationnisme"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'impérialisme a culminé au XIXe siècle, quand les puissances européennes se sont partagé l'Afrique."
     },
     {
       "q": "Quel terme politique désigne la doctrine visant à préserver la souveraineté nationale face aux intégrations supranationales ?",
@@ -900,7 +989,8 @@
         "Le mondialisme",
         "Le souverainisme"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le souverainisme s'oppose au transfert de pouvoirs vers des institutions comme l'Union européenne."
     },
     {
       "q": "Comment appelle-t-on le retrait politique volontaire d'un pays des affaires internationales pour se concentrer sur ses affaires internes ?",
@@ -910,7 +1000,8 @@
         "L'isolationnisme",
         "L'expansionnisme"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les États-Unis ont pratiqué l'isolationnisme entre les deux guerres mondiales."
     },
     {
       "q": "Comment appelle-t-on la coopération politique entre au moins trois États pour régler ensemble des questions mondiales ?",
@@ -920,7 +1011,8 @@
         "La diplomatie secrète",
         "Le multilatéralisme"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "L'ONU est l'exemple type du multilatéralisme : de nombreux pays y décident ensemble."
     },
     {
       "q": "Quel terme allemand désigne la géopolitique pragmatique fondée sur des considérations concrètes d'intérêts plutôt que sur la morale ?",
@@ -930,7 +1022,8 @@
         "La Realpolitik",
         "Le Kulturkampf"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La Realpolitik est associée à Bismarck, chancelier qui a unifié l'Allemagne au XIXe siècle."
     },
     {
       "q": "Quelle loi répressive majeure votée sous la IIIe République visait à interdire la propagande anarchiste après la vague d'attentats des années 1890 ?",
@@ -940,7 +1033,8 @@
         "Les lois de sûreté générale",
         "La loi martiale"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les lois scélérates, votées en 1893 et 1894, ont été critiquées car elles menaçaient la liberté d'expression."
     },
     {
       "q": "Quel tribunal international siégeant à Nuremberg a jugé les principaux criminels de guerre nazis après la Seconde Guerre mondiale ?",
@@ -950,7 +1044,8 @@
         "La Cour pénale internationale",
         "Le Tribunal militaire international de Nuremberg"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le procès de Nuremberg (1945-1946) a créé la notion de crime contre l'humanité dans un tribunal international."
     },
     {
       "q": "Où siège la Cour européenne des droits de l'homme (CEDH) créée en 1959 ?",
@@ -960,7 +1055,8 @@
         "Luxembourg",
         "Bruxelles (Belgique)"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La CEDH veille au respect de la Convention européenne des droits de l'homme par 46 États."
     },
     {
       "q": "Quel organisme international créé en 1945 gère l'éducation, la science, la culture et classe les sites du Patrimoine mondial ?",
@@ -970,7 +1066,8 @@
         "L'OMS",
         "L'HCR"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'UNESCO, dont le siège est à Paris, classe plus de 1 100 sites au patrimoine mondial."
     },
     {
       "q": "Quel est le rôle principal du Fonds des Nations Unies pour l'enfance (UNICEF) ?",
@@ -980,7 +1077,8 @@
         "Financer les projets d'infrastructures ferroviaires",
         "Vacciner exclusivement la population adulte"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'UNICEF, créé en 1946, vaccine, nourrit et scolarise des millions d'enfants."
     },
     {
       "q": "Quelle organisation mondiale liée à l'ONU siégeant à Genève coordonne la santé publique internationale et les ripostes épidémiques ?",
@@ -990,7 +1088,8 @@
         "L'UNICEF",
         "Le Haut-Commissariat aux Réfugiés"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'OMS, créée en 1948, a coordonné l'éradication de la variole, déclarée en 1980."
     },
     {
       "q": "Quel président américain a lancé le 'New Deal' dans les années 1930 pour lutter contre les effets dévastateurs de la Grande Dépression ?",
@@ -1000,7 +1099,8 @@
         "Harry S. Truman",
         "Franklin D. Roosevelt"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le New Deal a lancé de grands travaux et créé la sécurité sociale américaine."
     },
     {
       "q": "Quel traité international signé en 1968 vise à empêcher la propagation des armes nucléaires dans le monde ?",
@@ -1010,7 +1110,8 @@
         "Le traité SALT",
         "Le TNP (Traité sur la Non-Prolifération nucléaire)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le TNP distingue cinq États dotés de l'arme nucléaire ; quelques pays ne l'ont jamais signé."
     },
     {
       "q": "Comment appelle-t-on le régime d'oppression et de ségrégation raciale systématique en vigueur en Afrique du Sud jusqu'en 1991 ?",
@@ -1020,7 +1121,8 @@
         "Le Code de l'Indigénat",
         "La colonisation"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'apartheid a été aboli en 1991 ; Nelson Mandela est devenu président en 1994."
     },
     {
       "q": "Quel mouvement politique social-démocrate dirigé par Léon Blum est arrivé au pouvoir en France en 1936 en votant les congés payés ?",
@@ -1030,7 +1132,8 @@
         "Le Cartel des gauches",
         "Le Bloc national"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Front populaire a aussi instauré la semaine de 40 heures et les conventions collectives."
     },
     {
       "q": "Comment appelle-t-on le vote par lequel les parlementaires valident ou rejettent la déclaration de politique générale d'un gouvernement ?",
@@ -1040,7 +1143,8 @@
         "La saisine parlementaire",
         "Le vote de confiance"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le Premier ministre peut engager la responsabilité de son gouvernement devant l'Assemblée avec un vote de confiance."
     },
     {
       "q": "Quel philosophe français du XVIIIe siècle a théorisé 'Du Contrat Social' fondé sur la volonté générale et la souveraineté populaire ?",
@@ -1050,7 +1154,8 @@
         "Denis Diderot",
         "Voltaire"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Pour Rousseau, la loi doit exprimer la volonté générale du peuple souverain."
     },
     {
       "q": "Quel texte fondamental promulgué en 1804 par Napoléon Bonaparte unifie le droit civil français ?",
@@ -1060,7 +1165,8 @@
         "L'Édit de Nantes",
         "Le Code Civil (ou Code Napoléon)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le Code civil a été rebaptisé Code Napoléon en 1807 ; il est encore en vigueur."
     },
     {
       "q": "Quel événement géopolitique symbolique survenu le 9 novembre 1989 a précédé la fin de la Guerre Froide en Europe ?",
@@ -1070,17 +1176,19 @@
         "Le blocus de Berlin",
         "La chute du mur de Berlin"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le 9 novembre 1989, le mur s'ouvre ; l'Allemagne est réunifiée le 3 octobre 1990."
     },
     {
-      "q": "Comment appelle-t-on l'instance suprême de l'ordre judiciaire administratif en France siégeant au Palais-Royal ?",
+      "q": "Comment appelle-t-on l'instance suprême de l'ordre administratif en France siégeant au Palais-Royal ?",
       "choices": [
         "Le Conseil d'État",
         "La Cour de cassation",
         "Le Conseil constitutionnel",
         "La Cour des comptes"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Conseil d'État conseille aussi le gouvernement sur ses projets de loi."
     },
     {
       "q": "Quel président français a instauré l'élection du Président au suffrage universel direct par référendum en 1962 ?",
@@ -1090,17 +1198,19 @@
         "Georges Pompidou",
         "Charles de Gaulle"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le référendum de 1962 a fait élire le président de la République directement par les citoyens."
     },
     {
-      "q": "Quel accord de libre-échange transfrontalier signé en 1985 permet la libre circulation des personnes entre de nombreux pays européens ?",
+      "q": "Quel accord signé en 1985 a supprimé les contrôles aux frontières intérieures entre de nombreux pays européens ?",
       "choices": [
         "L'Accord de Schengen",
         "Le traité de Lisbonne",
         "Le traité de Rome",
         "Le pacte de Varsovie"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'espace Schengen comprend 29 pays, dont certains hors de l'Union européenne, comme la Suisse et la Norvège."
     }
   ]
 }

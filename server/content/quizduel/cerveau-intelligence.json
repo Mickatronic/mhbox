@@ -1,5 +1,6 @@
 {
   "name": "Cerveau & Intelligence",
+  "icon": "🧠",
   "tags": [
     "cerveau",
     "thème"
@@ -13,7 +14,8 @@
         "L'amygdale",
         "Le thalamus"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'hippocampe, en forme d'hippocampe, joue un rôle clé pour former de nouveaux souvenirs."
     },
     {
       "q": "Combien d'hémisphères possède le cerveau humain ?",
@@ -23,7 +25,8 @@
         "4",
         "1"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les hémisphères gauche et droit sont reliés par le corps calleux, un faisceau de fibres nerveuses."
     },
     {
       "q": "Quel neurotransmetteur est associé au plaisir et à la récompense ?",
@@ -33,7 +36,8 @@
         "L'adrénaline",
         "La mélatonine"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La dopamine intervient dans la motivation et la récompense ; elle est aussi impliquée dans la maladie de Parkinson."
     },
     {
       "q": "Comment appelle-t-on les cellules nerveuses du cerveau ?",
@@ -43,7 +47,8 @@
         "Les plaquettes",
         "Les hépatocytes"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les neurones communiquent par signaux électriques et chimiques, au niveau des synapses."
     },
     {
       "q": "Environ combien de neurones compte le cerveau humain ?",
@@ -53,7 +58,8 @@
         "86 millions",
         "10 000 milliards"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "On estime le nombre de neurones à environ 86 milliards, reliés par des centaines de milliers de milliards de synapses."
     },
     {
       "q": "Quel lobe du cerveau traite principalement la vision ?",
@@ -63,7 +69,8 @@
         "Le lobe temporal",
         "Le lobe pariétal"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le lobe occipital, à l'arrière du crâne, reçoit et analyse les informations venues des yeux."
     },
     {
       "q": "Que signifie le sigle « QI » ?",
@@ -73,7 +80,8 @@
         "Qualité intellectuelle",
         "Quotient instinctif"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "QI veut dire quotient intellectuel ; il mesure certaines capacités, pas toute l'intelligence."
     },
     {
       "q": "Quelle est la moyenne par construction d'un test de QI ?",
@@ -83,7 +91,8 @@
         "120",
         "150"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les tests sont étalonnés pour que la moyenne soit de 100, avec un écart-type de 15."
     },
     {
       "q": "Combien de temps dure environ un cycle de sommeil ?",
@@ -93,7 +102,8 @@
         "3 heures",
         "6 heures"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Une nuit enchaîne 4 à 6 cycles d'environ 90 minutes, du sommeil léger au sommeil paradoxal."
     },
     {
       "q": "Pendant quelle phase du sommeil rêve-t-on le plus ?",
@@ -103,7 +113,8 @@
         "Le sommeil lent profond",
         "L'endormissement"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Pendant le sommeil paradoxal, le cerveau est très actif et les muscles sont presque paralysés."
     },
     {
       "q": "Quel psychologue a proposé la théorie des intelligences multiples ?",
@@ -113,7 +124,8 @@
         "Jean Piaget",
         "Carl Jung"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Howard Gardner a proposé en 1983 plusieurs formes d'intelligence : logique, verbale, musicale, spatiale…"
     },
     {
       "q": "Quel psychologue français a créé avec Théodore Simon le premier test d'intelligence en 1905 ?",
@@ -123,7 +135,8 @@
         "Jacques Lacan",
         "Henri Wallon"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Alfred Binet a conçu son échelle en 1905 pour repérer les élèves qui avaient besoin d'aide."
     },
     {
       "q": "Quel scientifique russe est connu pour le réflexe conditionné observé chez les chiens ?",
@@ -133,7 +146,8 @@
         "B. F. Skinner",
         "Dmitri Mendeleïev"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Ivan Pavlov a montré qu'un chien pouvait saliver au simple son d'une sonnerie associée au repas."
     },
     {
       "q": "Selon la célèbre règle de Miller, combien d'éléments retient-on environ en mémoire immédiate ?",
@@ -143,7 +157,8 @@
         "20",
         "50"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "George Miller a publié en 1956 un article célèbre : « le nombre magique 7, plus ou moins 2 »."
     },
     {
       "q": "L'hémisphère gauche du cerveau commande principalement quel côté du corps ?",
@@ -153,7 +168,8 @@
         "Les deux côtés à égalité",
         "Seulement la tête"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les fibres nerveuses se croisent : l'hémisphère gauche commande la moitié droite du corps, et inversement."
     }
   ]
 }

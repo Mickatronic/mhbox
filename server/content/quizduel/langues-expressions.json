@@ -1,5 +1,6 @@
 {
   "name": "Langues & Expressions",
+  "icon": "🗣️",
   "tags": [
     "langues",
     "thème",
@@ -19,7 +20,8 @@
         "Être en colère",
         "Être triste ou mélancolique"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "« Cafard » désignait autrefois un hypocrite ; Baudelaire a popularisé le sens d'idées noires dans Les Fleurs du mal."
     },
     {
       "q": "Que veut dire l'expression 'Poser un lapin' à quelqu'un ?",
@@ -29,7 +31,8 @@
         "Raconter un mensonge",
         "Faire un cadeau surprise"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'expression viendrait de l'argot du XIXe siècle : « poser un lapin » signifiait ne pas payer une femme après ses services."
     },
     {
       "q": "Que signifie l'expression 'Raconter des salades' ?",
@@ -39,7 +42,8 @@
         "Parler de manière très élégante",
         "Être trop bavard"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Raconter des salades, c'est mélanger des histoires sans queue ni tête, comme les ingrédients d'une salade composée."
     },
     {
       "q": "Que veut dire l'expression populaire 'Mettre son grain de sel' ?",
@@ -49,7 +53,8 @@
         "S'immiscer dans une conversation sans y être invité",
         "Cuisiner un bon plat"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le sel était précieux ; ajouter son grain, c'est donner son avis dans ce qui ne nous regarde pas."
     },
     {
       "q": "Que signifie l'expression 'Avoir un cœur d'artichaut' ?",
@@ -59,7 +64,8 @@
         "Être insensible et froid",
         "Tomber très facilement et fréquemment amoureux"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "On effeuille l'artichaut feuille par feuille, comme celui qui donne son cœur à chacun."
     },
     {
       "q": "Que signifie 'Passer du coq à l'âne' au cours d'une discussion ?",
@@ -69,7 +75,8 @@
         "Changer brusquement de sujet sans transition",
         "Parler très fort"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "L'origine est discutée : on la rattache à l'ancienne expression « saillir du coq à l'asne »."
     },
     {
       "q": "Que veut dire l'expression 'Casser la graine' ?",
@@ -79,7 +86,8 @@
         "Manger ou prendre un repas",
         "Faire du jardinage"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La graine, c'était la nourriture des oiseaux ; « casser la graine » veut dire manger un morceau."
     },
     {
       "q": "Que signifie l'expression 'Avoir un poil dans la main' ?",
@@ -89,7 +97,8 @@
         "Avoir très chaud",
         "Être très adroit"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'image : une main qui ne travaille jamais finirait par laisser pousser un poil au creux de la paume."
     },
     {
       "q": "Que veut dire 'Apporter sa pierre à l'édifice' ?",
@@ -99,7 +108,8 @@
         "Poser des questions embarrassantes",
         "Lourder un projet"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'expression évoque les bâtisseurs de cathédrales, où chacun ajoutait sa pierre."
     },
     {
       "q": "Que signifie l'expression 'Donner sa langue au chat' ?",
@@ -109,7 +119,8 @@
         "Renoncer à deviner une réponse",
         "Devenir muet de peur"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Au XIXe siècle, on disait « jeter sa langue aux chiens » ; George Sand a contribué à populariser la version au chat."
     },
     {
       "q": "De quelle langue provient historiquement le mot 'café' (via le turc 'kahve') ?",
@@ -119,7 +130,8 @@
         "Du latin",
         "Du chinois"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le mot arabe qahwa est passé par le turc kahve puis par l'italien caffè avant d'arriver en français."
     },
     {
       "q": "De quelle langue avons-nous emprunté le mot 'pizza' ainsi que 'piano' ou 'scénario' ?",
@@ -129,7 +141,8 @@
         "De l'italien",
         "De l'espagnol"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le français a emprunté à l'italien de nombreux mots de la musique et de la cuisine : opéra, solo, spaghetti…"
     },
     {
       "q": "Quel mot français désignant un petit gâteau sec vient de 'bis-coctus' en latin signifiant 'cuit deux fois' ?",
@@ -139,7 +152,8 @@
         "La brioche",
         "Le croissant"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le biscuit était cuit deux fois pour bien se conserver, notamment à bord des bateaux."
     },
     {
       "q": "De quelle langue germanique provient le mot 'sandwich', nommé d'après un comte amateur de cartes ?",
@@ -149,7 +163,8 @@
         "De l'allemand",
         "De l'anglais"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le comte de Sandwich aurait demandé de la viande entre deux tranches de pain pour ne pas quitter sa table de jeu."
     },
     {
       "q": "De quelle langue amérindienne (via l'espagnol) nous viennent les mots 'chocolat', 'tomate' et 'cacao' ?",
@@ -159,7 +174,8 @@
         "Du quechua (inca)",
         "Du nahuatl (aztèque)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Chocolatl, tomatl et cacahuatl viennent du nahuatl, la langue des Aztèques."
     },
     {
       "q": "Quel mot d'origine arabe désignant un agrume vient du terme 'nāranj' ?",
@@ -169,7 +185,8 @@
         "Le pamplemousse",
         "La mandarine"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le persan nāranj est devenu naranja en espagnol ; le « o » d'« orange » viendrait d'un rapprochement avec la ville d'Orange ou avec « or »."
     },
     {
       "q": "Que signifie l'étymologie grecque du mot 'photographie' (photos + graphein) ?",
@@ -179,7 +196,8 @@
         "Fixer une image",
         "Regarder de loin"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Photographie signifie littéralement « écrire avec la lumière » ; le mot apparaît dans les années 1830."
     },
     {
       "q": "De quelle langue d'Asie nous vient le mot 'ketchup', issu à l'origine d'une sauce de poisson fermentée ?",
@@ -189,7 +207,8 @@
         "Du thaïlandais",
         "Du chinois (hokkien)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "En hokkien, kê-tsiap désignait une saumure de poisson ; les Britanniques en ont fait une sauce à la tomate."
     },
     {
       "q": "Quelle langue ancienne a donné naissance au français, à l'espagnol, à l'italien et au portugais ?",
@@ -199,7 +218,8 @@
         "Le latin",
         "Le grec ancien"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le latin parlé par le peuple de l'Empire romain a évolué différemment selon les régions."
     },
     {
       "q": "Comment appelle-t-on la famille des langues issues du latin (français, italien, espagnol, roumain...) ?",
@@ -209,7 +229,8 @@
         "Les langues germaniques",
         "Les langues helléniques"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les langues romanes tirent leur nom de Rome ; le roumain est la plus orientale d'entre elles."
     },
     {
       "q": "Quelle est la langue maternelle la plus parlée dans le monde en nombre de locuteurs natifs ?",
@@ -219,7 +240,8 @@
         "Le chinois mandarin",
         "Le hindi"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le mandarin compte près d'un milliard de locuteurs natifs."
     },
     {
       "q": "Quelle est la langue la plus étudiée et la plus utilisée comme 'lingua franca' internationale ?",
@@ -229,7 +251,8 @@
         "L'espagnol",
         "Le mandarin"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "En comptant les locuteurs non natifs, l'anglais est la langue la plus parlée au monde."
     },
     {
       "q": "Combien de lettres officielles compte l'alphabet latin utilisé en français ?",
@@ -239,17 +262,19 @@
         "30 lettres",
         "28 lettres"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'alphabet français a 26 lettres, mais aussi des signes comme les accents, la cédille et le tréma."
     },
     {
-      "q": "Quel alphabet composé de 33 lettres est utilisé pour écrire le russe, le bulgare ou le ukrainien ?",
+      "q": "Quel alphabet est utilisé pour écrire le russe, le bulgare ou l'ukrainien ?",
       "choices": [
         "L'alphabet cyrillique",
         "L'alphabet grec",
         "L'alphabet hébraïque",
         "L'alphabet arabe"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'alphabet cyrillique a été créé au IXe siècle par des disciples des saints Cyrille et Méthode."
     },
     {
       "q": "Quelle langue construite a été créée en 1887 par le docteur Zamenhof pour devenir une langue internationale neutre ?",
@@ -259,27 +284,30 @@
         "Le volapük",
         "Le klingon"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Zamenhof, ophtalmologue polonais, a publié sa langue sous le pseudonyme de « Doktoro Esperanto », « le docteur qui espère »."
     },
     {
-      "q": "Quel est le seul continent où le portugais est la langue officielle du plus grand pays (le Brésil) ?",
+      "q": "Sur quel continent se trouve le Brésil, le pays qui compte le plus de locuteurs du portugais ?",
       "choices": [
         "L'Europe",
         "L'Amérique du Sud",
         "L'Afrique",
         "L'Asie"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le Brésil, en Amérique du Sud, compte plus de 200 millions de lusophones, bien plus que le Portugal."
     },
     {
-      "q": "Dans quelle ville suisse siège l'Organisation des Nations Unies où le français et l'anglais sont langues de travail ?",
+      "q": "Dans quelle ville suisse se trouve l'Office des Nations unies, où le français et l'anglais sont langues de travail ?",
       "choices": [
         "Berne",
         "Zurich",
         "Lausanne",
         "Genève"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Genève accueille l'Office des Nations unies, la Croix-Rouge et l'Organisation mondiale de la santé."
     },
     {
       "q": "Comment appelle-t-on l'ensemble des pays ayant le français en partage (estimé à plus de 320 millions de locuteurs) ?",
@@ -289,7 +317,8 @@
         "L'Alliance Française",
         "La Ligue Francophone"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'Organisation internationale de la Francophonie réunit 88 États et gouvernements."
     },
     {
       "q": "Quelle est la langue officielle de l'Autriche ?",
@@ -299,7 +328,8 @@
         "L'italien",
         "Le hongrois"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'Autriche parle allemand, avec un accent et quelques mots propres, comme « Jänner » pour janvier."
     },
     {
       "q": "Combien de langues officielles compte la Suisse (allemand, français, italien, romanche) ?",
@@ -309,7 +339,8 @@
         "2 langues",
         "5 langues"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La Suisse a quatre langues nationales ; le romanche est parlé par environ 0,5 % de la population."
     },
     {
       "q": "Complétez le célèbre proverbe : 'Pierre qui roule...'",
@@ -319,7 +350,8 @@
         "... casse les dents",
         "... finit par tomber"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "« Pierre qui roule n'amasse pas mousse » : celui qui change sans cesse de place ne s'enrichit pas."
     },
     {
       "q": "Que signifie le proverbe 'Les paroles s'envolent, les écrits... ' ?",
@@ -329,7 +361,8 @@
         "... disparaissent",
         "... s'oublient"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "En latin : « Verba volant, scripta manent » ; d'où l'importance de mettre un accord par écrit."
     },
     {
       "q": "Que veut dire la maxime 'Rien ne sert de courir, il faut partir à point' tirée des Fables de La Fontaine ?",
@@ -339,7 +372,8 @@
         "Il faut courir le plus vite possible",
         "La régularité et la préparation valent mieux que la précipitation"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La morale de la fable Le Lièvre et la Tortue : la régularité l'emporte sur la vitesse."
     },
     {
       "q": "Que signifie la formule latine 'Carpe diem' rendue célèbre par le poète Horace ?",
@@ -349,7 +383,8 @@
         "Cueille le jour présent (profite de l'instant)",
         "Sois fort et courageux"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Horace écrit « Carpe diem quam minimum credula postero » : cueille le jour sans te fier au lendemain."
     },
     {
       "q": "Que signifie l'expression anglaise 'It's raining cats and dogs' ?",
@@ -359,7 +394,8 @@
         "Il pleut des cordes (une pluie battante)",
         "Il neige à gros flocons"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "L'origine de « Il pleut des chats et des chiens » reste mystérieuse ; on évoque des inondations dans les rues de Londres."
     },
     {
       "q": "Que signifie la formule anglaise 'Piece of cake' ?",
@@ -369,7 +405,8 @@
         "C'est délicieux",
         "C'est une grande surprise"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Une part de gâteau se mange sans effort : « a piece of cake », c'est facile."
     },
     {
       "q": "Que souhaite-t-on en espagnol quand on dit '¡Buen provecho!' avant le repas ?",
@@ -379,7 +416,8 @@
         "Bienvenue !",
         "Santé !"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Buen provecho » signifie littéralement « bon profit » : que le repas vous profite."
     },
     {
       "q": "Que veut dire le mot italien 'Mamma mia !' dans le langage courant ?",
@@ -389,7 +427,8 @@
         "S'il vous plaît",
         "Ma chère mère"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "« Mamma mia ! » (« ma mère ! ») a donné son titre à la chanson d'ABBA et à la comédie musicale."
     },
     {
       "q": "Que signifie l'expression 'Quand les poules auront des dents' ?",
@@ -399,7 +438,8 @@
         "Quand on sera riche",
         "Jamais (événement impossible)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Les poules n'ont pas de dents ; l'expression désigne donc quelque chose qui n'arrivera jamais."
     },
     {
       "q": "Que signifie le proverbe 'Après la pluie, le beau temps' ?",
@@ -409,7 +449,8 @@
         "Il faut toujours prendre un parapluie",
         "Les moments difficiles sont toujours suivis d'un retour au calme ou au bonheur"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Ce proverbe se retrouve dans de nombreuses langues ; en latin : « Post nubila Phoebus »."
     },
     {
       "q": "Comment appelle-t-on un mot ou phrase qui se lit exactement de la même manière de gauche à droite et de droite à gauche (ex: 'RADAR', 'KAYAK') ?",
@@ -419,17 +460,19 @@
         "Un palindrome",
         "Un anagramme"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "« Kayak », « radar » et « Été » se lisent dans les deux sens ; Perec a écrit un palindrome de plus de 1 000 mots."
     },
     {
       "q": "Comment appelle-t-on un mot formé en mélangeant toutes les lettres d'un autre mot (ex: 'GARE' -> 'RAGE') ?",
       "choices": [
-        "Un anagramme",
+        "Une anagramme",
         "Un palindrome",
         "Un homonyme",
         "Un antonyme"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Anagramme » est féminin ; « Marie » et « aimer » sont des anagrammes."
     },
     {
       "q": "Comment s'appelle une phrase qui contient toutes les lettres de l'alphabet (ex: 'Portez ce vieux whisky au juge blond qui fume') ?",
@@ -439,7 +482,8 @@
         "Un pangramme",
         "Un palindrome"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Ce pangramme célèbre utilise les 26 lettres de l'alphabet sans accents."
     },
     {
       "q": "Comment appelle-t-on la figure de style qui consiste à exagérer fortement une réalité (ex: 'Je meurs de faim') ?",
@@ -449,7 +493,8 @@
         "Une métaphore",
         "Une euphémisme"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'hyperbole exagère pour frapper l'esprit : « je te l'ai dit mille fois »."
     },
     {
       "q": "Comment appelle-t-on le rapprochement de deux mots de sens opposés dans une même expression (ex: 'Une obscure clarté') ?",
@@ -459,7 +504,8 @@
         "Une métonymie",
         "Une pléonasme"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "« Cette obscure clarté qui tombe des étoiles » est un vers de Corneille dans Le Cid."
     },
     {
       "q": "Comment appelle-t-on la répétition superflue de termes de même sens (ex: 'Monter en haut', 'Mourir de mort') ?",
@@ -469,7 +515,8 @@
         "Un pléonasme",
         "Une ellipse"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le pléonasme est souvent une faute (« monter en haut ») mais peut servir à insister (« je l'ai vu de mes yeux »)."
     },
     {
       "q": "Comment appelle-t-on deux mots qui se prononcent de la même façon mais s'écrivent différemment (ex: 'vert', 'ver', 'verre', 'vers') ?",
@@ -479,7 +526,8 @@
         "Des homophones",
         "Des synonymes"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les homophones se prononcent pareil mais s'écrivent et se comprennent différemment."
     },
     {
       "q": "Comment appelle-t-on deux mots qui ont un sens exactement contraire (ex: 'Grand' et 'Petit') ?",
@@ -489,7 +537,8 @@
         "Des synonymes",
         "Des acronymes"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les antonymes sont des contraires : « chaud » et « froid », « jour » et « nuit »."
     },
     {
       "q": "Comment appelle-t-on des mots qui ont un sens très proche ou équivalent (ex: 'Maison' et 'Demeure') ?",
@@ -499,7 +548,8 @@
         "Des patronymes",
         "Des antonymes"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les synonymes parfaits sont rares : « maison » et « demeure » n'appartiennent pas au même registre."
     },
     {
       "q": "Quel symbole de ponctuation française '« »' sert à encadrer une citation ou une parole rapportée ?",
@@ -509,7 +559,8 @@
         "Les parenthèses",
         "Les guillemets"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Les guillemets français « » s'appellent aussi chevrons ; l'anglais utilise \" \"."
     },
     {
       "q": "Que signifie le mot d'argot familier français 'Boucan' (ex: 'Faire du boucan') ?",
@@ -519,27 +570,30 @@
         "Du feu",
         "Du vacarme ou du bruit"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "« Boucan » viendrait du tupi des Antilles, lié aux fumoirs à viande des boucaniers et à leurs fêtes bruyantes."
     },
     {
-      "q": "En argot verlan, que veut dire le mot 'Cité' inversé en 'Téci' ou 'Laisse tomber' inversé en 'Laisse béton' ?",
+      "q": "En verlan, que signifie l'expression « Laisse béton », popularisée par le chanteur Renaud ?",
       "choices": [
         "Laisse partir",
         "Laisse faire",
         "Laisse gagner",
         "Laisse tomber"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "« Laisse béton », chanson de Renaud (1977), a fait connaître le verlan au grand public."
     },
     {
-      "q": "Que signifie le mot argotique 'Pioncé' ?",
+      "q": "Que signifie le mot argotique 'Pioncer' ?",
       "choices": [
         "Dormir",
         "Manger",
         "Marcher",
         "Travailler"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Pioncer » vient de l'argot du XIXe siècle et signifie dormir."
     },
     {
       "q": "Que veut dire 'Avoir du pif' ou 'Avoir le compas dans l'œil' ?",
@@ -549,17 +603,19 @@
         "Être maladroit",
         "Être fatigué"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Avoir du pif, c'est avoir du flair ; le compas dans l'œil, c'est savoir évaluer les distances à vue."
     },
     {
-      "q": "Que signifie le verbe familier 'S'enclaper' ou 'S'empiffrer' ?",
+      "q": "Que signifie le verbe familier « s'empiffrer » ?",
       "choices": [
         "S'habiller",
         "Manger de manière excessive et gloutonne",
         "Se cacher",
         "S'endormir"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "S'empiffrer, c'est manger avec excès ; on dit aussi « se goinfrer » ou « s'en mettre plein la panse »."
     },
     {
       "q": "Que veut dire l'expression 'C'est la fin des haricots' ?",
@@ -569,7 +625,8 @@
         "La récolte est mauvaise",
         "C'est l'heure du dîner"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les haricots secs étaient le dernier recours quand il ne restait plus rien à manger."
     },
     {
       "q": "Que signifie 'Mettre les pieds dans le plat' ?",
@@ -579,7 +636,8 @@
         "Faire tomber le repas",
         "Cuisiner les pieds de porc"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Mettre les pieds dans le plat, c'est aborder sans tact un sujet délicat."
     },
     {
       "q": "Que signifie 'Avoir la grosse tête' ?",
@@ -589,7 +647,8 @@
         "Être très intelligent",
         "Avoir une grande mémoire"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Celui qui a la grosse tête a une trop haute opinion de lui-même."
     },
     {
       "q": "Que veut dire l'expression 'Prendre ses jambes à son cou' ?",
@@ -599,7 +658,8 @@
         "Être fatigué",
         "S'enfuir en courant très vite"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Prendre ses jambes à son cou, c'est courir si vite qu'on semble porter ses jambes sur ses épaules."
     },
     {
       "q": "Que signifie l'expression 'Tirer les vers du nez' à quelqu'un ?",
@@ -609,7 +669,8 @@
         "Faire de la magie",
         "Faire parler quelqu'un pour lui faire avouer un secret"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le « ver » viendrait du latin « verum », la vérité : tirer les vers du nez, c'est tirer la vérité."
     },
     {
       "q": "Dans le Nord de la France et dans le vocabulaire ch'ti, que signifie le mot 'Biloute' ?",
@@ -619,17 +680,19 @@
         "Un outil de jardin",
         "Un terme affectueux pour désigner un ami ou un gamin"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "« Biloute » est un mot affectueux en ch'ti, popularisé par le film Bienvenue chez les Ch'tis."
     },
     {
-      "q": "Dans le Sud de la France, que veut dire l'expression d'étonnement 'Pitchoun' ou 'Pitchoune' ?",
+      "q": "Dans le Sud de la France, que désigne le mot « pitchoun » ou « pitchoune » ?",
       "choices": [
         "Un petit gâteau",
         "Un petit enfant ou un tout-petit",
         "Un oiseau",
         "Un parfum"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "« Pitchoun » vient de l'occitan « pichon », petit ; on l'utilise pour un enfant."
     },
     {
       "q": "Dans le Sud-Ouest de la France, quel débat linguistique oppose le mot 'pain au chocolat' à quel autre terme ?",
@@ -639,17 +702,19 @@
         "Le petit pain",
         "Le croissant au chocolat"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Dans le Sud-Ouest, on dit « chocolatine », ailleurs « pain au chocolat » : un débat sans fin."
     },
     {
-      "q": "En Belgique et dans le Nord de la France, que désigne le mot 'Crayon de bois' ou 'Crayon papier' ?",
+      "q": "En Belgique, comment appelle-t-on traditionnellement le repas de midi ?",
       "choices": [
-        "Une craie",
-        "Un crayon à papier (ou papier de bois)",
-        "Un feutre",
-        "Un stylo bille"
+        "Le dîner",
+        "Le souper",
+        "Le goûter",
+        "Le brunch"
       ],
-      "correct": 1
+      "correct": 0,
+      "explication": "En Belgique, comme autrefois en France, on dit déjeuner le matin, dîner à midi et souper le soir."
     },
     {
       "q": "Que signifie l'expression québécoise 'C'est de valeur' ?",
@@ -659,17 +724,19 @@
         "C'est dommage",
         "C'est très cher"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "« C'est de valeur » signifie « c'est dommage » au Québec."
     },
     {
-      "q": "Que veut dire au Québec l'expression imagée 'Avoir des mites dans les poches' ?",
+      "q": "Au Québec, que signifie l'adjectif familier « gratteux » ?",
       "choices": [
-        "Être avare (ne pas aimer dépenser son argent)",
-        "Être riche",
-        "Avoir des vêtements troués",
-        "Avoir froid aux mains"
+        "Avare (qui n'aime pas dépenser son argent)",
+        "Riche",
+        "Mal habillé",
+        "Frileux"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Gratteux » désigne au Québec une personne avare, qui « gratte » chaque sou."
     },
     {
       "q": "Que signifie au Québec le verbe 'Magasiner' ?",
@@ -679,7 +746,8 @@
         "Faire du shopping / faire les magasins",
         "Travailler en caisse"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "« Magasiner » est le mot québécois pour faire du shopping, pour éviter l'anglicisme."
     },
     {
       "q": "Comment appelle-t-on la langue régionale parlée historiquement en Bretagne ?",
@@ -689,7 +757,8 @@
         "Le breton",
         "Le corse"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le breton est une langue celtique, cousine du gallois, apportée par des migrants venus de Grande-Bretagne."
     },
     {
       "q": "Quelle langue non indo-européenne mystérieuse est parlée dans le Pays Basque entre la France et l'Espagne ?",
@@ -699,7 +768,8 @@
         "L'occitan",
         "Le catalan"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le basque, ou euskara, n'a aucune parenté connue avec une autre langue du monde."
     },
     {
       "q": "Quelle langue régionale du sud de la France comprend le provençal, le languedocien ou le gascon ?",
@@ -709,7 +779,8 @@
         "La langue d'oïl",
         "Le corso-sarde"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'occitan, ou langue d'oc, tire son nom de « oc », qui voulait dire « oui » dans le Sud."
     },
     {
       "q": "Que signifie l'expression 'Avoir un chat dans la gorge' ?",
@@ -719,7 +790,8 @@
         "Être enroué et avoir du mal à parler",
         "Raconter des histoires"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le « chat » serait une déformation de « matou », lui-même confondu avec « maton », un grumeau."
     },
     {
       "q": "Que veut dire l'expression 'Manger du lion' ?",
@@ -729,7 +801,8 @@
         "Avoir une grande faim",
         "Faire un repas très lourd"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "« Manger du lion », c'est faire preuve d'une énergie inhabituelle, comme si on avait mangé de la force."
     },
     {
       "q": "Que signifie 'Dormir sur ses deux oreilles' ?",
@@ -739,7 +812,8 @@
         "Dormir sereinement et sans aucune inquiétude",
         "Ronfler très fort"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "On dormait autrefois « sur une oreille », l'autre aux aguets ; sur les deux, on est tranquille."
     },
     {
       "q": "Que veut dire l'expression 'Prendre son courage à deux mains' ?",
@@ -749,7 +823,8 @@
         "Surmonter sa peur pour accomplir une action difficile",
         "S'énerver très fort"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Prendre son courage à deux mains, c'est rassembler toutes ses forces pour agir."
     },
     {
       "q": "Que signifie 'Avoir les yeux plus gros que le ventre' ?",
@@ -759,7 +834,8 @@
         "Être très curieux",
         "Faire des grimaces"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Avoir les yeux plus gros que le ventre, c'est se servir plus que ce qu'on peut manger."
     },
     {
       "q": "Que veut dire 'Appeler un chat un chat' ?",
@@ -769,7 +845,8 @@
         "Parler très fort",
         "Utiliser un langage codé"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Boileau a écrit : « J'appelle un chat un chat et Rollet un fripon. »"
     },
     {
       "q": "Que signifie l'expression 'Décrocher la lune' ?",
@@ -779,7 +856,8 @@
         "Devenir astronome",
         "Obtenir quelque chose qui semblait totalement impossible"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La Lune était jugée inaccessible ; la décrocher, c'est réaliser l'impossible."
     },
     {
       "q": "Que signifie l'expression anglaise 'Break a leg!' souhaitée au théâtre avant un spectacle ?",
@@ -789,7 +867,8 @@
         "C'est fini !",
         "Fais de ton mieux !"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Au théâtre, souhaiter « bonne chance » porterait malheur ; « Break a leg » est l'équivalent de notre « merde »."
     },
     {
       "q": "Que signifie le mot espagnol 'Hola' usuel dans la vie quotidienne ?",
@@ -799,7 +878,8 @@
         "Merci",
         "Bonjour / Salut"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "« Hola » est la salutation la plus courante en espagnol, à toute heure."
     },
     {
       "q": "Que signifie le mot allemand 'Danke' ?",
@@ -809,7 +889,8 @@
         "Bonjour",
         "S'il vous plaît"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Danke schön » signifie « merci beaucoup » ; on répond « Bitte schön »."
     },
     {
       "q": "Que signifie le mot italien 'Ciao' ?",
@@ -819,7 +900,8 @@
         "Pardon",
         "S'il vous plaît"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "« Ciao » vient du vénitien « s'ciao », « je suis votre esclave », une formule de politesse."
     },
     {
       "q": "Que signifie l'expression japonaise 'Arigato' ?",
@@ -829,7 +911,8 @@
         "Bonjour",
         "Merci"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "« Arigatō gozaimasu » est la forme polie de « merci » en japonais."
     },
     {
       "q": "Que signifie le mot hawaiien 'Aloha' utilisé comme salutation ?",
@@ -839,27 +922,30 @@
         "Bonjour / Au revoir / Amour",
         "Bonne fête"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "« Aloha » exprime l'amour, la compassion et sert à dire bonjour comme au revoir."
     },
     {
-      "q": "Quel mot français désignant un refuge de montagne vient de l'arbalète ou d'un terme savoyard ?",
+      "q": "Quel mot désignant une maison de montagne en bois vient d'un terme franco-provençal de Suisse romande signifiant « abri » ?",
       "choices": [
         "Le gîte",
         "La cabane",
         "Le refuge",
         "Le chalet"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "« Chalet » vient du franco-provençal « cala », abri ; il s'est diffusé grâce à Rousseau au XVIIIe siècle."
     },
     {
-      "q": "De quel mot italien 'pasticcio' vient le nom du célèbres apéritif anisé marseillais 'Pastis' ?",
+      "q": "Le nom du célèbre apéritif anisé marseillais, le pastis, vient d'un mot provençal. Que signifie-t-il ?",
       "choices": [
         "Un verre à pied",
         "Une boisson fraîche",
         "Une fleur jaune",
         "Un mélange ou un pâté"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le provençal « pastis » signifie mélange ou pâté ; l'apéritif a été commercialisé par Paul Ricard en 1932."
     },
     {
       "q": "Quel symbole orthographique typiquement français placé sous le 'c' (ç) permet de lui donner le son 's' devant a, o, u ?",
@@ -869,7 +955,8 @@
         "L'apostrophe",
         "Le tréma"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La cédille vient de l'espagnol « cedilla », « petit z » ; elle permet d'écrire « ça » ou « garçon »."
     },
     {
       "q": "Quel signe orthographique formé de deux points verticaux placés sur une voyelle (ex: 'Maïs', 'Noël') indique qu'il faut la prononcer séparément ?",
@@ -879,7 +966,8 @@
         "L'accent grave",
         "La cédille"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Grâce au tréma, on prononce séparément les voyelles de « maïs » ou « Noël »."
     },
     {
       "q": "Quel accent en forme de petit chapeau (^) sur une voyelle remplace souvent un ancien 's' disparu du latin (ex: 'hôpital' -> 'hospital') ?",
@@ -889,17 +977,19 @@
         "L'accent aigu",
         "L me'accent grave"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le circonflexe rappelle souvent un « s » disparu : « forêt » (forest), « château » (castel), « fête » (feste)."
     },
     {
-      "q": "Comment appelle-t-on l'institution fondée en 1635 par le Richelieu chargée de veiller sur la langue française et rédiger son dictionnaire ?",
+      "q": "Comment appelle-t-on l'institution fondée en 1635 par Richelieu chargée de veiller sur la langue française et rédiger son dictionnaire ?",
       "choices": [
         "L'Institut de France",
         "La Bibliothèque nationale",
         "Le Collège de France",
         "L'Académie française"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le cardinal de Richelieu a fondé l'Académie française en 1635 pour fixer les règles de la langue."
     },
     {
       "q": "Combien de membres (surnommés les 'Immortels') siègent à l'Académie française ?",
@@ -909,7 +999,8 @@
         "40 membres",
         "100 membres"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les académiciens sont surnommés les Immortels à cause de la devise « À l'immortalité »."
     },
     {
       "q": "Comment appelle-t-on le niveau de langage soutenu et très soigné utilisé en littérature ou dans les discours officiels ?",
@@ -917,9 +1008,10 @@
         "Le registre courant",
         "Le registre familier",
         "L'argot",
-        "Le registre soutenu (or châtié)"
+        "Le registre soutenu (ou châtié)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le registre soutenu se distingue du registre courant et du registre familier."
     },
     {
       "q": "Comment appelle-t-on le langage familier de la rue qui inverse les syllabes des mots ?",
@@ -929,7 +1021,8 @@
         "Le verlan",
         "Le javanais"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Verlan vient de « l'envers » : « femme » devient « meuf », « fou » devient « ouf »."
     },
     {
       "q": "Quel était l'ancien argot traditionnel utilisé par les bouchers parisiens du XIXe siècle ?",
@@ -939,7 +1032,8 @@
         "Le verlan",
         "Le javanais"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "En louchébem, on remplace la première lettre par un « l » et on l'envoie à la fin : « boucher » devient « louchébem »."
     },
     {
       "q": "Que signifie l'expression 'Mettre la charrue avant les bœufs' ?",
@@ -949,7 +1043,8 @@
         "Travailler dur aux champs",
         "Faire les choses dans un ordre illogique ou trop précipité"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Mettre la charrue avant les bœufs, c'est commencer par la fin."
     },
     {
       "q": "Que signifie le proverbe 'Goutte à goutte, l'eau creuse la pierre' ?",
@@ -959,7 +1054,8 @@
         "La pluie finit par s'arrêter",
         "L'eau abîme les bâtiments"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "En latin : « Gutta cavat lapidem » ; la patience vient à bout de tout."
     },
     {
       "q": "Que veut dire l'expression 'Se vendre comme des petits pains' ?",
@@ -969,7 +1065,8 @@
         "S'acheter uniquement en boulangerie",
         "Être réservé aux enfants"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les petits pains partaient très vite chez le boulanger : on le dit d'un produit qui a beaucoup de succès."
     },
     {
       "q": "Que signifie l'expression 'Avoir l'estomac dans les talons' ?",
@@ -979,7 +1076,8 @@
         "Avoir de la fièvre",
         "Être très fatigué"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Quand on a très faim, on a l'impression que l'estomac est descendu jusqu'aux talons."
     },
     {
       "q": "Que signifie l'expression 'Courir deux lièvres à la fois' ?",
@@ -989,7 +1087,8 @@
         "Faire de la course à pied",
         "Doubler ses bénéfices"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le proverbe dit : « Il ne faut pas courir deux lièvres à la fois. »"
     },
     {
       "q": "Que veut dire l'expression 'Chanter comme une casserole' ?",
@@ -999,7 +1098,8 @@
         "Cuisiner en musique",
         "Chanter très faux"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Une casserole qu'on frappe fait un bruit désagréable, comme quelqu'un qui chante faux."
     },
     {
       "q": "Que signifie 'Prendre le taureau par les cornes' ?",
@@ -1009,7 +1109,8 @@
         "Aller à la corrida",
         "Faire face à une difficulté avec résolution et courage"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Prendre le taureau par les cornes, c'est affronter directement une difficulté."
     },
     {
       "q": "Que signifie l'expression 'Mettre de l'eau dans son vin' ?",
@@ -1019,7 +1120,8 @@
         "Boire avec modération",
         "Être avare"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Couper son vin avec de l'eau le rend moins fort : on modère ses propos."
     },
     {
       "q": "Que veut dire l'expression 'Faire d'une pierre deux coups' ?",
@@ -1029,7 +1131,8 @@
         "Lancer des cailloux",
         "Commettre une erreur"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Faire d'une pierre deux coups, c'est atteindre deux buts avec une seule action."
     },
     {
       "q": "Que signifie l'expression 'Tenir la chandelle' ?",
@@ -1039,7 +1142,8 @@
         "Veiller tard la nuit",
         "Être le tiers importun aux côtés d'un couple d'amoureux"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Celui qui tient la chandelle éclaire les autres sans profiter de la fête : c'est le tiers de trop."
     },
     {
       "q": "Que signifie l'expression 'Voir la vie en rose' ?",
@@ -1049,7 +1153,8 @@
         "Aimer les fleurs",
         "Porter des lunettes teintées"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "« La Vie en rose » est aussi la chanson la plus célèbre d'Édith Piaf (1946)."
     },
     {
       "q": "Que veut dire l'expression 'Avoir de la bouteille' ?",
@@ -1059,7 +1164,8 @@
         "Être collectionneur",
         "Avoir de l'expérience et de la maturité"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le vin qui a vieilli en bouteille se bonifie : avoir de la bouteille, c'est avoir de l'expérience."
     }
   ]
 }

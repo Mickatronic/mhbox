@@ -1,4 +1,9 @@
-# Party Clash 🎉
+# HVLT Party 🎉 (ex-Party Clash)
+
+> Identité « club privé » nuit & or (Fraunces + Manrope, logo losange HV). Un menu **☰ Toutes
+> les applis** est présent sur l'écran hôte, la manette et les coulisses : soirée, Arcade, et
+> pour les comptes prof Séance · Chronopéda, Quiz en classe et Épreuves (affichées avec un
+> cadenas pour les autres, avec un lien de connexion).
 
 Plateforme de soirée jeux façon **Jackbox Party Pack**, auto-hébergeable : un écran "host"
 (TV/vidéoprojecteur) + les joueurs qui répondent/votent/dessinent depuis leur téléphone.
@@ -44,6 +49,17 @@ L'hôte compose une **playlist de mini-jeux** au lancement, le score est cumulé
      (classement général, + classement par équipe en mode équipe).
   5. On reboucle à l'étape 2 pour la manche suivante, jusqu'au nombre de manches configuré
      (par défaut : une par joueur).
+
+  **Pilotage automatique (par défaut)** : une fois lancé, l'hôte n'a plus rien à toucher —
+  correction affichée N s (réglable, 10 s par défaut), puis question suivante ; **podium entre
+  chaque manche** (N s) puis manche suivante ; à la fin du jeu, passage automatique au jeu
+  suivant de la soirée. Un compte à rebours s'affiche avec **Pause / Reprendre / Passer**. Le
+  mode **manuel** (bouton « Suivant ») reste au choix au lancement.
+
+  **Correction visuelle** : la bonne case passe en vert, les mauvaises cases choisies en rouge
+  (avec les prénoms de ceux qui les ont choisies sur la TV, « Ton choix » sur le téléphone), et
+  une **explication** courte s'affiche sous la correction (champ `explication`, rédigé pour les
+  2 650 questions fournies). Chaque thème a son **icône** (champ `icon` du paquet).
 
   **Mode équipe** activable/paramétrable au lancement (nombre d'équipes) : les équipes sont
   formées automatiquement (avec bouton pour remélanger), tout le monde répond individuellement
@@ -324,16 +340,18 @@ doit pouvoir créer des bases). `KEEP_TEST_DB=1` conserve la base après les tes
    `HOST_PASSWORD`, voir plus bas). Ça évite qu'un inconnu tombant sur ton domaine
    puisse lancer/piloter une partie à ta place.
 2. **Étape 1 — Choix des jeux** : coche un ou plusieurs mini-jeux (dans l'ordre de clic
-   = ordre de jeu dans la soirée).
+   = ordre de jeu dans la soirée), ou **⚡ Soirée express** (Quiz Duel automatique sur tous les
+   paquets, direct au récapitulatif). Le salon est créé dès l'ouverture : le code et la liste
+   des joueurs restent visibles à droite pendant tout l'assistant.
 3. **Étape 2 — Paramètres & filtres par tag** : pour chaque jeu sélectionné, choisis
    les paquets de contenu à utiliser (des boutons "Tout cocher"/"Tout décocher" permettent
    d'aller vite). S'il y a plusieurs tags disponibles (définis dans `/admin`), des puces de
    filtre apparaissent pour ne montrer que les paquets pertinents. Pour Quiz Duel, chaque
    paquet coché devient un **thème** jouable au sens du jeu (voir ci-dessus) ; le nombre de
-   manches et tous les autres réglages (thèmes par joueur, méthode de désignation, chronos,
-   mode équipe) sont aussi ici.
-4. **Étape 3 — Salon** : le code à 4 lettres apparaît, les joueurs rejoignent sur leur
-   téléphone, tu vois la liste en direct, puis tu lances.
+   manches et tous les autres réglages (auto/manuel, chronos, vote 👍/👎, mode équipe,
+   thèmes par joueur, méthode de désignation) sont regroupés en blocs repliables, avec une
+   recherche de paquets.
+4. **Étape 3 — Récapitulatif** : résumé de la soirée, puis le gros bouton de lancement.
 
 Un bouton **🛑 Terminer la soirée** reste accessible en permanence (coin bas-droit de l'écran
 host) une fois la soirée lancée — il affiche immédiatement le classement final, à n'importe
@@ -422,7 +440,9 @@ Accessible sur `/admin` (ex : `https://party.hvlt.fr/admin`), protégée par un 
   - **Éditer** un paquet existant avec un formulaire adapté au type de contenu :
     - Quiplash / Tête en l'air / Dessine & Passe : une liste de textes simples (prompts / noms / mots)
     - Undercover : des paires de mots (mot civil / mot imposteur)
-    - Quiz Duel : des blocs question + 4 choix + bouton radio pour la bonne réponse
+    - Quiz Duel : icône du thème, puis des blocs question + choix + bonne réponse + **explication**,
+      avec une recherche dans les questions et une barre Enregistrer toujours visible
+    - Onglet **👍/👎 Avis des joueurs** : les questions les moins bien notées, à revoir
     - Blanc-Manger Coco : deux listes séparées (cartes noires à trou, cartes blanches)
     - Chaque paquet a aussi un champ **thèmes/tags** (ex : "culture générale, sport, facile") —
       ce sont ces tags qui alimentent les filtres proposés à l'hôte à l'étape 2 du parcours de
@@ -442,7 +462,7 @@ fichiers à la main (ou scripter un import en masse), chaque jeu lit tous les fi
 |---|---|---|
 | Quiplash | `server/content/quiplash/` | `{ "name": "...", "prompts": ["...", ...] }` |
 | Undercover | `server/content/undercover/` | `{ "name": "...", "pairs": [["MotCivil","MotImposteur"], ...] }` |
-| Quiz Duel | `server/content/quizduel/` | `{ "name": "...", "questions": [{ "q": "...", "choices": ["a","b","c","d"], "correct": 0 }] }` — **chaque fichier = un thème jouable**, 32 fournis d'origine |
+| Quiz Duel | `server/content/quizduel/` | `{ "name": "...", "icon": "🎬", "questions": [{ "q": "...", "choices": ["a","b","c","d"], "correct": 0, "explication": "..." }] }` (aussi `{ "type": "vrai_faux", "q": "...", "correct": true }`) — **chaque fichier = un thème jouable**, 35 fournis ; `tests/test_quizduel_contenu.js` vérifie qu'ils sont bien formés |
 | Tête en l'air | `server/content/headsup/` | `{ "name": "...", "names": ["...", ...] }` |
 | Time's Up | `server/content/timesup/` (+ les paquets `headsup/`) | `{ "name": "...", "cards": [{ "word": "Climatisation", "forbidden": ["refroidir", "ventiler"] }, ...] }` |
 | Dessine & Passe | `server/content/drawchain/` | `{ "name": "...", "words": ["...", ...] }` |

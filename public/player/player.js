@@ -52,7 +52,10 @@ function attemptResume() {
   if (/^\d{6}$/.test(prefillCode)) { location.href = `/quiz/jouer?pin=${prefillCode}`; return; }
   if (prefillCode.length === 6) { location.href = `/seance/join?code=${encodeURIComponent(prefillCode)}`; return; }
 
-  if (!session || !session.playerId) {
+  // Un lien vers un AUTRE salon que celui de la session enregistrée l'emporte : sinon le
+  // téléphone se reconnecterait à l'ancien salon (s'il existe encore) au lieu du nouveau.
+  if (session && session.code && prefillCode && prefillCode !== session.code) clearSession();
+  if (!loadSession()) {
     // Un lien de partage contenant déjà le code ET le pseudo permet de rejoindre directement.
     if (prefillCode && prefillName) { doJoin(prefillCode, prefillName); return; }
     renderJoin(null, prefillCode, prefillName);
@@ -76,7 +79,7 @@ function escAttr(v) {
 
 function renderJoin(error, prefillCode, prefillName) {
   app.innerHTML = `
-    <div class="logo title-font">PARTY CLASH</div>
+    <div class="logo"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
     <div class="card">
       <input type="text" id="code" placeholder="CODE DE LA PARTIE" maxlength="6" autocapitalize="characters" value="${escAttr(prefillCode)}">
       <input type="text" id="name" placeholder="Ton pseudo" maxlength="16" value="${escAttr(prefillName)}">
@@ -85,7 +88,12 @@ function renderJoin(error, prefillCode, prefillName) {
       <p class="join-hint">Code à 6 caractères donné en cours (séance ou quiz) ? Saisis-le simplement ici.</p>
     </div>
     <a class="espace-link" href="/arcade">🧠 Quorio · Arcade de quiz</a>
-    <a class="espace-link" href="/espace">Espace organisateur</a>`;
+    <a class="espace-link" href="#" id="allAppsLink">☰ Toutes les applis (séance, quiz en classe, épreuves…)</a>`;
+  document.body.classList.remove('hv-ingame');
+  if (window.HVApps) {
+    HVApps.mountNav({ label: 'Manette' });
+    document.getElementById('allAppsLink').onclick = (e) => { e.preventDefault(); HVApps.openMenu(); };
+  }
   document.getElementById('joinBtn').onclick = () => {
     const code = document.getElementById('code').value.trim().toUpperCase();
     const name = document.getElementById('name').value.trim();
@@ -100,8 +108,9 @@ function renderJoin(error, prefillCode, prefillName) {
 }
 
 function renderWaiting(msg, emoji) {
+  document.body.classList.add('hv-ingame');
   app.innerHTML = `
-    <div class="logo small title-font">PARTY CLASH</div>
+    <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
     <div class="card">
       <p style="font-size:1.25rem">${msg}</p>
       <div style="font-size:2.5rem;margin-top:10px">${emoji || '👀'}</div>
@@ -116,7 +125,7 @@ socket.on('party:end', ({ scores }) => {
   const rank = me ? (me.rank || scores.indexOf(me) + 1) : 0;
   const tied = me && scores.filter(p => p.rank === me.rank).length > 1;
   app.innerHTML = `
-    <div class="logo title-font">FIN DE SOIRÉE</div>
+    <div class="screen-title">Fin de soirée</div>
     <div class="card">
       <div style="font-size:3rem">${rank === 1 ? '🥇' : rank === 2 ? '🥈' : rank === 3 ? '🥉' : '🎉'}</div>
       <p style="font-size:1.3rem">Tu termines <b>${rank}${rank === 1 ? 'er' : 'ème'}${tied ? ' ex aequo' : ''}</b> avec <b>${me ? me.score : 0}</b> points !</p>
@@ -128,6 +137,7 @@ socket.on('party:end', ({ scores }) => {
 // DISPATCH générique
 // ============================================================
 socket.on('game:activate', (data) => {
+  document.body.classList.add('hv-ingame');
   ({ quiplash: pQuiplashActivate, undercover: pUndercoverActivate, quizduel: pQuizduelActivate,
      headsup: pHeadsupActivate, drawchain: pDrawchainActivate, dixit: pDixitActivate,
      timesup: pTimesupActivate, blancmanger: pBlancmangerActivate }[data.type] || (() => {}))(data);
@@ -205,7 +215,7 @@ function pQuiplashReveal(data) {
 function renderQpWaitingDone(deadline, label) {
   clearInterval(qpTimerInterval);
   app.innerHTML = `
-    <div class="logo small title-font">PARTY CLASH</div>
+    <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
     <div class="card">
       <p style="font-size:1.25rem">✅ Tous tes ${label} sont envoyés !</p>
       <p class="hint">En attente des autres joueurs ou de la fin du chrono…</p>
@@ -218,7 +228,7 @@ function renderQpAnswerStep(deadline) {
   const total = qpItems.length;
   const item = qpItems[qpIndex];
   app.innerHTML = `
-    <div class="logo small title-font">PARTY CLASH</div>
+    <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
     <div class="card">
       <p class="hint">Question ${qpIndex + 1} / ${total}</p>
       <div class="timer-ring" id="qpPlayerTimer">--:--</div>
@@ -241,7 +251,7 @@ function renderQpAnswerStep(deadline) {
 
 function renderQpVoteQuestion(data, iAmAuthor) {
   app.innerHTML = `
-    <div class="logo small title-font">PARTY CLASH</div>
+    <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
     <div class="card">
       <p class="hint">Question ${data.index + 1} / ${data.total}</p>
       <div class="timer-ring" id="qpPlayerTimer">--:--</div>
@@ -279,7 +289,7 @@ function pUndercoverPrivate(data) {
   ucMyRole = data.role;
   const roleLabel = data.role === 'civilian' ? '🙂 Tu es un CIVIL' : data.role === 'undercover' ? '🕵️ Tu es UNDERCOVER (mot différent, fonds-toi dans la masse !)' : '🎭 Tu es MR. WHITE (tu n\'as aucun mot, bluffe !)';
   app.innerHTML = `
-    <div class="logo small title-font">PARTY CLASH</div>
+    <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
     <div class="card">
       <p style="font-size:1.1rem">${roleLabel}</p>
       ${data.word ? `<div class="big-word">${data.word}</div>` : '<p class="hint">Écoute les autres pour deviner le mot…</p>'}
@@ -290,7 +300,7 @@ function pUndercoverPrivate(data) {
 function pUndercoverActivate(data) {
   if (data.phase === 'voting') {
     app.innerHTML = `
-      <div class="logo small title-font">PARTY CLASH</div>
+      <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
       <div class="card">
         <p style="font-size:1.2rem">🗳️ Qui penses-tu être l'imposteur ?</p>
         <div id="ucOpts"></div>
@@ -347,15 +357,16 @@ function pQuizduelActivate(data) {
   } else if (data.phase === 'results') {
     const mine = data.gains.find(g => g.id === myId);
     const myTeam = data.teams && data.teams.find(t => t.id === qzMyTeamId);
-    let msg = mine ? `Total : ${mine.total} pts${mine.gained ? ` (+${mine.gained})` : ''}` : 'Résultats de la manche';
-    if (myTeam) msg += ` — ${myTeam.name} : ${myTeam.score} pts`;
-    renderWaiting(msg, '📊');
+    const medal = (r) => (r === 1 ? '🥇' : r === 2 ? '🥈' : r === 3 ? '🥉' : '📊');
+    let msg = mine ? `${data.isFinal ? 'Classement final' : 'Podium de la manche'} : <b>${mine.rank === 1 ? '1er' : mine.rank + 'e'}</b> sur ${data.gains.length}<br>Total : ${mine.total} pts${mine.gained ? ` (+${mine.gained})` : ''}` : 'Résultats de la manche';
+    if (myTeam) msg += `<br>${escAttr(myTeam.name)} : ${myTeam.rank === 1 ? '1re' : myTeam.rank + 'e'} · ${myTeam.score} pts`;
+    renderWaiting(msg, medal(mine && mine.rank));
   }
 }
 
 function renderQzDraft(data) {
   app.innerHTML = `
-    <div class="logo small title-font">PARTY CLASH</div>
+    <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
     <div class="card">
       <p style="font-size:1.15rem">Choisis ${data.themesPerPlayer} thème(s) que tu aimerais jouer :</p>
       <div id="qzThemeList"></div>
@@ -368,7 +379,7 @@ function renderQzDraft(data) {
     const div = document.createElement('div');
     div.className = 'answer-card';
     div.style.margin = '8px auto'; div.style.maxWidth = '100%'; div.style.fontSize = '1rem';
-    div.textContent = theme;
+    div.textContent = `${(data.icons && data.icons[theme]) || ''} ${theme}`.trim();
     div.onclick = () => {
       if (selected.has(theme)) { selected.delete(theme); div.classList.remove('chosen'); }
       else {
@@ -388,7 +399,7 @@ function renderQzDraft(data) {
 
 function renderQzPick(data) {
   app.innerHTML = `
-    <div class="logo small title-font">PARTY CLASH</div>
+    <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
     <div class="card">
       <p style="font-size:1.15rem">🎯 C'est à ${data.teamMode ? 'ton équipe' : 'toi'} de choisir le thème :</p>
       <div id="qzPickList"></div>
@@ -399,7 +410,8 @@ function renderQzPick(data) {
     const div = document.createElement('div');
     div.className = 'answer-card';
     div.style.margin = '10px auto'; div.style.maxWidth = '100%';
-    div.textContent = theme;
+    div.className = 'answer-card theme-card';
+    div.innerHTML = `<span class="theme-ico">${(data.icons && data.icons[theme]) || '❓'}</span>${escAttr(theme)}`;
     div.onclick = () => {
       if (chosen) return;
       chosen = true;
@@ -418,19 +430,27 @@ function renderQzQuestion(data) {
   const v = data.view || { type: 'qcm', choices: data.choices };
   const label = v.type !== 'qcm' ? v.typeLabel : v.multiple ? 'Plusieurs bonnes réponses' : '';
   app.innerHTML = `
-    <div class="logo small title-font">PARTY CLASH</div>
+    <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
     <div class="card">
-      <p class="hint">${data.themeName} — Question ${data.questionIndex + 1}/${data.totalQuestions}${label ? ` · ${label}` : ''}</p>
+      <p class="hint">${data.themeIcon || ''} ${data.themeName} — Question ${data.questionIndex + 1}/${data.totalQuestions}${label ? ` · ${label}` : ''}</p>
       <div class="prompt-box">${data.question}</div>
       <div id="qzOpts"></div>
     </div>`;
   const wrap = document.getElementById('qzOpts');
   let answered = false;
+  const keepCards = v.type === 'qcm' || v.type === 'vrai_faux';
+  qzScreen = { type: v.type, keepCards };
   const send = (submission) => {
     if (answered) return;
     answered = true;
     playerAction('answer', submission);
-    qzWaitTimer = setTimeout(() => renderWaiting('Réponse envoyée ! En attente…', '⚡'), 300);
+    if (keepCards) {
+      [...wrap.querySelectorAll('.answer-card')].forEach(el => el.classList.add('disabled'));
+      [...wrap.querySelectorAll('button')].forEach(el => el.remove());
+      wrap.insertAdjacentHTML('afterend', '<p class="hint" id="qzSent">⚡ Réponse envoyée ! Correction dans un instant…</p>');
+    } else {
+      qzWaitTimer = setTimeout(() => renderWaiting('Réponse envoyée ! En attente…', '⚡'), 300);
+    }
   };
   const validateBtn = (onClick, disabled) => {
     const b = document.createElement('button');
@@ -441,9 +461,10 @@ function renderQzQuestion(data) {
     wrap.appendChild(b);
     return b;
   };
-  const card = (text) => {
+  const card = (text, i) => {
     const div = document.createElement('div');
     div.className = 'answer-card';
+    if (i !== undefined) div.dataset.idx = i;
     div.style.margin = '10px auto'; div.style.maxWidth = '100%';
     div.textContent = text;
     return div;
@@ -452,7 +473,7 @@ function renderQzQuestion(data) {
   if ((v.type === 'qcm' && !v.multiple) || v.type === 'vrai_faux') {
     // Un appui = réponse envoyée (comportement historique)
     v.choices.forEach((c, i) => {
-      const div = card(v.type === 'qcm' ? `${String.fromCharCode(65 + i)}. ${c}` : c);
+      const div = card(v.type === 'qcm' ? `${String.fromCharCode(65 + i)}. ${c}` : c, i);
       div.onclick = () => {
         if (answered) return;
         [...wrap.children].forEach(el => el.classList.add('disabled'));
@@ -466,7 +487,7 @@ function renderQzQuestion(data) {
     const selected = new Set();
     let btn;
     v.choices.forEach((c, i) => {
-      const div = card(`${String.fromCharCode(65 + i)}. ${c}`);
+      const div = card(`${String.fromCharCode(65 + i)}. ${c}`, i);
       div.onclick = () => {
         if (answered) return;
         if (selected.has(i)) { selected.delete(i); div.classList.remove('chosen'); } else { selected.add(i); div.classList.add('chosen'); }
@@ -526,6 +547,8 @@ function renderQzQuestion(data) {
   }
 }
 
+let qzScreen = null; // écran de question affiché : { type, keepCards }
+
 function pQuizduelReveal(data) {
   clearTimeout(qzWaitTimer);
   const mine = data.results.find(r => r.id === myId);
@@ -533,8 +556,30 @@ function pQuizduelReveal(data) {
   if (mine && mine.correct) { msg = `✅ Bonne réponse ! +${mine.points} pts`; icon = '🎉'; }
   else if (mine && mine.partial) { msg = `🟡 Presque ! +${mine.points} pts`; icon = '👍'; }
   else if (mine) msg = mine.answered ? '❌ Mauvaise réponse !' : '⌛ Pas de réponse';
-  if (mine && !mine.correct && data.answerDisplay) msg += ` — Réponse : ${data.answerDisplay}`;
-  renderWaiting(msg, icon);
+  const good = data.correctIndexes || [];
+  const wrap = document.getElementById('qzOpts');
+  const cards = wrap ? [...wrap.querySelectorAll('.answer-card[data-idx]')] : [];
+  if (qzScreen && qzScreen.keepCards && cards.length) {
+    // On colore les cases sur place : la bonne en vert, mon mauvais choix en rouge.
+    const picks = mine ? (mine.choices || (Number.isInteger(mine.choice) ? [mine.choice] : [])) : [];
+    cards.forEach(el => {
+      const i = Number(el.dataset.idx);
+      el.classList.remove('disabled', 'chosen');
+      if (good.includes(i)) el.classList.add('is-right');
+      else if (picks.includes(i)) el.classList.add('is-wrong');
+      else el.classList.add('is-dim');
+      if (picks.includes(i)) el.insertAdjacentHTML('afterbegin', '<span class="ac-tag">Ton choix</span>');
+    });
+    const sent = document.getElementById('qzSent');
+    if (sent) sent.remove();
+    wrap.insertAdjacentHTML('afterend', `<p class="qz-verdict ${mine && mine.correct ? 'ok' : mine && mine.partial ? 'mid' : 'ko'}">${msg}</p>`);
+  } else {
+    if (mine && !mine.correct && data.answerDisplay) msg += `<br><span class="hint">Réponse : ${escAttr(data.answerDisplay)}</span>`;
+    renderWaiting(msg, icon);
+  }
+  qzScreen = null;
+  const card = app.querySelector('.card');
+  if (card && data.explication) card.insertAdjacentHTML('beforeend', `<div class="qz-explain"><b>💡 Le savais-tu ?</b>${escAttr(data.explication)}</div>`);
   if (data.questionVotes && mine) renderQuestionVote();
 }
 
@@ -565,7 +610,7 @@ function pHeadsupActivate(data) {
     renderWaiting('L\'hôte va lancer les tours…', '⏳');
   } else if (data.phase === 'collect') {
     app.innerHTML = `
-      <div class="logo small title-font">PARTY CLASH</div>
+      <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
       <div class="card">
         <p style="font-size:1.15rem">Propose 1 à 2 noms (célébrités, persos, potes...) qui seront devinés pendant le jeu !</p>
         <div class="name-input-row"><input type="text" id="n1" placeholder="Nom 1" maxlength="40"></div>
@@ -609,7 +654,7 @@ function pDrawchainPrivate(data) {
 
 function renderDrawTask(word) {
   app.innerHTML = `
-    <div class="logo small title-font">PARTY CLASH</div>
+    <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
     <div class="card">
       <div class="prompt-box">🎨 Dessine : ${word}</div>
       <canvas id="dcCanvas" class="draw-canvas" width="500" height="500"></canvas>
@@ -623,7 +668,7 @@ function renderDrawTask(word) {
 
 function renderGuessTask(imgData) {
   app.innerHTML = `
-    <div class="logo small title-font">PARTY CLASH</div>
+    <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
     <div class="card">
       <p class="hint">Devine ce que ce dessin représente :</p>
       <img src="${imgData}" style="width:100%;border-radius:14px;background:white;margin:10px 0">
@@ -714,7 +759,7 @@ function pDixitActivate(data) {
 
 function renderDixitClueForm() {
   app.innerHTML = `
-    <div class="logo small title-font">PARTY CLASH</div>
+    <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
     <div class="card">
       <p style="font-size:1.15rem">🎙️ Choisis une carte et donne un indice (mot, phrase, chanson…) qui l'évoque sans être trop évident !</p>
       <input type="text" id="dxClue" placeholder="Ton indice…" maxlength="80">
@@ -743,7 +788,7 @@ function renderDixitClueForm() {
 
 function renderDixitChooseCard(clue) {
   app.innerHTML = `
-    <div class="logo small title-font">PARTY CLASH</div>
+    <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
     <div class="card">
       <div class="prompt-box">💭 "${clue}"</div>
       <p class="hint">Choisis la carte de ta main qui correspond le mieux :</p>
@@ -764,7 +809,7 @@ function renderDixitChooseCard(clue) {
 
 function renderDixitVote(clue, cards) {
   app.innerHTML = `
-    <div class="logo small title-font">PARTY CLASH</div>
+    <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
     <div class="card">
       <div class="prompt-box">💭 "${clue}"</div>
       <p class="hint">Vote pour la carte du conteur (pas la tienne !) :</p>
@@ -826,7 +871,7 @@ function pTimesupActivate(data) {
   if (data.phase !== 'turn') clearInterval(tuTimerInterval);
   if (data.phase === 'collect') {
     app.innerHTML = `
-      <div class="logo small title-font">PARTY CLASH</div>
+      <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
       <div class="card">
         <p style="font-size:1.15rem">Propose 1 à 2 mots à faire deviner pendant la partie !</p>
         <p class="hint">Pour corser : ajoute des mots interdits après « : »<br>ex. <i>Climatisation : refroidir, ventiler, froid</i></p>
@@ -848,7 +893,7 @@ function pTimesupActivate(data) {
     const header = data.phase === 'roundIntro' ? tuEsc(data.roundLabel) : `${tuEsc(data.roundLabel)}<br><span class="hint">${data.remaining} mot(s) restant(s)</span>`;
     if (amDescriber) {
       app.innerHTML = `
-        <div class="logo small title-font">PARTY CLASH</div>
+        <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
         <div class="card">
           <p style="font-size:1.15rem">${header}</p>
           <p style="font-size:1.3rem">🎯 C'est à toi de faire deviner${data.controllerMode === 'single' ? ` pour <b>${tuEsc(data.teamName)}</b>` : ''} !</p>
@@ -939,7 +984,7 @@ function pBlancmangerActivate(data) {
 
 function renderBmSubmit(blackCard) {
   app.innerHTML = `
-    <div class="logo small title-font">PARTY CLASH</div>
+    <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
     <div class="card">
       <div class="prompt-box">${blackCard}</div>
       <p class="hint">Choisis la carte la plus drôle dans ta main :</p>
@@ -964,7 +1009,7 @@ function renderBmSubmit(blackCard) {
 
 function renderBmJudge(blackCard, cards) {
   app.innerHTML = `
-    <div class="logo small title-font">PARTY CLASH</div>
+    <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
     <div class="card">
       <div class="prompt-box">${blackCard}</div>
       <p class="hint">🎙️ Choisis la carte la plus drôle :</p>

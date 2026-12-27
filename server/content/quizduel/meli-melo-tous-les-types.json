@@ -1,37 +1,65 @@
 {
   "name": "Méli-mélo (tous les types)",
-  "tags": ["culture générale", "démo"],
+  "icon": "🎯",
+  "tags": [
+    "culture générale",
+    "démo"
+  ],
   "questions": [
     {
       "q": "Quelle est la capitale du Canada ?",
-      "choices": ["Toronto", "Ottawa", "Montréal", "Vancouver"],
-      "correct": 1
+      "choices": [
+        "Toronto",
+        "Ottawa",
+        "Montréal",
+        "Vancouver"
+      ],
+      "correct": 1,
+      "explication": "La reine Victoria a choisi Ottawa en 1857, un compromis entre le Canada anglophone et francophone ; Toronto et Montréal sont plus peuplées."
     },
     {
       "type": "qcm",
       "q": "Lesquelles de ces planètes sont des géantes gazeuses ?",
-      "choices": ["Jupiter", "Mars", "Saturne", "Vénus"],
-      "correct": [0, 2]
+      "choices": [
+        "Jupiter",
+        "Mars",
+        "Saturne",
+        "Vénus"
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explication": "Jupiter et Saturne sont surtout faites d'hydrogène et d'hélium ; Uranus et Neptune sont plutôt des géantes de glace."
     },
     {
       "type": "vrai_faux",
       "q": "La Grande Muraille de Chine est visible à l'œil nu depuis la Lune.",
-      "correct": false
+      "correct": false,
+      "explication": "Large de quelques mètres seulement, elle est invisible depuis la Lune, à 384 000 km ; même depuis l'orbite terrestre, on la distingue à peine."
     },
     {
       "type": "vrai_faux",
       "q": "Le cœur d'une crevette se trouve dans sa tête.",
-      "correct": true
+      "correct": true,
+      "explication": "Son cœur est logé dans le céphalothorax, la partie avant du corps où la tête et le thorax sont soudés."
     },
     {
       "type": "texte_libre",
       "q": "Quel élément chimique a pour symbole « O » ?",
-      "answers": ["Oxygène", "Oxygen"]
+      "answers": [
+        "Oxygène",
+        "Oxygen"
+      ],
+      "explication": "L'oxygène représente environ 21 % de l'air ; c'est Lavoisier qui lui a donné son nom à la fin du XVIIIe siècle."
     },
     {
       "type": "texte_libre",
       "q": "Dans quelle ville se trouve la tour Eiffel ?",
-      "answers": ["Paris"]
+      "answers": [
+        "Paris"
+      ],
+      "explication": "Construite pour l'Exposition universelle de 1889, la tour Eiffel mesure aujourd'hui environ 330 m avec ses antennes."
     },
     {
       "type": "curseur",
@@ -40,7 +68,8 @@
       "max": 1900,
       "correct": 1789,
       "tolerance": 0,
-      "step": 1
+      "step": 1,
+      "explication": "La prise de la Bastille, le 14 juillet 1789, marque le début de la Révolution ; le 14 Juillet est fête nationale depuis 1880."
     },
     {
       "type": "curseur",
@@ -50,35 +79,68 @@
       "correct": 71,
       "tolerance": 3,
       "step": 1,
-      "unit": "%"
+      "unit": "%",
+      "explication": "Les océans couvrent environ 71 % de la surface du globe et contiennent près de 97 % de l'eau de la Terre."
     },
     {
       "type": "puzzle",
       "q": "Classe ces planètes de la plus proche à la plus éloignée du Soleil.",
-      "items": ["Mercure", "Vénus", "Terre", "Mars"]
+      "items": [
+        "Mercure",
+        "Vénus",
+        "Terre",
+        "Mars"
+      ],
+      "explication": "Mercure orbite à environ 58 millions de km du Soleil, Vénus à 108, la Terre à 150 et Mars à 228 millions de km."
     },
     {
       "type": "puzzle",
       "q": "Remets ces inventions dans l'ordre chronologique.",
-      "items": ["L'imprimerie", "La machine à vapeur", "Le téléphone", "Internet"]
+      "items": [
+        "L'imprimerie",
+        "La machine à vapeur",
+        "Le téléphone",
+        "Internet"
+      ],
+      "explication": "Imprimerie de Gutenberg vers 1450, machine à vapeur au XVIIIe siècle, téléphone en 1876, puis Internet à partir de 1969."
     },
     {
       "type": "association",
       "q": "Associe chaque pays à sa capitale.",
       "pairs": [
-        { "left": "Italie", "right": "Rome" },
-        { "left": "Espagne", "right": "Madrid" },
-        { "left": "Portugal", "right": "Lisbonne" }
-      ]
+        {
+          "left": "Italie",
+          "right": "Rome"
+        },
+        {
+          "left": "Espagne",
+          "right": "Madrid"
+        },
+        {
+          "left": "Portugal",
+          "right": "Lisbonne"
+        }
+      ],
+      "explication": "Rome est la capitale de l'Italie, Madrid celle de l'Espagne et Lisbonne celle du Portugal."
     },
     {
       "type": "association",
       "q": "Associe chaque auteur à son œuvre.",
       "pairs": [
-        { "left": "Victor Hugo", "right": "Les Misérables" },
-        { "left": "Molière", "right": "Le Malade imaginaire" },
-        { "left": "Albert Camus", "right": "L'Étranger" }
-      ]
+        {
+          "left": "Victor Hugo",
+          "right": "Les Misérables"
+        },
+        {
+          "left": "Molière",
+          "right": "Le Malade imaginaire"
+        },
+        {
+          "left": "Albert Camus",
+          "right": "L'Étranger"
+        }
+      ],
+      "explication": "Les Misérables paraît en 1862 ; Molière joue Le Malade imaginaire en 1673, juste avant sa mort ; L'Étranger sort en 1942."
     }
   ]
 }

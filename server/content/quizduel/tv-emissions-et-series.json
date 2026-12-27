@@ -1,5 +1,6 @@
 {
   "name": "TV (émissions et séries)",
+  "icon": "📡",
   "tags": [
     "tv",
     "thème",
@@ -17,7 +18,8 @@
         "Chicago",
         "Boston"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Friends se déroule à Manhattan ; la façade de l'immeuble se trouve dans le quartier de Greenwich Village."
     },
     {
       "q": "Quel est le nom du café fréquenté par les héros de Friends ?",
@@ -27,7 +29,8 @@
         "Central Perk",
         "Le Peach Pit"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le Central Perk était un décor de studio ; une réplique a été ouverte plus tard pour les fans."
     },
     {
       "q": "Combien de saisons compte Friends ?",
@@ -37,7 +40,8 @@
         "12",
         "10"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Friends compte 10 saisons et 236 épisodes, diffusés de 1994 à 2004."
     },
     {
       "q": "Quel est le prénom du personnage joué par Jennifer Aniston dans Friends ?",
@@ -47,17 +51,19 @@
         "Phoebe",
         "Joey"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La coupe de cheveux de Rachel, « The Rachel », a été copiée dans le monde entier."
     },
     {
-      "q": "Quel est le nom de famille de la famille dans Les Simpson ?",
+      "q": "Comment s'appelle la femme d'Homer dans Les Simpson ?",
       "choices": [
-        "Griffin",
-        "Smith",
-        "Simpson",
-        "Belcher"
+        "Lisa",
+        "Marge",
+        "Maggie",
+        "Patty"
       ],
-      "correct": 2
+      "correct": 1,
+      "explication": "Marge, avec sa grande chevelure bleue, est l'épouse d'Homer et la mère de Bart, Lisa et Maggie."
     },
     {
       "q": "Comment s'appelle le père dans Malcolm ?",
@@ -67,7 +73,8 @@
         "Phil",
         "Hal"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Hal, le père de Malcolm, est joué par Bryan Cranston, futur Walter White de Breaking Bad."
     },
     {
       "q": "Quel métier exerce Sheldon dans The Big Bang Theory ?",
@@ -77,7 +84,8 @@
         "Avocat",
         "Journaliste"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Sheldon Cooper est physicien théoricien au Caltech, à Pasadena."
     },
     {
       "q": "Quel personnage de The Big Bang Theory porte souvent des t-shirts de super-héros ?",
@@ -87,7 +95,8 @@
         "Sheldon",
         "Raj"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Sheldon porte souvent des t-shirts de Flash ou de Green Lantern par-dessus un tee-shirt à manches longues."
     },
     {
       "q": "Combien de saisons compte Game of Thrones ?",
@@ -97,7 +106,8 @@
         "9",
         "8"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Game of Thrones compte 8 saisons et 73 épisodes, de 2011 à 2019."
     },
     {
       "q": "Sur quelle chaîne américaine était diffusée Game of Thrones ?",
@@ -107,7 +117,8 @@
         "ABC",
         "FOX"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "HBO a produit Game of Thrones, adaptée des romans de George R. R. Martin."
     },
     {
       "q": "Comment s'appelle le continent principal de Game of Thrones ?",
@@ -117,7 +128,8 @@
         "Westeros",
         "Pandora"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Westeros est divisé en Sept Couronnes ; Essos se trouve de l'autre côté de la mer."
     },
     {
       "q": "Quel personnage élève trois dragons dans Game of Thrones ?",
@@ -127,7 +139,8 @@
         "Sansa",
         "Daenerys"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Daenerys Targaryen, « la Mère des dragons », élève Drogon, Rhaegal et Viserion."
     },
     {
       "q": "Dans Stranger Things, comment s'appelle le monde parallèle ?",
@@ -137,7 +150,8 @@
         "Le Nether",
         "Le Monde Gris"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'Upside Down, ou « monde à l'envers », est une version sombre et inquiétante de Hawkins."
     },
     {
       "q": "Quel acteur ou actrice joue Eleven dans Stranger Things ?",
@@ -147,7 +161,8 @@
         "Millie Bobby Brown",
         "Maisie Williams"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Millie Bobby Brown avait 12 ans lors de la première saison ; elle a été nommée aux Emmy Awards."
     },
     {
       "q": "Quelle série suit les employés de Dunder Mifflin ?",
@@ -157,7 +172,8 @@
         "Brooklyn Nine-Nine",
         "The Office"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "The Office américaine est adaptée de la série britannique de Ricky Gervais."
     },
     {
       "q": "Dans Kaamelott, qui joue le roi Arthur ?",
@@ -167,7 +183,8 @@
         "Lionnel Astier",
         "Alain Chabat"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Alexandre Astier a créé Kaamelott, joue Arthur et compose aussi la musique de la série."
     },
     {
       "q": "Quel est le prénom de la protagoniste de HPI ?",
@@ -177,7 +194,8 @@
         "Morgane",
         "Julie"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Morgane Alvaro, jouée par Audrey Fleurot, a un QI de 160."
     },
     {
       "q": "Quelle série française suit des agents artistiques à Paris ?",
@@ -187,7 +205,8 @@
         "Validé",
         "Dix pour cent"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Dix pour cent a été adaptée dans de nombreux pays, dont le Royaume-Uni et l'Inde."
     },
     {
       "q": "Quel personnage jaune vit à Springfield ?",
@@ -197,7 +216,8 @@
         "Bob Belcher",
         "Stan Smith"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Homer Simpson travaille à la centrale nucléaire de Springfield ; son « D'oh ! » est devenu culte."
     },
     {
       "q": "Quel ami accompagne souvent Scooby-Doo ?",
@@ -207,7 +227,8 @@
         "Sammy",
         "Vera"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Sammy et Scooby partagent leur goût pour les Scooby Snacks et leur peur des fantômes."
     },
     {
       "q": "Quel médecin grincheux est le héros de Dr House ?",
@@ -217,7 +238,8 @@
         "Shaun Murphy",
         "Gregory House"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Gregory House, joué par Hugh Laurie, s'inspire de Sherlock Holmes."
     },
     {
       "q": "Quelle série raconte les aventures de Walter White ?",
@@ -227,7 +249,8 @@
         "The Wire",
         "Better Call Saul"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Breaking Bad a été diffusée de 2008 à 2013 ; elle est souvent citée parmi les meilleures séries de l'histoire."
     },
     {
       "q": "Quel est le métier de Walter White au début de Breaking Bad ?",
@@ -237,7 +260,8 @@
         "Professeur de chimie",
         "Policier"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Walter White enseigne la chimie au lycée avant de fabriquer de la méthamphétamine."
     },
     {
       "q": "Quelle série met en scène le personnage de Dexter Morgan ?",
@@ -247,7 +271,8 @@
         "Mentalist",
         "Dexter"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Dexter est expert en analyse de traces de sang à la police de Miami… et tueur en série."
     },
     {
       "q": "Quelle série suit les aventures de Ted Mosby ?",
@@ -257,7 +282,8 @@
         "The Office",
         "Malcolm"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Ted Mosby raconte à ses enfants, en 2030, comment il a rencontré leur mère."
     },
     {
       "q": "Quel bar fréquentent les héros de How I Met Your Mother ?",
@@ -267,7 +293,8 @@
         "MacLaren's",
         "Cheers"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le MacLaren's est inspiré d'un vrai bar de New York, le McGee's."
     },
     {
       "q": "Comment s'appelle le meilleur ami de Ted dans How I Met Your Mother ?",
@@ -277,7 +304,8 @@
         "Lily",
         "Marshall"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Marshall Eriksen, ami de fac de Ted, forme un couple inséparable avec Lily."
     },
     {
       "q": "Qui présente Koh-Lanta ?",
@@ -287,7 +315,8 @@
         "Nikos Aliagas",
         "Jean-Luc Reichmann"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Denis Brogniart présente Koh-Lanta depuis 2002 ; ses « Ah ! » sont devenus cultes."
     },
     {
       "q": "Dans Fort Boyard, comment s'appelle le vieux sage qui pose des énigmes ?",
@@ -297,7 +326,8 @@
         "Père Fouras",
         "Professeur Tournesol"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le père Fouras pose ses énigmes du haut de la vigie du fort depuis 1990."
     },
     {
       "q": "Quelle émission culinaire est présentée par Stéphane Rotenberg ?",
@@ -307,7 +337,8 @@
         "Affaire conclue",
         "Top Chef"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Stéphane Rotenberg présente Top Chef sur M6 depuis 2010."
     },
     {
       "q": "Quelle émission fait tourner des fauteuils rouges ?",
@@ -317,7 +348,8 @@
         "Star Academy",
         "Mask Singer"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les coachs de The Voice écoutent dos à la scène et se retournent s'ils sont séduits."
     },
     {
       "q": "Quelle émission demande de compléter les paroles de chansons ?",
@@ -327,7 +359,8 @@
         "N'oubliez pas les paroles",
         "Motus"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les candidats de N'oubliez pas les paroles peuvent cumuler des centaines de milliers d'euros en série de victoires."
     },
     {
       "q": "Quel animateur présente N'oubliez pas les paroles ?",
@@ -337,7 +370,8 @@
         "Jean-Pierre Foucault",
         "Nagui"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Nagui présente N'oubliez pas les paroles sur France 2 depuis 2007 ; il anime aussi Taratata."
     },
     {
       "q": "Quelle émission est associée au slogan « C'est mon dernier mot » ?",
@@ -347,7 +381,8 @@
         "Motus",
         "Questions pour un champion"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "« C'est votre dernier mot ? » demandait Jean-Pierre Foucault avant de valider une réponse."
     },
     {
       "q": "Quel animateur présentait Qui veut gagner des millions ?",
@@ -357,7 +392,8 @@
         "Jean-Pierre Foucault",
         "Julien Lepers"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Jean-Pierre Foucault a présenté Qui veut gagner des millions ? sur TF1 à partir de 2000."
     },
     {
       "q": "Quelle émission est associée à Alain Chabat ?",
@@ -367,7 +403,8 @@
         "Intervilles",
         "Burger Quiz"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le Burger Quiz a été créé par Alain Chabat en 2001 et relancé en 2018 sur TMC."
     },
     {
       "q": "Quel programme cache des célébrités sous des costumes ?",
@@ -377,7 +414,8 @@
         "The Voice",
         "Koh-Lanta"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Mask Singer est inspiré d'une émission sud-coréenne ; enquêteurs et public doivent deviner les célébrités."
     },
     {
       "q": "Dans Koh-Lanta, comment appelle-t-on l'épisode où deux représentants négocient avant la réunification ?",
@@ -387,7 +425,8 @@
         "Les ambassadeurs",
         "Le duel des chefs"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les ambassadeurs de chaque équipe négocient pour décider qui sera éliminé avant la réunification."
     },
     {
       "q": "Quelle émission oppose des aventuriers dans un fort ?",
@@ -397,7 +436,8 @@
         "Ninja Warrior",
         "Fort Boyard"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Fort Boyard est un véritable fort construit au XIXe siècle au large de l'île d'Aix."
     },
     {
       "q": "Quel jeu TV repose sur la culture générale rapide ?",
@@ -407,7 +447,8 @@
         "The Voice",
         "Affaire conclue"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Questions pour un champion a été lancée en 1988 sur FR3."
     },
     {
       "q": "Quel animateur est associé historiquement à Questions pour un champion ?",
@@ -417,7 +458,8 @@
         "Julien Lepers",
         "Camille Combal"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Julien Lepers a présenté Questions pour un champion pendant 28 ans, jusqu'en 2016."
     },
     {
       "q": "Quelle émission met en vente des objets de collection ?",
@@ -427,7 +469,8 @@
         "Mask Singer",
         "Affaire conclue"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Dans Affaire conclue, les vendeurs font estimer leurs objets avant de les vendre à des acheteurs professionnels."
     },
     {
       "q": "Quelle émission réunit des pâtissiers amateurs sous une tente ?",
@@ -437,7 +480,8 @@
         "MasterChef",
         "Objectif Top Chef"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le Meilleur Pâtissier est l'adaptation de l'émission britannique The Great British Bake Off."
     },
     {
       "q": "Quel animateur est associé à The Voice France ?",
@@ -447,7 +491,8 @@
         "Nikos Aliagas",
         "Stéphane Plaza"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Nikos Aliagas présente The Voice sur TF1 depuis la première saison en 2012."
     },
     {
       "q": "Quelle émission est consacrée aux entrepreneurs face à des investisseurs ?",
@@ -457,7 +502,8 @@
         "Patron incognito",
         "Qui veut être mon associé ?"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Dans Qui veut être mon associé ?, des chefs d'entreprise décident d'investir ou non dans des projets."
     },
     {
       "q": "Quels animaux ont longtemps été associés à Fort Boyard ?",
@@ -467,7 +513,8 @@
         "Les loups",
         "Les aigles"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les tigres gardaient le trésor de la salle centrale ; ils ont été retirés de l'émission en 2019."
     },
     {
       "q": "Quelle émission met des célébrités en compétition de danse ?",
@@ -477,7 +524,8 @@
         "Danse avec les stars",
         "The Voice"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Danse avec les stars associe des célébrités à des danseurs professionnels."
     },
     {
       "q": "Quelle émission culinaire accompagne de jeunes talents vers Top Chef ?",
@@ -487,7 +535,8 @@
         "Pékin Express",
         "Objectif Top Chef"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Objectif Top Chef, avec Philippe Etchebest, sélectionne de jeunes cuisiniers pour Top Chef."
     },
     {
       "q": "Quelle émission musicale française a révélé Jenifer ?",
@@ -497,7 +546,8 @@
         "The Voice",
         "Popstars"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Jenifer a remporté la première saison de Star Academy en 2002."
     },
     {
       "q": "Quelle émission culte opposait des villes françaises ?",
@@ -507,7 +557,8 @@
         "Intervilles",
         "Pyramide"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Intervilles a été lancée en 1962 ; les vachettes en étaient les stars."
     },
     {
       "q": "Quelle plateforme diffuse The Mandalorian ?",
@@ -517,7 +568,8 @@
         "Paramount+",
         "Disney+"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "The Mandalorian, lancée en 2019, a été la première série en prises de vues réelles de Star Wars."
     },
     {
       "q": "Quel bébé vert accompagne le Mandalorien ?",
@@ -527,7 +579,8 @@
         "Ewok",
         "Jabba"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Grogu, surnommé « Bébé Yoda », appartient à la même espèce que Yoda."
     },
     {
       "q": "Quelle plateforme a popularisé Stranger Things ?",
@@ -537,7 +590,8 @@
         "Netflix",
         "Apple TV+"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Stranger Things, lancée en 2016, est l'un des plus grands succès de Netflix."
     },
     {
       "q": "Quelle série suit la famille royale britannique ?",
@@ -547,7 +601,8 @@
         "The Office",
         "The Crown"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "The Crown a changé d'actrices au fil des saisons pour montrer Élisabeth II à différents âges."
     },
     {
       "q": "Quelle série Netflix se déroule dans les années 1980 à Hawkins ?",
@@ -557,7 +612,8 @@
         "Squid Game",
         "Mercredi"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Hawkins est une ville fictive de l'Indiana, aux États-Unis."
     },
     {
       "q": "Quelle série met en scène des voleurs dans des combinaisons rouges ?",
@@ -567,7 +623,8 @@
         "La Casa de Papel",
         "The Boys"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les braqueurs portent des combinaisons rouges et des masques de Salvador Dalí."
     },
     {
       "q": "Quel est le surnom du cerveau du braquage dans La Casa de Papel ?",
@@ -577,7 +634,8 @@
         "El Jefe",
         "El Profesor"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "El Profesor, joué par Álvaro Morte, prépare le braquage pendant des années."
     },
     {
       "q": "Quelle série coréenne a popularisé le jeu du 1, 2, 3 Soleil géant ?",
@@ -587,7 +645,8 @@
         "The Glory",
         "Kingdom"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Squid Game est devenue en 2021 la série la plus regardée de l'histoire de Netflix."
     },
     {
       "q": "Quel personnage principal apparaît dans The Witcher ?",
@@ -597,7 +656,8 @@
         "Geralt de Riv",
         "Daryl Dixon"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Geralt de Riv est un sorceleur, chasseur de monstres, joué par Henry Cavill puis Liam Hemsworth."
     },
     {
       "q": "Quelle série Marvel suit Wanda Maximoff et Vision ?",
@@ -607,17 +667,19 @@
         "Daredevil",
         "WandaVision"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "WandaVision imite à chaque épisode les sitcoms d'une décennie différente."
     },
     {
-      "q": "Quelle série Star Wars suit Obi-Wan Kenobi ?",
+      "q": "Quel acteur reprend le rôle d'Obi-Wan Kenobi dans la série Disney+ de 2022 ?",
       "choices": [
-        "Andor",
-        "Obi-Wan Kenobi",
-        "Ahsoka",
-        "The Mandalorian"
+        "Ewan McGregor",
+        "Hayden Christensen",
+        "Mark Hamill",
+        "Pedro Pascal"
       ],
-      "correct": 1
+      "correct": 0,
+      "explication": "Ewan McGregor jouait déjà Obi-Wan jeune dans la prélogie Star Wars des années 1999 à 2005."
     },
     {
       "q": "Quelle série raconte l'histoire des Targaryen avant Game of Thrones ?",
@@ -627,17 +689,19 @@
         "House of the Dragon",
         "The Crown"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "House of the Dragon se déroule environ 200 ans avant Game of Thrones, pendant la guerre civile des Targaryen."
     },
     {
-      "q": "Quelle série met en scène Wednesday Addams ?",
+      "q": "Quel réalisateur a dirigé plusieurs épisodes de la série Netflix 'Mercredi' (2022) ?",
       "choices": [
-        "Sabrina",
-        "Riverdale",
-        "Chilling Adventures",
-        "Mercredi"
+        "Steven Spielberg",
+        "Tim Burton",
+        "Guillermo del Toro",
+        "J. J. Abrams"
       ],
-      "correct": 3
+      "correct": 1,
+      "explication": "Tim Burton a réalisé les quatre premiers épisodes de Mercredi, avec Jenna Ortega."
     },
     {
       "q": "Qui joue Mercredi Addams dans la série Netflix ?",
@@ -647,7 +711,8 @@
         "Emma Myers",
         "Sophie Turner"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Jenna Ortega a rendu célèbre la danse de Mercredi, reprise par des millions de personnes sur les réseaux."
     },
     {
       "q": "Quelle série suit une Américaine nommée Emily dans la capitale française ?",
@@ -657,7 +722,8 @@
         "Emily in Paris",
         "The Crown"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Emily in Paris, avec Lily Collins, a été critiquée pour ses clichés sur les Français."
     },
     {
       "q": "Quel héros est avocat dans Daredevil ?",
@@ -667,7 +733,8 @@
         "Tony Stark",
         "Matt Murdock"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Matt Murdock, aveugle depuis l'enfance, combat le crime grâce à ses sens surdéveloppés."
     },
     {
       "q": "Quelle série met en scène le braqueur Arsène Lupin version moderne ?",
@@ -677,7 +744,8 @@
         "Engrenages",
         "Validé"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Assane Diop s'inspire des romans d'Arsène Lupin pour venger son père."
     },
     {
       "q": "Quel acteur incarne Assane Diop dans Lupin ?",
@@ -687,7 +755,8 @@
         "Omar Sy",
         "Gad Elmaleh"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Omar Sy a reçu le César du meilleur acteur en 2012 pour Intouchables."
     },
     {
       "q": "Quelle série raconte les aventures des Bridgerton ?",
@@ -697,7 +766,8 @@
         "Emily in Paris",
         "La Chronique des Bridgerton"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La Chronique des Bridgerton, produite par Shonda Rhimes, est adaptée des romans de Julia Quinn."
     },
     {
       "q": "Quelle série suit Joel et Ellie dans un monde post-apocalyptique ?",
@@ -707,17 +777,19 @@
         "The Walking Dead",
         "Black Mirror"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "The Last of Us est adaptée du jeu vidéo de Naughty Dog ; Pedro Pascal y joue Joel."
     },
     {
-      "q": "Quelle série est adaptée du jeu vidéo Fallout ?",
+      "q": "De quoi la série 'Fallout' (2024) est-elle l'adaptation ?",
       "choices": [
-        "The Last of Us",
-        "Halo",
-        "Fallout",
-        "Arcane"
+        "Une saga de jeux vidéo",
+        "Une bande dessinée",
+        "Un roman de Stephen King",
+        "Un film des années 1980"
       ],
-      "correct": 2
+      "correct": 0,
+      "explication": "Fallout est adaptée de la saga de jeux vidéo de Bethesda, dans une Amérique ravagée par une guerre nucléaire."
     },
     {
       "q": "Quelle série Amazon suit des super-héros corrompus ?",
@@ -727,7 +799,8 @@
         "Daredevil",
         "The Boys"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "The Boys est adaptée d'une bande dessinée de Garth Ennis."
     },
     {
       "q": "Quel groupe de héros parodie la Justice League dans The Boys ?",
@@ -737,17 +810,19 @@
         "Les Quatre Fantastiques",
         "Les Defenders"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les Sept, menés par le Protecteur (Homelander), cachent leur cruauté derrière leur image de héros."
     },
     {
-      "q": "Quelle série Disney+ met en scène Loki ?",
+      "q": "Dans la série Marvel 'Loki', quelle organisation surveille le bon déroulement du temps ?",
       "choices": [
-        "Moon Knight",
-        "WandaVision",
-        "Loki",
-        "Hawkeye"
+        "Le SHIELD",
+        "La TVA",
+        "HYDRA",
+        "Le Wakanda"
       ],
-      "correct": 2
+      "correct": 1,
+      "explication": "La TVA (Time Variance Authority) arrête les « variants » qui s'écartent du cours prévu du temps."
     },
     {
       "q": "Quelle série Marvel présente le Faucon et le Soldat de l'Hiver ?",
@@ -757,7 +832,8 @@
         "Moon Knight",
         "Falcon and the Winter Soldier"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Sam Wilson (Falcon) hérite du bouclier de Captain America à la fin de la série."
     },
     {
       "q": "Quel dessin animé met en scène Bob, Patrick et Plankton ?",
@@ -767,7 +843,8 @@
         "Futurama",
         "South Park"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Bob l'Éponge travaille au Crabe Croustillant ; Plankton veut voler la recette du pâté de crabe."
     },
     {
       "q": "Dans Bob l'Éponge, comment s'appelle le patron du Crabe Croustillant ?",
@@ -777,17 +854,19 @@
         "Monsieur Krabs",
         "Plankton"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "M. Krabs, crabe obsédé par l'argent, dirige le Crabe Croustillant."
     },
     {
-      "q": "Quel dessin animé suit les aventures de Titeuf ?",
+      "q": "Qui est le créateur suisse de la bande dessinée Titeuf, adaptée en dessin animé ?",
       "choices": [
-        "Boule et Bill",
-        "Lucky Luke",
-        "Oggy et les Cafards",
-        "Titeuf"
+        "Zep",
+        "Uderzo",
+        "Franquin",
+        "Riad Sattouf"
       ],
-      "correct": 3
+      "correct": 0,
+      "explication": "Zep a créé Titeuf en 1992 ; le personnage est reconnaissable à sa mèche blonde."
     },
     {
       "q": "Quel chien accompagne son petit maître Boule ?",
@@ -797,7 +876,8 @@
         "Milou",
         "Scooby"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Boule et Bill a été créé par Jean Roba en 1959 ; Bill est un cocker roux."
     },
     {
       "q": "Quel chat poursuit souvent Titi ?",
@@ -807,7 +887,8 @@
         "Grosminet",
         "Oggy"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Grosminet, le chat, essaie sans cesse d'attraper le canari Titi : « J'ai cru voir un rominet ! »"
     },
     {
       "q": "Quel coyote poursuit Bip Bip ?",
@@ -817,7 +898,8 @@
         "Bugs Bunny",
         "Vil Coyote"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Vil Coyote commande toutes sortes de gadgets ACME qui se retournent contre lui."
     },
     {
       "q": "Quel canard Disney porte un costume de marin ?",
@@ -827,17 +909,19 @@
         "Picsou",
         "Porky"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Donald Duck, créé en 1934, porte une veste de marin mais pas de pantalon."
     },
     {
-      "q": "Quel personnage vit à Bikini Bottom ?",
+      "q": "Dans Bob l'Éponge, quel personnage est un écureuil qui vit sous la mer dans une bulle d'air ?",
       "choices": [
-        "Homer Simpson",
-        "Sonic",
-        "Bob l'Éponge",
-        "Titeuf"
+        "Sandy",
+        "Gary",
+        "Carlo",
+        "Pearl"
       ],
-      "correct": 2
+      "correct": 0,
+      "explication": "Sandy Écureuil, venue du Texas, porte un scaphandre quand elle sort de sa bulle."
     },
     {
       "q": "Dans Dragon Ball Z, qui est le principal héros ?",
@@ -847,7 +931,8 @@
         "Luffy",
         "Son Goku"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Son Goku, élevé sur Terre, est en fait un Saiyan venu d'une autre planète."
     },
     {
       "q": "Dans Pokémon, quel Pokémon est la mascotte de la licence ?",
@@ -857,17 +942,19 @@
         "Rondoudou",
         "Miaouss"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Pikachu, Pokémon de type électrique, est devenu la mascotte de la licence grâce au dessin animé."
     },
     {
-      "q": "Quelle famille vit à Quahog dans Les Griffin ?",
+      "q": "Dans quelle ville fictive vit la famille des Griffin ?",
       "choices": [
-        "Les Simpson",
-        "Les Belcher",
-        "Les Griffin",
-        "Les Smith"
+        "Springfield",
+        "Quahog",
+        "South Park",
+        "Langley Falls"
       ],
-      "correct": 2
+      "correct": 1,
+      "explication": "Quahog est une ville fictive de Rhode Island ; le nom vient d'une sorte de palourde."
     },
     {
       "q": "Comment s'appelle le bébé des Griffin ?",
@@ -877,7 +964,8 @@
         "Morty",
         "Stewie"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Stewie Griffin est un bébé au langage très soutenu qui rêve de dominer le monde."
     },
     {
       "q": "Quel personnage de South Park porte souvent une capuche orange ?",
@@ -887,7 +975,8 @@
         "Stan",
         "Kyle"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Kenny mourait dans presque chaque épisode des premières saisons : « Oh mon Dieu, ils ont tué Kenny ! »"
     },
     {
       "q": "Dans Futurama, comment s'appelle le robot alcoolique ?",
@@ -897,17 +986,19 @@
         "Bender",
         "Calculon"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Bender, robot cynique, a besoin d'alcool pour fonctionner."
     },
     {
-      "q": "Quelle série animée suit Rick et Morty ?",
+      "q": "Qui a cocréé la série animée 'Rick et Morty' avec Dan Harmon ?",
       "choices": [
-        "Futurama",
-        "American Dad",
-        "Family Guy",
-        "Rick et Morty"
+        "Matt Groening",
+        "Seth MacFarlane",
+        "Justin Roiland",
+        "Trey Parker"
       ],
-      "correct": 3
+      "correct": 2,
+      "explication": "Justin Roiland doublait à l'origine les voix de Rick et de Morty."
     },
     {
       "q": "Quel scientifique excentrique accompagne Morty ?",
@@ -917,7 +1008,8 @@
         "Hubert Farnsworth",
         "Dexter"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Rick Sanchez, grand-père de Morty, voyage à travers les dimensions avec son pistolet à portails."
     },
     {
       "q": "Qui vit dans un ananas sous la mer ?",
@@ -927,7 +1019,8 @@
         "Bob l'Éponge",
         "Plankton"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Bob l'Éponge vit dans un ananas à Bikini Bottom, avec son escargot Gary."
     },
     {
       "q": "Quel dessin animé met en scène Marinette Dupain-Cheng ?",
@@ -937,7 +1030,8 @@
         "Titeuf",
         "Miraculous"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Miraculous est une série française ; Marinette vit à Paris, au-dessus de la boulangerie de ses parents."
     },
     {
       "q": "Quel super-héros est l'alter ego de Marinette ?",
@@ -947,27 +1041,30 @@
         "Wonder Woman",
         "Sailor Moon"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Marinette devient Ladybug et forme un duo avec Chat Noir, alias Adrien."
     },
     {
-      "q": "Quel est le prénom du héros de Malcolm ?",
+      "q": "Dans Malcolm, comment s'appelle le petit frère de Malcolm, le plus jeune au début de la série ?",
       "choices": [
         "Dewey",
         "Reese",
-        "Malcolm",
+        "Jamie",
         "Francis"
       ],
-      "correct": 2
+      "correct": 0,
+      "explication": "Dewey, le petit frère, est un enfant rêveur et doué pour la musique."
     },
     {
-      "q": "Quelle série policière française suit le commandant Cordier ?",
+      "q": "Quelle série policière française suit le commissaire Cordier et sa fille juge ?",
       "choices": [
         "Julie Lescaut",
         "Navarro",
         "Commissaire Moulin",
         "Les Cordier, juge et flic"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Pierre Mondy joue le commissaire Cordier et Bruno Madinier son fils, juge dans la série."
     },
     {
       "q": "Quelle série suit les enquêtes de Gibbs ?",
@@ -977,7 +1074,8 @@
         "Bones",
         "Mentalist"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Leroy Jethro Gibbs, joué par Mark Harmon, dirige une équipe d'enquêteurs de la marine américaine."
     },
     {
       "q": "Quel médecin est l'héroïne de Grey's Anatomy ?",
@@ -987,7 +1085,8 @@
         "Meredith Grey",
         "Miranda Bailey"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Grey's Anatomy est la plus longue série médicale de l'histoire de la télévision américaine."
     },
     {
       "q": "Quelle série suit les pompiers de la caserne 51 ?",
@@ -997,7 +1096,8 @@
         "911",
         "Chicago Fire"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Chicago Fire fait partie de l'univers « One Chicago », avec Chicago P.D. et Chicago Med."
     },
     {
       "q": "Quelle série suit les policiers du commissariat fictif de Brooklyn ?",
@@ -1007,7 +1107,8 @@
         "Parks and Recreation",
         "Scrubs"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Brooklyn Nine-Nine se déroule au 99e district de police de Brooklyn ; Jake Peralta en est le héros."
     }
   ]
 }

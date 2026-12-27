@@ -1,5 +1,6 @@
 {
   "name": "Les Belles Lettres (littérature)",
+  "icon": "📚",
   "tags": [
     "littérature",
     "thème",
@@ -19,7 +20,8 @@
         "Émile Zola",
         "Victor Hugo"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Victor Hugo a écrit Les Misérables en exil sur l'île de Guernesey ; le roman suit l'ancien bagnard Jean Valjean."
     },
     {
       "q": "Quel célèbre écrivain français a écrit la fresque sociale 'La Comédie humaine' ?",
@@ -29,7 +31,8 @@
         "Stendhal",
         "Victor Hugo"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La Comédie humaine réunit plus de 90 romans et nouvelles, avec des personnages qui reviennent d'un livre à l'autre."
     },
     {
       "q": "Quel roman d'Émile Zola dépeint la vie éprouvante des mineurs dans le Nord de la France ?",
@@ -39,7 +42,8 @@
         "Au Bonheur des Dames",
         "Nana"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Germinal (1885) raconte une grève de mineurs ; Zola est descendu lui-même dans une mine pour se documenter."
     },
     {
       "q": "Quel roman de Gustave Flaubert raconte le destin tragique d'Emma, une femme romanesque insatisfaite de sa vie ?",
@@ -49,7 +53,8 @@
         "Madame Bovary",
         "L'Éducation sentimentale"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Madame Bovary (1857) a valu à Flaubert un procès pour atteinte aux bonnes mœurs, dont il est sorti acquitté."
     },
     {
       "q": "Quel roman de Stendhal met en scène le jeune et ambitieux Julien Sorel ?",
@@ -59,7 +64,8 @@
         "La Chartreuse de Parme",
         "Le Rouge et le Noir"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le Rouge et le Noir (1830) s'inspire d'un vrai fait divers ; le titre évoquerait l'armée et l'Église."
     },
     {
       "q": "Quel poète français est l'auteur du célèbre recueil 'Les Fleurs du mal' publié en 1857 ?",
@@ -69,7 +75,8 @@
         "Charles Baudelaire",
         "Stéphane Mallarmé"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les Fleurs du mal (1857) ont été condamnées en justice et six poèmes ont dû être retirés."
     },
     {
       "q": "Quel jeune poète prodige a écrit le poème 'Le Bateau ivre' avant d'abandonner la poésie à 20 ans ?",
@@ -79,7 +86,8 @@
         "Arthur Rimbaud",
         "Guillaume Apollinaire"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Rimbaud a écrit Le Bateau ivre à 16 ans ; il a cessé d'écrire vers 20 ans pour voyager, jusqu'en Éthiopie."
     },
     {
       "q": "Quel auteur français du XVIIe siècle a écrit les célèbres 'Fables' imagées mettant en scène des animaux ?",
@@ -89,7 +97,8 @@
         "Charles Perrault",
         "Nicolas Boileau"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La Fontaine a publié 243 fables, dont Le Corbeau et le Renard et La Cigale et la Fourmi."
     },
     {
       "q": "Quel dramaturge français est l'auteur des comédies mythiques 'L'Avare', 'Le Misanthrope' et 'Le Bourgeois gentilhomme' ?",
@@ -99,7 +108,8 @@
         "Jean Racine",
         "Marivaux"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Molière, de son vrai nom Jean-Baptiste Poquelin, était aussi comédien et directeur de troupe."
     },
     {
       "q": "Dans quel roman d'Alexandre Dumas retrouve-t-on D'Artagnan, Athos, Porthos et Aramis ?",
@@ -109,7 +119,8 @@
         "Les Trois Mousquetaires",
         "La Reine Margot"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "D'Artagnan s'inspire d'un vrai mousquetaire de Louis XIV ; Dumas a écrit le roman avec Auguste Maquet."
     },
     {
       "q": "Quel auteur britannique a créé le légendaire détective Sherlock Holmes et son fidèle compagnon le Dr Watson ?",
@@ -119,7 +130,8 @@
         "Agatha Christie",
         "Edgar Allan Poe"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Sherlock Holmes est apparu en 1887 dans Une étude en rouge ; Conan Doyle était médecin."
     },
     {
       "q": "Dans quel roman d'aventures de Jules Verne rencontre-t-on le mystérieux Capitaine Nemo à bord du Nautilus ?",
@@ -129,7 +141,8 @@
         "Vingt mille lieues sous les mers",
         "Voyage au centre de la Terre"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le capitaine Nemo, dont le nom veut dire « personne » en latin, explore les océans à bord du Nautilus."
     },
     {
       "q": "Quelle célèbre autrice britannique a créé les détectives Hercule Poirot et Miss Marple ?",
@@ -139,7 +152,8 @@
         "Arthur Conan Doyle",
         "Enid Blyton"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Agatha Christie est l'auteure de romans la plus vendue au monde, avec Dix Petits Nègres et Le Crime de l'Orient-Express."
     },
     {
       "q": "Quel auteur français a créé le célèbre gentleman-cambrioleur Arsène Lupin ?",
@@ -149,7 +163,8 @@
         "Gaston Leroux",
         "Maurice Leblanc"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Arsène Lupin est apparu en 1905 ; Maurice Leblanc l'a même opposé à un « Herlock Sholmès »."
     },
     {
       "q": "Quel auteur visionnaire britannique a écrit le roman gothique 'Frankenstein ou le Prométhée moderne' ?",
@@ -159,7 +174,8 @@
         "Bram Stoker",
         "Mary Shelley"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Mary Shelley a imaginé Frankenstein à 18 ans, lors d'un concours d'histoires d'horreur en Suisse en 1816."
     },
     {
       "q": "Quel auteur irlandais est le créateur du mythique comte vampire 'Dracula' ?",
@@ -169,7 +185,8 @@
         "Mary Shelley",
         "Sheridan Le Fanu"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Dracula (1897) est un roman sous forme de lettres et de journaux intimes."
     },
     {
       "q": "Quel écrivain écossais a écrit 'L'Île au trésor' et 'L'Étrange Cas du docteur Jekyll et de M. Hyde' ?",
@@ -179,7 +196,8 @@
         "Walter Scott",
         "Arthur Conan Doyle"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Stevenson a dessiné la carte de L'Île au trésor pour amuser son beau-fils, avant d'écrire le roman."
     },
     {
       "q": "Quel roman de Daniel Defoe raconte la survie d'un naufragé sur une île déserte aux côtés de Vendredi ?",
@@ -189,7 +207,8 @@
         "Les Voyages de Gulliver",
         "Robinson Crusoé"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Robinson Crusoé (1719) s'inspire d'un vrai marin, Alexander Selkirk, abandonné sur une île pendant quatre ans."
     },
     {
       "q": "Quel auteur britannique a écrit la célèbre saga 'Le Seigneur des Anneaux' et 'Le Hobbit' ?",
@@ -199,7 +218,8 @@
         "J. R. R. Tolkien",
         "C. S. Lewis"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Tolkien, professeur à Oxford, a inventé des langues entières pour les elfes de la Terre du Milieu."
     },
     {
       "q": "Quelle autrice britannique est la créatrice du célèbre univers du jeune sorcier Harry Potter ?",
@@ -209,7 +229,8 @@
         "Enid Blyton",
         "Suzanne Collins"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "J. K. Rowling a eu l'idée de Harry Potter dans un train ; le premier tome est paru en 1997."
     },
     {
       "q": "Quel dramaturge anglais est l'auteur des tragédies immortelles 'Roméo et Juliette', 'Hamlet' et 'Macbeth' ?",
@@ -219,7 +240,8 @@
         "William Shakespeare",
         "Oscar Wilde"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Shakespeare a écrit environ 37 pièces et 154 sonnets ; il a inventé de nombreux mots anglais."
     },
     {
       "q": "Quel auteur espagnol a créé le célèbre chevalier idéaliste 'Don Quichotte' et son écuyer Sancho Panza ?",
@@ -229,7 +251,8 @@
         "Calderón de la Barca",
         "Federico García Lorca"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Don Quichotte (1605) attaque des moulins à vent qu'il prend pour des géants."
     },
     {
       "q": "Quel grand romancier russe est l'auteur des chefs-d'œuvre 'Guerre et Paix' et 'Anna Karénine' ?",
@@ -239,7 +262,8 @@
         "Alexandre Pouchkine",
         "Anton Tchekhov"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Guerre et Paix suit plusieurs familles russes pendant les guerres napoléoniennes ; le roman compte plus de 500 personnages."
     },
     {
       "q": "Quel écrivain russe a écrit le roman psychologique 'Crime et Châtiment' ainsi que 'Les Frères Karamazov' ?",
@@ -249,17 +273,19 @@
         "Nikolaï Gogol",
         "Ivan Tourgueniev"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Dans Crime et Châtiment, l'étudiant Raskolnikov commet un meurtre puis est rongé par la culpabilité."
     },
     {
-      "q": "Quel poète italien de la Renaissance est l'auteur de 'La Divine Comédie' décrivant l'Enfer, le Purgatoire et le Paradis ?",
+      "q": "Quel poète italien du Moyen Âge est l'auteur de 'La Divine Comédie' décrivant l'Enfer, le Purgatoire et le Paradis ?",
       "choices": [
         "Boccace",
         "Dante Alighieri",
         "Pétrarque",
         "Arioste"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Dante, guidé par le poète Virgile, traverse l'Enfer, le Purgatoire puis le Paradis."
     },
     {
       "q": "Quel écrivain américain est l'auteur du roman 'Moby Dick' racontant la traque d'une baleine blanche par le capitaine Achab ?",
@@ -269,7 +295,8 @@
         "Mark Twain",
         "Nathaniel Hawthorne"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Moby Dick (1851) commence par la phrase célèbre « Appelez-moi Ismaël »."
     },
     {
       "q": "Quel auteur américain a écrit 'Les Aventures de Tom Sawyer' et 'Huckleberry Finn' ?",
@@ -279,7 +306,8 @@
         "Edgar Allan Poe",
         "Mark Twain"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Mark Twain, de son vrai nom Samuel Clemens, a été pilote de bateau à vapeur sur le Mississippi."
     },
     {
       "q": "Quel écrivain américain, prix Nobel de littérature, a écrit 'Le Vieil Homme et la Mer' et 'L'Adieu aux armes' ?",
@@ -289,7 +317,8 @@
         "John Steinbeck",
         "F. Scott Fitzgerald"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Hemingway a reçu le prix Nobel de littérature en 1954, peu après Le Vieil Homme et la Mer."
     },
     {
       "q": "Quel auteur américain est célèbre pour son roman 'Le Grand Gatsby' symbole des années folles ?",
@@ -299,7 +328,8 @@
         "Truman Capote",
         "John Steinbeck"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Gatsby, millionnaire mystérieux, organise des fêtes somptueuses à Long Island dans les années 1920."
     },
     {
       "q": "Quel romancier américain a écrit 'Les Raisins de la colère' et 'Des souris et des hommes' ?",
@@ -309,17 +339,19 @@
         "Jack Kerouac",
         "John Updike"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les Raisins de la colère racontent l'exode des paysans ruinés lors de la Grande Dépression ; Steinbeck a reçu le Nobel en 1962."
     },
     {
-      "q": "Quel écrivain français, Prix Nobel de littérature, a écrit le poétique et universel conte 'Le Petit Prince' ?",
+      "q": "Quel écrivain et aviateur français a écrit le conte poétique et universel 'Le Petit Prince' ?",
       "choices": [
         "Albert Camus",
         "Antoine de Saint-Exupéry",
         "Jean-Paul Sartre",
         "Marcel Proust"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Saint-Exupéry, pilote de l'Aéropostale, a disparu en mer en 1944 ; il n'a jamais reçu le prix Nobel."
     },
     {
       "q": "Quel auteur français est l'auteur de la suite romanesque monumentale 'À la recherche du temps perdu' ?",
@@ -329,7 +361,8 @@
         "André Gide",
         "Louis-Ferdinand Céline"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "À la recherche du temps perdu compte sept tomes ; la madeleine trempée dans le thé y fait ressurgir les souvenirs."
     },
     {
       "q": "Quel écrivain et philosophe français, Prix Nobel 1957, a écrit 'L'Étranger' et 'La Peste' ?",
@@ -339,7 +372,8 @@
         "Jean-Paul Sartre",
         "Albert Camus"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Camus a reçu le prix Nobel à 44 ans ; L'Étranger commence par « Aujourd'hui, maman est morte. »"
     },
     {
       "q": "Quel philosophe et écrivain français, figure de l'existentialisme, a écrit la pièce 'Huis Clos' et le roman 'La Nausée' ?",
@@ -349,7 +383,8 @@
         "Jean-Paul Sartre",
         "Raymond Aron"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "« L'enfer, c'est les autres » est la réplique la plus célèbre de Huis clos (1944)."
     },
     {
       "q": "Quelle autrice française a marqué le féminisme et la littérature avec son essai 'Le Deuxième Sexe' et ses 'Mémoires d'une jeune fille rangée' ?",
@@ -359,7 +394,8 @@
         "Simone de Beauvoir",
         "Françoise Sagan"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "« On ne naît pas femme : on le devient » est la phrase la plus citée du Deuxième Sexe (1949)."
     },
     {
       "q": "Quelle célèbre autrice française a écrit les romans 'Claudine à l'école', 'Chéri' et 'Gigi' ?",
@@ -369,7 +405,8 @@
         "George Sand",
         "Françoise Sagan"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Colette a d'abord publié la série des Claudine sous le nom de son mari, Willy."
     },
     {
       "q": "Quelle écrivaine d'origine belge est devenue la première femme élue à l'Académie française en 1980 ?",
@@ -379,17 +416,19 @@
         "Colette",
         "Marguerite Duras"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Marguerite Yourcenar, autrice des Mémoires d'Hadrien, a été la première femme élue à l'Académie française."
     },
     {
-      "q": "Quel auteur français a écrit le roman 'L'Amant', couronné par le Prix Goncourt en 1984 ?",
+      "q": "Quelle autrice française a écrit le roman 'L'Amant', couronné par le Prix Goncourt en 1984 ?",
       "choices": [
         "Nathalie Sarraute",
         "Marguerite Duras",
         "Michel Tournier",
         "Françoise Sagan"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'Amant, inspiré de la jeunesse de Marguerite Duras en Indochine, a été vendu à des millions d'exemplaires."
     },
     {
       "q": "Quel roman fulgurant de Françoise Sagan écrit à seulement 18 ans est devenu un succès mondial en 1954 ?",
@@ -399,7 +438,8 @@
         "Des bleus à l'âme",
         "Bonjour tristesse"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Bonjour tristesse a rendu Françoise Sagan célèbre du jour au lendemain ; le titre vient d'un poème d'Éluard."
     },
     {
       "q": "Quel écrivain tchèque écrivant en allemand a rédigé 'La Métamorphose', où le héros se réveille changé en insecte ?",
@@ -409,7 +449,8 @@
         "Stefan Zweig",
         "Franz Kafka"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La Métamorphose commence par le réveil de Gregor Samsa transformé en « monstrueux insecte »."
     },
     {
       "q": "Quel poète français est l'auteur du célèbre poème 'Demain, dès l'aube...' écrit en hommage à sa fille Léopoldine ?",
@@ -419,7 +460,8 @@
         "Victor Hugo",
         "Alfred de Musset"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Hugo a écrit « Demain, dès l'aube… » pour sa fille Léopoldine, noyée dans la Seine en 1843."
     },
     {
       "q": "Quel dramaturge français a écrit la pièce héroïque 'Cyrano de Bergerac' en 1897 ?",
@@ -429,7 +471,8 @@
         "Jean Giraudoux",
         "Victor Hugo"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La tirade du nez fait partie d'une pièce en vers qui a triomphé dès sa première en 1897."
     },
     {
       "q": "Quel dramaturge français du XVIIe siècle a écrit la tragédie 'Le Cid' et sa célèbre tirade des 'âmes bien nées' ?",
@@ -439,7 +482,8 @@
         "Pierre Corneille",
         "Jean Racine"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "« Je suis jeune, il est vrai ; mais aux âmes bien nées / La valeur n'attend point le nombre des années. »"
     },
     {
       "q": "Quel célèbre tragédien français du XVIIe siècle est l'auteur de 'Phèdre', 'Andromaque' et 'Britannicus' ?",
@@ -449,7 +493,8 @@
         "Molière",
         "Marivaux"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Racine est le grand maître de la tragédie classique, en alexandrins et en cinq actes."
     },
     {
       "q": "Quel conteur français du XVIIe siècle a fixé par écrit 'Cendrillon', 'Le Petit Chaperon rouge' et 'Le Chat botté' ?",
@@ -459,7 +504,8 @@
         "Frères Grimm",
         "Jean de La Fontaine"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Charles Perrault a publié ses Contes de ma mère l'Oye en 1697."
     },
     {
       "q": "Quels deux frères allemands du XIXe siècle sont célèbres pour avoir collecté les contes 'Blanche-Neige' et 'Hänsel et Gretel' ?",
@@ -469,7 +515,8 @@
         "Les frères Grimm",
         "Les frères Goncourt"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Jacob et Wilhelm Grimm étaient aussi des linguistes ; ils ont commencé un grand dictionnaire allemand."
     },
     {
       "q": "Quel auteur danois est le célèbre créateur des contes 'La Petite Sirène', 'Le Vilain Petit Canard' et 'La Reine des neiges' ?",
@@ -479,7 +526,8 @@
         "Hans Christian Andersen",
         "Charles Perrault"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Andersen a écrit plus de 150 contes ; une statue de la Petite Sirène est devenue le symbole de Copenhague."
     },
     {
       "q": "Quel poète et dramaturge romantique français est l'auteur de 'Lorenzaccio' et de 'On ne badine pas avec l'amour' ?",
@@ -489,7 +537,8 @@
         "Alphonse de Lamartine",
         "Alfred de Vigny"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Musset a eu une liaison tumultueuse avec George Sand ; On ne badine pas avec l'amour date de 1834."
     },
     {
       "q": "Quel auteur romantique français est l'auteur du célèbre recueil 'Méditations poétiques' (1820) contenant le poème 'Le Lac' ?",
@@ -499,7 +548,8 @@
         "Théophile Gautier",
         "Alfred de Musset"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "« Ô temps, suspends ton vol ! » est le vers le plus célèbre du Lac de Lamartine."
     },
     {
       "q": "Quel écrivain britannique est le créateur de l'univers absurde et merveilleux d''Alice au pays des merveilles' ?",
@@ -509,7 +559,8 @@
         "J. M. Barrie",
         "Lewis Carroll"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Lewis Carroll, professeur de mathématiques à Oxford, a inventé l'histoire pour la petite Alice Liddell."
     },
     {
       "q": "Quel philosophe français des Lumières a écrit le conte philosophique 'Candide ou l'Optimisme' ?",
@@ -519,7 +570,8 @@
         "Jean-Jacques Rousseau",
         "Voltaire"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Candide (1759) se moque de l'optimisme naïf de Pangloss, pour qui « tout est au mieux »."
     },
     {
       "q": "Quel philosophe des Lumières est le maître d'œuvre principal de l'immense 'Encyclopédie' aux côtés de D'Alembert ?",
@@ -529,7 +581,8 @@
         "Condorcet",
         "Denis Diderot"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "L'Encyclopédie compte 28 volumes publiés entre 1751 et 1772, malgré la censure."
     },
     {
       "q": "Quel philosophe et écrivain du XVIIIe siècle a écrit 'Du contrat social' et l'autobiographie 'Les Confessions' ?",
@@ -539,7 +592,8 @@
         "Denis Diderot",
         "Montesquieu"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Contrat social (1762) commence par « L'homme est né libre, et partout il est dans les fers »."
     },
     {
       "q": "Quel auteur français du XVIIIe siècle a écrit le roman épistolaire libertin 'Les Liaisons dangereuses' ?",
@@ -549,7 +603,8 @@
         "Marquis de Sade",
         "Marivaux"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les Liaisons dangereuses (1782) racontent les manipulations de Merteuil et Valmont à travers leurs lettres."
     },
     {
       "q": "Quel auteur de la Renaissance française est l'auteur humaniste des géants rabelaisiens 'Pantagruel' et 'Gargantua' ?",
@@ -559,7 +614,8 @@
         "Michel de Montaigne",
         "Joachim du Bellay"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Rabelais, médecin et moine, a donné l'adjectif « gargantuesque » pour désigner un repas énorme."
     },
     {
       "q": "Quel philosophe humaniste du XVIe siècle a rédigé les célèbres 'Essais' sur la condition humaine et la sagesse ?",
@@ -569,7 +625,8 @@
         "Érasme",
         "François Rabelais"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Montaigne a écrit ses Essais dans la tour de son château ; il se demandait « Que sais-je ? »."
     },
     {
       "q": "Quel poète français de la Pléiade a écrit le célèbre poème 'Mignonne, allons voir si la rose...' ?",
@@ -579,7 +636,8 @@
         "Clément Marot",
         "Agrippa d'Aubigné"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Ronsard invite Cassandre à profiter de sa jeunesse, aussi courte que la vie d'une rose."
     },
     {
       "q": "Quel poète de la Pléiade est l'auteur du sonnet nostalgique 'Heureux qui, comme Ulysse, a fait un beau voyage' ?",
@@ -589,7 +647,8 @@
         "Étienne Jodelle",
         "Rémy Belleau"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Du Bellay a écrit ce sonnet dans Les Regrets, alors qu'il s'ennuyait de son Anjou natal pendant son séjour à Rome."
     },
     {
       "q": "Quel auteur français du XIXe siècle a écrit 'Le Capitaine Fracasse' et 'La Morte amoureuse' ?",
@@ -599,7 +658,8 @@
         "Gérard de Nerval",
         "Théophile Gautier"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Théophile Gautier, ami de Baudelaire, défendait « l'art pour l'art »."
     },
     {
       "q": "Quel écrivain français a écrit les célèbres nouvelles 'Carmen' et 'Colomba' ?",
@@ -609,7 +669,8 @@
         "Alphonse Daudet",
         "Prosper Mérimée"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Carmen (1845) a inspiré le célèbre opéra de Georges Bizet."
     },
     {
       "q": "Quel écrivain britannique est l'auteur adoré des enfants pour 'Charlie et la Chocolaterie', 'Matilda' et 'Le BGG' ?",
@@ -619,7 +680,8 @@
         "Michael Morpurgo",
         "Roald Dahl"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Roald Dahl a aussi été pilote de chasse pendant la Seconde Guerre mondiale."
     },
     {
       "q": "Quel auteur écossais a créé le personnage du garçon qui refusait de grandir, 'Peter Pan' ?",
@@ -629,7 +691,8 @@
         "A. A. Milne",
         "Lewis Carroll"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Peter Pan vit au Pays imaginaire avec la fée Clochette et affronte le capitaine Crochet."
     },
     {
       "q": "Quel poète grec de l'Antiquité est considéré comme l'auteur légendaire des épopées 'L'Iliade' et 'L'Odyssée' ?",
@@ -639,7 +702,8 @@
         "Virgile",
         "Sophocle"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "On ignore si Homère a réellement existé ; ses épopées étaient récitées bien avant d'être écrites."
     },
     {
       "q": "Quel poète latin de l'Antiquité a écrit 'L'Énéide', racontant les origines du peuple romain à travers le prince Énée ?",
@@ -649,7 +713,8 @@
         "Horace",
         "Ovide"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Virgile a écrit L'Énéide à la demande de l'empereur Auguste ; il voulait la brûler avant de mourir."
     },
     {
       "q": "Quel poète latin a rédigé 'Les Métamorphoses', célèbre recueil de mythes gréco-romains ?",
@@ -659,7 +724,8 @@
         "Ovide",
         "Virgile"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les Métamorphoses d'Ovide racontent environ 250 mythes de transformations."
     },
     {
       "q": "Quel auteur français du XIXe siècle est réputé pour ses contes et nouvelles réalistes et fantastiques comme 'Le Horla' et 'Boule de Suif' ?",
@@ -669,7 +735,8 @@
         "Alphonse Daudet",
         "Émile Zola"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Maupassant était un disciple de Flaubert ; Le Horla raconte la folie d'un homme hanté par un être invisible."
     },
     {
       "q": "Quel écrivain provençal est l'auteur des bucoliques 'Lettres de mon moulin' et 'Tartarin de Tarascon' ?",
@@ -679,7 +746,8 @@
         "Alphonse Daudet",
         "Frédéric Mistral"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les Lettres de mon moulin (1869) contiennent La Chèvre de monsieur Seguin."
     },
     {
       "q": "Quel écrivain et cinéaste aubagnais est le créateur des souvenirs d'enfance 'La Gloire de mon père' et 'Le Château de ma mère' ?",
@@ -689,7 +757,8 @@
         "Marcel Pagnol",
         "Jean Giono"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Marcel Pagnol, né à Aubagne, a aussi réalisé Marius et Manon des sources."
     },
     {
       "q": "Quel romancier français amoureux de la Haute-Provence a écrit 'Le Hussard sur le toit' et 'Regain' ?",
@@ -699,7 +768,8 @@
         "Henri Bosco",
         "Marcel Pagnol"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Jean Giono, né à Manosque, a écrit L'Homme qui plantait des arbres."
     },
     {
       "q": "Quel écrivain britannique satirique du XVIIIe siècle est l'auteur des 'Voyages de Gulliver' chez les Lilliputiens ?",
@@ -709,7 +779,8 @@
         "Daniel Defoe",
         "Laurence Sterne"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les Voyages de Gulliver (1726) se moquent de la société anglaise à travers des peuples imaginaires."
     },
     {
       "q": "Quel auteur britannique est célèbre pour son roman poignant 'Oliver Twist' et 'Un chant de Noël' ?",
@@ -719,7 +790,8 @@
         "Charles Dickens",
         "William Thackeray"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Dickens publiait ses romans en feuilleton ; Un chant de Noël met en scène l'avare Scrooge."
     },
     {
       "q": "Quelle autrice britannique a écrit le grand classique romantique 'Orgueil et Préjugés' ?",
@@ -729,7 +801,8 @@
         "Charlotte Brontë",
         "Virginia Woolf"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Orgueil et Préjugés (1813) raconte l'histoire d'Elizabeth Bennet et du fier M. Darcy."
     },
     {
       "q": "Quelle autrice britannique est l'auteure du passionné roman victorien 'Jane Eyre' ?",
@@ -739,7 +812,8 @@
         "Charlotte Brontë",
         "Anne Brontë"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Charlotte Brontë a publié Jane Eyre en 1847 sous le pseudonyme masculin de Currer Bell."
     },
     {
       "q": "Quelle autrice victorienne a écrit l'unique et sombre chef-d'œuvre romantique 'Les Hauts de Hurlevent' ?",
@@ -749,7 +823,8 @@
         "Emily Brontë",
         "Charlotte Brontë"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Emily Brontë est morte à 30 ans, un an après la publication de son unique roman."
     },
     {
       "q": "Quel auteur allemand du XIXe siècle est le père du drame théâtral 'Faust' et du roman 'Les Souffrances du jeune Werther' ?",
@@ -759,7 +834,8 @@
         "Heinrich Heine",
         "Novalis"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Goethe a travaillé sur Faust pendant presque soixante ans ; Werther a provoqué une véritable mode en Europe."
     },
     {
       "q": "Quel auteur britannique du XXe siècle est l'auteur des romans d'anticipation dystopiques '1984' et 'La Ferme des animaux' ?",
@@ -769,7 +845,8 @@
         "Ray Bradbury",
         "H. G. Wells"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Dans 1984, Big Brother surveille tout le monde ; Orwell était le pseudonyme d'Eric Blair."
     },
     {
       "q": "Quel auteur britannique a écrit le célèbre roman futuriste 'Le Meilleur des mondes' (Brave New World) en 1932 ?",
@@ -779,7 +856,8 @@
         "George Orwell",
         "Aldous Huxley"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Dans Le Meilleur des mondes, les humains sont fabriqués en laboratoire et classés en castes."
     },
     {
       "q": "Quel écrivain américain de science-fiction a écrit 'Fahrenheit 451', où les livres sont interdits et brûlés ?",
@@ -789,7 +867,8 @@
         "Arthur C. Clarke",
         "Philip K. Dick"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "451 °F, environ 232 °C, serait la température à laquelle le papier s'enflamme."
     },
     {
       "q": "Quel écrivain et biochimiste américain est le créateur du 'Cycle de Fondation' et des 'Trois lois de la robotique' ?",
@@ -799,7 +878,8 @@
         "Arthur C. Clarke",
         "Isaac Asimov"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Isaac Asimov a écrit ou dirigé plus de 500 livres ; ses lois de la robotique protègent les humains."
     },
     {
       "q": "Quel auteur américain est le créateur de la monumentale saga de science-fiction 'Dune' ?",
@@ -809,7 +889,8 @@
         "Dan Simmons",
         "Isaac Asimov"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Dune (1965) se déroule sur la planète désertique Arrakis, seule source de l'« épice »."
     },
     {
       "q": "Quel auteur français est célèbre pour ses romans palpitants 'Le Comte de Monte-Cristo' et 'La Tulipe noire' ?",
@@ -819,7 +900,8 @@
         "Paul Féval",
         "Eugène Sue"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le Comte de Monte-Cristo raconte la vengeance d'Edmond Dantès, emprisonné à tort au château d'If."
     },
     {
       "q": "Quel écrivain d'origine russe a écrit en anglais le roman 'Lolita' paru en 1955 ?",
@@ -829,7 +911,8 @@
         "Joseph Conrad",
         "Vladimir Nabokov"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Nabokov écrivait en russe puis en anglais ; il était aussi passionné de papillons."
     },
     {
       "q": "Quel poète et dramaturge irlandais de la fin du XIXe siècle est l'auteur du 'Portrait de Dorian Gray' et de 'L'Importance d'être Constant' ?",
@@ -839,7 +922,8 @@
         "Oscar Wilde",
         "W. B. Yeats"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Oscar Wilde est célèbre pour son humour ; il a été emprisonné pour son homosexualité en 1895."
     },
     {
       "q": "Quel auteur irlandais, pionnier de la littérature moderne du XXe siècle, a rédigé le roman complexe 'Ulysse' (1922) ?",
@@ -849,7 +933,8 @@
         "Samuel Beckett",
         "James Joyce"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Ulysse se déroule entièrement à Dublin en une seule journée, le 16 juin 1904."
     },
     {
       "q": "Quel dramaturge irlandais écrivant en français est l'auteur de la pièce du théâtre de l'absurde 'En attendant Godot' ?",
@@ -859,7 +944,8 @@
         "Jean Genet",
         "Samuel Beckett"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Beckett a reçu le prix Nobel en 1969 ; dans sa pièce, Godot n'arrive jamais."
     },
     {
       "q": "Quel dramaturge d'origine roumaine est le père du théâtre de l'absurde avec 'La Cantatrice chauve' et 'Rhinocéros' ?",
@@ -869,7 +955,8 @@
         "Boris Vian",
         "Jean Tardieu"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Ionesco a eu l'idée de La Cantatrice chauve en apprenant l'anglais avec une méthode aux phrases absurdes."
     },
     {
       "q": "Quel écrivain, poète et musicien français est l'auteur de 'L'Écume des jours' sous son nom et 'J'irai cracher sur vos tombes' sous pseudonyme ?",
@@ -879,7 +966,8 @@
         "Raymond Queneau",
         "Jacques Prévert"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Boris Vian a publié J'irai cracher sur vos tombes sous le nom de Vernon Sullivan, prétendu auteur américain."
     },
     {
       "q": "Quel poète populaire français est l'auteur du célèbre recueil 'Paroles' (1946) et de nombreux poèmes chantés ?",
@@ -889,7 +977,8 @@
         "Boris Vian",
         "Paul Éluard"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Paroles contient Barbara et Pour faire le portrait d'un oiseau ; Prévert a aussi écrit Les Feuilles mortes."
     },
     {
       "q": "Quel poète surréaliste et résistant français a rédigé le magnifique poème 'Liberté' en 1942 ?",
@@ -899,7 +988,8 @@
         "Louis Aragon",
         "Paul Éluard"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Les avions britanniques ont parachuté le poème Liberté au-dessus de la France occupée."
     },
     {
       "q": "Quel écrivain français, cofondateur de l'Oulipo, a écrit le roman 'Zazie dans le métro' et les 'Exercices de style' ?",
@@ -909,7 +999,8 @@
         "Raymond Queneau",
         "Italo Calvino"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Exercices de style raconte la même petite histoire de 99 façons différentes."
     },
     {
       "q": "Quel écrivain français de l'Oulipo a réussi l'exploit d'écrire un roman entier ('La Disparition') sans la lettre 'E' ?",
@@ -919,7 +1010,8 @@
         "Jacques Roubaud",
         "Georges Perec"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Georges Perec a aussi écrit Les Revenentes, qui n'utilise que la voyelle « e »."
     },
     {
       "q": "Quel poète et auteur dramatique romantique est l'auteur du drame 'Hernani' dont la première provoqua une célèbre bataille littéraire en 1830 ?",
@@ -929,7 +1021,8 @@
         "Victor Hugo",
         "Théophile Gautier"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La bataille d'Hernani a opposé partisans du romantisme et défenseurs du théâtre classique."
     },
     {
       "q": "Quel roman tragique de Victor Hugo met en scène la belle Esmeralda et le sonneur de cloches Quasimodo ?",
@@ -939,17 +1032,19 @@
         "Les Misérables",
         "Quatrevingt-treize"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Notre-Dame de Paris (1831) a contribué à sauver la cathédrale, alors délabrée."
     },
     {
-      "q": "Quel romancier français du XIXe siècle a écrit le poignant roman autobiographique 'L'Enfant' signé Jules Vallès ?",
+      "q": "Quel écrivain et communard du XIXe siècle a écrit la trilogie autobiographique 'L'Enfant', 'Le Bachelier' et 'L'Insurgé' ?",
       "choices": [
         "Jules Renard",
         "Émile Zola",
         "Alphonse Daudet",
         "Jules Vallès"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Jules Vallès a participé à la Commune de Paris en 1871 ; ses trois romans s'inspirent de sa vie."
     },
     {
       "q": "Quel auteur français est célèbre pour son court récit touchant 'Poil de Carotte' paru en 1894 ?",
@@ -959,7 +1054,8 @@
         "Alphonse Daudet",
         "Jules Vallès"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Poil de Carotte raconte l'enfance malheureuse d'un garçon roux mal aimé par sa mère."
     },
     {
       "q": "Quel écrivain colombien, Prix Nobel de littérature, est l'auteur de 'Cent ans de solitude' et du réalisme magique ?",
@@ -969,7 +1065,8 @@
         "Jorge Luis Borges",
         "Pablo Neruda"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "García Márquez a reçu le prix Nobel en 1982 ; Cent ans de solitude raconte la famille Buendía à Macondo."
     },
     {
       "q": "Quel poète chilien, Prix Nobel de littérature en 1971, est l'auteur du splendide 'Canto General' et des 'Vingt poèmes d'amour' ?",
@@ -979,7 +1076,8 @@
         "Jorge Luis Borges",
         "Octavio Paz"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Pablo Neruda, de son vrai nom Ricardo Reyes, a aussi été diplomate et ambassadeur en France."
     },
     {
       "q": "Quel célèbre conte philosophique de Voltaire met en scène un jeune homme ingénu guidé par le docteur Pangloss ?",
@@ -989,7 +1087,8 @@
         "Zadig",
         "L'Ingénu"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Candide est chassé du château de Thunder-ten-tronckh et découvre les malheurs du monde."
     },
     {
       "q": "Quel est le titre du premier roman de la série des 'Rougon-Macquart' écrit par Émile Zola ?",
@@ -999,37 +1098,41 @@
         "Le Ventre de Paris",
         "La Fortune des Rougon"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La Fortune des Rougon (1871) ouvre une série de 20 romans sur une famille sous le Second Empire."
     },
     {
-      "q": "Quel romancier français contemporain a écrit 'La Délicatesse', 'La Tresse' ou 'Renverser la table' ?",
+      "q": "Quel romancier français contemporain a écrit 'La Délicatesse', 'Charlotte' et 'Le Mystère Henri Pick' ?",
       "choices": [
         "Marc Levy",
         "Guillaume Musso",
         "Muriel Barbery",
         "David Foenkinos"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La Délicatesse a été adapté au cinéma en 2011 avec Audrey Tautou."
     },
     {
-      "q": "Quel écrivain français a écrit le roman d'anticipation politique 'La Nuit des temps' et 'Ravage' ?",
+      "q": "Quel écrivain français a écrit les romans de science-fiction 'La Nuit des temps' et 'Ravage' ?",
       "choices": [
         "Jules Verne",
         "René Barjavel",
         "Bernard Werber",
         "Pierre Boulle"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La Nuit des temps (1968) raconte la découverte d'un couple endormi sous la glace de l'Antarctique depuis 900 000 ans."
     },
     {
-      "q": "Quel auteur français est le célèbre créateur du 'Cycle des Ants' (Les Fourmis) paru dans les années 1990 ?",
+      "q": "Quel auteur français est le célèbre créateur de la trilogie 'Les Fourmis', commencée en 1991 ?",
       "choices": [
         "Bernard Werber",
         "Marc Levy",
         "René Barjavel",
         "Pierre Boulle"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Bernard Werber a mis douze ans à écrire Les Fourmis, traduit dans des dizaines de langues."
     },
     {
       "q": "Quel auteur français a écrit 'La Planète des singes' et 'Le Pont de la rivière Kwaï' ?",
@@ -1039,7 +1142,8 @@
         "Bernard Werber",
         "Pierre Boulle"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Pierre Boulle a écrit La Planète des singes en 1963 ; les deux romans ont été adaptés au cinéma."
     },
     {
       "q": "Quel poète français du Moyen Âge est l'auteur de la célèbre interrogation 'Mais où sont les neiges d'antan ?' ?",
@@ -1049,7 +1153,8 @@
         "Rutebeuf",
         "Chrétien de Troyes"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La Ballade des dames du temps jadis de François Villon répète ce refrain sur le temps qui passe."
     },
     {
       "q": "Quel poète médiéval français est l'auteur des premiers romans arthuriens mettant en scène Lancelot et Perceval ?",
@@ -1059,7 +1164,8 @@
         "Béroul",
         "Chrétien de Troyes"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Chrétien de Troyes a inventé le personnage de Lancelot et la quête du Graal au XIIe siècle."
     }
   ]
 }

@@ -1,5 +1,6 @@
 {
   "name": "7e art (cinéma et films)",
+  "icon": "🎬",
   "tags": [
     "cinéma",
     "thème",
@@ -17,7 +18,8 @@
         "Danny",
         "Andy"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Andy écrit même son nom sous la botte de Woody ; Toy Story (1995) est le premier film de Pixar."
     },
     {
       "q": "Dans quel film d'animation entend-on le panda Po s'entraîner au kung-fu ?",
@@ -27,17 +29,19 @@
         "Kung Fu Panda",
         "Madagascar"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Po, panda maladroit et fan de kung-fu, devient le Guerrier Dragon dans le film de DreamWorks sorti en 2008."
     },
     {
-      "q": "Quel légume effraye le petit écureuil Scrat dans 'L'Âge de Glace' quand il cherche son gland ?",
+      "q": "Dans 'L'Âge de glace', quel objet l'écureuil préhistorique Scrat poursuit-il sans fin ?",
       "choices": [
-        "Une carotte géante",
-        "Un navet de glace",
-        "Un potiron",
-        "Aucun, il ne cherche désespérément qu'un gland"
+        "Un gland",
+        "Une noisette",
+        "Une pomme de pin",
+        "Une châtaigne"
       ],
-      "correct": 3
+      "correct": 0,
+      "explication": "Scrat ne pense qu'à son gland, et ses tentatives pour le cacher provoquent des catastrophes géantes."
     },
     {
       "q": "Dans 'Le Roi Lion', comment s'appellent le suricate et le phacochère amis de Simba ?",
@@ -47,7 +51,8 @@
         "Timon et Pumbaa",
         "Tango et Cash"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Timon le suricate et Pumbaa le phacochère apprennent à Simba leur devise : « Hakuna Matata »."
     },
     {
       "q": "Dans 'Le Monde de Nemo', quelle ville australienne est inscrite sur le masque du plongeur ?",
@@ -57,7 +62,8 @@
         "Perth",
         "Sydney"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "L'adresse « P. Sherman, 42 Wallaby Way, Sydney » est écrite sur le masque : Dory s'en souvient pour retrouver Nemo."
     },
     {
       "q": "Dans 'Shrek 2', quel personnage rejoint la bande avec un accent espagnol et de grandes bottes ?",
@@ -67,7 +73,8 @@
         "Le Petit Chaperon Rouge",
         "Le Chat Potté"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le Chat Potté, doublé par Antonio Banderas en VO, a ensuite eu ses propres films."
     },
     {
       "q": "Dans 'Les Indestructibles', quel est le super-pouvoir du bébé Jack-Jack ?",
@@ -77,7 +84,8 @@
         "Il en a plusieurs (feu, téléportation, laser...)",
         "La super-vitesse"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Jack-Jack possède une multitude de pouvoirs : il s'enflamme, se téléporte, se transforme en monstre…"
     },
     {
       "q": "Quel film de Disney se déroule dans la ville fictive de Zootopie ?",
@@ -87,7 +95,8 @@
         "Zootopie",
         "Madagascar"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Zootopie (2016) est une ville peuplée d'animaux où la lapine Judy Hopps devient policière."
     },
     {
       "q": "Dans 'Aladdin' (1992), qui prête sa voix au Génie dans la version originale anglaise ?",
@@ -97,7 +106,8 @@
         "Eddie Murphy",
         "Tom Hanks"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Robin Williams improvisait énormément : une grande partie des répliques du Génie viennent de lui."
     },
     {
       "q": "Quel petit robot nettoyeur de planète tombe amoureux d'EVE dans un film Pixar de 2008 ?",
@@ -107,7 +117,8 @@
         "WALL-E",
         "R2-D2"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "WALL-E compacte les déchets d'une Terre abandonnée depuis 700 ans, jusqu'à l'arrivée de la robot EVE."
     },
     {
       "q": "Dans 'Là-haut', grâce à quoi la maison de Carl Fredricksen s'envole-t-elle ?",
@@ -117,7 +128,8 @@
         "Un sortilège magique",
         "Des milliers de ballons de baudruche"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Carl attache des milliers de ballons à sa maison pour rejoindre les chutes du Paradis, en Amérique du Sud."
     },
     {
       "q": "Dans 'Cars', quel numéro porte Flash McQueen sur sa carrosserie ?",
@@ -127,7 +139,8 @@
         "43",
         "95"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le 95 rappelle 1995, l'année de sortie de Toy Story, le premier film Pixar."
     },
     {
       "q": "Dans 'Monstres et Cie', quelle est la principale source d'énergie de la ville de Monstropolis au début ?",
@@ -137,7 +150,8 @@
         "Les cris de terreur des enfants",
         "L'électricité nucléaire"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les monstres font peur aux enfants pour récolter leurs cris ; ils découvriront que les rires produisent plus d'énergie."
     },
     {
       "q": "Quel film d'animation met en scène des êtres vivant dans le cerveau d'une jeune fille nommée Riley ?",
@@ -147,7 +161,8 @@
         "Soul",
         "Vice-Versa (Inside Out)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Joie, Tristesse, Colère, Peur et Dégoût pilotent les émotions de Riley depuis son quartier général."
     },
     {
       "q": "Dans 'Coco' (Pixar), vers quel monde Miguel est-il transporté le Jour des Morts ?",
@@ -157,37 +172,41 @@
         "Le Paradis des Guitares",
         "Le Royaume de la Musique"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Jour des morts, Miguel passe dans le monde des ancêtres, inspiré de la fête mexicaine du Día de Muertos."
     },
     {
-      "q": "Dans 'La Cité de la Peur', quelle phrase accompagne toujours le meurtre des projectionnistes ?",
+      "q": "Dans 'La Cité de la peur' (1994), avec quelles armes le tueur assassine-t-il les projectionnistes ?",
       "choices": [
-        "'Il bluffe !'",
-        "'Prenez un chewing-gum, Émile'",
-        "'On ne peut pas tromper mille fois une personne'",
-        "'C'est une bonne situation, ça ?'"
+        "Un marteau et une faucille",
+        "Une hache et une pelle",
+        "Un couteau et une fourchette",
+        "Une batte et une corde"
       ],
-      "correct": 1
+      "correct": 0,
+      "explication": "Le tueur de La Cité de la peur frappe avec un marteau et une faucille, comme dans le film d'horreur qu'il hante."
     },
     {
-      "q": "Dans 'Les Visiteurs', quel mot répète souvent Godefroy de Montmirail pour dire 'D'accord' ou 'C'est bon' ?",
+      "q": "Dans 'Les Visiteurs' (1993), comment s'appelle l'écuyer de Godefroy de Montmirail ?",
       "choices": [
-        "Messire !",
-        "Nenni !",
-        "Diantre !",
-        "OKAAAAY !"
+        "Jacquouille la Fripouille",
+        "Jacquart le Pendard",
+        "Gontran le Hardi",
+        "Jacquot la Canaille"
       ],
-      "correct": 3
+      "correct": 0,
+      "explication": "Jacquouille la Fripouille, joué par Christian Clavier, suit son maître Godefroy (Jean Reno) jusqu'au XXe siècle."
     },
     {
-      "q": "Dans 'Astérix & Obélix : Mission Cléopâtre', comment s'appelle l'architecte incapable d'aligner un mur ?",
+      "q": "Dans 'Astérix & Obélix : Mission Cléopâtre', quel architecte doit construire un palais pour Cléopâtre en trois mois ?",
       "choices": [
         "Ammonbofis",
         "Nexusis",
         "Numérobis",
         "Itinérabis"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "L'architecte Numérobis, joué par Jamel Debbouze, fait appel aux Gaulois et à leur potion magique."
     },
     {
       "q": "Dans 'Le Dîner de Cons', quelle est la passion / spécialité de François Pignon ?",
@@ -197,37 +216,41 @@
         "Collectionner des bouchons en liège",
         "Construire des maquettes en allumettes"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "François Pignon reproduit des monuments en allumettes, comme la tour Eiffel ou le Concorde."
     },
     {
-      "q": "Dans 'Les Bronzés font du ski', quelle est la boisson alcoolisée très forte offerte par les montagnards ?",
+      "q": "Quel réalisateur a signé 'Les Bronzés' (1978) et 'Les Bronzés font du ski' (1979) ?",
       "choices": [
-        "La Crapautine / La gâteau à la liqueur de crapaud",
-        "Le Génépi pur",
-        "La Gnôle du diable",
-        "L'Eau-de-vie de sapin"
+        "Patrice Leconte",
+        "Claude Zidi",
+        "Gérard Oury",
+        "Francis Veber"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Patrice Leconte a réalisé les deux films avec la troupe du Splendid."
     },
     {
-      "q": "Dans 'La Vérité si je mens !', quelle expression culte signifie 'Tu me jures que c'est vrai' ?",
+      "q": "Quelle expression, qui donne son titre au film de Thomas Gilou (1997), sert à jurer qu'on dit la vérité ?",
       "choices": [
-        "'Sur la tête de ma mère !'",
-        "'Paroles d'honneur !'",
-        "'Juré craché !'",
-        "'Croix de bois, croix de fer !'"
+        "La vérité si je mens !",
+        "Croix de bois, croix de fer !",
+        "Parole de scout !",
+        "Juré, craché !"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« La vérité si je mens ! » donne son titre au film de Thomas Gilou sur le quartier du Sentier, à Paris."
     },
     {
-      "q": "Dans 'La Grande Vadrouille', quel instrument de musique joue Louis de Funès (Chef d'orchestre) ?",
+      "q": "Dans 'La Grande Vadrouille' (1966), quel métier exerce Stanislas Lefort, joué par Louis de Funès ?",
       "choices": [
-        "L'Orchestre (Chef d'orchestre à l'Opéra)",
-        "La trompette",
-        "Le violon",
-        "Le piano"
+        "Chef d'orchestre",
+        "Peintre en bâtiment",
+        "Boulanger",
+        "Instituteur"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Stanislas Lefort, chef d'orchestre à l'Opéra, fait équipe avec un peintre en bâtiment joué par Bourvil."
     },
     {
       "q": "Dans 'Bienvenue chez les Ch'tis', quelle ville du Nord accueille le personnage de Dany Boon et Kad Merad ?",
@@ -237,27 +260,30 @@
         "Lens",
         "Bergues"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le film de Dany Boon (2008) a été tourné à Bergues, près de Dunkerque, avec la scène culte du beffroi."
     },
     {
-      "q": "Dans 'Les Trois Frères' (Les Inconnus), quel est le fameux cocktail préparé avec du Gin et d'autres liqueurs ?",
+      "q": "Quel trio d'humoristes incarne les frères Latour dans 'Les Trois Frères' (1995) ?",
       "choices": [
-        "Le 'Pousse-café'",
-        "Le 'Bambou'",
-        "Le 'MAMADOU'",
-        "Le 'Grodin'"
+        "Les Inconnus",
+        "Les Nuls",
+        "Les Robins des Bois",
+        "Les Charlots"
       ],
-      "correct": 2
+      "correct": 0,
+      "explication": "Les Inconnus (Didier Bourdon, Bernard Campan et Pascal Légitimus) ont écrit et joué Les Trois Frères."
     },
     {
-      "q": "Dans 'Le Père Noël est une ordure', que dit Thérèse lorsqu'elle reçoit le gilet tricoté par Pierre ?",
+      "q": "Dans 'Le Père Noël est une ordure', avec qui Thérèse tient-elle la permanence de SOS Détresse Amitié ?",
       "choices": [
-        "'C'est ravi !'",
-        "'Ah... c'est pour faire des serpillières ?'",
-        "'Il est très seyant !'",
-        "'Ah oui, il y a des trous pour les bras !'"
+        "Pierre",
+        "Félix",
+        "Zézette",
+        "Katia"
       ],
-      "correct": 3
+      "correct": 0,
+      "explication": "Thérèse (Anémone) et Pierre (Thierry Lhermitte) tiennent la permanence téléphonique le soir de Noël."
     },
     {
       "q": "Dans 'Rabbi Jacob', quelle danse mythique exécute Louis de Funès dans la rue ?",
@@ -267,27 +293,30 @@
         "La danse hassidique / klezmer",
         "Le tango"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La danse de Rabbi Jacob, rue des Rosiers, est l'une des scènes les plus célèbres de Louis de Funès."
     },
     {
-      "q": "Dans 'Chouchou', quelle est la réplique devenue culte prononcée par Gad Elmaleh ?",
+      "q": "Qui incarne le personnage principal du film 'Chouchou' (2003) ?",
       "choices": [
-        "'J'hallucine !'",
-        "'C'est tout à fait moi !'",
-        "'C'est la fête !'",
-        "'J'adore !'"
+        "Gad Elmaleh",
+        "Jamel Debbouze",
+        "Dany Boon",
+        "Élie Semoun"
       ],
-      "correct": 3
+      "correct": 0,
+      "explication": "Gad Elmaleh joue Chouchou, un immigré clandestin qui découvre Paris ; le film reprend son personnage de scène."
     },
     {
-      "q": "Dans 'Un nouvel espoir' ou la saga 'Taxi', quelle marque et modèle de voiture conduit Daniel (Samy Naceri) ?",
+      "q": "Dans le premier film de la saga 'Taxi' (1998), quelle voiture conduit Daniel (Samy Naceri) ?",
       "choices": [
         "Renault Safrane",
         "Peugeot 206",
         "Peugeot 406 (puis 407)",
         "Citroën Xantia"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Daniel, chauffeur de taxi marseillais fou de vitesse, pilote une Peugeot 406 très modifiée."
     },
     {
       "q": "Dans 'Camping', quel est le prénom du personnage emblématique joué par Franck Dubosc ?",
@@ -297,17 +326,19 @@
         "Patrick Chirac",
         "Paulo"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Patrick Chirac, vacancier fidèle du camping des Flots Bleus, est joué par Franck Dubosc."
     },
     {
-      "q": "Dans 'OSS 117 : Le Caire, nid d'espions', comment Jean Dujardin qualifie-t-il le pays où il est envoyé ?",
+      "q": "Quel acteur incarne Hubert Bonisseur de La Bath dans 'OSS 117 : Le Caire, nid d'espions' (2006) ?",
       "choices": [
-        "'C'est le pays des pyramides et du soleil'",
-        "'C'est une belle contrée'",
-        "'J'aime le beurre'",
-        "'C'est charmant'"
+        "Jean Dujardin",
+        "Gilles Lellouche",
+        "Guillaume Canet",
+        "José Garcia"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Jean Dujardin incarne cet agent secret macho et maladroit dans les parodies de Michel Hazanavicius."
     },
     {
       "q": "Dans 'Harry Potter', quelle est la maison de Poudlard représentée par un lion ?",
@@ -317,7 +348,8 @@
         "Poufsouffle",
         "Serpentard"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Gryffondor, maison de Harry, Ron et Hermione, valorise le courage ; son emblème est un lion."
     },
     {
       "q": "Dans 'Star Wars', quel est le vrai nom de jeune fille de la Princesse Leia ?",
@@ -327,7 +359,8 @@
         "Leia Amidala",
         "Leia Solo"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Leia est la fille d'Anakin Skywalker et de Padmé, adoptée par Bail Organa : elle est la sœur jumelle de Luke."
     },
     {
       "q": "Dans 'Le Seigneur des Anneaux', quel est le vrai nom du personnage surnommé Grand-Pas ?",
@@ -337,7 +370,8 @@
         "Faramir",
         "Legolas"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Aragorn, héritier du trône du Gondor, se fait appeler Grand-Pas quand il est rôdeur."
     },
     {
       "q": "Quel super-héros Marvel possède un bouclier en vibranium ?",
@@ -347,7 +381,8 @@
         "Captain America",
         "Thor"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le bouclier de Captain America est fait de vibranium, un métal fictif presque indestructible."
     },
     {
       "q": "Dans 'Pirates des Caraïbes', quel est le nom du navire du Capitaine Jack Sparrow ?",
@@ -357,7 +392,8 @@
         "Le Black Pearl",
         "Le Kraken"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le Black Pearl, navire aux voiles noires, est l'objet de toutes les convoitises de Jack Sparrow."
     },
     {
       "q": "Dans 'Jurassic Park', quel dinosaure attaque les voitures sous la pluie au début du parc ?",
@@ -367,7 +403,8 @@
         "Le Spinosaure",
         "Le Tyrannosaure Rex (T-Rex)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La scène du T. rex sous la pluie a été réalisée avec un énorme robot animatronique de plusieurs tonnes."
     },
     {
       "q": "Dans 'Matrix', quel est le véritable nom de Neo dans le monde virtuel ?",
@@ -377,7 +414,8 @@
         "Morpheus",
         "Agent Brown"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Dans la Matrice, Neo mène une vie de programmeur sous le nom de Thomas A. Anderson."
     },
     {
       "q": "Dans 'Hunger Games', quelle est l'arme de prédilection de Katniss Everdeen ?",
@@ -387,17 +425,19 @@
         "Une épée",
         "Un pistolet"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Katniss chasse à l'arc pour nourrir sa famille dans le district 12, une compétence qui la sauve dans l'arène."
     },
     {
-      "q": "Dans 'Avengers : Endgame', combien d'Pierres d'Infinité Thanos doit-il rassembler ?",
+      "q": "Dans 'Avengers : Endgame', combien de Pierres d'Infinité Thanos doit-il rassembler ?",
       "choices": [
         "5",
         "6",
         "4",
         "7"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les six Pierres d'Infinité contrôlent l'Espace, l'Esprit, la Réalité, le Pouvoir, le Temps et l'Âme."
     },
     {
       "q": "Dans 'Harry Potter', comment s'appelle le serpent géant qui vit dans la Chambre des Secrets ?",
@@ -405,9 +445,10 @@
         "Touffu",
         "Nagini",
         "Aragog",
-        "Le Basilique"
+        "Le Basilic"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le Basilic tue d'un seul regard ; Harry le combat avec l'épée de Gryffondor."
     },
     {
       "q": "Dans 'Retour vers le futur', en quelle année Marty McFly voyage-t-il dans le premier film ?",
@@ -417,7 +458,8 @@
         "1955",
         "2015"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Marty remonte de 1985 à 1955 à bord de la DeLorean et doit réunir ses futurs parents."
     },
     {
       "q": "Dans 'Spider-Man' (2002), qui joue le rôle de Norman Osborn / Le Bouffon Vert ?",
@@ -427,7 +469,8 @@
         "Willem Dafoe",
         "Tobey Maguire"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Willem Dafoe joue Norman Osborn, l'industriel qui devient le Bouffon Vert face à Tobey Maguire."
     },
     {
       "q": "Dans 'Star Wars: L'Empire contre-attaque', sur quelle planète enneigée commence le film ?",
@@ -437,7 +480,8 @@
         "Endor",
         "Hoth"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Sur Hoth, planète de glace, les rebelles ont installé leur base secrète avant l'attaque de l'Empire."
     },
     {
       "q": "Dans 'Twilight', de quel type de créature magique Jacob Black est-il le représentant ?",
@@ -447,7 +491,8 @@
         "Un Sorcier",
         "Un Vampire"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Jacob Black appartient à une tribu dont les membres se transforment en loups."
     },
     {
       "q": "Dans 'Transformers', en quelle voiture jaune se transforme le robot Bumblebee (film 2007) ?",
@@ -457,7 +502,8 @@
         "Volkswagen Coccinelle",
         "Dodge Charger"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Dans le film de 2007, Bumblebee devient une Chevrolet Camaro jaune à bandes noires."
     },
     {
       "q": "Dans 'Indiana Jones et les Aventuriers de l'arche perdue', quelle est la grande phobie d'Indy ?",
@@ -467,7 +513,8 @@
         "Le vide",
         "Les araignées"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "« Des serpents, pourquoi il faut toujours que ce soit des serpents ? » : Indy les déteste depuis l'enfance."
     },
     {
       "q": "Dans 'Men in Black', de quelle couleur sont les costumes portés par les agents secrets ?",
@@ -477,7 +524,8 @@
         "Bleu marine",
         "Noirs"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Les agents K et J portent costume, cravate et lunettes noirs, et effacent les souvenirs avec un neuralyzer."
     },
     {
       "q": "Dans 'Titanic', de quel port le paquebot part-il pour son voyage inaugural ?",
@@ -487,7 +535,8 @@
         "Southampton",
         "Liverpool"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le Titanic quitte Southampton le 10 avril 1912 et coule dans la nuit du 14 au 15 avril."
     },
     {
       "q": "Dans 'SOS Fantômes' (Ghostbusters), quel est le nom du monstre géant en guimauve qui attaque la ville à la fin ?",
@@ -497,7 +546,8 @@
         "Slimer",
         "Gozer"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le Bibendum Chamallow, géant de guimauve de 30 m, envahit New York à la fin du film."
     },
     {
       "q": "Dans 'Top Gun' (1986), quel est le surnom du pilote incarné par Tom Cruise ?",
@@ -507,7 +557,8 @@
         "Viper",
         "Maverick"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Maverick (Pete Mitchell) est le pilote rebelle de l'école Top Gun ; il revient dans Top Gun : Maverick en 2022."
     },
     {
       "q": "Dans 'Men in Black 2', quel animal qui parle porte un costume et adore chanter ?",
@@ -517,7 +568,8 @@
         "Un chat noir",
         "Frank le carlin (chien)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Frank le carlin, agent extraterrestre déguisé en chien, chante « I Will Survive » dans le deuxième film."
     },
     {
       "q": "Dans 'Inception', quel petit objet permet à Leonardo DiCaprio de savoir s'il est dans un rêve ou la réalité ?",
@@ -527,7 +579,8 @@
         "Une pièce de monnaie",
         "Une toupie"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le totem de Cobb est une toupie : si elle tourne sans jamais tomber, il est dans un rêve."
     },
     {
       "q": "Dans 'Rambo' (First Blood), quel est le prénom du vétéran interprété par Sylvester Stallone ?",
@@ -537,7 +590,8 @@
         "Barney",
         "Rocky"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "John Rambo, vétéran du Vietnam, apparaît pour la première fois dans Rambo (First Blood) en 1982."
     },
     {
       "q": "Dans 'Terminator 2', quel est le métal liquide capable de se liquéfier dont est fait le T-1000 ?",
@@ -547,7 +601,8 @@
         "Du titane liquide",
         "Du vibranium"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le T-1000 est fait de métal liquide : il prend la forme de ce qu'il touche et se reconstitue."
     },
     {
       "q": "Dans 'Ocean's Eleven', combien de braqueurs composent l'équipe de Danny Ocean (George Clooney) ?",
@@ -557,7 +612,8 @@
         "13",
         "12"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Danny Ocean réunit onze complices pour braquer trois casinos de Las Vegas en une nuit."
     },
     {
       "q": "Dans 'Gladiator', comment s'appelle le général romain interprété par Russell Crowe ?",
@@ -567,7 +623,8 @@
         "Commode",
         "Marcus Aurelius"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Maximus, général trahi devenu gladiateur, a valu à Russell Crowe l'Oscar du meilleur acteur en 2001."
     },
     {
       "q": "Dans 'Fast and Furious', quel type de course automobile passionne Dominic Toretto (Vin Diesel) ?",
@@ -577,7 +634,8 @@
         "Le Rallye WRC",
         "Les courses de Nascar"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Dom Toretto est un as des courses de rue illégales, notamment des courses d'accélération."
     },
     {
       "q": "Dans 'Kill Bill', quelle est la couleur du survêtement mythique porté par Uma Thurman ?",
@@ -587,7 +645,8 @@
         "Blanc pur",
         "Jaune avec des bandes noires"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La combinaison jaune à bandes noires rend hommage à celle de Bruce Lee dans Le Jeu de la mort."
     },
     {
       "q": "Dans 'Le Cinquième Élément', quelle est la couleur des cheveux de Leeloo (Milla Jovovich) ?",
@@ -597,7 +656,8 @@
         "Bleu électrique",
         "Orange fluo"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Leeloo, l'« élément suprême », porte des cheveux orange vif et une tenue de bandages imaginée par Jean Paul Gaultier."
     },
     {
       "q": "Dans 'Piège de cristal', quel est le slogan / réplique culte de John McClane au téléphone ?",
@@ -607,7 +667,8 @@
         "'I'll be back !'",
         "'Hasta la vista, baby !'"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Bruce Willis lance sa réplique culte à Hans Gruber par radio ; elle revient dans toute la saga Die Hard."
     },
     {
       "q": "Dans 'Grease', qui sont les deux acteurs principaux qui chantent 'You're the One That I Want' ?",
@@ -617,7 +678,8 @@
         "Harrison Ford et Carrie Fisher",
         "John Travolta et Olivia Newton-John"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "John Travolta et Olivia Newton-John forment le couple Danny et Sandy dans Grease (1978)."
     },
     {
       "q": "Dans 'Dirty Dancing', quelle phrase mythique Johnny (Patrick Swayze) dit-il à la fin du film ?",
@@ -627,7 +689,8 @@
         "'On ne laisse pas Bébé dans un coin.'",
         "'Bébé est la meilleure danseuse.'"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Johnny vient chercher « Bébé » à la table familiale avant la dernière danse sur « (I've Had) The Time of My Life »."
     },
     {
       "q": "Dans 'Mamma Mia!', les chansons de quel groupe suédois légendaire rythment tout le film ?",
@@ -637,7 +700,8 @@
         "ABBA",
         "Bee Gees"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Mamma Mia! (2008) est construit autour des tubes d'ABBA comme « Dancing Queen » ou « Mamma Mia »."
     },
     {
       "q": "Dans 'Les Choristes', quel est le titre de la chanson phare chantée par le jeune Jean-Baptiste Maunier ?",
@@ -647,7 +711,8 @@
         "La nuit",
         "Cerf-volant"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Vois sur ton chemin », chantée par Jean-Baptiste Maunier, a été nommée à l'Oscar de la meilleure chanson."
     },
     {
       "q": "Dans 'La La Land', quels deux acteurs forment le couple vedette qui chante et danse ?",
@@ -657,7 +722,8 @@
         "Channing Tatum et Amanda Seyfried",
         "Bradley Cooper et Lady Gaga"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Ryan Gosling et Emma Stone jouent un pianiste et une actrice ; Emma Stone a reçu l'Oscar pour ce rôle."
     },
     {
       "q": "Quel compositeur de musique légendaire a créé les thèmes de 'Star Wars', 'Indiana Jones', 'Harry Potter' et 'E.T.' ?",
@@ -667,7 +733,8 @@
         "John Williams",
         "Danny Elfman"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "John Williams a signé les musiques de Star Wars, Indiana Jones, E.T., Jurassic Park et des premiers Harry Potter."
     },
     {
       "q": "Quel compositeur allemand est célèbre pour les bandes sonores de 'Gladiator', 'Pirates des Caraïbes' et 'Inception' ?",
@@ -677,7 +744,8 @@
         "Hans Zimmer",
         "Alan Silvestri"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Hans Zimmer a aussi composé les musiques du Roi Lion, d'Interstellar et de Dune."
     },
     {
       "q": "Dans 'High School Musical', quel sport pratique Troy Bolton (Zac Efron) avant de découvrir le chant ?",
@@ -687,7 +755,8 @@
         "Le Baseball",
         "Le Basket-ball"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Troy Bolton, capitaine de l'équipe de basket, découvre le chant avec Gabriella."
     },
     {
       "q": "Dans 'Bohemian Rhapsody' (2018), quel groupe de rock mythique et son chanteur Freddie Mercury sont mis à l'honneur ?",
@@ -697,7 +766,8 @@
         "The Rolling Stones",
         "Led Zeppelin"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Rami Malek a remporté l'Oscar en 2019 pour son interprétation de Freddie Mercury."
     },
     {
       "q": "Dans 'Le Livre de la Jungle' (1967), quelle chanson l'ours Baloo chante-t-il à Mowgli ?",
@@ -707,7 +777,8 @@
         "Aie confiance",
         "La chanson des vautours"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "« Il en faut peu pour être heureux » est la version française de « The Bare Necessities »."
     },
     {
       "q": "Dans 'Maman, j'ai raté l'avion !', quelle est la destination de la famille de Kevin quand ils l'oublient ?",
@@ -717,7 +788,8 @@
         "Tokyo",
         "Paris"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La famille McCallister part fêter Noël à Paris et oublie Kevin, 8 ans, seul dans la maison."
     },
     {
       "q": "Dans 'Madame Doubtfire', que fait Robin Williams pour se déguiser en gouvernante auprès de ses enfants ?",
@@ -727,7 +799,8 @@
         "Il utilise du maquillage, une perruque et une robe",
         "Il se teint les cheveux en blanc"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Robin Williams se transforme en Mme Doubtfire, une gouvernante écossaise, pour voir ses enfants."
     },
     {
       "q": "Dans 'Beetlejuice', combien de fois faut-il prononcer son nom pour le faire apparaître ?",
@@ -737,7 +810,8 @@
         "3 fois",
         "1 fois"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Il faut dire « Beetlejuice » trois fois pour l'invoquer, comme pour le faire disparaître."
     },
     {
       "q": "Dans 'The Mask' (1994), quel animal est le fidèle chien de Jim Carrey qui met aussi le masque ?",
@@ -747,7 +821,8 @@
         "Pouf (un Poodle)",
         "Rex (un Berger Allemand)"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Milo, le Jack Russell de Stanley Ipkiss, met lui aussi le masque dans une scène hilarante."
     },
     {
       "q": "Dans 'Jumanji' (1995), quel type de jeu entraîne Robin Williams dans une jungle imaginaire ?",
@@ -757,7 +832,8 @@
         "Un jeu vidéo",
         "Un jeu de cartes"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Jumanji est un jeu de société magique : chaque lancer de dés libère les dangers de la jungle."
     },
     {
       "q": "Dans 'Chérie, j'ai rétréci les gosses', dans quel objet du jardin les enfants rétrécis manquent-ils de se faire balayer ?",
@@ -767,7 +843,8 @@
         "Le râteau",
         "La tondeuse à gazon"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Les enfants, minuscules, sont pris pour des déchets et manquent de se faire happer par la tondeuse de leur père."
     },
     {
       "q": "Dans 'La Famille Addams', quel membre de la famille est un corps composé uniquement d'une main baladeuse ?",
@@ -777,7 +854,8 @@
         "Lurch",
         "La Chose (Thing)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La Chose, une main qui se déplace seule sur ses doigts, est le serviteur fidèle de la famille Addams."
     },
     {
       "q": "Dans 'L'Histoire sans fin', comment s'appelle le grand dragon blanc de la chance ?",
@@ -787,7 +865,8 @@
         "Eragon",
         "Falkor"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Falkor, le dragon porte-bonheur, aide Atreyu à sauver le monde de Fantasia."
     },
     {
       "q": "Dans 'Bruce Tout-Puissant', quel acteur interprète le rôle de Dieu face à Jim Carrey ?",
@@ -797,7 +876,8 @@
         "Samuel L. Jackson",
         "Laurence Fishburne"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Morgan Freeman joue Dieu, qui confie ses pouvoirs pendant une semaine au journaliste Bruce Nolan."
     },
     {
       "q": "Dans 'Scooby-Doo' (film 2002), quelle est la friandise préférée de Scooby et Sammy ?",
@@ -807,7 +887,8 @@
         "Des pizzas au fromage",
         "Des donuts au chocolat"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les Scooby Snacks sont les biscuits que Scooby et Sammy acceptent en échange de leur courage."
     },
     {
       "q": "Dans 'Mon voisin Totoro', quelle créature magique volante sert aussi de moyen de transport géant ?",
@@ -817,7 +898,8 @@
         "Le Chien volant",
         "Le Dragon d'eau"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le Chatbus, un chat géant à douze pattes, transporte les esprits de la forêt dans Mon voisin Totoro."
     },
     {
       "q": "Dans 'Le Voyage de Chihiro', en quels animaux les parents de Chihiro sont-ils transformés après avoir trop mangé ?",
@@ -827,7 +909,8 @@
         "En grenouilles",
         "En ânes"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les parents dévorent un festin réservé aux esprits et se transforment en cochons."
     },
     {
       "q": "Quel super-héros milliardaire porte une armure rouge et or alimentée par un cœur artificiel ?",
@@ -837,7 +920,8 @@
         "Batman (Bruce Wayne)",
         "Green Arrow"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Tony Stark porte une armure rouge et or alimentée par un réacteur Arc placé dans sa poitrine."
     },
     {
       "q": "Dans 'Batman Begins', quelle est la ville protégée par le Chevalier Noir ?",
@@ -847,17 +931,19 @@
         "Gotham City",
         "Metropolis"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Bruce Wayne revient à Gotham City pour combattre le crime sous le masque de Batman."
     },
     {
-      "q": "Dans 'Shrek', quelle est la nourriture préférée des ogres car 'ils ont des couches' tout comme elles ?",
+      "q": "Dans 'Shrek', à quel légume Shrek compare-t-il les ogres parce qu'ils « ont des couches » ?",
       "choices": [
         "Les choux",
         "Les pommes de terre",
         "Les oignons",
         "Les gâteaux"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "« Les ogres, c'est comme les oignons : ils ont des couches ! » explique Shrek à l'Âne."
     },
     {
       "q": "Dans 'Pirates des Caraïbes : La Malédiction du Black Pearl', quelle pièce d'or maudite transforme l'équipage en squelettes au clair de lune ?",
@@ -867,7 +953,8 @@
         "L'or aztèque",
         "L'or maudit de Barbe Noire"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Une malédiction frappe les pirates qui ont volé l'or aztèque : au clair de lune, ils deviennent des squelettes."
     },
     {
       "q": "Dans 'Charlie et la Chocolaterie' (2005), quel acteur interprète l'excentrique Willy Wonka ?",
@@ -877,7 +964,8 @@
         "Gene Wilder",
         "Hugh Grant"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Johnny Depp incarne Willy Wonka dans le film de Tim Burton, adapté du roman de Roald Dahl."
     },
     {
       "q": "Dans 'Men in Black', comment s'appelle le gros chat de l'orfèvre qui porte une galaxie sur son collier ?",
@@ -887,7 +975,8 @@
         "Pluton",
         "Orion"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "« La galaxie est sur la ceinture d'Orion » : la petite galaxie est cachée dans le collier du chat."
     },
     {
       "q": "Dans 'Maman, j'ai encore raté l'avion !', dans quelle grande ville Kevin se retrouve-t-il par erreur ?",
@@ -897,7 +986,8 @@
         "New York",
         "Los Angeles"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Kevin prend le mauvais avion et atterrit seul à New York, où il retrouve les deux cambrioleurs."
     },
     {
       "q": "Dans 'E.T. l'extra-terrestre', quel est le geste culte d'E.T. lorsqu'il utilise ses pouvoirs de guérison ?",
@@ -907,27 +997,30 @@
         "Ses oreilles bougent",
         "Ses yeux deviennent bleus"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le doigt lumineux d'E.T. soigne la coupure d'Elliott ; le film de Spielberg date de 1982."
     },
     {
-      "q": "Dans 'Nemo', quelle est la phrase fétiche de Dory quand elle oublie tout mais continue d'avancer ?",
+      "q": "Dans 'Le Monde de Nemo', de quel trouble souffre Dory, le poisson bleu ?",
       "choices": [
-        "'Ne te décourage pas !'",
-        "'Nage droit devant toi !'",
-        "'Regarde la mer !'",
-        "'Saute dans l'eau !'"
+        "Elle oublie tout au bout de quelques secondes",
+        "Elle a peur de l'eau profonde",
+        "Elle ne sait pas nager à reculons",
+        "Elle ne voit pas les couleurs"
       ],
-      "correct": 1
+      "correct": 0,
+      "explication": "Dory souffre de pertes de mémoire immédiate, ce qui ne l'empêche pas d'aider Marin à retrouver Nemo."
     },
     {
-      "q": "Dans 'Les Bronzés', quelle est la célèbre rengaine chantée par le Club Med ?",
+      "q": "Dans 'Les Bronzés' (1978), où se déroulent les vacances de la bande ?",
       "choices": [
-        "'C'est bon pour le moral'",
-        "'Sous les sunlight des tropiques'",
-        "'C'est la fête au village'",
-        "'Biaise, biaise pas, la journée sera belle...' / 'Bienvenue au Club !'"
+        "Dans un club de vacances en Côte d'Ivoire",
+        "Dans un camping en Bretagne",
+        "Dans une station de ski des Alpes",
+        "Sur un bateau de croisière"
       ],
-      "correct": 3
+      "correct": 0,
+      "explication": "Les Bronzés se déroule dans un club de vacances en Côte d'Ivoire, avec la troupe du Splendid."
     },
     {
       "q": "Dans 'Indiana Jones et le Temple maudit', quel plat répugnant est servi lors du banquet du palais ?",
@@ -937,7 +1030,8 @@
         "Des cervelles de singe congelées",
         "Des scorpions frits"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Au banquet du palais de Pankot, on sert des cervelles de singe glacées et des serpents surprises."
     },
     {
       "q": "Dans ' Forrest Gump', quel sport Forrest pratique-t-il au niveau international après son passage à l'armée ?",
@@ -947,7 +1041,8 @@
         "La Natation",
         "La Course à pied"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Forrest Gump devient champion de ping-pong et part même jouer en Chine."
     },
     {
       "q": "Dans 'Pulp Fiction', comment Vincent Vega (John Travolta) explique-t-il qu'on appelle un 'Quarter Pounder with Cheese' à Paris ?",
@@ -957,7 +1052,8 @@
         "Un 'Big Cheese'",
         "Un 'McBurgers'"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "« Royale with Cheese » : en France, à cause du système métrique, on ne parle pas de quart de livre."
     },
     {
       "q": "Dans 'Ratatouille', comment s'appelle le redoutable et sévère critique gastronomique ?",
@@ -967,7 +1063,8 @@
         "Chef Gusteau",
         "Linguini"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Anton Ego, critique redouté, est bouleversé par une ratatouille qui lui rappelle son enfance."
     },
     {
       "q": "Dans 'Intouchables', quel moyen de transport utilise le personnage de François Cluzet (Philippe) ?",
@@ -977,7 +1074,8 @@
         "Un tricycle adapté",
         "Un fauteuil roulant électrique"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Philippe, tétraplégique, se déplace en fauteuil roulant électrique ; Driss en pousse la vitesse au maximum."
     },
     {
       "q": "Dans 'Avatar' (2009), comment s'appelle la planète aux grands êtres bleus (les Na'vi) ?",
@@ -987,17 +1085,19 @@
         "Vulcain",
         "Pandora"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Pandora est une lune luxuriante où vivent les Na'vi, grands êtres à la peau bleue."
     },
     {
-      "q": "Dans 'Le Dîner de Cons', quel est le prénom du collègue de bureau de François Pignon qui s'appelle 'Marlène' ?",
+      "q": "Dans 'Le Dîner de cons', quel est le métier de Lucien Cheval, l'ami de François Pignon ?",
       "choices": [
-        "Marlène Petit",
-        "Marlène Legrand",
-        "Marlène Sasseur ('Sa sœur')",
-        "Marlène Dubois"
+        "Contrôleur des impôts",
+        "Médecin",
+        "Journaliste sportif",
+        "Éditeur"
       ],
-      "correct": 2
+      "correct": 0,
+      "explication": "Lucien Cheval, contrôleur fiscal joué par Daniel Prévost, vient fouiller l'appartement de Brochant."
     },
     {
       "q": "Dans 'Spider-Man : New Generation' (Into the Spider-Verse), quel est le prénom du jeune Spider-Man principal originel de Brooklyn ?",
@@ -1007,7 +1107,8 @@
         "Miguel O'Hara",
         "Miles Morales"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Miles Morales, adolescent de Brooklyn, devient Spider-Man ; le film a remporté l'Oscar de l'animation en 2019."
     },
     {
       "q": "Dans 'Les Indestructibles', comment s'appelle la styliste excentrique qui crée les costumes de super-héros ?",
@@ -1017,7 +1118,8 @@
         "Edna Mode",
         "Helen Parr"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Edna Mode, petite styliste à lunettes, interdit formellement les capes : « Pas de capes ! »."
     },
     {
       "q": "Dans 'La Cité de la Peur', quel est le métier du personnage interprété par Chantal Lauby (Odile Deray) ?",
@@ -1027,7 +1129,8 @@
         "Inspectrice de police",
         "Actrice principale"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Odile Deray est attachée de presse : elle accompagne le film « Red is Dead » au Festival de Cannes."
     },
     {
       "q": "Dans 'Les Visiteurs', comment la famille moderne de Jacquouille prononce-t-elle le nom 'Jacquouille' ?",
@@ -1037,7 +1140,8 @@
         "Jacquelin",
         "Jacquou"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le descendant de Jacquouille, joué aussi par Christian Clavier, s'appelle Jacques-Henri Jacquart."
     },
     {
       "q": "Dans 'Madagascar', qui sont les animaux rois de la fiesta menés par le Roi Julian ?",
@@ -1047,7 +1151,8 @@
         "Les Fossas",
         "Les Suricates"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le roi Julian, un lémurien, règne sur sa bande et chante « I Like to Move It »."
     },
     {
       "q": "Dans 'Harry Potter', quelle est la friandise magique qui saute et qui contient des cartes de collection de sorciers ?",
@@ -1057,7 +1162,8 @@
         "Les Bulles de bave",
         "Les Chocogrenouilles"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Les Chocogrenouilles sont des grenouilles en chocolat qui bondissent, avec une carte de sorcier célèbre."
     }
   ]
 }

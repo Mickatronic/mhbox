@@ -41,7 +41,15 @@ function normalizeText(s) {
  * Valide une question brute et renvoie sa forme canonique (avec `type` toujours présent).
  * Lève une Error en français si la question est inutilisable.
  */
-function normalizeQuestion(raw, { ungraded = false } = {}) {
+// Explication facultative (« Le savais-tu ? ») affichée à la correction.
+function normalizeQuestion(raw, opts) {
+  const out = normalizeCore(raw, opts);
+  const explication = str(raw.explication).slice(0, 500);
+  if (explication) out.explication = explication;
+  return out;
+}
+
+function normalizeCore(raw, { ungraded = false } = {}) {
   if (!raw || typeof raw !== 'object') throw new Error('question invalide');
   const type = raw.type || 'qcm';
   const q = str(raw.q);
@@ -98,7 +106,9 @@ function normalizeQuestion(raw, { ungraded = false } = {}) {
 // sans "type", pour que les paquets existants restent identiques après un passage dans /admin.
 function toStoredQuestion(q) {
   if (q.type === 'qcm') {
-    return q.correct.length === 1 ? { q: q.q, choices: q.choices, correct: q.correct[0] } : { type: 'qcm', q: q.q, choices: q.choices, correct: q.correct };
+    const out = q.correct.length === 1 ? { q: q.q, choices: q.choices, correct: q.correct[0] } : { type: 'qcm', q: q.q, choices: q.choices, correct: q.correct };
+    if (q.explication) out.explication = q.explication;
+    return out;
   }
   return { ...q };
 }

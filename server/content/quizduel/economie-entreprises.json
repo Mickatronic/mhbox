@@ -1,5 +1,6 @@
 {
   "name": "Économie & Entreprises",
+  "icon": "💼",
   "tags": [
     "économie",
     "thème",
@@ -18,7 +19,8 @@
         "eBay",
         "Amazon"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Amazon a commencé comme librairie en ligne à Seattle, avant de vendre presque tout et de proposer du cloud."
     },
     {
       "q": "Qui a cofondé la société informatique Apple en 1976 aux côtés de Steve Wozniak ?",
@@ -28,7 +30,8 @@
         "Mark Zuckerberg",
         "Bill Gates"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Steve Jobs et Steve Wozniak ont fondé Apple en 1976 ; leur premier ordinateur, l'Apple I, a été assemblé dans un garage."
     },
     {
       "q": "Qui a fondé l'entreprise Microsoft en 1975 avec Paul Allen ?",
@@ -38,7 +41,8 @@
         "Jeff Bezos",
         "Elon Musk"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Microsoft a fait fortune avec le système MS-DOS puis Windows ; Bill Gates a longtemps été l'homme le plus riche du monde."
     },
     {
       "q": "Quel homme d'affaires dirige le constructeur automobile électrique Tesla et la société spatiale SpaceX ?",
@@ -48,7 +52,8 @@
         "Elon Musk",
         "Bernard Arnault"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Elon Musk dirige Tesla et SpaceX ; il a aussi racheté Twitter en 2022, rebaptisé X."
     },
     {
       "q": "Qui est le fondateur du réseau social Facebook (aujourd'hui groupe Meta) ?",
@@ -58,7 +63,8 @@
         "Jack Dorsey",
         "Mark Zuckerberg"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Mark Zuckerberg a lancé Facebook en 2004 dans sa chambre d'étudiant à Harvard."
     },
     {
       "q": "Quels deux étudiants de Stanford ont créé le moteur de recherche Google en 1998 ?",
@@ -68,7 +74,8 @@
         "Larry Page et Sergey Brin",
         "Ben Silbermann et Evan Sharp"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Google s'est d'abord appelé BackRub ; son nom vient de « googol », le nombre 10 puissance 100."
     },
     {
       "q": "Quel homme d'affaires français dirige le groupe de luxe LVMH (Louis Vuitton Moët Hennessy) ?",
@@ -78,7 +85,8 @@
         "Bernard Arnault",
         "Vincent Bolloré"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Bernard Arnault dirige LVMH, qui réunit plus de 70 marques comme Louis Vuitton, Dior ou Moët & Chandon."
     },
     {
       "q": "Quelle entreprise suédoise est le numéro un mondial de la vente de meubles en kit à monter soi-même ?",
@@ -88,7 +96,8 @@
         "Maisons du Monde",
         "Conforama"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "IKEA, fondé en 1943 par Ingvar Kamprad, tire son nom de ses initiales et de sa ferme et son village natals."
     },
     {
       "q": "Dans quel pays asiatique a été fondée la marque de technologie et d'électronique Samsung ?",
@@ -98,17 +107,19 @@
         "En Chine",
         "À Taïwan"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Samsung, fondé en 1938 à Daegu, vendait d'abord du poisson séché et des nouilles."
     },
     {
-      "q": "Quelle multinationale américaine de boissons gazeuses possède la célèbres bouteille à étiquette rouge créée en 1886 ?",
+      "q": "Quelle multinationale américaine de boissons gazeuses, née à Atlanta en 1886, est célèbre pour son logo rouge et blanc ?",
       "choices": [
         "Orangina",
         "Pepsi",
         "Coca-Cola",
         "Dr Pepper"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Coca-Cola a été inventé en 1886 par le pharmacien John Pemberton ; sa recette exacte est un secret bien gardé."
     },
     {
       "q": "Que signifie l'acronyme économique 'PIB' ?",
@@ -118,7 +129,8 @@
         "Prix International du Bien",
         "Profit Interne Brut"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le PIB mesure la richesse produite dans un pays pendant une année."
     },
     {
       "q": "Comment appelle-t-on la hausse générale et durable des prix des biens et des services ?",
@@ -128,7 +140,8 @@
         "L'inflation",
         "La stagflation"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Avec l'inflation, un même billet permet d'acheter moins de choses qu'avant : le pouvoir d'achat baisse."
     },
     {
       "q": "Comment s'appelle la situation inverse où les prix baissent de manière continue ?",
@@ -138,7 +151,8 @@
         "L'inflation",
         "L'expansion"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La déflation peut sembler agréable, mais elle pousse à reporter les achats et ralentit l'économie."
     },
     {
       "q": "Quelle monnaie commune est utilisée par la majorité des pays membres de l'Union Européenne ?",
@@ -148,7 +162,8 @@
         "Le Franc",
         "L'Euro"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "L'euro est utilisé par 21 pays de l'Union européenne depuis l'entrée de la Bulgarie en 2026."
     },
     {
       "q": "Comment appelle-t-on le marché financier où s'achètent et se vendent les actions des entreprises ?",
@@ -158,7 +173,8 @@
         "Le marché des changes",
         "La Bourse"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La Bourse de Paris, Euronext Paris, est installée au quartier de la Défense ; l'ancien palais Brongniart est devenu un lieu d'événements."
     },
     {
       "q": "Comment appelle-t-on une part du capital d'une entreprise possédée par un investisseur ?",
@@ -168,7 +184,8 @@
         "Un dividende",
         "Un prêt bancaire"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Avec une action, on devient copropriétaire de l'entreprise et on peut voter en assemblée générale."
     },
     {
       "q": "Comment s'appelle la part des bénéfices d'une entreprise redistribuée aux actionnaires ?",
@@ -178,7 +195,8 @@
         "Une plus-value",
         "Une redevance"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le dividende n'est pas garanti : l'entreprise décide chaque année de la part de bénéfices qu'elle distribue."
     },
     {
       "q": "Selon la loi de l'offre et de la demande, que se passe-t-il généralement avec le prix d'un produit très rare et très recherché ?",
@@ -188,7 +206,8 @@
         "Son prix reste fixe",
         "Son prix augmente"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Quand un produit est rare et très demandé, les acheteurs acceptent de payer plus cher : le prix monte."
     },
     {
       "q": "Comment appelle-t-on une situation où une seule entreprise contrôle la totalité d'un marché sans concurrents ?",
@@ -198,7 +217,8 @@
         "Un monopole",
         "Un oligopole"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Un monopole peut fixer ses prix librement ; c'est pourquoi les autorités de la concurrence le surveillent."
     },
     {
       "q": "Comment s'appelle le prélèvement obligatoire versé à l'État sur les salaires ou achats pour financer les services publics ?",
@@ -208,7 +228,8 @@
         "L'agio",
         "La cotisation privée"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'impôt n'est pas lié à un service précis, contrairement à une redevance."
     },
     {
       "q": "Quel est l'indice boursier principal de la Bourse de Paris regroupant 40 grandes entreprises françaises ?",
@@ -218,7 +239,8 @@
         "Le CAC 40",
         "Le Nikkei"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le CAC 40 a été créé en 1987 avec une base de 1 000 points."
     },
     {
       "q": "Quel est l'indice boursier américain célèbre regroupant principalement des géants de la technologie ?",
@@ -228,7 +250,8 @@
         "Le FTSE 100",
         "Le DAX"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Nasdaq, créé en 1971, a été la première bourse électronique du monde."
     },
     {
       "q": "Quel groupe automobile français rassemble les marques Peugeot, Citroën, DS, Opel et Fiat ?",
@@ -238,7 +261,8 @@
         "Toyota Group",
         "Volkswagen Group"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Stellantis est né en 2021 de la fusion de PSA (Peugeot-Citroën) et de Fiat Chrysler."
     },
     {
       "q": "Quelle entreprise française est un géant mondial de la grande distribution avec son logo à la flèche rouge et bleue ?",
@@ -248,7 +272,8 @@
         "Intermarché",
         "Leclerc"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Carrefour a ouvert le premier hypermarché de France en 1963, à Sainte-Geneviève-des-Bois."
     },
     {
       "q": "Quel célèbre constructeur aéronautique européen a son siège d'assemblage principal à Toulouse ?",
@@ -258,7 +283,8 @@
         "Boeing",
         "Lockheed Martin"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Airbus assemble la plupart de ses A320 et ses A350 près de Toulouse ; l'A380 a cessé d'être produit en 2021."
     },
     {
       "q": "Quelle marque française de produits laitiers et d'eaux minérales possède les marques Evian et Activia ?",
@@ -268,7 +294,8 @@
         "Lactalis",
         "Yoplait"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Danone tire son nom du surnom « Danon » donné au fils de son fondateur, Isaac Carasso, à Barcelone."
     },
     {
       "q": "Quel groupe énergétique français est le premier producteur mondial d'électricité nucléaire ?",
@@ -278,7 +305,8 @@
         "Veolia",
         "EDF"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "EDF exploite 57 réacteurs nucléaires en France, l'un des plus grands parcs nucléaires du monde."
     },
     {
       "q": "Quelle entreprise française de télécommunications s'appelait autrefois France Télécom ?",
@@ -288,7 +316,8 @@
         "SFR",
         "Free"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "France Télécom a adopté le nom Orange en 2013, la marque de téléphonie mobile qu'elle avait rachetée en 2000."
     },
     {
       "q": "Quel célèbre magnat français des télécoms a fondé le groupe Iliad (Free) et l'école d'informatique 42 ?",
@@ -298,7 +327,8 @@
         "Vincent Bolloré",
         "Patrick Drahi"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Xavier Niel a lancé Free en 1999, puis l'école 42 en 2013, gratuite et sans professeurs."
     },
     {
       "q": "Quel fabricant français est le champion mondial du pneu, reconnaissable à sa mascotte 'Bibendum' ?",
@@ -308,7 +338,8 @@
         "Goodyear",
         "Continental"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Bibendum, le bonhomme Michelin fait de pneus, est né en 1898 ; Michelin publie aussi son célèbre guide."
     },
     {
       "q": "En France, que signifie le sigle 'SMIC' ?",
@@ -318,7 +349,8 @@
         "Salaire Moyen Industriel et Commercial",
         "Statut Minimum d'Indemnisation Contractuelle"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le SMIC a été créé en 1970 pour remplacer le SMIG ; il est revalorisé au moins une fois par an."
     },
     {
       "q": "Comment appelle-t-on le contrat de travail à durée indéterminée qui apporte la plus grande stabilité à l'employé ?",
@@ -328,7 +360,8 @@
         "Un CDD",
         "Un contrat d'intérim"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le CDI n'a pas de date de fin ; il reste la forme normale du contrat de travail en France."
     },
     {
       "q": "Que signifie le sigle 'CDD' pour un contrat de travail de durée limitée ?",
@@ -338,7 +371,8 @@
         "Contrat Direct Définitif",
         "Contrat à Durée Déterminée"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le CDD est limité dans le temps et ne peut servir que dans certains cas : remplacement, surcroît d'activité…"
     },
     {
       "q": "Comment appelle-t-on une jeune entreprise innovante à fort potentiel de croissance rapide ?",
@@ -348,7 +382,8 @@
         "Une startup",
         "Franchise"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les startups cherchent à grandir très vite ; une startup valorisée plus d'un milliard de dollars s'appelle une licorne."
     },
     {
       "q": "Que signifient les lettres 'PME' dans le monde des entreprises ?",
@@ -358,7 +393,8 @@
         "Petites et Moyennes Entreprises",
         "Production Manifeste d'Économie"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "En Europe, une PME emploie moins de 250 salariés."
     },
     {
       "q": "Quel document récapitulatif délivré chaque mois détaille le salaire net, le brut et les cotisations sociales ?",
@@ -368,7 +404,8 @@
         "Le bilan comptable",
         "Le devis"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le salaire brut comprend les cotisations sociales ; le net est ce que reçoit vraiment le salarié."
     },
     {
       "q": "Comment appelle-t-on une personne qui crée, développe et gère sa propre activité économique à ses risques ?",
@@ -378,7 +415,8 @@
         "Un fonctionnaire",
         "Un salarié"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'auto-entrepreneur, ou micro-entrepreneur, bénéficie d'un régime simplifié créé en 2009."
     },
     {
       "q": "Quel document juridique officiel constitue la 'carte d'identité' d'une entreprise immatriculée au registre du commerce ?",
@@ -388,7 +426,8 @@
         "Le numéro Siret",
         "Le bilan comptable"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'extrait Kbis prouve qu'une entreprise existe légalement : il indique son nom, son adresse et ses dirigeants."
     },
     {
       "q": "Comment s'appelle l'accord contractuel où une marque autorise un commerçant indépendant à utiliser son nom (ex: McDonald's) ?",
@@ -398,7 +437,8 @@
         "La filiale",
         "La franchise"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le franchisé est indépendant, mais il paie une redevance pour utiliser la marque et le savoir-faire du franchiseur."
     },
     {
       "q": "Comment s'appelle le document financier qui résume le patrimoine d'une entreprise (ce qu'elle possède et ce qu'elle doit) ?",
@@ -408,7 +448,8 @@
         "La facture",
         "Le bilan comptable"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le bilan oppose l'actif (ce que l'entreprise possède) au passif (ce qu'elle doit)."
     },
     {
       "q": "Quelle banque centrale basée à Francfort gère la politique monétaire de la zone euro ?",
@@ -418,7 +459,8 @@
         "La Banque Centrale Européenne (BCE)",
         "La Banque de France"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La BCE, créée en 1998, fixe les taux directeurs pour maîtriser l'inflation dans la zone euro."
     },
     {
       "q": "Comment s'appelle la banque centrale des États-Unis chargée de fixer les taux d'intérêt américains ?",
@@ -428,7 +470,8 @@
         "Le Trésor Américain",
         "La Banque Centrale Américaine"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La Fed, créée en 1913, influence l'économie mondiale à chaque décision sur ses taux."
     },
     {
       "q": "Quelle est la monnaie officielle utilisée au Royaume-Uni ?",
@@ -438,7 +481,8 @@
         "La Livre Sterling",
         "L'Euro"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La livre sterling est la plus ancienne monnaie encore en usage ; le Royaume-Uni n'a jamais adopté l'euro."
     },
     {
       "q": "Quelle monnaie est représentée par le symbole '$' ?",
@@ -448,7 +492,8 @@
         "L'Euro",
         "Le Yen"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le dollar est la monnaie des États-Unis, mais aussi du Canada, de l'Australie et de nombreux autres pays."
     },
     {
       "q": "Quelle monnaie est représentée par le symbole '¥' au Japon et en Chine ?",
@@ -458,7 +503,8 @@
         "Le Rouble",
         "Le Won"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le yen japonais et le yuan chinois partagent le même symbole ¥ ; les deux noms signifient « rond »."
     },
     {
       "q": "Comment s'appelle la célèbre crypto-monnaie décentralisée créée en 2009 sous le pseudonyme de Satoshi Nakamoto ?",
@@ -468,7 +514,8 @@
         "Le Bitcoin",
         "Le Dogecoin"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "L'identité de Satoshi Nakamoto reste un mystère ; le nombre de bitcoins est limité à 21 millions."
     },
     {
       "q": "Quel économiste écossais du XVIIIe siècle est considéré comme le père de l'économie moderne pour son concept de 'main invisible' ?",
@@ -478,7 +525,8 @@
         "Adam Smith",
         "John Maynard Keynes"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Dans La Richesse des nations (1776), Adam Smith explique que la recherche de l'intérêt individuel profite à tous."
     },
     {
       "q": "Quel économiste britannique du XXe siècle a prôné l'intervention de l'État dans l'économie pour relancer l'emploi ?",
@@ -488,7 +536,8 @@
         "Adam Smith",
         "David Ricardo"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Keynes a publié sa Théorie générale en 1936, en pleine crise, pour soutenir la demande par la dépense publique."
     },
     {
       "q": "Quel événement économique mondial dévastateur a débuté le jeudi 24 octobre 1929 par le krach de Wall Street ?",
@@ -498,7 +547,8 @@
         "La crise du canal de Suez",
         "La crise des Subprimes"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le krach d'octobre 1929 a été suivi par une décennie de chômage massif aux États-Unis et en Europe."
     },
     {
       "q": "Quelle crise financière mondiale a été déclenchée en 2007-2008 par des crédits immobiliers à risque aux États-Unis ?",
@@ -508,7 +558,8 @@
         "Le krach de 1929",
         "La crise des Subprimes"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Les subprimes étaient des prêts accordés à des ménages fragiles ; la faillite de Lehman Brothers en 2008 a amplifié la crise."
     },
     {
       "q": "Quelle marque de sport américaine utilise le slogan mythique 'Just Do It' et un logo en forme de virgule (Swoosh) ?",
@@ -518,7 +569,8 @@
         "Adidas",
         "Nike"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le nom Nike vient de la déesse grecque de la victoire ; le Swoosh a été dessiné en 1971 pour 35 dollars."
     },
     {
       "q": "Quelle marque allemande d'équipements sportifs a été fondée par Adolf Dassler et arbore 3 bandes parallèles ?",
@@ -528,7 +580,8 @@
         "Asics",
         "Adidas"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Adolf « Adi » Dassler a fondé Adidas ; son frère Rudolf a fondé Puma, sa grande rivale."
     },
     {
       "q": "Quel géant américain de la restauration rapide sert le célèbre sandwich 'Big Mac' ?",
@@ -538,7 +591,8 @@
         "Subway",
         "KFC"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Big Mac a été lancé en 1967 ; « l'indice Big Mac » sert même à comparer le coût de la vie entre pays."
     },
     {
       "q": "Quelle entreprise américaine de café est célèbre pour ses gobelets sirène verte et ses lattes personnalisés ?",
@@ -548,7 +602,8 @@
         "Nespresso",
         "Dunkin' Donuts"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Starbucks, né à Seattle en 1971, tire son nom d'un personnage du roman Moby Dick."
     },
     {
       "q": "Quel groupe suisse possède la célèbre marque de capsules de café Nespresso et le chocolat KitKat ?",
@@ -558,7 +613,8 @@
         "Lindt",
         "Mondelez"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Nestlé, basé à Vevey, en Suisse, est l'un des plus grands groupes alimentaires du monde."
     },
     {
       "q": "Quelle marque de luxe française est célèbre pour ses carrés de soie et ses sacs à main 'Birkin' et 'Kelly' ?",
@@ -568,7 +624,8 @@
         "Dior",
         "Chanel"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Hermès, fondé en 1837, était à l'origine un sellier pour chevaux ; le sac Birkin porte le nom de Jane Birkin."
     },
     {
       "q": "Quelle marque française créée par Coco Chanel est célèbre pour ses tailleurs en tweed et son parfum N° 5 ?",
@@ -578,7 +635,8 @@
         "Givenchy",
         "Lancôme"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Gabrielle « Coco » Chanel a ouvert sa première boutique à Paris en 1910."
     },
     {
       "q": "Quel groupe italien fabrique la pâte à tartiner Nutella et les rochers Kinder ?",
@@ -588,7 +646,8 @@
         "Parmalat",
         "Illy"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Ferrero, entreprise familiale d'Alba, en Italie, a créé le Nutella en 1964."
     },
     {
       "q": "Quelle entreprise informatique américaine produit le smartphone 'iPhone' et la tablette 'iPad' ?",
@@ -598,7 +657,8 @@
         "Google",
         "Apple"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "L'iPhone a été présenté par Steve Jobs en 2007 ; l'iPad est arrivé en 2010."
     },
     {
       "q": "Quel géant japonais des jeux vidéo et du divertissement a créé les franchises Mario, Zelda et Pokémon ?",
@@ -608,7 +668,8 @@
         "Bandai Namco",
         "Nintendo"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Nintendo, fondé en 1889 à Kyoto, fabriquait d'abord des cartes à jouer."
     },
     {
       "q": "Comment appelle-t-on la taxe sur la valeur ajoutée prélevée directement sur la majorité des achats du quotidien ?",
@@ -618,7 +679,8 @@
         "La taxe foncière",
         "La TVA"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La TVA a été inventée en France par Maurice Lauré en 1954 ; c'est la première recette fiscale de l'État."
     },
     {
       "q": "Quel est le taux normal général de la TVA en France métropolitaine pour la plupart des biens et services ?",
@@ -628,7 +690,8 @@
         "5,5 %",
         "25 %"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le taux normal est de 20 % ; il existe des taux réduits, par exemple 5,5 % pour la plupart des produits alimentaires."
     },
     {
       "q": "Comment appelle-t-on le document préalable dans lequel un artisan ou entreprise détaille le prix prévu pour un travail ?",
@@ -638,7 +701,8 @@
         "Un bon de commande",
         "Un reçu"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le devis signé par le client a valeur de contrat : le prix annoncé doit être respecté."
     },
     {
       "q": "Comment s'appelle le document comptable obligatoire remis après un achat pour prouver le paiement ?",
@@ -648,7 +712,8 @@
         "Un avoir",
         "Un devis"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La facture est obligatoire entre professionnels ; elle sert de preuve en cas de litige ou de garantie."
     },
     {
       "q": "Comment appelle-t-on l'ensemble des techniques visant à promouvoir un produit et adapter l'offre aux besoins des clients ?",
@@ -658,7 +723,8 @@
         "Le marketing",
         "La comptabilité"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le marketing étudie les besoins des clients puis s'appuie sur les « 4 P » : produit, prix, place (distribution) et promotion."
     },
     {
       "q": "Comment s'appelle le secteur économique qui regroupe les services (banque, commerce, transports, tourisme) ?",
@@ -668,7 +734,8 @@
         "Le secteur primaire",
         "Le secteur quaternaire"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le secteur tertiaire représente environ les trois quarts des emplois en France."
     },
     {
       "q": "Quel secteur économique regroupe l'agriculture, la pêche et la sylviculture ?",
@@ -678,7 +745,8 @@
         "Le secteur primaire",
         "Le secteur public"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le secteur primaire exploite directement les ressources naturelles : agriculture, pêche, forêts, mines."
     },
     {
       "q": "Quel secteur économique regroupe l'industrie, le bâtiment et la transformation des matières premières ?",
@@ -688,7 +756,8 @@
         "Le secteur secondaire",
         "Le secteur tertiaire"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le secteur secondaire transforme les matières premières en produits : usines, construction, énergie."
     },
     {
       "q": "Comment appelle-t-on le commerce en ligne réalisé sur des sites internet et applications mobiles ?",
@@ -698,7 +767,8 @@
         "Le retail traditionnel",
         "Le commerce équitable"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le e-commerce représente une part croissante du commerce de détail en France."
     },
     {
       "q": "Comment appelle-t-on la vente directe de biens d'occasion entre particuliers (sur des plateformes comme Vinted ou Leboncoin) ?",
@@ -708,7 +778,8 @@
         "Le B2B",
         "La vente en gros"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "C2C signifie « Consumer to Consumer » : des particuliers vendent directement à d'autres particuliers."
     },
     {
       "q": "Quelle plateforme d'hébergement entre particuliers a été fondée par Brian Chesky et Joe Gebbia en 2008 ?",
@@ -718,7 +789,8 @@
         "Airbnb",
         "Expedia"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Airbnb est né quand ses fondateurs ont loué des matelas gonflables dans leur appartement pendant un congrès."
     },
     {
       "q": "Quelle application de VTC (véhicule de transport avec chauffeur) a été lancée à San Francisco en 2009 ?",
@@ -728,7 +800,8 @@
         "Bolt",
         "Free Now"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Uber a été lancé à San Francisco par Travis Kalanick et Garrett Camp ; son nom est devenu un verbe en anglais."
     },
     {
       "q": "Quel est le prénom du fondateur de la célèbre marque de prêt-à-porter espagnole Zara (groupe Inditex) ?",
@@ -738,7 +811,8 @@
         "Amancio (Ortega)",
         "Javier (Bardem)"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Amancio Ortega a ouvert le premier magasin Zara en 1975 à La Corogne, en Espagne."
     },
     {
       "q": "Quel groupe américain possède les réseaux sociaux Instagram, WhatsApp et le casque de réalité virtuelle Quest ?",
@@ -748,7 +822,8 @@
         "Meta",
         "Alphabet"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Facebook a pris le nom de Meta en 2021 pour montrer son ambition dans le métavers."
     },
     {
       "q": "Comment s'appelle la société mère créée en 2015 qui englobe Google et ses différentes filiales ?",
@@ -758,7 +833,8 @@
         "Omnicom",
         "Verizon"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Alphabet a été créé en 2015 ; Google en est la principale filiale, avec YouTube et Android."
     },
     {
       "q": "Quel fabricant taïwanais est le leader mondial absolu de la fabrication de puces électroniques et semi-conducteurs ?",
@@ -768,7 +844,8 @@
         "Nvidia",
         "Qualcomm"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "TSMC fabrique les puces de nombreuses marques, comme Apple et Nvidia, sans vendre de produits sous son propre nom."
     },
     {
       "q": "Quelle entreprise américaine conçoit les cartes graphiques les plus puissantes du monde pour l'Intelligence Artificielle ?",
@@ -778,7 +855,8 @@
         "AMD",
         "Nvidia"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Les cartes graphiques de Nvidia, d'abord conçues pour les jeux vidéo, sont devenues indispensables pour entraîner les IA."
     },
     {
       "q": "Quelle est la principale banque centrale du Japon responsable de l'émission du Yen ?",
@@ -788,7 +866,8 @@
         "La Bank of Tokyo",
         "La Nippon Bank"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La Banque du Japon, fondée en 1882, a longtemps pratiqué des taux d'intérêt négatifs pour lutter contre la déflation."
     },
     {
       "q": "Dans quelle ville suisse se tient chaque année le sommet économique mondial réunissant grands dirigeants et chefs d'entreprise ?",
@@ -798,7 +877,8 @@
         "Zurich",
         "Davos"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le Forum économique mondial se réunit chaque janvier à Davos, une station de ski des Grisons."
     },
     {
       "q": "Comment appelle-t-on le transfert d'une activité de production vers un pays étranger où les coûts sont plus bas ?",
@@ -808,17 +888,19 @@
         "La sous-traitance",
         "L'externalisation"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les délocalisations ont touché notamment le textile et l'électronique, partis vers l'Asie."
     },
     {
-      "q": "Comment appelle-t-on le ramener d'une production industrielle dans son pays d'origine ?",
+      "q": "Comment appelle-t-on le retour d'une production industrielle dans son pays d'origine ?",
       "choices": [
         "La délocalisation",
         "La relocalisation",
         "La sous-traitance",
         "L'importation"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les relocalisations visent à réduire la dépendance à l'étranger pour des produits essentiels comme les médicaments."
     },
     {
       "q": "Comment appelle-t-on le fait de vendre à l'étranger des biens ou services produits dans son propre pays ?",
@@ -828,7 +910,8 @@
         "L'importation",
         "L'exportation"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Les exportations rapportent des devises ; la France exporte notamment des avions, des vins et des cosmétiques."
     },
     {
       "q": "Comment appelle-t-on l'achat à l'étranger de biens ou services produits dans un autre pays ?",
@@ -838,7 +921,8 @@
         "L'importation",
         "La concession"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Quand un pays importe plus qu'il n'exporte, sa balance commerciale est déficitaire."
     },
     {
       "q": "Que signifie le sigle 'B2B' dans le langage commercial et d'entreprise ?",
@@ -848,7 +932,8 @@
         "Bank to Bank",
         "Business to Business (entre entreprises)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "En B2B, une entreprise vend à une autre entreprise, par exemple un fabricant de pièces à un constructeur auto."
     },
     {
       "q": "Que signifie le sigle 'B2C' dans le commerce ?",
@@ -858,7 +943,8 @@
         "Business to Company",
         "Business to Consumer (de l'entreprise vers le client)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "En B2C, l'entreprise vend directement aux particuliers, comme un supermarché."
     },
     {
       "q": "Comment appelle-t-on la valeur totale des biens qu'une entreprise vend sur une période donnée ?",
@@ -868,7 +954,8 @@
         "Le résultat d'exploitation",
         "La marge brute"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le chiffre d'affaires mesure les ventes, pas les profits : une entreprise peut avoir un gros CA et perdre de l'argent."
     },
     {
       "q": "Comment calcule-t-on le 'bénéfice' d'une entreprise ?",
@@ -878,7 +965,8 @@
         "Chiffre d'affaires plus les impôts",
         "Total des ventes multiplié par deux"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Bénéfice = chiffre d'affaires − charges (salaires, achats, loyers, impôts…)."
     },
     {
       "q": "Comment s'appelle la situation comptable d'une entreprise dont les dépenses sont supérieures aux recettes ?",
@@ -888,7 +976,8 @@
         "Être en bénéfice",
         "Être en excédent"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Une entreprise en perte peut tenir un temps grâce à ses réserves ou à des emprunts."
     },
     {
       "q": "Comment appelle-t-on l'action d'emprunter de l'argent auprès d'une banque avec l'obligation de le rembourser avec intérêts ?",
@@ -898,17 +987,19 @@
         "Une subvention",
         "Un crédit (ou un prêt bancaire)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le crédit doit être remboursé avec des intérêts, dont le coût total se mesure par le TAEG."
     },
     {
       "q": "Comment appelle-t-on la somme d'argent déposée sur un compte bancaire qui rapporte des intérêts réguliers ?",
       "choices": [
         "Un découvert",
         "Un agio",
-        "Un placement (ou un épargne)",
+        "Un placement (une épargne)",
         "Un prélèvement"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le Livret A est le placement le plus populaire en France ; son taux est fixé par l'État."
     },
     {
       "q": "Comment s'appelle la somme d'argent facturée par la banque quand un compte se retrouve dans le rouge (déficitaire) ?",
@@ -918,7 +1009,8 @@
         "La prime",
         "Les agios (ou frais d'incident)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Les agios sont des intérêts facturés quand le compte est à découvert."
     },
     {
       "q": "Quel livre fondateur écrit par Karl Marx en 1867 analyse le fonctionnement du système capitalistique ?",
@@ -928,17 +1020,19 @@
         "Le Capital",
         "Théorie Générale"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le Capital (1867) analyse l'exploitation du travail par le capital ; Marx avait coécrit le Manifeste du parti communiste en 1848."
     },
     {
       "q": "Quel est le nom de la plateforme française de financement participatif en ligne fondée en 2009 par Vincent Ricordeau ?",
       "choices": [
-        "KissKissBankBank (ou Ulule)",
+        "KissKissBankBank",
         "Leetchi",
         "Kickstarter",
         "GoFundMe"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "KissKissBankBank a été lancé en 2009 par Vincent Ricordeau, Adrien Aumont et Ombline le Lasseur."
     },
     {
       "q": "Quel terme anglais désigne le financement participatif par le grand public sur internet ?",
@@ -948,7 +1042,8 @@
         "Le coworking",
         "Le crowdfunding"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le crowdfunding permet de financer un projet grâce à de nombreux petits dons ou investissements."
     },
     {
       "q": "Comment appelle-t-on des espaces de travail partagés très populaires auprès des travailleurs indépendants et startups ?",
@@ -958,7 +1053,8 @@
         "L'incubateur",
         "Le fablab"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le coworking s'est développé dans les années 2000 ; on loue un bureau à l'heure, à la journée ou au mois."
     },
     {
       "q": "Comment appelle-t-on une structure qui accompagne et héberge les jeunes startups lors de leurs premiers mois d'existence ?",
@@ -968,7 +1064,8 @@
         "Un accélérateur de fonds",
         "Un cabinet comptable"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'incubateur aide les jeunes entreprises à démarrer : bureaux, conseils, mise en relation avec des investisseurs."
     },
     {
       "q": "Quel pays a pour monnaie nationale le Franc Suisse (CHF), réputé pour sa très forte stabilité ?",
@@ -978,7 +1075,8 @@
         "L'Autriche",
         "Le Luxembourg"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le franc suisse est considéré comme une valeur refuge : on l'achète en période de crise."
     },
     {
       "q": "Quelle monnaie est utilisée en Chine continentale (aussi appelée Renminbi) ?",
@@ -988,7 +1086,8 @@
         "Le Yen",
         "Le Ringgit"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Renminbi signifie « monnaie du peuple » ; le yuan en est l'unité."
     },
     {
       "q": "Quelle monnaie est utilisée en Corée du Sud ?",
@@ -998,7 +1097,8 @@
         "Le Yuan",
         "Le Won"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le won sud-coréen a pour symbole ₩."
     },
     {
       "q": "Quelle est la monnaie officielle de la Russie ?",
@@ -1008,7 +1108,8 @@
         "Le Zloty",
         "Le Rouble"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le rouble est la monnaie de la Russie depuis le XIIIe siècle environ."
     },
     {
       "q": "Comment s'appelle l'entente illégale entre plusieurs entreprises concurrentes pour fixer les prix sur un marché ?",
@@ -1018,7 +1119,8 @@
         "Une franchise",
         "Un partenariat stratégique"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les cartels sont lourdement sanctionnés par l'Autorité de la concurrence et la Commission européenne."
     },
     {
       "q": "Comment appelle-t-on le rachat volontaire ou forcé d'une entreprise par une autre sur les marchés financiers ?",
@@ -1028,7 +1130,8 @@
         "Une IPO",
         "Un LBO"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Lors d'une OPA, l'acheteur propose aux actionnaires de racheter leurs actions à un prix fixé."
     },
     {
       "q": "Que signifie le terme financier 'IPO' pour une entreprise ?",
@@ -1038,7 +1141,8 @@
         "Un prêt d'investissement",
         "Une introduction en Bourse"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "IPO signifie « Initial Public Offering » : l'entreprise vend pour la première fois ses actions en Bourse."
     },
     {
       "q": "Comment s'appelle l'instance française chargée de veiller au bon fonctionnement des marchés financiers et protéger les épargnants ?",
@@ -1048,7 +1152,8 @@
         "Le Trésor",
         "La Banque de France"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'AMF peut sanctionner les délits d'initiés et les manipulations de cours."
     },
     {
       "q": "Quel institut national officiel produit les statistiques publiques et recense la population française ?",
@@ -1058,7 +1163,8 @@
         "L'Inpi",
         "L'Insee"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "L'Insee, créé en 1946, publie le taux de chômage, l'inflation et réalise le recensement de la population."
     }
   ]
 }

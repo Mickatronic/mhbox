@@ -1,5 +1,6 @@
 {
   "name": "Merveilles de la technologie",
+  "icon": "⚙️",
   "tags": [
     "technologie",
     "thème",
@@ -19,7 +20,8 @@
         "Elon Musk",
         "Larry Page"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Steve Wozniak a conçu seul l'Apple I et l'Apple II, les premiers grands succès de la marque."
     },
     {
       "q": "Le terme 'Wi-Fi' est-il un acronyme officiel pour 'Wireless Fidelity' ?",
@@ -27,9 +29,10 @@
         "Oui, Wide Frequency",
         "Oui, World Internet Fast",
         "Oui, Wireless Fidelity",
-        "Non, c'est une marque commerciale sans signification acronyme officielle"
+        "Non, c'est une marque commerciale sans signification officielle"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "« Wi-Fi » est un nom commercial choisi en 1999 par une agence de marketing ; « Wireless Fidelity » a été ajouté après coup."
     },
     {
       "q": "Quelle entreprise informatique a lancé le tout premier iPhone en 2007 ?",
@@ -39,7 +42,8 @@
         "Apple",
         "Google"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Steve Jobs a présenté le premier iPhone le 9 janvier 2007 à San Francisco."
     },
     {
       "q": "Quel scientifique britannique est considéré comme le père de l'informatique moderne et du décryptage de la machine Enigma ?",
@@ -49,7 +53,8 @@
         "Charles Babbage",
         "John von Neumann"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Alan Turing a imaginé en 1936 la « machine de Turing », modèle théorique de tout ordinateur."
     },
     {
       "q": "Qui est reconnue pour avoir écrit le tout premier programme informatique de l'histoire au XIXe siècle ?",
@@ -59,7 +64,8 @@
         "Margaret Hamilton",
         "Marie Curie"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Ada Lovelace a écrit vers 1843 un algorithme pour la machine analytique de Charles Babbage."
     },
     {
       "q": "Quel chercheur britannique a inventé le World Wide Web (WWW) au CERN en 1989 ?",
@@ -69,7 +75,8 @@
         "Robert Cailliau",
         "Marc Andreessen"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Tim Berners-Lee a mis en ligne le premier site web en 1991 ; il n'a jamais breveté son invention."
     },
     {
       "q": "Qui a créé le noyau du système d'exploitation gratuit et open source Linux en 1991 ?",
@@ -79,7 +86,8 @@
         "Ken Thompson",
         "Dennis Ritchie"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Linus Torvalds était étudiant à Helsinki quand il a créé Linux ; il a aussi inventé l'outil Git."
     },
     {
       "q": "Qui a cofondé Microsoft avec Bill Gates en 1975 ?",
@@ -89,7 +97,8 @@
         "Satya Nadella",
         "Steve Wozniak"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Paul Allen et Bill Gates, amis d'enfance à Seattle, ont fondé Microsoft à Albuquerque."
     },
     {
       "q": "Quels deux étudiants de Stanford ont fondé le moteur de recherche Google en 1998 ?",
@@ -99,17 +108,19 @@
         "Bill Gates et Paul Allen",
         "Jerry Yang et David Filo"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Google s'appelait d'abord BackRub ; son siège, à Mountain View, s'appelle le Googleplex."
     },
     {
-      "q": "D'après quelle origine technologique le nom du système de communication sans fil 'Bluetooth' a-t-il été choisi ?",
+      "q": "D'après quel personnage historique le nom de la technologie sans fil 'Bluetooth' a-t-il été choisi ?",
       "choices": [
-        "D'après un roi viking scandinave (Harald à la dent bleue)",
-        "D'après le premier satellite bleu",
-        "D'après une onde radio bleue",
-        "C'est un acronyme militaire"
+        "Un roi viking scandinave (Harald à la dent bleue)",
+        "Le premier astronaute européen",
+        "Un inventeur suédois daltonien",
+        "Un pirate des Caraïbes"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Harald à la dent bleue a unifié le Danemark au Xe siècle ; le logo Bluetooth combine ses initiales en runes."
     },
     {
       "q": "Que signifie l'acronyme informatique 'CPU' dans un ordinateur ?",
@@ -119,7 +130,8 @@
         "Core Power Utility",
         "Central Program User"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le CPU, ou processeur, exécute les instructions des programmes."
     },
     {
       "q": "Que signifie l'acronyme 'RAM' désignant la mémoire vive d'un ordinateur ?",
@@ -129,7 +141,8 @@
         "Read And Modify",
         "Run Access Memory"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La RAM garde les données des programmes ouverts ; elle s'efface quand on éteint l'ordinateur."
     },
     {
       "q": "Quel composant électronique fondamental inventé en 1947 est la brique de base de tous les puces et microprocesseurs ?",
@@ -139,7 +152,8 @@
         "La résistance",
         "Le tube à vide"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le transistor a été inventé aux laboratoires Bell en 1947 ; une puce moderne en contient des milliards."
     },
     {
       "q": "Quel matériau semi-conducteur abondant dans le sable donne son nom à la célèbre vallée de la tech 'Silicon Valley' ?",
@@ -149,7 +163,8 @@
         "Le germanium",
         "Le carbone"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le silicium, deuxième élément le plus abondant de la croûte terrestre, est tiré du sable."
     },
     {
       "q": "Que signifie le sigle 'USB' pour le connecteur standard de nos appareils ?",
@@ -159,7 +174,8 @@
         "Universal Socket Board",
         "Ultra Speed Bus"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'USB a été lancé en 1996 pour remplacer une multitude de prises ; l'USB-C est réversible."
     },
     {
       "q": "Quelle technologie de stockage sans pièce mécanique en mouvement remplace progressivement les disques durs magnétiques ?",
@@ -169,7 +185,8 @@
         "La bande magnétique",
         "Le disque Blu-ray"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Un SSD stocke les données dans des puces de mémoire flash : il est plus rapide et plus résistant aux chocs."
     },
     {
       "q": "Que signifie le sigle 'GPS' qui permet de nous géolocaliser partout sur Terre ?",
@@ -179,7 +196,8 @@
         "Global Geographic Satellite",
         "Geographic Position Sensor"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le GPS américain utilise une trentaine de satellites ; il en faut au moins quatre pour se localiser."
     },
     {
       "q": "Quel est le nom du système de géolocalisation par satellite développé par l'Union Européenne ?",
@@ -189,7 +207,8 @@
         "GPS",
         "Beidou"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Galileo, système européen, est opérationnel depuis 2016 et plus précis que le GPS civil."
     },
     {
       "q": "Que signifie le sigle 'URL' désignant l'adresse d'une page web ?",
@@ -199,7 +218,8 @@
         "Unified Resource Network",
         "User Redirection Language"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Une URL indique le protocole, le nom de domaine et le chemin vers une page."
     },
     {
       "q": "Que signifie le sigle 'HTML' utilisé pour créer la structure des pages Web ?",
@@ -209,7 +229,8 @@
         "Hyperlink Text Management Logic",
         "Home Tool Markup Language"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le HTML a été inventé par Tim Berners-Lee ; on l'associe au CSS pour la mise en forme."
     },
     {
       "q": "Sur quel noyau de système d'exploitation open source est basé le système Android des smartphones ?",
@@ -219,7 +240,8 @@
         "Unix BSD",
         "MS-DOS"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Android, racheté par Google en 2005, équipe la majorité des smartphones du monde."
     },
     {
       "q": "Quel langage de programmation très populaire, célèbre pour son symbole de serpent, a été créé par Guido van Rossum ?",
@@ -229,7 +251,8 @@
         "C++",
         "Ruby"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le nom Python vient des Monty Python, la troupe comique préférée de Guido van Rossum."
     },
     {
       "q": "Quel langage de programmation orienté objet créé par James Gosling en 1995 utilise comme mascotte une tasse de café ?",
@@ -239,7 +262,8 @@
         "PHP",
         "Swift"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Java devait permettre d'écrire un programme une fois pour le faire tourner partout ; son nom vient d'un café."
     },
     {
       "q": "Quel type de câble réseau transmet les données sous forme d'impulsions lumineuses à une vitesse proche de celle de la lumière ?",
@@ -249,7 +273,8 @@
         "Le câble Ethernet RJ45",
         "Le câble de cuivre"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La lumière parcourt la fibre en rebondissant sur ses parois ; une fibre est aussi fine qu'un cheveu."
     },
     {
       "q": "Quel nom porte l'assistant virtuel intelligent développé par Amazon et présent dans les enceintes Echo ?",
@@ -259,7 +284,8 @@
         "Cortana",
         "Google Assistant"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Alexa a été lancée en 2014 avec la première enceinte Echo."
     },
     {
       "q": "Quel est le nom de l'assistant virtuel d'Apple intégré aux iPhone depuis 2011 ?",
@@ -269,7 +295,8 @@
         "Bixby",
         "Cortana"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Siri a été racheté par Apple en 2010 et intégré à l'iPhone 4S en 2011."
     },
     {
       "q": "Que signifie le sigle 'IA' dans le domaine technologique ?",
@@ -279,7 +306,8 @@
         "Interface Automatisée",
         "Interaction Analytique"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le terme « intelligence artificielle » a été proposé en 1956 lors d'une conférence à Dartmouth."
     },
     {
       "q": "Comment appelle-t-on le domaine de l'IA qui permet aux ordinateurs d'apprendre par eux-mêmes à partir de données (apprentissage automatique) ?",
@@ -289,7 +317,8 @@
         "Le Web Scraping",
         "Le Big Data"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le machine learning repère des régularités dans de grandes quantités de données pour faire des prédictions."
     },
     {
       "q": "Quel robot/rover de la NASA s'est posé sur Mars en février 2021 avec le petit hélicoptère Ingenuity ?",
@@ -299,7 +328,8 @@
         "Opportunity",
         "Spirit"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Ingenuity, le petit hélicoptère de Perseverance, a réalisé 72 vols sur Mars."
     },
     {
       "q": "Quel télescope spatial infrarouge ultra-puissant lancé fin 2021 fournit des images spectaculaires de l'Univers profond ?",
@@ -309,7 +339,8 @@
         "Kepler",
         "Spitzer"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le télescope James Webb observe à 1,5 million de km de la Terre, protégé par un pare-soleil grand comme un court de tennis."
     },
     {
       "q": "Comment appelle-t-on la technologie d'affichage d'images générées par ordinateur superposées au monde réel ?",
@@ -319,7 +350,8 @@
         "La synthèse d'image",
         "L'holographie"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le jeu Pokémon Go (2016) a popularisé la réalité augmentée auprès du grand public."
     },
     {
       "q": "Comment appelle-t-on l'immersion totale dans un monde modélisé en 3D grâce à un casque fermé sur les yeux ?",
@@ -329,7 +361,8 @@
         "Le cinéma IMAX",
         "La projection 3D"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La réalité virtuelle plonge l'utilisateur dans un monde 3D qui réagit aux mouvements de sa tête."
     },
     {
       "q": "Quel code visuel en carré noir et blanc inventé au Japon permet d'accéder rapidement à un lien web avec la caméra d'un smartphone ?",
@@ -339,7 +372,8 @@
         "Le puce RFID",
         "Le tag NFC"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le QR code a été inventé en 1994 par Denso Wave, une filiale de Toyota, pour suivre les pièces automobiles."
     },
     {
       "q": "Que signifie le sigle de la technologie sans contact 'NFC' utilisée pour le paiement mobile ?",
@@ -349,7 +383,8 @@
         "Network Frequency Control",
         "Non Friction Card"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le NFC fonctionne à quelques centimètres seulement, ce qui limite les risques d'interception."
     },
     {
       "q": "Quelle technologie d'écran offre des noirs parfaits grâce à des diodes électroluminescentes organiques indépendantes ?",
@@ -359,7 +394,8 @@
         "Le Plasma",
         "Le CRT"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Chaque pixel OLED produit sa propre lumière : éteint, il affiche un noir parfait."
     },
     {
       "q": "Comment appelle-t-on la méthode de fabrication qui crée des objets réels couche par couche à partir d'un fichier 3D ?",
@@ -369,7 +405,8 @@
         "La gravure laser",
         "L'usinage CNC"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'impression 3D dépose de la matière couche par couche ; on imprime aujourd'hui des maisons et des prothèses."
     },
     {
       "q": "Quelle technologie de batterie rechargeable alimente la majorité de nos smartphones, ordinateurs portables et voitures électriques ?",
@@ -379,7 +416,8 @@
         "Le plomb-acide",
         "La pile alcaline"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les inventeurs de la batterie lithium-ion ont reçu le prix Nobel de chimie en 2019."
     },
     {
       "q": "Quel est le composant principal d'un panneau solaire photovoltaïque transformant la lumière du Soleil en électricité ?",
@@ -389,7 +427,8 @@
         "La turbine à vapeur",
         "L'alternateur"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Une cellule photovoltaïque en silicium libère des électrons quand elle reçoit de la lumière."
     },
     {
       "q": "Comment appelle-t-on le stockage et le traitement de données sur des serveurs distants accessibles via Internet ?",
@@ -399,7 +438,8 @@
         "Le Peer-to-Peer",
         "L'intranet"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le cloud permet d'accéder à ses fichiers depuis n'importe quel appareil connecté."
     },
     {
       "q": "Comment s'appelle l'ensemble des réseaux informatiques décentralisés interconnectés à l'échelle mondiale ?",
@@ -409,7 +449,8 @@
         "L'intranet",
         "Le réseau Ethernet"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Internet relie des milliards d'appareils ; le Web n'est qu'un des services qui l'utilisent."
     },
     {
       "q": "Quel était le nom du premier réseau informatique à transfert de paquets ancêtre d'Internet financé par le département de la Défense US en 1969 ?",
@@ -419,7 +460,8 @@
         "Ethernet",
         "NSFNET"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "ARPANET a envoyé son premier message le 29 octobre 1969 : « LO », car le système a planté avant « LOGIN »."
     },
     {
       "q": "Quel terminal télématique français à écran et clavier, lancé en 1980, a devancé le web auprès du grand public ?",
@@ -429,7 +471,8 @@
         "L'Amstrad CPC",
         "Le Commodore 64"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Minitel a été distribué gratuitement par France Télécom ; il a été arrêté en 2012."
     },
     {
       "q": "Quel mot désigne un courrier électronique envoyé sur Internet ?",
@@ -439,17 +482,19 @@
         "Un MMS",
         "Un tchat"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le premier e-mail a été envoyé en 1971 par Ray Tomlinson, qui a choisi le symbole @."
     },
     {
-      "q": "Que signifie le sigle de sécurité 'PDF' pour les documents de format universel d'Adobe ?",
+      "q": "Que signifie le sigle 'PDF' pour les documents de format universel d'Adobe ?",
       "choices": [
         "Portable Document Format",
         "Print Display File",
         "Public Data File",
         "Personal Document Folder"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le PDF, créé par Adobe en 1993, affiche un document de la même façon sur tous les appareils."
     },
     {
       "q": "Comment appelle-t-on une attaque informatique frauduleuse par e-mail visant à tromper l'utilisateur pour lui voler ses mots de passe ou bancaires ?",
@@ -459,7 +504,8 @@
         "Le DDOS",
         "Le ransomware"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le phishing imite une banque ou un service connu : il ne faut jamais cliquer sur un lien douteux."
     },
     {
       "q": "Quel programme malveillant informatique prend en otage les données d'un ordinateur en les chiffrant pour exiger une rançon ?",
@@ -469,7 +515,8 @@
         "Un spyware",
         "Un bug"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le ransomware WannaCry a touché plus de 200 000 ordinateurs dans 150 pays en 2017."
     },
     {
       "q": "Comment appelle-t-on le système de sécurité réseau qui contrôle et filtre le trafic entrant et sortant d'un réseau informatique ?",
@@ -479,17 +526,19 @@
         "Un routeur",
         "Un serveur DNS"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le pare-feu bloque les connexions non autorisées entre un ordinateur et Internet."
     },
     {
-      "q": "Que signifie le cadenas vert et le 'S' dans 'HTTPS' dans la barre d'adresse de votre navigateur web ?",
+      "q": "Que signifie le cadenas et le 'S' dans 'HTTPS' dans la barre d'adresse de votre navigateur web ?",
       "choices": [
         "Que la connexion est sécurisée et chiffrée",
         "Que le site est rapide",
         "Que le site est gratuit",
         "Que le site est hébergé en France"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le S de HTTPS signifie « secure » : les données échangées avec le site sont chiffrées."
     },
     {
       "q": "Que signifie le sigle 'VPN' utilisé pour sécuriser sa connexion Internet et masquer son adresse IP ?",
@@ -499,7 +548,8 @@
         "Visual Protection Node",
         "Virtual Protocol Network"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Un VPN fait passer la connexion par un tunnel chiffré vers un serveur distant."
     },
     {
       "q": "Comment appelle-t-on l'adresse numérique unique qui identifie chaque appareil connecté à un réseau informatique ?",
@@ -509,7 +559,8 @@
         "L'adresse URL",
         "Le nom de domaine"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les adresses IPv4 commençant à manquer, on passe progressivement à l'IPv6, beaucoup plus nombreuses."
     },
     {
       "q": "Quel pionnier de l'électricité et des ondes radio est le célèbre rival de Thomas Edison ?",
@@ -519,7 +570,8 @@
         "Guglielmo Marconi",
         "Benjamin Franklin"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Tesla a travaillé pour Edison avant de défendre le courant alternatif face au courant continu de son ancien patron."
     },
     {
       "q": "Quel inventeur américain est célèbre pour avoir perfectionné et commercialisé la première ampoule électrique à incandescence durable ?",
@@ -529,7 +581,8 @@
         "Alexander Graham Bell",
         "Samuel Morse"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Edison a déposé plus de 1 000 brevets, dont le phonographe et la caméra de cinéma."
     },
     {
       "q": "Quel inventeur est historiquement crédité du brevet du téléphone en 1876 ?",
@@ -539,7 +592,8 @@
         "Guglielmo Marconi",
         "Samuel Morse"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Alexander Graham Bell a déposé son brevet le 14 février 1876, quelques heures avant Elisha Gray."
     },
     {
       "q": "Quel inventeur a conçu le télégraphe électrique et le célèbre code fait de points et de traits ?",
@@ -549,7 +603,8 @@
         "Thomas Edison",
         "Louis Braille"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le code Morse le plus célèbre est « SOS » : trois points, trois traits, trois points."
     },
     {
       "q": "Quel système d'écriture en relief pour aveugles a été inventé par un Français en 1829 ?",
@@ -559,7 +614,8 @@
         "Le langage des signes",
         "L'alphabet binaire"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Louis Braille, aveugle depuis l'âge de 3 ans, a inventé son alphabet à seulement 15 ans."
     },
     {
       "q": "Quel inventeur allemand a révolutionné la diffusion des connaissances au XVe siècle grâce à l'imprimerie à caractères mobiles ?",
@@ -569,7 +625,8 @@
         "Peter Schöffer",
         "Albrecht Dürer"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Gutenberg a imprimé sa célèbre Bible vers 1455 à Mayence."
     },
     {
       "q": "Quel célèbre ordinateur de poche des années 1990/2000 avec stylet a précédé les smartphones actuels (ex: Palm Pilot) ?",
@@ -579,7 +636,8 @@
         "La liseuse",
         "Le walkman"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Palm Pilot, lancé en 1996, permettait de gérer son agenda et ses contacts avec un stylet."
     },
     {
       "q": "En quelle année l'homme a-t-il marché sur la Lune pour la première fois grâce aux technologies de la mission Apollo 11 ?",
@@ -589,7 +647,8 @@
         "1972",
         "1957"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Neil Armstrong et Buzz Aldrin ont marché sur la Lune le 21 juillet 1969 (heure française)."
     },
     {
       "q": "Quel est le nom du premier satellite artificiel envoyé dans l'espace par l'URSS en 1957 ?",
@@ -599,7 +658,8 @@
         "Vostok 1",
         "Soyouz"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Spoutnik 1 a tourné autour de la Terre pendant trois mois avant de se désintégrer dans l'atmosphère."
     },
     {
       "q": "Quelle entreprise aérospatiale d'Elon Musk est pionnière dans l'utilisation de fusées réutilisables qui réatterrissent à la verticale ?",
@@ -609,7 +669,8 @@
         "Virgin Galactic",
         "NASA"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les premiers étages des fusées Falcon 9 de SpaceX reviennent se poser et sont réutilisés."
     },
     {
       "q": "Quel véhicule de transport individuel à deux roues gyroscopiques parallèles a été inventé par Dean Kamen en 2001 ?",
@@ -619,7 +680,8 @@
         "La trottinette électrique",
         "Le monoroue"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Segway reste en équilibre grâce à des gyroscopes : on avance en se penchant vers l'avant."
     },
     {
       "q": "Quel format de compression audio numérique révolutionnaire créé dans les années 1990 a démocratisé la musique sur ordinateur ?",
@@ -629,7 +691,8 @@
         "Le FLAC",
         "Le MIDI"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le MP3, mis au point en Allemagne, réduit environ dix fois la taille d'un fichier audio."
     },
     {
       "q": "Quel petit baladeur numérique blanc lancé par Apple en 2001 a révolutionné l'industrie musicale ?",
@@ -639,7 +702,8 @@
         "Le Discman",
         "L'iPad"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le slogan de l'iPod promettait « 1 000 chansons dans votre poche »."
     },
     {
       "q": "Quelle tablette tactile présentée par Steve Jobs en 2010 a démocratisé l'usage des tablettes grand public ?",
@@ -649,7 +713,8 @@
         "La Kindle",
         "La Surface"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'iPad, présenté en janvier 2010, s'est vendu à 3 millions d'exemplaires en 80 jours."
     },
     {
       "q": "Quelle technologie d'encre électronique sans rétroéclairage est utilisée dans les liseuses pour imiter l'aspect du papier ?",
@@ -659,7 +724,8 @@
         "Le Retina",
         "Le LCD"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'encre électronique ne consomme de l'énergie que lorsque la page change."
     },
     {
       "q": "Quel est le nom de la première cryptomonnaie décentralisée créée en 2009 sous le pseudonyme de Satoshi Nakamoto ?",
@@ -669,7 +735,8 @@
         "Le Dogecoin",
         "Le Ripple"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Satoshi Nakamoto n'a jamais été identifié ; il ne pourra jamais exister plus de 21 millions de bitcoins."
     },
     {
       "q": "Comment appelle-t-on la technologie de registre numérique décentralisé et sécurisé qui sous-tend les cryptomonnaies ?",
@@ -679,7 +746,8 @@
         "Le Peer-to-Peer",
         "Le Datacenter"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La blockchain est un registre partagé dont chaque bloc est lié au précédent, ce qui rend les modifications très difficiles."
     },
     {
       "q": "Que signifie le sigle 'LED' désignant les ampoules et voyants basse consommation actuels ?",
@@ -689,7 +757,8 @@
         "Luminous Electric Device",
         "Light Electronic Drive"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Une LED consomme environ 80 % d'énergie de moins qu'une ampoule à incandescence."
     },
     {
       "q": "Quel composant d'ordinateur est spécialisé dans le calcul parallèle et l'affichage des graphismes 3D ou des calculs d'IA ?",
@@ -699,7 +768,8 @@
         "Le disque dur",
         "La carte mère"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le GPU, d'abord conçu pour les jeux vidéo, est devenu indispensable pour entraîner les IA."
     },
     {
       "q": "Quel est le nom de la carte électronique maîtresse sur laquelle sont connectés tous les composants d'un ordinateur ?",
@@ -709,7 +779,8 @@
         "Le châssis",
         "Le processeur"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La carte mère relie le processeur, la mémoire et tous les autres composants de l'ordinateur."
     },
     {
       "q": "Comment appelle-t-on l'unité de base d'information binaire ne pouvant prendre que la valeur 0 ou 1 ?",
@@ -719,7 +790,8 @@
         "Le pixel",
         "Le hertz"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Bit est la contraction de « binary digit », chiffre binaire."
     },
     {
       "q": "Combien de bits rassemble-t-on pour former un 'octet' (ou 'Byte' en anglais) ?",
@@ -729,17 +801,19 @@
         "16 bits",
         "10 bits"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Un octet de 8 bits permet de coder 256 valeurs, par exemple un caractère de texte."
     },
     {
-      "q": "Quelle unité de fréquence mesure le nombre d'instructions par seconde d'un processeur (ex: 3,5 GHz) ?",
+      "q": "Quelle unité mesure la fréquence d'horloge d'un processeur (ex : 3,5 GHz) ?",
       "choices": [
         "Le Hertz",
         "Le Watt",
         "L'Ampère",
         "Le Volt"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Un processeur à 3,5 GHz bat la mesure 3,5 milliards de fois par seconde."
     },
     {
       "q": "Comment s'appelle le plus petit élément constitutif d'une image numérique sur un écran ?",
@@ -749,7 +823,8 @@
         "Le bit",
         "Le lumen"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Pixel vient de « picture element » ; un écran 4K en compte plus de 8 millions."
     },
     {
       "q": "Quelle définition d'écran correspond au format 'Ultra HD' ou '4K' ?",
@@ -759,7 +834,8 @@
         "1280 x 720 pixels",
         "2560 x 1440 pixels"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La 4K offre quatre fois plus de pixels que la Full HD (1920 × 1080)."
     },
     {
       "q": "Quel est le système d'exploitation pour ordinateur le plus utilisé au monde créé par Microsoft ?",
@@ -769,7 +845,8 @@
         "Linux",
         "ChromeOS"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Windows a été lancé en 1985 ; il équipe la grande majorité des ordinateurs de bureau."
     },
     {
       "q": "Quel système d'exploitation équipait les PC IBM originaux au début des années 1980 avant l'arrivée de Windows ?",
@@ -779,17 +856,19 @@
         "OS/2",
         "CP/M"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Microsoft a racheté le système qui allait devenir MS-DOS, puis l'a vendu sous licence à IBM en 1981."
     },
     {
-      "q": "Quel entrepreneur a fondé la société automobile électrique Tesla et l'entreprise spatiale SpaceX ?",
+      "q": "Quel entrepreneur dirige le constructeur automobile Tesla et a fondé l'entreprise spatiale SpaceX ?",
       "choices": [
         "Elon Musk",
         "Jeff Bezos",
         "Mark Zuckerberg",
         "Tim Cook"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Elon Musk a investi dans Tesla dès 2004 et en est devenu le patron ; il a fondé SpaceX en 2002."
     },
     {
       "q": "Quel entrepreneur a fondé la plateforme de commerce électronique Amazon dans son garage en 1994 ?",
@@ -799,7 +878,8 @@
         "Mark Zuckerberg",
         "Jack Ma"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Jeff Bezos a fondé Amazon à Seattle ; il a aussi créé la société spatiale Blue Origin."
     },
     {
       "q": "Quel réseau social a été créé en 2004 par Mark Zuckerberg dans sa chambre d'étudiant à Harvard ?",
@@ -809,7 +889,8 @@
         "Instagram",
         "LinkedIn"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Facebook était d'abord réservé aux étudiants de Harvard avant de s'ouvrir à tous en 2006."
     },
     {
       "q": "Quelle plateforme vidéo en ligne créée en 2005 a été rachetée par Google en 2006 ?",
@@ -819,7 +900,8 @@
         "Vimeo",
         "Twitch"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La première vidéo YouTube, « Me at the zoo », a été mise en ligne en avril 2005."
     },
     {
       "q": "Quelle application de messagerie instantanée rachetée par Facebook est la plus utilisée dans le monde ?",
@@ -829,7 +911,8 @@
         "Signal",
         "Viber"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "WhatsApp, racheté en 2014 pour 19 milliards de dollars, compte plus de deux milliards d'utilisateurs."
     },
     {
       "q": "Quelle entreprise de jeux vidéo japonaise est la créatrice de la console Switch, de Mario et de Zelda ?",
@@ -839,7 +922,8 @@
         "Sega",
         "Bandai Namco"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La Nintendo Switch, sortie en 2017, se joue aussi bien sur la télé qu'en mode portable."
     },
     {
       "q": "Quelle entreprise japonaise fabrique la console de jeu PlayStation ?",
@@ -849,17 +933,19 @@
         "Panasonic",
         "Toshiba"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La PlayStation, lancée en 1994, est devenue la console de salon la plus vendue avec sa PS2."
     },
     {
       "q": "Quelle console de jeu vidéo lancée par Microsoft en 2001 est la principale rivale de la PlayStation ?",
       "choices": [
-        "L'Xbox",
+        "La Xbox",
         "La GameCube",
         "La Dreamcast",
         "La Saturn"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La première Xbox a été lancée en 2001 avec le jeu Halo."
     },
     {
       "q": "Quel jeu vidéo de construction en blocs créatifs créé par Markus Persson (Notch) est le plus vendu de tous les temps ?",
@@ -869,17 +955,19 @@
         "GTA V",
         "Fortnite"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Microsoft a racheté Minecraft en 2014 pour 2,5 milliards de dollars."
     },
     {
-      "q": "Quel physicien génial du début du XXe siècle est célèbre pour sa théorie de la relativité ($E=mc^2$) ?",
+      "q": "Quel physicien génial du début du XXe siècle est célèbre pour sa théorie de la relativité (E = mc²) ?",
       "choices": [
         "Albert Einstein",
         "Niels Bohr",
         "Max Planck",
         "Isaac Newton"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Einstein a publié la relativité restreinte en 1905 et la relativité générale en 1915."
     },
     {
       "q": "Quel savant britannique a formulé la loi universelle de la gravitation après la chute d'une pomme d'un arbre ?",
@@ -889,7 +977,8 @@
         "Kepler",
         "Edmond Halley"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Newton a publié la loi de la gravitation en 1687 dans les Principia."
     },
     {
       "q": "Quel savant italien du XVIIe siècle a perfectionné la lunette astronomique et affirmé que la Terre tournait autour du Soleil ?",
@@ -899,7 +988,8 @@
         "Giordano Bruno",
         "Tycho Brahe"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Avec sa lunette, Galilée a découvert les quatre grandes lunes de Jupiter en 1610."
     },
     {
       "q": "Quel astronome polonais du XVIe siècle a démontré le modèle héliocentrique (la Terre tourne autour du Soleil) ?",
@@ -909,7 +999,8 @@
         "Kepler",
         "Ptolémée"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Copernic a publié son modèle héliocentrique en 1543, l'année de sa mort."
     },
     {
       "q": "Quelle scientifique française d'origine polonaise a découvert le radium et le polonium et a reçu deux prix Nobel ?",
@@ -919,7 +1010,8 @@
         "Rosalind Franklin",
         "Lise Meitner"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Marie Curie est la seule personne à avoir reçu un prix Nobel dans deux sciences différentes."
     },
     {
       "q": "Quel savant français du XIXe siècle a inventé le vaccin contre la rage et la méthode de conservation du lait ?",
@@ -929,7 +1021,8 @@
         "Claude Bernard",
         "Alexander Fleming"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La pasteurisation chauffe un aliment pour détruire les microbes sans le cuire."
     },
     {
       "q": "Quel médecin britannique a découvert la pénicilline en 1928, premier antibiotique de l'histoire ?",
@@ -939,7 +1032,8 @@
         "Edward Jenner",
         "Joseph Lister"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Fleming a découvert la pénicilline par hasard sur une boîte de culture oubliée."
     },
     {
       "q": "Quelle technologie de modification génétique de précision découverte par Emmanuelle Charpentier et Jennifer Doudna a reçu le Nobel en 2020 ?",
@@ -949,7 +1043,8 @@
         "La thérapie ARN",
         "La PCR"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "CRISPR-Cas9 fonctionne comme des ciseaux moléculaires capables de couper l'ADN à un endroit précis."
     },
     {
       "q": "Quel est le nom de l'unité d'information fondamentale utilisée dans les ordinateurs quantiques (équivalent du bit) ?",
@@ -959,27 +1054,30 @@
         "L'électron",
         "Le nanobit"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Contrairement au bit, un qubit peut être dans une superposition de 0 et de 1 à la fois."
     },
     {
-      "q": "Comment appelle-t-on le domaine de la technologie qui manipule la matière à l'échelle de l'atome et du nanomètre ($10^{-9}$ mètre) ?",
+      "q": "Comment appelle-t-on le domaine de la technologie qui manipule la matière à l'échelle de l'atome et du nanomètre (un milliardième de mètre) ?",
       "choices": [
         "Les nanotechnologies",
         "La biotechnologie",
         "La robotique",
         "La mécatronique"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Un nanomètre, c'est un milliardième de mètre, environ 100 000 fois plus fin qu'un cheveu."
     },
     {
-      "q": "Quel supercalculateur ou ordinateur géant dépasse le milliard de milliards d'opérations par seconde (échelle de l'exaflop) ?",
+      "q": "Quel type de machine, comme Frontier aux États-Unis, dépasse le milliard de milliards d'opérations par seconde (échelle de l'exaflop) ?",
       "choices": [
         "Un supercalculateur (Supercomputer)",
         "Un serveur Cloud",
         "Un ordinateur quantique",
         "Un mainframe"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Frontier, mis en service en 2022, a été le premier supercalculateur officiellement exaflopique."
     },
     {
       "q": "Quel ingénieur et aviateur français a réalisé la première traversée de la Manche en avion en 1909 ?",
@@ -989,7 +1087,8 @@
         "Charles Lindbergh",
         "Antoine de Saint-Exupéry"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le 25 juillet 1909, Louis Blériot relie Calais à Douvres en 37 minutes."
     },
     {
       "q": "Quel aviateur américain a réalisé la première traversée de l'Atlantique Nord en solo sans escale en 1927 à bord du 'Spirit of St. Louis' ?",
@@ -999,7 +1098,8 @@
         "Howard Hughes",
         "Chuck Yeager"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Lindbergh relie New York à Paris en 33 heures et demie, du 20 au 21 mai 1927."
     },
     {
       "q": "Quels deux frères américains sont reconnus pour avoir réussi le premier vol motorisé contrôlé d'un avion en 1903 à Kitty Hawk ?",
@@ -1009,7 +1109,8 @@
         "Les frères Lumière",
         "Les frères Michelin"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le premier vol des frères Wright a duré 12 secondes sur 37 mètres, le 17 décembre 1903."
     },
     {
       "q": "Quels deux frères français ont inventé la montgolfière et réalisé le premier vol humain en ballon à air chaud en 1783 ?",
@@ -1019,7 +1120,8 @@
         "Les frères Lumière",
         "Les frères Renault"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les frères Montgolfier étaient papetiers ; le premier vol habité a eu lieu au-dessus de Paris en novembre 1783."
     },
     {
       "q": "Quels deux frères français ont déposé le brevet du cinématographe et projeté les premiers films en 1895 ?",
@@ -1029,7 +1131,8 @@
         "Les frères Pathé",
         "Les frères Gaumont"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La première projection payante des frères Lumière a eu lieu le 28 décembre 1895 au Grand Café, à Paris."
     },
     {
       "q": "Quel ingénieur français a conçu la célèbre tour en fer forgé de 300 mètres érigée pour l'Exposition universelle de Paris en 1889 ?",
@@ -1039,7 +1142,8 @@
         "Charles Garnier",
         "Auguste Bartholdi"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La tour Eiffel, d'abord critiquée par des artistes, est devenue le symbole de Paris."
     },
     {
       "q": "Quel ingénieur français a dirigé le percement du canal de Suez en Égypte inauguré en 1869 ?",
@@ -1049,7 +1153,8 @@
         "Fulgence Bienvenüe",
         "Baron Haussmann"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Ferdinand de Lesseps a aussi lancé le projet du canal de Panama, qui s'est soldé par un scandale financier."
     },
     {
       "q": "Quel ingénieur français est considéré comme le père du métro parisien inauguré lors de l'Exposition universelle de 1900 ?",
@@ -1059,7 +1164,8 @@
         "Ferdinand de Lesseps",
         "Hector Guimard"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Fulgence Bienvenüe, ingénieur breton, a dirigé la construction du métro parisien ; une station porte son nom."
     }
   ]
 }

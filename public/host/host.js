@@ -17,7 +17,7 @@ function hostAction(action, payload) {
 }
 
 function confetti(n = 60) {
-  const colors = ['#ff2d78', '#ffd23f', '#06d6a0', '#3a86ff'];
+  const colors = ['#E8B84A', '#F6D98C', '#F4EFE3', '#9C7322', '#4A7DFF'];
   for (let i = 0; i < n; i++) {
     const el = document.createElement('div');
     el.className = 'confetti';
@@ -45,12 +45,13 @@ function api(path, opts) {
 // AUTH HÔTE
 // ============================================================
 function boot() {
+  if (window.HVApps) HVApps.mountNav({ label: 'Écran de soirée' });
   api('/session').then(({ authenticated }) => authenticated ? afterAuth() : renderLogin());
 }
 
 function renderLogin(error) {
   app.innerHTML = `
-    <div class="logo title-font">PARTY CLASH</div>
+    <div class="logo"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
     <div class="card">
       <p>Mot de passe pour lancer une soirée :</p>
       <input type="password" id="pwd" placeholder="Mot de passe">
@@ -86,7 +87,6 @@ function attemptResume() {
       // La sélection des jeux est un état client ; on la restaure depuis le brouillon local.
       const draft = loadDraft();
       if (draft) wizard = draft;
-      wizard.step = 3;
       renderWizard();
     } else if (res.phase === 'PLAYING' || res.phase === 'INTERMISSION') {
       ensureEndPartyButton();
@@ -107,11 +107,62 @@ function startWizard() {
 }
 
 function stepIndicator() {
-  const labels = ['1. Jeux', '2. Paramètres', '3. Salon'];
-  return `<div class="turn-order">${labels.map((l, i) => `<div class="turn-chip ${wizard.step === i + 1 ? 'active' : ''}">${l}</div>`).join('')}</div>`;
+  const labels = ['Jeux', 'Réglages', 'Lancer'];
+  return `<div class="wiz-steps">${labels.map((l, i) => {
+    const n = i + 1, cls = wizard.step === n ? 'on' : wizard.step > n ? 'done' : '';
+    const click = n < wizard.step || (n === 2 && wizard.selectedGames.length) || (n === 3 && wizard.selectedGames.length) ? `onclick="goStep(${n})" style="cursor:pointer"` : '';
+    return `<div class="ws ${cls}" ${click}><i>${wizard.step > n ? '✓' : n}</i>${l}</div>`;
+  }).join('')}</div>`;
+}
+
+function goStep(n) {
+  if (n > 1 && !wizard.selectedGames.length) return;
+  wizard.step = n;
+  saveDraft();
+  renderWizard();
+  if (n === 2) refreshPacks();
+}
+
+// La partie est ouverte dès l'assistant : les joueurs rejoignent pendant que l'hôte règle la soirée.
+let creatingRoom = false;
+function ensureRoom() {
+  if (roomCode || creatingRoom) return;
+  creatingRoom = true;
+  socket.emit('host:create', (res) => {
+    creatingRoom = false;
+    if (!res || res.error) return alert((res && res.error) || 'Impossible de créer la partie');
+    roomCode = res.code; hostToken = res.hostToken;
+    saveSession();
+    renderWizard();
+  });
+}
+
+function gameIcon(g) { const m = /^(\S+)\s+(.*)$/.exec(g.label || ''); return m && !/\w/.test(m[1]) ? m[1] : '🎲'; }
+function gameName(g) { const m = /^(\S+)\s+(.*)$/.exec(g.label || ''); return m && !/\w/.test(m[1]) ? m[2] : g.label; }
+
+// Gabarit commun : contenu de l'étape à gauche, panneau « Rejoindre » à droite.
+function wizardShell(inner) {
+  document.body.classList.remove('hv-ingame');
+  const host = location.host;
+  app.innerHTML = `
+    <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
+    ${stepIndicator()}
+    <div class="host-layout">
+      <div class="card wide host-main">${inner}</div>
+      <aside class="card join-side">
+        <p class="hint" style="margin:0 0 6px;letter-spacing:2px;text-transform:uppercase;font-weight:800">Rejoindre la soirée</p>
+        <p style="margin:0 0 10px">Sur votre téléphone, ouvrez<br><b style="font-size:1.25rem;color:var(--gold-2)">${host}</b></p>
+        <div class="code-box">${roomCode || '····'}</div>
+        <p class="hint">ou le lien direct : ${host}/?code=${roomCode || ''}</p>
+        <div class="join-count" id="joinCount"></div>
+        <div class="player-grid" id="players"></div>
+      </aside>
+    </div>`;
+  renderPlayers();
 }
 
 function renderWizard() {
+  ensureRoom();
   if (wizard.step === 1) renderStep1();
   else if (wizard.step === 2) renderStep2();
   else renderStep3();
@@ -119,23 +170,42 @@ function renderWizard() {
 
 // --- Étape 1 : choix des jeux ---
 function renderStep1() {
-  const tiles = availableGames.map(g => `
-    <div class="game-tile ${wizard.selectedGames.includes(g.type) ? 'selected' : ''}" onclick="toggleGame('${g.type}')">
-      <div class="gt-title">${g.label}</div>
+  const tiles = availableGames.map(g => {
+    const order = wizard.selectedGames.indexOf(g.type);
+    return `
+    <div class="game-tile ${order >= 0 ? 'selected' : ''}" onclick="toggleGame('${g.type}')">
+      <div class="gt-ico">${gameIcon(g)}</div>
+      <div class="gt-title">${gameName(g)}</div>
       <div class="gt-desc">${g.desc}</div>
-    </div>`).join('');
-
-  app.innerHTML = `
-    <div class="logo title-font">PARTY CLASH</div>
-    ${stepIndicator()}
-    <div class="card wide">
-      <p><b>Choisis un ou plusieurs mini-jeux (dans l'ordre de clic = ordre de jeu) :</b></p>
-      <div class="game-picker">${tiles}</div>
-      <div class="toolbar">
-        <button class="green" id="toStep2Btn" ${wizard.selectedGames.length ? '' : 'disabled'}>Suivant ➡️</button>
-      </div>
+      <div class="gt-meta">👥 ${g.minPlayers || 2} joueurs min.${order >= 0 ? ` · <b>n° ${order + 1}</b> de la soirée` : ''}</div>
     </div>`;
-  document.getElementById('toStep2Btn').onclick = () => { wizard.step = 2; saveDraft(); renderWizard(); refreshPacks(); };
+  }).join('');
+  wizardShell(`
+      <div class="step-head">
+        <h2>Qu'est-ce qu'on joue&nbsp;?</h2>
+        <p class="hint">Touche un ou plusieurs jeux : ils seront joués dans l'ordre où tu les choisis.</p>
+      </div>
+      <div class="express">
+        <div><b>⚡ Soirée express</b><span class="hint">Quiz Duel en pilotage automatique, tous les thèmes : tu n'as plus rien à gérer.</span></div>
+        <button class="green" id="expressBtn">Lancer en 1 clic</button>
+      </div>
+      <div class="game-picker">${tiles}</div>
+      <div class="toolbar" style="justify-content:flex-end">
+        <button class="green" id="toStep2Btn" ${wizard.selectedGames.length ? '' : 'disabled'}>Suivant : réglages →</button>
+      </div>`);
+  document.getElementById('toStep2Btn').onclick = () => goStep(2);
+  document.getElementById('expressBtn').onclick = expressParty;
+}
+
+// Soirée express : Quiz Duel, réglages par défaut (pilotage automatique), tous les paquets.
+function expressParty() {
+  wizard.selectedGames = ['quizduel'];
+  wizard.gameParams.quizduel = Object.assign({ autoMode: true }, wizard.gameParams.quizduel || {}, { autoMode: true });
+  fetch('/api/packs/quizduel').then(r => r.json()).then(packs => {
+    wizard.packsCache.quizduel = packs;
+    wizard.selectedPacks.quizduel = packs.map(p => p.name);
+    goStep(3);
+  });
 }
 
 // Recharge la liste des paquets (un brouillon local pouvait garder une liste périmée
@@ -277,25 +347,44 @@ function renderGameParams(type) {
   const p = gp(type);
   if (type === 'quizduel') {
     const teamMode = !!p.teamMode;
+    const auto = p.autoMode !== false;
     const method = p.pickerMethod || 'random';
     const methodOption = (val, label) => `<option value="${val}" ${method === val ? 'selected' : ''}>${label}</option>`;
-    return `<label class="hint">Nombre de manches (thèmes joués) : <input type="text" style="width:60px;display:inline-block;margin:0 0 0 8px" value="${wizard.rounds.quizduel || ''}" placeholder="1 par joueur" onchange="setRounds('quizduel', this.value)"></label>
-      <br><label class="hint">Thèmes choisis par ${teamMode ? 'équipe' : 'joueur'} au tour 1 (0 = tous automatiquement) : <input type="text" style="width:60px;display:inline-block;margin:0 0 0 8px" value="${p.themesPerPlayer === undefined ? 3 : p.themesPerPlayer}" onchange="setParam('quizduel','themesPerPlayer', this.value, 0)"></label>
-      <br><label class="hint">Qui choisit le thème : <select onchange="setRadioParam('quizduel','pickerMethod', this.value)" style="margin-left:8px">
-        ${methodOption('random', 'Un joueur/équipe au hasard')}
-        ${methodOption('roundrobin', 'Chacun son tour')}
-        ${methodOption('weakest', 'Le plus faible')}
-        ${methodOption('strongest', 'Le plus fort')}
-      </select></label>
-      <br><label class="hint">Secondes par question : <input type="text" style="width:60px;display:inline-block;margin:0 0 0 8px" value="${p.questionSeconds || 20}" onchange="setParam('quizduel','questionSeconds', this.value, 5)"></label>
-      <br><label class="hint" style="margin-top:8px;display:block"><input type="checkbox" ${p.speedScoring !== false ? 'checked' : ''} onchange="toggleParam('quizduel','speedScoring', true)" style="margin-right:6px">Points selon la rapidité</label>
-      <span class="hint" style="display:block;font-size:.85rem;opacity:.8">${p.speedScoring !== false ? 'Une bonne réponse rapide rapporte plus (jusqu\'à 200 pts).' : 'Chaque bonne réponse vaut 100 pts, quelle que soit la vitesse : les égalités sont possibles.'}</span>
-      <label class="hint" style="margin-top:8px;display:block"><input type="checkbox" ${p.questionVotes ? 'checked' : ''} onchange="toggleParam('quizduel','questionVotes', false)" style="margin-right:6px">Vote 👍 / 👎 sur chaque question</label>
-      <span class="hint" style="display:block;font-size:.85rem;opacity:.8">${p.questionVotes ? 'Pendant la correction, chacun peut dire sur son téléphone si la question était bonne ou à revoir. Les avis sont visibles dans /admin.' : 'Désactivé : pas de vote sur les questions.'}</span>
-      <br><label class="hint">Secondes pour choisir le thème : <input type="text" style="width:60px;display:inline-block;margin:0 0 0 8px" value="${p.pickSeconds || 15}" onchange="setParam('quizduel','pickSeconds', this.value, 5)"></label>
-      <br><label class="hint">Secondes pour choisir ses thèmes préférés (tour 1) : <input type="text" style="width:60px;display:inline-block;margin:0 0 0 8px" value="${p.draftSeconds || 30}" onchange="setParam('quizduel','draftSeconds', this.value, 10)"></label>
-      <br><label class="hint" style="margin-top:8px;display:block"><input type="checkbox" ${teamMode ? 'checked' : ''} onchange="toggleParam('quizduel','teamMode', false)" style="margin-right:6px">Jouer par équipes</label>
-      ${teamMode ? `<label class="hint">Nombre d'équipes : <input type="text" style="width:60px;display:inline-block;margin:0 0 0 8px" value="${p.teamCount || 2}" onchange="setParam('quizduel','teamCount', this.value, 2)"></label>` : ''}`;
+    const num = (key, val, min, label, hint) => `<label class="num-row"><span>${label}${hint ? `<small>${hint}</small>` : ''}</span>
+      <input type="text" inputmode="numeric" value="${val}" onchange="setParam('quizduel','${key}', this.value, ${min})"></label>`;
+    const sw = (key, on, def, label, hint) => `<label class="switch-row"><input type="checkbox" ${on ? 'checked' : ''} onchange="toggleParam('quizduel','${key}', ${def})">
+      <span>${label}<small>${hint}</small></span></label>`;
+    return `
+      <div class="opt-block"><h4>Déroulement</h4>
+        <div class="seg">
+          <label class="${auto ? 'on' : ''}"><input type="radio" name="qdAuto" ${auto ? 'checked' : ''} onchange="setRadioParam('quizduel','autoMode', true)">
+            <b>🤖 Automatique</b><small>Tout s'enchaîne seul : correction, podium, manche suivante. Tu peux mettre en pause.</small></label>
+          <label class="${!auto ? 'on' : ''}"><input type="radio" name="qdAuto" ${!auto ? 'checked' : ''} onchange="setRadioParam('quizduel','autoMode', false)">
+            <b>🎛️ Manuel</b><small>Tu cliques « Suivant » après chaque correction et chaque podium.</small></label>
+        </div>
+        ${auto ? `${num('revealSeconds', p.revealSeconds || 10, 3, 'Durée de la correction', 'réponse, explication et vote (secondes)')}
+        ${num('podiumSeconds', p.podiumSeconds || 10, 3, 'Durée du podium', 'entre deux manches (secondes)')}` : ''}
+      </div>
+      <div class="opt-block"><h4>Partie</h4>
+        <label class="num-row"><span>Nombre de manches<small>1 manche = 1 thème, 3 questions</small></span>
+          <input type="text" inputmode="numeric" value="${wizard.rounds.quizduel || ''}" placeholder="1 / joueur" onchange="setRounds('quizduel', this.value)"></label>
+        ${num('questionSeconds', p.questionSeconds || 20, 5, 'Temps par question', 'secondes')}
+        ${sw('speedScoring', p.speedScoring !== false, true, 'Points selon la rapidité', p.speedScoring !== false ? 'Une bonne réponse rapide rapporte jusqu\'à 200 pts.' : 'Chaque bonne réponse vaut 100 pts : égalités possibles.')}
+        ${sw('questionVotes', !!p.questionVotes, false, 'Vote 👍 / 👎 sur chaque question', 'Pendant la correction, chacun dit si la question était bonne ou à revoir. Avis visibles dans les Coulisses.')}
+        ${sw('teamMode', teamMode, false, 'Jouer par équipes', 'Les équipes sont tirées au sort ; tu peux les remélanger avant de commencer.')}
+        ${teamMode ? num('teamCount', p.teamCount || 2, 2, 'Nombre d\'équipes', '') : ''}
+      </div>
+      <div class="opt-block"><h4>Choix des thèmes</h4>
+        <label class="num-row"><span>Qui choisit le thème de la manche</span><select onchange="setRadioParam('quizduel','pickerMethod', this.value)">
+          ${methodOption('random', 'Un joueur/équipe au hasard')}
+          ${methodOption('roundrobin', 'Chacun son tour')}
+          ${methodOption('weakest', 'Le plus faible')}
+          ${methodOption('strongest', 'Le plus fort')}
+        </select></label>
+        ${num('themesPerPlayer', p.themesPerPlayer === undefined ? 3 : p.themesPerPlayer, 0, `Thèmes préférés par ${teamMode ? 'équipe' : 'joueur'}`, 'votés au début ; 0 = tous les thèmes')}
+        ${num('pickSeconds', p.pickSeconds || 15, 5, 'Temps pour choisir le thème', 'secondes')}
+        ${num('draftSeconds', p.draftSeconds || 30, 10, 'Temps pour voter ses thèmes préférés', 'secondes')}
+      </div>`;
   }
   if (type === 'quiplash') {
     return `<label class="hint">Réponses par joueur (minimum) : <input type="text" style="width:60px;display:inline-block;margin:0 0 0 8px" value="${wizard.rounds.quiplash || 3}" onchange="setRounds('quiplash', this.value)"></label>
@@ -365,8 +454,19 @@ function renderGameParams(type) {
   return '';
 }
 
+function packCount(type) {
+  const all = (wizard.packsCache[type] || []).length, sel = (wizard.selectedPacks[type] || []).length;
+  return all ? `${sel} / ${all} paquet${all > 1 ? 's' : ''}` : '';
+}
+
+// Recherche dans la liste des paquets sans tout redessiner (le champ garde le focus).
+function filterPacks(type, text) {
+  const q = text.trim().toLowerCase();
+  document.querySelectorAll(`[data-pack-of="${type}"]`).forEach(el => { el.style.display = !q || el.dataset.name.includes(q) ? '' : 'none'; });
+}
+
 function renderStep2() {
-  const sections = wizard.selectedGames.map(type => {
+  const sections = wizard.selectedGames.map((type, idx) => {
     const game = availableGames.find(g => g.type === type);
     const packs = wizard.packsCache[type] || [];
     const needsPacks = ['quiplash', 'undercover', 'quizduel', 'headsup', 'drawchain', 'timesup', 'blancmanger'].includes(type);
@@ -374,113 +474,103 @@ function renderStep2() {
     if (needsPacks) {
       const activeFilters = wizard.tagFilters[type] || [];
       const tags = allTagsFor(type);
-      const tagChips = tags.map(t => `<span class="pill" style="cursor:pointer;${activeFilters.includes(t) ? 'background:var(--teal);color:#063a2b' : ''}" onclick="toggleTagFilter('${type}','${t}')">${t}</span>`).join('');
+      const tagChips = tags.map(t => `<span class="pill tag ${activeFilters.includes(t) ? 'on' : ''}" onclick="toggleTagFilter('${type}','${t}')">${t}</span>`).join('');
       const visiblePacks = packs.filter(p => !activeFilters.length || (p.tags || []).some(t => activeFilters.includes(t)));
       const packBoxes = visiblePacks.map(p => {
         const checked = (wizard.selectedPacks[type] || []).includes(p.name) ? 'checked' : '';
-        const cid = 'pk_' + type + '_' + p.name.replace(/\W/g, '_');
-        return `<label class="pill" style="display:block;cursor:pointer;text-align:left">
-          <input type="checkbox" id="${cid}" ${checked} onchange="togglePack('${type}','${p.name.replace(/'/g, "\\'")}')" style="margin-right:8px">${p.name}
-          ${p.tags && p.tags.length ? `<span class="hint"> (${p.tags.join(', ')})</span>` : ''}
+        return `<label class="pack-tile" data-pack-of="${type}" data-name="${escHtml(p.name.toLowerCase())}">
+          <input type="checkbox" ${checked} onchange="togglePack('${type}','${p.name.replace(/\\/g, '\\\\').replace(/'/g, "\\'")}'); this.closest('details').querySelector('.pk-count').textContent = packCount('${type}')">
+          ${p.icon ? `<span class="pt-ico">${p.icon}</span>` : ''}<span class="pt-name">${escHtml(p.name)}${p.count ? `<small>${p.count} questions</small>` : ''}</span>
         </label>`;
       }).join('') || '<p class="hint">Aucun paquet pour ce filtre.</p>';
-      packSection = `${tags.length ? `<p class="hint">Filtrer par thème :</p><div style="margin-bottom:8px">${tagChips}</div>` : ''}
-        <div class="toolbar" style="margin:0 0 8px">
-          <button class="secondary" style="padding:8px 14px;font-size:.85rem" onclick="selectAllPacks('${type}', true)">☑️ Tout cocher</button>
-          <button class="secondary" style="padding:8px 14px;font-size:.85rem" onclick="selectAllPacks('${type}', false)">☐ Tout décocher</button>
+      packSection = `<div class="opt-block"><h4>Contenu</h4>
+        <div class="pack-tools">
+          ${packs.length > 8 ? `<input type="text" placeholder="🔎 Chercher un paquet…" oninput="filterPacks('${type}', this.value)">` : ''}
+          <button class="secondary" onclick="selectAllPacks('${type}', true)">Tout cocher</button>
+          <button class="secondary" onclick="selectAllPacks('${type}', false)">Tout décocher</button>
         </div>
-        ${packBoxes}`;
+        ${tags.length ? `<details class="tag-filter" ${activeFilters.length ? 'open' : ''}><summary>Filtrer par tag${activeFilters.length ? ` · ${activeFilters.length} actif${activeFilters.length > 1 ? 's' : ''}` : ` (${tags.length})`}</summary><div class="tag-row">${tagChips}</div></details>` : ''}
+        <div class="pack-grid">${packBoxes}</div></div>`;
     } else if (type === 'dixit') {
-      packSection = '<p class="hint">Aucun paquet de contenu : les cartes sont générées automatiquement.</p>';
+      packSection = '<p class="hint">Aucun paquet à choisir : les cartes sont générées automatiquement.</p>';
     }
-
+    const params = renderGameParams(type);
     return `
-      <div class="admin-section">
-        <h2>${game.label}</h2>
+      <details class="settings-group" ${idx === 0 || wizard.selectedGames.length === 1 ? 'open' : ''}>
+        <summary>${gameIcon(game)} ${gameName(game)} <span class="hint pk-count" style="font-weight:600;margin-left:8px">${packCount(type)}</span></summary>
         ${packSection}
-        <div style="margin-top:10px">${renderGameParams(type)}</div>
-      </div>`;
+        ${params ? (type === 'quizduel' ? params : `<div class="opt-block"><h4>Options</h4>${params}</div>`) : ''}
+      </details>`;
   }).join('');
 
-  app.innerHTML = `
-    <div class="logo title-font">PARTY CLASH</div>
-    ${stepIndicator()}
-    <div class="card wide">
+  wizardShell(`
+      <div class="step-head"><h2>Réglages</h2><p class="hint">Tout est déjà réglé par défaut : ouvre un jeu seulement si tu veux changer quelque chose.</p></div>
       ${sections || '<p class="hint">Aucun jeu sélectionné.</p>'}
-      <div class="toolbar">
-        <button class="secondary" id="backBtn">⬅️ Retour</button>
-        <button class="green" id="toStep3Btn">Suivant ➡️</button>
-      </div>
-    </div>`;
-  document.getElementById('backBtn').onclick = () => { wizard.step = 1; saveDraft(); renderWizard(); };
-  document.getElementById('toStep3Btn').onclick = () => {
-    wizard.step = 3;
-    saveDraft();
-    if (!roomCode) {
-      socket.emit('host:create', (res) => {
-        if (res.error) return alert(res.error);
-        roomCode = res.code; hostToken = res.hostToken;
-        saveSession();
-        renderWizard();
-      });
-    } else {
-      renderWizard();
-    }
-  };
+      <div class="toolbar" style="justify-content:space-between">
+        <button class="secondary" id="backBtn">← Jeux</button>
+        <button class="green" id="toStep3Btn">Suivant : lancer →</button>
+      </div>`);
+  document.getElementById('backBtn').onclick = () => goStep(1);
+  document.getElementById('toStep3Btn').onclick = () => goStep(3);
 }
 
-// --- Étape 3 : salon (code + joueurs) ---
-function renderStep3() {
-  if (!roomCode) {
-    socket.emit('host:create', (res) => {
-      if (res.error) return alert(res.error);
-      roomCode = res.code; hostToken = res.hostToken;
-      saveSession();
-      renderStep3();
-    });
-    return;
+// Résumé lisible des réglages d'un jeu (étape « Lancer »).
+function gameSummary(type) {
+  const p = wizard.gameParams[type] || {};
+  const bits = [];
+  if (wizard.packsCache[type]) bits.push(packCount(type));
+  if (type === 'quizduel') {
+    bits.push(p.autoMode !== false ? '🤖 automatique' : '🎛️ manuel');
+    bits.push(`${wizard.rounds.quizduel || '1 manche / joueur'}${wizard.rounds.quizduel ? ' manches' : ''}`);
+    if (p.teamMode) bits.push(`${p.teamCount || 2} équipes`);
+    if (p.questionVotes) bits.push('vote 👍/👎');
+    if (p.speedScoring === false) bits.push('points fixes');
   }
-  const gamesSummary = wizard.selectedGames.map(t => availableGames.find(g => g.type === t)?.label).join(' · ');
-  app.innerHTML = `
-    <div class="logo title-font">PARTY CLASH</div>
-    ${stepIndicator()}
-    <div class="card wide">
-      <p>Rejoignez sur votre téléphone :</p>
-      <p style="font-size:1.2rem"><b>${location.origin}</b></p>
-      <div class="code-box">${roomCode}</div>
-      <p class="hint">Lien direct : ${location.origin}/?code=${roomCode}</p>
-      <p class="hint">Playlist : ${gamesSummary}</p>
-      <div class="player-grid" id="players"></div>
+  return bits.filter(Boolean).join(' · ');
+}
+
+// --- Étape 3 : récapitulatif et lancement ---
+function renderStep3() {
+  const list = wizard.selectedGames.map((t, i) => {
+    const g = availableGames.find(x => x.type === t) || { label: t };
+    return `<div class="recap-row"><b>${i + 1}</b><span class="rr-ico">${gameIcon(g)}</span><span>${gameName(g)}<small>${gameSummary(t)}</small></span></div>`;
+  }).join('');
+  wizardShell(`
+      <div class="step-head"><h2>Prêts&nbsp;?</h2><p class="hint">Les joueurs rejoignent avec le code affiché à droite. Lance quand tout le monde est là.</p></div>
+      <div class="recap">${list}</div>
       ${wizard.selectedGames.includes('timesup') ? `
-        <div class="admin-section" style="text-align:left;margin-top:12px">
-          <h2>📺 Time's Up sans téléphones ?</h2>
-          <p class="hint">Pas besoin d'attendre que les joueurs rejoignent : s'il y a moins de 2 téléphones connectés, la partie se joue sur cet écran. Tape les prénoms (facultatif) :</p>
+        <div class="opt-block" style="text-align:left;margin-top:12px">
+          <h4>📺 Time's Up sans téléphones ?</h4>
+          <p class="hint">S'il y a moins de 2 téléphones connectés, la partie se joue sur cet écran. Tape les prénoms (facultatif) :</p>
           <input type="text" id="tuNamesStep3" placeholder="ex : Mickaël, Julie, Tom" value="${String((wizard.gameParams.timesup || {}).localPlayersText || '').replace(/"/g, '&quot;')}">
         </div>` : ''}
-      <div class="toolbar">
-        <button class="secondary" id="backBtn">⬅️ Modifier les jeux</button>
-        <button id="startBtn" class="green">Lancer la soirée 🎉</button>
-      </div>
-    </div>`;
-  document.getElementById('backBtn').onclick = () => { wizard.step = 2; saveDraft(); renderWizard(); };
+      <div class="toolbar" style="justify-content:space-between;align-items:center">
+        <button class="secondary" id="backBtn">← Réglages</button>
+        <button id="startBtn" class="green big-start">Lancer la soirée</button>
+      </div>`);
+  document.getElementById('backBtn').onclick = () => goStep(2);
   document.getElementById('startBtn').onclick = startParty;
   const tuNames = document.getElementById('tuNamesStep3');
-  if (tuNames) tuNames.oninput = () => { gp('timesup').localPlayersText = tuNames.value; saveDraft(); };
+  if (tuNames) tuNames.oninput = () => { gp('timesup').localPlayersText = tuNames.value; saveDraft(); renderPlayers(); };
   renderPlayers();
 }
 
 function renderPlayers() {
   const el = document.getElementById('players');
   if (!el) return;
-  el.innerHTML = players.map(p => `<div class="player-chip">${p.name}${p.connected ? '' : ' 💤'}</div>`).join('');
+  const connected = players.filter(p => p.connected).length; // les joueurs partis (💤) ne comptent pas
+  const minRequired = requiredPhones();
+  el.innerHTML = players.map(p => `<div class="player-chip">${escHtml(p.name)}${p.connected ? '' : ' 💤'}</div>`).join('')
+    || '<p class="hint" style="margin:0">En attente des joueurs…</p>';
+  const count = document.getElementById('joinCount');
+  if (count) count.innerHTML = `<b>${connected}</b> joueur${connected > 1 ? 's' : ''} connecté${connected > 1 ? 's' : ''}`
+    + (wizard.selectedGames.length && connected < minRequired && !tuWillBeLocal() ? ` · encore ${minRequired - connected} pour commencer` : '');
   const btn = document.getElementById('startBtn');
   if (btn) {
-    const minRequired = requiredPhones();
-    const connected = players.filter(p => p.connected).length; // les joueurs partis (💤) ne comptent pas
-    const ok = connected >= minRequired && wizard.selectedGames.length > 0 && tuLocalOk();
+    const ok = (connected >= minRequired || tuWillBeLocal()) && wizard.selectedGames.length > 0 && tuLocalOk();
     btn.disabled = !ok;
-    btn.textContent = !ok ? `Il faut au moins ${minRequired} joueurs`
-      : tuWillBeLocal() ? 'Lancer la partie sur cet écran 🎉' : `Lancer la soirée (${connected} joueurs)`;
+    btn.textContent = !ok ? `En attente de ${minRequired} joueurs…`
+      : tuWillBeLocal() ? 'Lancer sur cet écran 🎉' : `Lancer la soirée · ${connected} joueurs 🎉`;
   }
 }
 
@@ -492,7 +582,7 @@ function tuWillBeLocal() {
 
 function startParty() {
   const minRequired = requiredPhones();
-  if (players.filter(p => p.connected).length < minRequired || wizard.selectedGames.length === 0 || !tuLocalOk()) return;
+  if ((players.filter(p => p.connected).length < minRequired && !tuWillBeLocal()) || wizard.selectedGames.length === 0 || !tuLocalOk()) return;
   const config = {};
   wizard.selectedGames.forEach(t => {
     config[t] = {};
@@ -527,7 +617,8 @@ function ensureEndPartyButton() {
   const btn = document.createElement('button');
   btn.id = 'endPartyBtn';
   btn.textContent = '🛑 Terminer la soirée';
-  btn.style.cssText = 'position:fixed;bottom:16px;right:16px;z-index:1000;background:#e63946;box-shadow:0 4px 0 #a12630;font-size:.9rem;padding:10px 16px;margin:0';
+  btn.className = 'danger';
+  btn.style.cssText = 'position:fixed;bottom:16px;right:16px;z-index:1000;font-size:.85rem;padding:9px 16px;margin:0;background:rgba(10,10,18,.85)';
   btn.onclick = () => {
     if (confirm('Terminer la soirée maintenant et afficher le classement final ?')) hostAction('hub:end');
   };
@@ -542,6 +633,7 @@ function scorePills(scores) {
   return scores.map(p => `<div class="pill">${p.name}: ${p.score} pts</div>`).join('');
 }
 
+let autoNextGameTimer = null;
 socket.on('game:finished', (data) => {
   clearInterval(qpTimerInterval);
   confetti(30);
@@ -559,15 +651,30 @@ socket.on('game:finished', (data) => {
   const teamsHtml = tuTeams && tuTeams.length ? `<div class="player-grid">${tuTeams.map(t => `<div class="pill">${t.name} : ${data.recap.noScore ? `${t.found} mot(s) trouvé(s)` : `${t.score} pts`}</div>`).join('')}</div>` : '';
   const playerScores = data.scores && data.scores.length && !(data.recap && data.recap.noScore) ? `<div class="player-grid">${scorePills(data.scores)}</div>` : '';
   app.innerHTML = `
-    <div class="logo small title-font">${data.recap && data.recap.noScore ? 'BRAVO !' : 'SCORES'}</div>
+    <div class="screen-title">${data.recap && data.recap.noScore ? 'Bravo !' : 'Scores'}</div>
     <div class="card wide">
       ${teamsHtml}
       ${playerScores}
       ${jokesHtml}
-      <button id="nextGameBtn" class="yellow" style="margin-top:20px">Jeu suivant ▶</button>
+      <button id="nextGameBtn" class="green" style="margin-top:20px">Jeu suivant ▶</button>
+      <p class="hint" id="autoNextTxt"></p>
     </div>`;
-  document.getElementById('nextGameBtn').onclick = () => hostAction('hub:next');
+  document.getElementById('nextGameBtn').onclick = () => { clearInterval(autoNextGameTimer); hostAction('hub:next'); };
   ensureEndPartyButton();
+  // Quiz Duel en pilotage automatique : on enchaîne aussi sur la suite de la soirée.
+  clearInterval(autoNextGameTimer);
+  if (activeGameType === 'quizduel' && (wizard.gameParams.quizduel || {}).autoMode !== false) {
+    let left = 12;
+    const txt = document.getElementById('autoNextTxt');
+    const tick = () => {
+      if (!document.body.contains(txt)) return clearInterval(autoNextGameTimer);
+      if (left <= 0) { clearInterval(autoNextGameTimer); hostAction('hub:next'); return; }
+      txt.innerHTML = `Suite automatique dans ${left} s · <a href="#" onclick="clearInterval(autoNextGameTimer);this.parentNode.textContent='Suite automatique annulée.';return false">annuler</a>`;
+      left--;
+    };
+    tick();
+    autoNextGameTimer = setInterval(tick, 1000);
+  }
 });
 
 socket.on('party:end', ({ scores }) => {
@@ -578,10 +685,10 @@ socket.on('party:end', ({ scores }) => {
   const atRank = (r) => scores.filter((p, i) => (p.rank || i + 1) === r);
   const step = (r, cls, medal) => {
     const group = atRank(r);
-    return group.length ? `<div class="podium-step ${cls}">${medal}<br>${group.map(p => p.name).join('<br>')}<br>${group[0].score}${group.length > 1 ? '<br><small>ex aequo</small>' : ''}</div>` : '';
+    return group.length ? `<div class="podium-step ${cls}"><span class="ps-medal">${medal}</span><span class="ps-name">${group.map(p => escHtml(p.name)).join('<br>')}</span><span class="ps-score">${group[0].score}</span>${group.length > 1 ? '<small>ex aequo</small>' : ''}</div>` : '';
   };
   app.innerHTML = `
-    <div class="logo title-font">🏆 RÉSULTATS 🏆</div>
+    <div class="screen-title">🏆 Résultats de la soirée</div>
     <div class="card wide">
       <div class="podium">
         ${step(2, 'p2', '🥈')}
@@ -601,6 +708,7 @@ boot();
 
 socket.on('game:activate', (data) => {
   activeGameType = data.type;
+  document.body.classList.add('hv-ingame');
   ({
     quiplash: renderQuiplash,
     undercover: renderUndercover,
@@ -685,7 +793,7 @@ function progressTableHtml(table, label) {
 function renderQuiplash(data) {
   if (data.phase === 'answering') {
     app.innerHTML = `
-      <div class="logo small title-font">PARTY CLASH</div>
+      <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
       ${roundBadge('Quiplash — Réponses en cours')}
       <div class="card wide">
         <p style="font-size:1.2rem">✍️ Chacun répond à ses propres duels, à son rythme, sur son téléphone…</p>
@@ -697,7 +805,7 @@ function renderQuiplash(data) {
     document.getElementById('qpSkipBtn').onclick = () => hostAction('skipPhase');
   } else if (data.phase === 'voting') {
     app.innerHTML = `
-      <div class="logo small title-font">PARTY CLASH</div>
+      <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
       ${roundBadge(`Quiplash — Question ${data.index + 1} / ${data.total}`)}
       <div class="card wide">
         <div class="timer-ring" id="qpTimer">--:--</div>
@@ -758,7 +866,7 @@ function renderUndercover(data) {
   if (data.phase === 'clues') {
     const chips = data.turnOrder.map(p => `<div class="turn-chip ${p.id === data.currentPlayerId ? 'active' : ''}" id="uc_${p.id}">${p.name}</div>`).join('');
     app.innerHTML = `
-      <div class="logo small title-font">PARTY CLASH</div>
+      <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
       ${roundBadge(`Undercover — Manche ${data.round}`)}
       <div class="card wide">
         <p style="font-size:1.2rem">🗣️ Chacun donne un indice à voix haute, dans l'ordre !</p>
@@ -772,7 +880,7 @@ function renderUndercover(data) {
     document.getElementById('ucSkipBtn').onclick = () => hostAction('skipPhase');
   } else if (data.phase === 'voting') {
     app.innerHTML = `
-      <div class="logo small title-font">PARTY CLASH</div>
+      <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
       ${roundBadge('Vote — qui est l\'imposteur ?')}
       <div class="card wide">
         <p style="font-size:1.2rem">📱 Chacun vote sur son téléphone pour le suspect !</p>
@@ -813,32 +921,92 @@ function revealUndercover(data) {
 // ============================================================
 // QUIZ DUEL
 // ============================================================
+const QD_LOGO = '<div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>';
+const qdIcon = (data, name) => (data.icons && data.icons[name]) || '';
+
+// --- Pilotage automatique : compte à rebours, pause, passer ---------------------------
+let qdAutoRaf = null;
+let qdAuto = null; // { kind: 'next' | 'nextRound' | 'confirmTeams', label }
+function qdAutoBar(data, kind, label) {
+  qdAuto = { kind, label };
+  if (!data.autoMode) {
+    return `<div class="qz-auto"><button class="green" onclick="hostAction('${kind}')" style="padding:12px 26px;font-size:1rem">${label} →</button></div>`;
+  }
+  return `<div class="qz-auto" id="qdAuto"></div>`;
+}
+function qdAutoStart(nextAt, paused) {
+  cancelAnimationFrame(qdAutoRaf);
+  const el = document.getElementById('qdAuto');
+  if (!el || !qdAuto) return;
+  if (paused || !nextAt) {
+    el.innerHTML = `<span>⏸️ En pause</span><button class="green" onclick="hostAction('resume')">▶ Reprendre</button>
+      <button class="secondary" onclick="hostAction('${qdAuto.kind}')">${qdAuto.label} ⏭</button>`;
+    return;
+  }
+  const total = Math.max(1000, nextAt - Date.now());
+  el.innerHTML = `<span id="qdAutoTxt"></span><span class="qz-countdown"><span id="qdAutoFill"></span></span>
+    <button class="secondary" onclick="hostAction('pause')">⏸ Pause</button>
+    <button class="secondary" onclick="hostAction('${qdAuto.kind}')">Passer ⏭</button>`;
+  const txt = document.getElementById('qdAutoTxt'), fill = document.getElementById('qdAutoFill');
+  const tick = () => {
+    if (!document.body.contains(fill)) return;
+    const left = Math.max(0, nextAt - Date.now());
+    txt.textContent = `${qdAuto.label} dans ${Math.ceil(left / 1000)} s`;
+    fill.style.transform = `scaleX(${left / total})`;
+    if (left > 0) qdAutoRaf = requestAnimationFrame(tick);
+  };
+  tick();
+}
+
+// Podium (3 marches) + reste du classement ; list : [{ name, score, rank, gained? }]
+function qdPodium(list) {
+  const atRank = (r) => list.filter((x) => x.rank === r);
+  const step = (r, cls, medal) => {
+    const g = atRank(r);
+    return g.length ? `<div class="podium-step ${cls}"><span class="ps-medal">${medal}</span>
+      <span class="ps-name">${g.map((x) => escHtml(x.name)).join('<br>')}</span>
+      <span class="ps-score">${g[0].score}</span>${g.length > 1 ? '<small>ex aequo</small>' : ''}
+      ${g.some((x) => x.gained) ? `<small>${g.map((x) => (x.gained ? `+${x.gained}` : '')).filter(Boolean).join(' / ')} cette manche</small>` : ''}</div>` : '';
+  };
+  const rest = list.filter((x) => x.rank > 3);
+  return `<div class="podium">${step(2, 'p2', '🥈')}${step(1, 'p1', '🥇')}${step(3, 'p3', '🥉')}</div>
+    ${rest.length ? `<div class="ranking">${rest.map((x) => `<div class="rk"><b>${x.rank}e</b><span>${escHtml(x.name)}</span>${x.score} pts${x.gained ? `<em>+${x.gained}</em>` : ''}</div>`).join('')}</div>` : ''}`;
+}
+
 function renderQuizduel(data) {
+  document.body.classList.add('hv-ingame');
+  cancelAnimationFrame(qdAutoRaf);
+  qdAuto = null;
   if (data.phase === 'teams') {
     const teamsHtml = data.teams.map(t => `
       <div class="admin-section" style="text-align:left">
-        <h2>${t.name}</h2>
-        <div class="player-grid">${t.members.map(m => `<div class="player-chip">${m}</div>`).join('')}</div>
+        <h2>${escHtml(t.name)}</h2>
+        <div class="player-grid" style="justify-content:flex-start">${t.members.map(m => `<div class="player-chip">${escHtml(m)}</div>`).join('')}</div>
       </div>`).join('');
     app.innerHTML = `
-      <div class="logo small title-font">PARTY CLASH</div>
-      ${roundBadge('Quiz Duel — équipes')}
+      ${QD_LOGO}
+      ${roundBadge('⚡ Quiz Duel · les équipes')}
       <div class="card wide">
         ${teamsHtml}
-        <div class="toolbar">
+        <div class="toolbar" style="justify-content:center">
           <button class="secondary" id="qzReshuffleBtn">🔀 Mélanger les équipes</button>
-          <button class="green" id="qzConfirmBtn">Lancer la partie 🎉</button>
+          ${data.autoMode ? '' : '<button class="green" id="qzConfirmBtn">Lancer la partie 🎉</button>'}
         </div>
+        ${data.autoMode ? qdAutoBar(data, 'confirmTeams', 'Début de la partie') : ''}
       </div>`;
     document.getElementById('qzReshuffleBtn').onclick = () => hostAction('reshuffleTeams');
-    document.getElementById('qzConfirmBtn').onclick = () => hostAction('confirmTeams');
+    const c = document.getElementById('qzConfirmBtn');
+    if (c) c.onclick = () => hostAction('confirmTeams');
+    if (data.autoMode) qdAutoStart(data.nextAt, data.paused);
   } else if (data.phase === 'draft') {
+    const icons = data.icons || {};
     app.innerHTML = `
-      <div class="logo small title-font">PARTY CLASH</div>
-      ${roundBadge('Quiz Duel — choix des thèmes')}
+      ${QD_LOGO}
+      ${roundBadge('⚡ Quiz Duel · choix des thèmes')}
       <div class="card wide">
         <div class="timer-ring" id="miscTimer">--:--</div>
-        <p style="font-size:1.2rem">📱 ${data.teamMode ? 'Chaque équipe choisit' : 'Chaque joueur choisit'} ${data.themesPerPlayer} thème(s) préféré(s) sur son téléphone…</p>
+        <p style="font-size:1.3rem">📱 ${data.teamMode ? 'Chaque équipe vote' : 'Chacun vote'} pour ${data.themesPerPlayer} thème${data.themesPerPlayer > 1 ? 's' : ''} sur son téléphone</p>
+        <div class="theme-cloud">${(data.allThemes || []).map(t => `<span>${icons[t] || ''} ${escHtml(t)}</span>`).join('')}</div>
         <div class="progress-wrap"><div class="progress-bar" id="qzdprog"></div></div>
         <p class="hint" id="qzdtxt"></p>
         <button id="qzSkipBtn" class="secondary">⏭️ Passer maintenant</button>
@@ -848,22 +1016,22 @@ function renderQuizduel(data) {
   } else if (data.phase === 'pick') {
     const who = data.teamMode ? data.pickerTeamName : data.pickerName;
     app.innerHTML = `
-      <div class="logo small title-font">PARTY CLASH</div>
-      ${roundBadge(`Quiz Duel — Manche ${data.round} / ${data.totalRounds}`)}
+      ${QD_LOGO}
+      ${roundBadge(`⚡ Quiz Duel · manche ${data.round} / ${data.totalRounds}`)}
       <div class="card wide">
         <div class="timer-ring" id="miscTimer">--:--</div>
-        <p style="font-size:1.2rem">🎯 <b>${who}</b> choisit le thème parmi :</p>
-        <div class="matchup" style="flex-wrap:wrap">
-          ${data.options.map(t => `<div class="answer-card" style="width:220px">${t}</div>`).join('')}
+        <p style="font-size:1.35rem">🎯 <b style="color:var(--gold-2)">${escHtml(who || '')}</b> choisit le thème :</p>
+        <div class="matchup">
+          ${data.options.map(t => `<div class="answer-card theme-card" style="width:250px"><span class="theme-ico">${qdIcon(data, t)}</span>${escHtml(t)}</div>`).join('')}
         </div>
-        <button id="qzSkipBtn" class="secondary">⏭️ Choisir au hasard maintenant</button>
+        <button id="qzSkipBtn" class="secondary">🎲 Choisir au hasard</button>
       </div>`;
     startMiscTimer('miscTimer', data.deadline);
     document.getElementById('qzSkipBtn').onclick = () => hostAction('skipPhase');
   } else if (data.phase === 'question') {
     app.innerHTML = `
-      <div class="logo small title-font">PARTY CLASH</div>
-      ${roundBadge(`${data.themeName} — Question ${data.questionIndex + 1} / ${data.totalQuestions}`)}
+      ${QD_LOGO}
+      ${roundBadge(`${data.themeIcon || '⚡'} ${escHtml(data.themeName)} · question ${data.questionIndex + 1} / ${data.totalQuestions}`)}
       <div class="card wide">
         <div class="timer-ring" id="miscTimer">--:--</div>
         ${qzTypeHint(data)}
@@ -876,19 +1044,19 @@ function renderQuizduel(data) {
     startMiscTimer('miscTimer', data.deadline);
     document.getElementById('qzSkipBtn').onclick = () => hostAction('skipPhase');
   } else if (data.phase === 'results') {
-    const teamsHtml = data.teams ? `<div class="admin-section"><h2>Classement équipes</h2><div class="player-grid">${data.teams.map(t => `<div class="player-chip">${t.rank ? rankLabel(t.rank, data.teams) + ' · ' : ''}${t.name} : ${t.score} pts</div>`).join('')}</div></div>` : '';
+    const players = data.gains.map(g => ({ name: g.name, score: g.total, rank: g.rank, gained: g.gained }));
+    const teams = data.teams ? data.teams.map(t => ({ name: t.name, score: t.score, rank: t.rank })) : null;
     app.innerHTML = `
-      <div class="logo small title-font">PARTY CLASH</div>
-      ${roundBadge(`Résultats — ${data.themeName}`)}
+      ${QD_LOGO}
+      ${roundBadge(data.isFinal ? '🏆 Classement final du Quiz Duel' : `🏆 Podium · manche ${data.round} / ${data.totalRounds}`)}
       <div class="card wide">
-        <p class="hint">Manche ${data.round} / ${data.totalRounds}</p>
-        ${teamsHtml}
-        <div class="admin-section"><h2>Classement général</h2>
-          <div class="player-grid">${data.gains.map(g => `<div class="player-chip">${g.rank ? rankLabel(g.rank, data.gains) + ' · ' : ''}${g.name} : ${g.total} pts ${g.gained ? `(+${g.gained})` : ''}</div>`).join('')}</div>
-        </div>
-        <button id="qzNextRoundBtn" class="green">➡️ Manche suivante</button>
+        <p class="hint">${data.isFinal ? 'Dernière manche jouée' : 'Thème joué'} : ${escHtml(data.themeName || '')}</p>
+        ${teams ? `<h3 style="margin:10px 0 0">Équipes</h3>${qdPodium(teams)}<h3 style="margin:22px 0 0">Joueurs</h3>` : ''}
+        ${qdPodium(players)}
+        ${qdAutoBar(data, 'nextRound', data.isFinal ? 'Fin du Quiz Duel' : 'Manche suivante')}
       </div>`;
-    document.getElementById('qzNextRoundBtn').onclick = () => hostAction('nextRound');
+    if (data.gains.length) confetti(data.isFinal ? 90 : 40);
+    if (data.autoMode) qdAutoStart(data.nextAt, data.paused);
   }
 }
 
@@ -943,33 +1111,48 @@ function updateQuizduel(data) {
   } else if (data.kind === 'votes') {
     const el = document.getElementById('qzVotes');
     if (el) el.innerHTML = `Avis sur la question : <b>👍 ${data.up}</b> · <b>👎 ${data.down}</b>`;
+  } else if (data.kind === 'paused') {
+    qdAutoStart(data.nextAt, data.paused);
   }
 }
 
+// Correction : bonne réponse en vert, mauvais choix en rouge (avec qui les a choisis), explication.
 function revealQuizduel(data) {
   clearInterval(miscTimerInterval);
   const good = data.correctIndexes || (data.correct !== null && data.correct !== undefined ? [data.correct] : []);
-  good.forEach(i => {
-    const el = document.getElementById('qzc' + i);
-    if (el) { el.style.borderColor = 'var(--teal)'; el.style.borderWidth = '4px'; el.style.borderStyle = 'solid'; }
+  const pickedBy = {};
+  data.results.forEach(r => {
+    const picks = r.choices || (Number.isInteger(r.choice) ? [r.choice] : []);
+    picks.forEach(i => { (pickedBy[i] = pickedBy[i] || []).push(r.name); });
   });
-  if (data.results.some(r => r.correct)) confetti(30);
+  document.querySelectorAll('[id^="qzc"]').forEach(el => {
+    const i = Number(el.id.slice(3));
+    const who = pickedBy[i] || [];
+    if (good.includes(i)) { el.classList.add('is-right'); el.insertAdjacentHTML('afterbegin', '<span class="ac-tag">Bonne réponse</span>'); }
+    else if (who.length) el.classList.add('is-wrong');
+    else el.classList.add('is-dim');
+    if (who.length) el.insertAdjacentHTML('beforeend', `<span class="ac-who">${who.map(escHtml).join(', ')}</span>`);
+  });
+  if (data.results.some(r => r.correct)) { confetti(30); }
   const card = document.querySelector('.card');
   const skipBtn = document.getElementById('qzSkipBtn');
   if (skipBtn) skipBtn.remove();
+  ['qzprog', 'qztxt'].forEach(id => { const el = document.getElementById(id); if (el) (el.closest('.progress-wrap') || el).remove(); });
+  const ring = document.getElementById('miscTimer'); if (ring) ring.remove();
   const div = document.createElement('div');
   div.style.marginTop = '16px';
-  const teamsHtml = data.teams ? `<p style="margin-top:10px"><b>Équipes :</b></p><div class="player-grid">${data.teams.map(t => `<div class="player-chip">${t.name} : ${t.score} pts</div>`).join('')}</div>` : '';
-  // Bonne réponse en clair (indispensable pour texte libre, curseur, puzzle, association) + gains de chacun
   const answerHtml = data.answerDisplay && !(data.questionType === 'qcm' && good.length === 1) && data.questionType !== 'vrai_faux'
-    ? `<p style="font-size:1.2rem">✅ <b>Réponse :</b> ${escHtml(data.answerDisplay)}</p>` : '';
+    ? `<p style="font-size:1.25rem">✅ <b>Réponse :</b> ${escHtml(data.answerDisplay)}</p>` : '';
+  const explainHtml = data.explication ? `<div class="qz-explain"><b>💡 Le savais-tu ?</b>${escHtml(data.explication)}</div>` : '';
   const gainsHtml = `<div class="player-grid">${data.results.filter(r => r.answered).map(r =>
-    `<div class="pill">${r.correct ? '✅' : r.partial ? '🟡' : '❌'} ${escHtml(r.name)}${r.answer ? ` — ${escHtml(r.answer)}` : ''} : +${r.points}</div>`).join('')}</div>`;
+    `<div class="pill" style="${r.correct ? 'border-color:var(--ok);color:var(--ok)' : r.partial ? 'border-color:var(--amber);color:var(--amber)' : 'border-color:var(--ko);color:var(--ko)'}">${r.correct ? '✅' : r.partial ? '🟡' : '❌'} ${escHtml(r.name)}${r.answer && !['qcm', 'vrai_faux'].includes(data.questionType) ? ` — ${escHtml(r.answer)}` : ''} : +${r.points}</div>`).join('')
+    || '<p class="hint">Personne n\'a répondu.</p>'}</div>`;
+  const teamsHtml = data.teams ? `<div class="player-grid">${data.teams.map(t => `<div class="pill">${escHtml(t.name)} : ${t.score} pts</div>`).join('')}</div>` : '';
   const votesHtml = data.questionVotes ? '<p id="qzVotes" class="hint" style="font-size:1.05rem">Votez sur vos téléphones : cette question était-elle bonne ? 👍 / 👎</p>' : '';
-  div.innerHTML = `${answerHtml}${gainsHtml}${votesHtml}<p><b>Score général :</b></p><div class="player-grid">${scorePills(data.scores)}</div>${teamsHtml}`;
+  div.innerHTML = `${answerHtml}${explainHtml}${gainsHtml}${teamsHtml}${votesHtml}
+    ${qdAutoBar(data, 'next', data.isLast ? 'Podium de la manche' : 'Question suivante')}`;
   card.appendChild(div);
-  const isLast = data.questionIndex >= data.totalQuestions - 1;
-  addButton('secondary', isLast ? '📊 Voir les résultats de la manche' : '➡️ Question suivante', () => hostAction('next'));
+  if (data.autoMode) qdAutoStart(data.nextAt, data.paused);
 }
 
 // ============================================================
@@ -981,7 +1164,7 @@ let huTimeLeft = 0;
 function renderHeadsup(data) {
   if (data.phase === 'ready') {
     app.innerHTML = `
-      <div class="logo small title-font">PARTY CLASH</div>
+      <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
       ${roundBadge('Tête en l\'air — préparation')}
       <div class="card wide">
         <p style="font-size:1.2rem">Les noms viennent uniquement du paquet choisi (ajout de noms perso désactivé).</p>
@@ -990,7 +1173,7 @@ function renderHeadsup(data) {
     document.getElementById('startTurnsBtn').onclick = () => hostAction('startTurns');
   } else if (data.phase === 'collect') {
     app.innerHTML = `
-      <div class="logo small title-font">PARTY CLASH</div>
+      <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
       ${roundBadge('Tête en l\'air — préparation')}
       <div class="card wide">
         <p style="font-size:1.2rem">📱 Chaque joueur propose 1 à 2 noms sur son téléphone (perso, ça pimente le jeu !)</p>
@@ -1001,7 +1184,7 @@ function renderHeadsup(data) {
     document.getElementById('startTurnsBtn').onclick = () => hostAction('startTurns');
   } else if (data.phase === 'turn') {
     app.innerHTML = `
-      <div class="logo small title-font">PARTY CLASH</div>
+      <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
       ${roundBadge('Tête en l\'air')}
       <div class="card wide">
         <p style="font-size:1.4rem">🤳 <b>${data.currentPlayerName}</b>, mets ton téléphone sur ton front !</p>
@@ -1048,7 +1231,7 @@ function updateHeadsup(data) {
     clearInterval(huTimerInterval);
     confetti(20);
     app.innerHTML = `
-      <div class="logo small title-font">PARTY CLASH</div>
+      <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
       <div class="card wide">
         <p style="font-size:1.4rem">🎉 <b>${data.playerName}</b> a trouvé <b>${data.correctCount}</b> mot(s) !</p>
         <div class="player-grid">${scorePills(data.scores)}</div>
@@ -1062,7 +1245,7 @@ function updateHeadsup(data) {
 // ============================================================
 function renderDrawchain(data) {
   app.innerHTML = `
-    <div class="logo small title-font">PARTY CLASH</div>
+    <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
     ${roundBadge(`Dessine & Passe — Étape ${data.pass} / ${data.total}`)}
     <div class="card wide">
       <div class="timer-ring" id="miscTimer">--:--</div>
@@ -1096,7 +1279,7 @@ function revealDrawchain(data) {
     else content = `<div class="prompt-box">💬 ${entry.content || '(aucune réponse)'}</div>`;
 
     app.innerHTML = `
-      <div class="logo small title-font">PARTY CLASH</div>
+      <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
       ${roundBadge(`Chaîne de ${book.ownerName} — étape ${stepIdx + 1}/${book.entries.length}`)}
       <div class="card wide">
         <div class="reveal-strip">${content}</div>
@@ -1132,7 +1315,7 @@ function cardHtml(id, extraClass, label) {
 function renderDixit(data) {
   if (data.phase === 'clue') {
     app.innerHTML = `
-      <div class="logo small title-font">PARTY CLASH</div>
+      <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
       ${roundBadge(`Conteur — Manche ${data.round} / ${data.total}`)}
       <div class="card wide">
         <div class="timer-ring" id="miscTimer">--:--</div>
@@ -1143,7 +1326,7 @@ function renderDixit(data) {
     document.getElementById('dxSkipBtn').onclick = () => hostAction('skipPhase');
   } else if (data.phase === 'choose') {
     app.innerHTML = `
-      <div class="logo small title-font">PARTY CLASH</div>
+      <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
       ${roundBadge('Conteur')}
       <div class="card wide">
         <div class="timer-ring" id="miscTimer">--:--</div>
@@ -1157,7 +1340,7 @@ function renderDixit(data) {
     document.getElementById('dxSkipBtn').onclick = () => hostAction('skipPhase');
   } else if (data.phase === 'vote') {
     app.innerHTML = `
-      <div class="logo small title-font">PARTY CLASH</div>
+      <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
       ${roundBadge('Conteur — vote')}
       <div class="card wide">
         <div class="timer-ring" id="miscTimer">--:--</div>
@@ -1187,7 +1370,7 @@ function revealDixit(data) {
   confetti(30);
   const grid = data.cards.map(c => cardHtml(c.cardId, c.isStorytellerCard ? 'selected' : '', `${c.ownerName}${c.voters.length ? ' — voté par ' + c.voters.join(', ') : ''}`)).join('');
   app.innerHTML = `
-    <div class="logo small title-font">PARTY CLASH</div>
+    <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
     ${roundBadge('Conteur — révélation')}
     <div class="card wide">
       <div class="prompt-box">💭 Indice : "${data.clue}"</div>
@@ -1213,7 +1396,7 @@ function renderTimesup(data) {
   tuNoScore = !!data.noScore;
   if (data.phase === 'collect') {
     app.innerHTML = `
-      <div class="logo small title-font">PARTY CLASH</div>
+      <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
       ${roundBadge('Time\'s Up — préparation')}
       <div class="card wide">
         <p style="font-size:1.2rem">📱 Chaque joueur propose 1 à 2 mots sur son téléphone…</p>
@@ -1236,7 +1419,7 @@ function renderTimesup(data) {
         : data.local ? '<p class="hint">📺 Partie sur cet écran : chacun fait deviner à son tour, la carte s\'affiche ici.</p>'
         : '<p class="hint">Chaque joueur décrit à son tour sur son propre téléphone.</p>');
     app.innerHTML = `
-      <div class="logo small title-font">PARTY CLASH</div>
+      <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
       ${roundBadge('Time\'s Up — équipes')}
       <div class="card wide">
         ${teamsHtml}
@@ -1257,7 +1440,7 @@ function renderTimesup(data) {
       ? `<b>${tuEsc(data.describerName)}</b> (${tuEsc(data.teamName)}) prend le téléphone`
       : `<b>${tuEsc(data.teamName)}</b> joue (manette unique)`;
     app.innerHTML = `
-      ${data.phase === 'roundIntro' ? `<div class="logo title-font">${tuEsc(data.roundLabel)}</div>` : `<div class="logo small title-font">PARTY CLASH</div>${roundBadge(data.roundLabel)}`}
+      ${data.phase === 'roundIntro' ? `<div class="screen-title">${tuEsc(data.roundLabel)}</div>` : `<div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>${roundBadge(data.roundLabel)}`}
       <div class="card wide">
         <p style="font-size:1.2rem">Manche ${data.roundIndex + 1} / ${data.totalRounds}${data.phase === 'turnReady' ? ` — ${data.remaining} mot(s) restant(s)` : ''}</p>
         ${data.showForbidden ? '<p class="hint">🚫 Mots interdits actifs : les prononcer coûte 5 points et la carte repart dans la pioche.</p>' : ''}
@@ -1269,7 +1452,7 @@ function renderTimesup(data) {
     document.getElementById('tuBeginBtn').onclick = () => hostAction('beginTurn');
   } else if (data.phase === 'turn') {
     app.innerHTML = `
-      <div class="logo small title-font">PARTY CLASH</div>
+      <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
       ${roundBadge(data.roundLabel)}
       <div class="card wide">
         <p style="font-size:1.3rem">🎯 Au tour de <b>${tuEsc(data.teamName)}</b>${data.controllerMode !== 'single' ? ` — <b>${tuEsc(data.describerName)}</b> décrit !` : ' (manette unique)'}</p>
@@ -1357,7 +1540,7 @@ function updateTimesup(data) {
 function renderBlancmanger(data) {
   if (data.phase === 'submit') {
     app.innerHTML = `
-      <div class="logo small title-font">PARTY CLASH</div>
+      <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
       ${roundBadge(`Blanc-Manger Coco — Manche ${data.round} / ${data.total}`)}
       <div class="card wide">
         <p class="hint">🎙️ Juge : <b>${data.judgeName}</b></p>
@@ -1372,7 +1555,7 @@ function renderBlancmanger(data) {
     document.getElementById('bmSkipBtn').onclick = () => hostAction('skipPhase');
   } else if (data.phase === 'judge') {
     app.innerHTML = `
-      <div class="logo small title-font">PARTY CLASH</div>
+      <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
       ${roundBadge('Blanc-Manger Coco — le juge choisit')}
       <div class="card wide">
         <div class="timer-ring" id="miscTimer">--:--</div>
@@ -1399,7 +1582,7 @@ function revealBlancmanger(data) {
       ${c.text}<div class="card-owner-tag">${c.ownerName}${c.isWinner ? ' 🏆' : ''}</div>
     </div>`).join('');
   app.innerHTML = `
-    <div class="logo small title-font">PARTY CLASH</div>
+    <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
     ${roundBadge('Blanc-Manger Coco — révélation')}
     <div class="card wide">
       <div class="prompt-box">${data.blackCard}</div>

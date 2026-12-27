@@ -1,5 +1,6 @@
 {
   "name": "Droit & Justice",
+  "icon": "⚖️",
   "tags": [
     "droit",
     "thème",
@@ -18,7 +19,8 @@
         "Le procureur",
         "L'avocat de la défense"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "L'avocat de la défense assiste l'accusé ; en France, toute personne poursuivie a le droit d'être défendue."
     },
     {
       "q": "Quel magistrat représente l'État et l'intérêt public en demandant une peine contre l'accusé ?",
@@ -28,7 +30,8 @@
         "Le greffier",
         "L'avocat de la défense"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le procureur dirige le ministère public : il ne défend aucune partie mais l'intérêt de la société."
     },
     {
       "q": "Quel professionnel du droit prend en note tous les débats et authentifie les actes lors d'un procès ?",
@@ -38,7 +41,8 @@
         "Le procureur",
         "L'avocat"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le greffier assiste le juge, tient le dossier, note les débats et garantit l'authenticité des décisions."
     },
     {
       "q": "Quelle allégorie féminine représentant la Justice porte un bandeau sur les yeux et une balance ?",
@@ -48,7 +52,8 @@
         "Thémis",
         "Athéna"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Thémis, déesse grecque de la justice, a pour équivalent romain Justitia ; le bandeau montre qu'elle juge sans voir qui est devant elle."
     },
     {
       "q": "Que symbolise la balance tenue par l'allégorie de la Justice (Thémis) ?",
@@ -58,7 +63,8 @@
         "La richesse de l'État",
         "L'équité et l'impartialité des décisions"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La balance pèse les arguments des deux parties pour rendre une décision juste et équilibrée."
     },
     {
       "q": "Que symbolise l'épée tenue par l'allégorie de la Justice ?",
@@ -68,7 +74,8 @@
         "La force de faire exécuter la loi",
         "La puissance du roi"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "L'épée rappelle que la justice a le pouvoir de sanctionner et de faire appliquer ses décisions."
     },
     {
       "q": "Comment s'appelle la tenue vestimentaire noire traditionnelle portée par les avocats et les juges ?",
@@ -78,7 +85,8 @@
         "La robe d'audience",
         "La soutane"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La robe noire des avocats porte un rabat blanc et une épitoge ; les magistrats ont aussi leur robe d'audience."
     },
     {
       "q": "Comment appelle-t-on un citoyen tiré au sort sur les listes électorales pour juger aux Assises aux côtés des juges ?",
@@ -88,7 +96,8 @@
         "Un assesseur",
         "Un témoin"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les jurés d'assises sont tirés au sort sur les listes électorales et jugent avec des magistrats professionnels."
     },
     {
       "q": "Quel officier ministériel (aujourd'hui nommé commissaire de justice) sert les assignations et fait exécuter les jugements ?",
@@ -98,7 +107,8 @@
         "L'avoué",
         "Le brigadier"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Depuis 2022, huissiers et commissaires-priseurs ont fusionné dans la profession de commissaire de justice."
     },
     {
       "q": "Quel professionnel du droit rédige et authentifie les actes officiels comme les ventes immobilières ou les testaments ?",
@@ -108,7 +118,8 @@
         "Le notaire",
         "Le juge"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le notaire est un officier public : les actes qu'il signe ont la même force qu'un jugement."
     },
     {
       "q": "Quel âge légal faut-il avoir pour obtenir le droit de voter aux élections officielles en France ?",
@@ -118,7 +129,8 @@
         "16 ans",
         "21 ans"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La majorité électorale est passée de 21 à 18 ans en 1974, sous Valéry Giscard d'Estaing."
     },
     {
       "q": "Quelle est la plus haute juridiction de l'ordre judiciaire français pour vérifier la bonne application de la loi ?",
@@ -128,7 +140,8 @@
         "La Cour de cassation",
         "Le Conseil constitutionnel"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La Cour de cassation ne rejuge pas les faits : elle vérifie que la loi a été correctement appliquée."
     },
     {
       "q": "Quelle est la plus haute juridiction de l'ordre administratif en France ?",
@@ -138,7 +151,8 @@
         "La Cour de cassation",
         "Le Tribunal de conflit"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Conseil d'État juge les litiges contre l'administration et conseille le gouvernement sur ses projets de loi."
     },
     {
       "q": "Quel organisme vérifie que les lois votées par le Parlement respectent bien la Constitution française ?",
@@ -148,7 +162,8 @@
         "Le Conseil d'État",
         "Le Conseil constitutionnel"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le Conseil constitutionnel compte neuf membres nommés pour neuf ans, plus les anciens présidents de la République."
     },
     {
       "q": "Comment s'appelle le texte fondateur fondamental de la République française voté en 1958 sous la Ve République ?",
@@ -158,7 +173,8 @@
         "Le Code civil",
         "La Constitution"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La Constitution du 4 octobre 1958 fonde la Ve République ; elle a été révisée plus de vingt fois."
     },
     {
       "q": "Quel célèbre texte historique adopté en France en 1789 proclame que 'Les hommes naissent et demeurent libres et égaux en droits' ?",
@@ -168,7 +184,8 @@
         "La Magna Carta",
         "Le Traité de Rome"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La Déclaration des droits de l'homme et du citoyen, adoptée le 26 août 1789, fait partie de notre Constitution."
     },
     {
       "q": "Quelle est la devise officielle inscrite au fronton des mairies et tribunaux en France ?",
@@ -178,7 +195,8 @@
         "Union, Force, Justice",
         "Paix, Progrès, Justice"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La devise « Liberté, Égalité, Fraternité » date de la Révolution et figure dans la Constitution."
     },
     {
       "q": "Où siègent les députés français élus par les citoyens pour voter les lois ?",
@@ -188,7 +206,8 @@
         "À l'Hôtel de Lassay",
         "À l'Assemblée nationale (Palais Bourbon)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "L'Assemblée nationale compte 577 députés et siège au palais Bourbon, à Paris."
     },
     {
       "q": "Où siègent les sénateurs français qui examinent et votent également les projets de loi ?",
@@ -198,7 +217,8 @@
         "Au Sénat (Palais du Luxembourg)",
         "À l'Assemblée nationale"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le Sénat compte 348 sénateurs élus au suffrage indirect et siège au palais du Luxembourg."
     },
     {
       "q": "Comment s'appelle le pouvoir chargé de proposer, faire voter et modifier les lois (Assemblée + Sénat) ?",
@@ -208,7 +228,8 @@
         "Le pouvoir exécutif",
         "Le pouvoir médiatique"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Montesquieu a théorisé la séparation des pouvoirs : législatif, exécutif et judiciaire."
     },
     {
       "q": "Devant quel tribunal sont jugés les crimes les plus graves (comme les meurtres) en France ?",
@@ -218,7 +239,8 @@
         "La Cour d'assises",
         "Le Conseil de prud'hommes"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La cour d'assises juge les crimes ; un accusé peut y encourir la réclusion criminelle à perpétuité."
     },
     {
       "q": "Devant quel tribunal sont jugés les délits punis d'amendes ou de peines de prison (comme les vols ou arnaques) ?",
@@ -228,7 +250,8 @@
         "Le Tribunal de police",
         "Le Conseil de prud'hommes"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le tribunal correctionnel juge les délits, punis jusqu'à 10 ans de prison (20 en récidive)."
     },
     {
       "q": "Devant quel tribunal spécialisé tranche-t-on les litiges du travail entre un salarié et son employeur ?",
@@ -238,7 +261,8 @@
         "Le Tribunal administratif",
         "Le Tribunal de proximité"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les conseillers prud'homaux ne sont pas des juges professionnels : ce sont des salariés et des employeurs."
     },
     {
       "q": "Devant quel tribunal règle-t-on les litiges entre commerçants ou entreprises ?",
@@ -248,7 +272,8 @@
         "La Cour d'appel",
         "Le Tribunal correctionnel"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les juges des tribunaux de commerce sont des commerçants et chefs d'entreprise bénévoles élus par leurs pairs."
     },
     {
       "q": "Comment appelle-t-on la demande faite par une personne non satisfaite d'un jugement pour faire rejuger l'affaire ?",
@@ -258,7 +283,8 @@
         "Porter plainte",
         "Rendre un non-lieu"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Faire appel permet d'être rejugé par une cour d'appel ; le délai est souvent court, de 10 jours à 1 mois."
     },
     {
       "q": "Comment s'appelle le principe selon lequel toute personne suspectée est considérée innocente tant que sa culpabilité n'est pas prouvée ?",
@@ -268,7 +294,8 @@
         "Le bénéfice du doute",
         "Le secret de l'instruction"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La présomption d'innocence est inscrite dans la Déclaration de 1789 : c'est à l'accusation de prouver la culpabilité."
     },
     {
       "q": "Comment appelle-t-on l'acte par lequel une victime informe la police ou la justice qu'une infraction a été commise ?",
@@ -278,7 +305,8 @@
         "Témoigner à charge",
         "Porter plainte"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "On peut porter plainte au commissariat, à la gendarmerie ou par courrier au procureur de la République."
     },
     {
       "q": "Comment s'appelle la décision finale rendue par un juge ou un tribunal ?",
@@ -288,17 +316,19 @@
         "Une assignation",
         "Une garde à vue"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Un tribunal rend un jugement ; une cour (d'appel, de cassation, d'assises) rend un arrêt."
     },
     {
-      "q": "Comment s'appelle le discours où l'avocat de la défense arguments pour protéger son client à la fin d'un procès ?",
+      "q": "Comment s'appelle le discours où l'avocat de la défense avance ses arguments pour protéger son client à la fin d'un procès ?",
       "choices": [
         "La plaidoirie",
         "Le réquisitoire",
         "La délibération",
         "L'interrogatoire"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La plaidoirie est le dernier grand moment de l'avocat ; l'accusé a toujours la parole en dernier."
     },
     {
       "q": "Comment s'appelle le discours du procureur demandant une peine précise au nom de la société ?",
@@ -308,7 +338,8 @@
         "Le jugement",
         "La déposition"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le réquisitoire est prononcé par l'avocat général ou le procureur, avant la plaidoirie de la défense."
     },
     {
       "q": "Quel empereur français a promulgué en 1804 le célèbre Code civil (aussi appelé Code Napoléon) ?",
@@ -318,7 +349,8 @@
         "Charlemagne",
         "Jules César"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le Code civil de 1804 rassemble en un seul texte des règles qui variaient selon les régions."
     },
     {
       "q": "Quel célèbre texte romain antique gravé sur 12 tables en bronze est la base historique du droit civil ?",
@@ -328,7 +360,8 @@
         "Le Code d'Hammurabi",
         "L'Édit de Nantes"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La Loi des Douze Tables, vers 450 av. J.-C., a été affichée sur le forum de Rome pour que chacun connaisse ses droits."
     },
     {
       "q": "Quel est le plus ancien code de lois connu conservé au musée du Louvre, gravé sur une stèle en basalte noir ?",
@@ -338,7 +371,8 @@
         "Le Code de Justinien",
         "Le Code d'Hammurabi"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le Code d'Hammurabi, roi de Babylone vers 1750 av. J.-C., compte 282 lois, dont la célèbre loi du talion."
     },
     {
       "q": "Dans quel code de lois français trouve-t-on les règles sur le mariage, la famille, la propriété et les contrats ?",
@@ -348,7 +382,8 @@
         "Le Code civil",
         "Le Code de la route"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le Code civil organise la vie privée : naissance, mariage, divorce, héritage, contrats."
     },
     {
       "q": "Dans quel code sont définies les infractions (contraventions, délits, crimes) et leurs sanctions ?",
@@ -358,7 +393,8 @@
         "Le Code pénal",
         "Le Code administratif"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le Code pénal classe les infractions en trois catégories : contraventions, délits et crimes."
     },
     {
       "q": "En quelle année l'abolition de la peine de mort a-t-elle été votée en France sous l'impulsion de Robert Badinter ?",
@@ -368,7 +404,8 @@
         "1968",
         "1974"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La loi abolissant la peine de mort a été promulguée le 9 octobre 1981 ; la dernière exécution datait de 1977."
     },
     {
       "q": "Quel garde des Sceaux (ministre de la Justice) est indissociable du combat pour l'abolition de la peine de mort en 1981 ?",
@@ -378,7 +415,8 @@
         "Érror François Mitterrand",
         "Simone Veil"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Robert Badinter avait plaidé contre la peine de mort comme avocat avant de la faire abolir comme ministre."
     },
     {
       "q": "Quelle personnalité politique française est célèbre pour avoir fait voter la loi légalisant l'IVG en 1974-1975 ?",
@@ -388,7 +426,8 @@
         "Valéry Giscard d'Estaing",
         "Robert Badinter"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La loi Veil sur l'IVG, adoptée en décembre 1974, a été promulguée le 17 janvier 1975."
     },
     {
       "q": "En quelle année les femmes ont-elles obtenu le droit de vote et d'éligibilité en France ?",
@@ -398,7 +437,8 @@
         "1968",
         "1944"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "L'ordonnance du 21 avril 1944 accorde le droit de vote aux femmes ; elles votent pour la première fois en 1945."
     },
     {
       "q": "En quelle année l'école primaire est-elle devenue laïque, gratuite et obligatoire avec les lois Jules Ferry ?",
@@ -408,7 +448,8 @@
         "1789",
         "1881-1882"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Les lois Ferry de 1881 et 1882 rendent l'école primaire gratuite, puis obligatoire et laïque."
     },
     {
       "q": "Quelle organisation internationale dont le siège est à New York regroupe presque tous les pays du monde pour préserver la paix ?",
@@ -418,7 +459,8 @@
         "L'ONU (Organisation des Nations Unies)",
         "L'OTAN"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "L'ONU, fondée en 1945, compte 193 États membres."
     },
     {
       "q": "Où siège la Cour Européenne des Droits de l'Homme (CEDH) ?",
@@ -428,7 +470,8 @@
         "À Genève",
         "À La Haye"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La CEDH, créée en 1959, peut condamner les États qui ne respectent pas la Convention européenne des droits de l'homme."
     },
     {
       "q": "Dans quelle ville des Pays-Bas siège la Cour Internationale de Justice (CIJ) ainsi que la Cour Pénale Internationale (CPI) ?",
@@ -438,7 +481,8 @@
         "La Haye",
         "Amsterdam"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La CIJ règle les litiges entre États ; la CPI, créée en 2002, juge des personnes."
     },
     {
       "q": "Quel texte adopté par l'ONU en 1948 proclame les droits fondamentaux de tous les êtres humains sur Terre ?",
@@ -448,7 +492,8 @@
         "La Charte des Nations Unies",
         "La Convention de Genève"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La Déclaration universelle, adoptée à Paris le 10 décembre 1948, est le texte le plus traduit au monde."
     },
     {
       "q": "Comment s'appelle l'accord international qui protège les victimes de guerre, les blessés et les prisonniers de guerre ?",
@@ -458,7 +503,8 @@
         "Le Pacte de Varsovie",
         "Les Accords de Paris"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les Conventions de Genève de 1949 forment le cœur du droit humanitaire, avec le Comité international de la Croix-Rouge."
     },
     {
       "q": "Quelle organisation non gouvernementale symbolisée par une bougie entourée de barbelés lutte pour les droits humains et les prisonniers d'opinion ?",
@@ -468,7 +514,8 @@
         "Amnesty International",
         "Médecins Sans Frontières"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Amnesty International, fondée en 1961, a reçu le prix Nobel de la paix en 1977."
     },
     {
       "q": "Quel droit fondamental garantit à chacun la liberté d'exprimer ses opinions sans censure dans les limites de la loi ?",
@@ -478,7 +525,8 @@
         "La liberté d'expression",
         "La liberté de circulation"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La liberté d'expression a des limites : la diffamation ou l'incitation à la haine sont punies par la loi."
     },
     {
       "q": "Comment appelle-t-on la séparation stricte de l'État et des religions instaurée en France par la loi de 1905 ?",
@@ -488,7 +536,8 @@
         "La démocratie",
         "La neutralité civile"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La laïcité garantit la liberté de conscience et la neutralité de l'État vis-à-vis des religions."
     },
     {
       "q": "Quel tribunal historique a jugé les hauts dirigeants nazis après la Seconde Guerre mondiale en 1945-1946 ?",
@@ -498,7 +547,8 @@
         "Le Tribunal de Rome",
         "Le Procès de Tokyo"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le procès de Nuremberg a jugé 22 hauts responsables nazis devant un tribunal militaire international."
     },
     {
       "q": "Comment appelle-t-on le crime le plus grave en droit international consistant à vouloir détruire un groupe national, ethnique ou religieux ?",
@@ -508,7 +558,8 @@
         "Un crime de guerre",
         "Un génocide"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le mot génocide a été créé en 1944 par le juriste Raphael Lemkin."
     },
     {
       "q": "Quel est le nombre initial de points sur un permis de conduire français valide ?",
@@ -518,7 +569,8 @@
         "10 points",
         "12 points"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "On perd des points à chaque infraction ; ils se récupèrent avec le temps ou en suivant un stage."
     },
     {
       "q": "Combien de points comporte initialement un permis probatoire jeune conducteur ?",
@@ -528,7 +580,8 @@
         "4 points",
         "6 points"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le jeune conducteur reçoit 6 points et en gagne jusqu'à atteindre 12 en 3 ans (2 ans avec la conduite accompagnée)."
     },
     {
       "q": "Quel est le numéro d'appel d'urgence gratuit pour contacter la Police ou la Gendarmerie en France ?",
@@ -538,7 +591,8 @@
         "112",
         "15"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le 17 permet de joindre police-secours ; le 114 est le numéro d'urgence par SMS pour les personnes sourdes ou malentendantes."
     },
     {
       "q": "Quel est le numéro d'urgence européen unique à composer gratuitement depuis n'importe quel téléphone portable ?",
@@ -548,7 +602,8 @@
         "911",
         "18"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le 112 fonctionne dans toute l'Union européenne, même sans carte SIM dans certains pays."
     },
     {
       "q": "Quel numéro d'urgence gratuit permet de joindre les Sapeurs-Pompiers en France ?",
@@ -558,7 +613,8 @@
         "15",
         "114"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les pompiers, au 18, interviennent aussi bien pour les incendies que pour les accidents et les malaises."
     },
     {
       "q": "Quel numéro gratuit faut-il composer pour obtenir les secours médicaux d'urgence (SAMU) ?",
@@ -568,7 +624,8 @@
         "17",
         "18"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le SAMU, au 15, oriente les appels médicaux urgents et envoie si besoin une équipe médicale."
     },
     {
       "q": "Comment s'appelle la période durant laquelle un policier ou un gendarme peut retenir une personne suspectée au commissariat ?",
@@ -578,7 +635,8 @@
         "Le contrôle judiciaire",
         "La mise en examen"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La garde à vue dure 24 heures, renouvelables une fois, et plus longtemps pour le terrorisme ou le trafic de stupéfiants."
     },
     {
       "q": "Comment s'appelle l'autorisation administrative écrite nécessaire pour construire une maison ou agrandir un bâtiment ?",
@@ -588,7 +646,8 @@
         "Le cadastre",
         "Le bail commercial"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le permis de construire est délivré par la mairie ; les petits travaux demandent souvent une simple déclaration préalable."
     },
     {
       "q": "Comment s'appelle le contrat écrit entre un propriétaire et un locataire pour la location d'un logement ?",
@@ -598,7 +657,8 @@
         "Le compromis",
         "Le bail (ou contrat de location)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le bail fixe le loyer, la durée et les droits et obligations du propriétaire et du locataire."
     },
     {
       "q": "Comment appelle-t-on le document d'identité officiel indispensable pour voyager hors de l'Union Européenne ?",
@@ -608,7 +668,8 @@
         "L'acte de naissance",
         "Le passeport"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le passeport français est valable 10 ans pour un adulte ; la carte d'identité suffit dans l'Union européenne."
     },
     {
       "q": "Que signifie la célèbre maxime latine 'Nul n'est censé ignorer la loi' ?",
@@ -618,7 +679,8 @@
         "Les juges savent tout sur tout",
         "Personne ne peut s'excuser d'un délit en prétendant qu'il ne connaissait pas la loi"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "En latin : « Nemo censetur ignorare legem ». Sans cette règle, chacun pourrait échapper à la loi en se disant ignorant."
     },
     {
       "q": "Comment appelle-t-on la circonstance qui augmente la gravité d'une infraction (comme la préméditation) ?",
@@ -628,7 +690,8 @@
         "Un facteur d'excuse",
         "Une récidive"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La préméditation, l'usage d'une arme ou la vulnérabilité de la victime sont des circonstances aggravantes."
     },
     {
       "q": "Comment appelle-t-on un facteur qui permet de réduire la peine d'un accusé (comme le jeune âge ou les regrets) ?",
@@ -638,7 +701,8 @@
         "Un non-lieu",
         "Une grâce présidentielle"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le juge peut adapter la peine à la personnalité de l'accusé et aux conditions de l'infraction."
     },
     {
       "q": "Comment s'appelle le fait pour le Président de la République d'annuler ou réduire la peine d'un condamné ?",
@@ -648,7 +712,8 @@
         "La prescription",
         "L'amnistie générale"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le droit de grâce est un pouvoir personnel du président, qui réduit ou supprime la peine sans effacer la condamnation."
     },
     {
       "q": "Comment s'appelle l'extinction du droit de poursuivre un crime ou délit après un certain délai écoulé ?",
@@ -658,7 +723,8 @@
         "La prescription",
         "La péremption"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les délais de prescription sont en principe de 20 ans pour les crimes et de 6 ans pour les délits ; certains crimes sont imprescriptibles."
     },
     {
       "q": "Comment appelle-t-on le fait de commettre à nouveau la même infraction après avoir été condamné ?",
@@ -668,7 +734,8 @@
         "La préméditation",
         "La réitération"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La récidive peut entraîner le doublement de la peine maximale encourue."
     },
     {
       "q": "Comment appelle-t-on l'action de planifier à l'avance un acte criminel réfléchi ?",
@@ -678,7 +745,8 @@
         "La préméditation",
         "L'association de malfaiteurs"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le meurtre avec préméditation s'appelle un assassinat ; il est plus sévèrement puni."
     },
     {
       "q": "Comment s'appelle le principe juridique où une personne se défend proportionnellement contre une attaque injuste ?",
@@ -688,7 +756,8 @@
         "La légitime défense",
         "La riposte immédiate"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La légitime défense doit être immédiate, nécessaire et proportionnée à l'attaque."
     },
     {
       "q": "Comment s'appelle le texte légal publié chaque jour contenant l'ensemble des lois et décrets officiels français ?",
@@ -698,17 +767,19 @@
         "Le Bulletin de la Loi",
         "Le Moniteur"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le Journal officiel paraît chaque jour ; une loi n'entre en vigueur qu'après sa publication."
     },
     {
-      "q": "Quel mot latin désigne l'ensemble des décisions rendues par les tribunaux qui aident à interpréter la loi ?",
+      "q": "Quel terme désigne l'ensemble des décisions rendues par les tribunaux qui aident à interpréter la loi ?",
       "choices": [
         "La jurisprudence",
         "Le droit coutumier",
         "La doctrine",
         "Le comparatisme"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La jurisprudence, c'est l'ensemble des décisions de justice qui précisent comment appliquer la loi."
     },
     {
       "q": "Combien d'années dure le mandat du Président de la République française (depuis le passage au quinquennat) ?",
@@ -718,7 +789,8 @@
         "5 ans",
         "6 ans"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le quinquennat a remplacé le septennat après le référendum de 2000 ; il s'applique depuis 2002."
     },
     {
       "q": "Combien d'années dure le mandat d'un maire et de ses conseillers municipaux en France ?",
@@ -728,7 +800,8 @@
         "5 ans",
         "7 ans"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les conseillers municipaux sont élus pour 6 ans ; ils élisent ensuite le maire parmi eux."
     },
     {
       "q": "Combien d'années dure le mandat d'un député à l'Assemblée nationale (sauf dissolution) ?",
@@ -738,7 +811,8 @@
         "5 ans",
         "4 ans"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les députés sont élus pour 5 ans, sauf si le président dissout l'Assemblée nationale."
     },
     {
       "q": "Quel symbole de la République française représente une femme coiffée d'un bonnet phrygien ?",
@@ -748,7 +822,8 @@
         "Marianne",
         "Jeanne d'Arc"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Marianne porte le bonnet phrygien, symbole de liberté ; son buste trône dans chaque mairie."
     },
     {
       "q": "Quel chant révolutionnaire composé par Rouget de Lisle en 1792 est l'hymne national français ?",
@@ -758,7 +833,8 @@
         "L'Hymne à la Joie",
         "Le Temps des Cerises"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Composée à Strasbourg en 1792 pour l'armée du Rhin, la Marseillaise doit son nom aux soldats marseillais qui la chantaient à Paris."
     },
     {
       "q": "Quelle fête nationale française est célébrée le 14 juillet en mémoire de la prise de la Bastille (1789) ?",
@@ -768,7 +844,8 @@
         "L'Armistice",
         "La Fête de la Fédération"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le 14 juillet est la fête nationale depuis 1880 ; il commémore aussi la fête de la Fédération de 1790."
     },
     {
       "q": "Comment s'appelle le document qui atteste qu'une personne possède la nationalité française ?",
@@ -778,7 +855,8 @@
         "L'acte de naissance",
         "Le certificat de nationalité française"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le certificat de nationalité est délivré par le tribunal ; il sert de preuve en cas de doute sur la nationalité."
     },
     {
       "q": "Quel est le nom officiel du bâtiment où réside le Président de la République à Paris ?",
@@ -788,7 +866,8 @@
         "Le Château de Versailles",
         "Le Palais Bourbon"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'Élysée, rue du Faubourg-Saint-Honoré, est la résidence du président depuis 1848."
     },
     {
       "q": "Quel est le nom de la résidence officielle du Premier ministre français ?",
@@ -798,7 +877,8 @@
         "Le Château de Rambouillet",
         "L'Hôtel de Matignon"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "L'hôtel de Matignon, rue de Varenne, est la résidence du Premier ministre depuis 1935."
     },
     {
       "q": "Quel ministère s'occupe de la police, de la sécurité intérieure et des préfectures ?",
@@ -808,7 +888,8 @@
         "Le Ministère de la Défense",
         "Le Ministère de la Justice"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le ministère de l'Intérieur, installé place Beauvau, dirige la police nationale et les préfets."
     },
     {
       "q": "Comment appelle-t-on le ministre responsable de la Justice et des tribunaux en France ?",
@@ -818,7 +899,8 @@
         "Le préfet de police",
         "Le premier magistrat"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le ministre de la Justice garde le sceau de la République, qui sert à sceller la Constitution."
     },
     {
       "q": "Où réside officiellement le garde des Sceaux à Paris ?",
@@ -828,7 +910,8 @@
         "Au Quai d'Orsay",
         "À l'Hôtel de Bourvallais (Place Vendôme)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La Chancellerie est installée place Vendôme dans l'hôtel de Bourvallais, au numéro 13."
     },
     {
       "q": "Comment s'appelle la décision par laquelle un juge d'instruction estime qu'il n'y a pas assez de charges contre un suspect ?",
@@ -838,7 +921,8 @@
         "Un non-lieu",
         "Un classement sans suite"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Un non-lieu met fin à l'instruction sans procès, mais l'enquête peut rouvrir en cas de charges nouvelles."
     },
     {
       "q": "Comment s'appelle la décision de libérer un accusé reconnu non coupable par la Cour d'assises ?",
@@ -848,7 +932,8 @@
         "Une relaxe",
         "Un acquittement"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "L'acquittement est prononcé par la cour d'assises ; le parquet peut toutefois faire appel."
     },
     {
       "q": "Comment appelle-t-on la décision de déclarer non coupable une personne devant le Tribunal correctionnel ?",
@@ -858,27 +943,30 @@
         "Un non-lieu",
         "Une relaxe"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La relaxe est l'équivalent de l'acquittement devant le tribunal correctionnel."
     },
     {
-      "q": "Quel est le nom de la formation obligatoire de citoyenneté que doivent suivre tous les jeunes Français vers 16 ans ?",
+      "q": "Quelle journée obligatoire, à effectuer entre 16 et 25 ans, présente aux jeunes Français la défense et leurs droits et devoirs de citoyen ?",
       "choices": [
         "Le Service Militaire",
         "La Journée Défense et Citoyenneté (JDC)",
         "Le recensement civil",
         "Le SNU"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La JDC, qui a remplacé le service militaire obligatoire, est nécessaire pour passer le permis ou le bac."
     },
     {
-      "q": "Quel texte de loi de 1905 a posé la séparation des Églises et de l'État en France ?",
+      "q": "Quel homme politique a été le rapporteur de la loi de 1905 de séparation des Églises et de l'État ?",
       "choices": [
-        "La loi Badinter",
-        "La loi de séparation des Églises et de l'État",
-        "La loi Veil",
-        "La loi Taubira"
+        "Aristide Briand",
+        "Jules Ferry",
+        "Jean Jaurès",
+        "Georges Clemenceau"
       ],
-      "correct": 1
+      "correct": 0,
+      "explication": "Aristide Briand a défendu la loi de 1905 ; il a ensuite reçu le prix Nobel de la paix en 1926."
     },
     {
       "q": "Comment s'appelle le représentant officiel de l'État dans un département français ?",
@@ -888,7 +976,8 @@
         "Le maire",
         "Le député"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le préfet, nommé par le président de la République, représente l'État et le gouvernement dans le département."
     },
     {
       "q": "Comment s'appelle l'ensemble des règles de droit qui régissent les relations entre l'Administration et les citoyens ?",
@@ -898,7 +987,8 @@
         "Le droit pénal",
         "Le droit administratif"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le droit administratif est jugé par des tribunaux spéciaux : tribunaux administratifs, cours administratives d'appel, Conseil d'État."
     },
     {
       "q": "Quel est le rôle du Défenseur des droits en France ?",
@@ -908,7 +998,8 @@
         "Veiller au respect des droits des citoyens face aux administrations",
         "Accorder le droit d'asile"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le Défenseur des droits, créé en 2011, défend aussi les droits des enfants et lutte contre les discriminations."
     },
     {
       "q": "Quelle convention internationale adoptée par l'ONU en 1989 protège spécifiquement les droits des enfants ?",
@@ -918,7 +1009,8 @@
         "Le Traité de Rome",
         "La CIDE (Convention internationale des droits de l'enfant)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La Convention internationale des droits de l'enfant, adoptée le 20 novembre 1989, est ratifiée par presque tous les pays."
     },
     {
       "q": "Comment s'appelle l'enquête menée par la police sous la direction du procureur immédiatement après la découverte d'un crime ?",
@@ -928,7 +1020,8 @@
         "L'enquête de flagrance",
         "L'enquête préliminaire"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "L'enquête de flagrance dure en principe 8 jours et donne des pouvoirs renforcés aux enquêteurs."
     },
     {
       "q": "Comment s'appelle la phase de recherche approfondie confiée à un juge d'instruction pour les affaires complexes ?",
@@ -938,7 +1031,8 @@
         "La mise en examen",
         "La garde à vue"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le juge d'instruction enquête à charge et à décharge, c'est-à-dire en cherchant aussi les preuves d'innocence."
     },
     {
       "q": "Comment appelle-t-on la promesse solennelle faite par un témoin ou un juré de dire toute la vérité ?",
@@ -948,7 +1042,8 @@
         "L'attestation",
         "Le serment"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Les témoins jurent de « dire toute la vérité, rien que la vérité » ; mentir sous serment est puni."
     },
     {
       "q": "Comment appelle-t-on le fichier national où sont inscrites toutes les condamnations d'une personne ?",
@@ -958,7 +1053,8 @@
         "Le registre civil",
         "Le fichier FNSU"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le casier judiciaire a trois bulletins : le n° 3, le moins complet, est le seul que l'on peut demander pour soi-même."
     },
     {
       "q": "Quel document récapitule la liste des biens d'une personne décédée pour organiser sa succession ?",
@@ -968,7 +1064,8 @@
         "Le cadastre",
         "Le contrat de mariage"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'inventaire décrit et estime les biens laissés par le défunt avant leur partage entre héritiers."
     },
     {
       "q": "Comment appelle-t-on l'acte par lequel une personne choisit à qui transmettre ses biens après sa mort ?",
@@ -978,7 +1075,8 @@
         "Un pacte civil",
         "Un legs universel"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le testament peut être écrit à la main, daté et signé : c'est le testament olographe."
     },
     {
       "q": "Quel contrat de partenariat enregistré en mairie ou chez le notaire permet à deux personnes majeures d'organiser leur vie commune ?",
@@ -988,7 +1086,8 @@
         "Le concubinage",
         "Le bail solidaire"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le PACS existe depuis 1999 ; il est enregistré en mairie depuis 2017, ou chez un notaire."
     },
     {
       "q": "En quelle année le mariage pour tous (mariage homosexuel) a-t-il été promulgué en France par la loi Taubira ?",
@@ -998,7 +1097,8 @@
         "2016",
         "2013"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La loi Taubira du 17 mai 2013 a ouvert le mariage et l'adoption aux couples de même sexe."
     },
     {
       "q": "Quel symbole de justice est souvent gravé sur la façade des palais de justice aux côtés de la balance ?",
@@ -1008,7 +1108,8 @@
         "Le rameau d'olivier",
         "Le faisceau de licteur"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le faisceau de licteur, des verges liées autour d'une hache, symbolisait l'autorité des magistrats romains."
     },
     {
       "q": "Quel texte européen entré en vigueur en 2018 protège les données personnelles des citoyens sur internet ?",
@@ -1018,7 +1119,8 @@
         "La charte CNIL",
         "Le DSA"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le RGPD s'applique à toute entreprise qui traite les données de personnes vivant dans l'Union européenne."
     },
     {
       "q": "Quelle autorité administrative française indépendante est chargée de veiller à la protection des données personnelles (RGPD) ?",
@@ -1028,7 +1130,8 @@
         "L'Arcom",
         "L'Anssi"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La CNIL, créée en 1978, contrôle l'usage des données personnelles et peut infliger des amendes."
     },
     {
       "q": "Comment s'appelle l'instance judiciaire internationale qui juge les individus poursuivis pour crimes contre l'humanité ?",
@@ -1038,7 +1141,8 @@
         "Le Conseil de Sécurité",
         "La Cour Pénale Internationale (CPI)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La CPI juge les génocides, crimes de guerre et crimes contre l'humanité quand les États ne peuvent ou ne veulent pas le faire."
     },
     {
       "q": "Comment appelle-t-on la mesure judiciaire qui permet de placer un mineur ou un adulte vulnérable sous protection ?",
@@ -1048,7 +1152,8 @@
         "La détention provisoire",
         "La mise sous écoute"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La curatelle assiste la personne dans certains actes ; la tutelle, plus lourde, la représente."
     },
     {
       "q": "Comment s'appelle l'infraction la moins grave en droit pénal (punie uniquement d'une amende, comme un mauvais stationnement) ?",
@@ -1058,7 +1163,8 @@
         "Une incivilité",
         "Une contravention"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Une contravention est jugée par le tribunal de police et punie d'une amende, sans prison."
     }
   ]
 }

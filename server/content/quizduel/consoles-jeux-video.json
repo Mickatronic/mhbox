@@ -1,5 +1,6 @@
 {
   "name": "Consoles & Jeux vidéo",
+  "icon": "🎮",
   "tags": [
     "jeux vidéo",
     "thème"
@@ -13,7 +14,8 @@
         "Nintendo",
         "Sega"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La première PlayStation sort en 1994 au Japon ; Sony s'était lancé après un projet avorté avec Nintendo."
     },
     {
       "q": "Quel est le plombier moustachu emblématique de Nintendo ?",
@@ -23,7 +25,8 @@
         "Wario",
         "Yoshi"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Mario apparaît en 1981 dans Donkey Kong sous le nom de Jumpman, avant de devenir plombier."
     },
     {
       "q": "Dans quel jeu incarne-t-on Link ?",
@@ -33,7 +36,8 @@
         "Metroid",
         "Kirby"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Link est le héros de The Legend of Zelda (1986) ; Zelda est en fait le nom de la princesse."
     },
     {
       "q": "Quel hérisson bleu est la mascotte de Sega ?",
@@ -43,7 +47,8 @@
         "Spyro",
         "Knuckles"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Sonic, créé en 1991, devait rivaliser avec Mario grâce à sa vitesse."
     },
     {
       "q": "Quel jeu de construction en blocs est le jeu vidéo le plus vendu de l'histoire ?",
@@ -53,7 +58,8 @@
         "GTA V",
         "Fortnite"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Minecraft, sorti en 2011, s'est vendu à plus de 300 millions d'exemplaires."
     },
     {
       "q": "Quelle console portable Nintendo est sortie en 1989 ?",
@@ -63,7 +69,8 @@
         "La Nintendo DS",
         "La PSP"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La Game Boy, avec Tetris fourni dans la boîte, s'est vendue à plus de 118 millions d'exemplaires (avec la Game Boy Color)."
     },
     {
       "q": "Comment s'appelle la princesse que Mario doit souvent délivrer ?",
@@ -73,7 +80,8 @@
         "Daisy",
         "Harmonie"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La princesse Peach règne sur le Royaume Champignon ; elle s'appelait Princesse Toadstool en Occident jusqu'en 1993."
     },
     {
       "q": "Quel est le nom de l'ennemi juré de Mario ?",
@@ -83,7 +91,8 @@
         "Ganon",
         "Dr Eggman"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Bowser, roi des Koopas, enlève régulièrement Peach depuis Super Mario Bros. (1985)."
     },
     {
       "q": "Quelle entreprise fabrique la Xbox ?",
@@ -93,7 +102,8 @@
         "Nintendo",
         "Sega"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Microsoft a lancé la première Xbox en 2001 pour concurrencer la PlayStation 2."
     },
     {
       "q": "Dans quel jeu des fantômes poursuivent-ils une boule jaune dans un labyrinthe ?",
@@ -103,7 +113,8 @@
         "Pong",
         "Tetris"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Pac-Man, sorti en 1980, est poursuivi par quatre fantômes : Blinky, Pinky, Inky et Clyde."
     },
     {
       "q": "Quel « battle royale » d'Epic Games est célèbre pour ses danses ?",
@@ -113,7 +124,8 @@
         "Apex Legends",
         "Warzone"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Fortnite Battle Royale, lancé en 2017, a popularisé des danses (emotes) reprises partout."
     },
     {
       "q": "Comment s'appelle le frère de Mario ?",
@@ -123,7 +135,8 @@
         "Yoshi",
         "Wario"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Luigi, en vert et plus grand que Mario, apparaît dès Mario Bros. en 1983."
     },
     {
       "q": "Quelle console Nintendo, sortie en 2017, se joue aussi bien en portable que sur la télé ?",
@@ -133,7 +146,8 @@
         "La 3DS",
         "La GameCube"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La Switch se branche sur la télé ou se joue en portable avec ses manettes Joy-Con détachables."
     },
     {
       "q": "Quel créateur français a imaginé Rayman ?",
@@ -143,7 +157,8 @@
         "David Cage",
         "Éric Chahi"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Michel Ancel a créé Rayman chez Ubisoft en 1995 ; le héros n'a ni bras ni jambes."
     },
     {
       "q": "Dans Tetris, quelles formes tombent du haut de l'écran ?",
@@ -153,7 +168,8 @@
         "Des boules",
         "Des triangles"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les tétrominos sont formés de quatre carrés ; Tetris a été inventé par Alexeï Pajitnov en 1984."
     }
   ]
 }

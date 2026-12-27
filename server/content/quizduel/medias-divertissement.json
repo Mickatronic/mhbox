@@ -1,5 +1,6 @@
 {
   "name": "Médias & Divertissement",
+  "icon": "📺",
   "tags": [
     "médias",
     "thème",
@@ -16,7 +17,8 @@
         "Instagram",
         "LinkedIn"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Twitter a été rebaptisé X en 2023 par Elon Musk, qui a remplacé l'oiseau bleu par un X noir."
     },
     {
       "q": "Quel événement musical annuel oppose principalement des pays européens avec des chansons originales ?",
@@ -26,7 +28,8 @@
         "L'Eurovision",
         "Les Victoires de la musique"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le Concours Eurovision de la chanson existe depuis 1956 ; plus de 160 millions de téléspectateurs le regardent."
     },
     {
       "q": "Comment appelle-t-on un photographe qui traque les célébrités ?",
@@ -36,7 +39,8 @@
         "Un chroniqueur",
         "Un paparazzi"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le mot vient de Paparazzo, un photographe du film La Dolce Vita de Fellini (1960)."
     },
     {
       "q": "Quel festival français remet la Palme d'or ?",
@@ -46,7 +50,8 @@
         "Les César",
         "Les Francofolies"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La Palme d'or est la récompense suprême du Festival de Cannes, créé en 1946."
     },
     {
       "q": "Quelle cérémonie récompense le cinéma français ?",
@@ -56,7 +61,8 @@
         "Les César",
         "Les Emmy Awards"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les César, créés en 1976, doivent leur nom au sculpteur César qui a conçu le trophée."
     },
     {
       "q": "Quelle cérémonie américaine récompense principalement le cinéma ?",
@@ -66,7 +72,8 @@
         "Les MTV Awards",
         "Les Oscars"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La statuette des Oscars, haute de 34 cm, est remise depuis 1929."
     },
     {
       "q": "Quelle cérémonie récompense surtout la musique aux États-Unis ?",
@@ -76,7 +83,8 @@
         "Les Emmy Awards",
         "Les Golden Globes"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le trophée des Grammy Awards représente un gramophone doré."
     },
     {
       "q": "Quelle cérémonie récompense surtout la télévision américaine ?",
@@ -86,7 +94,8 @@
         "Les Emmy Awards",
         "Les Molières"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les Emmy Awards récompensent les séries et programmes de télévision américains depuis 1949."
     },
     {
       "q": "Quelle récompense française est associée au théâtre ?",
@@ -96,7 +105,8 @@
         "Les BAFTA",
         "Les Molières"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Les Molières, créés en 1987, récompensent le théâtre français ; leur nom rend hommage à Molière."
     },
     {
       "q": "Quel service de streaming est connu pour la série Stranger Things ?",
@@ -106,7 +116,8 @@
         "Apple TV+",
         "Canal+"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Stranger Things, lancée en 2016, est l'une des séries les plus regardées de Netflix."
     },
     {
       "q": "Quelle plateforme de streaming appartient à Disney ?",
@@ -116,7 +127,8 @@
         "Disney+",
         "Paramount+"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Disney+ a été lancé en 2019 ; on y trouve Pixar, Marvel, Star Wars et National Geographic."
     },
     {
       "q": "Quel service de vidéo en ligne appartient à Google ?",
@@ -126,7 +138,8 @@
         "Twitch",
         "YouTube"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Google a racheté YouTube en 2006 pour 1,65 milliard de dollars, un an après sa création."
     },
     {
       "q": "Quelle plateforme est particulièrement connue pour les lives de jeux vidéo ?",
@@ -136,7 +149,8 @@
         "LinkedIn",
         "Allociné"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Twitch, racheté par Amazon en 2014, est devenu la référence du streaming en direct de jeux vidéo."
     },
     {
       "q": "Quel réseau social est centré sur le partage de photos et de stories ?",
@@ -146,7 +160,8 @@
         "Instagram",
         "Outlook"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Instagram, créé en 2010, a été racheté par Facebook en 2012 pour environ un milliard de dollars."
     },
     {
       "q": "Quelle application est célèbre pour ses vidéos courtes et ses trends musicales ?",
@@ -156,7 +171,8 @@
         "Deezer",
         "TikTok"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "TikTok, de l'entreprise chinoise ByteDance, a dépassé le milliard d'utilisateurs en quelques années."
     },
     {
       "q": "Quel réseau social professionnel est très utilisé pour le recrutement ?",
@@ -166,7 +182,8 @@
         "TikTok",
         "Twitch"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "LinkedIn, créé en 2003, appartient à Microsoft depuis 2016."
     },
     {
       "q": "Quel réseau social est connu pour ses messages éphémères et ses flammes ?",
@@ -176,7 +193,8 @@
         "Snapchat",
         "Pinterest"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Sur Snapchat, les flammes récompensent des échanges quotidiens sans interruption avec un ami."
     },
     {
       "q": "Quel site est connu pour ses discussions organisées en forums appelés subreddits ?",
@@ -186,7 +204,8 @@
         "Spotify",
         "Reddit"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Reddit se présente comme « la première page d'Internet » ; il compte des milliers de communautés."
     },
     {
       "q": "Quelle plateforme est associée au streaming musical avec playlists et podcasts ?",
@@ -196,7 +215,8 @@
         "Twitch",
         "Canal+"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Spotify, créé en Suède en 2006, est le leader mondial du streaming musical."
     },
     {
       "q": "Quelle plateforme française historique de vidéo en ligne a longtemps concurrencé YouTube ?",
@@ -206,7 +226,8 @@
         "Dailymotion",
         "Molotov"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Dailymotion, lancé en 2005 à Paris, est l'un des pionniers de la vidéo en ligne."
     },
     {
       "q": "Quel film de James Cameron est célèbre pour ses personnages bleus et son univers Pandora ?",
@@ -216,7 +237,8 @@
         "Abyss",
         "Avatar"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Avatar (2009) est longtemps resté le film le plus rentable de l'histoire du cinéma."
     },
     {
       "q": "Quelle saga met en scène Luke Skywalker, Dark Vador et les Jedi ?",
@@ -226,7 +248,8 @@
         "Matrix",
         "Dune"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le premier film Star Wars est sorti en 1977 ; George Lucas a créé la saga."
     },
     {
       "q": "Quelle saga de fantasy met en scène Frodon, Gandalf et l'Anneau unique ?",
@@ -236,7 +259,8 @@
         "Le Seigneur des anneaux",
         "Willow"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Peter Jackson a adapté la trilogie de Tolkien au cinéma entre 2001 et 2003, avec 17 Oscars à la clé."
     },
     {
       "q": "Quelle saga met en scène un jeune sorcier à lunettes à Poudlard ?",
@@ -246,7 +270,8 @@
         "Percy Jackson",
         "Harry Potter"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La saga Harry Potter compte 7 romans et 8 films, sortis de 2001 à 2011."
     },
     {
       "q": "Dans quel univers trouve-t-on les Avengers ?",
@@ -256,7 +281,8 @@
         "Pixar",
         "DreamWorks"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les Avengers réunissent Iron Man, Captain America, Thor, Hulk, Black Widow et Hawkeye."
     },
     {
       "q": "Quel super-héros de DC Comics est basé à Gotham City ?",
@@ -266,7 +292,8 @@
         "Batman",
         "Thor"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Batman, créé en 1939, n'a pas de superpouvoirs : il compte sur son intelligence et ses gadgets."
     },
     {
       "q": "Quel héros Marvel est surnommé l'homme-araignée ?",
@@ -276,7 +303,8 @@
         "Aquaman",
         "Spider-Man"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Peter Parker devient Spider-Man après avoir été mordu par une araignée radioactive."
     },
     {
       "q": "Quel film Pixar met en scène des jouets qui prennent vie ?",
@@ -286,7 +314,8 @@
         "Vice-Versa",
         "Ratatouille"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Toy Story (1995) est le premier long métrage entièrement réalisé en images de synthèse."
     },
     {
       "q": "Quel film Pixar raconte les émotions dans la tête de Riley ?",
@@ -296,7 +325,8 @@
         "Vice-Versa",
         "Soul"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Joie, Tristesse, Colère, Peur et Dégoût pilotent les émotions de Riley dans Vice-Versa (2015)."
     },
     {
       "q": "Quel film Disney met en scène Simba ?",
@@ -306,7 +336,8 @@
         "Pocahontas",
         "Le Roi Lion"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le Roi Lion (1994) s'inspire en partie de Hamlet de Shakespeare."
     },
     {
       "q": "Dans quel film Disney Elsa vit-elle dans un royaume glacé ?",
@@ -316,7 +347,8 @@
         "Raiponce",
         "Encanto"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La chanson « Libérée, délivrée » a fait de La Reine des neiges (2013) un phénomène mondial."
     },
     {
       "q": "Quel film Disney se déroule autour d'une jeune fille polynésienne et de l'océan ?",
@@ -326,7 +358,8 @@
         "Vaiana",
         "Hercule"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Vaiana (2016) suit une jeune fille qui navigue sur l'océan avec le demi-dieu Maui."
     },
     {
       "q": "Quel studio est associé à Shrek ?",
@@ -336,7 +369,8 @@
         "Illumination",
         "DreamWorks"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Shrek (2001) a remporté le premier Oscar du meilleur film d'animation."
     },
     {
       "q": "Quel studio japonais a produit Mon voisin Totoro ?",
@@ -346,7 +380,8 @@
         "Pixar",
         "Blue Sky"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le Studio Ghibli a été cofondé par Hayao Miyazaki ; Totoro est devenu son logo."
     },
     {
       "q": "Quel personnage jaune amateur de bananes vient de la franchise Moi, moche et méchant ?",
@@ -356,7 +391,8 @@
         "Un Minion",
         "Un Gremlin"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les Minions parlent un charabia mêlant plusieurs langues ; ils ont eu leur propre film en 2015."
     },
     {
       "q": "Quelle franchise met en scène des dinosaures revenus grâce au clonage ?",
@@ -366,7 +402,8 @@
         "Retour vers le futur",
         "Jurassic Park"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Jurassic Park (1993), de Steven Spielberg, est adapté du roman de Michael Crichton."
     },
     {
       "q": "Quelle saga met en scène Jack Sparrow ?",
@@ -376,7 +413,8 @@
         "Mission Impossible",
         "Men in Black"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Johnny Depp joue le capitaine Jack Sparrow ; la saga s'inspire d'une attraction des parcs Disney."
     },
     {
       "q": "Quelle saga est connue pour ses voitures, ses braquages et sa famille très soudée ?",
@@ -386,7 +424,8 @@
         "Fast and Furious",
         "Rocky"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le premier Fast and Furious date de 2001 ; Vin Diesel y joue Dominic Toretto."
     },
     {
       "q": "Quel film met en scène un voyage dans le temps avec une DeLorean ?",
@@ -396,7 +435,8 @@
         "Top Gun",
         "Retour vers le futur"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Marty McFly voyage dans le temps à bord d'une DeLorean qui doit atteindre 88 miles à l'heure."
     },
     {
       "q": "Quel film culte des années 1980 met en scène des chasseurs de fantômes ?",
@@ -406,7 +446,8 @@
         "Blade Runner",
         "Karate Kid"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "SOS Fantômes (1984) a pour slogan « Who you gonna call? »."
     },
     {
       "q": "Quelle série met en scène six amis new-yorkais et le Central Perk ?",
@@ -416,7 +457,8 @@
         "Friends",
         "Lost"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Friends a été diffusé de 1994 à 2004 aux États-Unis ; Central Perk est leur café préféré."
     },
     {
       "q": "Quelle série française humoristique créée par Alexandre Astier revisite la légende arthurienne ?",
@@ -426,7 +468,8 @@
         "H",
         "Kaamelott"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Kaamelott a été diffusé sur M6 à partir de 2005 avant d'être adapté au cinéma en 2021."
     },
     {
       "q": "Quelle série française met en scène une consultante au haut potentiel dans des enquêtes policières ?",
@@ -436,7 +479,8 @@
         "Engrenages",
         "Les Revenants"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Dans HPI, Morgane Alvaro, femme de ménage à haut potentiel intellectuel, aide la police de Lille."
     },
     {
       "q": "Quelle série suit des agents artistiques dans une agence parisienne ?",
@@ -446,7 +490,8 @@
         "Dix pour cent",
         "Plus belle la vie"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Dix pour cent tire son nom de la commission des agents sur les cachets des acteurs."
     },
     {
       "q": "Quelle série met en scène des adolescents, des monstres et le monde à l'envers ?",
@@ -456,7 +501,8 @@
         "The Mandalorian",
         "Stranger Things"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Dans Stranger Things, des enfants affrontent des monstres venus du « monde à l'envers »."
     },
     {
       "q": "Quelle série suit la famille royale britannique dans une fiction historique ?",
@@ -466,7 +512,8 @@
         "Lost",
         "Breaking Bad"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "The Crown retrace le règne d'Élisabeth II, en changeant d'actrices au fil des saisons."
     },
     {
       "q": "Quelle série met en scène un professeur de chimie devenu criminel ?",
@@ -476,7 +523,8 @@
         "Breaking Bad",
         "Better Call Saul"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Walter White, professeur de chimie atteint d'un cancer, se met à fabriquer de la drogue."
     },
     {
       "q": "Quelle série met en scène des survivants face à des zombies ?",
@@ -486,7 +534,8 @@
         "Emily in Paris",
         "The Walking Dead"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "The Walking Dead est adaptée d'une bande dessinée de Robert Kirkman."
     },
     {
       "q": "Quelle série d’anthologie explore souvent les dérives de la technologie ?",
@@ -496,7 +545,8 @@
         "Dr House",
         "NCIS"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Chaque épisode de Black Mirror raconte une histoire indépendante avec de nouveaux personnages."
     },
     {
       "q": "Quelle série Star Wars suit un chasseur de primes et Grogu ?",
@@ -506,7 +556,8 @@
         "The Mandalorian",
         "Ahsoka"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Grogu, surnommé « Bébé Yoda », est devenu une star dès la première saison en 2019."
     },
     {
       "q": "Quel jeu télé français demande souvent de deviner le juste prix d'objets ?",
@@ -516,7 +567,8 @@
         "Questions pour un champion",
         "Le Juste Prix"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le Juste Prix a été présenté en France par Philippe Risoli puis Vincent Lagaf'."
     },
     {
       "q": "Quel jeu TV français se déroule dans un fort avec le Père Fouras ?",
@@ -526,7 +578,8 @@
         "Ninja Warrior",
         "Pékin Express"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Fort Boyard est un vrai fort construit au XIXe siècle au large de l'île d'Aix, en Charente-Maritime."
     },
     {
       "q": "Quelle émission française de survie oppose des aventuriers sur des camps ?",
@@ -536,7 +589,8 @@
         "Koh-Lanta",
         "Danse avec les stars"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Koh-Lanta doit son nom à une île thaïlandaise où a été tournée la première saison, en 2001."
     },
     {
       "q": "Quelle émission culinaire française met en compétition des chefs professionnels ?",
@@ -546,7 +600,8 @@
         "Star Academy",
         "Top Chef"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Top Chef est diffusé sur M6 depuis 2010."
     },
     {
       "q": "Quelle émission musicale française fait tourner des fauteuils de coachs ?",
@@ -556,17 +611,19 @@
         "Fort Boyard",
         "Affaire conclue"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Dans The Voice, les coachs écoutent les candidats dos à la scène et se retournent s'ils sont séduits."
     },
     {
-      "q": "Quelle émission française révèle souvent des objets à vendre aux enchères ?",
+      "q": "Dans quelle émission française des particuliers font estimer leurs objets avant de les vendre à des acheteurs professionnels ?",
       "choices": [
         "Top Chef",
         "Burger Quiz",
         "Affaire conclue",
         "The Voice"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Dans Affaire conclue, les vendeurs font d'abord estimer leur objet par un expert, puis négocient avec des acheteurs."
     },
     {
       "q": "Quel jeu télé français demande de répondre à des questions de culture générale très rapides ?",
@@ -576,7 +633,8 @@
         "Le Maillon faible",
         "Questions pour un champion"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Questions pour un champion a été présenté par Julien Lepers puis Samuel Étienne."
     },
     {
       "q": "Quelle émission demande de compléter les paroles de chansons ?",
@@ -586,7 +644,8 @@
         "Fort Boyard",
         "Pékin Express"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Nagui présente N'oubliez pas les paroles depuis 2007 sur France 2."
     },
     {
       "q": "Quel jeu humoristique français est associé à Alain Chabat ?",
@@ -596,7 +655,8 @@
         "Burger Quiz",
         "La Carte aux trésors"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le Burger Quiz a été créé par Alain Chabat en 2001 et relancé en 2018."
     },
     {
       "q": "Quel programme français met des célébrités sous des costumes pour chanter ?",
@@ -606,7 +666,8 @@
         "Nouvelle Star",
         "Mask Singer"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Mask Singer est inspiré d'une émission sud-coréenne ; il faut deviner qui se cache sous le costume."
     },
     {
       "q": "Quel groupe suédois a gagné l'Eurovision avec Waterloo ?",
@@ -616,7 +677,8 @@
         "The Beatles",
         "Daft Punk"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "ABBA a gagné l'Eurovision 1974 avec Waterloo, ce qui a lancé sa carrière mondiale."
     },
     {
       "q": "Quel duo français est connu pour les casques de robots et la musique électronique ?",
@@ -626,7 +688,8 @@
         "Daft Punk",
         "IAM"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Daft Punk, formé par Thomas Bangalter et Guy-Manuel de Homem-Christo, s'est séparé en 2021."
     },
     {
       "q": "Quel chanteur est surnommé le Boss dans le rock américain ?",
@@ -636,7 +699,8 @@
         "David Bowie",
         "Bruce Springsteen"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Bruce Springsteen, auteur de « Born in the U.S.A. », chante avec le E Street Band."
     },
     {
       "q": "Quelle chanteuse est souvent surnommée la Queen of Pop ?",
@@ -646,7 +710,8 @@
         "Shakira",
         "Adele"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Madonna est l'artiste féminine qui a vendu le plus d'albums dans le monde."
     },
     {
       "q": "Quel artiste a popularisé Thriller et le moonwalk ?",
@@ -656,7 +721,8 @@
         "Michael Jackson",
         "Bob Marley"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Thriller (1982) est l'album le plus vendu de l'histoire de la musique."
     },
     {
       "q": "Quel groupe britannique a chanté Bohemian Rhapsody ?",
@@ -666,7 +732,8 @@
         "Muse",
         "Queen"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Bohemian Rhapsody (1975), qui dure près de 6 minutes, mêle ballade, opéra et rock."
     },
     {
       "q": "Quel groupe britannique est associé à Hey Jude et Yesterday ?",
@@ -676,7 +743,8 @@
         "Pink Floyd",
         "The Who"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les Beatles, de Liverpool, sont le groupe qui a vendu le plus de disques de l'histoire."
     },
     {
       "q": "Quelle chanteuse canadienne interprète My Heart Will Go On ?",
@@ -686,7 +754,8 @@
         "Céline Dion",
         "Avril Lavigne"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "My Heart Will Go On, chanson du film Titanic, a remporté l'Oscar de la meilleure chanson en 1998."
     },
     {
       "q": "Quel artiste belge est connu pour Alors on danse ?",
@@ -696,7 +765,8 @@
         "Maître Gims",
         "Stromae"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Stromae a connu le succès mondial avec Alors on danse en 2009."
     },
     {
       "q": "Quel groupe français est associé à L'Aventurier ?",
@@ -706,7 +776,8 @@
         "Gold",
         "Niagara"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'Aventurier (1982), hymne d'Indochine, s'inspire de Bob Morane, héros de romans d'aventures."
     },
     {
       "q": "Quel terme désigne une personne qui crée du contenu et influence une communauté en ligne ?",
@@ -716,7 +787,8 @@
         "Un influenceur",
         "Un projectionniste"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les influenceurs peuvent être rémunérés par des marques ; la loi française encadre ces pratiques depuis 2023."
     },
     {
       "q": "Comment appelle-t-on une photo prise de soi-même ?",
@@ -726,7 +798,8 @@
         "Un making-of",
         "Un selfie"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "« Selfie » a été élu mot de l'année 2013 par le dictionnaire Oxford."
     },
     {
       "q": "Quel mot désigne une courte vidéo diffusée avant la sortie d'un film ?",
@@ -736,7 +809,8 @@
         "Un doublage",
         "Un jingle"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La bande-annonce était autrefois diffusée après le film, d'où son nom anglais « trailer »."
     },
     {
       "q": "Comment appelle-t-on la scène courte qui apparaît parfois après le générique d'un film ?",
@@ -746,7 +820,8 @@
         "Une scène post-générique",
         "Un prime time"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les films Marvel ont popularisé les scènes post-génériques, qui annoncent souvent la suite."
     },
     {
       "q": "Quel métier consiste à prêter sa voix à un personnage dans une autre langue ?",
@@ -756,17 +831,19 @@
         "Accessoiriste",
         "Comédien de doublage"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le doublage consiste à enregistrer en studio des voix synchronisées sur les lèvres des acteurs."
     },
     {
-      "q": "Quel métier choisit les angles et mouvements de caméra pendant un tournage ?",
+      "q": "Quel métier dirige les acteurs et décide de la mise en scène d'un film ?",
       "choices": [
         "Le spectateur",
         "Le réalisateur",
         "Le critique",
         "Le distributeur"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le réalisateur dirige les acteurs et toute l'équipe technique pendant le tournage."
     },
     {
       "q": "Quel métier assemble les séquences d'un film ou d'une émission ?",
@@ -776,7 +853,8 @@
         "Le monteur",
         "Le costumier"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le monteur choisit les meilleures prises et les assemble pour raconter l'histoire."
     },
     {
       "q": "Quel mot désigne une personne qui apparaît à l'écran sans rôle principal ?",
@@ -786,7 +864,8 @@
         "Un diffuseur",
         "Un figurant"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Les figurants donnent vie aux scènes de foule, sans texte à dire."
     },
     {
       "q": "Quel document raconte les dialogues et les scènes d'un film ?",
@@ -796,7 +875,8 @@
         "La régie",
         "Le clap"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le scénario décrit les scènes, l'action et les dialogues ; on l'écrit avant le tournage."
     },
     {
       "q": "Quel objet de tournage sert à synchroniser image et son au début d'une prise ?",
@@ -806,7 +886,8 @@
         "Le clap",
         "La bobine de laine"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le claquement du clap crée un repère sonore et visuel pour caler l'image et le son au montage."
     },
     {
       "q": "Quel genre de média publie souvent des articles d'enquête et d'information ?",
@@ -816,7 +897,8 @@
         "Le cosplay",
         "La presse"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La presse comprend les journaux et magazines, imprimés ou en ligne."
     },
     {
       "q": "Quel format audio à épisodes s'écoute en streaming ou en téléchargement ?",
@@ -826,7 +908,8 @@
         "Un roman-photo",
         "Un télétexte"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le mot podcast vient de la contraction d'« iPod » et de « broadcast » (diffusion)."
     },
     {
       "q": "Quel terme désigne une information fausse diffusée comme si elle était vraie ?",
@@ -836,7 +919,8 @@
         "Une fake news",
         "Un prime"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "On dit aussi « infox » ou « fausse information » ; il faut vérifier la source."
     },
     {
       "q": "Quel mot désigne le fait de révéler un élément important d'une intrigue ?",
@@ -846,7 +930,8 @@
         "Scroller",
         "Spoiler"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "En français, on recommande « divulgâcher », mélange de « divulguer » et « gâcher »."
     },
     {
       "q": "Quel terme désigne une publication sponsorisée par une marque ?",
@@ -856,7 +941,8 @@
         "Un tournage pirate",
         "Un doublage muet"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "En France, un influenceur doit indiquer clairement quand une publication est une collaboration commerciale."
     },
     {
       "q": "Quel mot désigne une diffusion en direct sur Internet ?",
@@ -866,7 +952,8 @@
         "Un live",
         "Un magazine papier"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Un live permet de réagir en direct avec le public grâce au chat."
     },
     {
       "q": "Quel mot désigne le visionnage d'un programme après sa diffusion ?",
@@ -876,7 +963,8 @@
         "Le plateau",
         "Le replay"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le replay permet de revoir un programme quelques jours après sa diffusion."
     },
     {
       "q": "Quel horaire télévisuel correspond généralement au début de soirée à forte audience ?",
@@ -886,7 +974,8 @@
         "La nuit blanche",
         "Le flash météo"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "En France, le prime time commence vers 21 h ; c'est la tranche horaire la plus regardée."
     },
     {
       "q": "Quel terme désigne l'ensemble des personnes qui regardent ou écoutent un média ?",
@@ -896,7 +985,8 @@
         "L'audience",
         "Le script"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "L'audience télévisée est mesurée en France par Médiamétrie."
     },
     {
       "q": "Quel mot désigne le choix des acteurs pour un film ou une émission ?",
@@ -906,7 +996,8 @@
         "Le mixage",
         "Le casting"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le directeur de casting organise les auditions pour trouver les acteurs."
     },
     {
       "q": "Quel mot désigne un extrait drôle raté pendant un tournage ?",
@@ -916,7 +1007,8 @@
         "Un documentaire",
         "Un communiqué"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les bêtisiers de fin d'année rassemblent les fous rires et les erreurs des tournages."
     },
     {
       "q": "Quel terme désigne une série dérivée d'une série ou d'un film existant ?",
@@ -926,7 +1018,8 @@
         "Un spin-off",
         "Un plateau"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Better Call Saul est un spin-off de Breaking Bad ; Joey a eu le sien après Friends."
     },
     {
       "q": "Quelle émission française culte faisait souvent dire 'C'est mon dernier mot' ?",
@@ -936,7 +1029,8 @@
         "Intervilles",
         "Qui veut gagner des millions ?"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Jean-Pierre Foucault a présenté Qui veut gagner des millions ? à partir de 2000 sur TF1."
     },
     {
       "q": "Quel animateur français est associé à N'oubliez pas les paroles ?",
@@ -946,7 +1040,8 @@
         "Arthur",
         "Jean-Luc Reichmann"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Nagui anime aussi Taratata depuis 1993 ; il a animé N'oubliez pas les paroles à partir de 2007."
     },
     {
       "q": "Quel animateur est longtemps associé à Questions pour un champion ?",
@@ -956,7 +1051,8 @@
         "Julien Lepers",
         "Camille Combal"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Julien Lepers a présenté Questions pour un champion de 1988 à 2016."
     },
     {
       "q": "Quel présentateur est associé à Koh-Lanta depuis de nombreuses années ?",
@@ -966,7 +1062,8 @@
         "Jean-Pierre Foucault",
         "Denis Brogniart"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Denis Brogniart présente Koh-Lanta depuis 2002 ; ses « Ah ! » sont devenus cultes."
     },
     {
       "q": "Quelle chaîne française est historiquement associée à des documentaires et à la culture européenne ?",
@@ -976,7 +1073,8 @@
         "TMC",
         "Gulli"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Arte, chaîne franco-allemande, a été créée en 1991."
     },
     {
       "q": "Quelle chaîne française cible particulièrement les enfants et la famille ?",
@@ -986,7 +1084,8 @@
         "Gulli",
         "Public Sénat"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Gulli, lancée en 2005, appartient au groupe M6."
     },
     {
       "q": "Quel jeu vidéo est souvent associé aux blocs, à la construction et aux creepers ?",
@@ -996,7 +1095,8 @@
         "Animal Crossing",
         "Minecraft"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Minecraft est le jeu vidéo le plus vendu de l'histoire, avec plus de 300 millions d'exemplaires."
     },
     {
       "q": "Quel jeu vidéo a popularisé le mode battle royale avec construction ?",
@@ -1006,7 +1106,8 @@
         "Mario Kart",
         "The Sims"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Fortnite, d'Epic Games, a popularisé le battle royale en 2017 avec un mode gratuit."
     }
   ]
 }

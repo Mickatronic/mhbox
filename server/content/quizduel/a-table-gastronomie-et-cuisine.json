@@ -1,5 +1,6 @@
 {
   "name": "À table ! (gastronomie et cuisine)",
+  "icon": "🍽️",
   "tags": [
     "cuisine",
     "thème",
@@ -17,7 +18,8 @@
         "Le Camembert",
         "Le Reblochon"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La tartiflette, inventée dans les années 1980 pour promouvoir le reblochon, associe pommes de terre, lardons et oignons."
     },
     {
       "q": "Dans la véritable recette italienne de la sauce Carbonara, quel ingrédient français est un ABSOLU sacrilège ?",
@@ -27,7 +29,8 @@
         "Le poivre noir",
         "Les œufs"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La vraie carbonara romaine se fait avec jaunes d'œufs, pecorino, guanciale et poivre : pas de crème."
     },
     {
       "q": "Quelle spécialité lilloise et du Nord se compose de pain, jambon, cheddar fondu et bière, le tout gratiné au four ?",
@@ -37,17 +40,19 @@
         "Le Potjevleesch",
         "La Tarte au Maroilles"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le welsh vient du pays de Galles mais il est devenu une spécialité des estaminets du Nord."
     },
     {
-      "q": "Quel est le légume principal qui compose la soupe traditionnelle marseillaise appelée la Bouillabaisse ?",
+      "q": "Quelle spécialité marseillaise est une soupe de poissons de roche servie avec de la rouille et des croûtons ?",
       "choices": [
-        "Des poireaux",
-        "Des carottes",
-        "Il n'y en a pas, c'est une soupe de poissons !",
-        "Des courgettes"
+        "La bouillabaisse",
+        "La ratatouille",
+        "La pissaladière",
+        "La tapenade"
       ],
-      "correct": 2
+      "correct": 0,
+      "explication": "La bouillabaisse, plat de pêcheurs marseillais, se sert en deux temps : le bouillon, puis les poissons."
     },
     {
       "q": "Quelle différence majeure y a-t-il entre une crêpe bretonne et une galette de sarrasin ?",
@@ -57,7 +62,8 @@
         "La cuisson à l'eau",
         "La farine (blé noir pour la galette, froment pour la crêpe)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La galette de sarrasin (blé noir) est salée ; la crêpe de froment est plutôt sucrée."
     },
     {
       "q": "Dans quel plat alsacien traditionnel trouve-t-on du chou fermenté accompagné de saucisses et de lard ?",
@@ -67,7 +73,8 @@
         "La Choucroute garnie",
         "Spätzle"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La choucroute garnie associe chou fermenté, saucisses de Strasbourg, lard et pommes de terre."
     },
     {
       "q": "Comment appelle-t-on la fameuse sauce piquante rouge souvent servie avec le couscous ?",
@@ -77,7 +84,8 @@
         "La Harissa",
         "La Sriracha"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La harissa, pâte de piments rouges, vient du Maghreb, surtout de Tunisie."
     },
     {
       "q": "Quel fruit sec est l'ingrédient indispensable pour fabriquer la pâte d'amande (ou marzipan) ?",
@@ -87,7 +95,8 @@
         "La noisette",
         "La pistache"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La pâte d'amande mélange amandes en poudre et sucre ; on l'appelle aussi massepain."
     },
     {
       "q": "Quelle célèbre tarte inversée aux pommes caramélisées a été créée par erreur par deux sœurs ?",
@@ -97,7 +106,8 @@
         "La Tarte Alsacienne",
         "La Tarte Tatin aux poires"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Selon la légende, Stéphanie Tatin a renversé sa tarte aux pommes à Lamotte-Beuvron et l'a servie ainsi."
     },
     {
       "q": "Dans la fondue savoyarde traditionnelle, dans quel liquide fait-on fondre les fromages ?",
@@ -107,7 +117,8 @@
         "Du vin blanc",
         "De l'eau bouillante"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "On fait fondre les fromages (comté, beaufort, emmental) dans du vin blanc sec, souvent de Savoie."
     },
     {
       "q": "Quel est l'ingrédient principal de la pâte du houmous traditionnel ?",
@@ -117,7 +128,8 @@
         "La lentille verte",
         "Le haricot blanc"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le houmous mélange pois chiches écrasés, tahini (purée de sésame), citron et ail."
     },
     {
       "q": "Au Japon, comment appelle-t-on la petite pâte verte très piquante servie avec les sushis ?",
@@ -127,7 +139,8 @@
         "Le Wasabi",
         "La sauce Soja"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le vrai wasabi est une racine râpée ; la plupart des « wasabis » servis sont du raifort coloré."
     },
     {
       "q": "De quel pays est originaire la célèbre recette du Poulet Tikka Masala ?",
@@ -137,7 +150,8 @@
         "Inde",
         "Pakistan"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le tikka masala serait né dans un restaurant indien de Glasgow dans les années 1970 ; l'origine reste discutée."
     },
     {
       "q": "Quel fruit exotique est au cœur de la très controversée 'Pizza Hawaïenne' ?",
@@ -147,7 +161,8 @@
         "La mangue",
         "L'ananas"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La pizza hawaïenne a été inventée au Canada en 1962 par un restaurateur d'origine grecque."
     },
     {
       "q": "Quelle est la boisson gazeuse la plus vendue et consommée au monde ?",
@@ -157,7 +172,8 @@
         "Pepsi",
         "Coca-Cola"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Coca-Cola, inventé en 1886 à Atlanta, est vendu dans quasiment tous les pays du monde."
     },
     {
       "q": "Dans quel pays a été inventé le fameux dessert nommé 'Tiramisu' ?",
@@ -167,7 +183,8 @@
         "France",
         "Grèce"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le tiramisu, né en Vénétie, signifie « remonte-moi » en italien."
     },
     {
       "q": "Quel condiment mexicain à base d'avocat écrase-t-on souvent avec du citron vert et de la coriandre ?",
@@ -177,7 +194,8 @@
         "Le Pico de gallo",
         "Le Mole"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le guacamole vient des Aztèques : son nom signifie « sauce d'avocat » en nahuatl."
     },
     {
       "q": "Que signifie littéralement le mot japonais 'Ramen' ?",
@@ -187,7 +205,8 @@
         "Bol de viande",
         "Nouilles tirées / allongées"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le mot vient du chinois « lamian », des nouilles étirées à la main."
     },
     {
       "q": "D'où vient la recette originale des Churros, ces bâtonnets de pâte friture saupoudrés de sucre ?",
@@ -197,7 +216,8 @@
         "Espagne",
         "Mexique"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les churros espagnols se dégustent souvent au petit-déjeuner, trempés dans un chocolat chaud épais."
     },
     {
       "q": "Quel sandwich grec ou turc se compose de viande grillée sur broche verticale servie dans un pain pita ?",
@@ -207,7 +227,8 @@
         "Le Taco",
         "Le Falafel"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le döner kebab turc et le gyros grec sont deux cousins de viande rôtie sur broche verticale."
     },
     {
       "q": "Quelle est l'épice la plus chère au monde au kilo, récoltée à la main sur une fleur de crocus ?",
@@ -217,7 +238,8 @@
         "Le Safran",
         "Le Clou de girofle"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Il faut environ 150 000 fleurs pour obtenir un kilo de safran : chaque pistil est cueilli à la main."
     },
     {
       "q": "Quelle plante herbacée donne sa saveur caractéristique au pesto alla genovese italien ?",
@@ -227,7 +249,8 @@
         "La Menthe",
         "L'Estragon"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le pesto genovese associe basilic, pignons, ail, parmesan, pecorino et huile d'olive."
     },
     {
       "q": "Quel ingrédient magique permet de faire lever la pâte à pain ou la pâte à brioche ?",
@@ -237,7 +260,8 @@
         "Le sucre glace",
         "Le bicarbonate seul"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La levure est un champignon microscopique qui produit du gaz carbonique en fermentant : la pâte gonfle."
     },
     {
       "q": "Quel agrume jaune est indispensable pour éviter que les pommes ou les avocats ne noircissent à l'air ?",
@@ -247,7 +271,8 @@
         "La Clémentine",
         "Le Pamplemousse"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'acide du citron ralentit l'oxydation qui fait brunir la chair des fruits coupés."
     },
     {
       "q": "De quel fruit provient la vanille sous forme de gousse séchée ?",
@@ -257,7 +282,8 @@
         "D'un palmier",
         "D'un baobab"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La gousse de vanille est le fruit d'une orchidée originaire du Mexique, pollinisée à la main ailleurs."
     },
     {
       "q": "Dans la confection des pâtes à choux, quel ingrédient permet de faire gonfler la pâte au four ?",
@@ -267,7 +293,8 @@
         "La levure chimique",
         "La matière grasse"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Au four, l'eau de la pâte se transforme en vapeur et les œufs emprisonnent cette vapeur, d'où le gonflement."
     },
     {
       "q": "Comment appelle-t-on le champignon souterrain très précieux déterré souvent à l'aide de chiens ou de cochons ?",
@@ -277,7 +304,8 @@
         "La Girolle",
         "La Truffe"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La truffe pousse sous terre au pied de certains arbres ; la truffe noire du Périgord est la plus réputée."
     },
     {
       "q": "Quel type de sucre non raffiné possède une couleur brune et un léger goût de caramel/réglisse ?",
@@ -287,7 +315,8 @@
         "Le Sucre cristal",
         "Le Sucre candi"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La cassonade est un sucre de canne roux ; la vergeoise, elle, vient de la betterave."
     },
     {
       "q": "Quel alcool utilise-t-on traditionnellement pour flamber des crêpes Suzette ?",
@@ -297,7 +326,8 @@
         "Le Calvados",
         "Le Cognac"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les crêpes Suzette sont flambées avec une liqueur d'orange, comme le Grand Marnier ou le Cointreau."
     },
     {
       "q": "Quel est le nom de la matière grasse végétale issue de la pression des olives ?",
@@ -307,7 +337,8 @@
         "L'Huile de tournesol",
         "La Margarine"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'huile d'olive vierge extra s'obtient par simple pression mécanique, sans chauffage."
     },
     {
       "q": "Quel petit gâteau bordelais au cœur tendre et à la croûte caramélisée est parfumé au rhum et à la vanille ?",
@@ -317,7 +348,8 @@
         "Le Financier",
         "Le Madeleine"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le cannelé bordelais cuit dans des moules cannelés en cuivre beurrés, souvent avec de la cire d'abeille."
     },
     {
       "q": "Comment appelle-t-on la meringue italienne pochée servie sur une crème anglaise ?",
@@ -327,7 +359,8 @@
         "Le Bavarois",
         "La Pavlova"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'île flottante se compose de blancs en neige pochés posés sur une crème anglaise, nappés de caramel."
     },
     {
       "q": "Quel biscuit à la cuillère trempé dans le café est la base du Tiramisu ?",
@@ -337,17 +370,19 @@
         "Le Petit Beurre",
         "Le Boudoir / Biscuit cuillère"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Les boudoirs, ou biscuits à la cuillère, sont imbibés de café avant d'être couverts de crème au mascarpone."
     },
     {
-      "q": "Dans une boulangerie française, quelle viennoiserie en forme de croissant est au beurre ?",
+      "q": "Selon la tradition des boulangers, comment distingue-t-on souvent un croissant au beurre d'un croissant ordinaire ?",
       "choices": [
-        "Le Pain au chocolat",
-        "La Brioche au sucre",
-        "Le Croissant courbé ou droit au beurre pur",
-        "Le Chausson aux pommes"
+        "Il est droit plutôt que courbé",
+        "Il est saupoudré de sucre",
+        "Il est deux fois plus petit",
+        "Il est fourré à la crème"
       ],
-      "correct": 2
+      "correct": 0,
+      "explication": "Selon une tradition de boulangers, le croissant au beurre est droit et le croissant ordinaire courbé."
     },
     {
       "q": "Quel gâteau traditionnel prend la forme d'une roue de vélo en hommage à une grande course cycliste ?",
@@ -357,7 +392,8 @@
         "Le Paris-Brest",
         "Le Religieuse"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le Paris-Brest a été créé en 1910 pour célébrer la course cycliste du même nom."
     },
     {
       "q": "Quel ingrédient donne la couleur rouge vif au célèbrissime gâteau américain 'Red Velvet' ?",
@@ -367,7 +403,8 @@
         "Des fraises écrasées",
         "Du piment doux"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "À l'origine, la réaction entre le cacao et le babeurre rougissait la pâte ; aujourd'hui on ajoute un colorant."
     },
     {
       "q": "Quelle petite pâtisserie ovale avec une bosse sur le dessus est indissociable de la ville de Commercy ?",
@@ -377,7 +414,8 @@
         "Le Macaron",
         "Le Financier"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "La madeleine de Commercy est célèbre ; Proust en a fait le symbole du souvenir."
     },
     {
       "q": "De quoi est composée la garniture d'une vraie Tarte au Citron Meringuée ?",
@@ -387,7 +425,8 @@
         "Mousse au citron vert",
         "Confiture de citron"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La tarte au citron meringuée associe pâte sablée, crème au citron et meringue dorée au chalumeau."
     },
     {
       "q": "De quelle région est originaire le Kouign-amann, ce gâteau dont le nom signifie 'Pain au beurre' ?",
@@ -397,7 +436,8 @@
         "La Vendée",
         "La Bretagne"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le kouign-amann vient de Douarnenez, en Bretagne : beaucoup de beurre et de sucre caramélisé."
     },
     {
       "q": "Quel parfum classique compose la pâte à tartiner Nutella à côté du cacao ?",
@@ -407,17 +447,19 @@
         "La cacahuète",
         "La noisette"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le Nutella, créé en Italie en 1964, contient environ 13 % de noisettes."
     },
     {
-      "q": "Dans l'émission 'Top Chef', quel célèbre chef cuisinier utilise souvent l'expression 'C'est de la bombe !' ou 'Gourmand croquant' ?",
+      "q": "Quel chef pâtissier est célèbre pour son expression « Gourmand, croquant ! » ?",
       "choices": [
         "Michel Sarran",
         "Paul Bocuse",
         "Cyril Lignac",
         "Philippe Etchebest"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Cyril Lignac, chef pâtissier, a popularisé « Gourmand, croquant ! » dans ses émissions de cuisine."
     },
     {
       "q": "Quel légume racine fait pleurer les cuisiniers lorsqu'on le coupe en morceaux ?",
@@ -427,17 +469,19 @@
         "Le Radis",
         "Le Poireau"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Couper l'oignon libère un gaz soufré qui irrite les yeux et provoque les larmes."
     },
     {
-      "q": "Dans la chanson d'Henri Salvador, qu'est-ce qu'on mange 'quand la température monte' ?",
+      "q": "Quelle spécialité lyonnaise en forme de boudin allongé est souvent servie avec une sauce Nantua ?",
       "choices": [
-        "Une salade de tomates",
-        "Un sorbet citron",
-        "Une bonne glace (ou du chocolat)",
-        "Un melon bien frais"
+        "La quenelle",
+        "L'andouillette",
+        "Le cervelas",
+        "Le saucisson brioché"
       ],
-      "correct": 2
+      "correct": 0,
+      "explication": "La quenelle lyonnaise de brochet est souvent servie gratinée avec une sauce aux écrevisses, la sauce Nantua."
     },
     {
       "q": "Au restaurant, que signifie 'servir un plat à cloche' ?",
@@ -447,7 +491,8 @@
         "Faire sonner une cloche à l'arrivée du plat",
         "Servir sans couverts"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Servir « sous cloche » garde le plat au chaud et permet un dévoilement spectaculaire à table."
     },
     {
       "q": "Comment s'appelle le petit bonbon au réglisse noir en forme de rouleau avec une bille rouge au milieu ?",
@@ -457,7 +502,8 @@
         "Le Polka",
         "Le Dragibus"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les Rotella sont des rouleaux de réglisse Haribo enroulés autour d'un petit bonbon coloré."
     },
     {
       "q": "Dans la saga 'Harry Potter', quelle est la boisson chaude crémeuse et réconfortante bue aux Trois Balais ?",
@@ -467,7 +513,8 @@
         "La Bièraubeurre",
         "Le Thé au Dragon"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La Bièraubeurre, boisson sucrée et chaude, est servie aux Trois Balais à Pré-au-Lard."
     },
     {
       "q": "En cuisine, que signifie le terme 'Chiffonnade' ?",
@@ -477,7 +524,8 @@
         "Couper des herbes ou des feuilles de salade en fines lanières",
         "Nettoyer le plan de travail avec un chiffon"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La chiffonnade consiste à rouler les feuilles en cigare puis à les émincer finement."
     },
     {
       "q": "Quel fromage français à pâte persillée est affiné exclusivement dans les caves naturelles du mont Combalou ?",
@@ -487,7 +535,8 @@
         "Le Bleu d'Auvergne",
         "Le Gorgonzola"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le roquefort, au lait de brebis, s'affine dans les caves de Roquefort-sur-Soulzon, dans l'Aveyron."
     },
     {
       "q": "Quelle friandise belge très populaire en forme de cône violet est aromatisée au cubèbe ou à la framboise ?",
@@ -497,17 +546,19 @@
         "Le Praliné",
         "Le Speculoos"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le cuberdon, en forme de nez violet, a un cœur liquide ; on l'appelle aussi « chapeau de curé »."
     },
     {
-      "q": "Dans 'Les Bronzés font du ski', de quoi est garni le fameux crêpe de la crêperie où ils s'arrêtent ?",
+      "q": "Quelle spécialité savoyarde consiste à tremper des morceaux de pain dans un caquelon de fromage fondu ?",
       "choices": [
-        "À la confiture de fraise",
-        "Au Nutella",
-        "Au Grand Marnier",
-        "Au sucre (avec un peu de beurre)"
+        "La fondue savoyarde",
+        "La tartiflette",
+        "La raclette",
+        "La croziflette"
       ],
-      "correct": 3
+      "correct": 0,
+      "explication": "La fondue savoyarde se partage autour du caquelon ; celui qui perd son pain doit souvent payer un gage."
     },
     {
       "q": "Quel type de boisson est le Champagne ?",
@@ -517,7 +568,8 @@
         "Un liquide liquoreux",
         "Un vin effervescent (mousseux)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le champagne est un vin effervescent produit en Champagne selon une méthode de double fermentation."
     },
     {
       "q": "De quelle boisson fermentée est faite la bière ?",
@@ -527,7 +579,8 @@
         "De canne à sucre",
         "De céréales (orge/houblon) et d'eau"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La bière est faite à partir de céréales maltées (surtout d'orge), d'eau, de houblon et de levure."
     },
     {
       "q": "En Normandie, quel alcool de pomme utilise-t-on pour faire le 'Trou Normand' ?",
@@ -537,7 +590,8 @@
         "Le Kirsch",
         "L'Armagnac"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le trou normand, un petit verre de calvados au milieu du repas, est censé relancer l'appétit."
     },
     {
       "q": "Dans quelle région française produit-on le vin jaune et le fromage Comté ?",
@@ -547,7 +601,8 @@
         "La Savoie",
         "Le Périgord"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le Jura produit le vin jaune, élevé plus de six ans sous un voile de levures, et le fromage comté."
     },
     {
       "q": "Quelle boisson chaude infusée est la plus consommée au monde après l'eau ?",
@@ -557,7 +612,8 @@
         "Le Café",
         "La Mate"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Après l'eau, le thé est la boisson la plus bue au monde, notamment en Chine et en Inde."
     },
     {
       "q": "Quel cocktail brésilien associe le cachaça, le citron vert et le sucre de canne ?",
@@ -567,7 +623,8 @@
         "La Margarita",
         "Le Mojito"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La caïpirinha est le cocktail national du Brésil, à base de cachaça, une eau-de-vie de canne à sucre."
     },
     {
       "q": "Quelle boisson rafraîchissante mexicaine est préparée à base de riz, de cannelle et de vanille ?",
@@ -577,7 +634,8 @@
         "Le Tepache",
         "La Michelada"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "L'horchata mexicaine est faite de riz ; en Espagne, on la prépare avec du souchet."
     },
     {
       "q": "Quel fromage grec traditionnel fabriqué à partir de lait de brebis ou chèvre est parfait dans la salade grecque ?",
@@ -587,7 +645,8 @@
         "La Mozzarella",
         "Le Ricotta"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La feta est une AOP grecque, fabriquée avec du lait de brebis, parfois mélangé à du lait de chèvre."
     },
     {
       "q": "Quel fromage italien crémeux en forme de bille est préparé à base de lait de bufflonne ?",
@@ -597,7 +656,8 @@
         "Le Mascarpone",
         "La Mozzarella di Bufala"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La mozzarella di bufala campana est fabriquée en Campanie avec du lait de bufflonne."
     },
     {
       "q": "Comment appelle-t-on le mélange de vin rouge et de limonade très populaire en Espagne l'été ?",
@@ -607,7 +667,8 @@
         "Le Rebujito",
         "Le Tinto de Verano"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le tinto de verano, « rouge d'été », est plus léger et plus simple que la sangria."
     },
     {
       "q": "Quel plat d'origine suisse consiste à racler du fromage fondu directement sur des pommes de terre ?",
@@ -617,7 +678,8 @@
         "La Tartiflette",
         "La Raclette"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La raclette vient du Valais, en Suisse : on racle le fromage fondu au fur et à mesure."
     },
     {
       "q": "Dans un vrai Hamburger américain classique, quelle viande utilise-t-on pour le 'patty' ?",
@@ -627,7 +689,8 @@
         "Du poulet pané",
         "De l'agneau"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le steak haché (patty) de bœuf est grillé, puis glissé dans un pain rond avec garnitures et sauces."
     },
     {
       "q": "Quel plat québécois très gourmand associe des frites, du fromage en grain ('qui couine') et de la sauce brune ?",
@@ -637,7 +700,8 @@
         "La Tourtière",
         "Les Queues de castor"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La poutine est née dans le Québec rural des années 1950 ; le fromage en grains couine sous la dent."
     },
     {
       "q": "Quel pain rond avec un trou au milieu, poché puis cuit au four, sert souvent de sandwich à New York ?",
@@ -647,7 +711,8 @@
         "Le Muffin",
         "Le Donut"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le bagel, apporté par les immigrés juifs d'Europe de l'Est, est poché dans l'eau avant cuisson."
     },
     {
       "q": "De quoi est composée la garniture d'un Taco mexicain traditionnel ?",
@@ -657,7 +722,8 @@
         "De viande, d'oignons et de coriandre dans une petite tortilla souple",
         "De fromage fondu uniquement"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le taco traditionnel est une petite tortilla de maïs garnie, souvent de viande, d'oignon et de coriandre."
     },
     {
       "q": "Quel est l'ingrédient phare des falafels, ces boulettes frites du Moyen-Orient ?",
@@ -667,7 +733,8 @@
         "La viande hachée",
         "La pomme de terre"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les falafels sont faits de pois chiches ou de fèves mixés avec des herbes et des épices, puis frits."
     },
     {
       "q": "Quelle petite bouchée espagnole servie au bar accompagne traditionnellement un verre de vin ou une bière ?",
@@ -677,7 +744,8 @@
         "La Tapas",
         "Le Dim Sum"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les tapas, petites portions à partager, accompagnent l'apéritif dans les bars espagnols."
     },
     {
       "q": "Dans la street-food anglaise, quel poisson blanc est le plus souvent utilisé pour le 'Fish and Chips' ?",
@@ -687,7 +755,8 @@
         "Le Cabillaud (ou Églefin)",
         "La Truite"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le fish and chips utilise surtout du cabillaud ou de l'églefin, frit dans une pâte à la bière."
     },
     {
       "q": "Quel est le nom du sandwich parisien chaud composé de pain de mie, jambon, fromage fondu et un œuf au plat dessus ?",
@@ -697,7 +766,8 @@
         "Le Panini",
         "Le Croque-Monsieur"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le croque-madame est un croque-monsieur surmonté d'un œuf au plat, qui rappelle un chapeau."
     },
     {
       "q": "Quelle pâte italienne en forme de petits rubans larges est souvent associée à la sauce bolognaise ?",
@@ -707,7 +777,8 @@
         "Les Coquillettes",
         "Les Penne Rigate"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Les tagliatelles sont la pâte traditionnelle du ragù à Bologne, plutôt que les spaghettis."
     },
     {
       "q": "Botaniquement parlant, la tomate est-elle un fruit ou un légume ?",
@@ -717,7 +788,8 @@
         "Un fruit (car elle provient d'une fleur et contient des graines)",
         "Une herbe"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La tomate vient d'une fleur et contient des graines : c'est un fruit pour les botanistes."
     },
     {
       "q": "Quel fruit d'été à la chair rouge et très désaltérante est composé à plus de 90% d'eau ?",
@@ -727,7 +799,8 @@
         "Le Melon",
         "La Prune"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La pastèque contient environ 92 % d'eau, idéale pour se désaltérer en été."
     },
     {
       "q": "Quel agrume vert très acide est l'ingrédient principal de la tarte 'Key Lime Pie' Florida ?",
@@ -737,7 +810,8 @@
         "Le Citron vert (Lime)",
         "Le Yuzu"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La key lime pie de Floride est faite avec des petits citrons verts des Keys et du lait concentré sucré."
     },
     {
       "q": "Comment appelle-t-on le fruit du chêne qu'adore grignoter l'écureuil ?",
@@ -747,7 +821,8 @@
         "Le Gland",
         "La Châtaigne"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le gland, fruit du chêne, est une réserve de nourriture que l'écureuil enterre pour l'hiver."
     },
     {
       "q": "Quel fruit sec est la base principale du praliné et de la pâte Nutella ?",
@@ -757,7 +832,8 @@
         "La Noix de Grenoble",
         "La Pistache"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le praliné mélange noisettes ou amandes caramélisées puis broyées."
     },
     {
       "q": "Quelle petite baie noire ou rouge pousse sur les ronces dans les chemins sauvages ?",
@@ -767,7 +843,8 @@
         "La Myrtille",
         "Le Cassis"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La mûre pousse sur la ronce ; il ne faut pas la confondre avec la mûre du mûrier."
     },
     {
       "q": "Quel légume vert en forme de petits arbres adoré (ou détesté) des enfants se mange souvent cuit à la vapeur ?",
@@ -777,7 +854,8 @@
         "Le Chou-fleur",
         "Le Brocoli"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le brocoli est un chou dont on mange les bouquets de fleurs encore en boutons."
     },
     {
       "q": "Quelle racine orange très sucrée est le légume préféré de Bugs Bunny ?",
@@ -787,7 +865,8 @@
         "Le Radis rouge",
         "Le Panai"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Bugs Bunny croque toujours une carotte en demandant « Quoi de neuf, docteur ? »."
     },
     {
       "q": "Quel agrume japonais très tendance a un goût situé entre le citron, la mandarine et le pamplemousse ?",
@@ -797,7 +876,8 @@
         "Le Kumquat",
         "Le Yuzu"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le yuzu est un agrume d'Asie de l'Est très utilisé dans la cuisine japonaise et en pâtisserie."
     },
     {
       "q": "Quel fruit poilu à la chair verte d'origine chinoise est devenu le symbole de la Nouvelle-Zélande ?",
@@ -807,7 +887,8 @@
         "La Dragon fruit",
         "Le Fruit de la passion"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le kiwi, originaire de Chine, a été rebaptisé ainsi par les Néo-Zélandais, en référence à leur oiseau national."
     },
     {
       "q": "Ustensile de cuisine : comment s'appelle le grand fouet ou le grand bol servant à monter des blancs en neige ?",
@@ -817,7 +898,8 @@
         "Une écumoire",
         "Un chinois"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le cul-de-poule est un bol à fond arrondi qui facilite le travail au fouet."
     },
     {
       "q": "Que signifie le verbe 'Blanchir' des légumes en cuisine ?",
@@ -827,7 +909,8 @@
         "Les saupoudrer de farine blanche",
         "Les plonger quelques minutes dans de l'eau bouillante puis glacée"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Blanchir des légumes les cuit légèrement ; le passage dans l'eau glacée fixe leur couleur."
     },
     {
       "q": "Quel ustensile souple en silicone sert à racler parfaitement le fond des récipients ?",
@@ -837,7 +920,8 @@
         "La Maryse (ou spatule)",
         "Le Russe"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "La maryse doit son nom, selon la tradition, à la femme de son inventeur."
     },
     {
       "q": "En pâtisserie, que veut dire 'chemiser' un moule ?",
@@ -847,7 +931,8 @@
         "Le recouvrir d'un torchon propre",
         "Recouvrir les parois de beurre et farine (ou papier cuisson)"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Chemiser un moule évite que la préparation colle et facilite le démoulage."
     },
     {
       "q": "Comment s'appelle la passoire très fine en forme de cône utilisée pour filtrer les sauces ?",
@@ -857,7 +942,8 @@
         "Un Mandoline",
         "Un Chinois"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le chinois doit son nom à sa forme conique, rappelant un chapeau chinois traditionnel."
     },
     {
       "q": "Quel ustensile muni d'une lame très tranchante permet de couper les légumes en rondelles ultrafines ?",
@@ -867,7 +953,8 @@
         "Le Zesteur",
         "Le Hachoir"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La mandoline tranche des légumes très fins et réguliers ; attention aux doigts !"
     },
     {
       "q": "En cuisine professionnelle, comment s'appelle la personne responsable des desserts et douceurs ?",
@@ -877,7 +964,8 @@
         "Le Saucier",
         "Le Garde-manger"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le chef pâtissier dirige la partie desserts de la brigade de cuisine."
     },
     {
       "q": "Quelle méthode de cuisson consiste à faire cuire un aliment enfermé dans du papier cuisson au four ?",
@@ -887,7 +975,8 @@
         "La cuisson au Bain-marie",
         "La cuisson à l'Étouffée"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "En papillote, l'aliment cuit à la vapeur dans son propre jus, sans matière grasse ajoutée."
     },
     {
       "q": "Quel nom porte la cuisson lente d'un aliment dans de la graisse chaude (comme le canard) ?",
@@ -897,7 +986,8 @@
         "Le Rôti",
         "Le Confit"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le confit de canard cuit longuement dans sa graisse, une ancienne méthode de conservation du Sud-Ouest."
     },
     {
       "q": "Comment appelle-t-on le mélange égal de beurre fondu et de farine qui sert de base à la Béchamel ?",
@@ -907,7 +997,8 @@
         "Un Roux",
         "Un Sablage"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Le roux blanc (beurre et farine cuits ensemble) épaissit le lait de la béchamel."
     },
     {
       "q": "Quel est le pourcentage minimal de cacao requis pour qu'un chocolat soit qualifié de 'Chocolat Noir' en Europe ?",
@@ -917,7 +1008,8 @@
         "20%",
         "35%"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "En Europe, un chocolat doit contenir au moins 35 % de cacao ; les chocolats noirs vendus en ont souvent 50 à 70 %."
     },
     {
       "q": "De quelle fève provient le chocolat après fermentation et torréfaction ?",
@@ -927,7 +1019,8 @@
         "La fève de Cacao",
         "Le grain de Café"
       ],
-      "correct": 2
+      "correct": 2,
+      "explication": "Les fèves de cacao, tirées des cabosses du cacaoyer, sont fermentées, séchées puis torréfiées."
     },
     {
       "q": "Quel bonbon français très célèbre est la spécialité culinaire emblématique de la ville de Montélimar ?",
@@ -937,7 +1030,8 @@
         "Le Calisson",
         "La Bêtise"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le nougat de Montélimar contient du miel de lavande et au moins 30 % d'amandes."
     },
     {
       "q": "De quelle ville provençale le 'Calisson', cette gourmandise à base de melon confit et d'amandes, est-il la spécialité ?",
@@ -947,7 +1041,8 @@
         "Marseille",
         "Aix-en-Provence"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Le calisson d'Aix associe pâte d'amande et melon confit, recouverte d'un glaçage blanc."
     },
     {
       "q": "Quel est le parfum traditionnel des bonbons 'Bêtises de Cambrai' ?",
@@ -957,17 +1052,19 @@
         "La Fraise",
         "Le Citron"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Selon la légende, la bêtise de Cambrai est née d'une erreur d'un apprenti confiseur au XIXe siècle."
     },
     {
-      "q": "Quel dessert fondant d'origine britannique se compose d'une génoise, de caramel et de tranches de banane ?",
+      "q": "Quel dessert britannique se compose d'une base de biscuits, de caramel au lait concentré, de bananes et de crème fouettée ?",
       "choices": [
         "Le Carrot Cake",
         "Le Banoffee Pie",
         "Le Cheesecake",
         "Le Crumble"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le banoffee pie, créé en Angleterre dans les années 1970, doit son nom à banana et toffee."
     },
     {
       "q": "Quel gâteau au fromage blanc ou mascarpone sur un lit de biscuits concassés est le roi des desserts à New York ?",
@@ -977,7 +1074,8 @@
         "Le Cupcake",
         "Le Carrot Cake"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le cheesecake new-yorkais se fait avec du fromage frais à tartiner sur un fond de biscuits écrasés."
     },
     {
       "q": "Quel petit gâteau individuel américain est surmonté d'un glaçage crémeux et souvent décoré de billes colorées ?",
@@ -987,7 +1085,8 @@
         "Le Muffin",
         "Le Donut"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le cupcake est un gâteau individuel cuit dans une caissette en papier, surmonté d'un glaçage."
     },
     {
       "q": "Quelle confiserie en fil de sucre coloré vendue dans les fêtes foraines ressemble à un nuage rose ?",
@@ -997,7 +1096,8 @@
         "Le Chichi",
         "La Barbe à papa"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La barbe à papa est du sucre fondu projeté en fils très fins par une machine qui tourne."
     },
     {
       "q": "Quel fruit d'amour caramélisé et planté sur un bâtonnet trouve-t-on traditionnellement sur les foires ?",
@@ -1007,17 +1107,19 @@
         "La Poire au chocolat",
         "La Pomme d'amour"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La pomme d'amour est enrobée d'un caramel rouge et croquant, un classique des fêtes foraines."
     },
     {
-      "q": "Quel dessert traditionnel d'Aquitaine est composé d'une fine pâte briochée fourrée de crème chiboust ou diplomate ?",
+      "q": "Quel dessert né à Saint-Tropez se compose d'une brioche coupée en deux et garnie de crème ?",
       "choices": [
         "Le Gâteau Basque",
         "La Tarte Tropézienne",
         "La Tropézienne",
         "Le Tourteau Fromagé"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La tarte tropézienne a été créée à Saint-Tropez par un pâtissier ; Brigitte Bardot lui aurait donné son nom."
     },
     {
       "q": "Dans 'Ratatouille', quel plat modeste de légumes du soleil fait verser une larme de nostalgie au critique Anton Ego ?",
@@ -1027,7 +1129,8 @@
         "La Tian de légumes",
         "La Piperade"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Anton Ego goûte la ratatouille de Rémy et se retrouve plongé dans un souvenir d'enfance."
     },
     {
       "q": "Quelle sauce préparée à base d'huile, de jaune d'œuf et de moutarde est l'alliée incontournable des frites ?",
@@ -1037,7 +1140,8 @@
         "La Hollandaise",
         "La Mayonnaise"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "La mayonnaise est une émulsion : l'huile se disperse en fines gouttes grâce au jaune d'œuf."
     },
     {
       "q": "Quel pain plat traditionnel de la cuisine indienne est souvent cuit contre les parois d'un four tandoor et garni de fromage ?",
@@ -1047,7 +1151,8 @@
         "La Paratha",
         "Le Chapati"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le naan cuit en quelques minutes collé contre les parois brûlantes du four tandoor."
     },
     {
       "q": "Quel légume vert à feuilles est célèbre pour être le plat préféré de Popeye le marin ?",
@@ -1057,7 +1162,8 @@
         "Le Cresson",
         "L'Épinard"
       ],
-      "correct": 3
+      "correct": 3,
+      "explication": "Popeye avale ses épinards en boîte pour devenir surpuissant ; le dessin animé a dopé les ventes aux États-Unis."
     }
   ]
 }

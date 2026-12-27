@@ -26,12 +26,29 @@ function arrangeChoices(q) {
   return { ...q, choices: order.map((i) => q.choices[i]), correct: q.correct.map((c) => order.indexOf(c)).sort((a, b) => a - b) };
 }
 
+// Icône d'un thème : champ "icon" du paquet, sinon devinée d'après le nom.
+const ICON_GUESSES = [
+  [/oc[ée]an|mer\b|mers\b/i, '🌊'], [/espace|ciel|astro/i, '🪐'], [/cin[ée]ma|film|7e art/i, '🎬'],
+  [/manga|animation/i, '🍙'], [/bd|cartoon/i, '💬'], [/jeu.?vid[ée]o|console/i, '🎮'],
+  [/soci[ée]t[ée]|casse/i, '🎲'], [/histoire|si[èe]cle/i, '🏛️'], [/g[ée]o|voyage|destination|monde/i, '🧭'],
+  [/sport/i, '🏅'], [/musique/i, '🎵'], [/cuisine|gastro|table/i, '🍽️'], [/faune|flore|nature|environnement/i, '🌿'],
+  [/science|labo/i, '🧪'], [/techno|futur/i, '🤖'], [/art/i, '🎨'], [/litt[ée]rature|lettres/i, '📚'],
+  [/langue|expression/i, '🗣️'], [/mythe|l[ée]gende/i, '🐉'], [/droit|justice/i, '⚖️'], [/[ée]conomie|entreprise/i, '💼'],
+  [/politique/i, '🏛️'], [/tv|s[ée]rie|m[ée]dia/i, '📺'], [/corps|[âa]me|sant[ée]/i, '🫀'], [/cerveau|intelligence/i, '🧠'],
+  [/croyance|superstition/i, '🔮'], [/insolite|humour/i, '🤪'], [/actualit[ée]|21e/i, '📰'],
+];
+function themeIcon(pack) {
+  if (pack.data && typeof pack.data.icon === 'string' && pack.data.icon.trim()) return pack.data.icon.trim().slice(0, 8);
+  const hit = ICON_GUESSES.find(([re]) => re.test(pack.name));
+  return hit ? hit[1] : '❓';
+}
+
 // Chaque paquet de contenu Quiz Duel = un THÈME jouable.
 function loadThemes(packNames) {
   const packs = loadPacks('quizduel');
   const filtered = packNames && packNames.length ? packs.filter(p => packNames.includes(p.name)) : packs;
   const source = filtered.length ? filtered : packs;
-  return source.map(p => ({ name: p.name, file: p.file, questions: validQuestions(p) })).filter(t => t.questions.length);
+  return source.map(p => ({ name: p.name, file: p.file, icon: themeIcon(p), questions: validQuestions(p) })).filter(t => t.questions.length);
 }
 
 // Parmi plusieurs candidats ex aequo, on tire au sort (sinon c'est toujours le même qui est désigné).
@@ -61,6 +78,13 @@ function start(room, io, config = {}) {
     speedScoring: config.speedScoring !== false,
     // Vote 👍/👎 des joueurs sur chaque question, pendant la correction (option de l'hôte).
     questionVotes: !!config.questionVotes,
+    // Pilotage automatique (par défaut) : correction, podium et manches s'enchaînent sans l'hôte.
+    autoMode: config.autoMode !== false,
+    revealSeconds: Math.min(60, Math.max(3, parseInt(config.revealSeconds, 10) || 10)),
+    podiumSeconds: Math.min(60, Math.max(3, parseInt(config.podiumSeconds, 10) || 10)),
+    teamsSeconds: 12,
+    paused: false,
+    pending: null, // prochaine étape automatique : { fn, ms, at }
     votes: new Map(),
     pickSeconds: Math.max(5, config.pickSeconds || 15),
     draftSeconds: Math.max(10, config.draftSeconds || 30),
@@ -99,12 +123,45 @@ function start(room, io, config = {}) {
   }
 }
 
+// --- Pilotage automatique : la prochaine étape est programmée, l'hôte peut mettre en pause ---
+function autoNext(room, io, seconds, fn) {
+  const gs = room.gameState;
+  gs.pending = null;
+  if (!gs.autoMode) return null;
+  const ms = seconds * 1000;
+  gs.pending = { fn, ms };
+  if (gs.paused) return null;
+  gs.pending.at = Date.now() + ms;
+  scheduleTimer(gs, ms, () => { gs.pending = null; fn(); });
+  return gs.pending.at;
+}
+
+function setPaused(room, io, paused) {
+  const gs = room.gameState;
+  if (!gs.autoMode || gs.paused === paused) return;
+  gs.paused = paused;
+  let at = null;
+  // La pause ne fige que l'enchaînement automatique, pas le chrono d'une question en cours.
+  if (paused) { if (gs.pending) clearTimer(gs); }
+  else if (gs.pending) {
+    const { fn, ms } = gs.pending;
+    gs.pending.at = at = Date.now() + ms;
+    scheduleTimer(gs, ms, () => { gs.pending = null; fn(); });
+  }
+  io.to(room.hostRoom()).emit('game:update', { type: 'quizduel', kind: 'paused', paused, nextAt: at });
+}
+
+function themeIcons(gs) {
+  return Object.fromEntries(gs.themes.map(t => [t.name, t.icon]));
+}
+
 // --- Formation des équipes (mode équipe uniquement) ---
 function broadcastTeams(room, io) {
   const gs = room.gameState;
   gs.phase = 'teams';
+  const nextAt = autoNext(room, io, gs.teamsSeconds, () => { if (gs.phase === 'teams') startDraft(room, io); });
   room.activate(io, {
-    type: 'quizduel', phase: 'teams',
+    type: 'quizduel', phase: 'teams', autoMode: gs.autoMode, nextAt, paused: gs.paused,
     teams: gs.teams.map(t => ({ id: t.id, name: t.name, members: t.memberIds.map(id => room.players.get(id)?.name) }))
   });
 }
@@ -122,10 +179,11 @@ function startDraft(room, io) {
     return;
   }
   gs.phase = 'draft';
+  gs.pending = null;
   gs.deadline = Date.now() + gs.draftSeconds * 1000;
   room.activate(io, {
     type: 'quizduel', phase: 'draft', themesPerPlayer: gs.themesPerPlayer,
-    allThemes: gs.themes.map(t => t.name), deadline: gs.deadline,
+    allThemes: gs.themes.map(t => t.name), icons: themeIcons(gs), deadline: gs.deadline,
     teamMode: gs.teamMode
   });
   scheduleTimer(gs, gs.draftSeconds * 1000, () => finishDraft(room, io));
@@ -207,13 +265,14 @@ function startPickTurn(room, io) {
   gs.round++;
   if (gs.round > gs.totalRounds) { endMiniGame(room, io); return; }
   gs.phase = 'pick';
+  gs.pending = null;
   gs.proposedThemes = proposeThemes(gs);
   gs.deadline = Date.now() + gs.pickSeconds * 1000;
 
   const picker = pickerFor(room, gs);
   const payload = {
     type: 'quizduel', phase: 'pick', round: gs.round, totalRounds: gs.totalRounds,
-    pickerMethod: gs.pickerMethod, options: gs.proposedThemes, deadline: gs.deadline, teamMode: gs.teamMode
+    pickerMethod: gs.pickerMethod, options: gs.proposedThemes, icons: themeIcons(gs), deadline: gs.deadline, teamMode: gs.teamMode
   };
   if (gs.teamMode) {
     gs.pickerTeamId = picker;
@@ -257,6 +316,7 @@ function chooseTheme(room, io, themeName) {
 function startQuestion(room, io) {
   const gs = room.gameState;
   gs.phase = 'question';
+  gs.pending = null;
   const q = gs.currentQuestions[gs.questionIndex];
   gs.prepared = scoring.prepareQuestion(q); // vue sans la réponse + identifiants opaques (puzzle, paires)
   gs.answers = {};
@@ -267,8 +327,9 @@ function startQuestion(room, io) {
   const view = gs.prepared.view;
   room.activate(io, {
     type: 'quizduel', phase: 'question',
-    themeName: gs.chosenTheme, questionIndex: gs.questionIndex, totalQuestions: gs.currentQuestions.length,
-    round: gs.round, totalRounds: gs.totalRounds, speedScoring: gs.speedScoring,
+    themeName: gs.chosenTheme, themeIcon: (gs.themes.find(t => t.name === gs.chosenTheme) || {}).icon,
+    questionIndex: gs.questionIndex, totalQuestions: gs.currentQuestions.length,
+    round: gs.round, totalRounds: gs.totalRounds, speedScoring: gs.speedScoring, autoMode: gs.autoMode,
     // question/choices : champs historiques (QCM) ; view : la question complète selon son type
     question: view.question, choices: view.choices || null, view, deadline: gs.deadline
   });
@@ -294,16 +355,21 @@ function revealQuestion(room, io) {
     return {
       id: p.id, name: p.name,
       choice: a && Number.isInteger(a.submission.choice) ? a.submission.choice : null,
+      choices: a && Array.isArray(a.submission.choices) ? a.submission.choices : null,
       answered: !!a, answer: a ? scoring.submissionDisplay(q, secret, a.submission) : '',
       correct: isCorrect, partial: !isCorrect && points > 0, ratio, points
     };
   });
   const correctIndexes = scoring.correctChoiceIndexes(q);
+  const isLast = gs.questionIndex >= gs.currentQuestions.length - 1;
+  const nextAt = autoNext(room, io, gs.revealSeconds, () => advance(room, io));
   room.reveal(io, {
     type: 'quizduel', questionType: q.type,
     correct: correctIndexes.length ? correctIndexes[0] : null, // champ historique (QCM à une réponse)
     correctIndexes, answerDisplay: scoring.correctAnswerDisplay(q),
+    explication: q.explication || '',
     results, scores: room.leaderboard(), speedScoring: gs.speedScoring, questionVotes: gs.questionVotes,
+    autoMode: gs.autoMode, nextAt, paused: gs.paused, isLast,
     questionIndex: gs.questionIndex, totalQuestions: gs.currentQuestions.length,
     teams: gs.teamMode ? gs.teams.map(t => ({ id: t.id, name: t.name, score: t.score })) : null
   });
@@ -320,9 +386,11 @@ function showRoundResults(room, io) {
       total: p.score
     })), g => g.total);
   const teamStandings = gs.teamMode ? withRanks(gs.teams.map(t => ({ id: t.id, name: t.name, score: t.score })), t => t.score) : null;
+  const nextAt = autoNext(room, io, gs.podiumSeconds, () => { if (gs.phase === 'results') startPickTurn(room, io); });
   room.activate(io, {
     type: 'quizduel', phase: 'results', themeName: gs.chosenTheme, round: gs.round, totalRounds: gs.totalRounds,
-    gains, teams: teamStandings, speedScoring: gs.speedScoring
+    gains, teams: teamStandings, speedScoring: gs.speedScoring,
+    isFinal: gs.round >= gs.totalRounds, autoMode: gs.autoMode, nextAt, paused: gs.paused
   });
 }
 
@@ -389,6 +457,17 @@ function onPlayerAction(room, io, playerId, action, payload) {
   }
 }
 
+// Après une correction : question suivante ou podium de la manche.
+function advance(room, io) {
+  const gs = room.gameState;
+  if (gs.phase !== 'question' || gs.roundActive) return;
+  clearTimer(gs);
+  gs.pending = null;
+  gs.questionIndex++;
+  if (gs.questionIndex < gs.currentQuestions.length) startQuestion(room, io);
+  else showRoundResults(room, io);
+}
+
 function onHostAction(room, io, socket, action) {
   const gs = room.gameState;
   if (!gs) return;
@@ -396,19 +475,25 @@ function onHostAction(room, io, socket, action) {
     gs.teams = formTeams(room, gs.teamCount);
     broadcastTeams(room, io);
   } else if (action === 'confirmTeams' && gs.teamMode && gs.phase === 'teams') {
+    clearTimer(gs);
+    gs.pending = null;
     startDraft(room, io);
+  } else if (action === 'pause') {
+    setPaused(room, io, true);
+  } else if (action === 'resume') {
+    setPaused(room, io, false);
   } else if (action === 'skipPhase') {
     if (gs.phase === 'draft') finishDraft(room, io);
     else if (gs.phase === 'pick' && gs.proposedThemes.length) chooseTheme(room, io, gs.proposedThemes[Math.floor(Math.random() * gs.proposedThemes.length)]);
     else if (gs.phase === 'question') revealQuestion(room, io);
   } else if (action === 'next') {
-    gs.questionIndex++;
-    if (gs.questionIndex < gs.currentQuestions.length) startQuestion(room, io);
-    else showRoundResults(room, io);
-  } else if (action === 'nextRound') {
+    advance(room, io);
+  } else if (action === 'nextRound' && gs.phase === 'results') {
+    clearTimer(gs);
+    gs.pending = null;
     startPickTurn(room, io);
   }
 }
 
 module.exports = {
-  start, onPlayerAction, onHostAction, arrangeChoices };
+  start, onPlayerAction, onHostAction, arrangeChoices, themeIcon };

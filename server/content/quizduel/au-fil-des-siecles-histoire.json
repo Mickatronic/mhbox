@@ -1,5 +1,6 @@
 {
   "name": "Au fil des siècles (histoire)",
+  "icon": "🏰",
   "tags": [
     "histoire",
     "thème"
@@ -13,7 +14,8 @@
         "1804",
         "1815"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Le 14 juillet 1789, les Parisiens prennent la forteresse de la Bastille, symbole de l'arbitraire royal."
     },
     {
       "q": "Qui était empereur romain lors de l'éruption du Vésuve en 79 apr. J.-C. ?",
@@ -23,7 +25,8 @@
         "Auguste",
         "Claude"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Titus régnait depuis quelques mois seulement quand le Vésuve a enseveli Pompéi et Herculanum."
     },
     {
       "q": "Quel traité a mis fin à la Première Guerre mondiale ?",
@@ -33,37 +36,41 @@
         "Le traité de Rome",
         "Le traité d'Utrecht"
       ],
-      "correct": 0
+      "correct": 0,
+      "explication": "Signé le 28 juin 1919 dans la galerie des Glaces, le traité de Versailles impose de lourdes conditions à l'Allemagne."
     },
     {
-      "q": "Quel événement lance une sacrée révolution en France le 14 juillet 1789 ?",
+      "q": "Quelle reine de France, épouse de Louis XVI, est guillotinée en octobre 1793 ?",
       "choices": [
-        "Le sacre de Napoléon",
-        "La prise de la Bastille",
-        "La chute du mur de Berlin",
-        "Le traité de Versailles"
+        "Marie-Antoinette",
+        "Catherine de Médicis",
+        "Anne d'Autriche",
+        "Marie de Médicis"
       ],
-      "correct": 1
+      "correct": 0,
+      "explication": "Marie-Antoinette, jugée par le Tribunal révolutionnaire, est guillotinée le 16 octobre 1793."
     },
     {
-      "q": "Quel empereur romain règne lors de l'éruption du Vésuve en 79 ?",
+      "q": "Quel jeune pharaon est célèbre pour son tombeau presque intact découvert en 1922 ?",
       "choices": [
-        "Néron",
-        "Titus",
-        "Auguste",
-        "Claude"
+        "Toutânkhamon",
+        "Ramsès II",
+        "Khéops",
+        "Akhenaton"
       ],
-      "correct": 1
+      "correct": 0,
+      "explication": "Howard Carter a découvert la tombe de Toutânkhamon en 1922 dans la Vallée des Rois, avec son célèbre masque d'or."
     },
     {
-      "q": "Quel traité met fin à la Première Guerre mondiale avec l'Allemagne ?",
+      "q": "Quel mur, bâti vers 122 dans l'actuelle Angleterre, marquait la frontière nord de l'Empire romain ?",
       "choices": [
-        "Le traité de Rome",
-        "Le traité de Versailles",
-        "Le traité d'Utrecht",
-        "Le traité de Maastricht"
+        "Le mur d'Hadrien",
+        "Le mur de Trajan",
+        "Le mur d'Auguste",
+        "Le mur de Néron"
       ],
-      "correct": 1
+      "correct": 0,
+      "explication": "Le mur d'Hadrien traversait le nord de l'Angleterre sur environ 117 km ; ses vestiges sont classés à l'UNESCO."
     },
     {
       "q": "En quelle année Christophe Colomb arrive-t-il dans les Caraïbes ?",
@@ -73,7 +80,8 @@
         "1453",
         "1607"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le 12 octobre 1492, Christophe Colomb accoste aux Bahamas en croyant avoir atteint les Indes."
     },
     {
       "q": "Quel roi de France est surnommé le Roi-Soleil ?",
@@ -83,7 +91,8 @@
         "Henri IV",
         "Louis XVI"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Louis XIV a choisi le soleil comme emblème ; il a régné 72 ans, un record pour un roi de France."
     },
     {
       "q": "Quelle bataille marque la défaite finale de Napoléon Ier ?",
@@ -93,7 +102,8 @@
         "Marignan",
         "Verdun"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le 18 juin 1815, Napoléon est battu à Waterloo, en Belgique, par Wellington et Blücher."
     },
     {
       "q": "En quelle année le mur de Berlin tombe-t-il ?",
@@ -103,7 +113,8 @@
         "1991",
         "1961"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le 9 novembre 1989, le mur de Berlin s'ouvre : l'Allemagne est réunifiée moins d'un an plus tard."
     },
     {
       "q": "Quel peuple a construit les pyramides de Gizeh ?",
@@ -113,7 +124,8 @@
         "Les Vikings",
         "Les Gaulois"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les pyramides de Gizeh ont été construites vers 2600-2500 av. J.-C. pour les pharaons Khéops, Khéphren et Mykérinos."
     },
     {
       "q": "Quel chef gaulois affronte Jules César ?",
@@ -123,7 +135,8 @@
         "Clovis",
         "Attila"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Vercingétorix, chef arverne, fédère les Gaulois contre César avant de se rendre à Alésia en 52 av. J.-C."
     },
     {
       "q": "Quelle ville est ensevelie par l'éruption du Vésuve en 79 ?",
@@ -133,7 +146,8 @@
         "Carthage",
         "Babylone"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Pompéi, ensevelie sous les cendres, a été redécouverte au XVIIIe siècle dans un état de conservation exceptionnel."
     },
     {
       "q": "Quel navigateur portugais contourne le cap de Bonne-Espérance en 1488 ?",
@@ -143,7 +157,8 @@
         "Magellan",
         "Jacques Cartier"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Bartolomeu Dias a ouvert la route vers l'océan Indien ; Vasco de Gama atteint l'Inde dix ans plus tard."
     },
     {
       "q": "En quelle année Charlemagne est-il couronné empereur ?",
@@ -153,7 +168,8 @@
         "987",
         "1066"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Charlemagne est couronné empereur à Rome par le pape Léon III le jour de Noël de l'an 800."
     },
     {
       "q": "Quel événement de 1066 change la monarchie anglaise ?",
@@ -163,7 +179,8 @@
         "La prise de Grenade",
         "La guerre de Cent Ans"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Guillaume le Conquérant, duc de Normandie, bat le roi Harold à Hastings et devient roi d'Angleterre."
     },
     {
       "q": "Qui est couronné empereur des Français en 1804 ?",
@@ -173,7 +190,8 @@
         "Charles X",
         "Victor Hugo"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Napoléon se couronne lui-même à Notre-Dame de Paris le 2 décembre 1804, en présence du pape."
     },
     {
       "q": "Quel savant est associé à la gravitation universelle ?",
@@ -183,7 +201,8 @@
         "Pasteur",
         "Edison"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Newton a publié la loi de la gravitation universelle en 1687 ; l'anecdote de la pomme est peut-être embellie."
     },
     {
       "q": "Quelle invention de Gutenberg révolutionne la diffusion des livres ?",
@@ -193,7 +212,8 @@
         "La machine à vapeur",
         "La radio"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Vers 1450, Gutenberg met au point l'imprimerie à caractères mobiles en métal ; la Bible est l'un de ses premiers livres."
     },
     {
       "q": "En quelle année commence la Première Guerre mondiale ?",
@@ -203,7 +223,8 @@
         "1939",
         "1905"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'assassinat de l'archiduc François-Ferdinand à Sarajevo, en juin 1914, déclenche la Grande Guerre."
     },
     {
       "q": "En quelle année commence la Seconde Guerre mondiale en Europe ?",
@@ -213,7 +234,8 @@
         "1914",
         "1929"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'invasion de la Pologne par l'Allemagne, le 1er septembre 1939, entraîne l'entrée en guerre de la France et du Royaume-Uni."
     },
     {
       "q": "Quel pays lance Spoutnik 1 ?",
@@ -223,7 +245,8 @@
         "La France",
         "Le Japon"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Spoutnik 1, lancé le 4 octobre 1957, est le premier satellite artificiel : la course à l'espace commence."
     },
     {
       "q": "En quelle année l'homme marche-t-il pour la première fois sur la Lune ?",
@@ -233,7 +256,8 @@
         "1977",
         "1981"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le 21 juillet 1969 (heure française), Neil Armstrong marche sur la Lune lors de la mission Apollo 11."
     },
     {
       "q": "Quel président français est associé à l'abolition de la peine de mort en 1981 ?",
@@ -243,7 +267,8 @@
         "Jacques Chirac",
         "Valéry Giscard d'Estaing"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le garde des Sceaux Robert Badinter a porté la loi abolissant la peine de mort, sous la présidence de Mitterrand."
     },
     {
       "q": "Quelle ministre porte la loi légalisant l'IVG en France ?",
@@ -253,7 +278,8 @@
         "Christiane Taubira",
         "George Sand"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Simone Veil a défendu la loi sur l'IVG devant l'Assemblée en 1974 ; elle a été promulguée en janvier 1975."
     },
     {
       "q": "Quel roi signe l'édit de Nantes en 1598 ?",
@@ -263,7 +289,8 @@
         "François Ier",
         "Louis XIV"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'édit de Nantes accorde la liberté de culte aux protestants et met fin aux guerres de Religion."
     },
     {
       "q": "Quel roi révoque l'édit de Nantes en 1685 ?",
@@ -273,7 +300,8 @@
         "Louis XVI",
         "Philippe Auguste"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Louis XIV révoque l'édit de Nantes par l'édit de Fontainebleau : de nombreux protestants fuient la France."
     },
     {
       "q": "Quelle année est associée à la bataille de Marignan ?",
@@ -283,7 +311,8 @@
         "1789",
         "1815"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "À Marignan, en 1515, François Ier remporte une victoire contre les Suisses, au début de son règne."
     },
     {
       "q": "Quel pays est dirigé par Nelson Mandela après la fin de l'apartheid ?",
@@ -293,7 +322,8 @@
         "L'Égypte",
         "Le Maroc"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Libéré en 1990 après 27 ans de prison, Nelson Mandela devient en 1994 le premier président noir d'Afrique du Sud."
     },
     {
       "q": "Quel texte fonde la Cinquième République française ?",
@@ -303,7 +333,8 @@
         "La déclaration Schuman",
         "Le Code civil"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La Constitution du 4 octobre 1958, voulue par de Gaulle, renforce les pouvoirs du président."
     },
     {
       "q": "Quel traité fonde la CEE en 1957 ?",
@@ -313,7 +344,8 @@
         "Le traité de Lisbonne",
         "Le traité de Paris"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le traité de Rome crée la Communauté économique européenne avec six pays fondateurs, dont la France."
     },
     {
       "q": "Quel traité crée l'Union européenne en 1992 ?",
@@ -323,7 +355,8 @@
         "Le traité de Vienne",
         "Le traité de Nice"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le traité de Maastricht, signé en 1992, crée l'Union européenne et prévoit la monnaie unique."
     },
     {
       "q": "Quelle monnaie arrive dans les porte-monnaie français en 2002 ?",
@@ -333,7 +366,8 @@
         "L'écu",
         "Le mark"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les pièces et billets en euros sont entrés en circulation le 1er janvier 2002, remplaçant le franc."
     },
     {
       "q": "Quel événement sportif mondial a lieu en France en 1998 ?",
@@ -343,7 +377,8 @@
         "Le Tournoi des Six Nations",
         "La Ryder Cup"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La France a remporté sa première Coupe du monde en 1998 en battant le Brésil 3-0 au Stade de France."
     },
     {
       "q": "Quel navire réputé insubmersible coule en 1912 ?",
@@ -353,7 +388,8 @@
         "Le Lusitania",
         "Le Queen Mary"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le Titanic heurte un iceberg dans la nuit du 14 au 15 avril 1912 ; plus de 1 500 personnes périssent."
     },
     {
       "q": "Quel explorateur est associé au premier tour du monde ?",
@@ -363,7 +399,8 @@
         "James Cook",
         "Christophe Colomb"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Magellan est mort aux Philippines en 1521 ; Juan Sebastián Elcano a ramené l'expédition en Espagne en 1522."
     },
     {
       "q": "Quel empire prend Constantinople en 1453 ?",
@@ -373,7 +410,8 @@
         "L'Empire carolingien",
         "L'Empire perse"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le sultan Mehmed II prend Constantinople, qui devient Istanbul, la capitale ottomane."
     },
     {
       "q": "Quelle année marque la chute de Constantinople ?",
@@ -383,7 +421,8 @@
         "1515",
         "1204"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La chute de Constantinople, en 1453, marque pour beaucoup d'historiens la fin du Moyen Âge."
     },
     {
       "q": "Quel peuple scandinave est connu pour ses drakkars ?",
@@ -393,7 +432,8 @@
         "Les Mayas",
         "Les Celtes"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les Vikings naviguaient sur des drakkars rapides, jusqu'en Amérique du Nord vers l'an 1000."
     },
     {
       "q": "Quel roi des Francs est baptisé à Reims vers 496 ?",
@@ -403,7 +443,8 @@
         "Hugues Capet",
         "Charles Martel"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le baptême de Clovis à Reims par l'évêque Remi lui assure le soutien de l'Église."
     },
     {
       "q": "Qui remporte la bataille de Poitiers en 732 ?",
@@ -413,7 +454,8 @@
         "Jeanne d'Arc",
         "Philippe Auguste"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Charles Martel arrête une armée omeyyade près de Poitiers ; son petit-fils sera Charlemagne."
     },
     {
       "q": "Quelle héroïne participe à la levée du siège d'Orléans en 1429 ?",
@@ -423,7 +465,8 @@
         "Olympe de Gouges",
         "Marie Curie"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Jeanne d'Arc délivre Orléans en 1429 puis fait sacrer Charles VII à Reims."
     },
     {
       "q": "Quel roi est guillotiné pendant la Révolution française ?",
@@ -433,7 +476,8 @@
         "Louis XVIII",
         "Charles X"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Louis XVI est guillotiné le 21 janvier 1793 place de la Révolution, l'actuelle place de la Concorde."
     },
     {
       "q": "Quel texte de 1789 proclame des droits comme la liberté et l'égalité ?",
@@ -443,7 +487,8 @@
         "La Magna Carta",
         "L'édit de Nantes"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Adoptée le 26 août 1789, la Déclaration affirme que les hommes naissent libres et égaux en droits."
     },
     {
       "q": "Quel code napoléonien organise durablement le droit civil français ?",
@@ -453,7 +498,8 @@
         "Le Code rouge",
         "Le Code maritime"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le Code civil de 1804 unifie le droit français ; il inspire encore de nombreux pays."
     },
     {
       "q": "Quelle scientifique reçoit deux prix Nobel dans deux disciplines différentes ?",
@@ -463,7 +509,8 @@
         "Rosalind Franklin",
         "Hypatie"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Marie Curie a reçu le Nobel de physique en 1903 et celui de chimie en 1911."
     },
     {
       "q": "Quel inventeur est souvent associé à l'ampoule électrique moderne ?",
@@ -473,7 +520,8 @@
         "Alexander Fleming",
         "Graham Bell"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Edison a breveté en 1879 une ampoule à incandescence durable, même si d'autres inventeurs y travaillaient."
     },
     {
       "q": "Quel scientifique découvre la pénicilline en 1928 ?",
@@ -483,7 +531,8 @@
         "Louis Pasteur",
         "Albert Einstein"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Fleming a remarqué qu'une moisissure tuait les bactéries de ses boîtes de culture : c'est la pénicilline."
     },
     {
       "q": "Quel vaccin est associé aux travaux de Pasteur en 1885 ?",
@@ -493,7 +542,8 @@
         "La grippe",
         "La rougeole"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "En 1885, Pasteur vaccine contre la rage le jeune Joseph Meister, mordu par un chien enragé."
     },
     {
       "q": "Quel physicien formule la relativité restreinte en 1905 ?",
@@ -503,7 +553,8 @@
         "Galilée",
         "Kepler"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "En 1905, Einstein publie la relativité restreinte et la célèbre équation E = mc²."
     },
     {
       "q": "Quel événement de 1929 déclenche une grande crise économique mondiale ?",
@@ -513,7 +564,8 @@
         "La création de l'ONU",
         "Le traité de Versailles"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le jeudi noir du 24 octobre 1929, la Bourse de New York s'effondre : c'est le début de la Grande Dépression."
     },
     {
       "q": "Quelle organisation internationale est créée en 1945 pour maintenir la paix ?",
@@ -523,7 +575,8 @@
         "L'Union européenne",
         "La SDN"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'ONU, fondée en 1945 à San Francisco, a son siège à New York."
     },
     {
       "q": "Quel réseau ancêtre d'Internet est lancé à la fin des années 1960 ?",
@@ -533,7 +586,8 @@
         "MySpace",
         "Napster"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "ARPANET, réseau militaire et universitaire américain, a envoyé son premier message en 1969."
     },
     {
       "q": "Quel service français permettait de consulter des services en ligne avant le web grand public ?",
@@ -543,7 +597,8 @@
         "Le Bibop",
         "Le Walkman"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le Minitel, lancé au début des années 1980, permettait de consulter l'annuaire ou de réserver des trains."
     },
     {
       "q": "Quelle console portable de Nintendo sort en 1989 au Japon ?",
@@ -553,7 +608,8 @@
         "La PSP",
         "La Nintendo DS"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La Game Boy est sortie en 1989 ; elle était vendue avec Tetris."
     },
     {
       "q": "Quel objet musical lancé par Sony en 1979 met la musique dans les poches ?",
@@ -563,7 +619,8 @@
         "L'iPod",
         "Le juke-box"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le Walkman de Sony, lancé en 1979, a permis d'écouter ses cassettes partout avec un casque."
     },
     {
       "q": "Quel réseau social est lancé en 2004 par Mark Zuckerberg et ses camarades ?",
@@ -573,7 +630,8 @@
         "Instagram",
         "TikTok"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Facebook est né à Harvard en 2004 ; il a été ouvert à tous en 2006."
     },
     {
       "q": "Quel moteur de recherche est fondé par Larry Page et Sergey Brin ?",
@@ -583,7 +641,8 @@
         "Bing",
         "Altavista"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Larry Page et Sergey Brin, étudiants à Stanford, ont fondé Google en 1998."
     },
     {
       "q": "Quel événement est associé au 11 septembre 2001 ?",
@@ -593,7 +652,8 @@
         "La création de l'euro",
         "La fin de l'URSS"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le 11 septembre 2001, des attentats d'Al-Qaïda frappent notamment les tours du World Trade Center à New York."
     },
     {
       "q": "En quelle année l'URSS disparaît-elle officiellement ?",
@@ -603,7 +663,8 @@
         "1995",
         "1975"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'URSS est dissoute en décembre 1991 ; Mikhaïl Gorbatchev démissionne le 25 décembre."
     },
     {
       "q": "Quel événement français de 1968 symbolise la contestation étudiante et sociale ?",
@@ -613,7 +674,8 @@
         "La Commune de Paris",
         "La Révolution de 1848"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "En mai 1968, manifestations étudiantes et grève générale secouent la France."
     },
     {
       "q": "Quel régime commence après la chute de Napoléon III en 1870 ?",
@@ -623,7 +685,8 @@
         "La Cinquième République",
         "Le Consulat"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La IIIe République est proclamée le 4 septembre 1870 après la défaite de Sedan ; elle durera jusqu'en 1940."
     },
     {
       "q": "Quelle guerre oppose le Nord et le Sud des États-Unis de 1861 à 1865 ?",
@@ -633,7 +696,8 @@
         "La guerre froide",
         "La guerre d'indépendance"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La guerre de Sécession oppose l'Union aux États confédérés du Sud, notamment sur la question de l'esclavage."
     },
     {
       "q": "Quel président américain est associé à l'abolition de l'esclavage pendant la guerre de Sécession ?",
@@ -643,7 +707,8 @@
         "John Kennedy",
         "Franklin Roosevelt"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Lincoln a proclamé l'émancipation des esclaves en 1863 ; le 13e amendement abolit l'esclavage en 1865."
     },
     {
       "q": "Qui prononce le discours « I have a dream » en 1963 ?",
@@ -653,7 +718,8 @@
         "Nelson Mandela",
         "Barack Obama"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Martin Luther King prononce son discours lors de la marche sur Washington, le 28 août 1963."
     },
     {
       "q": "Quelle reine d'Égypte est célèbre pour son alliance avec César puis Marc Antoine ?",
@@ -663,7 +729,8 @@
         "Hatchepsout",
         "Isis"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Cléopâtre VII, dernière reine d'Égypte, s'allie à César puis à Marc Antoine avant de se donner la mort en 30 av. J.-C."
     },
     {
       "q": "Quel philosophe grec est le maître d'Alexandre le Grand ?",
@@ -673,7 +740,8 @@
         "Platon",
         "Épicure"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Aristote a été le précepteur du jeune Alexandre à la cour de Macédoine."
     },
     {
       "q": "Quel conquérant macédonien crée un immense empire au IVe siècle av. J.-C. ?",
@@ -683,7 +751,8 @@
         "Hannibal",
         "Périclès"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Alexandre le Grand conquiert un empire allant de la Grèce à l'Inde, avant de mourir à 32 ans."
     },
     {
       "q": "Quel général carthaginois traverse les Alpes avec des éléphants ?",
@@ -693,7 +762,8 @@
         "César",
         "Pompée"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "En 218 av. J.-C., Hannibal franchit les Alpes avec des éléphants pour attaquer Rome."
     },
     {
       "q": "Quel personnage romain est assassiné aux ides de mars en 44 av. J.-C. ?",
@@ -703,7 +773,8 @@
         "Tibère",
         "Trajan"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Jules César est poignardé au Sénat par des conjurés, dont Brutus, le 15 mars 44 av. J.-C."
     },
     {
       "q": "Quel empereur romain légalise le christianisme par l'édit de Milan ?",
@@ -713,7 +784,8 @@
         "Dioclétien",
         "Marc Aurèle"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Par l'édit de Milan (313), Constantin autorise la liberté de culte, notamment pour les chrétiens."
     },
     {
       "q": "Quelle bataille de 52 av. J.-C. oppose Vercingétorix à César ?",
@@ -723,7 +795,8 @@
         "Bibracte",
         "Actium"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Assiégé à Alésia, Vercingétorix finit par se rendre à César en 52 av. J.-C."
     },
     {
       "q": "Quel monument parisien est construit pour l'Exposition universelle de 1889 ?",
@@ -733,7 +806,8 @@
         "Le Louvre",
         "Notre-Dame"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La tour Eiffel, d'abord très critiquée par des artistes, devait être démontée au bout de vingt ans."
     },
     {
       "q": "Quel canal reliant Méditerranée et mer Rouge ouvre en 1869 ?",
@@ -743,7 +817,8 @@
         "Le canal du Midi",
         "Le Bosphore"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le canal de Suez, inauguré en 1869, évite de contourner l'Afrique pour rejoindre l'Asie."
     },
     {
       "q": "Quel canal ouvre en 1914 et relie Atlantique et Pacifique ?",
@@ -753,7 +828,8 @@
         "Le canal du Midi",
         "Le Saint-Laurent"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le canal de Panama, ouvert en 1914, raccourcit énormément le trajet entre l'Atlantique et le Pacifique."
     },
     {
       "q": "Quelle période est appelée les Trente Glorieuses en France ?",
@@ -763,7 +839,8 @@
         "1789-1815",
         "1990-2020"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "L'économiste Jean Fourastié a nommé ainsi ces trente années de forte croissance d'après-guerre."
     },
     {
       "q": "Quel choc économique touche fortement les pays industrialisés en 1973 ?",
@@ -773,7 +850,8 @@
         "La crise des subprimes",
         "La crise de la tulipe"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "En 1973, les pays exportateurs de pétrole quadruplent les prix : c'est le premier choc pétrolier."
     },
     {
       "q": "Quel accord européen supprime progressivement les contrôles aux frontières intérieures ?",
@@ -783,7 +861,8 @@
         "Versailles",
         "Yalta"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les accords de Schengen, signés en 1985 au Luxembourg, ont supprimé les contrôles aux frontières intérieures."
     },
     {
       "q": "Quelle ville française est libérée en août 1944 ?",
@@ -793,7 +872,8 @@
         "Marseille",
         "Lille"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Paris est libérée le 25 août 1944 ; de Gaulle prononce le lendemain son discours à l'Hôtel de Ville."
     },
     {
       "q": "Quel débarquement allié a lieu le 6 juin 1944 ?",
@@ -803,7 +883,8 @@
         "L'opération Torch",
         "Dunkerque"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le 6 juin 1944, le jour J, plus de 150 000 soldats alliés débarquent sur les plages de Normandie."
     },
     {
       "q": "Quelle bataille de 1916 est un symbole de la Première Guerre mondiale en France ?",
@@ -813,7 +894,8 @@
         "Austerlitz",
         "Hastings"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La bataille de Verdun a duré dix mois en 1916 et fait environ 300 000 morts."
     },
     {
       "q": "Quelle bataille de 1914 stoppe l'avancée allemande près de Paris ?",
@@ -823,7 +905,8 @@
         "Verdun",
         "Sedan"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "En septembre 1914, les taxis de la Marne ont transporté des renforts vers le front."
     },
     {
       "q": "Quel général lance l'appel du 18 juin 1940 ?",
@@ -833,7 +916,8 @@
         "Leclerc",
         "Foch"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Depuis Londres, à la BBC, de Gaulle appelle les Français à continuer le combat."
     },
     {
       "q": "Quel régime gouverne une partie de la France pendant la Seconde Guerre mondiale ?",
@@ -843,7 +927,8 @@
         "Le Directoire",
         "La Restauration"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le régime de Vichy, dirigé par le maréchal Pétain, collabore avec l'Allemagne nazie de 1940 à 1944."
     },
     {
       "q": "Quel événement de 1871 se déroule à Paris après la guerre contre la Prusse ?",
@@ -853,7 +938,8 @@
         "La Terreur",
         "Le Front populaire"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La Commune de Paris dure de mars à mai 1871 et s'achève dans la répression de la « Semaine sanglante »."
     },
     {
       "q": "Quelles lois de 1881-1882 sont associées à l'école publique en France ?",
@@ -863,7 +949,8 @@
         "Les lois Aubry",
         "Les lois Pasqua"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Les lois Jules Ferry rendent l'école primaire gratuite, laïque et obligatoire."
     },
     {
       "q": "Quel homme politique est associé au Front populaire en 1936 ?",
@@ -873,7 +960,8 @@
         "Georges Clemenceau",
         "Jean Jaurès"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Léon Blum devient en 1936 le premier président du Conseil socialiste, à la tête du Front populaire."
     },
     {
       "q": "Quelle avancée sociale est associée au Front populaire en 1936 ?",
@@ -883,17 +971,19 @@
         "Le RSA",
         "La CMU"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "En 1936, les salariés obtiennent deux semaines de congés payés et la semaine de 40 heures."
     },
     {
-      "q": "Quel réseau de résistance est associé à Jean Moulin ?",
+      "q": "Quel organisme, réunissant les mouvements de résistance, Jean Moulin a-t-il présidé en 1943 ?",
       "choices": [
         "La NASA",
         "Le Conseil national de la Résistance",
         "L'ONU",
         "La Croix-Rouge"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Jean Moulin a unifié les mouvements de résistance et présidé le CNR avant son arrestation en 1943."
     },
     {
       "q": "Quelle dynastie commence avec Hugues Capet en 987 ?",
@@ -903,7 +993,8 @@
         "Les Mérovingiens",
         "Les Bourbons"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Hugues Capet est élu roi en 987 ; ses descendants directs et indirects régneront jusqu'en 1848."
     },
     {
       "q": "Quel roi de France gagne la bataille de Bouvines en 1214 ?",
@@ -913,7 +1004,8 @@
         "Charles V",
         "Louis XI"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "À Bouvines, Philippe Auguste bat une coalition menée par l'empereur germanique Otton IV."
     },
     {
       "q": "Quel roi est associé aux croisades et à la Sainte-Chapelle ?",
@@ -923,7 +1015,8 @@
         "Henri II",
         "Charles VII"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Louis IX, dit Saint Louis, fait construire la Sainte-Chapelle pour abriter la couronne d'épines."
     },
     {
       "q": "Quelle guerre oppose Français et Anglais de 1337 à 1453 ?",
@@ -933,7 +1026,8 @@
         "La guerre de Sept Ans",
         "La guerre froide"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La guerre de Cent Ans dure en réalité 116 ans, entrecoupée de longues trêves."
     },
     {
       "q": "Quel roi installe durablement la cour à Versailles ?",
@@ -943,7 +1037,8 @@
         "Louis XV",
         "Louis XVI"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Louis XIV installe la cour et le gouvernement à Versailles en 1682."
     },
     {
       "q": "Quelle révolution industrielle commence en Grande-Bretagne au XVIIIe siècle ?",
@@ -953,7 +1048,8 @@
         "La révolution verte",
         "La révolution culturelle"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La révolution industrielle démarre en Grande-Bretagne grâce au charbon, au textile et à la machine à vapeur."
     },
     {
       "q": "Quelle source d'énergie symbolise la première révolution industrielle ?",
@@ -963,7 +1059,8 @@
         "Le nucléaire",
         "Le solaire"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La machine à vapeur fait tourner usines, locomotives et bateaux au XIXe siècle."
     },
     {
       "q": "Quel inventeur écossais améliore la machine à vapeur ?",
@@ -973,7 +1070,8 @@
         "Michael Faraday",
         "Nikola Tesla"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "James Watt a perfectionné la machine à vapeur ; l'unité de puissance, le watt, porte son nom."
     },
     {
       "q": "Quel objet de communication est breveté par Alexander Graham Bell en 1876 ?",
@@ -983,7 +1081,8 @@
         "La radio",
         "Le fax"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Alexander Graham Bell dépose son brevet du téléphone en 1876, quelques heures avant un rival."
     },
     {
       "q": "Quel média se démocratise dans les foyers français pendant les années 1950-1960 ?",
@@ -993,7 +1092,8 @@
         "Le smartphone",
         "Le streaming"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La télévision se répand dans les foyers français dans les années 1960 ; la couleur arrive en 1967."
     },
     {
       "q": "Quelle émission française lancée en 1988 teste la culture générale avec un champion ?",
@@ -1003,7 +1103,8 @@
         "Koh-Lanta",
         "N'oubliez pas les paroles"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Questions pour un champion, présenté par Julien Lepers jusqu'en 2016, est l'un des plus anciens jeux de la télé française."
     },
     {
       "q": "Quelle invention de 1982 popularise la musique sur disque compact ?",
@@ -1013,7 +1114,8 @@
         "Le vinyle 78 tours",
         "Le Blu-ray"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Le CD audio, lancé en 1982 par Philips et Sony, a peu à peu remplacé le disque vinyle et la cassette."
     },
     {
       "q": "Quel format vidéo a marqué les salons familiaux avant le DVD ?",
@@ -1023,17 +1125,19 @@
         "Le streaming 4K",
         "Le Blu-ray UHD"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "La cassette VHS, lancée par JVC en 1976, a dominé le marché de la vidéo avant l'arrivée du DVD."
     },
     {
-      "q": "Quel événement voit la France gagner l'Euro de football à domicile en 1984 ?",
+      "q": "Quelle compétition l'équipe de France de football remporte-t-elle à domicile en 1984, avec Michel Platini ?",
       "choices": [
         "La Coupe du monde",
         "L'Euro 1984",
         "Les JO d'Albertville",
         "Le Tour de France"
       ],
-      "correct": 1
+      "correct": 1,
+      "explication": "Emmenée par Michel Platini, auteur de 9 buts, la France gagne l'Euro 1984 : son premier grand titre."
     }
   ]
 }
