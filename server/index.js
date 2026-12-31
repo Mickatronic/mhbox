@@ -6,7 +6,7 @@ const { Server } = require('socket.io');
 const { GameManager } = require('./room');
 const { loadPacks } = require('./content');
 const { registry } = require('./games');
-const { startNextGame, endPartyNow } = require('./hub');
+const { startNextGame, endPartyNow, cancelAutoNextGame } = require('./hub');
 const adminRouter = require('./admin');
 const hostAuth = require('./hostAuth');
 const db = require('./db');
@@ -45,6 +45,7 @@ function mountRoutes({ sessionMiddleware, sessionForHandshake }) {
   app.use('/api/host', hostAuth.router);
   app.use(express.static(PUBLIC_DIR));
   app.get('/host', page('host', 'index.html'));
+  app.get('/tv', page('host', 'index.html')); // écran TV en lecture seule (même page, mode affichage)
   app.get('/', page('player', 'index.html'));
   app.get('/admin', page('admin', 'index.html'));
   app.get('/espace', page('espace', 'index.html'));
@@ -156,8 +157,34 @@ io.on('connection', (socket) => {
       endPartyNow(room, io);
       return;
     }
+    if (action === 'hub:cancelAuto') {
+      cancelAutoNextGame(room);
+      io.to(room.code).emit('hub:autoCancelled');
+      return;
+    }
     const entry = registry[room.activeGameType];
     if (entry) safeRun(() => entry.mod.onHostAction(room, io, socket, action, payload || {}), `${room.activeGameType}.onHostAction(${action})`);
+  });
+
+  // --- ÉCRAN TV (lecture seule) ---
+  // /tv?code=ABCD : la TV (navigateur de la box, Chromecast…) affiche exactement l'écran de
+  // l'hôte, sans pouvoir le piloter. Le code de la soirée suffit : cet écran est fait pour être
+  // vu par tous les joueurs, et il ne contient rien de secret (les infos privées partent sur
+  // les téléphones). La partie se crée et se pilote toujours depuis /host.
+  socket.on('display:join', ({ code } = {}, cb) => {
+    const room = games.get(code);
+    if (!room) return cb && cb({ error: 'Aucune soirée avec ce code.' });
+    if (socket.data.roomCode && socket.data.roomCode !== room.code) {
+      socket.leave(socket.data.roomCode);
+      socket.leave(`host:${socket.data.roomCode}`);
+    }
+    socket.join(room.code);
+    socket.join(room.hostRoom());
+    socket.data.roomCode = room.code;
+    socket.data.isDisplay = true;
+    room.touch();
+    room.resyncTo(io, socket.id, null);
+    cb && cb({ ok: true, code: room.code, phase: room.phase, games: room.playlist });
   });
 
   // --- PLAYERS ---

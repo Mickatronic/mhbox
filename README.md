@@ -353,6 +353,18 @@ doit pouvoir créer des bases). `KEEP_TEST_DB=1` conserve la base après les tes
    recherche de paquets.
 4. **Étape 3 — Récapitulatif** : résumé de la soirée, puis le gros bouton de lancement.
 
+### 📺 Afficher la soirée sur la TV (`/tv`)
+
+Crée et pilote la soirée depuis ton PC (`/host`), puis ouvre **`/tv`** sur le navigateur de la
+box (Freebox…), d'une TV connectée ou de n'importe quel écran, et tape le code à 4 lettres
+(ou ouvre directement `/tv?code=ABCD`). La TV affiche en direct exactement l'écran de l'hôte,
+pour **tous les jeux**, mais **sans aucun bouton** : elle ne pilote rien. Pas de mot de passe :
+le code suffit, cet écran étant de toute façon fait pour être vu par tous (les infos secrètes
+partent sur les téléphones ; en Time's Up joué sur un seul écran, la carte reste masquée sur la
+TV). La TV retient le code et se reconnecte seule après une coupure. En Quiz Duel automatique,
+l'enchaînement vers le jeu suivant est fait par le serveur : la soirée va jusqu'au bout même si
+l'onglet du PC est fermé. Les autres jeux se pilotent toujours depuis le PC.
+
 Un bouton **🛑 Terminer la soirée** reste accessible en permanence (coin bas-droit de l'écran
 host) une fois la soirée lancée — il affiche immédiatement le classement final, à n'importe
 quel moment, sans attendre la fin du jeu en cours. Pratique pour arrêter et relancer une

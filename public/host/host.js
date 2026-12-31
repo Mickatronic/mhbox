@@ -12,7 +12,13 @@ const SESSION_KEY = 'partyclash_host_session'; // {code, hostToken} une fois le 
 // Wizard : 1 = choix des jeux, 2 = paramètres/filtres, 3 = salon (code + joueurs)
 let wizard = { step: 1, selectedGames: [], selectedPacks: {}, packsCache: {}, tagFilters: {}, rounds: {}, answerSecondsPerQuestion: 60, voteSecondsPerQuestion: 20, gameParams: {} };
 
+// Écran TV (/tv) : même affichage que l'hôte, en lecture seule (aucune action envoyée).
+const TV_MODE = location.pathname.replace(/\/+$/, '') === '/tv';
+const TV_KEY = 'hvlt_tv_code';
+if (TV_MODE) document.body.classList.add('tv-view');
+
 function hostAction(action, payload) {
+  if (TV_MODE) return;
   socket.emit('host:action', { code: roomCode, action, payload: payload || {} });
 }
 
@@ -45,6 +51,7 @@ function api(path, opts) {
 // AUTH HÔTE
 // ============================================================
 function boot() {
+  if (TV_MODE) return tvBoot();
   if (window.HVApps) HVApps.mountNav({ label: 'Écran de soirée' });
   api('/session').then(({ authenticated }) => authenticated ? afterAuth() : renderLogin());
 }
@@ -69,7 +76,71 @@ function renderLogin(error) {
 // Sur toute (re)connexion du socket (chargement de page, refresh, coupure réseau...),
 // on retente de rattacher l'hôte à son salon en cours si on en a un en mémoire.
 let authOk = false;
-socket.on('connect', () => { if (authOk) attemptResume(); });
+socket.on('connect', () => { if (TV_MODE) { if (roomCode) tvJoin(roomCode, true); } else if (authOk) attemptResume(); });
+
+// ============================================================
+// ÉCRAN TV (/tv?code=ABCD) : à ouvrir sur le navigateur de la box, d'une TV connectée…
+// La soirée se crée et se pilote depuis /host (PC, téléphone) ; la TV suit en direct.
+// ============================================================
+function tvBoot() {
+  document.title = 'HVLT Party — Écran TV';
+  const fromUrl = (new URLSearchParams(location.search).get('code') || '').trim().toUpperCase();
+  const saved = localStorage.getItem(TV_KEY) || '';
+  if (fromUrl || saved) tvJoin(fromUrl || saved, false);
+  else renderTvCode();
+}
+
+function renderTvCode(error) {
+  roomCode = null;
+  document.body.classList.remove('hv-ingame');
+  app.innerHTML = `
+    <div class="logo"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
+    <div class="card tv-code-card">
+      <h2 style="margin-top:0">📺 Écran TV</h2>
+      <p>Tape le code à 4 lettres affiché sur l'écran de l'hôte :</p>
+      <input type="text" id="tvCode" maxlength="4" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ABCD" class="tv-code-input">
+      <button id="tvGo" class="green tv-keep">Afficher la soirée</button>
+      ${error ? `<p class="error-msg">${escHtml(error)}</p>` : ''}
+      <p class="hint">La soirée se crée et se pilote depuis <b>${location.host}/host</b> ; cet écran suit en direct.</p>
+    </div>`;
+  const input = document.getElementById('tvCode');
+  const go = () => { const c = input.value.trim().toUpperCase(); if (c.length === 4) tvJoin(c, false); };
+  document.getElementById('tvGo').onclick = go;
+  input.addEventListener('keydown', e => { if (e.key === 'Enter') go(); });
+  input.focus();
+}
+
+function tvJoin(code, silent) {
+  socket.emit('display:join', { code }, (res) => {
+    if (!res || res.error) {
+      localStorage.removeItem(TV_KEY);
+      if (!silent || !document.body.classList.contains('hv-ingame')) renderTvCode(res && res.error);
+      return;
+    }
+    roomCode = res.code;
+    localStorage.setItem(TV_KEY, res.code);
+    const url = new URL(location.href); url.searchParams.set('code', res.code); history.replaceState(null, '', url.toString());
+    if (res.phase === 'LOBBY') { tvGames = res.games || []; renderTvLobby(); }
+    // Partie en cours : le serveur renvoie l'écran courant (game:activate / reveal / finished / party:end).
+  });
+}
+
+let tvGames = [];
+function renderTvLobby() {
+  document.body.classList.remove('hv-ingame');
+  const host = location.host;
+  app.innerHTML = `
+    <div class="logo"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
+    <div class="card wide tv-lobby">
+      <p class="hint" style="margin:0 0 6px;letter-spacing:3px;text-transform:uppercase;font-weight:800">Rejoindre la soirée</p>
+      <p style="font-size:1.4rem;margin:0 0 14px">Sur votre téléphone, ouvrez <b style="color:var(--gold-2)">${host}</b> et tapez le code</p>
+      <div class="code-box tv-big-code">${roomCode}</div>
+      <div class="join-count" id="joinCount"></div>
+      <div class="player-grid" id="players"></div>
+      <p class="hint" style="margin-top:18px">⏳ L'hôte prépare la soirée…</p>
+    </div>`;
+  renderPlayers();
+}
 
 function afterAuth() {
   authOk = true;
@@ -156,6 +227,7 @@ function wizardShell(inner) {
         <p class="hint">ou le lien direct : ${host}/?code=${roomCode || ''}</p>
         <div class="join-count" id="joinCount"></div>
         <div class="player-grid" id="players"></div>
+        <div class="tv-link">📺 <b>Afficher sur la TV</b><br>Ouvrez <b>${host}/tv</b> sur le navigateur de la box ou de la TV, puis tapez le code.${roomCode ? ` <a href="/tv?code=${roomCode}" target="_blank" rel="noopener">Ouvrir ici</a>` : ''}</div>
       </aside>
     </div>`;
   renderPlayers();
@@ -613,7 +685,7 @@ socket.on('room:players', (list) => { players = list; renderPlayers(); });
 // ============================================================
 
 function ensureEndPartyButton() {
-  if (document.getElementById('endPartyBtn')) return;
+  if (TV_MODE || document.getElementById('endPartyBtn')) return;
   const btn = document.createElement('button');
   btn.id = 'endPartyBtn';
   btn.textContent = '🛑 Terminer la soirée';
@@ -662,19 +734,27 @@ socket.on('game:finished', (data) => {
   document.getElementById('nextGameBtn').onclick = () => { clearInterval(autoNextGameTimer); hostAction('hub:next'); };
   ensureEndPartyButton();
   // Quiz Duel en pilotage automatique : on enchaîne aussi sur la suite de la soirée.
+  // (le serveur enchaîne tout seul : la soirée continue même si cet écran est fermé)
   clearInterval(autoNextGameTimer);
-  if (activeGameType === 'quizduel' && (wizard.gameParams.quizduel || {}).autoMode !== false) {
-    let left = 12;
+  if (data.autoNextAt) {
     const txt = document.getElementById('autoNextTxt');
+    const last = data.playlistIndex >= data.playlistLength - 1;
     const tick = () => {
       if (!document.body.contains(txt)) return clearInterval(autoNextGameTimer);
-      if (left <= 0) { clearInterval(autoNextGameTimer); hostAction('hub:next'); return; }
-      txt.innerHTML = `Suite automatique dans ${left} s · <a href="#" onclick="clearInterval(autoNextGameTimer);this.parentNode.textContent='Suite automatique annulée.';return false">annuler</a>`;
-      left--;
+      const left = Math.max(0, Math.ceil((data.autoNextAt - Date.now()) / 1000));
+      txt.innerHTML = `${last ? 'Résultats de la soirée' : 'Jeu suivant'} dans ${left} s`
+        + (TV_MODE ? '' : ` · <a href="#" onclick="hostAction('hub:cancelAuto');return false">annuler</a>`);
+      if (left <= 0) clearInterval(autoNextGameTimer);
     };
     tick();
-    autoNextGameTimer = setInterval(tick, 1000);
+    autoNextGameTimer = setInterval(tick, 500);
   }
+});
+
+socket.on('hub:autoCancelled', () => {
+  clearInterval(autoNextGameTimer);
+  const txt = document.getElementById('autoNextTxt');
+  if (txt) txt.textContent = 'Suite automatique annulée.';
 });
 
 socket.on('party:end', ({ scores }) => {
@@ -696,7 +776,8 @@ socket.on('party:end', ({ scores }) => {
         ${step(3, 'p3', '🥉')}
       </div>
       <div class="player-grid" style="margin-top:24px">${scorePills(scores)}</div>
-      <button onclick="location.reload()" class="secondary">🔁 Nouvelle soirée</button>
+      ${TV_MODE ? `<p class="hint">Nouvelle soirée ? <a href="#" onclick="localStorage.removeItem(TV_KEY);renderTvCode();return false">Changer de code</a></p>`
+        : '<button onclick="location.reload()" class="secondary">🔁 Nouvelle soirée</button>'}
     </div>`;
 });
 
@@ -1491,6 +1572,7 @@ function revealTimesup(data) {
   if (data.kind !== 'card') return;
   const el = document.getElementById('tuCard');
   if (!el) return;
+  if (TV_MODE) { el.innerHTML = '<p class="hint" style="font-size:1.2rem">🤫 Carte affichée sur l\'écran du décrivant</p>'; return; }
   const forbidden = data.forbidden || [];
   const hint = data.roundType === 'oneword' ? '☝️ Un seul mot !' : data.roundType === 'mime' ? '🤫 Mime uniquement !' : '🗣️ Décris librement';
   el.innerHTML = `

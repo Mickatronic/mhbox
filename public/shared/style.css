@@ -558,3 +558,12 @@ button.big-start { font-size: 1.25rem; padding: 18px 34px; }
 .quiz-block .qb-fields label.hint { display: inline-flex; align-items: center; gap: 6px; margin: 8px 16px 4px 0; }
 .quiz-block .qb-top select { font-size: .95rem; padding: 8px 12px; }
 .quiz-block .qb-top button.del { margin: 0; padding: 6px 12px; }
+
+/* ===== Écran TV (/tv) : affichage seul, sans commandes ===== */
+.tv-view #app button:not(.tv-keep), .tv-view #app select, .tv-view #endPartyBtn { display: none !important; }
+.tv-view .tv-code-card { max-width: 560px; }
+input.tv-code-input[type=text] { font-family: var(--font-display, serif); font-size: 3rem; text-align: center; letter-spacing: .4em; text-transform: uppercase; padding: 14px 10px 14px 24px; width: 100%; max-width: 100%; box-sizing: border-box; }
+.tv-lobby { text-align: center; }
+.tv-big-code { font-size: clamp(4rem, 12vw, 9rem); padding: 18px 40px; display: inline-block; letter-spacing: .25em; }
+.tv-link { margin-top: 16px; padding: 12px 14px; border: 1px dashed rgba(232, 184, 74, .45); border-radius: 14px; font-size: .9rem; line-height: 1.45; text-align: left; }
+.tv-link a { color: var(--gold-2); font-weight: 700; }

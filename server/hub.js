@@ -10,21 +10,41 @@ function stopGameTimer(room) {
   if (gs && gs.timer) { clearTimeout(gs.timer); gs.timer = null; }
 }
 
+// Enchaînement automatique vers le jeu suivant (Quiz Duel en pilotage automatique) : géré ici,
+// côté serveur, pour que la soirée continue même si l'écran de l'hôte est fermé ou en veille
+// (cas d'une partie lancée depuis un PC puis affichée sur la TV via /tv).
+const AUTO_NEXT_GAME_MS = 12000;
+function cancelAutoNextGame(room) {
+  if (room.autoNextTimer) { clearTimeout(room.autoNextTimer); room.autoNextTimer = null; }
+  if (room.lastFinished) room.lastFinished.autoNextAt = null;
+}
+
 function endMiniGame(room, io, extra = {}) {
+  const gs = room.gameState || {};
+  const auto = room.activeGameType === 'quizduel' && gs.autoMode === true;
   stopGameTimer(room);
+  cancelAutoNextGame(room);
   room.phase = 'INTERMISSION';
   room.activeGameType = null;
   room.lastActivate = null;
   room.lastReveal = null;
   room.touch();
-  const payload = { scores: room.leaderboard(), playlistIndex: room.playlistIndex, playlistLength: room.playlist.length, ...extra };
+  const autoNextAt = auto ? Date.now() + AUTO_NEXT_GAME_MS : null;
+  const payload = { scores: room.leaderboard(), playlistIndex: room.playlistIndex, playlistLength: room.playlist.length, autoNextAt, ...extra };
   room.lastFinished = payload;
   io.to(room.code).emit('game:finished', payload);
+  if (auto) {
+    room.autoNextTimer = setTimeout(() => {
+      room.autoNextTimer = null;
+      if (room.phase === 'INTERMISSION' && room.lastFinished === payload) startNextGame(room, io, room.partyConfig || {});
+    }, AUTO_NEXT_GAME_MS);
+  }
 }
 
 function startNextGame(room, io, config = {}) {
   const { registry } = require('./games');
   stopGameTimer(room);
+  cancelAutoNextGame(room);
   room.lastPrivateData.clear();
   room.playlistIndex++;
   room.lastFinished = null;
@@ -48,6 +68,7 @@ function startNextGame(room, io, config = {}) {
 // Permet à l'hôte de terminer la soirée immédiatement, quel que soit l'état du jeu en cours.
 function endPartyNow(room, io) {
   stopGameTimer(room);
+  cancelAutoNextGame(room);
   room.phase = 'ENDED';
   room.activeGameType = null;
   room.lastActivate = null;
@@ -59,4 +80,4 @@ function endPartyNow(room, io) {
   io.to(room.code).emit('party:end', payload);
 }
 
-module.exports = { endMiniGame, startNextGame, endPartyNow };
+module.exports = { endMiniGame, startNextGame, endPartyNow, cancelAutoNextGame };
