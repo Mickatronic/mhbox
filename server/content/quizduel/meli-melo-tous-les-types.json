@@ -143,6 +143,501 @@
       "explication": "Les Misérables paraît en 1862 ; Molière joue Le Malade imaginaire en 1673, juste avant sa mort ; L'Étranger sort en 1942."
     },
     {
+      "q": "Quel animal possède les plus grands yeux du règne animal ?",
+      "choices": [
+        "Le calmar colossal",
+        "La baleine bleue",
+        "L'autruche",
+        "Le hibou grand-duc"
+      ],
+      "correct": 0,
+      "explication": "Ils peuvent mesurer environ 27 cm de diamètre, la taille d'un ballon de football."
+    },
+    {
+      "q": "Combien de temps vit environ une abeille ouvrière en été ?",
+      "choices": [
+        "Environ 6 semaines",
+        "Environ 1 an",
+        "Environ 3 jours",
+        "Environ 5 ans"
+      ],
+      "correct": 0,
+      "explication": "La reine peut vivre jusqu'à 5 ans."
+    },
+    {
+      "q": "Combien de fleurs une abeille doit-elle butiner environ pour produire une cuillère de miel ?",
+      "choices": [
+        "Des milliers, en plusieurs vies d'abeilles",
+        "10",
+        "100",
+        "Une seule"
+      ],
+      "correct": 0,
+      "explication": "Une ouvrière ne produit qu'environ un douzième de cuillère à café de miel dans sa vie."
+    },
+    {
+      "q": "Quel aliment a été retrouvé encore comestible dans des tombes égyptiennes de plus de 3 000 ans ?",
+      "choices": [
+        "Le miel",
+        "Le pain",
+        "Le fromage",
+        "Le vin"
+      ],
+      "correct": 0,
+      "explication": "Très pauvre en eau et acide, il empêche les bactéries de se développer."
+    },
+    {
+      "q": "Pourquoi les flamants roses sont-ils roses ?",
+      "choices": [
+        "À cause des pigments des crevettes et des algues qu'ils mangent",
+        "Ils naissent roses",
+        "Ils se roulent dans la boue",
+        "À cause du soleil"
+      ],
+      "correct": 0,
+      "explication": "Les poussins naissent gris et deviennent roses en deux ou trois ans."
+    },
+    {
+      "q": "Pourquoi les oignons font-ils pleurer ?",
+      "choices": [
+        "Ils libèrent un gaz irritant quand on les coupe",
+        "Ils contiennent du piment",
+        "Leur odeur est trop forte",
+        "Ils sont acides"
+      ],
+      "correct": 0,
+      "explication": "Le gaz forme un léger acide au contact des larmes ; refroidir l'oignon limite l'effet."
+    },
+    {
+      "q": "Combien de temps faudrait-il pour compter jusqu'à un milliard, à raison d'un nombre par seconde ?",
+      "choices": [
+        "Environ 32 ans",
+        "Environ 3 jours",
+        "Environ 1 an",
+        "Environ 300 ans"
+      ],
+      "correct": 0,
+      "explication": "Un million de secondes, c'est environ 11 jours et demi."
+    },
+    {
+      "q": "Combien de temps dure environ un battement d'ailes d'un colibri ?",
+      "choices": [
+        "Moins de 2 centièmes de seconde",
+        "1 seconde",
+        "1 dixième de seconde",
+        "10 secondes"
+      ],
+      "correct": 0,
+      "explication": "Certains colibris battent des ailes jusqu'à 80 fois par seconde."
+    },
+    {
+      "q": "Quel est le nombre le plus souvent cité comme « nombre préféré » dans les sondages mondiaux ?",
+      "choices": [
+        "7",
+        "3",
+        "13",
+        "42"
+      ],
+      "correct": 0,
+      "explication": "Un sondage en ligne d'Alex Bellos en 2014 auprès de 44 000 personnes l'a placé en tête."
+    },
+    {
+      "q": "Pourquoi le nombre 42 est-il célèbre chez les amateurs de science-fiction ?",
+      "choices": [
+        "C'est « la réponse à la grande question sur la vie, l'univers et le reste »",
+        "C'est l'âge d'Isaac Asimov",
+        "C'est le numéro du Faucon Millenium",
+        "C'est le nombre de planètes de Star Trek"
+      ],
+      "correct": 0,
+      "explication": "Il vient du « Guide du voyageur galactique » de Douglas Adams."
+    },
+    {
+      "q": "Quelle est la couleur la plus fréquente parmi les drapeaux du monde ?",
+      "choices": [
+        "Le rouge",
+        "Le bleu",
+        "Le vert",
+        "Le blanc"
+      ],
+      "correct": 0,
+      "explication": "Environ trois drapeaux sur quatre contiennent du rouge."
+    },
+    {
+      "q": "Combien de temps met un rayon de lumière pour faire le tour de la Terre ?",
+      "choices": [
+        "Environ 0,13 seconde",
+        "Environ 1 seconde",
+        "Environ 1 minute",
+        "Environ 1 heure"
+      ],
+      "correct": 0,
+      "explication": "La lumière pourrait faire environ 7,5 fois le tour de la Terre en une seconde."
+    },
+    {
+      "q": "Combien de dents un adulte possède-t-il en principe, dents de sagesse comprises ?",
+      "choices": [
+        "32",
+        "28",
+        "20",
+        "36"
+      ],
+      "correct": 0,
+      "explication": "Un enfant n'a que 20 dents de lait."
+    },
+    {
+      "q": "Pourquoi les avions de ligne volent-ils autour de 10 000 mètres d'altitude ?",
+      "choices": [
+        "L'air y est moins dense, ce qui économise du carburant",
+        "Pour éviter les oiseaux",
+        "Pour être plus près des satellites",
+        "C'est la loi"
+      ],
+      "correct": 0,
+      "explication": "Ils volent aussi au-dessus de la plupart des nuages et des turbulences météo."
+    },
+    {
+      "q": "Pourquoi les hublots d'avion sont-ils arrondis ?",
+      "choices": [
+        "Les angles concentraient les contraintes et ont provoqué des accidents",
+        "Pour la beauté",
+        "Pour mieux voir",
+        "Pour coûter moins cher"
+      ],
+      "correct": 0,
+      "explication": "Des Comet britanniques se sont désintégrés en vol au début des années 1950 à cause de fissures partant des angles."
+    },
+    {
+      "q": "Combien pèse environ un nuage cumulus moyen ?",
+      "choices": [
+        "Environ 500 tonnes",
+        "Environ 1 kilo",
+        "Environ 1 tonne",
+        "Environ 50 kilos"
+      ],
+      "correct": 0,
+      "explication": "Ses gouttelettes sont si fines et dispersées qu'il flotte malgré tout."
+    },
+    {
+      "q": "Quel fruit contient le plus de vitamine C parmi ceux-ci ?",
+      "choices": [
+        "Le kiwi",
+        "L'orange",
+        "La pomme",
+        "La banane"
+      ],
+      "correct": 0,
+      "explication": "Le cassis et la goyave en contiennent encore plus."
+    },
+    {
+      "q": "Combien de litres d'eau faut-il environ pour produire 1 kg de bœuf ?",
+      "choices": [
+        "Environ 15 000 litres",
+        "Environ 10 litres",
+        "Environ 150 litres",
+        "Environ 1 000 000 litres"
+      ],
+      "correct": 0,
+      "explication": "Ce chiffre inclut principalement l'eau de pluie utilisée pour faire pousser l'alimentation des animaux."
+    },
+    {
+      "q": "Pourquoi le ciel est-il rouge au coucher du soleil ?",
+      "choices": [
+        "La lumière traverse plus d'atmosphère, ce qui diffuse le bleu et ne laisse passer que le rouge",
+        "Le Soleil devient plus froid",
+        "À cause de la pollution uniquement",
+        "Le Soleil change de couleur"
+      ],
+      "correct": 0,
+      "explication": "Les particules, comme les cendres volcaniques, peuvent rendre les couchers de soleil encore plus spectaculaires."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Un œuf frais coule dans l'eau, alors qu'un œuf ancien flotte.",
+      "correct": true,
+      "explication": "La poche d'air de l'œuf grossit avec le temps, ce qui le fait flotter."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Les poissons rouges deviennent blancs s'ils vivent dans l'obscurité.",
+      "correct": true,
+      "explication": "Leur couleur dépend en partie de la lumière ; sans elle, ils pâlissent."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "La Grande Muraille de Chine est un seul mur continu.",
+      "correct": false,
+      "explication": "C'est un ensemble de murs construits à différentes époques, totalisant plus de 21 000 km."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Les vaches ont des meilleures amies et stressent lorsqu'on les sépare.",
+      "correct": true,
+      "explication": "Une étude britannique a mesuré une baisse de leur rythme cardiaque en présence de leur compagne préférée."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le ketchup était vendu comme médicament aux États-Unis au XIXe siècle.",
+      "correct": true,
+      "explication": "Dans les années 1830, des pilules à base de tomate étaient vantées contre l'indigestion."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Il est impossible d'éternuer les yeux ouverts.",
+      "correct": false,
+      "explication": "C'est difficile car un réflexe ferme les paupières, mais certaines personnes y parviennent."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Les crocodiles ne peuvent pas tirer la langue.",
+      "correct": true,
+      "explication": "Leur langue est attachée au plancher de la bouche par une membrane."
+    },
+    {
+      "q": "Combien de temps vit une mouche domestique ?",
+      "choices": [
+        "Environ un mois",
+        "Environ 24 heures",
+        "Environ 1 an",
+        "Environ 1 semaine"
+      ],
+      "correct": 0,
+      "explication": "Une femelle peut pondre plusieurs centaines d'œufs dans sa vie."
+    },
+    {
+      "q": "Quel est l'aliment le plus volé au monde, selon plusieurs études ?",
+      "choices": [
+        "Le fromage",
+        "Le chocolat",
+        "La viande",
+        "Le café"
+      ],
+      "correct": 0,
+      "explication": "On estime qu'environ 4 % de la production mondiale de fromage serait volée."
+    },
+    {
+      "q": "Pourquoi les pompiers sont-ils appelés « soldats du feu » en France ?",
+      "choices": [
+        "La brigade de Paris est une unité militaire depuis Napoléon",
+        "Ils combattaient pendant la guerre",
+        "Ils portent des uniformes rouges",
+        "Ils utilisent des canons"
+      ],
+      "correct": 0,
+      "explication": "Napoléon a créé le bataillon de sapeurs-pompiers de Paris en 1811 après l'incendie de l'ambassade d'Autriche."
+    },
+    {
+      "q": "Quel numéro d'urgence européen fonctionne dans tous les pays de l'Union, même sans carte SIM ?",
+      "choices": [
+        "112",
+        "911",
+        "18",
+        "999"
+      ],
+      "correct": 0,
+      "explication": "Le 911 est américain, le 18 français (pompiers) et le 999 britannique."
+    },
+    {
+      "q": "Combien de temps faut-il pour qu'une pomme de pin s'ouvre au soleil ?",
+      "choices": [
+        "Quelques heures, selon la chaleur et la sécheresse",
+        "Plusieurs années",
+        "Quelques secondes",
+        "Elle ne s'ouvre jamais seule"
+      ],
+      "correct": 0,
+      "explication": "Elle se referme par temps humide pour protéger ses graines : c'est un baromètre naturel."
+    },
+    {
+      "q": "Quel métal est le plus conducteur d'électricité ?",
+      "choices": [
+        "L'argent",
+        "Le cuivre",
+        "L'or",
+        "L'aluminium"
+      ],
+      "correct": 0,
+      "explication": "Le cuivre est le plus utilisé car il est beaucoup moins cher."
+    },
+    {
+      "q": "Combien de pièces compose un jeu d'échecs complet ?",
+      "choices": [
+        "32",
+        "16",
+        "64",
+        "24"
+      ],
+      "correct": 0,
+      "explication": "Chaque joueur dispose de 16 pièces, dont 8 pions."
+    },
+    {
+      "q": "Combien de cartes contient un jeu de tarot ?",
+      "choices": [
+        "78",
+        "52",
+        "32",
+        "54"
+      ],
+      "correct": 0,
+      "explication": "Il comprend 56 cartes de couleurs, 21 atouts et l'excuse."
+    },
+    {
+      "q": "Quel personnage historique représente traditionnellement le roi de cœur dans le jeu de cartes français ?",
+      "choices": [
+        "Charlemagne",
+        "César",
+        "Alexandre le Grand",
+        "David"
+      ],
+      "correct": 0,
+      "explication": "Dans le portrait de Paris, le roi de pique est David, celui de trèfle Alexandre et celui de carreau César."
+    },
+    {
+      "q": "Quel jeu de cartes a été inventé au début du XXe siècle aux États-Unis, à partir du whist ?",
+      "choices": [
+        "Le bridge contrat",
+        "La belote",
+        "Le poker",
+        "Le tarot"
+      ],
+      "correct": 0,
+      "explication": "Harold Vanderbilt a fixé les règles du bridge contrat en 1925, lors d'une croisière."
+    },
+    {
+      "q": "Combien de temps dure un match de football professionnel, hors prolongations ?",
+      "choices": [
+        "90 minutes",
+        "80 minutes",
+        "60 minutes",
+        "100 minutes"
+      ],
+      "correct": 0,
+      "explication": "Le temps additionnel compense les arrêts de jeu."
+    },
+    {
+      "q": "Combien de temps dure un quart-temps en NBA ?",
+      "choices": [
+        "12 minutes",
+        "10 minutes",
+        "15 minutes",
+        "20 minutes"
+      ],
+      "correct": 0,
+      "explication": "Les compétitions FIBA utilisent des quarts-temps de 10 minutes."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le mot « mot » vient du latin « muttum », un grognement ou un son.",
+      "correct": true,
+      "explication": "« Ne dire mot » signifiait à l'origine ne pas émettre le moindre son."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le code postal de Paris commence par 75 parce que c'est le 75e département dans l'ordre alphabétique de l'ancienne liste.",
+      "correct": true,
+      "explication": "La Seine était le 75e département ; Paris a gardé ce numéro après la réorganisation de 1968."
+    },
+    {
+      "q": "Pourquoi Paris a-t-elle 20 arrondissements disposés en escargot ?",
+      "choices": [
+        "Ils ont été numérotés en spirale lors de l'agrandissement de 1860",
+        "Pour imiter une coquille",
+        "Par ordre de population",
+        "Par ordre de création"
+      ],
+      "correct": 0,
+      "explication": "Avant 1860, Paris comptait 12 arrondissements."
+    },
+    {
+      "q": "Combien de ponts traversent la Seine à Paris ?",
+      "choices": [
+        "37",
+        "12",
+        "100",
+        "5"
+      ],
+      "correct": 0,
+      "explication": "Le plus ancien pont encore debout est, paradoxalement, le Pont-Neuf, achevé en 1607."
+    },
+    {
+      "q": "Pourquoi le Pont-Neuf s'appelle-t-il ainsi alors qu'il est le plus vieux pont de Paris ?",
+      "choices": [
+        "Il était le premier pont sans maisons construit, nouveau à son époque",
+        "Il a été reconstruit en 2000",
+        "C'est une plaisanterie",
+        "Il a 9 arches, « neuf »"
+      ],
+      "correct": 0,
+      "explication": "Henri IV l'a inauguré ; il a été le premier pont parisien avec des trottoirs."
+    },
+    {
+      "q": "Combien de stations compte le métro de Paris, environ ?",
+      "choices": [
+        "Plus de 300",
+        "Environ 50",
+        "Environ 100",
+        "Plus de 1 000"
+      ],
+      "correct": 0,
+      "explication": "La première ligne a ouvert en juillet 1900, pendant l'Exposition universelle."
+    },
+    {
+      "q": "Quelle est la station de métro la plus profonde de Paris ?",
+      "choices": [
+        "Abbesses",
+        "Châtelet",
+        "Bastille",
+        "Saint-Lazare"
+      ],
+      "correct": 0,
+      "explication": "Elle se trouve à environ 36 mètres sous la butte Montmartre."
+    },
+    {
+      "q": "Combien de temps faudrait-il pour lire Wikipédia en français en entier, à raison de 8 heures par jour ?",
+      "choices": [
+        "Plusieurs décennies",
+        "Environ 1 mois",
+        "Environ 1 an",
+        "Environ 1 semaine"
+      ],
+      "correct": 0,
+      "explication": "La version française dépasse 2,6 millions d'articles."
+    },
+    {
+      "q": "Combien d'articles environ compte Wikipédia en français ?",
+      "choices": [
+        "Plus de 2,6 millions",
+        "Environ 100 000",
+        "Environ 500 000",
+        "Environ 20 millions"
+      ],
+      "correct": 0,
+      "explication": "La version anglaise dépasse 6,9 millions d'articles."
+    },
+    {
+      "q": "Quelle est la langue avec le plus d'articles sur Wikipédia ?",
+      "choices": [
+        "L'anglais",
+        "Le cebuano",
+        "L'allemand",
+        "Le français"
+      ],
+      "correct": 0,
+      "explication": "Le cebuano, langue des Philippines, a longtemps été deuxième grâce à des articles créés par un robot."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "La première image publiée sur le Web était une photo d'un groupe de musique parodique du CERN.",
+      "correct": true,
+      "explication": "Les Horribles Cernettes, en 1992, étaient composées d'employées du laboratoire."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le mot « robot » est apparu pour la première fois dans une pièce de théâtre.",
+      "correct": true,
+      "explication": "Il vient de la pièce « R.U.R. » de Karel Čapek (1920)."
+    },
+    {
       "q": "Quel est le seul nombre premier pair ?",
       "choices": [
         "2",

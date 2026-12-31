@@ -1,0 +1,1116 @@
+{
+  "name": "Disney & Pixar",
+  "icon": "🏰",
+  "questions": [
+    {
+      "q": "Quel est le premier long métrage d'animation des studios Disney, sorti en 1937 ?",
+      "choices": [
+        "Blanche-Neige et les Sept Nains",
+        "Pinocchio",
+        "Fantasia",
+        "Bambi"
+      ],
+      "correct": 0,
+      "explication": "Walt Disney avait hypothéqué sa maison pour terminer le film, surnommé « la folie de Disney »."
+    },
+    {
+      "q": "Comment s'appelle le petit éléphant aux grandes oreilles qui apprend à voler ?",
+      "choices": [
+        "Dumbo",
+        "Bambi",
+        "Pongo",
+        "Tantor"
+      ],
+      "correct": 0,
+      "explication": "Le film de 1941 dure à peine plus d'une heure, l'un des plus courts de Disney."
+    },
+    {
+      "q": "Quel est le nom du grillon qui sert de conscience à Pinocchio ?",
+      "choices": [
+        "Jiminy Cricket",
+        "Timon",
+        "Sébastien",
+        "Zazu"
+      ],
+      "correct": 0,
+      "explication": "Sébastien est le crabe de « La Petite Sirène » et Zazu le calao du « Roi lion »."
+    },
+    {
+      "q": "Dans « Le Roi lion », comment s'appelle l'oncle de Simba ?",
+      "choices": [
+        "Scar",
+        "Mufasa",
+        "Rafiki",
+        "Shenzi"
+      ],
+      "correct": 0,
+      "explication": "Mufasa est le père de Simba ; Shenzi est l'une des hyènes."
+    },
+    {
+      "q": "Quel est le nom du génie dans « Aladdin » en version originale, doublé par Robin Williams ?",
+      "choices": [
+        "Le Génie",
+        "Jafar",
+        "Iago",
+        "Abu"
+      ],
+      "correct": 0,
+      "explication": "Robin Williams a improvisé une grande partie de ses répliques."
+    },
+    {
+      "q": "Comment s'appelle le cowboy jouet de « Toy Story » ?",
+      "choices": [
+        "Woody",
+        "Buzz",
+        "Rex",
+        "Zigzag"
+      ],
+      "correct": 0,
+      "explication": "Buzz l'Éclair est le jouet de l'espace ; Rex est le dinosaure."
+    },
+    {
+      "q": "Quel studio a produit « Toy Story » (1995), premier long métrage entièrement en images de synthèse ?",
+      "choices": [
+        "Pixar",
+        "DreamWorks",
+        "Blue Sky",
+        "Illumination"
+      ],
+      "correct": 0,
+      "explication": "Disney a racheté Pixar en 2006 pour 7,4 milliards de dollars."
+    },
+    {
+      "q": "Dans « Le Monde de Nemo », de quelle espèce est Nemo ?",
+      "choices": [
+        "Un poisson-clown",
+        "Un poisson-chirurgien",
+        "Un hippocampe",
+        "Un poisson-ange"
+      ],
+      "correct": 0,
+      "explication": "Dory, son amie, est un poisson-chirurgien bleu."
+    },
+    {
+      "q": "Comment s'appelle la reine des neiges qui a des pouvoirs de glace ?",
+      "choices": [
+        "Elsa",
+        "Anna",
+        "Raiponce",
+        "Merida"
+      ],
+      "correct": 0,
+      "explication": "Anna est sa sœur ; Raiponce et Merida sont d'autres héroïnes."
+    },
+    {
+      "q": "Quel petit robot nettoie une Terre abandonnée dans un film Pixar de 2008 ?",
+      "choices": [
+        "WALL-E",
+        "EVE",
+        "Baymax",
+        "R2-D2"
+      ],
+      "correct": 0,
+      "explication": "EVE est le robot de reconnaissance dont il tombe amoureux."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Mickey Mouse s'appelait à l'origine Mortimer Mouse.",
+      "correct": true,
+      "explication": "Lillian, l'épouse de Walt Disney, aurait trouvé « Mortimer » trop pompeux et suggéré « Mickey »."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Dans « La Belle et la Bête », la Bête s'appelle Gaston.",
+      "correct": false,
+      "explication": "Gaston est le chasseur prétentieux qui veut épouser Belle."
+    },
+    {
+      "q": "Quel est le nom de la fée qui accompagne Peter Pan ?",
+      "choices": [
+        "La fée Clochette",
+        "La fée Marraine",
+        "La fée Bleue",
+        "Flora"
+      ],
+      "correct": 0,
+      "explication": "La fée Bleue donne vie à Pinocchio ; Flora est l'une des trois bonnes fées de « La Belle au bois dormant »."
+    },
+    {
+      "q": "Dans « Cendrillon », à quelle heure le sortilège prend-il fin ?",
+      "choices": [
+        "À minuit",
+        "À 1 heure du matin",
+        "Au lever du soleil",
+        "À 22 heures"
+      ],
+      "correct": 0,
+      "explication": "La pantoufle de verre perdue permet au prince de la retrouver."
+    },
+    {
+      "q": "Quel personnage de Disney dort après avoir mangé une pomme empoisonnée ?",
+      "choices": [
+        "Blanche-Neige",
+        "Aurore",
+        "Ariel",
+        "Belle"
+      ],
+      "correct": 0,
+      "explication": "Aurore, la Belle au bois dormant, se pique le doigt sur un fuseau."
+    },
+    {
+      "q": "Comment s'appelle le parc d'attractions Disney ouvert près de Paris en 1992 ?",
+      "choices": [
+        "Disneyland Paris",
+        "Disney World Europe",
+        "EuroMickey",
+        "Disney Village Park"
+      ],
+      "correct": 0,
+      "explication": "Il s'est d'abord appelé Euro Disney Resort."
+    },
+    {
+      "q": "Quel film Disney de 1996 est adapté d'un roman de Victor Hugo ?",
+      "choices": [
+        "Le Bossu de Notre-Dame",
+        "Les Misérables",
+        "Hercule",
+        "Pocahontas"
+      ],
+      "correct": 0,
+      "explication": "Le film a été jugé si sombre qu'une suite plus légère est sortie directement en vidéo."
+    },
+    {
+      "q": "Quel film Disney est sorti en premier ?",
+      "choices": [
+        "Cendrillon (1950)",
+        "La Petite Sirène (1989)",
+        "Le Roi lion (1994)",
+        "La Belle et la Bête (1991)"
+      ],
+      "correct": 0,
+      "explication": "« Cendrillon » a sauvé le studio, alors très endetté après la guerre."
+    },
+    {
+      "q": "Quel ours est le meilleur ami de Mowgli dans « Le Livre de la jungle » ?",
+      "choices": [
+        "Baloo",
+        "Bagheera",
+        "Shere Khan",
+        "Kaa"
+      ],
+      "correct": 0,
+      "explication": "Bagheera est la panthère, Shere Khan le tigre et Kaa le serpent."
+    },
+    {
+      "q": "Dans « Monstres & Cie », de quoi les monstres ont-ils besoin pour alimenter leur ville ?",
+      "choices": [
+        "Des cris d'enfants",
+        "Du chocolat",
+        "Des rêves",
+        "Des larmes"
+      ],
+      "correct": 0,
+      "explication": "À la fin, ils découvrent que les rires produisent encore plus d'énergie."
+    },
+    {
+      "q": "Comment s'appelle le rat cuisinier de « Ratatouille » ?",
+      "choices": [
+        "Rémy",
+        "Émile",
+        "Linguini",
+        "Gusteau"
+      ],
+      "correct": 0,
+      "explication": "Linguini est le commis qu'il guide en se cachant sous sa toque."
+    },
+    {
+      "q": "Dans quelle ville se déroule « Ratatouille » ?",
+      "choices": [
+        "Paris",
+        "Lyon",
+        "Marseille",
+        "Rome"
+      ],
+      "correct": 0,
+      "explication": "Le restaurant de Gusteau est inspiré de grandes maisons parisiennes."
+    },
+    {
+      "q": "Quel film Pixar se déroule en grande partie dans le pays des morts mexicain ?",
+      "choices": [
+        "Coco",
+        "Vice-versa",
+        "Soul",
+        "Encanto"
+      ],
+      "correct": 0,
+      "explication": "Le film s'inspire du Día de los Muertos, la fête des morts mexicaine."
+    },
+    {
+      "q": "Quel film Pixar se passe dans la tête d'une petite fille nommée Riley ?",
+      "choices": [
+        "Vice-versa",
+        "Soul",
+        "Alerte rouge",
+        "Là-haut"
+      ],
+      "correct": 0,
+      "explication": "Joie, Tristesse, Colère, Peur et Dégoût pilotent ses émotions."
+    },
+    {
+      "q": "Dans « Là-haut », comment la maison de Carl s'envole-t-elle ?",
+      "choices": [
+        "Grâce à des milliers de ballons",
+        "Grâce à un moteur",
+        "Grâce à une tornade",
+        "Grâce à un dirigeable"
+      ],
+      "correct": 0,
+      "explication": "Carl veut rejoindre les chutes du Paradis en Amérique du Sud."
+    },
+    {
+      "q": "Comment s'appellent les deux écureuils malicieux de Disney ?",
+      "choices": [
+        "Tic et Tac",
+        "Pif et Hercule",
+        "Chip et Dale",
+        "Timon et Pumbaa"
+      ],
+      "correct": 0,
+      "explication": "En anglais, ils s'appellent Chip 'n' Dale."
+    },
+    {
+      "q": "Quel est le nom du chien de Mickey ?",
+      "choices": [
+        "Pluto",
+        "Dingo",
+        "Max",
+        "Rantanplan"
+      ],
+      "correct": 0,
+      "explication": "Dingo (Goofy) est aussi un chien, mais il parle et marche debout."
+    },
+    {
+      "q": "Comment s'appelle le canard colérique, ami de Mickey ?",
+      "choices": [
+        "Donald",
+        "Daffy",
+        "Picsou",
+        "Riri"
+      ],
+      "correct": 0,
+      "explication": "Daffy Duck appartient à la Warner ; Picsou est l'oncle de Donald."
+    },
+    {
+      "q": "Comment s'appelle l'oncle milliardaire de Donald, qui plonge dans sa piscine de pièces d'or ?",
+      "choices": [
+        "Picsou",
+        "Gripsou",
+        "Géo Trouvetou",
+        "Archibald"
+      ],
+      "correct": 0,
+      "explication": "Gripsou est son rival écossais ; Géo Trouvetou est l'inventeur de Donaldville."
+    },
+    {
+      "q": "Quel film Disney raconte l'histoire d'une jeune Chinoise qui se déguise en homme pour partir à la guerre ?",
+      "choices": [
+        "Mulan",
+        "Pocahontas",
+        "Vaiana",
+        "Raya"
+      ],
+      "correct": 0,
+      "explication": "Le film de 1998 s'inspire de la légende de Hua Mulan."
+    },
+    {
+      "q": "Dans « Vaiana », quel demi-dieu accompagne l'héroïne ?",
+      "choices": [
+        "Maui",
+        "Tamatoa",
+        "Te Fiti",
+        "Pua"
+      ],
+      "correct": 0,
+      "explication": "Tamatoa est le crabe géant et Te Fiti la déesse de l'île."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "« La Reine des neiges » est inspirée d'un conte de Hans Christian Andersen.",
+      "correct": true,
+      "explication": "Elle s'inspire très librement de « La Reine des neiges » (1844), qui n'a pas d'héroïne nommée Elsa."
+    },
+    {
+      "q": "Quel est le nom du royaume d'Elsa et Anna ?",
+      "choices": [
+        "Arendelle",
+        "Corona",
+        "DunBroch",
+        "Agrabah"
+      ],
+      "correct": 0,
+      "explication": "Corona est le royaume de Raiponce, DunBroch celui de Merida et Agrabah celui d'Aladdin."
+    },
+    {
+      "q": "En quelle année est sorti le dessin animé « Le Roi lion » ?",
+      "choices": [
+        "1994",
+        "1989",
+        "1998",
+        "2001"
+      ],
+      "correct": 0,
+      "explication": "Il a longtemps été le dessin animé traditionnel le plus rentable de l'histoire."
+    },
+    {
+      "q": "Quel acteur a prêté sa voix en anglais à Buzz l'Éclair dans « Toy Story » ?",
+      "choices": [
+        "Tim Allen",
+        "Tom Hanks",
+        "Billy Crystal",
+        "John Goodman"
+      ],
+      "correct": 0,
+      "explication": "Tom Hanks double Woody ; Billy Crystal et John Goodman sont les héros de « Monstres & Cie »."
+    },
+    {
+      "q": "Quel est le nom de la fille aux cheveux magiques, longs de 21 mètres, enfermée dans une tour ?",
+      "choices": [
+        "Raiponce",
+        "Aurore",
+        "Jasmine",
+        "Tiana"
+      ],
+      "correct": 0,
+      "explication": "Le film « Raiponce » (2010) s'inspire d'un conte des frères Grimm."
+    },
+    {
+      "q": "Dans « La Princesse et la Grenouille », dans quelle ville vit Tiana ?",
+      "choices": [
+        "La Nouvelle-Orléans",
+        "Chicago",
+        "New York",
+        "Atlanta"
+      ],
+      "correct": 0,
+      "explication": "Elle rêve d'ouvrir son propre restaurant."
+    },
+    {
+      "q": "Quel méchant de Disney veut faire un manteau avec la fourrure de 99 chiots ?",
+      "choices": [
+        "Cruella d'Enfer",
+        "Ursula",
+        "Maléfique",
+        "Madame Médusa"
+      ],
+      "correct": 0,
+      "explication": "Ursula est la sorcière des mers de « La Petite Sirène »."
+    },
+    {
+      "q": "Quel film Disney de 2016 met en scène une lapine policière et un renard arnaqueur ?",
+      "choices": [
+        "Zootopie",
+        "Robin des Bois",
+        "Volt",
+        "Chicken Little"
+      ],
+      "correct": 0,
+      "explication": "Dans « Robin des Bois » (1973), le héros est lui-même un renard."
+    },
+    {
+      "q": "Dans « Les Indestructibles », quel est le super-pouvoir d'Hélène Parr (Elastigirl) ?",
+      "choices": [
+        "Son corps est élastique",
+        "Elle est invisible",
+        "Elle est super-rapide",
+        "Elle est super-forte"
+      ],
+      "correct": 0,
+      "explication": "Sa fille Violette devient invisible et son fils Flèche est super-rapide."
+    },
+    {
+      "q": "Quel était le premier nom imaginé par Walt Disney pour Mickey ?",
+      "choices": [
+        "Mortimer",
+        "Oswald",
+        "Marcel",
+        "Max"
+      ],
+      "correct": 0,
+      "explication": "Sa femme Lillian l'aurait convaincu de choisir un nom plus doux."
+    },
+    {
+      "q": "Quel personnage Walt Disney a-t-il perdu en 1928 au profit de son distributeur, ce qui l'a poussé à créer Mickey ?",
+      "choices": [
+        "Oswald le lapin chanceux",
+        "Félix le chat",
+        "Pat Hibulaire",
+        "Pluto"
+      ],
+      "correct": 0,
+      "explication": "Disney n'a récupéré les droits d'Oswald qu'en 2006, en échange d'un commentateur sportif."
+    },
+    {
+      "q": "Combien de doigts ont les mains de Mickey ?",
+      "choices": [
+        "Quatre",
+        "Cinq",
+        "Trois",
+        "Six"
+      ],
+      "correct": 0,
+      "explication": "Moins de doigts à dessiner faisait gagner du temps aux animateurs."
+    },
+    {
+      "q": "Quel est le nom du château qui sert de modèle à celui de « La Belle au bois dormant » à Disneyland en Californie ?",
+      "choices": [
+        "Le château de Neuschwanstein, en Bavière",
+        "Le château de Chambord",
+        "Le château de Windsor",
+        "Le château d'Ussé"
+      ],
+      "correct": 0,
+      "explication": "Celui de Disneyland Paris s'inspire aussi d'Ussé et du Mont-Saint-Michel."
+    },
+    {
+      "q": "En quelle année Disneyland Paris a-t-il ouvert ses portes ?",
+      "choices": [
+        "1992",
+        "1985",
+        "2000",
+        "1998"
+      ],
+      "correct": 0,
+      "explication": "Il s'appelait alors « Euro Disney Resort »."
+    },
+    {
+      "q": "Quel parc Disney a ouvert le premier, en 1955 ?",
+      "choices": [
+        "Disneyland en Californie",
+        "Magic Kingdom en Floride",
+        "Tokyo Disneyland",
+        "Disneyland Paris"
+      ],
+      "correct": 0,
+      "explication": "Walt Disney l'a inauguré le 17 juillet 1955 à Anaheim."
+    },
+    {
+      "q": "Quel conte d'Hans Christian Andersen a inspiré « La Reine des neiges » (2013) ?",
+      "choices": [
+        "« La Reine des neiges »",
+        "« La Petite Sirène »",
+        "« La Petite Fille aux allumettes »",
+        "« Le Vilain Petit Canard »"
+      ],
+      "correct": 0,
+      "explication": "L'histoire d'origine n'a presque rien à voir avec Elsa et Anna, qui sont des créations du studio."
+    },
+    {
+      "q": "Combien de temps Pixar a-t-il mis pour mettre au point les cheveux de Mérida dans « Rebelle » ?",
+      "choices": [
+        "Environ trois ans",
+        "Une semaine",
+        "Un mois",
+        "Dix ans"
+      ],
+      "correct": 0,
+      "explication": "Elle a environ 1 500 boucles de cheveux simulées individuellement."
+    },
+    {
+      "q": "Quel film Pixar a été le premier à avoir une héroïne principale ?",
+      "choices": [
+        "Rebelle",
+        "Vice-versa",
+        "Le Monde de Dory",
+        "Alerte rouge"
+      ],
+      "correct": 0,
+      "explication": "Il est sorti en 2012 et a remporté l'Oscar du meilleur film d'animation."
+    },
+    {
+      "q": "Quel film de 1940 de Disney ne contient aucun dialogue, uniquement de la musique classique illustrée ?",
+      "choices": [
+        "Fantasia",
+        "Dumbo",
+        "Bambi",
+        "Pinocchio"
+      ],
+      "correct": 0,
+      "explication": "Mickey y apparaît en apprenti sorcier sur une œuvre de Paul Dukas."
+    },
+    {
+      "q": "Quel court métrage Disney de 1932, premier dessin animé en Technicolor trichrome, a remporté le premier Oscar du court métrage d'animation ?",
+      "choices": [
+        "Des arbres et des fleurs",
+        "Steamboat Willie",
+        "Les Trois Petits Cochons",
+        "La Danse macabre"
+      ],
+      "correct": 0,
+      "explication": "« Steamboat Willie » (1928) était le premier Mickey sonorisé, en noir et blanc."
+    },
+    {
+      "q": "Quel est le prénom de la fille du roi Triton dans « La Petite Sirène » ?",
+      "choices": [
+        "Ariel",
+        "Ursula",
+        "Mélody",
+        "Flounder"
+      ],
+      "correct": 0,
+      "explication": "Melody est la fille d'Ariel dans la suite sortie directement en vidéo."
+    },
+    {
+      "q": "Quel film Disney de 1994 est le plus gros succès du dessin animé traditionnel de l'histoire ?",
+      "choices": [
+        "Le Roi lion",
+        "Aladdin",
+        "La Belle et la Bête",
+        "Pocahontas"
+      ],
+      "correct": 0,
+      "explication": "Le remake de 2019 en images de synthèse a fait encore plus de recettes."
+    },
+    {
+      "q": "Quel acteur prête sa voix au Génie dans la version originale d'« Aladdin » (1992) ?",
+      "choices": [
+        "Robin Williams",
+        "Jim Carrey",
+        "Eddie Murphy",
+        "Will Smith"
+      ],
+      "correct": 0,
+      "explication": "Il a improvisé une grande partie de son texte ; Will Smith a joué le Génie dans le remake de 2019."
+    },
+    {
+      "q": "Quel film Disney est le premier dessin animé nommé à l'Oscar du meilleur film, en 1992 ?",
+      "choices": [
+        "La Belle et la Bête",
+        "Le Roi lion",
+        "Blanche-Neige",
+        "La Petite Sirène"
+      ],
+      "correct": 0,
+      "explication": "Il a ouvert la voie à « Là-haut » et « Toy Story 3 », nommés après lui."
+    },
+    {
+      "q": "Combien de dalmatiens figurent dans le titre du film de Disney de 1961 ?",
+      "choices": [
+        "101",
+        "99",
+        "102",
+        "15"
+      ],
+      "correct": 0,
+      "explication": "Pour la première fois, Disney a utilisé la photocopie Xerox pour reproduire les dessins des chiots."
+    },
+    {
+      "q": "Quel film de Disney a été le premier à utiliser la caméra multiplane pour donner de la profondeur aux décors ?",
+      "choices": [
+        "Le court métrage « Le Vieux Moulin » (1937)",
+        "Blanche-Neige",
+        "Bambi",
+        "Fantasia"
+      ],
+      "correct": 0,
+      "explication": "Cette caméra superposait plusieurs plaques de verre peintes à différentes distances."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Walt Disney a remporté plus d'Oscars que toute autre personne dans l'histoire.",
+      "correct": true,
+      "explication": "Il en a reçu 22 en compétition, plus 4 Oscars d'honneur."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Mickey et Minnie sont mariés officiellement dans les films.",
+      "correct": false,
+      "explication": "Walt Disney a affirmé qu'ils l'étaient dans la vie privée des personnages, mais ils ne se marient jamais à l'écran."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le premier film de la saga « Pirates des Caraïbes » est inspiré d'une attraction des parcs Disney.",
+      "correct": true,
+      "explication": "L'attraction a ouvert à Disneyland en 1967, la dernière supervisée par Walt Disney."
+    },
+    {
+      "q": "Quel personnage fut la première grande vedette de Walt Disney, avant Mickey, perdu au profit du distributeur Universal en 1928 ?",
+      "choices": [
+        "Oswald le lapin chanceux",
+        "Félix le chat",
+        "Julius le chat",
+        "Pat Hibulaire"
+      ],
+      "correct": 0,
+      "explication": "Privé des droits d'Oswald, Disney créa Mickey ; la société n'a récupéré Oswald qu'en 2006, en échange du commentateur sportif Al Michaels.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel court métrage de 1928, avec Mickey, fut l'un des premiers dessins animés au son synchronisé ?",
+      "choices": [
+        "Steamboat Willie",
+        "Plane Crazy",
+        "Le Chant du squelette",
+        "Fantasia"
+      ],
+      "correct": 0,
+      "explication": "« Plane Crazy » avait été réalisé avant, mais muet ; « Steamboat Willie » est sorti le 18 novembre 1928, date d'anniversaire officielle de Mickey.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui a prêté sa voix à Mickey Mouse de 1928 à 1947 ?",
+      "choices": [
+        "Walt Disney lui-même",
+        "Ub Iwerks",
+        "Clarence Nash",
+        "Jimmy MacDonald"
+      ],
+      "correct": 0,
+      "explication": "Clarence Nash était la voix de Donald ; Ub Iwerks, cofondateur, a dessiné le premier Mickey.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de statuettes Walt Disney a-t-il reçues pour « Blanche-Neige » en 1939 ?",
+      "choices": [
+        "Un Oscar normal et sept petits",
+        "Huit Oscars normaux",
+        "Un seul Oscar d'honneur",
+        "Sept Oscars techniques"
+      ],
+      "correct": 0,
+      "explication": "Shirley Temple lui a remis cet Oscar d'honneur original, accompagné de sept statuettes miniatures.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film Disney de 1940 fut présenté avec un système de son stéréo novateur, le Fantasound ?",
+      "choices": [
+        "Fantasia",
+        "Pinocchio",
+        "Dumbo",
+        "Bambi"
+      ],
+      "correct": 0,
+      "explication": "Le système était si coûteux que seules quelques salles purent l'installer, et le film fut d'abord un échec commercial.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel chef d'orchestre apparaît dans « Fantasia » et serre la main de Mickey ?",
+      "choices": [
+        "Leopold Stokowski",
+        "Arturo Toscanini",
+        "Herbert von Karajan",
+        "Leonard Bernstein"
+      ],
+      "correct": 0,
+      "explication": "Mickey y joue « L'Apprenti sorcier » sur la musique de Paul Dukas.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Pourquoi « Dumbo » (1941) a-t-il été produit avec un budget très réduit ?",
+      "choices": [
+        "Pour renflouer le studio après les échecs de Pinocchio et Fantasia",
+        "À cause d'une grève des animateurs uniquement",
+        "Parce que c'était un court métrage étendu",
+        "Parce que le film était tourné pour l'armée"
+      ],
+      "correct": 0,
+      "explication": "Le film coûta environ 950 000 dollars et rapporta bien plus ; une grève des animateurs éclata pendant sa production.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle méthode de dessin utilisée à partir des « 101 Dalmatiens » (1961) a permis d'économiser des milliers d'heures d'encrage ?",
+      "choices": [
+        "La photocopie xérographique des dessins",
+        "L'ordinateur",
+        "La rotoscopie",
+        "La peinture sur verre"
+      ],
+      "correct": 0,
+      "explication": "Elle explique le trait noir et un peu brut des films Disney des années 1960 et 1970.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film Disney de 1959, inspiré des enluminures médiévales, fut un échec si coûteux qu'il entraîna d'importants licenciements ?",
+      "choices": [
+        "La Belle au bois dormant",
+        "Cendrillon",
+        "Alice au pays des merveilles",
+        "Peter Pan"
+      ],
+      "correct": 0,
+      "explication": "Il avait coûté 6 millions de dollars ; il est aujourd'hui considéré comme un chef-d'œuvre visuel, tourné en Super Technirama 70.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel dernier long métrage d'animation Walt Disney a-t-il supervisé avant sa mort en 1966 ?",
+      "choices": [
+        "Le Livre de la jungle",
+        "Les Aristochats",
+        "Robin des Bois",
+        "Merlin l'Enchanteur"
+      ],
+      "correct": 0,
+      "explication": "« Le Livre de la jungle » est sorti en 1967, quelques mois après sa disparition.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle période de l'histoire des studios est appelée « la Renaissance Disney » ?",
+      "choices": [
+        "De La Petite Sirène (1989) au Roi lion et Tarzan (1999)",
+        "De Blanche-Neige à Bambi (1937-1942)",
+        "De Toy Story à Cars (1995-2006)",
+        "De Raiponce à Vaiana (2010-2016)"
+      ],
+      "correct": 0,
+      "explication": "Après une décennie difficile, le studio enchaîna « La Belle et la Bête », « Aladdin » ou « Le Roi lion ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film Disney fut le premier dessin animé nommé à l'Oscar du meilleur film ?",
+      "choices": [
+        "La Belle et la Bête (1991)",
+        "Le Roi lion",
+        "Blanche-Neige",
+        "Toy Story 3"
+      ],
+      "correct": 0,
+      "explication": "« Là-haut » et « Toy Story 3 » ont ensuite été nommés quand la catégorie comptait dix films.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel compositeur a écrit les chansons de « La Petite Sirène », « La Belle et la Bête » et « Aladdin » ?",
+      "choices": [
+        "Alan Menken",
+        "Hans Zimmer",
+        "Elton John",
+        "Randy Newman"
+      ],
+      "correct": 0,
+      "explication": "Avec le parolier Howard Ashman, mort en 1991 ; Elton John a signé les chansons du « Roi lion ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel compositeur a écrit la musique orchestrale du « Roi lion » en 1994 ?",
+      "choices": [
+        "Hans Zimmer",
+        "Alan Menken",
+        "John Williams",
+        "Danny Elfman"
+      ],
+      "correct": 0,
+      "explication": "Il obtint l'Oscar ; Elton John et Tim Rice ont écrit les chansons.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle pièce de Shakespeare a souvent été rapprochée de l'histoire du « Roi lion » ?",
+      "choices": [
+        "Hamlet",
+        "Macbeth",
+        "Le Roi Lear",
+        "Othello"
+      ],
+      "correct": 0,
+      "explication": "Un oncle qui tue le roi, son frère, et un prince qui doit venger son père.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel animateur a donné vie à Ariel, à la Bête et à Raiponce ?",
+      "choices": [
+        "Glen Keane",
+        "Andreas Deja",
+        "Eric Goldberg",
+        "Mark Henn"
+      ],
+      "correct": 0,
+      "explication": "Andreas Deja a animé Scar et Gaston, Eric Goldberg le Génie ; Glen Keane a ensuite réalisé le court métrage « Dear Basketball », oscarisé en 2018.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel studio de Disney, ouvert à Montreuil en 1989, a participé à « Hercule » et « Tarzan » ?",
+      "choices": [
+        "Walt Disney Animation France",
+        "Pixar France",
+        "Disney Feature Paris",
+        "Les Studios de la Victorine"
+      ],
+      "correct": 0,
+      "explication": "Il a fermé en 2003 ; une partie des scènes de « Tarzan » y a été animée.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le premier film de Pixar après « Toy Story » ?",
+      "choices": [
+        "1001 pattes",
+        "Monstres & Cie",
+        "Toy Story 2",
+        "Le Monde de Nemo"
+      ],
+      "correct": 0,
+      "explication": "« 1001 pattes » (1998) sortit la même année que « Fourmiz » de DreamWorks.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel entrepreneur, alors écarté d'Apple, a racheté en 1986 la division graphique de Lucasfilm, devenue Pixar ?",
+      "choices": [
+        "Steve Jobs",
+        "Steve Wozniak",
+        "John Lasseter",
+        "Ed Catmull"
+      ],
+      "correct": 0,
+      "explication": "Ed Catmull en a été le président et John Lasseter le directeur artistique ; Jobs l'a payée environ 10 millions de dollars.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Comment s'appelle la lampe sautillante qui sert de logo à Pixar ?",
+      "choices": [
+        "Luxo Jr.",
+        "Pixie",
+        "Lampy",
+        "Lumos"
+      ],
+      "correct": 0,
+      "explication": "Elle vient d'un court métrage de 1986 nommé aux Oscars.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel code apparaît dans de nombreux films Pixar, en hommage à une salle de classe de l'école CalArts ?",
+      "choices": [
+        "A113",
+        "B52",
+        "C3PO",
+        "1138"
+      ],
+      "correct": 0,
+      "explication": "1138 est un clin d'œil récurrent dans les films de George Lucas.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel camion jaune et rouge apparaît en caméo dans presque tous les films Pixar ?",
+      "choices": [
+        "Le camion Pizza Planet",
+        "Le camion de Dinoco",
+        "Le camion de Mack",
+        "Le camion de glace"
+      ],
+      "correct": 0,
+      "explication": "Il apparaît dès « Toy Story » ; Dinoco est la marque de pétrole fictive de « Cars ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de temps environ a-t-il fallu pour calculer une seule image de « Toy Story » (1995) ?",
+      "choices": [
+        "De 45 minutes à 30 heures",
+        "Environ 10 secondes",
+        "Environ 1 minute",
+        "Environ une semaine"
+      ],
+      "correct": 0,
+      "explication": "Le film compte plus de 110 000 images, rendues sur une ferme de 117 machines.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film Pixar a été visé, juste avant sa sortie en 2001, une plainte pour plagiat finalement rejetée ?",
+      "choices": [
+        "Monstres & Cie",
+        "Coco",
+        "Vice-versa",
+        "Les Indestructibles"
+      ],
+      "correct": 0,
+      "explication": "Une autrice demandait l'interdiction du film, l'estimant copié sur son poème illustré ; le juge a refusé.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film Disney de 2013 est devenu le film d'animation le plus rentable de l'histoire à sa sortie ?",
+      "choices": [
+        "La Reine des neiges",
+        "Raiponce",
+        "Zootopie",
+        "Les Mondes de Ralph"
+      ],
+      "correct": 0,
+      "explication": "Il a dépassé 1,2 milliard de dollars ; « La Reine des neiges 2 » l'a ensuite dépassé.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle chanson de « La Reine des neiges » a remporté l'Oscar en 2014 ?",
+      "choices": [
+        "Libérée, délivrée (Let It Go)",
+        "Je voudrais un bonhomme de neige",
+        "Le renne est mieux que l'homme",
+        "Dans un autre monde"
+      ],
+      "correct": 0,
+      "explication": "Elle a été écrite par le couple Kristen Anderson-Lopez et Robert Lopez.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans la version française, qui chante « Libérée, délivrée » pour Elsa ?",
+      "choices": [
+        "Anaïs Delva",
+        "Emmylou Homs",
+        "Lorie",
+        "Charlotte Hervieux"
+      ],
+      "correct": 0,
+      "explication": "Emmylou Homs double Anna ; Charlotte Hervieux reprend Elsa dans les films suivants.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel personnage Disney a été créé en premier ?",
+      "choices": [
+        "Mickey (1928)",
+        "Donald (1934)",
+        "Dingo (1932)",
+        "Pluto (1930)"
+      ],
+      "correct": 0,
+      "explication": "Donald est apparu dans « The Wise Little Hen » en 1934 ; Dingo s'appelait d'abord Dippy Dawg.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel parc Disney a ouvert en premier, en 1955 ?",
+      "choices": [
+        "Disneyland, en Californie",
+        "Walt Disney World, en Floride",
+        "Tokyo Disneyland",
+        "Disneyland Paris"
+      ],
+      "correct": 0,
+      "explication": "Walt Disney World a ouvert en 1971, Tokyo en 1983 et Paris en 1992.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel était le nom du parc d'attractions de Disney à Paris lors de son ouverture en 1992 ?",
+      "choices": [
+        "Euro Disney",
+        "Disneyland France",
+        "Magic Kingdom Paris",
+        "Disney Europa"
+      ],
+      "correct": 0,
+      "explication": "Il a été rebaptisé Disneyland Paris en 2002, à l'ouverture du parc Walt Disney Studios.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle société Disney a-t-elle rachetée en 2012 pour environ 4 milliards de dollars ?",
+      "choices": [
+        "Lucasfilm",
+        "Marvel",
+        "Pixar",
+        "21st Century Fox"
+      ],
+      "correct": 0,
+      "explication": "Marvel a été racheté en 2009, Pixar en 2006 et 21st Century Fox en 2019.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film Disney a été le premier à utiliser le procédé CAPS, qui coloriait les dessins par ordinateur ?",
+      "choices": [
+        "Bernard et Bianca au pays des kangourous (1990)",
+        "La Petite Sirène",
+        "Basil, détective privé",
+        "Taram et le Chaudron magique"
+      ],
+      "correct": 0,
+      "explication": "La scène finale de « La Petite Sirène » l'avait déjà testé ; le système a valu un Oscar technique au studio.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle était la particularité de « Taram et le Chaudron magique » (1985) ?",
+      "choices": [
+        "Un échec si cuisant que le studio d'animation a failli fermer",
+        "Le premier film sans chanson",
+        "Le premier film en 3D relief",
+        "Le premier film tourné en France"
+      ],
+      "correct": 0,
+      "explication": "Il fut battu au box-office par « Les Bisounours, le film » et longtemps caché par Disney.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film Disney s'inspire de la vie réelle d'une Amérindienne de Virginie au XVIIe siècle ?",
+      "choices": [
+        "Pocahontas",
+        "Mulan",
+        "Frère des ours",
+        "Vaiana"
+      ],
+      "correct": 0,
+      "explication": "La vraie Pocahontas avait environ 11 ans à l'arrivée de John Smith et est morte en Angleterre en 1617.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la première princesse Disney afro-américaine ?",
+      "choices": [
+        "Tiana",
+        "Vaiana",
+        "Mirabel",
+        "Jasmine"
+      ],
+      "correct": 0,
+      "explication": "« La Princesse et la Grenouille » (2009) marquait aussi un retour du dessin animé traditionnel ; Anika Noni Rose lui prête sa voix.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le seul film de la série « Toy Story » à avoir remporté l'Oscar du meilleur film d'animation, avec « Toy Story 4 » ?",
+      "choices": [
+        "Toy Story 3",
+        "Toy Story",
+        "Toy Story 2",
+        "Aucun autre"
+      ],
+      "correct": 0,
+      "explication": "La catégorie n'existait pas en 1995 : « Toy Story » a reçu un Oscar spécial pour John Lasseter.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel pourcentage environ des recettes mondiales de « Coco » a été réalisé au Mexique, où il est devenu le plus gros succès de l'histoire du pays ?",
+      "choices": [
+        "Environ 7 %",
+        "Environ 50 %",
+        "Environ 1 %",
+        "Environ 25 %"
+      ],
+      "correct": 0,
+      "explication": "Il a rapporté plus de 800 millions de dollars dans le monde, dont près de 57 millions au Mexique.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « Ratatouille », quel critique gastronomique redoutable goûte le plat de Rémy ?",
+      "choices": [
+        "Anton Ego",
+        "Gusteau",
+        "Skinner",
+        "Colette"
+      ],
+      "correct": 0,
+      "explication": "Skinner est le chef qui a pris la direction du restaurant ; Colette est la cuisinière qui forme Linguini.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel acteur français a doublé le rat Rémy dans la version française de « Ratatouille » ?",
+      "choices": [
+        "Guillaume Gallienne",
+        "Jamel Debbouze",
+        "Dany Boon",
+        "Gad Elmaleh"
+      ],
+      "correct": 0,
+      "explication": "Guillaume Gallienne est sociétaire de la Comédie-Française.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel court métrage Pixar projeté avant « Là-haut » montre un nuage qui fabrique des bébés dangereux ?",
+      "choices": [
+        "Passages nuageux",
+        "Bao",
+        "Piper",
+        "Le Joueur d'échecs"
+      ],
+      "correct": 0,
+      "explication": "« Bao » a reçu l'Oscar du court métrage en 2019 ; « Piper » en 2017.",
+      "niveau": "difficile"
+    }
+  ]
+}

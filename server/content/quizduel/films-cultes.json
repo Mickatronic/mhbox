@@ -1,0 +1,1341 @@
+{
+  "name": "Films cultes",
+  "icon": "🍿",
+  "questions": [
+    {
+      "q": "Dans « Retour vers le futur », quelle vitesse la DeLorean doit-elle atteindre pour voyager dans le temps ?",
+      "choices": [
+        "88 miles à l'heure",
+        "100 miles à l'heure",
+        "55 miles à l'heure",
+        "121 miles à l'heure"
+      ],
+      "correct": 0,
+      "explication": "Soit environ 141 km/h ; il faut aussi 1,21 gigowatt de puissance électrique."
+    },
+    {
+      "q": "Dans « Retour vers le futur », en quelle année Marty McFly est-il projeté depuis 1985 ?",
+      "choices": [
+        "1955",
+        "1965",
+        "1945",
+        "1975"
+      ],
+      "correct": 0,
+      "explication": "Il y rencontre ses parents adolescents et doit les réunir pour exister."
+    },
+    {
+      "q": "Quel acteur devait jouer Marty McFly et a été remplacé par Michael J. Fox après plusieurs semaines de tournage ?",
+      "choices": [
+        "Eric Stoltz",
+        "Matthew Broderick",
+        "Johnny Depp",
+        "John Cusack"
+      ],
+      "correct": 0,
+      "explication": "Robert Zemeckis jugeait son jeu trop sombre ; les scènes ont été retournées."
+    },
+    {
+      "q": "Dans « Les Dents de la mer » (1975), pourquoi voit-on si peu le requin à l'écran ?",
+      "choices": [
+        "Le requin mécanique tombait sans cesse en panne",
+        "Spielberg voulait économiser la pellicule",
+        "Le requin était trop petit",
+        "La censure l'imposait"
+      ],
+      "correct": 0,
+      "explication": "Ces pannes ont forcé Spielberg à suggérer la menace, ce qui a rendu le film plus effrayant."
+    },
+    {
+      "q": "Comment l'équipe surnommait-elle le requin mécanique des « Dents de la mer » ?",
+      "choices": [
+        "Bruce",
+        "Jaws",
+        "Willy",
+        "Moby"
+      ],
+      "correct": 0,
+      "explication": "Il portait le prénom de l'avocat de Spielberg, Bruce Ramer."
+    },
+    {
+      "q": "Quel film de 1977 a été réalisé par George Lucas, malgré le scepticisme de son studio ?",
+      "choices": [
+        "La Guerre des étoiles",
+        "Rencontres du troisième type",
+        "Alien",
+        "Superman"
+      ],
+      "correct": 0,
+      "explication": "La Fox croyait si peu au film que Lucas a négocié les droits des produits dérivés, qui ont fait sa fortune."
+    },
+    {
+      "q": "Dans « Le Parrain », que trouve le producteur de cinéma dans son lit à son réveil ?",
+      "choices": [
+        "La tête de son cheval",
+        "Une lettre de menace",
+        "Un poisson mort",
+        "Un revolver"
+      ],
+      "correct": 0,
+      "explication": "Le cheval de course valait 600 000 dollars ; la tête utilisée au tournage était réelle, venue d'un abattoir."
+    },
+    {
+      "q": "Quel acteur joue Vito Corleone dans « Le Parrain » (1972) ?",
+      "choices": [
+        "Marlon Brando",
+        "Al Pacino",
+        "Robert De Niro",
+        "James Caan"
+      ],
+      "correct": 0,
+      "explication": "De Niro joue le jeune Vito dans « Le Parrain 2 » ; les deux ont reçu un Oscar pour le même personnage."
+    },
+    {
+      "q": "Dans « Titanic », quel est le nom du diamant bleu que porte Rose ?",
+      "choices": [
+        "Le Cœur de l'océan",
+        "L'Étoile du Nord",
+        "Le Bleu de France",
+        "Le Hope"
+      ],
+      "correct": 0,
+      "explication": "Le bijou fictif s'inspire du diamant Hope, exposé à Washington."
+    },
+    {
+      "q": "Quel film de Quentin Tarantino est sorti en 1994 et a remporté la Palme d'or ?",
+      "choices": [
+        "Pulp Fiction",
+        "Reservoir Dogs",
+        "Jackie Brown",
+        "Kill Bill"
+      ],
+      "correct": 0,
+      "explication": "« Reservoir Dogs », son premier film, est sorti en 1992."
+    },
+    {
+      "q": "Dans « Matrix », de quelle couleur est la pilule qui permet de découvrir la vérité ?",
+      "choices": [
+        "Rouge",
+        "Bleue",
+        "Verte",
+        "Blanche"
+      ],
+      "correct": 0,
+      "explication": "La pilule bleue renvoie Neo à son illusion confortable."
+    },
+    {
+      "q": "Quel film de 1993 de Steven Spielberg ramène des dinosaures à la vie grâce à de l'ADN ?",
+      "choices": [
+        "Jurassic Park",
+        "Le Monde perdu",
+        "Godzilla",
+        "King Kong"
+      ],
+      "correct": 0,
+      "explication": "L'ADN est extrait de moustiques fossilisés dans l'ambre."
+    },
+    {
+      "q": "Dans « E.T. l'extra-terrestre », quelles friandises Elliott utilise-t-il pour attirer E.T. ?",
+      "choices": [
+        "Des bonbons Reese's Pieces",
+        "Des M&M's",
+        "Des chewing-gums",
+        "Des chips"
+      ],
+      "correct": 0,
+      "explication": "Mars aurait refusé l'utilisation des M&M's ; les ventes de Reese's Pieces ont bondi après le film."
+    },
+    {
+      "q": "Quel film de 1982 de Ridley Scott suit un chasseur d'androïdes dans un Los Angeles futuriste ?",
+      "choices": [
+        "Blade Runner",
+        "Alien",
+        "Total Recall",
+        "Terminator"
+      ],
+      "correct": 0,
+      "explication": "Il est adapté d'un roman de Philip K. Dick."
+    },
+    {
+      "q": "Quel film français de 1993 met en scène un chevalier du Moyen Âge projeté dans les années 1990 ?",
+      "choices": [
+        "Les Visiteurs",
+        "Le Dîner de cons",
+        "La Cité de la peur",
+        "Astérix et Obélix"
+      ],
+      "correct": 0,
+      "explication": "Jean Reno et Christian Clavier y jouent Godefroy et Jacquouille."
+    },
+    {
+      "q": "Dans « Le Dîner de cons », comment s'appelle le personnage joué par Jacques Villeret ?",
+      "choices": [
+        "François Pignon",
+        "Pierre Brochant",
+        "Juste Leblanc",
+        "Lucien Cheval"
+      ],
+      "correct": 0,
+      "explication": "Pierre Brochant est l'éditeur joué par Thierry Lhermitte."
+    },
+    {
+      "q": "Quel film français de 2001 suit une jeune serveuse de Montmartre qui fait le bonheur des autres ?",
+      "choices": [
+        "Le Fabuleux Destin d'Amélie Poulain",
+        "Chacun cherche son chat",
+        "Les Choristes",
+        "La Môme"
+      ],
+      "correct": 0,
+      "explication": "Il a été réalisé par Jean-Pierre Jeunet ; le café des Deux Moulins existe vraiment."
+    },
+    {
+      "q": "Quel film de 1975 de Milos Forman se déroule dans un hôpital psychiatrique ?",
+      "choices": [
+        "Vol au-dessus d'un nid de coucou",
+        "Shining",
+        "Shutter Island",
+        "Le Silence des agneaux"
+      ],
+      "correct": 0,
+      "explication": "Il a remporté les cinq Oscars principaux, comme « New York-Miami » et « Le Silence des agneaux »."
+    },
+    {
+      "q": "Dans « Shining », quel est le nom de l'hôtel isolé ?",
+      "choices": [
+        "L'Overlook",
+        "Le Bates Motel",
+        "Le Grand Budapest",
+        "Le Stanley"
+      ],
+      "correct": 0,
+      "explication": "Le Stanley Hotel, au Colorado, a inspiré Stephen King ; le Bates Motel est celui de « Psychose »."
+    },
+    {
+      "q": "Quel film de 1999 a été promu comme le vrai film tourné par trois étudiants disparus en forêt ?",
+      "choices": [
+        "Le Projet Blair Witch",
+        "Paranormal Activity",
+        "REC",
+        "Cloverfield"
+      ],
+      "correct": 0,
+      "explication": "Tourné pour environ 60 000 dollars, il en a rapporté près de 250 millions."
+    },
+    {
+      "q": "Dans « Le Seigneur des anneaux », quelle montagne doit atteindre Frodon pour détruire l'Anneau ?",
+      "choices": [
+        "La Montagne du Destin",
+        "Le mont Solitaire",
+        "Le Caradhras",
+        "Les Monts Brumeux"
+      ],
+      "correct": 0,
+      "explication": "Elle se trouve au Mordor ; le mont Solitaire est celui du dragon Smaug."
+    },
+    {
+      "q": "Dans quel pays a été tournée la trilogie du « Seigneur des anneaux » ?",
+      "choices": [
+        "La Nouvelle-Zélande",
+        "L'Irlande",
+        "L'Islande",
+        "Le Canada"
+      ],
+      "correct": 0,
+      "explication": "Le réalisateur Peter Jackson est néo-zélandais."
+    },
+    {
+      "q": "Quel film de 1994 met en scène un homme simple qui traverse l'histoire américaine, assis sur un banc avec une boîte de chocolats ?",
+      "choices": [
+        "Forrest Gump",
+        "Rain Man",
+        "Big",
+        "Big Fish"
+      ],
+      "correct": 0,
+      "explication": "Tom Hanks a reçu l'Oscar deux années de suite, pour « Philadelphia » puis ce film."
+    },
+    {
+      "q": "Dans « Les Évadés » (1994), quel objet Andy cache-t-il derrière une affiche pour creuser son tunnel ?",
+      "choices": [
+        "Un petit marteau de géologue",
+        "Une cuillère",
+        "Un couteau",
+        "Une lime"
+      ],
+      "correct": 0,
+      "explication": "Il cache le trou derrière des affiches de pin-up, dont Rita Hayworth."
+    },
+    {
+      "q": "Dans « Fight Club », quelle est la première règle ?",
+      "choices": [
+        "On ne parle pas du Fight Club",
+        "On se bat torse nu",
+        "Un seul combat à la fois",
+        "Le combat dure aussi longtemps qu'il le faut"
+      ],
+      "correct": 0,
+      "explication": "Le film de David Fincher est adapté du roman de Chuck Palahniuk."
+    },
+    {
+      "q": "Quel film de 1980 de Stanley Kubrick est adapté de Stephen King ?",
+      "choices": [
+        "Shining",
+        "Orange mécanique",
+        "Full Metal Jacket",
+        "Misery"
+      ],
+      "correct": 0,
+      "explication": "Stephen King n'aimait pas du tout cette adaptation."
+    },
+    {
+      "q": "Quel film de 1984 montre un cyborg venu du futur pour tuer Sarah Connor ?",
+      "choices": [
+        "Terminator",
+        "RoboCop",
+        "Predator",
+        "Total Recall"
+      ],
+      "correct": 0,
+      "explication": "James Cameron disposait d'un budget d'environ 6,4 millions de dollars ; le film en a rapporté près de 80."
+    },
+    {
+      "q": "Quel groupe de chasseurs de fantômes new-yorkais combat le Bibendum Chamallow ?",
+      "choices": [
+        "Les SOS Fantômes",
+        "Les Goonies",
+        "Les Gremlins",
+        "Les Blues Brothers"
+      ],
+      "correct": 0,
+      "explication": "Le film est sorti en 1984 ; le logo du fantôme barré est devenu culte."
+    },
+    {
+      "q": "Quelle règle ne faut-il surtout pas enfreindre avec les Mogwaï de « Gremlins » ?",
+      "choices": [
+        "Leur donner à manger après minuit",
+        "Les exposer au soleil le matin",
+        "Les mouiller une seule fois",
+        "Les laisser seuls"
+      ],
+      "correct": 0,
+      "explication": "Il ne faut pas non plus les mouiller ni les exposer à une lumière vive."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Dans « Le Magicien d'Oz » (1939), les chaussures de Dorothy sont rouges, alors qu'elles sont argentées dans le roman.",
+      "correct": true,
+      "explication": "Le rouge rendait mieux en Technicolor ; une paire originale volée en 2005 a été retrouvée en 2018."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "La célèbre phrase « Luke, je suis ton père » est prononcée telle quelle dans « L'Empire contre-attaque ».",
+      "correct": false,
+      "explication": "Dark Vador dit en réalité « Non, je suis ton père » ; la version populaire est une déformation."
+    },
+    {
+      "q": "Quel film de 1997 de Luc Besson se déroule dans un futur où un chauffeur de taxi sauve le monde ?",
+      "choices": [
+        "Le Cinquième Élément",
+        "Léon",
+        "Nikita",
+        "Lucy"
+      ],
+      "correct": 0,
+      "explication": "Bruce Willis y joue Korben Dallas et Milla Jovovich Leeloo."
+    },
+    {
+      "q": "Quel film de Christopher Nolan se déroule dans les rêves, avec une toupie comme totem ?",
+      "choices": [
+        "Inception",
+        "Interstellar",
+        "Memento",
+        "Tenet"
+      ],
+      "correct": 0,
+      "explication": "La fin, où la toupie vacille, fait toujours débat."
+    },
+    {
+      "q": "Dans « Pulp Fiction », que contient la mallette mystérieuse ?",
+      "choices": [
+        "On ne le sait jamais",
+        "Des diamants",
+        "Une âme",
+        "De l'or"
+      ],
+      "correct": 0,
+      "explication": "Seule une lueur dorée apparaît ; Tarantino n'a jamais donné de réponse."
+    },
+    {
+      "q": "Quel film de 1986 suit un groupe d'adolescents partis à la chasse au trésor du pirate Willy le Borgne ?",
+      "choices": [
+        "Les Goonies",
+        "Stand by Me",
+        "E.T.",
+        "Explorers"
+      ],
+      "correct": 0,
+      "explication": "Steven Spielberg en a écrit l'histoire et Richard Donner l'a réalisé."
+    },
+    {
+      "q": "Dans quel pays se déroulent les vacances du premier film « Les Bronzés » (1978) ?",
+      "choices": [
+        "La Côte d'Ivoire",
+        "Le Sénégal",
+        "La Tunisie",
+        "Le Maroc"
+      ],
+      "correct": 0,
+      "explication": "Le film a été tourné dans un village de vacances d'Assinie ; la suite se passe au ski, à Val-d'Isère."
+    },
+    {
+      "q": "Dans « La Cité de la peur » (1994), comment s'appelle le film d'horreur que doit promouvoir Odile ?",
+      "choices": [
+        "Red is Dead",
+        "Blood Night",
+        "Le Projectionniste",
+        "Scream Party"
+      ],
+      "correct": 0,
+      "explication": "Le film des Nuls parodie le festival de Cannes et les films d'horreur."
+    },
+    {
+      "q": "Quel film d'animation japonais de 2001 a remporté l'Oscar et l'Ours d'or à Berlin ?",
+      "choices": [
+        "Le Voyage de Chihiro",
+        "Princesse Mononoké",
+        "Mon voisin Totoro",
+        "Akira"
+      ],
+      "correct": 0,
+      "explication": "Hayao Miyazaki est le seul réalisateur d'un film d'animation à avoir remporté l'Ours d'or."
+    },
+    {
+      "q": "Quel film de 1990 avec Kevin Costner suit un soldat qui vit parmi les Sioux ?",
+      "choices": [
+        "Danse avec les loups",
+        "Le Dernier des Mohicans",
+        "Little Big Man",
+        "Geronimo"
+      ],
+      "correct": 0,
+      "explication": "Il a remporté sept Oscars, dont celui du meilleur film."
+    },
+    {
+      "q": "Dans « Rocky » (1976), quelles marches Rocky gravit-il en courant à Philadelphie ?",
+      "choices": [
+        "Celles du musée d'art de Philadelphie",
+        "Celles de l'hôtel de ville",
+        "Celles du Capitole",
+        "Celles de la gare"
+      ],
+      "correct": 0,
+      "explication": "Ces marches sont aujourd'hui appelées « Rocky Steps » et une statue du boxeur s'y trouve."
+    },
+    {
+      "q": "Quel accessoire a été improvisé sur le tournage des « Dents de la mer » parce que le requin mécanique tombait sans cesse en panne ?",
+      "choices": [
+        "Les tonneaux jaunes accrochés au requin, qui signalent sa présence",
+        "Un sous-marin miniature",
+        "Une fausse nageoire",
+        "Un filet"
+      ],
+      "correct": 0,
+      "explication": "Spielberg a ainsi montré le requin le moins possible, ce qui a rendu le film plus angoissant."
+    },
+    {
+      "q": "Quel surnom l'équipe des « Dents de la mer » avait-elle donné au requin mécanique ?",
+      "choices": [
+        "Bruce",
+        "Jaws",
+        "Willy",
+        "Moby"
+      ],
+      "correct": 0,
+      "explication": "C'était le prénom de l'avocat de Steven Spielberg."
+    },
+    {
+      "q": "Quelle réplique de Roy Scheider dans « Les Dents de la mer » a été improvisée ?",
+      "choices": [
+        "« Il va nous falloir un plus gros bateau »",
+        "« Fermez les plages ! »",
+        "« Je hais l'eau »",
+        "« Souriez, saleté ! »"
+      ],
+      "correct": 0,
+      "explication": "En anglais : « You're gonna need a bigger boat »."
+    },
+    {
+      "q": "Pourquoi les pas des dinosaures font-ils trembler un verre d'eau dans « Jurassic Park » ?",
+      "choices": [
+        "L'équipe a placé une corde de guitare sous le tableau de bord pour faire vibrer l'eau",
+        "Les dinosaures étaient vrais",
+        "Avec un ventilateur",
+        "Par effet numérique"
+      ],
+      "correct": 0,
+      "explication": "Spielberg avait eu l'idée en écoutant de la musique très fort dans sa voiture."
+    },
+    {
+      "q": "Quel bruit a servi à créer le cri du tyrannosaure dans « Jurassic Park » ?",
+      "choices": [
+        "Un mélange de cris de bébé éléphant, de tigre et d'alligator",
+        "Le cri d'un lion uniquement",
+        "Un moteur de camion",
+        "La voix d'un acteur"
+      ],
+      "correct": 0,
+      "explication": "Les vélociraptors mélangent, eux, des sons de tortues qui s'accouplent et d'oies."
+    },
+    {
+      "q": "Combien de minutes de dinosaures en images de synthèse « Jurassic Park » contient-il environ ?",
+      "choices": [
+        "Environ 4 minutes",
+        "Environ 1 heure",
+        "Environ 30 minutes",
+        "Aucune"
+      ],
+      "correct": 0,
+      "explication": "La plupart des plans utilisent des animatroniques grandeur nature."
+    },
+    {
+      "q": "Quel film de 1997 a été le premier à dépasser le milliard de dollars de recettes ?",
+      "choices": [
+        "Titanic",
+        "Jurassic Park",
+        "Star Wars",
+        "Avatar"
+      ],
+      "correct": 0,
+      "explication": "Il a remporté 11 Oscars, un record partagé avec « Ben-Hur » et « Le Seigneur des anneaux : Le Retour du roi »."
+    },
+    {
+      "q": "Quel acteur a dessiné le portrait de Rose dans « Titanic » ?",
+      "choices": [
+        "James Cameron, le réalisateur",
+        "Leonardo DiCaprio",
+        "Billy Zane",
+        "Un dessinateur de la police"
+      ],
+      "correct": 0,
+      "explication": "Ce sont les mains de Cameron qu'on voit à l'écran."
+    },
+    {
+      "q": "Quel a été le coût du tournage de « Titanic », un record à l'époque ?",
+      "choices": [
+        "Environ 200 millions de dollars",
+        "Environ 20 millions de dollars",
+        "Environ 1 milliard de dollars",
+        "Environ 50 millions de dollars"
+      ],
+      "correct": 0,
+      "explication": "Le film a coûté plus cher que la construction du vrai Titanic, même en tenant compte de l'inflation."
+    },
+    {
+      "q": "Pourquoi Harrison Ford tire-t-il sur un sabreur au lieu de le combattre au fouet dans « Les Aventuriers de l'arche perdue » ?",
+      "choices": [
+        "Il souffrait de dysenterie et voulait abréger la scène",
+        "C'était prévu dans le scénario",
+        "Le fouet s'était cassé",
+        "L'acteur adverse était blessé"
+      ],
+      "correct": 0,
+      "explication": "La scène improvisée est devenue l'une des plus célèbres du film."
+    },
+    {
+      "q": "Quel acteur a failli jouer Indiana Jones à la place d'Harrison Ford ?",
+      "choices": [
+        "Tom Selleck",
+        "Kevin Costner",
+        "Mel Gibson",
+        "Bruce Willis"
+      ],
+      "correct": 0,
+      "explication": "Il était retenu par la série « Magnum »."
+    },
+    {
+      "q": "Quelle phrase culte de Dark Vador est souvent mal citée en « Luke, je suis ton père » ?",
+      "choices": [
+        "« Non, je suis ton père »",
+        "« Luke, je suis ton père »",
+        "« Je suis ton père, Luke »",
+        "« Tu es mon fils »"
+      ],
+      "correct": 0,
+      "explication": "Pour garder le secret, l'acteur sous le masque lisait une autre réplique pendant le tournage."
+    },
+    {
+      "q": "Pourquoi le personnage de Han Solo a-t-il été congelé dans la carbonite à la fin de « L'Empire contre-attaque » ?",
+      "choices": [
+        "Harrison Ford n'avait pas encore signé pour le film suivant",
+        "C'était prévu depuis le début",
+        "Ford voulait arrêter le cinéma",
+        "Lucas voulait un effet spécial"
+      ],
+      "correct": 0,
+      "explication": "Ford a finalement rempilé pour « Le Retour du Jedi »."
+    },
+    {
+      "q": "Quelle réplique Harrison Ford a-t-il improvisée à la place de « Je t'aime aussi » dans « L'Empire contre-attaque » ?",
+      "choices": [
+        "« Je sais »",
+        "« Moi aussi »",
+        "« Je reviendrai »",
+        "« Fais attention »"
+      ],
+      "correct": 0,
+      "explication": "Le réalisateur Irvin Kershner l'a gardée, la trouvant plus fidèle au personnage."
+    },
+    {
+      "q": "Quel film de 1984 met en scène un cyborg venu du futur pour tuer Sarah Connor ?",
+      "choices": [
+        "Terminator",
+        "RoboCop",
+        "Blade Runner",
+        "Predator"
+      ],
+      "correct": 0,
+      "explication": "Arnold Schwarzenegger n'y prononce qu'une vingtaine de phrases."
+    },
+    {
+      "q": "Quel film de 1999 a popularisé l'effet « bullet time », où l'action se fige pendant que la caméra tourne ?",
+      "choices": [
+        "Matrix",
+        "Fight Club",
+        "Gladiator",
+        "Le Sixième Sens"
+      ],
+      "correct": 0,
+      "explication": "L'effet utilisait environ 120 appareils photo disposés en arc de cercle."
+    },
+    {
+      "q": "Quel acteur a refusé le rôle de Neo dans « Matrix » avant que Keanu Reeves l'obtienne ?",
+      "choices": [
+        "Will Smith",
+        "Brad Pitt",
+        "Tom Cruise",
+        "Johnny Depp"
+      ],
+      "correct": 0,
+      "explication": "Il a préféré tourner « Wild Wild West », un choix qu'il a souvent regretté avec humour."
+    },
+    {
+      "q": "Quel film de Christopher Nolan a été tourné en partie avec une véritable explosion d'un Boeing 747 ?",
+      "choices": [
+        "Tenet",
+        "Inception",
+        "Interstellar",
+        "Dunkerque"
+      ],
+      "correct": 0,
+      "explication": "Nolan a jugé moins cher de faire exploser un vrai avion que de le recréer numériquement."
+    },
+    {
+      "q": "Combien de temps a duré le tournage du film « Boyhood », qui suit un garçon de 6 à 18 ans ?",
+      "choices": [
+        "12 ans",
+        "1 an",
+        "6 ans",
+        "3 mois"
+      ],
+      "correct": 0,
+      "explication": "Richard Linklater a réuni les acteurs quelques jours par an de 2002 à 2013."
+    },
+    {
+      "q": "Quel film culte de 1975 a été tourné en partie dans un château écossais, avec des noix de coco pour imiter les chevaux ?",
+      "choices": [
+        "Monty Python : Sacré Graal !",
+        "La Vie de Brian",
+        "Excalibur",
+        "Braveheart"
+      ],
+      "correct": 0,
+      "explication": "Le budget était trop maigre pour louer de vrais chevaux."
+    },
+    {
+      "q": "Quel film des Monty Python a été financé par l'ex-Beatles George Harrison ?",
+      "choices": [
+        "La Vie de Brian",
+        "Sacré Graal !",
+        "Le Sens de la vie",
+        "Bandits, bandits"
+      ],
+      "correct": 0,
+      "explication": "Il a hypothéqué sa maison pour le financer, simplement parce qu'il voulait voir le film."
+    },
+    {
+      "q": "Pourquoi le film « Le Père Noël est une ordure » est-il devenu culte après un échec relatif en salles ?",
+      "choices": [
+        "Grâce à ses nombreuses rediffusions télévisées et à ses répliques",
+        "Grâce à une suite",
+        "Grâce à une chanson",
+        "Grâce à une polémique"
+      ],
+      "correct": 0,
+      "explication": "Il est adapté d'une pièce de la troupe du Splendid, jouée en 1979."
+    },
+    {
+      "q": "Quelle réplique est associée au personnage de Jacquouille dans « Les Visiteurs » ?",
+      "choices": [
+        "« Okayyy ! »",
+        "« Mais qu'est-ce que c'est que ce binz ? »",
+        "« Bonjour chez vous »",
+        "« Je suis ton père »"
+      ],
+      "correct": 0,
+      "explication": "Christian Clavier y joue aussi son descendant, Jacques-Henri Jacquart."
+    },
+    {
+      "q": "Quel réalisateur a tourné « Le Fabuleux Destin d'Amélie Poulain » en 2001 ?",
+      "choices": [
+        "Jean-Pierre Jeunet",
+        "Luc Besson",
+        "Mathieu Kassovitz",
+        "Jacques Audiard"
+      ],
+      "correct": 0,
+      "explication": "Le café des Deux Moulins, à Montmartre, est devenu un lieu de pèlerinage."
+    },
+    {
+      "q": "Quel film de Luc Besson, sorti en 1988, a fait des millions d'entrées malgré des critiques mitigées ?",
+      "choices": [
+        "Le Grand Bleu",
+        "Nikita",
+        "Léon",
+        "Subway"
+      ],
+      "correct": 0,
+      "explication": "Il raconte la rivalité de deux plongeurs en apnée, inspirée de Jacques Mayol et Enzo Maiorca."
+    },
+    {
+      "q": "Quel film de Mathieu Kassovitz, sorti en 1995, suit trois jeunes de banlieue pendant 24 heures ?",
+      "choices": [
+        "La Haine",
+        "Les Misérables",
+        "Divines",
+        "Ma 6-T va crack-er"
+      ],
+      "correct": 0,
+      "explication": "Il est tourné en noir et blanc ; il a reçu le prix de la mise en scène à Cannes."
+    },
+    {
+      "q": "Quel film de 2011 de Michel Hazanavicius, muet et en noir et blanc, a remporté l'Oscar du meilleur film ?",
+      "choices": [
+        "The Artist",
+        "Intouchables",
+        "Amour",
+        "La Môme"
+      ],
+      "correct": 0,
+      "explication": "Jean Dujardin y a gagné l'Oscar du meilleur acteur, une première pour un Français."
+    },
+    {
+      "q": "Quelle actrice française a remporté l'Oscar de la meilleure actrice pour « La Môme » en 2008 ?",
+      "choices": [
+        "Marion Cotillard",
+        "Juliette Binoche",
+        "Audrey Tautou",
+        "Isabelle Huppert"
+      ],
+      "correct": 0,
+      "explication": "Elle jouait Édith Piaf ; elle a dû se raser les sourcils et une partie du front pour le rôle."
+    },
+    {
+      "q": "Combien d'entrées « Intouchables » a-t-il réalisées en France ?",
+      "choices": [
+        "Plus de 19 millions",
+        "Environ 5 millions",
+        "Environ 2 millions",
+        "Plus de 50 millions"
+      ],
+      "correct": 0,
+      "explication": "Il est inspiré de l'histoire vraie de Philippe Pozzo di Borgo et de son auxiliaire de vie."
+    },
+    {
+      "q": "Quel acteur français est devenu le premier comédien noir à recevoir le César du meilleur acteur, en 2012 ?",
+      "choices": [
+        "Omar Sy",
+        "Jamel Debbouze",
+        "Lucien Jean-Baptiste",
+        "Sotigui Kouyaté"
+      ],
+      "correct": 0,
+      "explication": "Il l'a reçu pour « Intouchables », devant Jean Dujardin."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le film « Psychose » d'Alfred Hitchcock utilisait du sirop de chocolat pour imiter le sang.",
+      "correct": true,
+      "explication": "En noir et blanc, le sirop rendait mieux que le faux sang."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "La célèbre scène de la douche de « Psychose » dure plus de dix minutes.",
+      "correct": false,
+      "explication": "Elle dure moins d'une minute à l'écran, mais a nécessité environ 70 plans et une semaine de tournage."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le film « Retour vers le futur » a d'abord été tourné avec un autre acteur que Michael J. Fox dans le rôle de Marty.",
+      "correct": true,
+      "explication": "Eric Stoltz a joué le rôle pendant environ six semaines avant d'être remplacé."
+    },
+    {
+      "q": "Quel objet devait servir de machine à voyager dans le temps dans le premier scénario de « Retour vers le futur » ?",
+      "choices": [
+        "Un réfrigérateur",
+        "Une cabine téléphonique",
+        "Une moto",
+        "Un ascenseur"
+      ],
+      "correct": 0,
+      "explication": "Spielberg a craint que des enfants s'enferment dans des réfrigérateurs ; la DeLorean l'a remplacé."
+    },
+    {
+      "q": "À quelle vitesse la DeLorean doit-elle rouler pour voyager dans le temps ?",
+      "choices": [
+        "88 miles par heure",
+        "100 km/h",
+        "55 miles par heure",
+        "1,21 gigowatt"
+      ],
+      "correct": 0,
+      "explication": "1,21 gigowatt est la puissance électrique nécessaire au convecteur temporel."
+    },
+    {
+      "q": "Quelle date du futur Marty et Doc visitent-ils dans « Retour vers le futur 2 » ?",
+      "choices": [
+        "Le 21 octobre 2015",
+        "Le 1er janvier 2000",
+        "Le 5 novembre 1955",
+        "Le 26 octobre 1985"
+      ],
+      "correct": 0,
+      "explication": "Le 5 novembre 1955 est la date du passé visitée dans le premier film."
+    },
+    {
+      "q": "Quel film d'horreur de 1999 a été tourné avec environ 60 000 dollars et a rapporté près de 250 millions ?",
+      "choices": [
+        "Le Projet Blair Witch",
+        "Paranormal Activity",
+        "Scream",
+        "Saw"
+      ],
+      "correct": 0,
+      "explication": "Les acteurs improvisaient presque tout et ont été vraiment désorientés en forêt."
+    },
+    {
+      "q": "Combien d'Oscars « Le Seigneur des anneaux : Le Retour du roi » a-t-il remportés en 2004 ?",
+      "choices": [
+        "11",
+        "3",
+        "7",
+        "14"
+      ],
+      "correct": 0,
+      "explication": "Il a gagné dans toutes les catégories où il était nommé."
+    },
+    {
+      "q": "Pourquoi Viggo Mortensen a-t-il vraiment crié de douleur en frappant un casque d'orc dans « Les Deux Tours » ?",
+      "choices": [
+        "Il s'est cassé deux orteils",
+        "Il s'est coupé avec son épée",
+        "Il a été piqué par une abeille",
+        "Il avait le doigt coincé"
+      ],
+      "correct": 0,
+      "explication": "Peter Jackson a gardé la prise dans le montage final."
+    },
+    {
+      "q": "Combien de figurants numériques environ figurent dans les grandes batailles du « Seigneur des anneaux », grâce au logiciel Massive ?",
+      "choices": [
+        "Des centaines de milliers",
+        "Environ 100",
+        "Environ 1 000",
+        "Environ 10"
+      ],
+      "correct": 0,
+      "explication": "Chaque guerrier virtuel prenait ses propres décisions dans la bataille."
+    },
+    {
+      "q": "Combien d'argent environ « Le Projet Blair Witch » a-t-il rapporté pour chaque dollar investi, en tenant compte de son budget initial d'environ 60 000 dollars ?",
+      "choices": [
+        "Plus de 4 000 dollars",
+        "Environ 10 dollars",
+        "Environ 100 dollars",
+        "Environ 500 dollars"
+      ],
+      "correct": 0,
+      "explication": "Avec près de 250 millions de recettes, c'est l'un des films les plus rentables de l'histoire.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel acteur a improvisé la célèbre réplique face au miroir dans « Taxi Driver » (1976) ?",
+      "choices": [
+        "Robert De Niro",
+        "Al Pacino",
+        "Harvey Keitel",
+        "Joe Pesci"
+      ],
+      "correct": 0,
+      "explication": "Le scénario indiquait seulement que Travis se parlait dans le miroir.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle réplique de « Casablanca » est souvent citée alors qu'elle n'est jamais prononcée ainsi dans le film ?",
+      "choices": [
+        "« Play it again, Sam »",
+        "« Here's looking at you, kid »",
+        "« We'll always have Paris »",
+        "« Round up the usual suspects »"
+      ],
+      "correct": 0,
+      "explication": "Ilsa dit en réalité « Play it, Sam » ; les trois autres répliques sont bien dans le film.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de temps Stanley Kubrick a-t-il fait rejouer à Shelley Duvall la scène de l'escalier de « Shining » ?",
+      "choices": [
+        "127 prises",
+        "12 prises",
+        "40 prises",
+        "300 prises"
+      ],
+      "correct": 0,
+      "explication": "Cette scène détiendrait le record de prises pour une scène avec dialogue, selon le Guinness.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film a remporté l'Oscar du meilleur film en 1998, avec 11 statuettes au total ?",
+      "choices": [
+        "Titanic",
+        "Will Hunting",
+        "L.A. Confidential",
+        "Pour le pire et pour le meilleur"
+      ],
+      "correct": 0,
+      "explication": "Il partage le record de 11 Oscars avec « Ben-Hur » et « Le Retour du roi ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel autre film détient avec « Titanic » et « Ben-Hur » le record de 11 Oscars ?",
+      "choices": [
+        "Le Seigneur des anneaux : le Retour du roi",
+        "Autant en emporte le vent",
+        "West Side Story",
+        "La La Land"
+      ],
+      "correct": 0,
+      "explication": "« Le Retour du roi » a remporté les 11 Oscars pour lesquels il était nommé (2004).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel animal a inspiré le cri du Tyrannosaure dans « Jurassic Park » ?",
+      "choices": [
+        "Un bébé éléphant mélangé à un tigre et un alligator",
+        "Un lion seul",
+        "Une baleine",
+        "Un ours"
+      ],
+      "correct": 0,
+      "explication": "Le concepteur sonore Gary Rydstrom a mêlé plusieurs cris d'animaux ; les vélociraptors mélangent des tortues en accouplement et des oies.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle chanson originale accompagne la scène de danse d'Uma Thurman et John Travolta dans « Pulp Fiction » ?",
+      "choices": [
+        "You Never Can Tell, de Chuck Berry",
+        "Pretty Woman, de Roy Orbison",
+        "Stayin' Alive, des Bee Gees",
+        "Misirlou, de Dick Dale"
+      ],
+      "correct": 0,
+      "explication": "« Misirlou » est le morceau de surf du générique d'ouverture.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel compositeur italien a écrit la musique des westerns de Sergio Leone ?",
+      "choices": [
+        "Ennio Morricone",
+        "Nino Rota",
+        "Riz Ortolani",
+        "Luis Bacalov"
+      ],
+      "correct": 0,
+      "explication": "Il composait souvent avant le tournage : Leone faisait jouer la musique sur le plateau.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel était le budget de « Mad Max » (1979), l'un des films les plus rentables de son époque ?",
+      "choices": [
+        "Environ 350 000 dollars australiens",
+        "Environ 10 millions de dollars",
+        "Environ 50 000 dollars",
+        "Environ 3 millions de dollars"
+      ],
+      "correct": 0,
+      "explication": "Il a rapporté environ 100 millions de dollars dans le monde et a révélé Mel Gibson.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film de 1968 de Stanley Kubrick a été coécrit avec l'écrivain Arthur C. Clarke ?",
+      "choices": [
+        "2001, l'Odyssée de l'espace",
+        "Orange mécanique",
+        "Docteur Folamour",
+        "Barry Lyndon"
+      ],
+      "correct": 0,
+      "explication": "Le roman et le film ont été développés en parallèle à partir de la nouvelle « La Sentinelle ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de l'ordinateur de bord de « 2001, l'Odyssée de l'espace », dont les lettres décalées d'un rang donnent IBM ?",
+      "choices": [
+        "HAL 9000",
+        "MU-TH-UR",
+        "Skynet",
+        "Joshua"
+      ],
+      "correct": 0,
+      "explication": "Kubrick et Clarke ont toujours nié que ce clin d'œil était volontaire.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel réalisateur a remporté la Palme d'or 1979 avec « Apocalypse Now », alors que le tournage avait duré plus d'un an ?",
+      "choices": [
+        "Francis Ford Coppola",
+        "Michael Cimino",
+        "Oliver Stone",
+        "Martin Scorsese"
+      ],
+      "correct": 0,
+      "explication": "Martin Sheen y a fait une crise cardiaque ; un typhon a détruit les décors aux Philippines.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film culte a été un échec à sa sortie en 1982 avant d'être réhabilité, notamment grâce à sa « director's cut » ?",
+      "choices": [
+        "Blade Runner",
+        "E.T.",
+        "Tron",
+        "Rambo"
+      ],
+      "correct": 0,
+      "explication": "Il existe au moins sept versions du film, dont le « Final Cut » de 2007.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film français détient le record d'entrées en France pour un film français ?",
+      "choices": [
+        "Bienvenue chez les Ch'tis",
+        "Intouchables",
+        "La Grande Vadrouille",
+        "Astérix et Obélix : Mission Cléopâtre"
+      ],
+      "correct": 0,
+      "explication": "Plus de 20 millions d'entrées en 2008 ; seul « Titanic » (21,8 millions) a fait mieux en France.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien d'entrées « La Grande Vadrouille » (1966) a-t-il réalisées en France ?",
+      "choices": [
+        "Environ 17 millions",
+        "Environ 5 millions",
+        "Environ 30 millions",
+        "Environ 10 millions"
+      ],
+      "correct": 0,
+      "explication": "Il est resté le plus grand succès français pendant plus de quarante ans.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film de 1959 de François Truffaut est considéré comme un manifeste de la Nouvelle Vague ?",
+      "choices": [
+        "Les Quatre Cents Coups",
+        "À bout de souffle",
+        "Hiroshima mon amour",
+        "Le Mépris"
+      ],
+      "correct": 0,
+      "explication": "« À bout de souffle » de Godard date de 1960 ; Truffaut en a écrit le scénario.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel acteur rejoint Anita Ekberg dans la fontaine de Trevi dans « La Dolce Vita » (1960) ?",
+      "choices": [
+        "Marcello Mastroianni",
+        "Vittorio Gassman",
+        "Alberto Sordi",
+        "Jean-Paul Belmondo"
+      ],
+      "correct": 0,
+      "explication": "La scène a été tournée en hiver ; l'acteur aurait porté une combinaison sous son costume.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle actrice a été choisie pour Scarlett O'Hara dans « Autant en emporte le vent » après un casting de près de 1 400 candidates ?",
+      "choices": [
+        "Vivien Leigh",
+        "Bette Davis",
+        "Katharine Hepburn",
+        "Joan Crawford"
+      ],
+      "correct": 0,
+      "explication": "Elle a obtenu l'Oscar ; Hattie McDaniel est devenue la première Afro-Américaine oscarisée pour le même film.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film d'Alfred Hitchcock a été tourné avec un budget réduit, en noir et blanc, par l'équipe de sa série télévisée ?",
+      "choices": [
+        "Psychose",
+        "Les Oiseaux",
+        "Vertigo",
+        "La Mort aux trousses"
+      ],
+      "correct": 0,
+      "explication": "La scène de la douche dure moins d'une minute mais compte environ 78 plans.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel liquide a servi de faux sang dans la scène de la douche de « Psychose » ?",
+      "choices": [
+        "Du sirop de chocolat",
+        "Du jus de betterave",
+        "De la peinture rouge",
+        "Du ketchup"
+      ],
+      "correct": 0,
+      "explication": "En noir et blanc, le chocolat rendait mieux à l'image.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film de 1975 a été le premier à dépasser 100 millions de dollars au box-office américain, inventant le « blockbuster » estival ?",
+      "choices": [
+        "Les Dents de la mer",
+        "La Guerre des étoiles",
+        "L'Exorciste",
+        "Le Parrain"
+      ],
+      "correct": 0,
+      "explication": "Il est sorti en été, avec une campagne de publicité télévisée massive, une première.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de temps a duré le tournage de « Boyhood » de Richard Linklater ?",
+      "choices": [
+        "12 ans",
+        "3 ans",
+        "6 ans",
+        "1 an"
+      ],
+      "correct": 0,
+      "explication": "Il a été tourné quelques jours par an de 2002 à 2013, avec les mêmes acteurs.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel réalisateur a tourné l'intégralité de « 1917 » pour donner l'illusion d'un seul plan-séquence ?",
+      "choices": [
+        "Sam Mendes",
+        "Alejandro González Iñárritu",
+        "Alfonso Cuarón",
+        "Christopher Nolan"
+      ],
+      "correct": 0,
+      "explication": "« Birdman » d'Iñárritu utilisait le même procédé en 2014.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film culte de 1975 avec Tim Curry est projeté depuis plus de 45 ans en séances participatives ?",
+      "choices": [
+        "The Rocky Horror Picture Show",
+        "Phantom of the Paradise",
+        "Grease",
+        "Hair"
+      ],
+      "correct": 0,
+      "explication": "À Paris, le Studio Galande le projette chaque semaine depuis 1978.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le seul film d'horreur à avoir remporté l'Oscar du meilleur film ?",
+      "choices": [
+        "Le Silence des agneaux",
+        "L'Exorciste",
+        "Rosemary's Baby",
+        "Get Out"
+      ],
+      "correct": 0,
+      "explication": "« L'Exorciste » a été le premier film d'horreur nommé dans cette catégorie, en 1974.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans quel film de 1987 Patrick Swayze danse-t-il avec Jennifer Grey dans un club de vacances des Catskills ?",
+      "choices": [
+        "Dirty Dancing",
+        "Footloose",
+        "Flashdance",
+        "Fame"
+      ],
+      "correct": 0,
+      "explication": "La scène du porté dans le lac a été tournée en octobre, dans une eau glaciale.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film est souvent cité comme le premier grand film catastrophe moderne, en 1970 ?",
+      "choices": [
+        "Airport",
+        "La Tour infernale",
+        "L'Aventure du Poséidon",
+        "Tremblement de terre"
+      ],
+      "correct": 0,
+      "explication": "« L'Aventure du Poséidon » (1972) et « La Tour infernale » (1974) ont suivi.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film de 1980 parodiant « Airport » est devenu culte pour son humour absurde ?",
+      "choices": [
+        "Y a-t-il un pilote dans l'avion ?",
+        "Hot Shots !",
+        "Top Secret !",
+        "Police Academy"
+      ],
+      "correct": 0,
+      "explication": "Leslie Nielsen, jusque-là acteur dramatique, y lance sa carrière comique.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film de 2010 de David Fincher raconte la création de Facebook ?",
+      "choices": [
+        "The Social Network",
+        "Steve Jobs",
+        "The Founder",
+        "Jobs"
+      ],
+      "correct": 0,
+      "explication": "Aaron Sorkin en a écrit le scénario, oscarisé.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Selon James Cameron, d'où lui est venue l'idée de « Terminator » ?",
+      "choices": [
+        "D'un cauchemar pendant une fièvre, à Rome",
+        "D'un roman d'Isaac Asimov",
+        "D'un fait divers à Los Angeles",
+        "D'un épisode de « La Quatrième Dimension »"
+      ],
+      "correct": 0,
+      "explication": "Il aurait rêvé d'un squelette métallique sortant des flammes ; l'écrivain Harlan Ellison a toutefois obtenu une mention au générique.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel acteur devait initialement jouer Indiana Jones, avant que Harrison Ford ne le remplace ?",
+      "choices": [
+        "Tom Selleck",
+        "Kevin Costner",
+        "Jeff Bridges",
+        "Kurt Russell"
+      ],
+      "correct": 0,
+      "explication": "Il était lié par son contrat avec la série « Magnum ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel réalisateur japonais a inspiré « Les Sept Mercenaires » avec « Les Sept Samouraïs » (1954) ?",
+      "choices": [
+        "Akira Kurosawa",
+        "Yasujirō Ozu",
+        "Kenji Mizoguchi",
+        "Takeshi Kitano"
+      ],
+      "correct": 0,
+      "explication": "Son « Yojimbo » a aussi inspiré « Pour une poignée de dollars » de Sergio Leone.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film de 1977 a fait de John Travolta une star de la danse disco ?",
+      "choices": [
+        "La Fièvre du samedi soir",
+        "Grease",
+        "Staying Alive",
+        "Saturday Night Live"
+      ],
+      "correct": 0,
+      "explication": "La bande originale des Bee Gees a été l'un des albums les plus vendus de l'histoire.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film français de 1995 de Mathieu Kassovitz se déroule en banlieue sur 24 heures ?",
+      "choices": [
+        "La Haine",
+        "Ma 6-T va crack-er",
+        "Le Thé au harem d'Archi Ahmed",
+        "Banlieue 13"
+      ],
+      "correct": 0,
+      "explication": "Il a été tourné en noir et blanc et a remporté le prix de la mise en scène à Cannes.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film de 2011 est devenu le plus grand succès international d'un film en langue française ?",
+      "choices": [
+        "Intouchables",
+        "The Artist",
+        "Amélie Poulain",
+        "Le Cinquième Élément"
+      ],
+      "correct": 0,
+      "explication": "Il a rapporté plus de 420 millions de dollars dans le monde.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film muet français a remporté l'Oscar du meilleur film en 2012 ?",
+      "choices": [
+        "The Artist",
+        "Intouchables",
+        "Amour",
+        "Les Misérables"
+      ],
+      "correct": 0,
+      "explication": "Jean Dujardin est le premier Français à recevoir l'Oscar du meilleur acteur.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Pourquoi l'acteur Heath Ledger a-t-il reçu un Oscar en 2009 de façon exceptionnelle ?",
+      "choices": [
+        "Il était décédé avant la cérémonie",
+        "Il était le plus jeune lauréat",
+        "Il l'a reçu pour un rôle muet",
+        "Il a refusé de venir le chercher"
+      ],
+      "correct": 0,
+      "explication": "Il a été récompensé à titre posthume pour le Joker de « The Dark Knight ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de l'hôtel où se déroule la quasi-totalité de « The Grand Budapest Hotel » ?",
+      "choices": [
+        "Le Grand Budapest, en République de Zubrowka",
+        "L'Overlook",
+        "Le Waldorf",
+        "L'Hôtel du Lac"
+      ],
+      "correct": 0,
+      "explication": "Le pays de Zubrowka est imaginaire ; le film a été tourné à Görlitz, en Allemagne.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film de science-fiction de 1979 a pour tagline « Dans l'espace, personne ne vous entend crier » ?",
+      "choices": [
+        "Alien",
+        "Le Trou noir",
+        "Star Trek",
+        "Galaxy of Terror"
+      ],
+      "correct": 0,
+      "explication": "La scène de la poitrine a été tournée sans que les acteurs sachent exactement ce qui allait se passer.",
+      "niveau": "difficile"
+    }
+  ]
+}

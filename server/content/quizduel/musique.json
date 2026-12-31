@@ -1169,6 +1169,409 @@
       "explication": "Bob Dylan est le premier musicien à avoir reçu le prix Nobel de littérature, notamment pour Blowin' in the Wind."
     },
     {
+      "q": "Sur quel toit les Beatles ont-ils donné leur dernier concert public, le 30 janvier 1969 ?",
+      "choices": [
+        "Celui de leur maison de disques Apple, à Londres",
+        "Celui des studios Abbey Road",
+        "Celui du Cavern Club",
+        "Celui d'un hôtel de New York"
+      ],
+      "correct": 0,
+      "explication": "Le concert de 42 minutes fut interrompu par la police, alertée par les voisins."
+    },
+    {
+      "q": "Dans quel club de Liverpool les Beatles ont-ils joué près de 300 fois à leurs débuts ?",
+      "choices": [
+        "The Cavern Club",
+        "The Marquee",
+        "The Roxy",
+        "The Star-Club"
+      ],
+      "correct": 0,
+      "explication": "Le Star-Club se trouvait à Hambourg, où le groupe a aussi beaucoup joué avant d'être célèbre."
+    },
+    {
+      "q": "Quel batteur Ringo Starr a-t-il remplacé dans les Beatles en 1962 ?",
+      "choices": [
+        "Pete Best",
+        "Stuart Sutcliffe",
+        "Brian Epstein",
+        "George Martin"
+      ],
+      "correct": 0,
+      "explication": "Stuart Sutcliffe était le premier bassiste ; Brian Epstein le manager et George Martin le producteur."
+    },
+    {
+      "q": "Quel membre de Queen a fabriqué sa guitare, la « Red Special », avec son père, à partir du bois d'une vieille cheminée ?",
+      "choices": [
+        "Brian May",
+        "Freddie Mercury",
+        "John Deacon",
+        "Roger Taylor"
+      ],
+      "correct": 0,
+      "explication": "Il joue avec une pièce de six pence en guise de médiator ; il est aussi docteur en astrophysique."
+    },
+    {
+      "q": "Combien de temps dure la prestation de Queen au Live Aid de 1985, souvent citée comme le meilleur concert de rock ?",
+      "choices": [
+        "Environ 21 minutes",
+        "Environ 1 heure",
+        "Environ 45 minutes",
+        "Environ 5 minutes"
+      ],
+      "correct": 0,
+      "explication": "Ils ont joué six morceaux devant 72 000 personnes à Wembley et près de 1,9 milliard de téléspectateurs."
+    },
+    {
+      "q": "Pourquoi le groupe AC/DC porte-t-il ce nom ?",
+      "choices": [
+        "Il vient d'une inscription sur la machine à coudre d'une sœur des frères Young",
+        "C'est le nom d'un ancien bar",
+        "C'est l'abréviation des prénoms des membres",
+        "Il vient d'un code militaire"
+      ],
+      "correct": 0,
+      "explication": "« AC/DC » signifie courant alternatif / courant continu."
+    },
+    {
+      "q": "Quel musicien de Pink Floyd a quitté le groupe en 1968 à cause de ses problèmes de santé mentale ?",
+      "choices": [
+        "Syd Barrett",
+        "Roger Waters",
+        "David Gilmour",
+        "Nick Mason"
+      ],
+      "correct": 0,
+      "explication": "L'album « Wish You Were Here » (1975) lui rend hommage."
+    },
+    {
+      "q": "Quel groupe a vendu son album « In Rainbows » en 2007 au prix choisi par chaque internaute ?",
+      "choices": [
+        "Radiohead",
+        "Coldplay",
+        "Muse",
+        "Arcade Fire"
+      ],
+      "correct": 0,
+      "explication": "Une grande partie des acheteurs ont payé, avec une moyenne de quelques dollars."
+    },
+    {
+      "q": "Lors de quelle émission télévisée Michael Jackson a-t-il dansé le moonwalk pour la première fois en public, en 1983 ?",
+      "choices": [
+        "Le show des 25 ans de la Motown",
+        "Les Grammy Awards",
+        "La mi-temps du Super Bowl",
+        "Le Live Aid"
+      ],
+      "correct": 0,
+      "explication": "Il l'a dansé sur « Billie Jean » ; le pas existait déjà chez d'autres danseurs, sous le nom de « backslide »."
+    },
+    {
+      "q": "Combien de Grammy Awards Michael Jackson a-t-il remportés en une seule soirée en 1984 ?",
+      "choices": [
+        "8",
+        "3",
+        "12",
+        "5"
+      ],
+      "correct": 0,
+      "explication": "Un record égalé par Santana en 2000."
+    },
+    {
+      "q": "Quel métier Elvis Presley exerçait-il quand il a enregistré ses premiers titres chez Sun Records ?",
+      "choices": [
+        "Chauffeur de camion",
+        "Coiffeur",
+        "Boxeur",
+        "Facteur"
+      ],
+      "correct": 0,
+      "explication": "Il conduisait un camion pour une entreprise d'électricité de Memphis."
+    },
+    {
+      "q": "Dans quelle ville se trouve Graceland, la maison d'Elvis Presley ?",
+      "choices": [
+        "Memphis",
+        "Nashville",
+        "Las Vegas",
+        "La Nouvelle-Orléans"
+      ],
+      "correct": 0,
+      "explication": "C'est la maison la plus visitée des États-Unis après la Maison-Blanche."
+    },
+    {
+      "q": "Qui a écrit « La Marseillaise » ?",
+      "choices": [
+        "Claude Joseph Rouget de Lisle",
+        "Hector Berlioz",
+        "Étienne Méhul",
+        "François-Joseph Gossec"
+      ],
+      "correct": 0,
+      "explication": "Il l'a composée à Strasbourg en 1792 sous le titre « Chant de guerre pour l'armée du Rhin »."
+    },
+    {
+      "q": "Pourquoi le chant de guerre de l'armée du Rhin a-t-il été rebaptisé « La Marseillaise » ?",
+      "choices": [
+        "Les fédérés marseillais l'ont chanté en arrivant à Paris en 1792",
+        "Rouget de Lisle était marseillais",
+        "Il a été créé à Marseille",
+        "Napoléon l'a renommé"
+      ],
+      "correct": 0,
+      "explication": "Il est devenu hymne national en 1795, puis de façon définitive en 1879."
+    },
+    {
+      "q": "Quelle chanteuse canadienne a remporté l'Eurovision en 1988 en représentant la Suisse ?",
+      "choices": [
+        "Céline Dion",
+        "Lara Fabian",
+        "Isabelle Boulay",
+        "Natasha St-Pier"
+      ],
+      "correct": 0,
+      "explication": "Lara Fabian, belgo-italienne, a chanté pour le Luxembourg la même année."
+    },
+    {
+      "q": "Combien de concours de l'Eurovision la France a-t-elle remportés ?",
+      "choices": [
+        "5",
+        "1",
+        "3",
+        "7"
+      ],
+      "correct": 0,
+      "explication": "Le dernier date de 1977, avec Marie Myriam et « L'Oiseau et l'Enfant »."
+    },
+    {
+      "q": "Quel groupe suédois a remporté l'Eurovision en 1974 avant de devenir mondialement célèbre ?",
+      "choices": [
+        "ABBA",
+        "Roxette",
+        "Ace of Base",
+        "Europe"
+      ],
+      "correct": 0,
+      "explication": "Ils ont gagné à Brighton avec « Waterloo »."
+    },
+    {
+      "q": "Quel est le nom de l'album de Johnny Hallyday sorti à titre posthume en 2018 ?",
+      "choices": [
+        "Mon pays c'est l'amour",
+        "Rester vivant",
+        "De l'amour",
+        "Born Rocker Tour"
+      ],
+      "correct": 0,
+      "explication": "Il s'est vendu à plus de 1,5 million d'exemplaires en France."
+    },
+    {
+      "q": "Combien de personnes environ se sont rassemblées à Paris pour l'hommage populaire à Johnny Hallyday en décembre 2017 ?",
+      "choices": [
+        "Plusieurs centaines de milliers",
+        "Environ 10 000",
+        "Environ 30 000",
+        "Environ 5 millions"
+      ],
+      "correct": 0,
+      "explication": "Le cortège, escorté par des centaines de motards, a descendu les Champs-Élysées jusqu'à l'église de la Madeleine."
+    },
+    {
+      "q": "Quel instrument Jean-Michel Jarre a-t-il popularisé dans ses concerts géants, un instrument sans clavier joué avec des rayons ?",
+      "choices": [
+        "La harpe laser",
+        "Le thérémine",
+        "Le mellotron",
+        "Le vocodeur"
+      ],
+      "correct": 0,
+      "explication": "Son album « Oxygène » (1976) a été un succès mondial pour la musique électronique."
+    },
+    {
+      "q": "Quel instrument électronique se joue sans le toucher, en approchant les mains de deux antennes ?",
+      "choices": [
+        "Le thérémine",
+        "Le moog",
+        "La harpe laser",
+        "Les ondes Martenot"
+      ],
+      "correct": 0,
+      "explication": "Inventé par le Russe Léon Theremin en 1920, il est utilisé dans de nombreux films de science-fiction."
+    },
+    {
+      "q": "Combien de soirs Mylène Farmer a-t-elle rempli le Stade de France lors de sa tournée de 2009 ?",
+      "choices": [
+        "2",
+        "1",
+        "5",
+        "10"
+      ],
+      "correct": 0,
+      "explication": "Elle a été l'une des premières artistes françaises à s'y produire en solo."
+    },
+    {
+      "q": "Pour quelle raison Daft Punk portaient-ils des casques de robots ?",
+      "choices": [
+        "Pour préserver leur anonymat et leur vie privée",
+        "Pour cacher des cicatrices",
+        "À cause d'un contrat publicitaire",
+        "Pour un film de science-fiction uniquement"
+      ],
+      "correct": 0,
+      "explication": "Ils racontaient en plaisantant qu'ils étaient devenus robots après un accident de studio en 1999."
+    },
+    {
+      "q": "Quel groupe français a vendu « Sur la planche » et « Le Vent nous portera » ?",
+      "choices": [
+        "Noir Désir",
+        "Téléphone",
+        "Indochine",
+        "Louise Attaque"
+      ],
+      "correct": 0,
+      "explication": "« Le Vent nous portera » (2001) figure sur l'album « Des visages des figures »."
+    },
+    {
+      "q": "Combien de Victoires de la musique Alain Bashung a-t-il remportées, un record ?",
+      "choices": [
+        "11",
+        "3",
+        "6",
+        "20"
+      ],
+      "correct": 0,
+      "explication": "Il en a reçu trois lors de la dernière cérémonie à laquelle il a assisté, en 2009, quelques semaines avant sa mort."
+    },
+    {
+      "q": "Quel instrument joue le musicien de jazz Louis Armstrong, surnommé « Satchmo » ?",
+      "choices": [
+        "La trompette",
+        "Le saxophone",
+        "La clarinette",
+        "Le trombone"
+      ],
+      "correct": 0,
+      "explication": "Il est aussi célèbre pour sa voix rocailleuse et pour avoir popularisé le chant en « scat »."
+    },
+    {
+      "q": "Combien de cordes compte une guitare classique ?",
+      "choices": [
+        "6",
+        "4",
+        "7",
+        "12"
+      ],
+      "correct": 0,
+      "explication": "La basse électrique en compte généralement 4 ; il existe aussi des guitares à 12 cordes doublées."
+    },
+    {
+      "q": "Combien de musiciens environ compte un orchestre symphonique complet ?",
+      "choices": [
+        "Entre 80 et 100",
+        "Entre 20 et 30",
+        "Entre 40 et 50",
+        "Plus de 200"
+      ],
+      "correct": 0,
+      "explication": "Un orchestre de chambre en compte généralement moins de 40."
+    },
+    {
+      "q": "Quel est le nom de la première chanson diffusée par MTV lors de son lancement en 1981 ?",
+      "choices": [
+        "Video Killed the Radio Star",
+        "Thriller",
+        "Billie Jean",
+        "Like a Virgin"
+      ],
+      "correct": 0,
+      "explication": "La chanson des Buggles avait été choisie pour son titre ironique."
+    },
+    {
+      "q": "Quel festival de musique se déroule chaque été à Carhaix, en Bretagne ?",
+      "choices": [
+        "Les Vieilles Charrues",
+        "Les Eurockéennes",
+        "Le Hellfest",
+        "Les Francofolies"
+      ],
+      "correct": 0,
+      "explication": "Le Hellfest a lieu à Clisson, les Eurockéennes à Belfort et les Francofolies à La Rochelle."
+    },
+    {
+      "q": "Dans quelle ville a lieu le Hellfest, festival de métal ?",
+      "choices": [
+        "Clisson",
+        "Carhaix",
+        "Belfort",
+        "Nîmes"
+      ],
+      "correct": 0,
+      "explication": "Il accueille plus de 200 000 festivaliers sur quatre jours."
+    },
+    {
+      "q": "Quel compositeur a écrit « La Lettre à Élise » ?",
+      "choices": [
+        "Ludwig van Beethoven",
+        "Frédéric Chopin",
+        "Franz Schubert",
+        "Robert Schumann"
+      ],
+      "correct": 0,
+      "explication": "La partition n'a été retrouvée qu'en 1865, près de 40 ans après sa mort ; l'identité d'Élise reste discutée."
+    },
+    {
+      "q": "Quel compositeur polonais a passé l'essentiel de sa carrière à Paris et a écrit 21 nocturnes ?",
+      "choices": [
+        "Frédéric Chopin",
+        "Franz Liszt",
+        "Stanisław Moniuszko",
+        "Ignacy Paderewski"
+      ],
+      "correct": 0,
+      "explication": "Son cœur, conservé dans de l'alcool, repose dans une église de Varsovie."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "La chanson « Comme d'habitude » de Claude François a été adaptée en anglais sous le titre « My Way ».",
+      "correct": true,
+      "explication": "Paul Anka en a écrit les paroles anglaises pour Frank Sinatra en 1969."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le groupe Kiss a toujours refusé de se montrer sans maquillage.",
+      "correct": false,
+      "explication": "Le groupe s'est montré démaquillé de 1983 à 1996, avant de reprendre ses masques."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le Boléro de Ravel est longtemps resté l'une des œuvres rapportant le plus de droits d'auteur au monde.",
+      "correct": true,
+      "explication": "Il est entré dans le domaine public en France en 2016."
+    },
+    {
+      "q": "Pourquoi le chanteur Prince a-t-il changé son nom en un symbole imprononçable en 1993 ?",
+      "choices": [
+        "Pour protester contre sa maison de disques, propriétaire du nom Prince",
+        "Pour des raisons religieuses",
+        "Après un pari perdu",
+        "Pour un film"
+      ],
+      "correct": 0,
+      "explication": "On l'appelait alors « l'artiste autrefois connu sous le nom de Prince »."
+    },
+    {
+      "q": "Combien d'albums environ les Beatles ont-ils vendus dans le monde selon les estimations ?",
+      "choices": [
+        "Plus de 600 millions",
+        "Environ 50 millions",
+        "Environ 100 millions",
+        "Environ 10 millions"
+      ],
+      "correct": 0,
+      "explication": "Ils sont le groupe le plus vendeur de l'histoire."
+    },
+    {
       "q": "Combien de symphonies Gustav Mahler a-t-il achevées ?",
       "choices": [
         "9",

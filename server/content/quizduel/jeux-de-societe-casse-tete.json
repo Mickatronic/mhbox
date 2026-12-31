@@ -172,6 +172,508 @@
       "explication": "On réunit les six membres d'une famille : le grand-père, la grand-mère, le père, la mère, le fils et la fille."
     },
     {
+      "q": "Pourquoi le Monopoly a-t-il été inventé, à l'origine, en 1904 ?",
+      "choices": [
+        "Pour dénoncer les dégâts des monopoles fonciers",
+        "Pour apprendre à compter aux enfants",
+        "Pour une banque",
+        "Pour promouvoir Atlantic City"
+      ],
+      "correct": 0,
+      "explication": "Elizabeth Magie a créé « The Landlord's Game » ; Charles Darrow a ensuite vendu une version similaire à Parker en 1935."
+    },
+    {
+      "q": "Quelle rue est la plus chère dans le Monopoly français ?",
+      "choices": [
+        "La rue de la Paix",
+        "Les Champs-Élysées",
+        "L'avenue Foch",
+        "Le boulevard de Belleville"
+      ],
+      "correct": 0,
+      "explication": "Le boulevard de Belleville est la moins chère."
+    },
+    {
+      "q": "Quelle ville a servi de base aux rues du Monopoly américain d'origine ?",
+      "choices": [
+        "Atlantic City",
+        "New York",
+        "Chicago",
+        "Las Vegas"
+      ],
+      "correct": 0,
+      "explication": "Le boardwalk, la promenade en bois, y est la case la plus chère."
+    },
+    {
+      "q": "Combien d'argent reçoit-on en passant par la case Départ au Monopoly français classique ?",
+      "choices": [
+        "20 000 francs, ou 200 € dans les versions récentes",
+        "2 000 francs",
+        "50 000 francs",
+        "Rien"
+      ],
+      "correct": 0,
+      "explication": "Une règle maison très répandue, mais non officielle, donne aussi l'argent des amendes à qui tombe sur le parc gratuit."
+    },
+    {
+      "q": "Pendant la Seconde Guerre mondiale, à quoi ont servi des jeux de Monopoly envoyés aux prisonniers alliés ?",
+      "choices": [
+        "À cacher des cartes, des boussoles et de l'argent pour s'évader",
+        "À transmettre des codes radio",
+        "À occuper les gardiens",
+        "À recruter des espions"
+      ],
+      "correct": 0,
+      "explication": "Les services secrets britanniques les faisaient fabriquer en secret par l'imprimeur Waddingtons."
+    },
+    {
+      "q": "Combien de cases compte un plateau de jeu de l'oie classique ?",
+      "choices": [
+        "63",
+        "52",
+        "100",
+        "64"
+      ],
+      "correct": 0,
+      "explication": "Les oies, cases favorables, se répètent tous les 9 cases ; la case 58 est la mort."
+    },
+    {
+      "q": "Combien de lettres valent 10 points au Scrabble français ?",
+      "choices": [
+        "5 : K, W, X, Y et Z",
+        "1 : le Z",
+        "2 : le Z et le W",
+        "3 : le K, le W et le Z"
+      ],
+      "correct": 0,
+      "explication": "Le jeu compte 102 jetons, dont 2 jokers."
+    },
+    {
+      "q": "Combien de jetons compte un jeu de Scrabble français ?",
+      "choices": [
+        "102",
+        "100",
+        "64",
+        "120"
+      ],
+      "correct": 0,
+      "explication": "Il y a 15 E, la lettre la plus fréquente."
+    },
+    {
+      "q": "Quel métier exerçait Alfred Butts, inventeur du Scrabble en 1938 ?",
+      "choices": [
+        "Architecte au chômage",
+        "Professeur de français",
+        "Journaliste",
+        "Banquier"
+      ],
+      "correct": 0,
+      "explication": "Il a compté la fréquence des lettres dans la une du New York Times pour fixer leur nombre."
+    },
+    {
+      "q": "Combien de points rapporte un « scrabble », c'est-à-dire poser ses sept lettres en un seul coup ?",
+      "choices": [
+        "50 points de bonus",
+        "10 points",
+        "100 points",
+        "Le double du mot"
+      ],
+      "correct": 0,
+      "explication": "En compétition francophone, on joue surtout en « duplicate », où tous les joueurs ont le même tirage."
+    },
+    {
+      "q": "Qui a gagné la première partie d'échecs entre un champion du monde et un ordinateur, dans un match officiel, en 1996 ?",
+      "choices": [
+        "Deep Blue a gagné une partie, mais Kasparov a remporté le match",
+        "Kasparov a gagné toutes les parties",
+        "Deep Blue a gagné le match",
+        "Match nul"
+      ],
+      "correct": 0,
+      "explication": "En 1997, Deep Blue a remporté le match revanche, une première historique."
+    },
+    {
+      "q": "Combien de parties possibles environ existe-t-il aux échecs, selon le « nombre de Shannon » ?",
+      "choices": [
+        "Environ 10 puissance 120",
+        "Environ 1 million",
+        "Environ 10 milliards",
+        "Environ 10 puissance 20"
+      ],
+      "correct": 0,
+      "explication": "C'est bien plus que le nombre d'atomes dans l'Univers observable, estimé à 10 puissance 80."
+    },
+    {
+      "q": "Quelle pièce d'échecs s'appelait le « vizir » avant de devenir la plus puissante au XVe siècle ?",
+      "choices": [
+        "La dame",
+        "Le fou",
+        "La tour",
+        "Le roi"
+      ],
+      "correct": 0,
+      "explication": "Elle ne se déplaçait que d'une case en diagonale ; on a parlé des « échecs de la dame enragée »."
+    },
+    {
+      "q": "Quel est le nom du coup d'échecs où le roi et la tour se déplacent en même temps ?",
+      "choices": [
+        "Le roque",
+        "La prise en passant",
+        "La promotion",
+        "Le pat"
+      ],
+      "correct": 0,
+      "explication": "Il est interdit si le roi est en échec ou s'il a déjà bougé."
+    },
+    {
+      "q": "Comment appelle-t-on, aux échecs, une position où le joueur n'a aucun coup légal sans être en échec ?",
+      "choices": [
+        "Le pat",
+        "Le mat",
+        "Le roque",
+        "Le zugzwang"
+      ],
+      "correct": 0,
+      "explication": "C'est une partie nulle ; le zugzwang est une situation où tout coup affaiblit la position."
+    },
+    {
+      "q": "Quel champion d'échecs norvégien a dominé le classement mondial à partir de 2011 ?",
+      "choices": [
+        "Magnus Carlsen",
+        "Viswanathan Anand",
+        "Hikaru Nakamura",
+        "Fabiano Caruana"
+      ],
+      "correct": 0,
+      "explication": "Il a atteint le record de 2882 points Elo en 2014."
+    },
+    {
+      "q": "Quel jeu de stratégie chinois, très ancien, a été maîtrisé par l'IA AlphaGo en 2016 ?",
+      "choices": [
+        "Le go",
+        "Le mah-jong",
+        "Le xiangqi",
+        "Le shogi"
+      ],
+      "correct": 0,
+      "explication": "AlphaGo a battu le Coréen Lee Sedol 4 parties à 1."
+    },
+    {
+      "q": "Combien d'intersections compte un plateau de go standard ?",
+      "choices": [
+        "361",
+        "64",
+        "100",
+        "225"
+      ],
+      "correct": 0,
+      "explication": "Le plateau est un quadrillage de 19 × 19 lignes."
+    },
+    {
+      "q": "Combien de faces colorées compte un Rubik's Cube classique ?",
+      "choices": [
+        "6",
+        "4",
+        "9",
+        "8"
+      ],
+      "correct": 0,
+      "explication": "Il compte environ 43 milliards de milliards de combinaisons."
+    },
+    {
+      "q": "Combien de coups suffisent, au maximum, pour résoudre n'importe quelle position du Rubik's Cube ?",
+      "choices": [
+        "20",
+        "50",
+        "100",
+        "7"
+      ],
+      "correct": 0,
+      "explication": "On appelle ce nombre le « nombre de Dieu », démontré en 2010 avec l'aide de Google."
+    },
+    {
+      "q": "Quel est l'ordre de grandeur du record du monde de résolution d'un Rubik's Cube 3 × 3 ?",
+      "choices": [
+        "Environ 3 secondes",
+        "Environ 30 secondes",
+        "Environ 1 minute",
+        "Environ 10 secondes"
+      ],
+      "correct": 0,
+      "explication": "Le record est passé sous la barre des 3,2 secondes dans les années 2020."
+    },
+    {
+      "q": "Pourquoi Ernő Rubik a-t-il inventé son cube en 1974 ?",
+      "choices": [
+        "Pour enseigner la géométrie dans l'espace à ses étudiants",
+        "Pour un concours de jouets",
+        "Pour sa fille",
+        "Pour une publicité"
+      ],
+      "correct": 0,
+      "explication": "Il lui a fallu environ un mois pour le résoudre lui-même la première fois."
+    },
+    {
+      "q": "Quel jeu de 1995, créé par l'Allemand Klaus Teuber, se joue avec des ressources comme le bois, l'argile et le minerai ?",
+      "choices": [
+        "Catan",
+        "Carcassonne",
+        "Les Aventuriers du rail",
+        "Puerto Rico"
+      ],
+      "correct": 0,
+      "explication": "Il a été vendu à plus de 45 millions d'exemplaires."
+    },
+    {
+      "q": "Quel jeu de société de 2004 demande de relier des villes en posant des wagons ?",
+      "choices": [
+        "Les Aventuriers du rail",
+        "Catan",
+        "Carcassonne",
+        "Pandemic"
+      ],
+      "correct": 0,
+      "explication": "Il a été créé par Alan R. Moon et édité par la société française Days of Wonder."
+    },
+    {
+      "q": "Quel jeu de société coopératif de 2008 demande de sauver le monde de quatre maladies ?",
+      "choices": [
+        "Pandemic",
+        "Zombicide",
+        "Dead of Winter",
+        "Hanabi"
+      ],
+      "correct": 0,
+      "explication": "Il a été créé par Matt Leacock ; ses ventes ont explosé en 2020."
+    },
+    {
+      "q": "Quel jeu français, créé en 2008, fait deviner des cartes illustrées à partir d'indices poétiques ?",
+      "choices": [
+        "Dixit",
+        "Mysterium",
+        "Codenames",
+        "Unlock!"
+      ],
+      "correct": 0,
+      "explication": "Il a remporté l'As d'or et le Spiel des Jahres en 2010."
+    },
+    {
+      "q": "Quel prix allemand est considéré comme la plus haute récompense du jeu de société ?",
+      "choices": [
+        "Le Spiel des Jahres",
+        "L'As d'or",
+        "Le Golden Geek",
+        "Le prix Origins"
+      ],
+      "correct": 0,
+      "explication": "Il est décerné depuis 1979."
+    },
+    {
+      "q": "Quel jeu de société de déduction, créé en 1949, consiste à trouver le meurtrier, l'arme et la pièce ?",
+      "choices": [
+        "Cluedo",
+        "Mastermind",
+        "Clue Murder",
+        "Le Loup-Garou"
+      ],
+      "correct": 0,
+      "explication": "Son inventeur, Anthony Pratt, était musicien et l'a imaginé pendant les alertes aériennes."
+    },
+    {
+      "q": "Combien de suspects figurent dans le Cluedo classique ?",
+      "choices": [
+        "6",
+        "4",
+        "9",
+        "12"
+      ],
+      "correct": 0,
+      "explication": "Ils portent des noms de couleur, comme le colonel Moutarde ou Mademoiselle Rose."
+    },
+    {
+      "q": "Quel jeu de codes secrets, inventé en 1970, se joue avec des pions de couleur ?",
+      "choices": [
+        "Mastermind",
+        "Puissance 4",
+        "Othello",
+        "Stratego"
+      ],
+      "correct": 0,
+      "explication": "Son inventeur, Mordecai Meirowitz, était un maître des postes israélien."
+    },
+    {
+      "q": "Combien de jetons faut-il aligner pour gagner au Puissance 4 ?",
+      "choices": [
+        "4",
+        "3",
+        "5",
+        "6"
+      ],
+      "correct": 0,
+      "explication": "Le premier joueur peut toujours gagner en jouant parfaitement : cela a été démontré en 1988."
+    },
+    {
+      "q": "Combien de pions possède chaque joueur au début d'une partie de dames internationales ?",
+      "choices": [
+        "20",
+        "12",
+        "16",
+        "24"
+      ],
+      "correct": 0,
+      "explication": "Elles se jouent sur un damier de 10 × 10 cases ; les dames anglaises, sur 8 × 8, avec 12 pions."
+    },
+    {
+      "q": "Quel jeu de cartes a été créé par Merle Robbins, un barbier américain, en 1971 ?",
+      "choices": [
+        "Uno",
+        "Skip-Bo",
+        "Mille Bornes",
+        "Dobble"
+      ],
+      "correct": 0,
+      "explication": "Le nom vient de « un » en espagnol et en italien."
+    },
+    {
+      "q": "Quel jeu de cartes français de 1954 simule une course automobile avec des bornes kilométriques ?",
+      "choices": [
+        "Mille Bornes",
+        "Le Jeu des 7 familles",
+        "Uno",
+        "Le Jeu de Nain jaune"
+      ],
+      "correct": 0,
+      "explication": "Il a été créé par Edmond Dujardin, un éditeur de livres de code de la route."
+    },
+    {
+      "q": "Quel jeu français, sorti en 2009, consiste à trouver le seul symbole commun entre deux cartes ?",
+      "choices": [
+        "Dobble",
+        "Jungle Speed",
+        "Set",
+        "Halli Galli"
+      ],
+      "correct": 0,
+      "explication": "Il repose sur un principe mathématique : chaque paire de cartes a exactement un symbole commun."
+    },
+    {
+      "q": "Quel jeu de rapidité français oblige à attraper un totem en bois ?",
+      "choices": [
+        "Jungle Speed",
+        "Dobble",
+        "Halli Galli",
+        "Kaboom"
+      ],
+      "correct": 0,
+      "explication": "Il a été créé en 1997 par Thomas Vuarchex et Pierric Yakovenko."
+    },
+    {
+      "q": "Quel jeu de société de 2015, créé par Vlaada Chvátil, oppose deux équipes d'espions qui font deviner des mots ?",
+      "choices": [
+        "Codenames",
+        "Time's Up!",
+        "Dixit",
+        "Just One"
+      ],
+      "correct": 0,
+      "explication": "Il a remporté le Spiel des Jahres en 2016."
+    },
+    {
+      "q": "Quel jeu de rôle, publié en 1974, a popularisé les dés à 20 faces ?",
+      "choices": [
+        "Donjons et Dragons",
+        "L'Appel de Cthulhu",
+        "Warhammer",
+        "Le Seigneur des anneaux"
+      ],
+      "correct": 0,
+      "explication": "Il a été créé par Gary Gygax et Dave Arneson."
+    },
+    {
+      "q": "Quel jeu d'ambiance, créé par les Français Philippe des Pallières et Hervé Marly en 2001, se joue la nuit dans un village ?",
+      "choices": [
+        "Les Loups-garous de Thiercelieux",
+        "Mafia",
+        "Time's Up!",
+        "Saboteur"
+      ],
+      "correct": 0,
+      "explication": "Il s'inspire du jeu russe « Mafia », inventé par le psychologue Dimitri Davidoff en 1986."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le jeu de Go se joue avec des pierres noires et blanches posées sur les intersections et non dans les cases.",
+      "correct": true,
+      "explication": "C'est aussi le cas pour le gomoku, qui se joue sur le même plateau."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le Trivial Pursuit a été inventé par deux Canadiens qui n'arrivaient pas à trouver toutes les pièces de leur Scrabble.",
+      "correct": true,
+      "explication": "Chris Haney et Scott Abbott l'ont imaginé en 1979 à Montréal."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Au Monopoly, la case « Prison » est aussi la case la plus visitée du plateau.",
+      "correct": true,
+      "explication": "Les cartes et la case « Allez en prison » y renvoient souvent ; les propriétés orange, juste après, sont les plus rentables."
+    },
+    {
+      "q": "Combien de grains de riz faudrait-il au total pour honorer la légende de l'échiquier, en doublant à chaque case ?",
+      "choices": [
+        "Plus de 18 milliards de milliards",
+        "Environ 1 million",
+        "Environ 64 000",
+        "Environ 1 milliard"
+      ],
+      "correct": 0,
+      "explication": "C'est bien plus que la production mondiale de riz depuis toujours."
+    },
+    {
+      "q": "Quel jeu de dés se joue avec cinq dés et une grille de combinaisons comme le full ou la grande suite ?",
+      "choices": [
+        "Le Yams",
+        "Le 421",
+        "Le Perudo",
+        "Le Craps"
+      ],
+      "correct": 0,
+      "explication": "On l'appelle aussi Yahtzee, sa version commerciale américaine."
+    },
+    {
+      "q": "Quel jeu de stratégie japonais ressemble aux échecs, mais permet de réutiliser les pièces capturées ?",
+      "choices": [
+        "Le shogi",
+        "Le go",
+        "Le xiangqi",
+        "Le makruk"
+      ],
+      "correct": 0,
+      "explication": "Une pièce prise peut être « parachutée » sur le plateau dans son propre camp."
+    },
+    {
+      "q": "Combien de dominos compte un jeu classique « double-six » ?",
+      "choices": [
+        "28",
+        "36",
+        "21",
+        "49"
+      ],
+      "correct": 0,
+      "explication": "Chaque combinaison de deux faces de 0 à 6 n'apparaît qu'une seule fois."
+    },
+    {
+      "q": "Quel jeu de lettres télévisé français demande de trouver le mot le plus long à partir d'un tirage ?",
+      "choices": [
+        "Des chiffres et des lettres",
+        "Motus",
+        "Pyramide",
+        "Slam"
+      ],
+      "correct": 0,
+      "explication": "La partie chiffres s'appelle « Le compte est bon »."
+    },
+    {
       "q": "Aux échecs, comment s'appelle le coup spécial où un pion capture un pion adverse qui vient d'avancer de deux cases ?",
       "choices": [
         "La prise en passant",

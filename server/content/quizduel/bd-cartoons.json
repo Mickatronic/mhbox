@@ -172,6 +172,508 @@
       "explication": "Joe, William, Jack et Averell Dalton, rangés du plus petit au plus grand, s'évadent sans cesse."
     },
     {
+      "q": "Dans quel journal Tintin est-il apparu pour la première fois, en 1929 ?",
+      "choices": [
+        "Le Petit Vingtième",
+        "Le Journal de Spirou",
+        "Pilote",
+        "Le Journal de Mickey"
+      ],
+      "correct": 0,
+      "explication": "Le Petit Vingtième était le supplément jeunesse du quotidien belge Le Vingtième Siècle."
+    },
+    {
+      "q": "Quel est le seul album de Tintin dont l'action se déroule entièrement au château de Moulinsart ?",
+      "choices": [
+        "Les Bijoux de la Castafiore",
+        "L'Affaire Tournesol",
+        "Le Trésor de Rackham le Rouge",
+        "Coke en stock"
+      ],
+      "correct": 0,
+      "explication": "Hergé voulait montrer qu'une aventure pouvait naître de presque rien."
+    },
+    {
+      "q": "Quel album de Tintin, resté inachevé, Hergé travaillait-il à sa mort en 1983 ?",
+      "choices": [
+        "Tintin et l'Alph-Art",
+        "Tintin et les Picaros",
+        "Vol 714 pour Sydney",
+        "Tintin au Tibet"
+      ],
+      "correct": 0,
+      "explication": "Les croquis ont été publiés en 1986, sans être terminés par un autre dessinateur, selon le souhait d'Hergé."
+    },
+    {
+      "q": "Combien d'albums d'Astérix René Goscinny a-t-il scénarisés avant sa mort en 1977 ?",
+      "choices": [
+        "24",
+        "10",
+        "38",
+        "15"
+      ],
+      "correct": 0,
+      "explication": "Albert Uderzo a ensuite poursuivi seul la série jusqu'en 2009."
+    },
+    {
+      "q": "Quel est le nom du chef du village d'Astérix ?",
+      "choices": [
+        "Abraracourcix",
+        "Assurancetourix",
+        "Panoramix",
+        "Bonemine"
+      ],
+      "correct": 0,
+      "explication": "Bonemine est sa femme ; il ne craint qu'une chose, que le ciel lui tombe sur la tête."
+    },
+    {
+      "q": "Pourquoi Obélix n'a-t-il pas le droit de boire de potion magique ?",
+      "choices": [
+        "Il est tombé dedans quand il était petit",
+        "Il est allergique au gui",
+        "Panoramix l'a puni",
+        "Il est trop vieux"
+      ],
+      "correct": 0,
+      "explication": "L'effet sur lui est permanent ; il réclame pourtant une goutte dans chaque album."
+    },
+    {
+      "q": "Quel est le nom du barde du village d'Astérix, qu'on bâillonne pendant les banquets ?",
+      "choices": [
+        "Assurancetourix",
+        "Abraracourcix",
+        "Cétautomatix",
+        "Ordralfabétix"
+      ],
+      "correct": 0,
+      "explication": "Cétautomatix est le forgeron et Ordralfabétix le poissonnier, avec qui il se dispute sans cesse."
+    },
+    {
+      "q": "Qui a créé le personnage de Gaston Lagaffe en 1957 ?",
+      "choices": [
+        "André Franquin",
+        "Morris",
+        "Peyo",
+        "Jijé"
+      ],
+      "correct": 0,
+      "explication": "Franquin a aussi dessiné Spirou et créé le Marsupilami."
+    },
+    {
+      "q": "Quel animal fictif à longue queue a été créé par Franquin dans les aventures de Spirou ?",
+      "choices": [
+        "Le Marsupilami",
+        "Le Schtroumpf",
+        "Idéfix",
+        "Rantanplan"
+      ],
+      "correct": 0,
+      "explication": "Son cri est « houba ! » ; il vit dans la forêt de Palombie."
+    },
+    {
+      "q": "Quelle est la particularité de Lucky Luke ?",
+      "choices": [
+        "Il tire plus vite que son ombre",
+        "Il ne quitte jamais son chapeau",
+        "Il ne parle jamais",
+        "Il ne monte jamais à cheval"
+      ],
+      "correct": 0,
+      "explication": "Morris l'a créé en 1946 ; en 1983, sa cigarette a été remplacée par un brin d'herbe."
+    },
+    {
+      "q": "Comment s'appelle le chien le plus bête de l'Ouest, compagnon de Lucky Luke ?",
+      "choices": [
+        "Rantanplan",
+        "Jolly Jumper",
+        "Idéfix",
+        "Milou"
+      ],
+      "correct": 0,
+      "explication": "Jolly Jumper est son cheval, qui joue aux échecs."
+    },
+    {
+      "q": "Quel auteur belge a créé les Schtroumpfs en 1958 ?",
+      "choices": [
+        "Peyo",
+        "Hergé",
+        "Franquin",
+        "Roba"
+      ],
+      "correct": 0,
+      "explication": "Ils sont apparus dans « La Flûte à six schtroumpfs », une aventure de Johan et Pirlouit."
+    },
+    {
+      "q": "Combien de Schtroumpfs vivent au village, selon la tradition ?",
+      "choices": [
+        "Une centaine",
+        "Une douzaine",
+        "Un millier",
+        "Sept"
+      ],
+      "correct": 0,
+      "explication": "La Schtroumpfette a été créée par Gargamel pour semer la zizanie."
+    },
+    {
+      "q": "Quel est le nom du chat de Gargamel ?",
+      "choices": [
+        "Azraël",
+        "Grosminet",
+        "Garfield",
+        "Isidore"
+      ],
+      "correct": 0,
+      "explication": "Grosminet est le chat qui chasse Titi chez Warner."
+    },
+    {
+      "q": "Quel dessinateur a créé « Calvin et Hobbes » et a toujours refusé tout produit dérivé ?",
+      "choices": [
+        "Bill Watterson",
+        "Charles Schulz",
+        "Jim Davis",
+        "Gary Larson"
+      ],
+      "correct": 0,
+      "explication": "Les autocollants de Calvin qu'on voit sur les voitures sont tous des contrefaçons."
+    },
+    {
+      "q": "Combien de temps Charles Schulz a-t-il dessiné « Peanuts », seul, sans assistant ?",
+      "choices": [
+        "Près de 50 ans",
+        "10 ans",
+        "20 ans",
+        "5 ans"
+      ],
+      "correct": 0,
+      "explication": "La dernière planche est parue le lendemain de sa mort, en février 2000."
+    },
+    {
+      "q": "Quel est le plat préféré de Garfield ?",
+      "choices": [
+        "Les lasagnes",
+        "La pizza",
+        "Le poisson",
+        "Les hamburgers"
+      ],
+      "correct": 0,
+      "explication": "Jim Davis a créé Garfield en 1978 ; le chat déteste les lundis."
+    },
+    {
+      "q": "Quel personnage de cartoon dit « Quoi de neuf, docteur ? » ?",
+      "choices": [
+        "Bugs Bunny",
+        "Daffy Duck",
+        "Porky Pig",
+        "Woody Woodpecker"
+      ],
+      "correct": 0,
+      "explication": "La réplique, « What's up, Doc? », a été popularisée en 1940."
+    },
+    {
+      "q": "Qui prête sa voix à la plupart des personnages des Looney Tunes, dont Bugs Bunny, pendant des décennies ?",
+      "choices": [
+        "Mel Blanc",
+        "Walt Disney",
+        "Chuck Jones",
+        "Tex Avery"
+      ],
+      "correct": 0,
+      "explication": "Surnommé « l'homme aux mille voix », il fait graver « That's all folks » sur sa tombe."
+    },
+    {
+      "q": "Dans quel désert se déroule la poursuite sans fin de Bip Bip et Vil Coyote ?",
+      "choices": [
+        "Le désert du Sud-Ouest américain",
+        "Le Sahara",
+        "Le désert de Gobi",
+        "L'Outback australien"
+      ],
+      "correct": 0,
+      "explication": "Chuck Jones avait fixé des règles : le coyote ne doit jamais attraper Bip Bip, et c'est toujours sa faute s'il échoue."
+    },
+    {
+      "q": "Quelle marque fictive fournit tous les gadgets de Vil Coyote ?",
+      "choices": [
+        "Acme",
+        "Wayne Enterprises",
+        "Stark Industries",
+        "Cyberdyne"
+      ],
+      "correct": 0,
+      "explication": "La marque Acme apparaît dans de nombreux cartoons Warner."
+    },
+    {
+      "q": "Quel super-héros est apparu pour la première fois dans « Action Comics » n° 1 en 1938 ?",
+      "choices": [
+        "Superman",
+        "Batman",
+        "Spider-Man",
+        "Captain America"
+      ],
+      "correct": 0,
+      "explication": "Un exemplaire de ce numéro s'est vendu plus de 6 millions de dollars en 2024."
+    },
+    {
+      "q": "Quel scénariste a créé Spider-Man avec le dessinateur Steve Ditko en 1962 ?",
+      "choices": [
+        "Stan Lee",
+        "Jack Kirby",
+        "Bob Kane",
+        "Will Eisner"
+      ],
+      "correct": 0,
+      "explication": "Stan Lee fait une apparition éclair dans presque tous les films Marvel jusqu'en 2019."
+    },
+    {
+      "q": "Pourquoi Spider-Man a-t-il été créé dans un magazine, « Amazing Fantasy », qui allait être arrêté ?",
+      "choices": [
+        "L'éditeur pensait qu'un héros araignée adolescent ne plairait pas, et l'a placé dans le dernier numéro",
+        "C'était un pari",
+        "Il remplaçait un personnage interdit",
+        "Stan Lee voulait le tester discrètement"
+      ],
+      "correct": 0,
+      "explication": "Le succès du numéro 15 a convaincu Marvel de lui donner sa propre série."
+    },
+    {
+      "q": "Quel festival international de la bande dessinée se tient chaque année en janvier dans une ville de Charente ?",
+      "choices": [
+        "Le festival d'Angoulême",
+        "Le festival de Blois",
+        "Le festival de Saint-Malo",
+        "Le festival de Lyon"
+      ],
+      "correct": 0,
+      "explication": "Son Grand Prix récompense un auteur pour l'ensemble de son œuvre."
+    },
+    {
+      "q": "Quel dessinateur français a créé le personnage du Petit Spirou ?",
+      "choices": [
+        "Tome et Janry",
+        "Franquin",
+        "Fournier",
+        "Rob-Vel"
+      ],
+      "correct": 0,
+      "explication": "Spirou lui-même a été créé par Rob-Vel en 1938."
+    },
+    {
+      "q": "Quel est le métier de Spirou à ses débuts ?",
+      "choices": [
+        "Groom dans un hôtel",
+        "Journaliste",
+        "Détective",
+        "Pilote"
+      ],
+      "correct": 0,
+      "explication": "Il était groom au Moustic Hôtel, d'où son uniforme rouge."
+    },
+    {
+      "q": "Quel dessinateur a créé « Boule et Bill » en 1959 ?",
+      "choices": [
+        "Jean Roba",
+        "Peyo",
+        "Morris",
+        "Raymond Macherot"
+      ],
+      "correct": 0,
+      "explication": "Bill est un cocker anglais roux ; la série a été reprise par Laurent Verron après Roba."
+    },
+    {
+      "q": "Quel est le nom du village du comte de Champignac, dans Spirou ?",
+      "choices": [
+        "Champignac-en-Cambrousse",
+        "Moulinsart",
+        "Marcinelle",
+        "Trifouillis"
+      ],
+      "correct": 0,
+      "explication": "Le comte est un savant spécialiste des champignons."
+    },
+    {
+      "q": "Quel Français a créé en 1978 la série éducative « Il était une fois… l'Homme » ?",
+      "choices": [
+        "Albert Barillé",
+        "Jean Image",
+        "René Goscinny",
+        "Paul Grimault"
+      ],
+      "correct": 0,
+      "explication": "Ont suivi « l'Espace », « la Vie » (le corps humain) ou « les Explorateurs »."
+    },
+    {
+      "q": "Quel dessin animé franco-japonais de 1982 suit Esteban à la recherche de cités incas en or ?",
+      "choices": [
+        "Les Mystérieuses Cités d'or",
+        "Ulysse 31",
+        "Capitaine Flam",
+        "Goldorak"
+      ],
+      "correct": 0,
+      "explication": "Une suite a été produite à partir de 2012."
+    },
+    {
+      "q": "Quel héros de dessin animé japonais, robot géant piloté par Actarus, a fait un triomphe en France en 1978 ?",
+      "choices": [
+        "Goldorak",
+        "Mazinger Z",
+        "Gundam",
+        "Albator"
+      ],
+      "correct": 0,
+      "explication": "Son arrivée sur Antenne 2 a ouvert la voie à des dizaines de séries japonaises en France."
+    },
+    {
+      "q": "Quel dessin animé Warner met en scène deux souris, l'une géniale et l'autre idiote, qui veulent conquérir le monde ?",
+      "choices": [
+        "Minus et Cortex",
+        "Tom et Jerry",
+        "Tic et Tac",
+        "Pinky et Perky"
+      ],
+      "correct": 0,
+      "explication": "En anglais, la série s'appelle « Pinky and the Brain »."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Tom et Jerry ont remporté sept Oscars du meilleur court métrage d'animation.",
+      "correct": true,
+      "explication": "Leurs créateurs, William Hanna et Joseph Barbera, ont ensuite fondé leur propre studio."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Hergé a dessiné tous les albums de Tintin entièrement seul.",
+      "correct": false,
+      "explication": "Il a travaillé avec les Studios Hergé, notamment Bob de Moor, qui dessinait les décors."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le Marsupilami a été inventé pour le magazine Pif Gadget.",
+      "correct": false,
+      "explication": "Il est né en 1952 dans « Spirou et les Héritiers », publié dans le journal de Spirou."
+    },
+    {
+      "q": "Combien d'exemplaires environ d'albums d'Astérix ont été vendus dans le monde ?",
+      "choices": [
+        "Plus de 390 millions",
+        "Environ 10 millions",
+        "Environ 50 millions",
+        "Plus de 2 milliards"
+      ],
+      "correct": 0,
+      "explication": "La série a été traduite dans plus de 110 langues et dialectes."
+    },
+    {
+      "q": "Quel album d'Astérix met en scène les Jeux olympiques ?",
+      "choices": [
+        "Astérix aux Jeux olympiques",
+        "Astérix chez les Helvètes",
+        "Le Tour de Gaule",
+        "La Grande Traversée"
+      ],
+      "correct": 0,
+      "explication": "Il est paru en 1968, l'année des Jeux de Mexico et de Grenoble."
+    },
+    {
+      "q": "Quel dessinateur a créé « Titeuf » en 1992 ?",
+      "choices": [
+        "Zep",
+        "Riad Sattouf",
+        "Manu Larcenet",
+        "Lewis Trondheim"
+      ],
+      "correct": 0,
+      "explication": "Titeuf est reconnaissable à sa mèche blonde en forme de flèche."
+    },
+    {
+      "q": "Quel est le vrai nom d'Hergé, créateur de Tintin ?",
+      "choices": [
+        "Georges Remi",
+        "Henri Gérard",
+        "Georges Prosper",
+        "Hervé Gérard"
+      ],
+      "correct": 0,
+      "explication": "« Hergé » vient de ses initiales inversées, R. G., prononcées à la française."
+    },
+    {
+      "q": "Quel est le nom du capitaine, ami de Tintin, connu pour ses jurons ?",
+      "choices": [
+        "Haddock",
+        "Lampion",
+        "Tournesol",
+        "Rastapopoulos"
+      ],
+      "correct": 0,
+      "explication": "« Mille millions de mille sabords » ; son prénom, Archibald, n'est révélé qu'en 1976."
+    },
+    {
+      "q": "Dans quel album de Tintin le héros marche-t-il sur la Lune, quinze ans avant Armstrong ?",
+      "choices": [
+        "On a marché sur la Lune",
+        "Objectif Lune",
+        "Vol 714 pour Sydney",
+        "L'Étoile mystérieuse"
+      ],
+      "correct": 0,
+      "explication": "« Objectif Lune » est le premier des deux albums, paru en 1953 ; le second en 1954."
+    },
+    {
+      "q": "Quel est le nom du chien d'Obélix ?",
+      "choices": [
+        "Idéfix",
+        "Milou",
+        "Rantanplan",
+        "Pifou"
+      ],
+      "correct": 0,
+      "explication": "Il est apparu en 1963 dans « Le Tour de Gaule d'Astérix »."
+    },
+    {
+      "q": "Quel dessinateur a créé le personnage de Corto Maltese ?",
+      "choices": [
+        "Hugo Pratt",
+        "Moebius",
+        "Enki Bilal",
+        "Milo Manara"
+      ],
+      "correct": 0,
+      "explication": "Le marin apparaît pour la première fois dans « La Ballade de la mer salée » (1967)."
+    },
+    {
+      "q": "Sous quel pseudonyme Jean Giraud a-t-il signé ses œuvres de science-fiction ?",
+      "choices": [
+        "Moebius",
+        "Gir",
+        "Jodo",
+        "Druillet"
+      ],
+      "correct": 0,
+      "explication": "Il signait « Gir » pour le western « Blueberry »."
+    },
+    {
+      "q": "Quel super-héros vit dans la ville de Gotham City ?",
+      "choices": [
+        "Batman",
+        "Superman",
+        "Spider-Man",
+        "Daredevil"
+      ],
+      "correct": 0,
+      "explication": "Superman vit à Metropolis, Spider-Man et Daredevil à New York."
+    },
+    {
+      "q": "Quel est le nom du majordome de Bruce Wayne ?",
+      "choices": [
+        "Alfred",
+        "Jarvis",
+        "Jeeves",
+        "Edwin"
+      ],
+      "correct": 0,
+      "explication": "Jarvis est le majordome devenu intelligence artificielle de Tony Stark."
+    },
+    {
       "q": "Quel dessinateur belge a créé Spirou en 1938 ?",
       "choices": [
         "Rob-Vel",

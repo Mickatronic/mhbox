@@ -73,8 +73,10 @@ function mountRoutes({ sessionMiddleware, sessionForHandshake }) {
       return res.json(require('./games/timesup').allPacks().map(p => ({ name: p.name, tags: p.tags, count: p.cards.length })));
     }
     if (!/^[a-z]+$/.test(req.params.gameType)) return res.json([]);
-    const icon = req.params.gameType === 'quizduel' ? require('./games/quizduel').themeIcon : null;
-    res.json(loadPacks(req.params.gameType).map(p => ({
+    // La Cagnotte pioche ses questions dans les thèmes de Quiz Duel.
+    const contentType = req.params.gameType === 'cagnotte' ? 'quizduel' : req.params.gameType;
+    const icon = contentType === 'quizduel' ? require('./games/quizduel').themeIcon : null;
+    res.json(loadPacks(contentType).map(p => ({
       name: p.name, tags: p.data.tags || [],
       ...(icon ? { icon: icon(p), count: (p.data.questions || []).length } : {}),
     })));

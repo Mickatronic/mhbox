@@ -6,6 +6,7 @@ const drawchain = require('./drawchain');
 const dixit = require('./dixit');
 const timesup = require('./timesup');
 const blancmanger = require('./blancmanger');
+const cagnotte = require('./cagnotte');
 
 // Chaque module doit exposer : start(room, io, config), onPlayerAction(room, io, playerId, action, payload), onHostAction(room, io, socket, action, payload)
 const registry = {
@@ -17,6 +18,7 @@ const registry = {
   drawchain:   { label: '🎨 Dessine & Passe', desc: 'Dessine, fais deviner, ça tourne à la table façon téléphone arabe.', minPlayers: 3, mod: drawchain },
   dixit:       { label: '🃏 Conteur',         desc: 'Cartes abstraites, indice mystérieux, retrouve la bonne carte.', minPlayers: 3, mod: dixit },
   blancmanger: { label: '🍮 Blanc-Manger Coco', desc: 'Une carte noire à compléter, un juge choisit la carte la plus drôle.', minPlayers: 3, mod: blancmanger },
+  cagnotte:    { label: '💰 La Cagnotte',     desc: 'Quiz chronométré à tour de rôle : enchaînez les bonnes réponses, mettez à l\'abri, puis votez pour écarter un joueur. Duel final pour tout rafler.', minPlayers: 3, mod: cagnotte },
 };
 
 module.exports = { registry };

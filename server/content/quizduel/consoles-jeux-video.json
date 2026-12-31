@@ -172,6 +172,497 @@
       "explication": "Les tétrominos sont formés de quatre carrés ; Tetris a été inventé par Alexeï Pajitnov en 1984."
     },
     {
+      "q": "Quel métier exerçait Mario lors de sa première apparition dans « Donkey Kong » (1981) ?",
+      "choices": [
+        "Charpentier",
+        "Plombier",
+        "Électricien",
+        "Cuisinier"
+      ],
+      "correct": 0,
+      "explication": "Il s'appelait alors « Jumpman » ; il est devenu plombier dans « Mario Bros. » en 1983."
+    },
+    {
+      "q": "D'où vient le nom de Mario ?",
+      "choices": [
+        "Du propriétaire de l'entrepôt de Nintendo of America, Mario Segale",
+        "Du père de Shigeru Miyamoto",
+        "D'un pâtissier de Kyoto",
+        "D'un acteur italien"
+      ],
+      "correct": 0,
+      "explication": "Selon la légende, le propriétaire était venu réclamer un loyer en retard pendant le développement."
+    },
+    {
+      "q": "Quel était le premier métier de Nintendo, fondé en 1889 ?",
+      "choices": [
+        "Fabricant de cartes à jouer hanafuda",
+        "Fabricant de jouets en bois",
+        "Éditeur de mangas",
+        "Constructeur de télévisions"
+      ],
+      "correct": 0,
+      "explication": "L'entreprise a aussi tenté les taxis, les hôtels et les nouilles instantanées avant le jeu vidéo."
+    },
+    {
+      "q": "Pourquoi Mario porte-t-il une casquette et une moustache ?",
+      "choices": [
+        "Pour contourner les limites des pixels : les cheveux et la bouche étaient trop difficiles à dessiner",
+        "Pour ressembler à Miyamoto",
+        "Pour une publicité",
+        "Pour le distinguer de Luigi"
+      ],
+      "correct": 0,
+      "explication": "La salopette rendait aussi les mouvements des bras plus lisibles."
+    },
+    {
+      "q": "Quel jeu de 1972, considéré comme le premier grand succès commercial du jeu vidéo, simule le tennis de table ?",
+      "choices": [
+        "Pong",
+        "Spacewar!",
+        "Tennis for Two",
+        "Breakout"
+      ],
+      "correct": 0,
+      "explication": "Atari en a installé la première borne dans un bar californien, qui serait tombée en panne… parce qu'elle débordait de pièces."
+    },
+    {
+      "q": "Que sont devenues des milliers de cartouches du jeu « E.T. » d'Atari, échec retentissant de 1982 ?",
+      "choices": [
+        "Elles ont été enterrées dans une décharge au Nouveau-Mexique",
+        "Elles ont été recyclées en Lego",
+        "Elles ont été données à des écoles",
+        "Elles ont été vendues en Europe"
+      ],
+      "correct": 0,
+      "explication": "Des fouilles en 2014 ont confirmé la légende, à Alamogordo."
+    },
+    {
+      "q": "Combien de temps aurait été développé le jeu « E.T. » d'Atari, à cause des délais imposés pour Noël ?",
+      "choices": [
+        "Environ cinq semaines",
+        "Deux ans",
+        "Six mois",
+        "Un an"
+      ],
+      "correct": 0,
+      "explication": "Howard Scott Warshaw l'a programmé seul ; son échec a contribué au krach du jeu vidéo de 1983."
+    },
+    {
+      "q": "Quelle console de salon est la plus vendue de l'histoire ?",
+      "choices": [
+        "La PlayStation 2",
+        "La Nintendo DS",
+        "La Wii",
+        "La Nintendo Switch"
+      ],
+      "correct": 0,
+      "explication": "Sony annonce plus de 160 millions d'unités ; la Switch s'en est approchée en 2025."
+    },
+    {
+      "q": "Combien de temps faut-il environ pour « speedrunner » le premier « Super Mario Bros. », record du monde ?",
+      "choices": [
+        "Moins de 5 minutes",
+        "Environ 30 minutes",
+        "Environ 1 heure",
+        "Environ 15 minutes"
+      ],
+      "correct": 0,
+      "explication": "Les records se disputent au centième de seconde, autour de 4 minutes 54."
+    },
+    {
+      "q": "Dans quel pays a été inventé « Tetris » ?",
+      "choices": [
+        "L'URSS",
+        "Le Japon",
+        "Les États-Unis",
+        "La Hongrie"
+      ],
+      "correct": 0,
+      "explication": "Alexeï Pajitnov l'a créé en 1984 à l'Académie des sciences de Moscou ; il n'a touché ses droits qu'à partir de 1996."
+    },
+    {
+      "q": "Quelle console a été vendue avec « Tetris », ce qui a fait de ce dernier l'un des jeux les plus vendus ?",
+      "choices": [
+        "La Game Boy",
+        "La NES",
+        "La Mega Drive",
+        "La Lynx"
+      ],
+      "correct": 0,
+      "explication": "La Game Boy a été lancée en 1989 au Japon."
+    },
+    {
+      "q": "Quel est le nom du hérisson bleu de Sega, créé pour concurrencer Mario ?",
+      "choices": [
+        "Sonic",
+        "Knuckles",
+        "Tails",
+        "Shadow"
+      ],
+      "correct": 0,
+      "explication": "Sa couleur bleue reprend celle du logo de Sega."
+    },
+    {
+      "q": "Quel jeu français de 1995 a été créé par Michel Ancel chez Ubisoft ?",
+      "choices": [
+        "Rayman",
+        "Prince of Persia",
+        "Another World",
+        "Alone in the Dark"
+      ],
+      "correct": 0,
+      "explication": "« Another World » (1991) est d'Éric Chahi et « Alone in the Dark » (1992) de Frédéric Raynal."
+    },
+    {
+      "q": "Quel jeu de 1992, de Frédéric Raynal, est considéré comme le précurseur du « survival horror » en 3D ?",
+      "choices": [
+        "Alone in the Dark",
+        "Resident Evil",
+        "Silent Hill",
+        "Doom"
+      ],
+      "correct": 0,
+      "explication": "Capcom s'en est fortement inspiré pour « Resident Evil » en 1996."
+    },
+    {
+      "q": "Quelle entreprise française a créé « Assassin's Creed » ?",
+      "choices": [
+        "Ubisoft",
+        "Infogrames",
+        "Quantic Dream",
+        "Dontnod"
+      ],
+      "correct": 0,
+      "explication": "Le premier épisode a été développé au studio de Montréal et est sorti en 2007."
+    },
+    {
+      "q": "Quel studio français a créé « Life is Strange » ?",
+      "choices": [
+        "Dontnod Entertainment",
+        "Quantic Dream",
+        "Arkane",
+        "Ubisoft Paris"
+      ],
+      "correct": 0,
+      "explication": "Quantic Dream a créé « Heavy Rain » et « Detroit: Become Human »."
+    },
+    {
+      "q": "Quel accessoire, vendu avec la NES aux États-Unis, devait faire passer la console pour un jouet après le krach de 1983 ?",
+      "choices": [
+        "Le robot R.O.B.",
+        "Le pistolet Zapper",
+        "Le Power Glove",
+        "Le tapis de danse"
+      ],
+      "correct": 0,
+      "explication": "Les magasins refusaient alors les consoles ; le robot a servi de cheval de Troie."
+    },
+    {
+      "q": "Combien de couleurs pouvait afficher l'écran de la première Game Boy ?",
+      "choices": [
+        "4 niveaux de gris verdâtres",
+        "16 couleurs",
+        "256 couleurs",
+        "2 couleurs"
+      ],
+      "correct": 0,
+      "explication": "Sa sobriété lui offrait une autonomie d'environ 30 heures avec quatre piles."
+    },
+    {
+      "q": "Quel jeu de Nintendo a été conçu par Satoshi Tajiri, passionné de collection d'insectes ?",
+      "choices": [
+        "Pokémon",
+        "Animal Crossing",
+        "Pikmin",
+        "Kirby"
+      ],
+      "correct": 0,
+      "explication": "Le premier jeu est sorti en 1996 sur Game Boy ; il fallait un câble pour échanger des Pokémon."
+    },
+    {
+      "q": "Combien de Pokémon comptait la première génération ?",
+      "choices": [
+        "151",
+        "100",
+        "251",
+        "386"
+      ],
+      "correct": 0,
+      "explication": "Mew, le 151e, avait été ajouté en secret par un programmeur à la dernière minute."
+    },
+    {
+      "q": "Quel jeu de 2016 a fait sortir des millions de joueurs dans la rue pour capturer des créatures en réalité augmentée ?",
+      "choices": [
+        "Pokémon Go",
+        "Ingress",
+        "Minecraft Earth",
+        "Harry Potter: Wizards Unite"
+      ],
+      "correct": 0,
+      "explication": "Il a été développé par Niantic, qui avait déjà créé « Ingress »."
+    },
+    {
+      "q": "Quelle console a introduit en 2006 une manette à détection de mouvement ?",
+      "choices": [
+        "La Wii",
+        "La PlayStation 3",
+        "La Xbox 360",
+        "La GameCube"
+      ],
+      "correct": 0,
+      "explication": "Certains joueurs ont cassé leur télévision en lâchant la manette, d'où la dragonne au poignet."
+    },
+    {
+      "q": "Quel était le nom de code de la Nintendo Wii pendant son développement ?",
+      "choices": [
+        "Revolution",
+        "Dolphin",
+        "Project Reality",
+        "NX"
+      ],
+      "correct": 0,
+      "explication": "Dolphin était celui de la GameCube, Project Reality celui de la Nintendo 64 et NX celui de la Switch."
+    },
+    {
+      "q": "Quel concepteur japonais a créé « Metal Gear » et « Death Stranding » ?",
+      "choices": [
+        "Hideo Kojima",
+        "Shigeru Miyamoto",
+        "Hironobu Sakaguchi",
+        "Yū Suzuki"
+      ],
+      "correct": 0,
+      "explication": "Sakaguchi est le créateur de « Final Fantasy »."
+    },
+    {
+      "q": "Pourquoi la série s'appelle-t-elle « Final Fantasy » ?",
+      "choices": [
+        "Le studio Square était au bord de la faillite et ce jeu pouvait être son dernier",
+        "C'est le dernier jeu d'une trilogie",
+        "Le créateur voulait prendre sa retraite",
+        "C'est le nom d'un roman"
+      ],
+      "correct": 0,
+      "explication": "Le succès du jeu en 1987 a sauvé Square ; la série compte aujourd'hui plus de 16 épisodes principaux."
+    },
+    {
+      "q": "Quel jeu de tir de 1993 d'id Software a popularisé le jeu en réseau et les « mods » ?",
+      "choices": [
+        "Doom",
+        "Quake",
+        "Wolfenstein 3D",
+        "Half-Life"
+      ],
+      "correct": 0,
+      "explication": "Il a été porté sur des appareils improbables, comme des calculatrices ou des tests de grossesse électroniques."
+    },
+    {
+      "q": "Quel jeu de Blizzard a dépassé 12 millions d'abonnés payants en 2010 ?",
+      "choices": [
+        "World of Warcraft",
+        "StarCraft",
+        "Diablo II",
+        "Overwatch"
+      ],
+      "correct": 0,
+      "explication": "Il est sorti en 2004 en Amérique du Nord."
+    },
+    {
+      "q": "Quel est le personnage principal de « The Legend of Zelda » ?",
+      "choices": [
+        "Link",
+        "Zelda",
+        "Ganon",
+        "Epona"
+      ],
+      "correct": 0,
+      "explication": "Zelda est la princesse ; beaucoup de joueurs confondent les deux."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le célèbre « Konami Code » (haut, haut, bas, bas, gauche, droite, gauche, droite, B, A) a été créé pour tricher plus facilement pendant les tests.",
+      "correct": true,
+      "explication": "Kazuhisa Hashimoto le trouvait trop difficile à finir lors des tests de « Gradius » en 1985."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "La PlayStation a été conçue au départ comme un lecteur CD pour la Super Nintendo.",
+      "correct": true,
+      "explication": "Le partenariat entre Sony et Nintendo a échoué en 1991 ; Sony a alors lancé sa propre console en 1994."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Pac-Man a été inspiré d'une pizza à laquelle il manquait une part.",
+      "correct": true,
+      "explication": "C'est l'histoire racontée par son créateur, Tōru Iwatani ; il a aussi évoqué le kanji « kuchi », la bouche."
+    },
+    {
+      "q": "Comment s'appellent les quatre fantômes de « Pac-Man » ?",
+      "choices": [
+        "Blinky, Pinky, Inky et Clyde",
+        "Huey, Dewey, Louie et Bob",
+        "Red, Blue, Pink et Orange",
+        "Shadow, Speedy, Bashful et Pokey"
+      ],
+      "correct": 0,
+      "explication": "Ces derniers sont leurs « surnoms » de caractère dans la version anglaise ; chaque fantôme a une façon différente de poursuivre Pac-Man."
+    },
+    {
+      "q": "Quel est le meilleur score possible à « Pac-Man » ?",
+      "choices": [
+        "3 333 360 points",
+        "999 999 points",
+        "1 000 000 points",
+        "Il n'y a pas de limite"
+      ],
+      "correct": 0,
+      "explication": "Il faut manger tous les points, fruits et fantômes des 255 niveaux ; au niveau 256, un bug coupe l'écran en deux."
+    },
+    {
+      "q": "Combien de joueurs environ ont acheté une Nintendo Switch dans le monde avant la sortie de la Switch 2 ?",
+      "choices": [
+        "Plus de 150 millions",
+        "Environ 20 millions",
+        "Environ 60 millions",
+        "Environ 300 millions"
+      ],
+      "correct": 0,
+      "explication": "La Switch 2 est sortie en juin 2025."
+    },
+    {
+      "q": "Quel jeu de 2017 a fait connaître le genre « battle royale » au grand public, avec un bus volant ?",
+      "choices": [
+        "Fortnite",
+        "PUBG",
+        "Apex Legends",
+        "Warzone"
+      ],
+      "correct": 0,
+      "explication": "PUBG a lancé le genre la même année ; Fortnite l'a démocratisé avec son mode gratuit."
+    },
+    {
+      "q": "Combien de joueurs s'affrontent au départ d'une partie classique de « Fortnite Battle Royale » ?",
+      "choices": [
+        "100",
+        "50",
+        "64",
+        "200"
+      ],
+      "correct": 0,
+      "explication": "Le dernier survivant remporte la « Victoire Royale »."
+    },
+    {
+      "q": "Quel concours, organisé chaque année, récompense les meilleurs jeux vidéo, créé par Geoff Keighley ?",
+      "choices": [
+        "The Game Awards",
+        "Les Pégases",
+        "Les BAFTA Games",
+        "Les Golden Joystick"
+      ],
+      "correct": 0,
+      "explication": "Les Pégases sont les récompenses françaises du jeu vidéo, créées en 2021."
+    },
+    {
+      "q": "Quel jeu a remporté le prix du jeu de l'année aux Game Awards 2023 ?",
+      "choices": [
+        "Baldur's Gate 3",
+        "The Legend of Zelda: Tears of the Kingdom",
+        "Elden Ring",
+        "Alan Wake 2"
+      ],
+      "correct": 0,
+      "explication": "« Elden Ring » l'avait remporté en 2022."
+    },
+    {
+      "q": "Quel jeu français a remporté le prix du jeu de l'année aux Game Awards 2025 ?",
+      "choices": [
+        "Clair Obscur : Expedition 33",
+        "Death Stranding 2",
+        "Hollow Knight: Silksong",
+        "Kingdom Come: Deliverance II"
+      ],
+      "correct": 0,
+      "explication": "Développé par le studio montpelliérain Sandfall Interactive, il a battu des records de récompenses."
+    },
+    {
+      "q": "Quel accessoire de Nintendo, sorti en 1995, affichait des images en rouge et noir et a été un échec ?",
+      "choices": [
+        "Le Virtual Boy",
+        "Le Game Boy Camera",
+        "Le Power Glove",
+        "Le 64DD"
+      ],
+      "correct": 0,
+      "explication": "Il donnait mal à la tête et a été arrêté en moins d'un an."
+    },
+    {
+      "q": "Quel jeu de 1985 a été livré avec la NES et vendu à plus de 40 millions d'exemplaires ?",
+      "choices": [
+        "Super Mario Bros.",
+        "The Legend of Zelda",
+        "Duck Hunt",
+        "Tetris"
+      ],
+      "correct": 0,
+      "explication": "Il a longtemps été le jeu le plus vendu de l'histoire."
+    },
+    {
+      "q": "Quel est le nom de la princesse que Mario sauve dans « Super Mario Bros. » ?",
+      "choices": [
+        "Peach, appelée Toadstool en Occident à l'époque",
+        "Zelda",
+        "Daisy",
+        "Rosalina"
+      ],
+      "correct": 0,
+      "explication": "Daisy est la princesse de Sarasaland, apparue dans « Super Mario Land »."
+    },
+    {
+      "q": "Quelle console Sega, sortie en 1998, a été la dernière de la marque ?",
+      "choices": [
+        "La Dreamcast",
+        "La Saturn",
+        "La Mega Drive",
+        "La Game Gear"
+      ],
+      "correct": 0,
+      "explication": "Elle a été la première console de salon équipée d'un modem pour jouer en ligne."
+    },
+    {
+      "q": "Quel jeu de 2004 de Valve a été le premier à utiliser la plateforme Steam obligatoirement ?",
+      "choices": [
+        "Half-Life 2",
+        "Counter-Strike",
+        "Portal",
+        "Left 4 Dead"
+      ],
+      "correct": 0,
+      "explication": "Steam compte aujourd'hui plus de 30 millions de joueurs connectés en même temps aux heures de pointe."
+    },
+    {
+      "q": "Quel jeu de 2007, conçu à partir d'un mod de « Half-Life », est célèbre pour son gâteau mensonger ?",
+      "choices": [
+        "Portal",
+        "BioShock",
+        "Mirror's Edge",
+        "Braid"
+      ],
+      "correct": 0,
+      "explication": "La réplique « The cake is a lie » est devenue un mème."
+    },
+    {
+      "q": "Quel jeu de Nintendo de 2020 a connu un succès énorme pendant le premier confinement ?",
+      "choices": [
+        "Animal Crossing: New Horizons",
+        "Mario Kart 8",
+        "Ring Fit Adventure",
+        "Pokémon Épée"
+      ],
+      "correct": 0,
+      "explication": "Il s'est vendu à plus de 45 millions d'exemplaires."
+    },
+    {
       "q": "Quel jeu, sorti en 1972 par Atari, est considéré comme le premier grand succès commercial du jeu vidéo ?",
       "choices": [
         "Pong",

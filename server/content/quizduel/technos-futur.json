@@ -172,6 +172,497 @@
       "explication": "La voiture électrique n'émet aucun gaz d'échappement en roulant ; sa batterie se recharge sur une borne ou une prise."
     },
     {
+      "q": "Combien pesait l'ENIAC, l'un des premiers ordinateurs électroniques, mis en service en 1946 ?",
+      "choices": [
+        "Environ 30 tonnes",
+        "Environ 30 kilos",
+        "Environ 3 tonnes",
+        "Environ 300 kilos"
+      ],
+      "correct": 0,
+      "explication": "Il occupait une salle de 167 m² et contenait près de 18 000 tubes à vide."
+    },
+    {
+      "q": "D'où vient le terme « bug » en informatique, selon une anecdote célèbre de 1947 ?",
+      "choices": [
+        "Un papillon de nuit coincé dans un relais du calculateur Mark II",
+        "Un virus nommé Bug",
+        "Le nom d'un ingénieur",
+        "Une erreur de traduction"
+      ],
+      "correct": 0,
+      "explication": "L'équipe de Grace Hopper a collé l'insecte dans le journal de bord ; le mot « bug » existait déjà chez les ingénieurs."
+    },
+    {
+      "q": "Quelle femme du XIXe siècle est considérée comme la première programmeuse de l'histoire ?",
+      "choices": [
+        "Ada Lovelace",
+        "Grace Hopper",
+        "Marie Curie",
+        "Hedy Lamarr"
+      ],
+      "correct": 0,
+      "explication": "Elle a écrit vers 1843 un algorithme pour la machine analytique de Charles Babbage."
+    },
+    {
+      "q": "Quelle actrice hollywoodienne a co-inventé en 1942 une technique de saut de fréquence à l'origine du Wi-Fi et du Bluetooth ?",
+      "choices": [
+        "Hedy Lamarr",
+        "Marilyn Monroe",
+        "Grace Kelly",
+        "Audrey Hepburn"
+      ],
+      "correct": 0,
+      "explication": "Elle l'avait conçue pour empêcher le brouillage des torpilles radioguidées."
+    },
+    {
+      "q": "D'où vient le nom « Bluetooth » ?",
+      "choices": [
+        "D'un roi viking du Xe siècle, Harald « à la dent bleue »",
+        "D'une marque de dentifrice",
+        "D'une baleine",
+        "D'une couleur de logo"
+      ],
+      "correct": 0,
+      "explication": "Il avait unifié le Danemark et la Norvège ; le logo combine ses initiales en runes."
+    },
+    {
+      "q": "Quelle loi de 1965 prédit le doublement régulier du nombre de transistors dans les puces ?",
+      "choices": [
+        "La loi de Moore",
+        "La loi de Murphy",
+        "La loi de Metcalfe",
+        "La loi de Godwin"
+      ],
+      "correct": 0,
+      "explication": "Gordon Moore, cofondateur d'Intel, parlait d'abord d'un doublement chaque année, puis tous les deux ans."
+    },
+    {
+      "q": "Combien de transistors environ compte une puce de smartphone haut de gamme récente ?",
+      "choices": [
+        "Plusieurs dizaines de milliards",
+        "Environ 1 million",
+        "Environ 1 000",
+        "Environ 100 000"
+      ],
+      "correct": 0,
+      "explication": "Le premier microprocesseur, l'Intel 4004 de 1971, n'en comptait que 2 300."
+    },
+    {
+      "q": "Combien de mémoire vive avait l'ordinateur de guidage d'Apollo 11 ?",
+      "choices": [
+        "Environ 4 kilo-octets",
+        "Environ 4 mégaoctets",
+        "Environ 4 gigaoctets",
+        "Environ 4 octets"
+      ],
+      "correct": 0,
+      "explication": "Une simple clé USB moderne contient des millions de fois plus de mémoire."
+    },
+    {
+      "q": "Dans quel garage Steve Jobs et Steve Wozniak ont-ils assemblé leurs premiers ordinateurs ?",
+      "choices": [
+        "Celui des parents de Steve Jobs, à Los Altos",
+        "Celui de Bill Gates",
+        "Celui de Wozniak à New York",
+        "Celui d'IBM"
+      ],
+      "correct": 0,
+      "explication": "Wozniak a reconnu plus tard que le garage était surtout symbolique : le vrai travail se faisait ailleurs."
+    },
+    {
+      "q": "Combien avait coûté le premier Apple I, en 1976 ?",
+      "choices": [
+        "666,66 dollars",
+        "99 dollars",
+        "2 500 dollars",
+        "10 000 dollars"
+      ],
+      "correct": 0,
+      "explication": "Wozniak aimait les chiffres répétés ; certains exemplaires se sont vendus aux enchères plus de 400 000 dollars."
+    },
+    {
+      "q": "Quel était le nom du premier navigateur web grand public, sorti en 1993 ?",
+      "choices": [
+        "Mosaic",
+        "Netscape",
+        "Internet Explorer",
+        "Firefox"
+      ],
+      "correct": 0,
+      "explication": "Son créateur, Marc Andreessen, a ensuite lancé Netscape Navigator."
+    },
+    {
+      "q": "Quel était le premier nom de Google, en 1996 ?",
+      "choices": [
+        "BackRub",
+        "Googol",
+        "Yahoo",
+        "AltaVista"
+      ],
+      "correct": 0,
+      "explication": "Le nom « Google » vient de « googol », le nombre 10 puissance 100."
+    },
+    {
+      "q": "Combien de recherches Google traite-t-il environ chaque jour ?",
+      "choices": [
+        "Plusieurs milliards",
+        "Environ 1 million",
+        "Environ 100 millions",
+        "Environ 100 000"
+      ],
+      "correct": 0,
+      "explication": "En 1998, le moteur ne traitait qu'environ 10 000 recherches par jour."
+    },
+    {
+      "q": "Quel était le premier tweet publié par Jack Dorsey en 2006 ?",
+      "choices": [
+        "« just setting up my twttr »",
+        "« Hello world »",
+        "« Bonjour Twitter »",
+        "« First tweet ! »"
+      ],
+      "correct": 0,
+      "explication": "Il s'est vendu en NFT pour 2,9 millions de dollars en 2021."
+    },
+    {
+      "q": "Quelle vidéo est la première publiée sur YouTube, en 2005 ?",
+      "choices": [
+        "« Me at the zoo »",
+        "« Charlie Bit My Finger »",
+        "« Gangnam Style »",
+        "« Evolution of Dance »"
+      ],
+      "correct": 0,
+      "explication": "Le cofondateur Jawed Karim y parle 19 secondes devant les éléphants du zoo de San Diego."
+    },
+    {
+      "q": "Quelle vidéo a été la première à dépasser un milliard de vues sur YouTube, en 2012 ?",
+      "choices": [
+        "Gangnam Style de PSY",
+        "Baby de Justin Bieber",
+        "Despacito",
+        "Charlie Bit My Finger"
+      ],
+      "correct": 0,
+      "explication": "YouTube a dû modifier son compteur, prévu pour un maximum d'environ 2,1 milliards de vues."
+    },
+    {
+      "q": "Combien de caractères au maximum contient un SMS classique ?",
+      "choices": [
+        "160 caractères",
+        "100 caractères",
+        "280 caractères",
+        "500 caractères"
+      ],
+      "correct": 0,
+      "explication": "Twitter a d'abord limité les messages à 140 caractères, pour laisser de la place au nom d'utilisateur."
+    },
+    {
+      "q": "Quel était le premier SMS envoyé, en 1992 ?",
+      "choices": [
+        "« Merry Christmas »",
+        "« Hello world »",
+        "« Allô ? »",
+        "« Test »"
+      ],
+      "correct": 0,
+      "explication": "Il a été envoyé depuis un ordinateur vers un téléphone de l'opérateur britannique Vodafone."
+    },
+    {
+      "q": "Combien pesait le premier téléphone portable commercialisé, le Motorola DynaTAC, en 1983 ?",
+      "choices": [
+        "Environ 800 grammes",
+        "Environ 80 grammes",
+        "Environ 8 kilos",
+        "Environ 200 grammes"
+      ],
+      "correct": 0,
+      "explication": "Surnommé « la brique », il offrait environ 30 minutes de conversation pour 10 heures de charge."
+    },
+    {
+      "q": "En quelle année le premier iPhone a-t-il été présenté par Steve Jobs ?",
+      "choices": [
+        "2007",
+        "2001",
+        "2010",
+        "2004"
+      ],
+      "correct": 0,
+      "explication": "Il l'a présenté comme trois appareils en un : un iPod, un téléphone et un navigateur internet."
+    },
+    {
+      "q": "Quel pays a été le premier à adopter le bitcoin comme monnaie légale, en 2021 ?",
+      "choices": [
+        "Le Salvador",
+        "Le Venezuela",
+        "La Suisse",
+        "Le Japon"
+      ],
+      "correct": 0,
+      "explication": "Il a fait marche arrière partiellement en 2025, sous la pression du FMI."
+    },
+    {
+      "q": "Combien de bitcoins pourront exister au maximum ?",
+      "choices": [
+        "21 millions",
+        "1 milliard",
+        "Aucun maximum",
+        "100 millions"
+      ],
+      "correct": 0,
+      "explication": "Le créateur pseudonyme du bitcoin, Satoshi Nakamoto, n'a jamais été identifié avec certitude."
+    },
+    {
+      "q": "Combien ont coûté deux pizzas achetées en bitcoins en 2010, première transaction commerciale connue ?",
+      "choices": [
+        "10 000 bitcoins",
+        "1 bitcoin",
+        "100 bitcoins",
+        "1 million de bitcoins"
+      ],
+      "correct": 0,
+      "explication": "Le 22 mai est devenu le « Bitcoin Pizza Day » ; ces bitcoins vaudrait aujourd'hui des centaines de millions."
+    },
+    {
+      "q": "Quel test, proposé en 1950, vise à savoir si une machine peut se faire passer pour un humain en conversation ?",
+      "choices": [
+        "Le test de Turing",
+        "Le test de Stroop",
+        "Le test de Voight-Kampff",
+        "Le test de Rorschach"
+      ],
+      "correct": 0,
+      "explication": "Le test de Voight-Kampff est fictif, inventé pour « Blade Runner »."
+    },
+    {
+      "q": "Quel mot est à l'origine du terme « robot », créé en 1920 ?",
+      "choices": [
+        "Le tchèque « robota », travail forcé",
+        "Le russe « robotnik », ouvrier",
+        "L'anglais « robe », vêtement",
+        "Le latin « robur », force"
+      ],
+      "correct": 0,
+      "explication": "Il apparaît dans la pièce « R.U.R. » de Karel Čapek, suggéré par son frère Josef."
+    },
+    {
+      "q": "Quel auteur a formulé les « trois lois de la robotique » en 1942 ?",
+      "choices": [
+        "Isaac Asimov",
+        "Arthur C. Clarke",
+        "Philip K. Dick",
+        "Jules Verne"
+      ],
+      "correct": 0,
+      "explication": "La première loi : un robot ne peut pas porter atteinte à un être humain."
+    },
+    {
+      "q": "Quel programme d'IA a battu les meilleurs joueurs humains au jeu télévisé « Jeopardy! » en 2011 ?",
+      "choices": [
+        "Watson d'IBM",
+        "Deep Blue",
+        "AlphaGo",
+        "Siri"
+      ],
+      "correct": 0,
+      "explication": "Il a remporté un million de dollars, reversés à des œuvres de charité."
+    },
+    {
+      "q": "Combien d'utilisateurs ChatGPT a-t-il atteints en deux mois après son lancement fin 2022 ?",
+      "choices": [
+        "Environ 100 millions",
+        "Environ 1 million",
+        "Environ 10 millions",
+        "Environ 1 milliard"
+      ],
+      "correct": 0,
+      "explication": "C'était alors l'application grand public à la croissance la plus rapide de l'histoire."
+    },
+    {
+      "q": "Qu'est-ce qu'un « deepfake » ?",
+      "choices": [
+        "Une vidéo ou un son truqué par l'IA pour imiter une personne réelle",
+        "Un virus informatique",
+        "Un faux compte de réseau social",
+        "Un piratage bancaire"
+      ],
+      "correct": 0,
+      "explication": "Le terme vient de « deep learning » et « fake », faux."
+    },
+    {
+      "q": "Combien de satellites Starlink environ SpaceX avait-elle lancés à la fin de 2025 ?",
+      "choices": [
+        "Plus de 9 000",
+        "Environ 100",
+        "Environ 1 000",
+        "Plus de 100 000"
+      ],
+      "correct": 0,
+      "explication": "Les astronomes s'inquiètent des traînées lumineuses qu'ils laissent sur les photos du ciel."
+    },
+    {
+      "q": "Quel est l'avantage principal des fusées réutilisables de SpaceX ?",
+      "choices": [
+        "Le premier étage revient se poser à la verticale pour être réutilisé",
+        "Elles vont plus vite",
+        "Elles n'ont pas besoin de carburant",
+        "Elles n'émettent pas de CO2"
+      ],
+      "correct": 0,
+      "explication": "Certains boosters Falcon 9 ont volé plus de 25 fois."
+    },
+    {
+      "q": "Quel superordinateur américain a franchi en 2008 la barre symbolique d'un pétaflop ?",
+      "choices": [
+        "Roadrunner d'IBM",
+        "Deep Blue",
+        "Cray-1",
+        "ENIAC"
+      ],
+      "correct": 0,
+      "explication": "Un pétaflop représente un million de milliards d'opérations par seconde."
+    },
+    {
+      "q": "Que désigne le « métavers » ?",
+      "choices": [
+        "Un univers virtuel en 3D où l'on interagit par avatars",
+        "Un réseau de satellites",
+        "Un langage de programmation",
+        "Une monnaie numérique"
+      ],
+      "correct": 0,
+      "explication": "Le mot vient du roman « Le Samouraï virtuel » de Neal Stephenson (1992)."
+    },
+    {
+      "q": "Quelle entreprise a changé son nom en Meta en 2021 ?",
+      "choices": [
+        "Facebook",
+        "Google",
+        "Microsoft",
+        "Snapchat"
+      ],
+      "correct": 0,
+      "explication": "Le nom reflétait son pari sur le métavers."
+    },
+    {
+      "q": "Quel fondateur d'entreprise a racheté Twitter en 2022, avant de le renommer X ?",
+      "choices": [
+        "Elon Musk",
+        "Jeff Bezos",
+        "Mark Zuckerberg",
+        "Jack Dorsey"
+      ],
+      "correct": 0,
+      "explication": "Le rachat s'est fait pour environ 44 milliards de dollars."
+    },
+    {
+      "q": "Quel est le nom de l'impression qui fabrique des objets couche par couche ?",
+      "choices": [
+        "L'impression 3D",
+        "La lithographie",
+        "La sérigraphie",
+        "La photocopie"
+      ],
+      "correct": 0,
+      "explication": "Des maisons entières, des prothèses et même des tissus vivants sont imprimés en 3D."
+    },
+    {
+      "q": "Qu'est-ce qu'un « qubit » ?",
+      "choices": [
+        "L'unité d'information d'un ordinateur quantique",
+        "Une pièce de monnaie virtuelle",
+        "Un robot miniature",
+        "Un pixel 3D"
+      ],
+      "correct": 0,
+      "explication": "Contrairement au bit, il peut être dans une superposition de 0 et de 1."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le premier virus informatique à se propager « dans la nature » s'appelait Elk Cloner et touchait les Apple II en 1982.",
+      "correct": true,
+      "explication": "Il a été écrit par un lycéen de 15 ans, Rich Skrenta, comme une farce."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le symbole @ a été choisi pour les adresses e-mail en 1971 par Ray Tomlinson.",
+      "correct": true,
+      "explication": "Il voulait un caractère qui n'apparaissait dans aucun nom, et qui signifiait « chez »."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le premier site web de l'histoire est toujours consultable en ligne.",
+      "correct": true,
+      "explication": "Le CERN l'a remis en ligne en 2013 à son adresse d'origine."
+    },
+    {
+      "q": "Combien de temps faut-il à une voiture électrique moyenne pour se recharger de 10 à 80 % sur une borne rapide ?",
+      "choices": [
+        "Environ 20 à 40 minutes",
+        "Environ 2 minutes",
+        "Environ 8 heures",
+        "Environ 2 jours"
+      ],
+      "correct": 0,
+      "explication": "Sur une simple prise domestique, une charge complète peut prendre plus d'une journée."
+    },
+    {
+      "q": "Combien de temps faut-il environ pour télécharger un film HD de 5 Go avec la fibre à 1 Gbit/s ?",
+      "choices": [
+        "Moins d'une minute",
+        "Environ 1 heure",
+        "Environ 1 jour",
+        "Environ 10 secondes"
+      ],
+      "correct": 0,
+      "explication": "Avec un modem 56k des années 1990, il aurait fallu plus d'une semaine."
+    },
+    {
+      "q": "Quel était le débit maximal d'un modem téléphonique classique des années 1990 ?",
+      "choices": [
+        "56 kbit/s",
+        "56 Mbit/s",
+        "1 Gbit/s",
+        "5 kbit/s"
+      ],
+      "correct": 0,
+      "explication": "Il émettait un bruit strident caractéristique en se connectant."
+    },
+    {
+      "q": "Quel service français, lancé en 1980, permettait de consulter des informations par le téléphone avant Internet ?",
+      "choices": [
+        "Le Minitel",
+        "Le Télétel Plus",
+        "Le Bi-Bop",
+        "Le Tatoo"
+      ],
+      "correct": 0,
+      "explication": "Il a été définitivement arrêté le 30 juin 2012."
+    },
+    {
+      "q": "Quel ingénieur britannique a inventé le World Wide Web au CERN, en 1989 ?",
+      "choices": [
+        "Tim Berners-Lee",
+        "Vinton Cerf",
+        "Alan Turing",
+        "Linus Torvalds"
+      ],
+      "correct": 0,
+      "explication": "Vinton Cerf est l'un des pères du protocole d'Internet, et Linus Torvalds le créateur de Linux."
+    },
+    {
+      "q": "Quel est le nom du système d'exploitation libre créé en 1991 par un étudiant finlandais ?",
+      "choices": [
+        "Linux",
+        "Unix",
+        "Android",
+        "Ubuntu"
+      ],
+      "correct": 0,
+      "explication": "Sa mascotte est un manchot nommé Tux."
+    },
+    {
       "q": "Quel test, proposé en 1950, évalue la capacité d'une machine à se faire passer pour un humain dans une conversation ?",
       "choices": [
         "Le test de Turing",

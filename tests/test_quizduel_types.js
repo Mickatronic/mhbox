@@ -111,10 +111,26 @@ async function setupParty(config, names) {
 // ---------------------------------------------------------------------------
 // 2) Partie complète SANS rapidité : tous les types, crédit partiel, égalité exacte
 // ---------------------------------------------------------------------------
+// Paquet temporaire de 12 questions (2 de chaque type) tirées du Méli-mélo : les 4 manches
+// de 3 questions passent forcément par les 6 types, quel que soit le volume du vrai paquet.
+const TYPES_PACK_NAME = 'Test — tous les types';
+const TYPES_PACK_FILE = path.join(__dirname, '..', 'server', 'content', 'quizduel', 'zz-test-tous-les-types.json');
+function writeTypesPack() {
+  const picked = [];
+  for (const type of scoring.QUESTION_TYPES) {
+    picked.push(...pack.questions.filter((q) => !q.niveau && byText.get(q.q).type === type).slice(0, 2));
+  }
+  fs.writeFileSync(TYPES_PACK_FILE, JSON.stringify({ name: TYPES_PACK_NAME, questions: picked }));
+  return picked.length;
+}
+function removeTypesPack() { try { fs.unlinkSync(TYPES_PACK_FILE); } catch { /* déjà supprimé */ } }
+process.on('exit', removeTypesPack);
+
 async function noSpeedParty() {
   console.log('▶ Partie sans rapidité (tous les types de questions)');
+  check(writeTypesPack() === 12, 'paquet de test : 2 questions normales de chaque type dans le Méli-mélo');
   const { host, code, players, ids, firstActivate } = await setupParty(
-    { packNames: [PACK_NAME], themesPerPlayer: 0, questionSeconds: 15, pickSeconds: 8, rounds: 4, speedScoring: false, level: 'facile' },
+    { packNames: [TYPES_PACK_NAME], themesPerPlayer: 0, questionSeconds: 15, pickSeconds: 8, rounds: 4, speedScoring: false, level: 'facile' },
     ['Alice', 'Bob', 'Chloé'],
   );
   const [alice, bob, chloe] = players;
@@ -165,6 +181,7 @@ async function noSpeedParty() {
       activate = await pickP;
     }
   }
+  removeTypesPack();
   check([...seenTypes].sort().join() === scoring.QUESTION_TYPES.slice().sort().join(), `les 6 types ont été joués (${[...seenTypes].join(', ')})`);
   check(!leak, 'la bonne réponse n\'est jamais envoyée avec la question');
   check(fixedOk, 'sans rapidité : 100 pts par bonne réponse, même en répondant plus tard');

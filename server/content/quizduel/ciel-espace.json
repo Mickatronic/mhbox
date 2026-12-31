@@ -172,6 +172,481 @@
       "explication": "Très brillante à l'aube ou au crépuscule, Vénus est appelée l'étoile du Berger, même si c'est une planète."
     },
     {
+      "q": "Combien de temps la lumière du Soleil met-elle pour arriver jusqu'à la Terre ?",
+      "choices": [
+        "Environ 8 minutes",
+        "Environ 8 secondes",
+        "Environ 1 heure",
+        "Environ 1 jour"
+      ],
+      "correct": 0,
+      "explication": "Quand on regarde le Soleil, on le voit donc tel qu'il était 8 minutes plus tôt."
+    },
+    {
+      "q": "Combien de temps faut-il à la lumière de la Lune pour nous parvenir ?",
+      "choices": [
+        "Un peu plus d'une seconde",
+        "Environ 8 minutes",
+        "Environ 1 heure",
+        "Instantanément"
+      ],
+      "correct": 0,
+      "explication": "La Lune est à environ 384 000 km de la Terre."
+    },
+    {
+      "q": "Combien de personnes ont marché sur la Lune ?",
+      "choices": [
+        "12",
+        "2",
+        "6",
+        "24"
+      ],
+      "correct": 0,
+      "explication": "Ils l'ont fait entre 1969 et 1972, lors de six missions Apollo."
+    },
+    {
+      "q": "Quel astronaute est le dernier à avoir marché sur la Lune, en décembre 1972 ?",
+      "choices": [
+        "Eugene Cernan",
+        "Neil Armstrong",
+        "Buzz Aldrin",
+        "Harrison Schmitt"
+      ],
+      "correct": 0,
+      "explication": "Il a gravé les initiales de sa fille dans la poussière lunaire avant de remonter."
+    },
+    {
+      "q": "Pourquoi les traces de pas des astronautes sont-elles encore visibles sur la Lune ?",
+      "choices": [
+        "Il n'y a ni vent ni pluie pour les effacer",
+        "Elles ont été protégées par une bâche",
+        "Le sol lunaire est en béton",
+        "Elles ont été repeintes"
+      ],
+      "correct": 0,
+      "explication": "Elles pourraient rester des millions d'années, sauf impact de micrométéorite."
+    },
+    {
+      "q": "Combien de temps a duré le voyage d'Apollo 11 entre la Terre et la Lune ?",
+      "choices": [
+        "Environ 3 jours",
+        "Environ 3 heures",
+        "Environ 3 semaines",
+        "Environ 3 mois"
+      ],
+      "correct": 0,
+      "explication": "Le décollage a eu lieu le 16 juillet 1969 et l'alunissage le 20 juillet."
+    },
+    {
+      "q": "Combien de temps environ Neil Armstrong et Buzz Aldrin ont-ils passé à marcher sur la Lune ?",
+      "choices": [
+        "Environ 2 heures et demie",
+        "Environ 10 minutes",
+        "Environ 2 jours",
+        "Environ 12 heures"
+      ],
+      "correct": 0,
+      "explication": "Michael Collins est resté en orbite à bord du module de commande."
+    },
+    {
+      "q": "Quelle alarme a failli faire annuler l'alunissage d'Apollo 11 ?",
+      "choices": [
+        "Une surcharge de l'ordinateur de bord (alarmes 1201 et 1202)",
+        "Une fuite d'oxygène",
+        "Une panne de radio",
+        "Un incendie"
+      ],
+      "correct": 0,
+      "explication": "Le logiciel conçu par l'équipe de Margaret Hamilton a donné la priorité aux tâches essentielles."
+    },
+    {
+      "q": "Combien de temps une journée dure-t-elle sur Mars ?",
+      "choices": [
+        "Environ 24 h 37 min",
+        "Environ 10 heures",
+        "Environ 58 jours",
+        "Environ 243 jours"
+      ],
+      "correct": 0,
+      "explication": "On l'appelle un « sol » ; les équipes des rovers vivent parfois à l'heure martienne."
+    },
+    {
+      "q": "Combien de lunes la planète Saturne compte-t-elle environ, depuis les découvertes de 2025 ?",
+      "choices": [
+        "Plus de 270",
+        "1",
+        "12",
+        "63"
+      ],
+      "correct": 0,
+      "explication": "Elle détient de loin le record du système solaire."
+    },
+    {
+      "q": "Quel est le seul satellite du système solaire à posséder une atmosphère épaisse ?",
+      "choices": [
+        "Titan",
+        "Europe",
+        "Ganymède",
+        "La Lune"
+      ],
+      "correct": 0,
+      "explication": "La sonde Huygens s'y est posée en 2005 ; il y pleut du méthane."
+    },
+    {
+      "q": "Que contient le « Golden Record » emporté par les sondes Voyager ?",
+      "choices": [
+        "Des sons, de la musique et des images de la Terre",
+        "Des graines de plantes",
+        "De l'ADN humain",
+        "Des pièces de monnaie"
+      ],
+      "correct": 0,
+      "explication": "On y trouve des salutations en 55 langues et de la musique de Bach ou de Chuck Berry."
+    },
+    {
+      "q": "Quel était le nom de la chienne envoyée en orbite par l'URSS en 1957 ?",
+      "choices": [
+        "Laïka",
+        "Belka",
+        "Strelka",
+        "Zvezdochka"
+      ],
+      "correct": 0,
+      "explication": "Belka et Strelka ont été les premières à revenir vivantes de l'orbite, en 1960."
+    },
+    {
+      "q": "Qui fut la première femme dans l'espace, en 1963 ?",
+      "choices": [
+        "Valentina Terechkova",
+        "Sally Ride",
+        "Svetlana Savitskaïa",
+        "Claudie Haigneré"
+      ],
+      "correct": 0,
+      "explication": "Sally Ride a été la première Américaine (1983) et Claudie Haigneré la première Française (1996)."
+    },
+    {
+      "q": "Quel a été le premier Français dans l'espace, en 1982 ?",
+      "choices": [
+        "Jean-Loup Chrétien",
+        "Patrick Baudry",
+        "Thomas Pesquet",
+        "Jean-Pierre Haigneré"
+      ],
+      "correct": 0,
+      "explication": "Il a volé à bord d'un vaisseau soviétique Soyouz."
+    },
+    {
+      "q": "Combien de fois l'ISS fait-elle le tour de la Terre en une journée ?",
+      "choices": [
+        "Environ 16 fois",
+        "1 fois",
+        "Environ 4 fois",
+        "Environ 100 fois"
+      ],
+      "correct": 0,
+      "explication": "Elle file à environ 28 000 km/h, à 400 km d'altitude."
+    },
+    {
+      "q": "Combien de levers de soleil environ les astronautes de l'ISS voient-ils chaque jour ?",
+      "choices": [
+        "Environ 16",
+        "1",
+        "2",
+        "Aucun"
+      ],
+      "correct": 0,
+      "explication": "Ils suivent toutefois l'heure de Greenwich pour garder un rythme de sommeil."
+    },
+    {
+      "q": "Pourquoi les astronautes grandissent-ils de quelques centimètres dans l'espace ?",
+      "choices": [
+        "Leur colonne vertébrale n'est plus comprimée par la gravité",
+        "Ils boivent plus de lait",
+        "Ils dorment davantage",
+        "À cause des radiations"
+      ],
+      "correct": 0,
+      "explication": "Ils retrouvent leur taille quelques semaines après leur retour."
+    },
+    {
+      "q": "Quelle mission européenne a posé l'atterrisseur Philae sur une comète en 2014 ?",
+      "choices": [
+        "Rosetta",
+        "Giotto",
+        "Huygens",
+        "Gaia"
+      ],
+      "correct": 0,
+      "explication": "Philae a rebondi plusieurs fois avant de s'immobiliser à l'ombre d'une falaise."
+    },
+    {
+      "q": "Combien de temps environ une sonde met-elle pour rejoindre Mars ?",
+      "choices": [
+        "Environ 7 mois",
+        "Environ 7 jours",
+        "Environ 7 ans",
+        "Environ 7 semaines"
+      ],
+      "correct": 0,
+      "explication": "Les lancements ont lieu tous les 26 mois environ, quand les planètes sont bien placées."
+    },
+    {
+      "q": "Qu'est-ce qu'une étoile filante ?",
+      "choices": [
+        "Une petite poussière qui brûle en entrant dans l'atmosphère",
+        "Une étoile qui meurt",
+        "Un satellite qui tombe",
+        "Une comète qui passe"
+      ],
+      "correct": 0,
+      "explication": "La plupart sont plus petites qu'un grain de sable."
+    },
+    {
+      "q": "Quel essaim d'étoiles filantes est observé chaque année vers le 12 août ?",
+      "choices": [
+        "Les Perséides",
+        "Les Léonides",
+        "Les Géminides",
+        "Les Orionides"
+      ],
+      "correct": 0,
+      "explication": "On les appelle aussi « larmes de saint Laurent » ; elles viennent de la comète Swift-Tuttle."
+    },
+    {
+      "q": "Quelle comète revient tous les 76 ans environ ?",
+      "choices": [
+        "La comète de Halley",
+        "La comète Hale-Bopp",
+        "La comète Shoemaker-Levy 9",
+        "La comète Tchourioumov-Guérassimenko"
+      ],
+      "correct": 0,
+      "explication": "Son prochain passage est attendu en 2061."
+    },
+    {
+      "q": "Quelle comète s'est écrasée sur Jupiter en 1994 ?",
+      "choices": [
+        "Shoemaker-Levy 9",
+        "Halley",
+        "Hale-Bopp",
+        "Hyakutake"
+      ],
+      "correct": 0,
+      "explication": "Ses fragments ont laissé des taches visibles plus grosses que la Terre."
+    },
+    {
+      "q": "Combien de Terre pourrait-on faire tenir dans le Soleil, environ ?",
+      "choices": [
+        "Environ 1,3 million",
+        "Environ 100",
+        "Environ 1 000",
+        "Environ 1 milliard"
+      ],
+      "correct": 0,
+      "explication": "Le Soleil représente 99,86 % de la masse du système solaire."
+    },
+    {
+      "q": "Pourquoi Pluton n'est-elle plus considérée comme une planète depuis 2006 ?",
+      "choices": [
+        "Elle n'a pas « fait le ménage » sur son orbite",
+        "Elle est trop froide",
+        "Elle est trop loin",
+        "Elle n'a pas de lune"
+      ],
+      "correct": 0,
+      "explication": "L'Union astronomique internationale l'a reclassée en planète naine."
+    },
+    {
+      "q": "Combien d'années-lumière environ nous séparent de l'étoile la plus proche après le Soleil, Proxima du Centaure ?",
+      "choices": [
+        "Environ 4,2",
+        "Environ 42",
+        "Environ 0,5",
+        "Environ 420"
+      ],
+      "correct": 0,
+      "explication": "Avec les fusées actuelles, il faudrait des dizaines de milliers d'années pour l'atteindre."
+    },
+    {
+      "q": "Quelle galaxie, visible à l'œil nu, entrera en collision avec la Voie lactée dans environ 4 à 5 milliards d'années ?",
+      "choices": [
+        "La galaxie d'Andromède",
+        "Le Grand Nuage de Magellan",
+        "La galaxie du Triangle",
+        "La galaxie du Sombrero"
+      ],
+      "correct": 0,
+      "explication": "Les étoiles sont si espacées qu'elles se croiseront presque sans se toucher."
+    },
+    {
+      "q": "Quel astronome a découvert les quatre principales lunes de Jupiter en 1610 ?",
+      "choices": [
+        "Galilée",
+        "Copernic",
+        "Kepler",
+        "Tycho Brahe"
+      ],
+      "correct": 0,
+      "explication": "Io, Europe, Ganymède et Callisto sont appelées « satellites galiléens »."
+    },
+    {
+      "q": "Quel astronome a été le premier à proposer que la Terre tourne autour du Soleil, dans un livre publié en 1543 ?",
+      "choices": [
+        "Nicolas Copernic",
+        "Galilée",
+        "Ptolémée",
+        "Johannes Kepler"
+      ],
+      "correct": 0,
+      "explication": "Il a reçu le premier exemplaire imprimé, selon la tradition, le jour de sa mort."
+    },
+    {
+      "q": "Quelle planète a été découverte par le calcul avant d'être observée, en 1846 ?",
+      "choices": [
+        "Neptune",
+        "Uranus",
+        "Pluton",
+        "Saturne"
+      ],
+      "correct": 0,
+      "explication": "Le Français Urbain Le Verrier avait calculé sa position à partir des perturbations de l'orbite d'Uranus."
+    },
+    {
+      "q": "Combien de temps environ dure une année sur Neptune ?",
+      "choices": [
+        "Environ 165 ans",
+        "Environ 12 ans",
+        "Environ 2 ans",
+        "Environ 1 000 ans"
+      ],
+      "correct": 0,
+      "explication": "Depuis sa découverte en 1846, elle n'a bouclé qu'une seule orbite, en 2011."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Il y a plus d'étoiles dans l'Univers observable que de grains de sable sur toutes les plages de la Terre.",
+      "correct": true,
+      "explication": "On estime le nombre d'étoiles à environ 10²² à 10²⁴, bien plus que les grains de sable."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Sur la Lune, un astronaute pèse environ six fois moins que sur Terre.",
+      "correct": true,
+      "explication": "La gravité lunaire est d'environ 1/6 de celle de la Terre ; sa masse, elle, ne change pas."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "La face cachée de la Lune est toujours plongée dans le noir.",
+      "correct": false,
+      "explication": "Elle est éclairée autant que l'autre ; on ne la voit simplement jamais depuis la Terre."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Dans l'espace, une explosion ne fait aucun bruit.",
+      "correct": true,
+      "explication": "Le son a besoin d'un milieu, comme l'air, pour se propager : dans le vide spatial, c'est le silence."
+    },
+    {
+      "q": "Quel Français a été commandant de la Station spatiale internationale en 2021 ?",
+      "choices": [
+        "Thomas Pesquet",
+        "Jean-Loup Chrétien",
+        "Léopold Eyharts",
+        "Sophie Adenot"
+      ],
+      "correct": 0,
+      "explication": "Il a été le premier Français à commander l'ISS ; Sophie Adenot a été sélectionnée comme astronaute en 2022."
+    },
+    {
+      "q": "Combien de temps une journée dure-t-elle sur Vénus, plus longue que son année ?",
+      "choices": [
+        "Environ 243 jours terrestres",
+        "Environ 24 heures",
+        "Environ 10 heures",
+        "Environ 3 ans"
+      ],
+      "correct": 0,
+      "explication": "Une année vénusienne dure environ 225 jours terrestres ; Vénus tourne en sens inverse."
+    },
+    {
+      "q": "Quelle planète tourne couchée sur le côté, son axe étant incliné d'environ 98 degrés ?",
+      "choices": [
+        "Uranus",
+        "Neptune",
+        "Saturne",
+        "Mars"
+      ],
+      "correct": 0,
+      "explication": "Un ancien choc géant serait responsable de cette inclinaison."
+    },
+    {
+      "q": "Quel est le plus grand volcan connu du système solaire ?",
+      "choices": [
+        "Olympus Mons, sur Mars",
+        "L'Etna",
+        "Le Mauna Kea",
+        "Maxwell Montes, sur Vénus"
+      ],
+      "correct": 0,
+      "explication": "Il culmine à environ 22 km au-dessus des plaines voisines, deux fois et demie l'Everest."
+    },
+    {
+      "q": "Quelle tempête géante tourne sur Jupiter depuis au moins 350 ans ?",
+      "choices": [
+        "La Grande Tache rouge",
+        "Le Grand Œil",
+        "La Tache sombre",
+        "L'Hexagone"
+      ],
+      "correct": 0,
+      "explication": "Elle rétrécit depuis un siècle, mais pourrait encore contenir la Terre."
+    },
+    {
+      "q": "Quelle forme étrange prend la tempête permanente au pôle Nord de Saturne ?",
+      "choices": [
+        "Un hexagone",
+        "Un cercle parfait",
+        "Un triangle",
+        "Une étoile"
+      ],
+      "correct": 0,
+      "explication": "Ses côtés mesurent chacun environ 14 500 km."
+    },
+    {
+      "q": "Quel astronaute a joué au golf sur la Lune en 1971 ?",
+      "choices": [
+        "Alan Shepard",
+        "Neil Armstrong",
+        "Buzz Aldrin",
+        "John Glenn"
+      ],
+      "correct": 0,
+      "explication": "Il a frappé deux balles avec une tête de club fixée à un outil de prélèvement."
+    },
+    {
+      "q": "Quelle mission Apollo a dû renoncer à se poser sur la Lune après l'explosion d'un réservoir d'oxygène ?",
+      "choices": [
+        "Apollo 13",
+        "Apollo 11",
+        "Apollo 8",
+        "Apollo 17"
+      ],
+      "correct": 0,
+      "explication": "La phrase « Houston, nous avons eu un problème » vient de cette mission en 1970."
+    },
+    {
+      "q": "Quelle mission Apollo a été la première à faire le tour de la Lune avec un équipage, à Noël 1968 ?",
+      "choices": [
+        "Apollo 8",
+        "Apollo 11",
+        "Apollo 1",
+        "Apollo 10"
+      ],
+      "correct": 0,
+      "explication": "Elle a rapporté la célèbre photo « Earthrise », le lever de Terre."
+    },
+    {
       "q": "Quelle est l'étoile la plus proche du Soleil ?",
       "choices": [
         "Proxima du Centaure",

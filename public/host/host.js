@@ -468,6 +468,24 @@ function renderGameParams(type) {
         ${num('draftSeconds', p.draftSeconds || 30, 10, 'Temps pour voter ses thèmes préférés', 'secondes')}
       </div>`;
   }
+  if (type === 'cagnotte') {
+    const num = (key, val, min, label, hint, max) => `<label class="num-row"><span>${label}${hint ? `<small>${hint}</small>` : ''}</span>
+      <input type="text" inputmode="numeric" value="${val}" onchange="setParam('cagnotte','${key}', this.value, ${min}${max ? ', ' + max : ''}); this.value = gp('cagnotte')['${key}']"></label>`;
+    return `<div class="opt-block"><h4>Niveau des questions</h4>
+        <div class="seg seg-3">
+          ${[['facile', '🙂 Facile', 'Questions classiques.'], ['mixte', '⚖️ Mixte', 'Un peu de tout.'], ['difficile', '🔥 Difficile', 'Pour les connaisseurs.']].map(([v, l, h]) => {
+            const on = (p.level || 'mixte') === v;
+            return `<label class="${on ? 'on' : ''}"><input type="radio" name="cgLevel" ${on ? 'checked' : ''} onchange="setRadioParam('cagnotte','level','${v}')"><b>${l}</b><small>${h}</small></label>`;
+          }).join('')}
+        </div></div>
+      <div class="opt-block"><h4>Chronos</h4>
+        ${num('roundSeconds', p.roundSeconds || 120, 30, 'Durée de la 1re manche', 'secondes ; 10 s de moins à chaque manche', 300)}
+        ${num('answerSeconds', p.answerSeconds || 15, 5, 'Temps pour répondre', 'secondes par question', 60)}
+        ${num('voteSeconds', p.voteSeconds || 30, 10, 'Temps pour voter', 'secondes', 120)}
+        ${num('finalQuestions', p.finalQuestions || 5, 1, 'Questions du duel final', 'par finaliste, puis mort subite', 10)}
+      </div>
+      <p class="hint">Les questions viennent des thèmes de Quiz Duel cochés ci-dessus.</p>`;
+  }
   if (type === 'quiplash') {
     return `<label class="hint">Réponses par joueur (minimum) : <input type="text" style="width:60px;display:inline-block;margin:0 0 0 8px" value="${wizard.rounds.quiplash || 3}" onchange="setRounds('quiplash', this.value)"></label>
       <br><label class="hint">Secondes par question (réponse) : <input type="text" style="width:60px;display:inline-block;margin:0 0 0 8px" value="${wizard.answerSecondsPerQuestion || 60}" onchange="setQpTiming('answerSecondsPerQuestion', this.value)"></label>
@@ -551,7 +569,7 @@ function renderStep2() {
   const sections = wizard.selectedGames.map((type, idx) => {
     const game = availableGames.find(g => g.type === type);
     const packs = wizard.packsCache[type] || [];
-    const needsPacks = ['quiplash', 'undercover', 'quizduel', 'headsup', 'drawchain', 'timesup', 'blancmanger'].includes(type);
+    const needsPacks = ['quiplash', 'undercover', 'quizduel', 'headsup', 'drawchain', 'timesup', 'blancmanger', 'cagnotte'].includes(type);
     let packSection = '';
     if (needsPacks) {
       const activeFilters = wizard.tagFilters[type] || [];
@@ -581,7 +599,7 @@ function renderStep2() {
       <details class="settings-group" ${idx === 0 || wizard.selectedGames.length === 1 ? 'open' : ''}>
         <summary>${gameIcon(game)} ${gameName(game)} <span class="hint pk-count" style="font-weight:600;margin-left:8px">${packCount(type)}</span></summary>
         ${packSection}
-        ${params ? (type === 'quizduel' ? params : `<div class="opt-block"><h4>Options</h4>${params}</div>`) : ''}
+        ${params ? (type === 'quizduel' || type === 'cagnotte' ? params : `<div class="opt-block"><h4>Options</h4>${params}</div>`) : ''}
       </details>`;
   }).join('');
 
@@ -609,6 +627,10 @@ function gameSummary(type) {
     if (p.teamMode) bits.push(`${p.teamCount || 2} équipes`);
     if (p.questionVotes) bits.push('vote 👍/👎');
     if (p.speedScoring === false) bits.push('points fixes');
+  }
+  if (type === 'cagnotte') {
+    bits.push({ facile: '🙂 facile', mixte: '⚖️ mixte', difficile: '🔥 difficile' }[p.level || 'mixte']);
+    bits.push(`manche de ${p.roundSeconds || 120} s`);
   }
   return bits.filter(Boolean).join(' · ');
 }
@@ -845,7 +867,8 @@ socket.on('game:activate', (data) => {
     drawchain: renderDrawchain,
     dixit: renderDixit,
     timesup: renderTimesup,
-    blancmanger: renderBlancmanger
+    blancmanger: renderBlancmanger,
+    cagnotte: renderCagnotte
   }[data.type] || (() => {}))(data);
 });
 
@@ -858,7 +881,8 @@ socket.on('game:update', (data) => {
     drawchain: updateDrawchain,
     dixit: updateDixit,
     timesup: updateTimesup,
-    blancmanger: updateBlancmanger
+    blancmanger: updateBlancmanger,
+    cagnotte: updateCagnotte
   }[data.type] || (() => {}))(data);
 });
 
@@ -870,7 +894,8 @@ socket.on('game:reveal', (data) => {
     drawchain: revealDrawchain,
     dixit: revealDixit,
     blancmanger: revealBlancmanger,
-    timesup: revealTimesup
+    timesup: revealTimesup,
+    cagnotte: revealCagnotte
   }[data.type] || (() => {}))(data);
 });
 
@@ -1050,6 +1075,155 @@ function revealUndercover(data) {
 // QUIZ DUEL
 // ============================================================
 const QD_LOGO = '<div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>';
+
+// ============================================================
+// LA CAGNOTTE (quiz à élimination)
+// ============================================================
+let cgTicker = null;
+function cgStartTicker() {
+  clearInterval(cgTicker);
+  const tick = () => {
+    const els = document.querySelectorAll('[data-cg-deadline]');
+    if (!els.length) { clearInterval(cgTicker); return; }
+    els.forEach(el => {
+      const left = Math.max(0, Math.ceil((Number(el.dataset.cgDeadline) - Date.now()) / 1000));
+      el.textContent = el.dataset.cgFormat === 's' ? `${left}s` : `${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}`;
+      el.classList.toggle('low', left <= 10);
+    });
+  };
+  tick();
+  cgTicker = setInterval(tick, 250);
+}
+const cgMoney = (n) => `${Number(n || 0).toLocaleString('fr-FR')} 🪙`;
+function cgLadder(data) {
+  const top = data.ladder.length;
+  return `<div class="cg-ladder">${data.ladder.slice().reverse().map((v, i) => {
+    const idx = top - i; // 1..top
+    const cls = idx === data.step ? 'on' : idx < data.step ? 'reached' : '';
+    return `<div class="cg-step ${cls}">${v}</div>`;
+  }).join('')}<div class="cg-banked"><small>À l'abri</small><b>${cgMoney(data.banked)}</b></div></div>`;
+}
+function cgPlayers(data) {
+  return `<div class="cg-players">${data.alive.map(p => `<span class="turn-chip ${p.id === data.activeId ? 'active' : ''}">${escHtml(p.name)}</span>`).join('')}
+    ${(data.eliminated || []).map(p => `<span class="turn-chip cg-out">${escHtml(p.name)}</span>`).join('')}</div>`;
+}
+function cgChoices(data) {
+  const fb = data.feedback;
+  const n = data.choices.length;
+  return `<div class="qz-choices" style="--cols:${n >= 4 ? 2 : n}">${data.choices.map((c, i) => {
+    let cls = '';
+    if (fb) cls = i === fb.correct ? 'is-right' : i === fb.choice ? 'is-wrong' : 'is-dim';
+    return `<div class="answer-card ${cls}"><span class="qz-letter">${'ABCD'[i] || i + 1}</span><span class="qz-txt">${escHtml(c)}</span></div>`;
+  }).join('')}</div>`;
+}
+function cgFeedbackLine(data) {
+  const fb = data.feedback;
+  if (fb) return `<p class="cg-fb ${fb.ok ? 'ok' : 'ko'}">${fb.ok ? '✅' : '❌'} ${escHtml(fb.name)} ${fb.ok ? 'a bon !' : fb.timeout ? 'n\'a pas répondu à temps' : 'se trompe'}</p>`;
+  if (data.bankedNow) return `<p class="cg-fb bank">🔐 ${escHtml(data.bankedNow.name)} met ${cgMoney(data.bankedNow.amount)} à l'abri</p>`;
+  return `<p class="cg-fb">À toi, <b>${escHtml(data.activeName)}</b> ! <span class="cg-turn" data-cg-deadline="${data.turnDeadline || 0}" data-cg-format="s"></span></p>`;
+}
+function renderCagnotte(data) {
+  clearInterval(cgTicker);
+  if (data.phase === 'chain') {
+    app.innerHTML = `${QD_LOGO}
+      ${roundBadge(`💰 La Cagnotte · Manche ${data.round}`)}
+      <div class="cg-head"><span class="timer-ring" data-cg-deadline="${data.roundEndsAt}"></span>
+        <span class="pill">Cagnotte de la soirée : <b>${cgMoney(data.pot)}</b></span></div>
+      <div class="cg-wrap">
+        ${cgLadder(data)}
+        <div class="card wide cg-main">
+          <div class="hint">${data.icon || ''} ${escHtml(data.theme || '')}${data.hard ? ' · 🔥 difficile' : ''}</div>
+          <h2 class="cg-q">${escHtml(data.question)}</h2>
+          ${cgChoices(data)}
+          ${cgFeedbackLine(data)}
+        </div>
+      </div>
+      ${cgPlayers(data)}
+      <div class="toolbar" style="justify-content:center"><button class="secondary" onclick="hostAction('skipPhase')">⏭️ Finir la manche</button></div>`;
+  } else if (data.phase === 'roundEnd') {
+    app.innerHTML = `${QD_LOGO}
+      ${roundBadge(`💰 Fin de la manche ${data.round}`)}
+      <div class="card wide">
+        <h2 class="title-font">${data.full ? '🎉 Cagnotte remplie !' : '⏱️ Temps écoulé !'}</h2>
+        <p style="font-size:1.3rem">Mis à l'abri : <b>${cgMoney(data.banked)}</b>${data.lost ? ` · perdu : <span style="color:var(--danger,#e66)">${cgMoney(data.lost)}</span>` : ''}</p>
+        <p class="hint">Cagnotte de la soirée : <b>${cgMoney(data.pot)}</b></p>
+        ${cgStatsTable(data.stats, data.strongest, data.weakest)}
+        <p class="hint">Prochaine étape : le vote… <span data-cg-deadline="${data.nextAt}" data-cg-format="s"></span></p>
+        <button class="secondary" onclick="hostAction('skipPhase')">⏭️ Passer au vote</button>
+      </div>`;
+  } else if (data.phase === 'vote') {
+    app.innerHTML = `${QD_LOGO}
+      ${roundBadge('🗳️ Qui doit quitter la partie ?')}
+      <div class="card wide">
+        <p style="font-size:1.25rem">📱 Chacun vote en secret sur son téléphone.</p>
+        <div class="timer-ring" data-cg-deadline="${data.deadline}"></div>
+        ${cgStatsTable(data.stats)}
+        <div class="progress-wrap"><div class="progress-bar" id="cgvprog" style="width:0%"></div></div>
+        <p class="hint" id="cgvtxt">0 / ${data.expected} vote(s)</p>
+        <button class="secondary" onclick="hostAction('skipPhase')">⏭️ Résultat maintenant</button>
+      </div>`;
+  } else if (data.phase === 'eliminated') {
+    confetti(15);
+    app.innerHTML = `${QD_LOGO}
+      ${roundBadge('🗳️ Résultat du vote')}
+      <div class="card wide">
+        <h2 class="title-font" style="color:var(--yellow)">👋 ${escHtml(data.out.name)} quitte la partie</h2>
+        <p class="hint">${data.tie ? 'Égalité des votes : c\'est le moins bon de la manche qui part.' : `${data.votes} vote${data.votes > 1 ? 's' : ''} contre lui/elle.`}</p>
+        <div class="cg-ballots">${data.ballots.map(b => `<span class="pill">${escHtml(b.from)} → <b>${escHtml(b.to)}</b></span>`).join('') || '<span class="hint">Aucun vote</span>'}</div>
+        <p style="margin-top:14px">${data.finalNext ? `⚔️ Place au <b>duel final</b> : ${data.alive.map(p => escHtml(p.name)).join(' contre ')} !` : `Encore en lice : ${data.alive.map(p => escHtml(p.name)).join(', ')}`}</p>
+        <p class="hint">Suite dans <span data-cg-deadline="${data.nextAt}" data-cg-format="s"></span></p>
+        <button class="secondary" onclick="hostAction('skipPhase')">➡️ Continuer</button>
+      </div>`;
+  } else if (data.phase === 'final') {
+    const finalist = (f) => `<div class="cg-finalist ${f.id === data.activeId ? 'on' : ''}"><b>${escHtml(f.name)}</b>
+      <div class="cg-marks">${Array.from({ length: Math.max(data.perPlayer, f.marks.length) }, (_, i) => `<span class="${f.marks[i] === true ? 'ok' : f.marks[i] === false ? 'ko' : ''}"></span>`).join('')}</div>
+      <span class="cg-score">${f.score}</span></div>`;
+    app.innerHTML = `${QD_LOGO}
+      ${roundBadge(`⚔️ Duel final${data.suddenDeath ? ' · mort subite' : ''} · ${cgMoney(data.pot)} en jeu`)}
+      <div class="cg-duel">${data.finalists.map(finalist).join('<span class="cg-vs">VS</span>')}</div>
+      <div class="card wide cg-main">
+        <div class="hint">${data.icon || ''} ${escHtml(data.theme || '')}${data.hard ? ' · 🔥 difficile' : ''}</div>
+        <h2 class="cg-q">${escHtml(data.question)}</h2>
+        ${cgChoices(data)}
+        ${cgFeedbackLine(data)}
+      </div>`;
+  }
+  cgNoReplay(data);
+  cgStartTicker();
+}
+// Même question réaffichée (correction, mise à l'abri) : pas de nouvelle animation d'entrée,
+// sinon la carte « clignote » à chaque réponse.
+let cgLastKey = '';
+function cgNoReplay(data) {
+  const key = `${data.phase}|${data.round || ''}|${data.question || ''}`;
+  if (key === cgLastKey) app.querySelectorAll('.card, .logo').forEach(el => { el.style.animation = 'none'; });
+  cgLastKey = key;
+}
+function cgStatsTable(stats, strongest, weakest) {
+  return `<table class="cg-stats"><thead><tr><th>Joueur</th><th>✅</th><th>❌</th><th>🔐 À l'abri</th></tr></thead><tbody>
+    ${stats.map(s => `<tr><td>${escHtml(s.name)}${strongest && s.id === strongest.id ? ' <span class="pill">⭐ le plus fort</span>' : ''}${weakest && s.id === weakest.id && (!strongest || weakest.id !== strongest.id) ? ' <span class="pill">🐢 le moins bon</span>' : ''}</td><td>${s.correct}</td><td>${s.wrong}</td><td>${cgMoney(s.banked)}</td></tr>`).join('')}
+  </tbody></table>`;
+}
+function updateCagnotte(data) {
+  if (data.kind !== 'voteProgress') return;
+  const bar = document.getElementById('cgvprog'), txt = document.getElementById('cgvtxt');
+  if (bar) bar.style.width = `${Math.round((data.received / Math.max(1, data.expected)) * 100)}%`;
+  if (txt) txt.textContent = `${data.received} / ${data.expected} vote(s)`;
+}
+function revealCagnotte(data) {
+  if (data.phase !== 'end') return;
+  clearInterval(cgTicker);
+  confetti(80);
+  app.innerHTML = `${QD_LOGO}
+    ${roundBadge('💰 La Cagnotte · résultat')}
+    <div class="card wide">
+      ${data.winner ? `<h2 class="title-font" style="color:var(--yellow)">🏆 ${escHtml(data.winner.name)} remporte ${data.pot > 0 ? cgMoney(data.pot) : 'le duel final'} !</h2>` : '<h2 class="title-font">Partie terminée</h2>'}
+      <ol class="cg-ranking">${data.ranking.map(r => `<li>${escHtml(r.name)}</li>`).join('')}</ol>
+      <div class="player-grid">${scorePills(data.scores)}</div>
+    </div>`;
+  addButton('yellow', '🏁 Terminer', () => hostAction('finish'));
+}
+
 const qdIcon = (data, name) => (data.icons && data.icons[name]) || '';
 
 // --- Pilotage automatique : compte à rebours, pause, passer ---------------------------

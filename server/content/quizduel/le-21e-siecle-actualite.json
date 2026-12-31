@@ -284,6 +284,431 @@
       "explication": "Il a sauté d'environ 39 km d'altitude et dépassé la vitesse du son en chute libre."
     },
     {
+      "q": "Quelle monnaie est entrée en circulation sous forme de pièces et de billets le 1er janvier 2002 ?",
+      "choices": [
+        "L'euro",
+        "Le franc suisse",
+        "La livre sterling",
+        "Le dollar canadien"
+      ],
+      "correct": 0,
+      "explication": "Douze pays l'ont adoptée en même temps ; en France, le franc a cessé d'avoir cours le 17 février 2002."
+    },
+    {
+      "q": "Combien valait un euro en francs français, selon le taux fixé définitivement ?",
+      "choices": [
+        "6,55957 francs",
+        "5 francs",
+        "10 francs",
+        "7,5 francs"
+      ],
+      "correct": 0,
+      "explication": "Ce taux a été fixé en 1998, avant l'introduction des pièces et des billets."
+    },
+    {
+      "q": "Quel pays a été le dernier à adopter l'euro, en 2023 ?",
+      "choices": [
+        "La Croatie",
+        "La Bulgarie",
+        "La Pologne",
+        "La Lituanie"
+      ],
+      "correct": 0,
+      "explication": "La Bulgarie a rejoint la zone euro au 1er janvier 2026."
+    },
+    {
+      "q": "Quel pays a voté sa sortie de l'Union européenne par référendum en 2016 ?",
+      "choices": [
+        "Le Royaume-Uni",
+        "La Grèce",
+        "Le Danemark",
+        "La Hongrie"
+      ],
+      "correct": 0,
+      "explication": "Le Brexit est devenu effectif le 31 janvier 2020, après plus de trois ans de négociations."
+    },
+    {
+      "q": "Quel pourcentage des votants britanniques a choisi le « Leave » en 2016 ?",
+      "choices": [
+        "Environ 52 %",
+        "Environ 72 %",
+        "Environ 49 %",
+        "Environ 60 %"
+      ],
+      "correct": 0,
+      "explication": "L'Écosse et l'Irlande du Nord avaient majoritairement voté pour rester."
+    },
+    {
+      "q": "Quelle centrale nucléaire japonaise a été frappée par un tsunami en mars 2011 ?",
+      "choices": [
+        "Fukushima Daiichi",
+        "Tchernobyl",
+        "Three Mile Island",
+        "Kashiwazaki-Kariwa"
+      ],
+      "correct": 0,
+      "explication": "Le séisme de magnitude 9 et le tsunami ont fait environ 18 000 morts et disparus."
+    },
+    {
+      "q": "Quel volcan islandais au nom imprononçable a paralysé le trafic aérien européen en 2010 ?",
+      "choices": [
+        "L'Eyjafjallajökull",
+        "L'Hekla",
+        "Le Katla",
+        "Le Grímsvötn"
+      ],
+      "correct": 0,
+      "explication": "Plus de 100 000 vols ont été annulés en une semaine."
+    },
+    {
+      "q": "Combien de mineurs chiliens ont été sauvés en 2010 après 69 jours sous terre ?",
+      "choices": [
+        "33",
+        "12",
+        "3",
+        "100"
+      ],
+      "correct": 0,
+      "explication": "Ils ont été remontés un à un dans une capsule baptisée « Fénix 2 »."
+    },
+    {
+      "q": "Qui est resté coincé 18 jours dans la grotte inondée de Tham Luang, en Thaïlande, en 2018 ?",
+      "choices": [
+        "Douze jeunes footballeurs et leur entraîneur, coincés 18 jours",
+        "Un enfant perdu en forêt",
+        "Une classe en voyage",
+        "Une équipe de nageurs"
+      ],
+      "correct": 0,
+      "explication": "Des plongeurs du monde entier ont participé au sauvetage ; un plongeur thaïlandais y a perdu la vie."
+    },
+    {
+      "q": "Quel paquebot, bloqué en travers du canal de Suez en mars 2021, a paralysé le commerce mondial pendant six jours ?",
+      "choices": [
+        "L'Ever Given",
+        "Le Costa Concordia",
+        "Le Titanic II",
+        "Le Queen Mary 2"
+      ],
+      "correct": 0,
+      "explication": "Plus de 400 navires ont attendu de pouvoir passer."
+    },
+    {
+      "q": "Quel paquebot italien s'est échoué près de l'île du Giglio en janvier 2012 ?",
+      "choices": [
+        "Le Costa Concordia",
+        "Le MSC Opera",
+        "L'Ever Given",
+        "Le Sea Diamond"
+      ],
+      "correct": 0,
+      "explication": "Le capitaine, Francesco Schettino, a été condamné pour avoir quitté le navire avant les passagers."
+    },
+    {
+      "q": "Quel avion de la Malaysia Airlines a disparu en mars 2014 avec 239 personnes à bord ?",
+      "choices": [
+        "Le vol MH370",
+        "Le vol MH17",
+        "Le vol AF447",
+        "Le vol 9525"
+      ],
+      "correct": 0,
+      "explication": "Des débris ont été retrouvés plus tard dans l'océan Indien, mais l'épave n'a jamais été localisée."
+    },
+    {
+      "q": "Quel vol Air France s'est abîmé dans l'Atlantique en juin 2009 entre Rio et Paris ?",
+      "choices": [
+        "Le vol AF447",
+        "Le vol AF66",
+        "Le vol AF358",
+        "Le vol 4590"
+      ],
+      "correct": 0,
+      "explication": "Les boîtes noires n'ont été retrouvées que deux ans plus tard, à près de 4 000 mètres de profondeur."
+    },
+    {
+      "q": "Quel est le premier pays à avoir légalisé le mariage homosexuel, en 2001 ?",
+      "choices": [
+        "Les Pays-Bas",
+        "La Belgique",
+        "Le Canada",
+        "L'Espagne"
+      ],
+      "correct": 0,
+      "explication": "La France l'a autorisé en 2013 avec la loi dite du « mariage pour tous »."
+    },
+    {
+      "q": "En quelle année la France a-t-elle inscrit la liberté de recourir à l'IVG dans sa Constitution ?",
+      "choices": [
+        "2024",
+        "2001",
+        "2016",
+        "1975"
+      ],
+      "correct": 0,
+      "explication": "C'est le premier pays au monde à le faire ; la loi Veil sur l'IVG datait de 1975."
+    },
+    {
+      "q": "Quel homme politique est devenu en 2008 le premier président afro-américain des États-Unis ?",
+      "choices": [
+        "Barack Obama",
+        "Colin Powell",
+        "Jesse Jackson",
+        "Kamala Harris"
+      ],
+      "correct": 0,
+      "explication": "Il a reçu le prix Nobel de la paix en 2009, moins d'un an après son élection."
+    },
+    {
+      "q": "Quel pape argentin a été élu en 2013, premier pape venu d'Amérique ?",
+      "choices": [
+        "François",
+        "Benoît XVI",
+        "Jean-Paul II",
+        "Léon XIV"
+      ],
+      "correct": 0,
+      "explication": "Il a succédé à Benoît XVI, qui avait renoncé à sa charge, une première depuis 1415."
+    },
+    {
+      "q": "Quel pape a été élu en mai 2025, premier pape américain de l'histoire ?",
+      "choices": [
+        "Léon XIV",
+        "François II",
+        "Jean XXIV",
+        "Pie XIII"
+      ],
+      "correct": 0,
+      "explication": "Né à Chicago, Robert Francis Prevost avait longtemps été missionnaire au Pérou."
+    },
+    {
+      "q": "Quel âge avait Emmanuel Macron lors de son élection à la présidence en 2017 ?",
+      "choices": [
+        "39 ans",
+        "45 ans",
+        "52 ans",
+        "34 ans"
+      ],
+      "correct": 0,
+      "explication": "Il est le plus jeune président de la Ve République, et le plus jeune chef d'État français depuis Napoléon."
+    },
+    {
+      "q": "Quelle jeune militante suédoise a lancé en 2018 la « grève de l'école pour le climat » ?",
+      "choices": [
+        "Greta Thunberg",
+        "Malala Yousafzai",
+        "Vanessa Nakate",
+        "Luisa Neubauer"
+      ],
+      "correct": 0,
+      "explication": "Elle avait 15 ans et s'installait chaque vendredi devant le Parlement suédois."
+    },
+    {
+      "q": "Quelle jeune Pakistanaise est devenue en 2014 la plus jeune lauréate du prix Nobel de la paix ?",
+      "choices": [
+        "Malala Yousafzai",
+        "Greta Thunberg",
+        "Nadia Murad",
+        "Leymah Gbowee"
+      ],
+      "correct": 0,
+      "explication": "Elle avait 17 ans ; elle avait survécu à une attaque des talibans en 2012."
+    },
+    {
+      "q": "Quel accord sur le climat a été adopté en décembre 2015 par 195 pays ?",
+      "choices": [
+        "L'accord de Paris",
+        "Le protocole de Kyoto",
+        "L'accord de Copenhague",
+        "L'accord de Glasgow"
+      ],
+      "correct": 0,
+      "explication": "Il vise à limiter le réchauffement « nettement en dessous de 2 °C »."
+    },
+    {
+      "q": "Combien de temps environ a duré le premier confinement général en France, au printemps 2020 ?",
+      "choices": [
+        "55 jours",
+        "15 jours",
+        "4 mois",
+        "1 an"
+      ],
+      "correct": 0,
+      "explication": "Il a commencé le 17 mars et s'est terminé le 11 mai 2020."
+    },
+    {
+      "q": "Quelle cathédrale parisienne a rouvert ses portes en décembre 2024 après son incendie de 2019 ?",
+      "choices": [
+        "Notre-Dame de Paris",
+        "La basilique Saint-Denis",
+        "Le Sacré-Cœur",
+        "La Sainte-Chapelle"
+      ],
+      "correct": 0,
+      "explication": "La restauration a mobilisé environ 2 000 artisans et 846 millions d'euros de dons."
+    },
+    {
+      "q": "Combien de temps a duré la reconstruction de Notre-Dame de Paris, comme promis par le président de la République ?",
+      "choices": [
+        "Environ cinq ans",
+        "Vingt ans",
+        "Un an",
+        "Cinquante ans"
+      ],
+      "correct": 0,
+      "explication": "Sa flèche, conçue par Viollet-le-Duc au XIXe siècle, a été reconstruite à l'identique."
+    },
+    {
+      "q": "Quelle ville a accueilli les Jeux olympiques d'été en 2024 ?",
+      "choices": [
+        "Paris",
+        "Los Angeles",
+        "Tokyo",
+        "Londres"
+      ],
+      "correct": 0,
+      "explication": "La cérémonie d'ouverture s'est déroulée sur la Seine, une première hors d'un stade."
+    },
+    {
+      "q": "Combien de médailles d'or la France a-t-elle remportées aux JO de Paris 2024 ?",
+      "choices": [
+        "16",
+        "5",
+        "30",
+        "10"
+      ],
+      "correct": 0,
+      "explication": "Avec 64 médailles au total, c'est son meilleur bilan depuis 1900."
+    },
+    {
+      "q": "Quel nageur français a remporté quatre médailles d'or individuelles aux JO de Paris 2024 ?",
+      "choices": [
+        "Léon Marchand",
+        "Florent Manaudou",
+        "Maxime Grousset",
+        "Yannick Agnel"
+      ],
+      "correct": 0,
+      "explication": "Il a gagné deux finales le même soir, un exploit rare."
+    },
+    {
+      "q": "Quel judoka français a remporté sa troisième médaille d'or individuelle olympique en 2024 ?",
+      "choices": [
+        "Teddy Riner",
+        "David Douillet",
+        "Clarisse Agbégnénou",
+        "Joan-Benjamin Gaba"
+      ],
+      "correct": 0,
+      "explication": "Il a gagné en +100 kg devant le public de l'Arena Champ-de-Mars."
+    },
+    {
+      "q": "Quel pays a remporté la Coupe du monde de football 2018 en Russie ?",
+      "choices": [
+        "La France",
+        "La Croatie",
+        "La Belgique",
+        "Le Brésil"
+      ],
+      "correct": 0,
+      "explication": "Elle a battu la Croatie 4-2 en finale, vingt ans après son premier titre."
+    },
+    {
+      "q": "Quel pays a remporté la Coupe du monde de football 2022 au Qatar ?",
+      "choices": [
+        "L'Argentine",
+        "La France",
+        "Le Maroc",
+        "Le Brésil"
+      ],
+      "correct": 0,
+      "explication": "La finale contre la France s'est terminée aux tirs au but après un 3-3 ; Kylian Mbappé a marqué un triplé."
+    },
+    {
+      "q": "Quel pays est devenu en 2022 la première nation africaine demi-finaliste d'une Coupe du monde de football ?",
+      "choices": [
+        "Le Maroc",
+        "Le Sénégal",
+        "Le Cameroun",
+        "Le Ghana"
+      ],
+      "correct": 0,
+      "explication": "Il a éliminé l'Espagne et le Portugal avant de perdre contre la France."
+    },
+    {
+      "q": "Quel événement a forcé le report des JO de Tokyo, initialement prévus en 2020 ?",
+      "choices": [
+        "La pandémie de Covid-19",
+        "Un séisme",
+        "Un boycott",
+        "Une crise financière"
+      ],
+      "correct": 0,
+      "explication": "Ils ont eu lieu en 2021, quasiment sans spectateurs, mais sous le nom de « Tokyo 2020 »."
+    },
+    {
+      "q": "Quel télescope spatial, lancé à Noël 2021, observe l'Univers dans l'infrarouge ?",
+      "choices": [
+        "Le télescope James Webb",
+        "Hubble",
+        "Kepler",
+        "Gaia"
+      ],
+      "correct": 0,
+      "explication": "Son miroir de 6,5 mètres se compose de 18 segments hexagonaux recouverts d'or."
+    },
+    {
+      "q": "Quel rover de la NASA s'est posé sur Mars en février 2021, accompagné d'un petit hélicoptère ?",
+      "choices": [
+        "Perseverance",
+        "Curiosity",
+        "Opportunity",
+        "Spirit"
+      ],
+      "correct": 0,
+      "explication": "L'hélicoptère Ingenuity a réalisé le premier vol motorisé sur une autre planète."
+    },
+    {
+      "q": "Quelle entreprise a été la première société privée à envoyer des astronautes vers l'ISS, en 2020 ?",
+      "choices": [
+        "SpaceX",
+        "Blue Origin",
+        "Boeing",
+        "Virgin Galactic"
+      ],
+      "correct": 0,
+      "explication": "La capsule Crew Dragon a mis fin à neuf ans de dépendance américaine aux Soyouz russes."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "La fusée Starship de SpaceX est la plus puissante jamais construite.",
+      "correct": true,
+      "explication": "Son premier étage est équipé de 33 moteurs Raptor ; il est récupéré par des « bras » sur sa tour de lancement."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le réseau social Facebook a été créé dans une université américaine en 2004.",
+      "correct": true,
+      "explication": "Mark Zuckerberg l'a lancé à Harvard, d'abord réservé aux étudiants."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "La reine Élisabeth II est morte en 2022 après 70 ans de règne.",
+      "correct": true,
+      "explication": "Elle avait régné plus longtemps que tout autre monarque britannique ; son fils Charles III lui a succédé."
+    },
+    {
+      "q": "Combien d'habitants la Terre a-t-elle atteints en novembre 2022, selon l'ONU ?",
+      "choices": [
+        "8 milliards",
+        "6 milliards",
+        "10 milliards",
+        "7 milliards"
+      ],
+      "correct": 0,
+      "explication": "La population avait atteint 7 milliards en 2011 ; l'Inde est devenue le pays le plus peuplé en 2023."
+    },
+    {
       "q": "Quel accord, signé fin 2020, encadre les relations commerciales entre le Royaume-Uni et l'UE après le Brexit ?",
       "choices": [
         "L'accord de commerce et de coopération",

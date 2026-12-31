@@ -172,6 +172,480 @@
       "explication": "Le Chatbus est un chat géant à douze pattes qui sert de bus aux esprits de la forêt."
     },
     {
+      "q": "Combien de dessins environ a nécessité « Blanche-Neige et les Sept Nains » (1937) ?",
+      "choices": [
+        "Plus de 2 millions, dont environ 250 000 retenus",
+        "Environ 1 000",
+        "Environ 20 000",
+        "Plus de 100 millions"
+      ],
+      "correct": 0,
+      "explication": "Hollywood l'avait surnommé « la folie de Disney » ; le film a été un triomphe."
+    },
+    {
+      "q": "Quel est le premier long métrage entièrement réalisé en images de synthèse, en 1995 ?",
+      "choices": [
+        "Toy Story",
+        "Shrek",
+        "Fourmiz",
+        "Le Monde de Nemo"
+      ],
+      "correct": 0,
+      "explication": "Pixar y a travaillé quatre ans ; certaines images demandaient plusieurs heures de calcul chacune."
+    },
+    {
+      "q": "Quel studio japonais a été fondé en 1985 par Hayao Miyazaki et Isao Takahata ?",
+      "choices": [
+        "Le studio Ghibli",
+        "Toei Animation",
+        "Sunrise",
+        "Madhouse"
+      ],
+      "correct": 0,
+      "explication": "« Ghibli » vient du nom d'un vent chaud du désert, aussi utilisé pour un avion italien."
+    },
+    {
+      "q": "Quel film de Miyazaki a remporté un deuxième Oscar pour le studio Ghibli, en 2024 ?",
+      "choices": [
+        "Le Garçon et le Héron",
+        "Le vent se lève",
+        "Ponyo sur la falaise",
+        "Arrietty"
+      ],
+      "correct": 0,
+      "explication": "Miyazaki était revenu de sa « retraite » pour le réaliser."
+    },
+    {
+      "q": "Quelle créature de « Mon voisin Totoro » est devenue le logo du studio Ghibli ?",
+      "choices": [
+        "Totoro",
+        "Le Chatbus",
+        "Les noiraudes",
+        "Jiji"
+      ],
+      "correct": 0,
+      "explication": "Le film est sorti en 1988 au Japon en double programme avec « Le Tombeau des lucioles »."
+    },
+    {
+      "q": "Quel film d'Isao Takahata, sorti en 1988, raconte le sort de deux enfants pendant les bombardements du Japon ?",
+      "choices": [
+        "Le Tombeau des lucioles",
+        "Pompoko",
+        "Kié la petite peste",
+        "Le Conte de la princesse Kaguya"
+      ],
+      "correct": 0,
+      "explication": "Il est adapté d'une nouvelle en partie autobiographique d'Akiyuki Nosaka."
+    },
+    {
+      "q": "Quel mangaka a créé « Dragon Ball » en 1984 ?",
+      "choices": [
+        "Akira Toriyama",
+        "Eiichirō Oda",
+        "Masashi Kishimoto",
+        "Osamu Tezuka"
+      ],
+      "correct": 0,
+      "explication": "Il a aussi dessiné les personnages de la série de jeux « Dragon Quest »."
+    },
+    {
+      "q": "De quel roman chinois classique « Dragon Ball » s'inspire-t-il librement ?",
+      "choices": [
+        "« La Pérégrination vers l'Ouest »",
+        "« Au bord de l'eau »",
+        "« Le Rêve dans le pavillon rouge »",
+        "« Les Trois Royaumes »"
+      ],
+      "correct": 0,
+      "explication": "Son Goku reprend le nom du roi des singes Sun Wukong."
+    },
+    {
+      "q": "Quel manga d'Eiichirō Oda détient le record du manga le plus vendu au monde ?",
+      "choices": [
+        "One Piece",
+        "Naruto",
+        "Dragon Ball",
+        "Détective Conan"
+      ],
+      "correct": 0,
+      "explication": "Il dépasse 500 millions d'exemplaires et est publié depuis 1997."
+    },
+    {
+      "q": "Quel est le rêve de Luffy dans « One Piece » ?",
+      "choices": [
+        "Devenir le roi des pirates",
+        "Retrouver son père",
+        "Devenir amiral",
+        "Sauver son village"
+      ],
+      "correct": 0,
+      "explication": "Il a mangé le fruit du Gomu Gomu, qui rend son corps élastique."
+    },
+    {
+      "q": "Quel mangaka est surnommé « le dieu du manga » ?",
+      "choices": [
+        "Osamu Tezuka",
+        "Akira Toriyama",
+        "Hayao Miyazaki",
+        "Leiji Matsumoto"
+      ],
+      "correct": 0,
+      "explication": "Il a créé « Astro, le petit robot » (1952) et a dessiné environ 150 000 pages."
+    },
+    {
+      "q": "Dans quel sens se lit traditionnellement un manga ?",
+      "choices": [
+        "De droite à gauche",
+        "De gauche à droite",
+        "De bas en haut",
+        "En colonnes de gauche"
+      ],
+      "correct": 0,
+      "explication": "Les premières éditions françaises inversaient les pages, ce qui rendait les personnages gauchers."
+    },
+    {
+      "q": "Quel manga a fait découvrir le genre en France, dans le magazine Glénat, au début des années 1990 ?",
+      "choices": [
+        "Akira",
+        "Naruto",
+        "One Piece",
+        "Pokémon"
+      ],
+      "correct": 0,
+      "explication": "Glénat a publié « Akira » de Katsuhiro Ōtomo en 1990, en couleur."
+    },
+    {
+      "q": "Quel film d'animation japonais de 1988 se déroule à Néo-Tokyo, en 2019 ?",
+      "choices": [
+        "Akira",
+        "Ghost in the Shell",
+        "Paprika",
+        "Perfect Blue"
+      ],
+      "correct": 0,
+      "explication": "Il a demandé plus de 160 000 dessins et 327 couleurs différentes."
+    },
+    {
+      "q": "Quel film d'animation de 1995 a fortement inspiré « Matrix » ?",
+      "choices": [
+        "Ghost in the Shell",
+        "Akira",
+        "Paprika",
+        "Cowboy Bebop"
+      ],
+      "correct": 0,
+      "explication": "Les Wachowski l'ont montré au producteur pour expliquer ce qu'ils voulaient faire."
+    },
+    {
+      "q": "Quelle série animée, adaptation du manga de Takehiko Inoue, a fait découvrir le basket à toute une génération ?",
+      "choices": [
+        "Slam Dunk",
+        "Kuroko's Basket",
+        "Captain Tsubasa",
+        "Haikyū!!"
+      ],
+      "correct": 0,
+      "explication": "« Captain Tsubasa » est connu en France sous le nom d'« Olive et Tom »."
+    },
+    {
+      "q": "Sous quel nom la série « Captain Tsubasa » est-elle connue en France ?",
+      "choices": [
+        "Olive et Tom",
+        "Les Champions",
+        "Ben et Pip",
+        "Foot 2 rue"
+      ],
+      "correct": 0,
+      "explication": "Plusieurs joueurs professionnels, dont Zidane et Messi selon la légende, l'auraient regardée enfants."
+    },
+    {
+      "q": "Sous quel nom le manga « City Hunter » est-il diffusé en France ?",
+      "choices": [
+        "Nicky Larson",
+        "Cobra",
+        "Ken le survivant",
+        "Max et Compagnie"
+      ],
+      "correct": 0,
+      "explication": "Philippe Lacheau en a réalisé une adaptation française au cinéma en 2019."
+    },
+    {
+      "q": "Quel est le nom français du héros de « Saint Seiya » ?",
+      "choices": [
+        "Les Chevaliers du Zodiaque",
+        "Les Samouraïs de l'Éternel",
+        "Les Chevaliers de Baskerville",
+        "Les Mystérieuses Cités d'or"
+      ],
+      "correct": 0,
+      "explication": "Seiya porte l'armure de Pégase."
+    },
+    {
+      "q": "Quel français a réalisé « Le Roi et l'Oiseau » (1980), qui a inspiré Miyazaki et Takahata ?",
+      "choices": [
+        "Paul Grimault",
+        "René Laloux",
+        "Michel Ocelot",
+        "Sylvain Chomet"
+      ],
+      "correct": 0,
+      "explication": "Le scénario est signé avec le poète Jacques Prévert."
+    },
+    {
+      "q": "Quel réalisateur français a créé « Kirikou et la Sorcière » (1998) ?",
+      "choices": [
+        "Michel Ocelot",
+        "Sylvain Chomet",
+        "Paul Grimault",
+        "Jacques-Rémy Girerd"
+      ],
+      "correct": 0,
+      "explication": "Le film a été un immense succès surprise, porté par le bouche-à-oreille."
+    },
+    {
+      "q": "Quel film d'animation français de 2003 se déroule autour de trois chanteuses âgées et d'un cycliste kidnappé ?",
+      "choices": [
+        "Les Triplettes de Belleville",
+        "L'Illusionniste",
+        "Persepolis",
+        "Ernest et Célestine"
+      ],
+      "correct": 0,
+      "explication": "Il est réalisé par Sylvain Chomet et a été nommé aux Oscars."
+    },
+    {
+      "q": "Quelle autrice a coréalisé « Persepolis » (2007), adapté de sa bande dessinée autobiographique ?",
+      "choices": [
+        "Marjane Satrapi",
+        "Riad Sattouf",
+        "Pénélope Bagieu",
+        "Claire Bretécher"
+      ],
+      "correct": 0,
+      "explication": "Il raconte son enfance en Iran pendant la révolution islamique."
+    },
+    {
+      "q": "Quel studio français a été racheté par Universal et a créé les Minions ?",
+      "choices": [
+        "Illumination Mac Guff",
+        "Xilam",
+        "Studio Ghibli",
+        "Pixar"
+      ],
+      "correct": 0,
+      "explication": "Les Minions parlent un charabia mêlant français, espagnol, italien et japonais."
+    },
+    {
+      "q": "Qui prête sa voix aux Minions dans la version originale ?",
+      "choices": [
+        "Pierre Coffin, coréalisateur français",
+        "Steve Carell",
+        "Omar Sy",
+        "Jim Carrey"
+      ],
+      "correct": 0,
+      "explication": "Il double tous les Minions lui-même, en accélérant sa voix."
+    },
+    {
+      "q": "Quel est le premier film Pixar à avoir remporté l'Oscar du meilleur film d'animation ?",
+      "choices": [
+        "Le Monde de Nemo",
+        "Toy Story",
+        "Monstres et Cie",
+        "Ratatouille"
+      ],
+      "correct": 0,
+      "explication": "La catégorie n'a été créée qu'en 2002 ; « Shrek » en a été le premier lauréat."
+    },
+    {
+      "q": "Quel film d'animation a remporté le premier Oscar du meilleur film d'animation, en 2002 ?",
+      "choices": [
+        "Shrek",
+        "Monstres et Cie",
+        "Le Voyage de Chihiro",
+        "Jimmy Neutron"
+      ],
+      "correct": 0,
+      "explication": "Il battait « Monstres et Cie » de Pixar."
+    },
+    {
+      "q": "Quel studio a produit « Shrek » ?",
+      "choices": [
+        "DreamWorks Animation",
+        "Pixar",
+        "Blue Sky",
+        "Disney"
+      ],
+      "correct": 0,
+      "explication": "Le personnage serait inspiré d'un livre de William Steig paru en 1990."
+    },
+    {
+      "q": "Quel studio a produit « L'Âge de glace » ?",
+      "choices": [
+        "Blue Sky Studios",
+        "DreamWorks",
+        "Pixar",
+        "Illumination"
+      ],
+      "correct": 0,
+      "explication": "Scrat, l'écureuil obsédé par son gland, n'était prévu que pour quelques scènes."
+    },
+    {
+      "q": "Quelle technique d'animation consiste à photographier image par image des figurines déplacées ?",
+      "choices": [
+        "L'animation en volume, ou stop motion",
+        "La rotoscopie",
+        "L'animation 3D",
+        "Le motion capture"
+      ],
+      "correct": 0,
+      "explication": "« Wallace et Gromit » ou « Coraline » utilisent cette technique."
+    },
+    {
+      "q": "Quel studio britannique a créé « Wallace et Gromit » ?",
+      "choices": [
+        "Aardman Animations",
+        "Laika",
+        "Pixar",
+        "Cartoon Saloon"
+      ],
+      "correct": 0,
+      "explication": "Ses figurines sont en pâte à modeler ; un entrepôt d'Aardman a brûlé en 2005, détruisant de nombreux décors."
+    },
+    {
+      "q": "Combien de secondes de film environ un animateur de « Wallace et Gromit » réalisait-il par jour ?",
+      "choices": [
+        "Quelques secondes",
+        "Une heure",
+        "Dix minutes",
+        "Une demi-heure"
+      ],
+      "correct": 0,
+      "explication": "Il faut 24 images par seconde de film, souvent doublées, chacune avec une figurine légèrement déplacée."
+    },
+    {
+      "q": "Quel film chinois de 2025 est devenu le plus gros succès de l'histoire pour un film d'animation, dépassant « Vice-versa 2 » ?",
+      "choices": [
+        "Ne Zha 2",
+        "Le Roi singe",
+        "White Snake",
+        "Big Fish & Begonia"
+      ],
+      "correct": 0,
+      "explication": "Il a dépassé les 2 milliards de dollars de recettes, principalement en Chine."
+    },
+    {
+      "q": "Quel est le nom de l'hôpital de la série animée japonaise « Pokémon » où les dresseurs soignent leurs créatures ?",
+      "choices": [
+        "Le Centre Pokémon",
+        "Le Pokédex",
+        "La Ligue Pokémon",
+        "Le Laboratoire Chen"
+      ],
+      "correct": 0,
+      "explication": "Infirmière Joëlle y accueille les dresseurs."
+    },
+    {
+      "q": "Pourquoi un épisode de « Pokémon » a-t-il été retiré en 1997 au Japon ?",
+      "choices": [
+        "Des flashs lumineux ont provoqué des malaises chez des centaines d'enfants",
+        "Il était trop violent",
+        "Il parodiait un homme politique",
+        "Il contenait une erreur de traduction"
+      ],
+      "correct": 0,
+      "explication": "L'épisode « Electric Soldier Porygon » n'a jamais été rediffusé."
+    },
+    {
+      "q": "Quelle série animée française de 2015 suit deux collégiens parisiens super-héros ?",
+      "choices": [
+        "Miraculous, les aventures de Ladybug et Chat Noir",
+        "Totally Spies",
+        "Code Lyoko",
+        "Oggy et les Cafards"
+      ],
+      "correct": 0,
+      "explication": "Elle est diffusée dans plus de 120 pays."
+    },
+    {
+      "q": "Quel est le métier d'origine du héros de « Ratatouille » ?",
+      "choices": [
+        "C'est un rat qui rêve de devenir chef cuisinier",
+        "C'est un serveur",
+        "C'est un critique gastronomique",
+        "C'est un plongeur"
+      ],
+      "correct": 0,
+      "explication": "Les équipes de Pixar ont étudié en vrai la cuisine de grands restaurants parisiens."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "« Le Voyage de Chihiro » a longtemps été le plus gros succès du box-office japonais, tous films confondus.",
+      "correct": true,
+      "explication": "Il a été détrôné en 2020 par « Demon Slayer : Le Train de l'infini »."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Les épisodes des « Simpson » sont entièrement animés aux États-Unis.",
+      "correct": false,
+      "explication": "Une grande partie de l'animation est réalisée en Corée du Sud."
+    },
+    {
+      "q": "Combien de temps faut-il environ pour produire un épisode des « Simpson » ?",
+      "choices": [
+        "Environ 6 à 9 mois",
+        "Environ 1 semaine",
+        "Environ 1 mois",
+        "Environ 3 ans"
+      ],
+      "correct": 0,
+      "explication": "Cette durée explique pourquoi la série « prédit » parfois l'actualité : elle anticipe des sujets à l'avance."
+    },
+    {
+      "q": "Pourquoi les personnages des « Simpson » ont-ils la peau jaune ?",
+      "choices": [
+        "Pour attirer l'œil quand on zappe",
+        "Pour économiser de l'encre",
+        "En hommage à un cartoon japonais",
+        "Parce qu'ils sont malades"
+      ],
+      "correct": 0,
+      "explication": "Matt Groening voulait que les spectateurs remarquent la série en passant d'une chaîne à l'autre."
+    },
+    {
+      "q": "Quel personnage des « Simpson » est inspiré par le prénom du père de Matt Groening ?",
+      "choices": [
+        "Homer",
+        "Bart",
+        "Marge",
+        "Abraham"
+      ],
+      "correct": 0,
+      "explication": "Marge porte le prénom de sa mère, Lisa et Maggie ceux de ses sœurs ; « Bart » est un anagramme de « brat », sale gosse."
+    },
+    {
+      "q": "Combien d'épisodes environ compte l'anime « One Piece », diffusé depuis 1999 ?",
+      "choices": [
+        "Plus de 1 100",
+        "Environ 100",
+        "Environ 500",
+        "Plus de 5 000"
+      ],
+      "correct": 0,
+      "explication": "Il fait partie des séries animées les plus longues de l'histoire."
+    },
+    {
+      "q": "Quel anime de 2019, adapté du manga de Koyoharu Gotōge, suit un pourfendeur de démons ?",
+      "choices": [
+        "Demon Slayer",
+        "Jujutsu Kaisen",
+        "Chainsaw Man",
+        "Attack on Titan"
+      ],
+      "correct": 0,
+      "explication": "Son film « Le Train de l'infini » a battu le record du box-office japonais en 2020."
+    },
+    {
       "q": "Quel studio a produit « Toy Story » (1995), premier long métrage entièrement réalisé en images de synthèse ?",
       "choices": [
         "Pixar",

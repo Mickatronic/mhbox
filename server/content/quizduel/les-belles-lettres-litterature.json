@@ -1168,6 +1168,436 @@
       "explication": "Chrétien de Troyes a inventé le personnage de Lancelot et la quête du Graal au XIIe siècle."
     },
     {
+      "q": "Combien de temps Victor Hugo a-t-il vécu en exil sous le Second Empire ?",
+      "choices": [
+        "Près de 19 ans",
+        "2 ans",
+        "5 ans",
+        "40 ans"
+      ],
+      "correct": 0,
+      "explication": "Exilé après le coup d'État de 1851, il ne revint en France qu'en 1870, à la chute de Napoléon III."
+    },
+    {
+      "q": "Selon l'anecdote, quel télégramme Victor Hugo aurait-il envoyé à son éditeur pour connaître les ventes des « Misérables » ?",
+      "choices": [
+        "« ? »",
+        "« Alors ? »",
+        "« Combien ? »",
+        "« Succès ? »"
+      ],
+      "correct": 0,
+      "explication": "L'éditeur aurait répondu « ! » ; l'anecdote est célèbre, même si son authenticité est discutée."
+    },
+    {
+      "q": "Combien de personnes environ ont suivi les funérailles de Victor Hugo en 1885 ?",
+      "choices": [
+        "Environ deux millions",
+        "Environ 10 000",
+        "Environ 100 000",
+        "Environ 500"
+      ],
+      "correct": 0,
+      "explication": "Son corps fut exposé sous l'Arc de triomphe avant d'être conduit au Panthéon."
+    },
+    {
+      "q": "Combien de personnages environ compte « La Comédie humaine » de Balzac ?",
+      "choices": [
+        "Plus de 2 000",
+        "Environ 50",
+        "Environ 300",
+        "Environ 10 000"
+      ],
+      "correct": 0,
+      "explication": "Certains, comme Rastignac ou Vautrin, reviennent d'un roman à l'autre."
+    },
+    {
+      "q": "Quelle boisson Balzac consommait-il en quantités énormes pour écrire la nuit ?",
+      "choices": [
+        "Du café",
+        "Du thé",
+        "De l'absinthe",
+        "Du vin"
+      ],
+      "correct": 0,
+      "explication": "Il en aurait bu des dizaines de tasses par jour, écrivant parfois quinze heures d'affilée."
+    },
+    {
+      "q": "Combien de temps Gustave Flaubert a-t-il mis pour écrire « Madame Bovary » ?",
+      "choices": [
+        "Environ cinq ans",
+        "Six mois",
+        "Un an",
+        "Quinze ans"
+      ],
+      "correct": 0,
+      "explication": "Il lisait ses phrases à voix haute dans son « gueuloir » pour en vérifier le rythme."
+    },
+    {
+      "q": "Pourquoi Flaubert a-t-il été poursuivi en justice en 1857 ?",
+      "choices": [
+        "Pour outrage à la morale publique, à cause de « Madame Bovary »",
+        "Pour dettes",
+        "Pour plagiat",
+        "Pour diffamation d'un ministre"
+      ],
+      "correct": 0,
+      "explication": "Il fut acquitté ; la même année, Baudelaire fut condamné pour « Les Fleurs du mal »."
+    },
+    {
+      "q": "Quel objet déclenche le célèbre souvenir d'enfance du narrateur dans « Du côté de chez Swann » ?",
+      "choices": [
+        "Une madeleine trempée dans du thé",
+        "Un pavé mal équarri",
+        "Une sonate",
+        "Un parfum de lilas"
+      ],
+      "correct": 0,
+      "explication": "Les pavés inégaux de la cour des Guermantes réveillent un autre souvenir dans « Le Temps retrouvé »."
+    },
+    {
+      "q": "Quel éditeur a d'abord refusé « Du côté de chez Swann », Proust devant le publier à compte d'auteur ?",
+      "choices": [
+        "Gallimard (la NRF, sur l'avis d'André Gide)",
+        "Grasset",
+        "Flammarion",
+        "Hachette"
+      ],
+      "correct": 0,
+      "explication": "Gide reconnut plus tard que c'était l'une des plus grandes erreurs de la NRF ; le livre parut chez Grasset en 1913."
+    },
+    {
+      "q": "Combien de mots environ compte « À la recherche du temps perdu » ?",
+      "choices": [
+        "Environ 1,2 million",
+        "Environ 100 000",
+        "Environ 400 000",
+        "Environ 5 millions"
+      ],
+      "correct": 0,
+      "explication": "Le Guinness l'a longtemps cité comme le plus long roman du monde."
+    },
+    {
+      "q": "Quel écrivain a écrit « Le Petit Prince » alors qu'il vivait à New York en 1942 ?",
+      "choices": [
+        "Antoine de Saint-Exupéry",
+        "Albert Camus",
+        "André Malraux",
+        "Joseph Kessel"
+      ],
+      "correct": 0,
+      "explication": "Le livre est paru en 1943 aux États-Unis, en anglais et en français, avant d'être publié en France en 1946."
+    },
+    {
+      "q": "Que devint Antoine de Saint-Exupéry en juillet 1944 ?",
+      "choices": [
+        "Il disparut en mer lors d'une mission de reconnaissance aérienne",
+        "Il fut élu à l'Académie française",
+        "Il reçut le prix Nobel",
+        "Il fut nommé ambassadeur"
+      ],
+      "correct": 0,
+      "explication": "Une gourmette à son nom a été retrouvée par un pêcheur au large de Marseille en 1998."
+    },
+    {
+      "q": "Dans « Le Petit Prince », sur quel astéroïde vit le héros ?",
+      "choices": [
+        "B 612",
+        "B 52",
+        "C 3",
+        "Andromède"
+      ],
+      "correct": 0,
+      "explication": "Le narrateur précise que cet astéroïde n'a été aperçu qu'une fois au télescope, par un astronome turc."
+    },
+    {
+      "q": "Quel âge avait Raymond Radiguet lorsqu'il a publié « Le Diable au corps » en 1923 ?",
+      "choices": [
+        "20 ans",
+        "16 ans",
+        "30 ans",
+        "25 ans"
+      ],
+      "correct": 0,
+      "explication": "Il mourut de la fièvre typhoïde la même année, à 20 ans."
+    },
+    {
+      "q": "Quel âge avait Françoise Sagan à la publication de « Bonjour tristesse » (1954) ?",
+      "choices": [
+        "18 ans",
+        "25 ans",
+        "15 ans",
+        "30 ans"
+      ],
+      "correct": 0,
+      "explication": "Le livre a fait scandale et s'est vendu à des millions d'exemplaires."
+    },
+    {
+      "q": "Quel prix littéraire est décerné chaque année au restaurant Drouant, à Paris ?",
+      "choices": [
+        "Le prix Goncourt",
+        "Le prix Femina",
+        "Le prix Médicis",
+        "Le prix Interallié"
+      ],
+      "correct": 0,
+      "explication": "Le prix Renaudot y est aussi annoncé, le même jour."
+    },
+    {
+      "q": "Quel est le montant du chèque remis au lauréat du prix Goncourt ?",
+      "choices": [
+        "10 euros",
+        "10 000 euros",
+        "100 000 euros",
+        "1 000 euros"
+      ],
+      "correct": 0,
+      "explication": "La récompense est symbolique, mais le prix fait vendre des centaines de milliers d'exemplaires."
+    },
+    {
+      "q": "Quel écrivain a été le plus jeune lauréat du prix Nobel de littérature, à 41 ans ?",
+      "choices": [
+        "Rudyard Kipling (1907)",
+        "Albert Camus",
+        "Jean-Paul Sartre",
+        "Ernest Hemingway"
+      ],
+      "correct": 0,
+      "explication": "Albert Camus l'a reçu à 44 ans en 1957."
+    },
+    {
+      "q": "Comment est mort Albert Camus en janvier 1960 ?",
+      "choices": [
+        "Dans un accident de voiture",
+        "D'une crise cardiaque",
+        "De la tuberculose",
+        "Dans un accident d'avion"
+      ],
+      "correct": 0,
+      "explication": "Un billet de train inutilisé a été retrouvé dans sa poche : il avait accepté au dernier moment de rentrer en voiture avec son éditeur Michel Gallimard."
+    },
+    {
+      "q": "Combien de romans de la série « Les Rougon-Macquart » Émile Zola a-t-il écrits ?",
+      "choices": [
+        "20",
+        "12",
+        "7",
+        "33"
+      ],
+      "correct": 0,
+      "explication": "Sous-titrée « Histoire naturelle et sociale d'une famille sous le Second Empire », elle a été écrite de 1871 à 1893."
+    },
+    {
+      "q": "Où Jules Verne a-t-il passé l'essentiel de sa vie, dans une maison aujourd'hui musée ?",
+      "choices": [
+        "Amiens",
+        "Nantes",
+        "Paris",
+        "Le Havre"
+      ],
+      "correct": 0,
+      "explication": "Né à Nantes en 1828, il s'installa à Amiens, où il fut même conseiller municipal."
+    },
+    {
+      "q": "Combien de romans compte la série des « Voyages extraordinaires » de Jules Verne ?",
+      "choices": [
+        "62",
+        "12",
+        "25",
+        "100"
+      ],
+      "correct": 0,
+      "explication": "Elle a été publiée par l'éditeur Pierre-Jules Hetzel à partir de 1863."
+    },
+    {
+      "q": "Combien de temps a duré le tour du monde de Phileas Fogg ?",
+      "choices": [
+        "80 jours",
+        "40 jours",
+        "100 jours",
+        "1 an"
+      ],
+      "correct": 0,
+      "explication": "Il croit avoir perdu son pari, avant de découvrir qu'il a gagné une journée en voyageant vers l'est."
+    },
+    {
+      "q": "Combien de jours dure le récit du « Décaméron » de Boccace, raconté par dix jeunes gens fuyant la peste ?",
+      "choices": [
+        "10 jours, avec 100 nouvelles",
+        "7 jours, avec 50 nouvelles",
+        "30 jours, avec 300 nouvelles",
+        "1 jour, avec 10 nouvelles"
+      ],
+      "correct": 0,
+      "explication": "« Décaméron » vient du grec et signifie « dix jours »."
+    },
+    {
+      "q": "Combien de temps Cervantès a-t-il été captif à Alger, avant d'écrire « Don Quichotte » ?",
+      "choices": [
+        "Cinq ans",
+        "Un mois",
+        "Vingt ans",
+        "Deux ans"
+      ],
+      "correct": 0,
+      "explication": "Il avait aussi perdu l'usage de la main gauche à la bataille de Lépante en 1571."
+    },
+    {
+      "q": "Dans « Don Quichotte », contre quoi le héros se bat-il, les prenant pour des géants ?",
+      "choices": [
+        "Des moulins à vent",
+        "Des arbres",
+        "Des statues",
+        "Des tours de château"
+      ],
+      "correct": 0,
+      "explication": "D'où l'expression « se battre contre des moulins à vent »."
+    },
+    {
+      "q": "Combien de pièces Shakespeare a-t-il écrites environ ?",
+      "choices": [
+        "Environ 37",
+        "Environ 10",
+        "Environ 100",
+        "Environ 20"
+      ],
+      "correct": 0,
+      "explication": "Il a aussi écrit 154 sonnets."
+    },
+    {
+      "q": "Quelle créature Mary Shelley a-t-elle imaginée lors d'un concours d'histoires de fantômes avec Lord Byron, en 1816 ?",
+      "choices": [
+        "La créature de Frankenstein",
+        "Dracula",
+        "Le Golem",
+        "Le loup-garou"
+      ],
+      "correct": 0,
+      "explication": "Le même soir, John Polidori a commencé « Le Vampire », l'un des premiers récits de vampire modernes."
+    },
+    {
+      "q": "Quel collaborateur a participé, sans être crédité, à l'écriture des « Trois Mousquetaires » avec Alexandre Dumas ?",
+      "choices": [
+        "Auguste Maquet",
+        "Gérard de Nerval",
+        "Théophile Gautier",
+        "Eugène Sue"
+      ],
+      "correct": 0,
+      "explication": "Maquet a aussi travaillé sur « Le Comte de Monte-Cristo » ; il a obtenu une rente après un procès, mais pas son nom sur les couvertures."
+    },
+    {
+      "q": "Dans « Les Trois Mousquetaires », sous quel titre de noblesse se cache Athos ?",
+      "choices": [
+        "Le comte de La Fère",
+        "Le baron du Vallon",
+        "Le chevalier d'Herblay",
+        "Le comte de Rochefort"
+      ],
+      "correct": 0,
+      "explication": "Porthos est M. du Vallon et Aramis le chevalier d'Herblay ; Rochefort est l'homme du cardinal."
+    },
+    {
+      "q": "Sur quelle île le héros du « Comte de Monte-Cristo » est-il emprisonné ?",
+      "choices": [
+        "Au château d'If, au large de Marseille",
+        "Sur l'île d'Elbe",
+        "Sur l'île de Ré",
+        "Sur l'île Sainte-Marguerite"
+      ],
+      "correct": 0,
+      "explication": "L'île Sainte-Marguerite abrita le mystérieux Masque de fer."
+    },
+    {
+      "q": "Quel écrivain, dans « Exercices de style » (1947), raconte la même anecdote de 99 façons différentes ?",
+      "choices": [
+        "Raymond Queneau",
+        "Georges Perec",
+        "Boris Vian",
+        "Jacques Prévert"
+      ],
+      "correct": 0,
+      "explication": "L'histoire banale se passe dans un autobus de la ligne S."
+    },
+    {
+      "q": "Sous quel pseudonyme Boris Vian a-t-il publié « J'irai cracher sur vos tombes » en 1946 ?",
+      "choices": [
+        "Vernon Sullivan",
+        "Émile Ajar",
+        "Paul Morand",
+        "Marguerite Duras"
+      ],
+      "correct": 0,
+      "explication": "Il prétendait n'en être que le traducteur ; le livre fut l'objet d'un procès."
+    },
+    {
+      "q": "Combien d'exemplaires environ ont été vendus de « Harry Potter », toutes langues confondues ?",
+      "choices": [
+        "Plus de 500 millions",
+        "Environ 10 millions",
+        "Environ 50 millions",
+        "Environ 2 milliards"
+      ],
+      "correct": 0,
+      "explication": "J. K. Rowling avait essuyé une douzaine de refus d'éditeurs avant que Bloomsbury accepte le premier tome."
+    },
+    {
+      "q": "Dans quel café d'Édimbourg J. K. Rowling dit-elle avoir écrit une partie du premier « Harry Potter » ?",
+      "choices": [
+        "The Elephant House",
+        "The Leaky Cauldron",
+        "Starbucks",
+        "The Witchery"
+      ],
+      "correct": 0,
+      "explication": "Le café est devenu un lieu de pèlerinage pour les fans."
+    },
+    {
+      "q": "Combien d'années séparent la publication des deux parties de « Don Quichotte » ?",
+      "choices": [
+        "10 ans",
+        "1 an",
+        "25 ans",
+        "3 ans"
+      ],
+      "correct": 0,
+      "explication": "La première partie paraît en 1605, la seconde en 1615, en partie pour répondre à une suite apocryphe signée Avellaneda."
+    },
+    {
+      "q": "Quel livre est le plus traduit au monde après la Bible ?",
+      "choices": [
+        "Le Petit Prince",
+        "Pinocchio",
+        "Don Quichotte",
+        "Alice au pays des merveilles"
+      ],
+      "correct": 0,
+      "explication": "Il est traduit dans plus de 500 langues et dialectes."
+    },
+    {
+      "q": "Quel écrivain a publié « Le Tour de la France par deux enfants », livre de lecture le plus utilisé dans les écoles de la IIIe République ?",
+      "choices": [
+        "G. Bruno, pseudonyme d'Augustine Fouillée",
+        "Jules Ferry",
+        "Hector Malot",
+        "Alphonse Daudet"
+      ],
+      "correct": 0,
+      "explication": "Il a été vendu à plus de 8 millions d'exemplaires."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Georges Simenon a écrit plus de 190 romans sous son propre nom.",
+      "correct": true,
+      "explication": "Il pouvait écrire un « Maigret » en une dizaine de jours, et utilisait aussi de nombreux pseudonymes."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Molière est mort sur scène pendant une représentation du « Malade imaginaire ».",
+      "correct": false,
+      "explication": "Il a été pris d'un malaise pendant la quatrième représentation, en 1673, et est mort quelques heures plus tard chez lui."
+    },
+    {
       "q": "Quel est le premier roman de la série « À la recherche du temps perdu » ?",
       "choices": [
         "Du côté de chez Swann",

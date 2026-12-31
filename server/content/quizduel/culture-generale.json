@@ -138,6 +138,551 @@
       "explication": "La lumière met environ 8 minutes 20 secondes pour parcourir les 150 millions de km qui nous séparent du Soleil."
     },
     {
+      "q": "Pourquoi la tour Eiffel devait-elle être démontée en 1909 ?",
+      "choices": [
+        "Elle n'avait été autorisée que pour 20 ans, après l'Exposition universelle de 1889",
+        "Elle penchait dangereusement",
+        "Elle gênait la navigation sur la Seine",
+        "Elle coûtait trop cher en peinture"
+      ],
+      "correct": 0,
+      "explication": "Elle a été sauvée grâce à son utilité pour la radio et la télégraphie militaire."
+    },
+    {
+      "q": "Combien de marches faut-il gravir pour atteindre le deuxième étage de la tour Eiffel ?",
+      "choices": [
+        "674",
+        "1 665",
+        "300",
+        "2 000"
+      ],
+      "correct": 0,
+      "explication": "Le sommet n'est accessible qu'en ascenseur ; la tour est repeinte tous les 7 ans environ."
+    },
+    {
+      "q": "Combien de couches de peinture environ ont été appliquées sur la tour Eiffel depuis sa construction ?",
+      "choices": [
+        "Une vingtaine",
+        "Deux",
+        "Une centaine",
+        "Aucune"
+      ],
+      "correct": 0,
+      "explication": "Chaque campagne utilise environ 60 tonnes de peinture."
+    },
+    {
+      "q": "Qui a sculpté « Le Penseur » ?",
+      "choices": [
+        "Auguste Rodin",
+        "Camille Claudel",
+        "Aristide Maillol",
+        "Antoine Bourdelle"
+      ],
+      "correct": 0,
+      "explication": "Il devait à l'origine représenter Dante, en haut de « La Porte de l'Enfer »."
+    },
+    {
+      "q": "Pourquoi les Égyptiens antiques momifiaient-ils leurs morts ?",
+      "choices": [
+        "Pour conserver le corps nécessaire à la vie dans l'au-delà",
+        "Pour éviter les épidémies",
+        "Pour les exposer au public",
+        "Pour les transporter plus facilement"
+      ],
+      "correct": 0,
+      "explication": "Le cerveau était retiré par le nez avec un crochet ; le cœur, lui, restait en place."
+    },
+    {
+      "q": "Combien de temps environ a pris la construction de la Grande Pyramide de Khéops ?",
+      "choices": [
+        "Environ 20 ans",
+        "Environ 2 ans",
+        "Environ 200 ans",
+        "Environ 2 000 ans"
+      ],
+      "correct": 0,
+      "explication": "Elle est restée le plus haut monument construit par l'homme pendant près de 3 800 ans."
+    },
+    {
+      "q": "Combien de temps a duré la guerre de Cent Ans ?",
+      "choices": [
+        "116 ans",
+        "100 ans",
+        "99 ans",
+        "130 ans"
+      ],
+      "correct": 0,
+      "explication": "Elle s'étend de 1337 à 1453, avec de longues trêves."
+    },
+    {
+      "q": "Combien de temps a duré la guerre de Trente Ans ?",
+      "choices": [
+        "30 ans",
+        "13 ans",
+        "35 ans",
+        "100 ans"
+      ],
+      "correct": 0,
+      "explication": "Elle a ravagé le Saint-Empire de 1618 à 1648 et s'est achevée par les traités de Westphalie."
+    },
+    {
+      "q": "Combien d'années a régné Louis XIV, un record pour un monarque européen ?",
+      "choices": [
+        "72 ans",
+        "50 ans",
+        "35 ans",
+        "60 ans"
+      ],
+      "correct": 0,
+      "explication": "Il est devenu roi à 4 ans, en 1643, et a régné jusqu'à sa mort en 1715."
+    },
+    {
+      "q": "Pourquoi le dernier calendrier républicain français a-t-il des mois comme « Thermidor » ou « Brumaire » ?",
+      "choices": [
+        "Leurs noms évoquent le climat ou les travaux agricoles de la saison",
+        "Ils portent le nom de révolutionnaires",
+        "Ce sont des dieux romains",
+        "Ce sont des villes"
+      ],
+      "correct": 0,
+      "explication": "Il a été utilisé de 1793 à 1805 ; les jours portaient des noms de plantes, d'animaux ou d'outils."
+    },
+    {
+      "q": "Pourquoi le mois de février ne compte-t-il que 28 jours ?",
+      "choices": [
+        "Le calendrier romain l'avait laissé court, comme mois de purification en fin d'année",
+        "Jules César lui a retiré des jours pour août",
+        "Il est trop froid",
+        "À cause d'une erreur de calcul au Moyen Âge"
+      ],
+      "correct": 0,
+      "explication": "L'histoire selon laquelle Auguste aurait pris un jour à février pour août est une légende."
+    },
+    {
+      "q": "Pourquoi dit-on « année bissextile » ?",
+      "choices": [
+        "Le 24 février était compté deux fois : « bis sextus », deuxième sixième jour avant les calendes de mars",
+        "À cause du dieu Bissex",
+        "Car elle revient tous les six ans",
+        "Car elle a deux fois six mois"
+      ],
+      "correct": 0,
+      "explication": "On ajoute aujourd'hui un 29 février tous les quatre ans, sauf exceptions séculaires."
+    },
+    {
+      "q": "Quelle année n'a pas été bissextile alors qu'elle était divisible par 4 ?",
+      "choices": [
+        "1900",
+        "2000",
+        "1600",
+        "2024"
+      ],
+      "correct": 0,
+      "explication": "Une année séculaire n'est bissextile que si elle est divisible par 400 : c'est le cas de 2000, pas de 1900."
+    },
+    {
+      "q": "Combien de jours ont « disparu » en France en décembre 1582 lors du passage au calendrier grégorien ?",
+      "choices": [
+        "10 jours",
+        "1 jour",
+        "30 jours",
+        "3 jours"
+      ],
+      "correct": 0,
+      "explication": "Le 9 décembre fut suivi du 20 décembre ; en Italie, on passa du 4 au 15 octobre."
+    },
+    {
+      "q": "Combien de langues environ sont parlées dans le monde aujourd'hui ?",
+      "choices": [
+        "Environ 7 000",
+        "Environ 200",
+        "Environ 50 000",
+        "Environ 700"
+      ],
+      "correct": 0,
+      "explication": "Près de la moitié sont menacées de disparition."
+    },
+    {
+      "q": "Quel pays compte le plus de langues différentes ?",
+      "choices": [
+        "La Papouasie-Nouvelle-Guinée",
+        "L'Inde",
+        "La Chine",
+        "Le Nigeria"
+      ],
+      "correct": 0,
+      "explication": "On y parle plus de 800 langues pour environ 10 millions d'habitants."
+    },
+    {
+      "q": "Combien de pays compte l'ONU ?",
+      "choices": [
+        "193",
+        "150",
+        "210",
+        "175"
+      ],
+      "correct": 0,
+      "explication": "Le Vatican et la Palestine y ont un statut d'observateur."
+    },
+    {
+      "q": "Quel est le dernier pays à avoir rejoint l'ONU, en 2011 ?",
+      "choices": [
+        "Le Soudan du Sud",
+        "Le Monténégro",
+        "Le Kosovo",
+        "Le Timor oriental"
+      ],
+      "correct": 0,
+      "explication": "Le Kosovo n'en est pas membre ; le Monténégro l'a rejointe en 2006."
+    },
+    {
+      "q": "Combien de pays ont pour langue officielle le français ?",
+      "choices": [
+        "Une trentaine",
+        "5",
+        "Une soixantaine",
+        "100"
+      ],
+      "correct": 0,
+      "explication": "Le français est langue officielle dans 29 pays environ, dont 21 en Afrique."
+    },
+    {
+      "q": "Quelle est la ville francophone la plus peuplée du monde ?",
+      "choices": [
+        "Kinshasa",
+        "Paris",
+        "Montréal",
+        "Abidjan"
+      ],
+      "correct": 0,
+      "explication": "Kinshasa, en République démocratique du Congo, dépasse les 17 millions d'habitants."
+    },
+    {
+      "q": "Pourquoi le drapeau français est-il bleu, blanc et rouge ?",
+      "choices": [
+        "Le bleu et le rouge de Paris encadrent le blanc de la royauté",
+        "Ce sont les couleurs de Napoléon",
+        "Ce sont les couleurs des trois ordres",
+        "Elles symbolisent la mer, la neige et le sang"
+      ],
+      "correct": 0,
+      "explication": "La cocarde tricolore apparaît en juillet 1789, à l'initiative de La Fayette selon la tradition."
+    },
+    {
+      "q": "Quel est le seul pays dont le drapeau est d'une seule couleur, sans motif, entre 1977 et 2011 ?",
+      "choices": [
+        "La Libye",
+        "Le Qatar",
+        "L'Arabie saoudite",
+        "Le Yémen"
+      ],
+      "correct": 0,
+      "explication": "Le drapeau vert de Kadhafi a été remplacé après sa chute."
+    },
+    {
+      "q": "Combien d'étoiles figurent sur le drapeau des États-Unis ?",
+      "choices": [
+        "50",
+        "13",
+        "51",
+        "48"
+      ],
+      "correct": 0,
+      "explication": "Elles représentent les États ; les 13 bandes rappellent les colonies fondatrices."
+    },
+    {
+      "q": "Combien d'étoiles compte le drapeau européen, et pourquoi ce nombre ?",
+      "choices": [
+        "12, symbole de perfection et d'unité, sans rapport avec le nombre de pays",
+        "27, une par pays",
+        "12, une par pays fondateur",
+        "15, le nombre de pays en 1995"
+      ],
+      "correct": 0,
+      "explication": "Le nombre est resté fixe malgré les élargissements."
+    },
+    {
+      "q": "Combien de cases compte une grille de sudoku standard ?",
+      "choices": [
+        "81",
+        "64",
+        "100",
+        "49"
+      ],
+      "correct": 0,
+      "explication": "Neuf carrés de 3 × 3 ; il faut au moins 17 chiffres donnés pour qu'une grille ait une solution unique."
+    },
+    {
+      "q": "Quel est le nombre minimum de chiffres donnés pour qu'une grille de sudoku ait une solution unique ?",
+      "choices": [
+        "17",
+        "9",
+        "25",
+        "30"
+      ],
+      "correct": 0,
+      "explication": "Ce résultat a été démontré par ordinateur en 2012."
+    },
+    {
+      "q": "Pourquoi les claviers d'ordinateur français sont-ils en AZERTY ?",
+      "choices": [
+        "Ils reprennent la disposition des machines à écrire, pensée pour la langue française",
+        "Pour ralentir la frappe",
+        "C'est une loi de 1950",
+        "Pour éviter les fautes"
+      ],
+      "correct": 0,
+      "explication": "Le QWERTY américain a été conçu dans les années 1870 pour éviter que les tiges des machines s'emmêlent."
+    },
+    {
+      "q": "Pourquoi les feux de circulation sont-ils rouges pour l'arrêt ?",
+      "choices": [
+        "Le rouge se voit de loin et était déjà utilisé par les chemins de fer",
+        "Pour imiter le sang",
+        "Le rouge coûte moins cher",
+        "Par décision de l'ONU en 1950"
+      ],
+      "correct": 0,
+      "explication": "Le premier feu de circulation, à gaz, a été installé à Londres en 1868 et a explosé un mois plus tard."
+    },
+    {
+      "q": "Combien de temps faut-il environ pour qu'un chewing-gum se dégrade sur un trottoir ?",
+      "choices": [
+        "Environ 5 ans",
+        "Environ 1 mois",
+        "Environ 100 ans",
+        "Environ 1 an"
+      ],
+      "correct": 0,
+      "explication": "Paris dépense des millions d'euros par an pour en nettoyer les rues."
+    },
+    {
+      "q": "Combien de combinaisons différentes peut-on former avec seulement six briques Lego classiques de 2 × 4 ?",
+      "choices": [
+        "Plus de 915 millions",
+        "Environ 100",
+        "Environ 10 000",
+        "Environ 1 million"
+      ],
+      "correct": 0,
+      "explication": "Le calcul a été fait par un mathématicien danois en 2005 ; le nom Lego vient du danois « leg godt », « joue bien »."
+    },
+    {
+      "q": "Quelle ville a accueilli la première Exposition universelle, en 1851 ?",
+      "choices": [
+        "Londres",
+        "Paris",
+        "Vienne",
+        "Chicago"
+      ],
+      "correct": 0,
+      "explication": "Elle s'est tenue dans le Crystal Palace, un immense palais de verre et de fonte."
+    },
+    {
+      "q": "Combien de prix Nobel ont été décernés à Marie Curie ?",
+      "choices": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "correct": 0,
+      "explication": "Sa fille Irène Joliot-Curie a aussi reçu le prix Nobel de chimie en 1935, avec son mari."
+    },
+    {
+      "q": "Quelle famille compte le plus de prix Nobel ?",
+      "choices": [
+        "La famille Curie, avec 5 prix",
+        "La famille Bohr",
+        "La famille Bragg",
+        "La famille Einstein"
+      ],
+      "correct": 0,
+      "explication": "Pierre, Marie (deux fois), Irène et Frédéric ; le gendre de Marie, Henry Labouisse, a reçu au nom de l'Unicef le Nobel de la paix 1965."
+    },
+    {
+      "q": "Pourquoi le prix Nobel n'existe-t-il pas en mathématiques ?",
+      "choices": [
+        "Alfred Nobel ne l'avait pas prévu dans son testament, qui visait des disciplines « utiles à l'humanité »",
+        "Un mathématicien l'aurait vexé",
+        "Les mathématiques étaient déjà récompensées par l'Académie",
+        "Il a été supprimé en 1920"
+      ],
+      "correct": 0,
+      "explication": "La légende d'une rivalité amoureuse avec un mathématicien suédois n'est pas prouvée."
+    },
+    {
+      "q": "De quelle invention Alfred Nobel a-t-il tiré sa fortune ?",
+      "choices": [
+        "La dynamite",
+        "La poudre noire",
+        "Le télégraphe",
+        "Le moteur diesel"
+      ],
+      "correct": 0,
+      "explication": "Un journal ayant annoncé par erreur sa mort en le traitant de « marchand de la mort », il aurait voulu changer sa postérité."
+    },
+    {
+      "q": "Dans quelle ville est remis le prix Nobel de la paix ?",
+      "choices": [
+        "Oslo",
+        "Stockholm",
+        "Genève",
+        "Copenhague"
+      ],
+      "correct": 0,
+      "explication": "Les autres prix sont remis à Stockholm ; à l'époque de Nobel, la Norvège et la Suède étaient unies."
+    },
+    {
+      "q": "Combien de temps faut-il au cœur humain pour pomper l'équivalent de tout le sang du corps ?",
+      "choices": [
+        "Environ 1 minute",
+        "Environ 1 heure",
+        "Environ 10 secondes",
+        "Environ 1 jour"
+      ],
+      "correct": 0,
+      "explication": "Le corps contient environ 5 litres de sang chez l'adulte."
+    },
+    {
+      "q": "Combien de cheveux en moyenne une personne a-t-elle sur la tête ?",
+      "choices": [
+        "Environ 100 000 à 150 000",
+        "Environ 10 000",
+        "Environ 1 million",
+        "Environ 5 000"
+      ],
+      "correct": 0,
+      "explication": "On en perd naturellement 50 à 100 par jour."
+    },
+    {
+      "q": "Quelle est la date de naissance officielle du Web, jour où le CERN l'a mis dans le domaine public ?",
+      "choices": [
+        "Le 30 avril 1993",
+        "Le 1er janvier 2000",
+        "Le 4 juillet 1976",
+        "Le 12 mars 1989"
+      ],
+      "correct": 0,
+      "explication": "Le 12 mars 1989 est la date de la proposition initiale de Tim Berners-Lee."
+    },
+    {
+      "q": "Combien de mots environ contient le Petit Larousse ?",
+      "choices": [
+        "Environ 63 000",
+        "Environ 6 000",
+        "Environ 600 000",
+        "Environ 1 million"
+      ],
+      "correct": 0,
+      "explication": "Chaque année, une centaine de nouveaux mots y font leur entrée."
+    },
+    {
+      "q": "Quelle est la plus ancienne université du monde encore en activité, selon le Guinness ?",
+      "choices": [
+        "L'université Al Quaraouiyine de Fès",
+        "La Sorbonne",
+        "Oxford",
+        "Bologne"
+      ],
+      "correct": 0,
+      "explication": "Elle a été fondée en 859 par une femme, Fatima al-Fihri."
+    },
+    {
+      "q": "Combien de temps faudrait-il pour voir toutes les œuvres exposées au Louvre, en passant 30 secondes devant chacune, jour et nuit ?",
+      "choices": [
+        "Environ 12 jours",
+        "Environ 1 journée",
+        "Environ 1 an",
+        "Environ 3 mois"
+      ],
+      "correct": 0,
+      "explication": "Le musée expose environ 35 000 œuvres, sur plus de 600 000 en collection."
+    },
+    {
+      "q": "Quelle œuvre a été volée au Louvre en 1911, avant d'être retrouvée deux ans plus tard à Florence ?",
+      "choices": [
+        "La Joconde",
+        "La Vénus de Milo",
+        "Le Radeau de la Méduse",
+        "La Liberté guidant le peuple"
+      ],
+      "correct": 0,
+      "explication": "Le voleur, Vincenzo Peruggia, était un vitrier italien qui avait travaillé au Louvre."
+    },
+    {
+      "q": "Quel est le musée le plus visité au monde ?",
+      "choices": [
+        "Le Louvre",
+        "Le British Museum",
+        "Le Metropolitan Museum",
+        "Les musées du Vatican"
+      ],
+      "correct": 0,
+      "explication": "Il accueille près de 9 millions de visiteurs par an."
+    },
+    {
+      "q": "Quel événement spectaculaire a frappé la galerie d'Apollon du Louvre en octobre 2025 ?",
+      "choices": [
+        "Un vol de bijoux de la Couronne en quelques minutes",
+        "Un incendie",
+        "Une inondation",
+        "Une manifestation"
+      ],
+      "correct": 0,
+      "explication": "Les voleurs ont utilisé un monte-charge pour atteindre une fenêtre et ont emporté plusieurs joyaux."
+    },
+    {
+      "q": "Pourquoi la statue de la Liberté est-elle verte ?",
+      "choices": [
+        "Le cuivre s'est oxydé au contact de l'air et de l'eau salée",
+        "Elle a été peinte en vert en 1900",
+        "Elle est en bronze vert",
+        "À cause des algues"
+      ],
+      "correct": 0,
+      "explication": "À son inauguration, en 1886, elle avait la couleur brune du cuivre."
+    },
+    {
+      "q": "Quel est le monument le plus visité de France ?",
+      "choices": [
+        "La cathédrale Notre-Dame de Paris",
+        "La tour Eiffel",
+        "Le château de Versailles",
+        "Le Mont-Saint-Michel"
+      ],
+      "correct": 0,
+      "explication": "Avant l'incendie de 2019, elle accueillait 12 à 14 millions de visiteurs par an."
+    },
+    {
+      "q": "Combien de pièces compte le château de Versailles ?",
+      "choices": [
+        "Environ 2 300",
+        "Environ 100",
+        "Environ 700",
+        "Environ 10 000"
+      ],
+      "correct": 0,
+      "explication": "La galerie des Glaces compte 357 miroirs."
+    },
+    {
+      "q": "Combien de miroirs ornent la galerie des Glaces du château de Versailles ?",
+      "choices": [
+        "357",
+        "50",
+        "1 000",
+        "17"
+      ],
+      "correct": 0,
+      "explication": "Le traité de Versailles y a été signé le 28 juin 1919."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le château de Chambord comporte un escalier à double révolution, où deux personnes peuvent monter sans se croiser.",
+      "correct": true,
+      "explication": "Sa conception est souvent attribuée à Léonard de Vinci, qui vivait alors en France."
+    },
+    {
       "q": "Quel est le seul pays au monde dont le drapeau n'est ni rectangulaire ni carré ?",
       "choices": [
         "Le Népal",

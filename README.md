@@ -9,7 +9,7 @@ Plateforme de soirée jeux façon **Jackbox Party Pack**, auto-hébergeable : un
 (TV/vidéoprojecteur) + les joueurs qui répondent/votent/dessinent depuis leur téléphone.
 L'hôte compose une **playlist de mini-jeux** au lancement, le score est cumulé sur toute la soirée.
 
-## Les 8 mini-jeux
+## Les 9 mini-jeux
 
 - **🗯️ Quiplash** — se joue en 2 temps :
   1. **Réponses (en parallèle)** : chaque joueur reçoit en privé son propre lot de prompts
@@ -79,8 +79,11 @@ L'hôte compose une **playlist de mini-jeux** au lancement, le score est cumulé
   fonctionnent tels quels. Exemple de chaque type : paquet *Méli-mélo (tous les types)*. La bonne
   réponse n'est jamais envoyée aux téléphones avant la révélation.
 
-  **Thèmes fournis** : 35 paquets (≈ 2 650 questions), dont un pour rire : *🤪 Insolite : vrai
-  ou faux ?* (une centaine de faits étonnants et d'idées reçues).
+  **Thèmes fournis** : 37 paquets (≈ 4 850 questions, **au moins 100 par thème** dont 40 🔥
+  difficiles), dont *🏰 Disney & Pixar*, *🍿 Films cultes* et un pour rire : *🤪 Insolite : vrai
+  ou faux ?*. Les nouvelles questions restent en QCM / vrai-faux mais varient les angles :
+  anecdotes, coulisses, dates et chiffres (histoire d'un groupe, d'un livre, d'un tournage…)
+  plutôt que « quel est le titre / qui est l'auteur ».
   **Avis sur les questions** (option de l'hôte au lancement, désactivée par défaut) : pendant la
   correction, chaque téléphone propose 👍 *Bonne* / 👎 *À revoir* ; le compteur s'affiche sur la TV
   et les avis cumulés apparaissent dans `/admin` (questions les plus contestées en premier). L'ordre des réponses d'un QCM est **mélangé à chaque
@@ -94,8 +97,8 @@ L'hôte compose une **playlist de mini-jeux** au lancement, le score est cumulé
   et le podium affichent les ex aequo.
 
   Chronos configurables séparément pour le choix des thèmes préférés, la désignation du thème,
-  et chaque question. 32 thèmes fournis (cinéma, histoire, sport, sciences, mythologie, jeux
-  vidéo, etc.), chacun avec quelques questions de départ à compléter via `/admin` — le format
+  et chaque question. 37 thèmes fournis (cinéma, histoire, sport, sciences, mythologie, jeux
+  vidéo, etc.), à compléter ou enrichir via `/admin` — le format
   est inchangé, une IA peut générer un lot de questions à coller directement dans le paquet
   JSON du thème.
   Chrono configurable par question.
@@ -140,6 +143,18 @@ L'hôte compose une **playlist de mini-jeux** au lancement, le score est cumulé
   tour) complète le trou avec une carte blanche depuis sa main ; le juge découvre les
   combinaisons anonymement et choisit la plus drôle, qui remporte la manche. Le rôle de juge
   tourne à chaque manche. Chrono configurable (temps pour choisir sa carte / temps du juge).
+- **💰 La Cagnotte** — quiz éliminatoire à tour de rôle (3 joueurs minimum, questions des
+  paquets Quiz Duel en QCM / vrai-faux, niveau Facile / Mixte / Difficile) :
+  1. **Chaîne** : chacun répond à son tour, sous un chrono de manche. Chaque bonne réponse
+     fait monter l'échelle (20 → 50 → 100 → … → 1 000) ; une erreur ou un temps dépassé fait
+     tout retomber à zéro. Avant de répondre, le joueur peut **mettre à l'abri** la valeur
+     atteinte : elle part dans la cagnotte et lui rapporte autant de points.
+  2. **Vote** : à la fin de la manche, chacun vote pour écarter un joueur. Égalité ou aucun
+     vote : le joueur le moins efficace de la manche part. Le meilleur de la manche commence la
+     suivante, avec un chrono un peu plus court à chaque fois.
+  3. **Duel final** à deux : questions en alternance (5 chacun par défaut, puis mort subite),
+     +100 par bonne réponse, et le vainqueur empoche toute la cagnotte.
+  Réglages : durée de la première manche, temps par réponse, temps de vote, questions du duel.
 
 Podium animé + confettis à la fin de soirée. 2 à 10 joueurs selon les jeux choisis.
 
@@ -485,7 +500,7 @@ fichiers à la main (ou scripter un import en masse), chaque jeu lit tous les fi
 |---|---|---|
 | Quiplash | `server/content/quiplash/` | `{ "name": "...", "prompts": ["...", ...] }` |
 | Undercover | `server/content/undercover/` | `{ "name": "...", "pairs": [["MotCivil","MotImposteur"], ...] }` |
-| Quiz Duel | `server/content/quizduel/` | `{ "name": "...", "icon": "🎬", "questions": [{ "q": "...", "choices": ["a","b","c","d"], "correct": 0, "explication": "..." }] }` (aussi `{ "type": "vrai_faux", "q": "...", "correct": true }`) — **chaque fichier = un thème jouable**, 35 fournis ; `tests/test_quizduel_contenu.js` vérifie qu'ils sont bien formés |
+| Quiz Duel (et La Cagnotte) | `server/content/quizduel/` | `{ "name": "...", "icon": "🎬", "questions": [{ "q": "...", "choices": ["a","b","c","d"], "correct": 0, "explication": "..." }] }` (aussi `{ "type": "vrai_faux", "q": "...", "correct": true }`) — **chaque fichier = un thème jouable**, 37 fournis ; `tests/test_quizduel_contenu.js` vérifie qu'ils sont bien formés |
 | Tête en l'air | `server/content/headsup/` | `{ "name": "...", "names": ["...", ...] }` |
 | Time's Up | `server/content/timesup/` (+ les paquets `headsup/`) | `{ "name": "...", "cards": [{ "word": "Climatisation", "forbidden": ["refroidir", "ventiler"] }, ...] }` |
 | Dessine & Passe | `server/content/drawchain/` | `{ "name": "...", "words": ["...", ...] }` |

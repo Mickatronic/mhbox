@@ -145,7 +145,7 @@ socket.on('game:activate', (data) => {
   document.body.classList.add('hv-ingame');
   ({ quiplash: pQuiplashActivate, undercover: pUndercoverActivate, quizduel: pQuizduelActivate,
      headsup: pHeadsupActivate, drawchain: pDrawchainActivate, dixit: pDixitActivate,
-     timesup: pTimesupActivate, blancmanger: pBlancmangerActivate }[data.type] || (() => {}))(data);
+     timesup: pTimesupActivate, blancmanger: pBlancmangerActivate, cagnotte: pCagnotteActivate }[data.type] || (() => {}))(data);
 });
 socket.on('game:privateData', (data) => {
   ({ quiplash: pQuiplashPrivate, undercover: pUndercoverPrivate, headsup: pHeadsupPrivate,
@@ -157,7 +157,7 @@ socket.on('game:update', (data) => {
 });
 socket.on('game:reveal', (data) => {
   ({ quiplash: pQuiplashReveal, undercover: pUndercoverReveal, quizduel: pQuizduelReveal,
-     dixit: pDixitReveal, blancmanger: pBlancmangerReveal }[data.type] || (() => {}))(data);
+     dixit: pDixitReveal, blancmanger: pBlancmangerReveal, cagnotte: pCagnotteReveal }[data.type] || (() => {}))(data);
 });
 
 // ============================================================
@@ -339,6 +339,124 @@ function pUndercoverReveal(data) {
   renderWaiting(data.gameOver
     ? (data.winner === 'civilians' ? '🏆 Les civils ont gagné !' : '🕵️ Les imposteurs ont gagné !')
     : (stillIn ? 'Manche suivante, regarde l\'écran !' : 'Tu as été éliminé(e), continue de regarder le jeu !'), '👀');
+}
+
+// ============================================================
+// LA CAGNOTTE — sur le téléphone : répondre à son tour, mettre à l'abri, voter
+// ============================================================
+const P_LOGO = '<div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>';
+let pcgTicker = null;
+let pcgVotedRound = null;
+let pcgLastKey = '';
+function pcgTick() {
+  clearInterval(pcgTicker);
+  const tick = () => {
+    const els = document.querySelectorAll('[data-cg-deadline]');
+    if (!els.length) { clearInterval(pcgTicker); return; }
+    els.forEach(el => {
+      const left = Math.max(0, Math.ceil((Number(el.dataset.cgDeadline) - Date.now()) / 1000));
+      el.textContent = `${left}s`;
+      el.classList.toggle('low', left <= 5);
+    });
+  };
+  tick();
+  pcgTicker = setInterval(tick, 250);
+}
+function pcgChoices(data, mine) {
+  const fb = data.feedback;
+  return `<div class="qz-choices">${data.choices.map((c, i) => {
+    let cls = '';
+    if (fb) cls = i === fb.correct ? 'is-right' : i === fb.choice ? 'is-wrong' : 'is-dim';
+    else if (!mine) cls = 'disabled';
+    return `<div class="answer-card ${cls}" data-cg-choice="${i}"><span class="qz-letter">${'ABCD'[i] || i + 1}</span><span class="qz-txt">${escAttr(c)}</span></div>`;
+  }).join('')}</div>`;
+}
+function pCagnotteActivate(data) {
+  clearInterval(pcgTicker);
+  const alive = (data.alive || data.finalists || []).some(p => p.id === myId);
+  if (data.phase === 'chain' || data.phase === 'final') {
+    const mine = data.activeId === myId && !data.feedback;
+    const fb = data.feedback;
+    const top = data.phase === 'chain'
+      ? `<p class="hint">Chaîne : <b>${data.step ? data.ladder[data.step - 1] : 0}</b> · À l'abri : <b>${data.banked}</b> / ${data.max} 🪙 · <span data-cg-deadline="${data.roundEndsAt}"></span> de manche</p>`
+      : `<p class="hint">⚔️ Duel final · ${data.finalists.map(f => `${escAttr(f.name)} ${f.score}`).join(' – ')}</p>`;
+    const status = fb
+      ? `<p class="cg-fb ${fb.ok ? 'ok' : 'ko'}">${fb.ok ? '✅' : '❌'} ${fb.id === myId ? 'Toi' : escAttr(fb.name)} : ${fb.ok ? 'bonne réponse !' : fb.timeout ? 'trop tard…' : 'raté…'}</p>`
+      : data.bankedNow ? `<p class="cg-fb bank">🔐 ${data.bankedNow.id === myId ? 'Tu as' : escAttr(data.bankedNow.name) + ' a'} mis ${data.bankedNow.amount} 🪙 à l'abri</p>`
+      : mine ? `<p class="cg-fb">🎯 À toi ! <span data-cg-deadline="${data.turnDeadline}"></span></p>`
+      : `<p class="cg-fb">${alive ? '' : '👀 Tu regardes la partie · '}Au tour de <b>${escAttr(data.activeName)}</b></p>`;
+    const canBank = mine && data.phase === 'chain' && data.step > 0;
+    app.innerHTML = `${P_LOGO}
+      <div class="card">
+        ${top}
+        ${status}
+        ${canBank ? `<button class="yellow cg-bank-btn" id="cgBank">🔐 Mettre à l'abri ${data.ladder[data.step - 1]} 🪙</button>` : ''}
+        <p style="font-size:1.1rem;font-weight:700">${escAttr(data.question)}</p>
+        ${pcgChoices(data, mine)}
+      </div>`;
+    if (mine) {
+      let sent = false;
+      document.querySelectorAll('[data-cg-choice]').forEach(el => {
+        el.onclick = () => {
+          if (sent) return;
+          sent = true;
+          el.classList.add('chosen');
+          document.querySelectorAll('[data-cg-choice]').forEach(o => o !== el && o.classList.add('disabled'));
+          const b = document.getElementById('cgBank'); if (b) b.disabled = true;
+          playerAction('answer', { choice: Number(el.dataset.cgChoice) });
+        };
+      });
+      const b = document.getElementById('cgBank');
+      if (b) b.onclick = () => { if (!sent) { b.disabled = true; playerAction('bank'); } };
+    }
+    // Même question réaffichée (correction, mise à l'abri) : pas de nouvelle animation d'entrée.
+    const key = `${data.phase}|${data.round || ''}|${data.question}`;
+    if (key === pcgLastKey) app.querySelectorAll('.card, .logo').forEach(el => { el.style.animation = 'none'; });
+    pcgLastKey = key;
+    pcgTick();
+  } else if (data.phase === 'roundEnd') {
+    const me = (data.stats || []).find(s => s.id === myId);
+    renderWaiting(me
+      ? `Fin de la manche !<br><small>Toi : ✅ ${me.correct} · ❌ ${me.wrong} · 🔐 ${me.banked} 🪙</small><br><small>Prépare-toi à voter…</small>`
+      : `Fin de la manche ! ${data.banked} 🪙 mis à l'abri.`, '⏱️');
+  } else if (data.phase === 'vote') {
+    const canVote = data.candidates.some(c => c.id === myId) && pcgVotedRound !== data.round;
+    if (!canVote) { renderWaiting(data.candidates.some(c => c.id === myId) ? 'Vote envoyé ! En attente des autres…' : 'Les joueurs votent…', '🗳️'); return; }
+    app.innerHTML = `${P_LOGO}
+      <div class="card">
+        <p style="font-size:1.2rem">🗳️ Qui doit quitter la partie ?</p>
+        <p class="hint"><span data-cg-deadline="${data.deadline}"></span> pour voter</p>
+        <div id="cgOpts"></div>
+      </div>`;
+    const wrap = document.getElementById('cgOpts');
+    data.candidates.filter(c => c.id !== myId).forEach(c => {
+      const st = (data.stats || []).find(s => s.id === c.id);
+      const div = document.createElement('div');
+      div.className = 'answer-card';
+      div.style.margin = '10px auto'; div.style.maxWidth = '100%';
+      div.innerHTML = `<b>${escAttr(c.name)}</b>${st ? `<small style="display:block;opacity:.75">✅ ${st.correct} · ❌ ${st.wrong} · 🔐 ${st.banked}</small>` : ''}`;
+      div.onclick = () => {
+        if (pcgVotedRound === data.round) return;
+        pcgVotedRound = data.round;
+        div.classList.add('chosen');
+        playerAction('vote', { target: c.id });
+        setTimeout(() => renderWaiting('Vote envoyé ! En attente des autres…', '🗳️'), 300);
+      };
+      wrap.appendChild(div);
+    });
+    pcgTick();
+  } else if (data.phase === 'eliminated') {
+    if (data.out.id === myId) renderWaiting('👋 Les autres t\'ont écarté(e)…<br><small>Reste là : tu peux suivre la fin de la partie.</small>', '😢');
+    else if (alive) renderWaiting(data.finalNext ? `${escAttr(data.out.name)} quitte la partie.<br><b>Tu es en finale !</b> ⚔️` : `${escAttr(data.out.name)} quitte la partie. Tu restes en lice !`, data.finalNext ? '⚔️' : '💪');
+    else renderWaiting(`${escAttr(data.out.name)} quitte la partie.`, '👀');
+  }
+}
+function pCagnotteReveal(data) {
+  if (data.phase !== 'end') return;
+  clearInterval(pcgTicker);
+  const win = data.winner && data.winner.id === myId;
+  const potTxt = data.pot > 0 ? `la cagnotte : ${data.pot} 🪙` : 'le duel final';
+  renderWaiting(win ? `🏆 Tu remportes ${potTxt} !` : data.winner ? `${escAttr(data.winner.name)} remporte ${potTxt}.` : 'Partie terminée !', win ? '🏆' : '👏');
 }
 
 // ============================================================

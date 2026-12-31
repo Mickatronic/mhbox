@@ -284,6 +284,427 @@
       "explication": "Jeune, le tournesol suit le soleil d'est en ouest ; une fois en fleur, il reste tourné vers l'est."
     },
     {
+      "q": "Combien de cœurs possède une pieuvre ?",
+      "choices": [
+        "3",
+        "1",
+        "2",
+        "8"
+      ],
+      "correct": 0,
+      "explication": "Deux cœurs irriguent les branchies, le troisième le reste du corps ; son sang est bleu."
+    },
+    {
+      "q": "Pourquoi le sang de la pieuvre est-il bleu ?",
+      "choices": [
+        "Il contient de l'hémocyanine, à base de cuivre",
+        "Il contient du fer",
+        "Il contient de l'encre",
+        "À cause de l'eau froide"
+      ],
+      "correct": 0,
+      "explication": "Le sang humain est rouge grâce à l'hémoglobine, à base de fer."
+    },
+    {
+      "q": "Combien de temps un paresseux met-il environ pour digérer un repas ?",
+      "choices": [
+        "Jusqu'à un mois",
+        "Une heure",
+        "Un jour",
+        "Un an"
+      ],
+      "correct": 0,
+      "explication": "Il ne descend de son arbre qu'environ une fois par semaine pour faire ses besoins."
+    },
+    {
+      "q": "Combien d'heures par jour dort un koala ?",
+      "choices": [
+        "Jusqu'à 20 heures",
+        "Environ 8 heures",
+        "Environ 2 heures",
+        "Environ 12 heures"
+      ],
+      "correct": 0,
+      "explication": "Les feuilles d'eucalyptus qu'il mange sont très pauvres en énergie et toxiques."
+    },
+    {
+      "q": "Pourquoi les zèbres ont-ils des rayures, selon les études les plus récentes ?",
+      "choices": [
+        "Elles repousseraient les mouches piqueuses",
+        "Pour se cacher dans les herbes hautes",
+        "Pour attirer les femelles",
+        "Pour se tenir chaud"
+      ],
+      "correct": 0,
+      "explication": "Des chercheurs ont habillé des chevaux de manteaux rayés : les taons s'y posaient beaucoup moins."
+    },
+    {
+      "q": "De quelle couleur est la peau d'un ours polaire sous sa fourrure ?",
+      "choices": [
+        "Noire",
+        "Blanche",
+        "Rose",
+        "Grise"
+      ],
+      "correct": 0,
+      "explication": "Ses poils sont en réalité transparents et creux ; ils paraissent blancs en diffusant la lumière."
+    },
+    {
+      "q": "Quel est l'animal le plus rapide du monde, en piqué ?",
+      "choices": [
+        "Le faucon pèlerin",
+        "L'aigle royal",
+        "Le guépard",
+        "Le martinet"
+      ],
+      "correct": 0,
+      "explication": "Il dépasse 300 km/h lorsqu'il plonge sur ses proies."
+    },
+    {
+      "q": "Combien de temps une baleine bleue peut-elle retenir sa respiration ?",
+      "choices": [
+        "Environ 30 minutes à 1 heure",
+        "Environ 1 minute",
+        "Environ 5 heures",
+        "Environ 1 jour"
+      ],
+      "correct": 0,
+      "explication": "La baleine à bec de Cuvier détient le record des mammifères, avec plus de 3 heures."
+    },
+    {
+      "q": "Combien pèse le cœur d'une baleine bleue ?",
+      "choices": [
+        "Environ 180 kg",
+        "Environ 5 kg",
+        "Environ 2 tonnes",
+        "Environ 30 kg"
+      ],
+      "correct": 0,
+      "explication": "Il a la taille d'une petite voiture ; on peut entendre ses battements à 3 km."
+    },
+    {
+      "q": "Quel est le plus grand animal ayant jamais existé ?",
+      "choices": [
+        "La baleine bleue",
+        "Le diplodocus",
+        "Le mégalodon",
+        "L'argentinosaure"
+      ],
+      "correct": 0,
+      "explication": "Elle peut dépasser 30 mètres et 150 tonnes."
+    },
+    {
+      "q": "Comment les éléphants communiquent-ils à plusieurs kilomètres de distance ?",
+      "choices": [
+        "Par des infrasons, trop graves pour nos oreilles",
+        "Par des cris très aigus",
+        "Par le tambourinement de leurs pattes uniquement",
+        "Par des signaux de trompe"
+      ],
+      "correct": 0,
+      "explication": "Ils perçoivent aussi les vibrations du sol avec leurs pattes."
+    },
+    {
+      "q": "Combien de temps dure la gestation d'une éléphante ?",
+      "choices": [
+        "Environ 22 mois",
+        "Environ 9 mois",
+        "Environ 6 mois",
+        "Environ 3 ans"
+      ],
+      "correct": 0,
+      "explication": "C'est la plus longue gestation des mammifères terrestres."
+    },
+    {
+      "q": "Pourquoi les éléphants battent-ils des oreilles ?",
+      "choices": [
+        "Pour se rafraîchir, grâce aux vaisseaux sanguins des oreilles",
+        "Pour chasser les oiseaux",
+        "Pour mieux entendre",
+        "Pour impressionner les lions"
+      ],
+      "correct": 0,
+      "explication": "Les éléphants d'Afrique ont des oreilles en forme de continent africain, plus grandes que celles d'Asie."
+    },
+    {
+      "q": "Quel oiseau peut voler en arrière ?",
+      "choices": [
+        "Le colibri",
+        "Le martinet",
+        "L'hirondelle",
+        "Le moineau"
+      ],
+      "correct": 0,
+      "explication": "Son cœur peut battre plus de 1 200 fois par minute en vol."
+    },
+    {
+      "q": "Quel oiseau migrateur parcourt la plus longue distance chaque année ?",
+      "choices": [
+        "La sterne arctique",
+        "L'albatros",
+        "L'hirondelle",
+        "La cigogne"
+      ],
+      "correct": 0,
+      "explication": "Elle voyage de l'Arctique à l'Antarctique et retour, soit plus de 70 000 km par an."
+    },
+    {
+      "q": "Combien de temps un martinet peut-il rester en vol sans se poser ?",
+      "choices": [
+        "Jusqu'à 10 mois",
+        "Une journée",
+        "Une semaine",
+        "Un mois"
+      ],
+      "correct": 0,
+      "explication": "Il mange, boit et dort en vol ; une étude suédoise l'a prouvé en 2016."
+    },
+    {
+      "q": "Pourquoi les flamants roses se tiennent-ils souvent sur une patte ?",
+      "choices": [
+        "Pour limiter la perte de chaleur et économiser de l'énergie",
+        "Parce qu'ils ont mal à l'autre patte",
+        "Pour mieux pêcher",
+        "Pour attirer un partenaire"
+      ],
+      "correct": 0,
+      "explication": "Ce serait même pour eux une position de repos naturellement stable."
+    },
+    {
+      "q": "Quel animal est capable de régénérer presque entièrement son cœur ou ses membres ?",
+      "choices": [
+        "L'axolotl",
+        "La grenouille",
+        "Le lézard",
+        "Le crabe"
+      ],
+      "correct": 0,
+      "explication": "Cette salamandre mexicaine est étudiée par les chercheurs en médecine régénérative."
+    },
+    {
+      "q": "Quel petit animal peut survivre au vide spatial et à des températures extrêmes ?",
+      "choices": [
+        "Le tardigrade",
+        "La fourmi",
+        "Le cafard",
+        "La puce"
+      ],
+      "correct": 0,
+      "explication": "Surnommé « ourson d'eau », il mesure moins d'un millimètre."
+    },
+    {
+      "q": "Combien de fourmis environ vivent sur Terre, selon une étude de 2022 ?",
+      "choices": [
+        "Environ 20 millions de milliards",
+        "Environ 1 milliard",
+        "Environ 1 000 milliards",
+        "Environ 10 millions"
+      ],
+      "correct": 0,
+      "explication": "Leur masse dépasserait celle de tous les oiseaux et mammifères sauvages réunis."
+    },
+    {
+      "q": "Combien de fois son poids une fourmi peut-elle porter ?",
+      "choices": [
+        "Jusqu'à 50 fois son poids",
+        "2 fois",
+        "1 000 fois",
+        "Son propre poids"
+      ],
+      "correct": 0,
+      "explication": "Certaines fourmis tisserandes peuvent soulever jusqu'à 100 fois leur poids."
+    },
+    {
+      "q": "Comment les abeilles indiquent-elles à leurs sœurs où trouver des fleurs ?",
+      "choices": [
+        "Par une danse en forme de huit",
+        "Par des odeurs uniquement",
+        "Par des bourdonnements",
+        "Elles ne communiquent pas"
+      ],
+      "correct": 0,
+      "explication": "Karl von Frisch a reçu le prix Nobel en 1973 pour avoir décrypté cette danse."
+    },
+    {
+      "q": "Pourquoi les lucioles brillent-elles ?",
+      "choices": [
+        "Pour attirer un partenaire, grâce à une réaction chimique",
+        "À cause de la lune",
+        "Pour effrayer les prédateurs uniquement",
+        "Pour se réchauffer"
+      ],
+      "correct": 0,
+      "explication": "Ce phénomène, la bioluminescence, produit une lumière presque sans chaleur."
+    },
+    {
+      "q": "Quel animal a les empreintes digitales les plus proches de celles de l'humain ?",
+      "choices": [
+        "Le koala",
+        "Le chimpanzé",
+        "Le gorille",
+        "L'orang-outan"
+      ],
+      "correct": 0,
+      "explication": "Elles sont si semblables qu'elles pourraient tromper des enquêteurs."
+    },
+    {
+      "q": "Quel animal voit les couleurs avec 12 à 16 types de cellules photoréceptrices, contre 3 chez l'humain ?",
+      "choices": [
+        "La crevette-mante",
+        "L'aigle",
+        "Le chat",
+        "L'abeille"
+      ],
+      "correct": 0,
+      "explication": "Elle donne aussi des coups de « marteau » à la vitesse d'une balle de calibre 22."
+    },
+    {
+      "q": "Quel arbre est le plus haut du monde connu ?",
+      "choices": [
+        "Un séquoia à feuilles d'if surnommé Hyperion",
+        "Un baobab",
+        "Un eucalyptus d'Australie",
+        "Un chêne"
+      ],
+      "correct": 0,
+      "explication": "Il mesure environ 116 mètres ; son emplacement exact en Californie est tenu secret."
+    },
+    {
+      "q": "Quel est l'organisme vivant le plus étendu du monde ?",
+      "choices": [
+        "Un champignon armillaire en Oregon",
+        "Une baleine bleue",
+        "Une forêt de bambous",
+        "Une colonie de fourmis"
+      ],
+      "correct": 0,
+      "explication": "Il s'étend sur environ 9 km² sous terre et aurait plusieurs milliers d'années."
+    },
+    {
+      "q": "Quel arbre peut stocker plus de 100 000 litres d'eau dans son tronc ?",
+      "choices": [
+        "Le baobab",
+        "Le chêne-liège",
+        "Le palmier",
+        "Le séquoia"
+      ],
+      "correct": 0,
+      "explication": "On le surnomme « l'arbre à l'envers », car ses branches ressemblent à des racines."
+    },
+    {
+      "q": "Combien de temps faut-il à un chêne pour produire ses premiers glands ?",
+      "choices": [
+        "Environ 40 ans",
+        "1 an",
+        "5 ans",
+        "200 ans"
+      ],
+      "correct": 0,
+      "explication": "Un chêne peut vivre plus de 1 000 ans."
+    },
+    {
+      "q": "Quelle fleur sent la viande en décomposition pour attirer les mouches ?",
+      "choices": [
+        "L'arum titan",
+        "La rose",
+        "La violette",
+        "Le lys"
+      ],
+      "correct": 0,
+      "explication": "Elle ne fleurit que tous les quelques années, pendant deux ou trois jours seulement."
+    },
+    {
+      "q": "Quelle plante est la plus rapide à pousser au monde ?",
+      "choices": [
+        "Certains bambous",
+        "Le chêne",
+        "Le pissenlit",
+        "Le cactus"
+      ],
+      "correct": 0,
+      "explication": "Certaines espèces poussent de près d'un mètre par jour."
+    },
+    {
+      "q": "Pourquoi les tournesols jeunes suivent-ils la course du Soleil ?",
+      "choices": [
+        "Leur tige pousse plus vite du côté ombragé, ce qui les fait tourner",
+        "Leurs fleurs ont des yeux",
+        "Le vent les fait tourner",
+        "C'est une légende"
+      ],
+      "correct": 0,
+      "explication": "Une fois adultes, ils restent tournés vers l'est."
+    },
+    {
+      "q": "Quelle plante carnivore referme ses feuilles en piège en moins d'une seconde ?",
+      "choices": [
+        "La dionée attrape-mouche",
+        "Le népenthès",
+        "La sarracénie",
+        "Le droséra"
+      ],
+      "correct": 0,
+      "explication": "Le piège ne se referme que si un poil sensible est touché deux fois en moins de 20 secondes."
+    },
+    {
+      "q": "Pourquoi les feuilles des arbres changent-elles de couleur en automne ?",
+      "choices": [
+        "La chlorophylle verte disparaît et laisse apparaître d'autres pigments",
+        "Elles gèlent",
+        "Elles sont malades",
+        "Le soleil les brûle"
+      ],
+      "correct": 0,
+      "explication": "Le rouge vient d'anthocyanes produites lors des journées ensoleillées et des nuits froides."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Les tomates sont des fruits, au sens botanique.",
+      "correct": true,
+      "explication": "En 1893, la Cour suprême américaine les a pourtant classées parmi les légumes pour des raisons fiscales."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "La banane pousse sur un arbre.",
+      "correct": false,
+      "explication": "Le bananier est une herbe géante, sans véritable tronc ligneux."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Les arbres d'une forêt peuvent échanger des nutriments par un réseau de champignons souterrains.",
+      "correct": true,
+      "explication": "Ce réseau, appelé mycorhizien, est parfois surnommé le « wood wide web »."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Les chats ne peuvent pas sentir le goût sucré.",
+      "correct": true,
+      "explication": "Il leur manque un gène fonctionnel pour ce récepteur, ce qui est logique pour un carnivore strict."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Les poissons rouges ont une mémoire de seulement trois secondes.",
+      "correct": false,
+      "explication": "Des expériences montrent qu'ils peuvent retenir des informations pendant des mois."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Les vers de terre ont cinq paires de « cœurs ».",
+      "correct": true,
+      "explication": "Ce sont des vaisseaux qui pompent le sang, appelés arcs aortiques."
+    },
+    {
+      "q": "Quel âge environ a Jonathan, tortue géante des Seychelles considérée comme le plus vieil animal terrestre vivant connu ?",
+      "choices": [
+        "Plus de 190 ans",
+        "Environ 50 ans",
+        "Environ 100 ans",
+        "Plus de 500 ans"
+      ],
+      "correct": 0,
+      "explication": "Il vit sur l'île de Sainte-Hélène et serait né vers 1832."
+    },
+    {
       "q": "Quel est le plus grand animal ayant jamais vécu sur Terre ?",
       "choices": [
         "La baleine bleue",

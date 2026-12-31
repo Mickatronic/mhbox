@@ -172,6 +172,520 @@
       "explication": "Les fibres nerveuses se croisent : l'hémisphère gauche commande la moitié droite du corps, et inversement."
     },
     {
+      "q": "Combien pèse en moyenne un cerveau humain adulte ?",
+      "choices": [
+        "Environ 1,4 kg",
+        "Environ 400 g",
+        "Environ 3 kg",
+        "Environ 800 g"
+      ],
+      "correct": 0,
+      "explication": "Il représente environ 2 % de la masse du corps mais consomme environ 20 % de son énergie."
+    },
+    {
+      "q": "Quelle part de l'énergie du corps le cerveau consomme-t-il au repos ?",
+      "choices": [
+        "Environ 20 %",
+        "Environ 2 %",
+        "Environ 50 %",
+        "Environ 5 %"
+      ],
+      "correct": 0,
+      "explication": "Il fonctionne en permanence, même pendant le sommeil."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Nous n'utilisons que 10 % de notre cerveau.",
+      "correct": false,
+      "explication": "L'imagerie montre que toutes les régions du cerveau sont actives au cours d'une journée."
+    },
+    {
+      "q": "Quelle partie du cerveau joue un rôle clé dans la formation des souvenirs ?",
+      "choices": [
+        "L'hippocampe",
+        "Le cervelet",
+        "Le bulbe rachidien",
+        "L'hypophyse"
+      ],
+      "correct": 0,
+      "explication": "Sa forme rappelle celle de l'animal marin, d'où son nom."
+    },
+    {
+      "q": "Quelle partie du cerveau coordonne l'équilibre et les mouvements fins ?",
+      "choices": [
+        "Le cervelet",
+        "L'hippocampe",
+        "Le thalamus",
+        "L'amygdale"
+      ],
+      "correct": 0,
+      "explication": "L'alcool perturbe particulièrement son fonctionnement, d'où la démarche titubante."
+    },
+    {
+      "q": "Quelle petite structure du cerveau est au cœur de la peur et des émotions ?",
+      "choices": [
+        "L'amygdale",
+        "L'hippocampe",
+        "Le cervelet",
+        "Le corps calleux"
+      ],
+      "correct": 0,
+      "explication": "Elle a la forme d'une amande, d'où son nom grec."
+    },
+    {
+      "q": "Quel faisceau de fibres relie les deux hémisphères du cerveau ?",
+      "choices": [
+        "Le corps calleux",
+        "Le cervelet",
+        "Le tronc cérébral",
+        "La moelle épinière"
+      ],
+      "correct": 0,
+      "explication": "Il compte environ 200 millions de fibres nerveuses."
+    },
+    {
+      "q": "Combien de neurones environ compte le cerveau humain ?",
+      "choices": [
+        "Environ 86 milliards",
+        "Environ 1 million",
+        "Environ 10 milliards",
+        "Environ 1 000 milliards"
+      ],
+      "correct": 0,
+      "explication": "La neuroscientifique Suzana Herculano-Houzel a établi ce chiffre en 2009."
+    },
+    {
+      "q": "À quelle vitesse maximale environ un influx nerveux circule-t-il ?",
+      "choices": [
+        "Environ 120 m/s",
+        "Environ 1 m/s",
+        "Environ 3 000 m/s",
+        "À la vitesse de la lumière"
+      ],
+      "correct": 0,
+      "explication": "Les fibres entourées de myéline conduisent beaucoup plus vite que les autres."
+    },
+    {
+      "q": "Quel patient célèbre a survécu en 1848 à une barre de fer traversant son crâne, mais a changé de personnalité ?",
+      "choices": [
+        "Phineas Gage",
+        "Henry Molaison",
+        "Louis Victor Leborgne",
+        "Clive Wearing"
+      ],
+      "correct": 0,
+      "explication": "Son cas a montré le rôle du lobe frontal dans le comportement."
+    },
+    {
+      "q": "Quel patient, désigné par ses initiales H.M., a perdu la capacité de former de nouveaux souvenirs après une opération en 1953 ?",
+      "choices": [
+        "Henry Molaison",
+        "Phineas Gage",
+        "Clive Wearing",
+        "Kim Peek"
+      ],
+      "correct": 0,
+      "explication": "Son cas a révélé le rôle de l'hippocampe dans la mémoire."
+    },
+    {
+      "q": "Quel médecin français a localisé en 1861 la zone du langage parlé dans le cerveau ?",
+      "choices": [
+        "Paul Broca",
+        "Jean-Martin Charcot",
+        "Carl Wernicke",
+        "Claude Bernard"
+      ],
+      "correct": 0,
+      "explication": "Son patient ne pouvait prononcer que la syllabe « tan » ; Wernicke a décrit une autre zone du langage en 1874."
+    },
+    {
+      "q": "Combien de temps dure environ un cycle de sommeil complet ?",
+      "choices": [
+        "Environ 90 minutes",
+        "Environ 10 minutes",
+        "Environ 4 heures",
+        "Environ 30 minutes"
+      ],
+      "correct": 0,
+      "explication": "Une nuit compte généralement 4 à 6 cycles."
+    },
+    {
+      "q": "Pendant quelle phase du sommeil fait-on les rêves les plus vifs ?",
+      "choices": [
+        "Le sommeil paradoxal",
+        "Le sommeil léger",
+        "Le sommeil profond",
+        "L'endormissement"
+      ],
+      "correct": 0,
+      "explication": "Les yeux bougent rapidement sous les paupières, mais les muscles sont paralysés."
+    },
+    {
+      "q": "Quel Français a découvert et nommé le « sommeil paradoxal » en 1959 ?",
+      "choices": [
+        "Michel Jouvet",
+        "Henri Laborit",
+        "Jean-Pierre Changeux",
+        "Paul Broca"
+      ],
+      "correct": 0,
+      "explication": "Il l'a nommé ainsi car le cerveau y est très actif alors que le corps est complètement relâché."
+    },
+    {
+      "q": "Combien de temps un humain peut-il rester sans dormir, record scientifique observé ?",
+      "choices": [
+        "Environ 11 jours",
+        "Environ 3 jours",
+        "Environ 1 mois",
+        "Environ 6 mois"
+      ],
+      "correct": 0,
+      "explication": "Randy Gardner, 17 ans, a tenu 264 heures en 1964 ; le Guinness ne recense plus ce type de record."
+    },
+    {
+      "q": "Combien d'éléments en moyenne peut-on garder en mémoire immédiate, selon la célèbre étude de George Miller (1956) ?",
+      "choices": [
+        "Environ 7, plus ou moins 2",
+        "Environ 2",
+        "Environ 20",
+        "Environ 50"
+      ],
+      "correct": 0,
+      "explication": "Des travaux plus récents estiment plutôt cette capacité à environ 4 éléments."
+    },
+    {
+      "q": "Quel est le nom de la technique de mémorisation consistant à placer des souvenirs dans les pièces d'un lieu imaginaire ?",
+      "choices": [
+        "Le palais de mémoire",
+        "La méthode Coué",
+        "Le mind mapping",
+        "La répétition espacée"
+      ],
+      "correct": 0,
+      "explication": "Elle remonte à l'Antiquité ; les champions de mémoire l'utilisent encore."
+    },
+    {
+      "q": "Quel est le nom de l'effet qui fait qu'on se souvient mieux du début et de la fin d'une liste ?",
+      "choices": [
+        "L'effet de position sérielle",
+        "L'effet placebo",
+        "L'effet Dunning-Kruger",
+        "L'effet de halo"
+      ],
+      "correct": 0,
+      "explication": "On parle d'effet de primauté pour le début et de récence pour la fin."
+    },
+    {
+      "q": "Quel biais fait que les personnes les moins compétentes surestiment souvent leurs capacités ?",
+      "choices": [
+        "L'effet Dunning-Kruger",
+        "L'effet de halo",
+        "Le biais de confirmation",
+        "L'effet Barnum"
+      ],
+      "correct": 0,
+      "explication": "Il a été décrit par deux psychologues américains en 1999."
+    },
+    {
+      "q": "Quel biais nous pousse à chercher surtout les informations qui confirment ce que nous pensons déjà ?",
+      "choices": [
+        "Le biais de confirmation",
+        "L'effet de halo",
+        "Le biais d'ancrage",
+        "L'effet Zeigarnik"
+      ],
+      "correct": 0,
+      "explication": "Les réseaux sociaux, qui proposent des contenus proches de nos goûts, l'amplifient."
+    },
+    {
+      "q": "Comment appelle-t-on l'effet qui fait qu'une belle personne nous paraît aussi plus intelligente ou honnête ?",
+      "choices": [
+        "L'effet de halo",
+        "L'effet Pygmalion",
+        "L'effet Barnum",
+        "L'effet Stroop"
+      ],
+      "correct": 0,
+      "explication": "Edward Thorndike l'a décrit en 1920 à propos des évaluations de soldats."
+    },
+    {
+      "q": "Quel effet décrit la tendance à se souvenir davantage des tâches inachevées ?",
+      "choices": [
+        "L'effet Zeigarnik",
+        "L'effet de halo",
+        "L'effet Mozart",
+        "L'effet de récence"
+      ],
+      "correct": 0,
+      "explication": "La psychologue Bluma Zeigarnik l'aurait remarqué en observant des serveurs de restaurant."
+    },
+    {
+      "q": "Quel test consiste à lire le nom d'une couleur écrit dans une autre couleur, comme « rouge » écrit en bleu ?",
+      "choices": [
+        "Le test de Stroop",
+        "Le test de Rorschach",
+        "Le test de Turing",
+        "Le test de Binet"
+      ],
+      "correct": 0,
+      "explication": "Notre cerveau lit automatiquement le mot, ce qui ralentit la réponse."
+    },
+    {
+      "q": "Quel test projectif utilise des taches d'encre symétriques ?",
+      "choices": [
+        "Le test de Rorschach",
+        "Le test de Stroop",
+        "Le test du marshmallow",
+        "Le test de Binet-Simon"
+      ],
+      "correct": 0,
+      "explication": "Il a été publié en 1921 par le psychiatre suisse Hermann Rorschach."
+    },
+    {
+      "q": "Quelle expérience consistait à proposer à des enfants un bonbon tout de suite ou deux s'ils attendaient ?",
+      "choices": [
+        "Le test du marshmallow",
+        "L'expérience de Milgram",
+        "L'expérience de Stanford",
+        "L'expérience d'Asch"
+      ],
+      "correct": 0,
+      "explication": "Walter Mischel l'a menée à l'université Stanford à la fin des années 1960."
+    },
+    {
+      "q": "Quelle expérience des années 1960 montrait que des volontaires acceptaient d'envoyer des chocs électriques sur ordre ?",
+      "choices": [
+        "L'expérience de Milgram",
+        "L'expérience de Stanford",
+        "L'expérience d'Asch",
+        "L'expérience du petit Albert"
+      ],
+      "correct": 0,
+      "explication": "Les chocs étaient fictifs et la « victime » un acteur ; environ 65 % des participants sont allés jusqu'au bout."
+    },
+    {
+      "q": "Quelle expérience montrait que des personnes donnaient une réponse fausse évidente pour suivre le groupe ?",
+      "choices": [
+        "L'expérience de conformité d'Asch",
+        "L'expérience de Milgram",
+        "L'expérience de Pavlov",
+        "L'expérience de Stanford"
+      ],
+      "correct": 0,
+      "explication": "Il fallait comparer la longueur de lignes ; les complices donnaient volontairement de mauvaises réponses."
+    },
+    {
+      "q": "Quel scientifique russe a montré qu'un chien pouvait saliver au son d'une cloche ?",
+      "choices": [
+        "Ivan Pavlov",
+        "Vladimir Bekhterev",
+        "Lev Vygotski",
+        "Alexandre Louria"
+      ],
+      "correct": 0,
+      "explication": "Il a reçu le prix Nobel de médecine en 1904, pour ses travaux sur la digestion."
+    },
+    {
+      "q": "Quel psychologue a créé la première échelle de mesure de l'intelligence des enfants en 1905 ?",
+      "choices": [
+        "Alfred Binet",
+        "Sigmund Freud",
+        "Jean Piaget",
+        "Carl Jung"
+      ],
+      "correct": 0,
+      "explication": "Il l'a conçue avec Théodore Simon pour repérer les élèves en difficulté."
+    },
+    {
+      "q": "Quelle valeur représente la moyenne du quotient intellectuel (QI) par définition ?",
+      "choices": [
+        "100",
+        "50",
+        "120",
+        "140"
+      ],
+      "correct": 0,
+      "explication": "Environ deux tiers de la population se situe entre 85 et 115."
+    },
+    {
+      "q": "Comment appelle-t-on l'augmentation régulière des scores aux tests de QI observée au XXe siècle ?",
+      "choices": [
+        "L'effet Flynn",
+        "L'effet Mozart",
+        "L'effet Pygmalion",
+        "L'effet Barnum"
+      ],
+      "correct": 0,
+      "explication": "Les scores ont progressé d'environ 3 points par décennie dans de nombreux pays."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Écouter du Mozart rend durablement plus intelligent.",
+      "correct": false,
+      "explication": "L'« effet Mozart » n'a montré qu'une légère amélioration passagère de certaines tâches, mal reproduite depuis."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le cerveau ne ressent pas la douleur, ce qui permet certaines opérations à cerveau éveillé.",
+      "correct": true,
+      "explication": "Il n'a pas de récepteurs de la douleur ; les maux de tête viennent des tissus qui l'entourent."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Les droitiers utilisent uniquement leur hémisphère gauche.",
+      "correct": false,
+      "explication": "Les deux hémisphères travaillent ensemble ; l'idée de personnes « cerveau gauche » ou « cerveau droit » est un mythe."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le cerveau continue de produire de nouveaux neurones à l'âge adulte, notamment dans l'hippocampe.",
+      "correct": true,
+      "explication": "La neurogenèse adulte existe chez l'humain, même si son ampleur fait encore débat."
+    },
+    {
+      "q": "Quel phénomène permet au cerveau de se réorganiser après une lésion ou un apprentissage ?",
+      "choices": [
+        "La plasticité cérébrale",
+        "La myélinisation",
+        "La synapse",
+        "La dopamine"
+      ],
+      "correct": 0,
+      "explication": "Les chauffeurs de taxi londoniens ont un hippocampe plus développé à force de mémoriser la ville."
+    },
+    {
+      "q": "Quel examen de taxi londonien exige de mémoriser environ 25 000 rues ?",
+      "choices": [
+        "« The Knowledge »",
+        "« The Map »",
+        "« The Black Cab Test »",
+        "« The Route »"
+      ],
+      "correct": 0,
+      "explication": "Sa préparation prend en moyenne trois à quatre ans."
+    },
+    {
+      "q": "Quel neurotransmetteur est associé au plaisir et à la motivation ?",
+      "choices": [
+        "La dopamine",
+        "La mélatonine",
+        "L'adrénaline",
+        "L'insuline"
+      ],
+      "correct": 0,
+      "explication": "Les réseaux sociaux et les jeux jouent sur le circuit de la récompense qu'elle active."
+    },
+    {
+      "q": "Quelle hormone, produite le soir, favorise l'endormissement ?",
+      "choices": [
+        "La mélatonine",
+        "La dopamine",
+        "Le cortisol",
+        "L'adrénaline"
+      ],
+      "correct": 0,
+      "explication": "La lumière bleue des écrans peut retarder sa sécrétion."
+    },
+    {
+      "q": "Quelle hormone du stress atteint naturellement un pic le matin au réveil ?",
+      "choices": [
+        "Le cortisol",
+        "La mélatonine",
+        "L'ocytocine",
+        "La sérotonine"
+      ],
+      "correct": 0,
+      "explication": "Ce pic aide le corps à se mettre en route."
+    },
+    {
+      "q": "Quel trouble rend difficile la reconnaissance des visages, même familiers ?",
+      "choices": [
+        "La prosopagnosie",
+        "L'aphasie",
+        "La dyslexie",
+        "L'amnésie"
+      ],
+      "correct": 0,
+      "explication": "L'acteur Brad Pitt a déclaré en souffrir ; le neurologue Oliver Sacks en était atteint."
+    },
+    {
+      "q": "Quel phénomène fait que certaines personnes « voient » des couleurs en entendant des sons ou en lisant des chiffres ?",
+      "choices": [
+        "La synesthésie",
+        "L'hallucination",
+        "La paréidolie",
+        "Le daltonisme"
+      ],
+      "correct": 0,
+      "explication": "Le compositeur Olivier Messiaen et le peintre Kandinsky étaient synesthètes."
+    },
+    {
+      "q": "Comment appelle-t-on la tendance à voir des visages dans des objets, comme des nuages ou des prises électriques ?",
+      "choices": [
+        "La paréidolie",
+        "La synesthésie",
+        "L'apophénie",
+        "Le déjà-vu"
+      ],
+      "correct": 0,
+      "explication": "Elle viendrait d'un réflexe de survie : mieux vaut voir un visage là où il n'y en a pas que l'inverse."
+    },
+    {
+      "q": "Quelle région du cerveau est la dernière à atteindre sa maturité, vers 25 ans ?",
+      "choices": [
+        "Le cortex préfrontal",
+        "Le cervelet",
+        "Le tronc cérébral",
+        "L'hippocampe"
+      ],
+      "correct": 0,
+      "explication": "Il gère la planification et le contrôle des impulsions."
+    },
+    {
+      "q": "Combien de temps faut-il en moyenne pour qu'une habitude devienne automatique, selon une étude de 2009 ?",
+      "choices": [
+        "Environ 66 jours",
+        "21 jours",
+        "7 jours",
+        "1 an"
+      ],
+      "correct": 0,
+      "explication": "Le chiffre de 21 jours, très répandu, ne repose sur aucune étude solide ; la durée varie de 18 à 254 jours."
+    },
+    {
+      "q": "Combien de parties d'échecs simultanées, les yeux bandés, l'Américain Timur Gareyev a-t-il jouées en 2016 pour établir un record ?",
+      "choices": [
+        "48",
+        "8",
+        "12",
+        "200"
+      ],
+      "correct": 0,
+      "explication": "Il a joué près de 20 heures en mémorisant toutes les positions, sans jamais voir un échiquier."
+    },
+    {
+      "q": "Quel est le nom du jeu télévisé où des champions de calcul mental s'affrontent sur « Le compte est bon » ?",
+      "choices": [
+        "Des chiffres et des lettres",
+        "Motus",
+        "Questions pour un champion",
+        "Slam"
+      ],
+      "correct": 0,
+      "explication": "L'émission a été diffusée de 1965 à 2024, un record de longévité."
+    },
+    {
+      "q": "Combien de temps faut-il environ au cerveau pour reconnaître une image ?",
+      "choices": [
+        "Environ 13 millisecondes",
+        "Environ 1 seconde",
+        "Environ 3 secondes",
+        "Environ 1 minute"
+      ],
+      "correct": 0,
+      "explication": "Une étude du MIT de 2014 a mesuré cette rapidité."
+    },
+    {
       "q": "Quelle aire du cerveau, dans le lobe frontal gauche, est essentielle à la production du langage ?",
       "choices": [
         "L'aire de Broca",
