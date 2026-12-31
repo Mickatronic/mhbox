@@ -80,6 +80,11 @@ function mountRoutes({ sessionMiddleware, sessionForHandshake }) {
       name: p.name, tags: p.data.tags || [],
       ...(icon ? { icon: icon(p), count: (p.data.questions || []).length } : {}),
       ...(contentType === 'bluff' ? { icon: p.data.icon || '📖', count: (p.data.words || []).length } : {}),
+      ...(contentType === 'quatre' ? { icon: p.data.icon || '🔗', count: (p.data.puzzles || []).length } : {}),
+      ...(contentType === 'frise' ? { icon: p.data.icon || '📅', count: (p.data.events || []).length } : {}),
+      ...(contentType === 'quiadit' ? { icon: p.data.icon || '🗣️', count: (p.data.prompts || []).length } : {}),
+      ...(contentType === 'sondage' ? { icon: p.data.icon || '🔥', count: (p.data.questions || []).length } : {}),
+      ...(contentType === 'eclair' ? { icon: p.data.icon || '🚦', count: (p.data.statements || []).length } : {}),
       ...(contentType === 'estimation' ? { icon: p.data.icon || '📏', count: (p.data.questions || []).length } : {}),
       ...(contentType === 'pousselettres' ? { icon: p.data.icon || '🔤', count: (p.data.categories || []).length } : {}),
     })));

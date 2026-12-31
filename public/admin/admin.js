@@ -70,7 +70,7 @@ function ratingsSection() {
     <p class="hint">Les questions les plus contestées en premier (${n} question${n > 1 ? 's' : ''} notée${n > 1 ? 's' : ''}). « Corriger » ouvre le paquet de la question.</p>${rows}</div>`;
 }
 
-const ITEM_WORD = { quiz: 'question', text: 'élément', pair: 'paire', taboo: 'carte', blancmanger: 'carte', bluff: 'mot', estimation: 'question' };
+const ITEM_WORD = { quiz: 'question', text: 'élément', pair: 'paire', taboo: 'carte', blancmanger: 'carte', bluff: 'mot', estimation: 'question', frise: 'événement', eclair: 'affirmation' };
 
 function renderDashboard() {
   if (!adminTab || (adminTab !== 'ratings' && !overview.some(s => s.gameType === adminTab))) adminTab = (overview.find(s => s.gameType === 'quizduel') || overview[0] || {}).gameType;
@@ -242,6 +242,31 @@ function renderEditor(gameType, file, itemType, name, tags, items, icon) {
     wrap.appendChild(row);
   }
 
+  // Vrai ou Faux Éclair : une affirmation, vraie ou fausse, et une explication courte.
+  function addEclairRow(it) {
+    it = it || {};
+    const row = document.createElement('div');
+    row.className = 'item-row';
+    row.innerHTML = `<input type="text" class="eca-q" placeholder="Affirmation" value="${escapeAttr(it.q || '')}" style="flex:4">
+      <select class="eca-c"><option value="true" ${it.correct !== false ? 'selected' : ''}>Vrai</option><option value="false" ${it.correct === false ? 'selected' : ''}>Faux</option></select>
+      <input type="text" class="eca-e" placeholder="Explication (facultatif)" value="${escapeAttr(it.explication || '')}" style="flex:3">
+      <button class="del">✕</button>`;
+    row.querySelector('.del').onclick = () => row.remove();
+    wrap.appendChild(row);
+  }
+
+  // Frise Express : un événement et son année (négative avant J.-C.).
+  function addFriseRow(it) {
+    it = it || {};
+    const row = document.createElement('div');
+    row.className = 'item-row';
+    row.innerHTML = `<input type="text" class="fr-l" placeholder="Événement (sans la date !)" value="${escapeAttr(it.label || '')}" style="flex:4">
+      <input type="text" class="fr-y" inputmode="numeric" placeholder="Année (ex : 1789, -52)" value="${escapeAttr(it.year === undefined ? '' : String(it.year))}" style="flex:1">
+      <button class="del">✕</button>`;
+    row.querySelector('.del').onclick = () => row.remove();
+    wrap.appendChild(row);
+  }
+
   // À Vue de Nez : une question, sa réponse numérique, l'unité et une note affichée à la révélation.
   function addEstimationRow(it) {
     it = it || {};
@@ -379,6 +404,14 @@ function renderEditor(gameType, file, itemType, name, tags, items, icon) {
     items.forEach(p => addPairRow(p[0], p[1]));
     if (!items.length) addPairRow('', '');
     document.getElementById('addItemBtn').onclick = () => addPairRow('', '');
+  } else if (itemType === 'eclair') {
+    items.forEach(it => addEclairRow(it));
+    if (!items.length) addEclairRow();
+    document.getElementById('addItemBtn').onclick = () => addEclairRow();
+  } else if (itemType === 'frise') {
+    items.forEach(it => addFriseRow(it));
+    if (!items.length) addFriseRow();
+    document.getElementById('addItemBtn').onclick = () => addFriseRow();
   } else if (itemType === 'estimation') {
     items.forEach(it => addEstimationRow(it));
     if (!items.length) addEstimationRow();
@@ -413,6 +446,10 @@ function renderEditor(gameType, file, itemType, name, tags, items, icon) {
         const inputs = r.querySelectorAll('input[type=text]');
         return [inputs[0].value.trim(), inputs[1].value.trim()];
       }).filter(p => p[0] && p[1]);
+    } else if (itemType === 'eclair') {
+      newItems = [...wrap.children].map(r => ({ q: r.querySelector('.eca-q').value.trim(), correct: r.querySelector('.eca-c').value === 'true', explication: r.querySelector('.eca-e').value.trim() })).filter(it => it.q);
+    } else if (itemType === 'frise') {
+      newItems = [...wrap.children].map(r => ({ label: r.querySelector('.fr-l').value.trim(), year: r.querySelector('.fr-y').value.trim() })).filter(it => it.label);
     } else if (itemType === 'estimation') {
       newItems = [...wrap.children].map(r => ({
         q: r.querySelector('.es-q').value.trim(), answer: r.querySelector('.es-a').value.trim(),

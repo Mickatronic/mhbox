@@ -9,7 +9,7 @@ Plateforme de soirée jeux façon **Jackbox Party Pack**, auto-hébergeable : un
 (TV/vidéoprojecteur) + les joueurs qui répondent/votent/dessinent depuis leur téléphone.
 L'hôte compose une **playlist de mini-jeux** au lancement, le score est cumulé sur toute la soirée.
 
-## Les 12 mini-jeux
+## Les 17 mini-jeux
 
 À l'étape « Jeux » de l'assistant, chaque tuile affiche le **genre** du jeu (🧠 Quiz, 😂 Rire,
 🎭 Bluff, 🔤 Lettres, 🎯 Estimation, 🗣️ Oral, 🎨 Dessin, 🕵️ Déduction), une **description** (ce que c'est, comment on joue),
@@ -198,6 +198,34 @@ le nombre de joueurs minimum et une **durée indicative** (champs `kind`, `desc`
   Réglages : variante, nombre de questions, temps de réponse, durée de la révélation. Contenu :
   `server/content/estimation/` (174 questions en 6 paquets : histoire, sciences, géographie, sport
   et jeux, pop culture, vie quotidienne), éditable dans `/admin` (question, réponse, unité, note).
+- **🔗 Quatre à Quatre** — jeu de réflexion (1 joueur minimum). 16 mots affichés à la TV, qui forment
+  4 groupes cachés de 4 (« des fromages », « ___ de terre »…). Chacun cherche **sur son téléphone, à
+  son rythme** : il sélectionne 4 mots et valide. Groupe juste = rangé (et le 4e se range tout seul
+  après 3) ; « presque » si 3 mots sur 4 vont ensemble. Erreurs limitées. La TV montre la
+  progression de chacun (couleurs des groupes trouvés), puis révèle les 4 liens. Points : 100 par
+  groupe, +100 si la grille est complète, +50 au premier qui la termine. Réglages : nombre de
+  grilles, temps par grille, erreurs autorisées. Contenu : `server/content/quatre/` (26 grilles).
+- **📅 Frise Express** — quiz chronologique (1 joueur minimum). Quelques cartes (événements,
+  inventions, films, exploits sportifs) arrivent en vrac : chacun les touche dans l'ordre, du plus
+  ancien au plus récent. La TV révèle ensuite la frise, date par date. Points : 40 par carte bien
+  placée, +100 si la frise est parfaite, +50 à la première frise parfaite. Réglages : manches,
+  cartes par manche (3 à 7), temps. Contenu : `server/content/frise/` (137 événements en 4 paquets :
+  histoire, inventions & sciences, pop culture, sport), éditable dans `/admin` (événement, année).
+- **🗣️ Qui a dit ça ?** — jeu d'ambiance (3 joueurs minimum). Chacun répond en secret à 1 à 4
+  questions sur lui-même (« ton surnom quand tu étais petit »). Les réponses s'affichent ensuite une
+  à une, **sans nom**, et tout le monde vote pour l'auteur (l'auteur ne vote pas, on ne vote pas pour
+  soi). +100 par auteur bien deviné, l'auteur gagne +50 par joueur qui se trompe. Contenu :
+  `server/content/quiadit/` (70 questions, dont un paquet « En famille »).
+- **🔥 Sondage Maison** — jeu d'ambiance (3 joueurs minimum). « Qui serait le premier à paniquer dans
+  un film d'horreur ? » : chacun vote en secret pour un joueur (soi-même compris), puis les barres de
+  votes montent à la TV. +100 à ceux qui ont voté comme la majorité (égalités : toutes les
+  personnes en tête comptent), +50 aux élus. Contenu : `server/content/sondage/` (80 questions
+  bienveillantes, dont un paquet « En famille »).
+- **🚦 Vrai ou Faux Éclair** — quiz express (1 joueur minimum). Des affirmations à la chaîne, ~6 s
+  pour répondre VRAI ou FAUX sur deux gros boutons, puis la réponse et une courte explication. Bonne
+  réponse : 50 pts + jusqu'à 50 de bonus de rapidité ; erreur : −20 (jamais sous 0 sur ce jeu) ; les
+  séries de bonnes réponses s'affichent. Contenu : `server/content/eclair/` (54 affirmations) + en
+  option les ~190 « vrai ou faux » des packs du Quiz Duel (activé par défaut).
 
 Podium animé + confettis à la fin de soirée. 2 à 10 joueurs selon les jeux choisis.
 
@@ -559,6 +587,11 @@ fichiers à la main (ou scripter un import en masse), chaque jeu lit tous les fi
 | Quiplash | `server/content/quiplash/` | `{ "name": "...", "prompts": ["...", ...] }` |
 | Undercover | `server/content/undercover/` | `{ "name": "...", "pairs": [["MotCivil","MotImposteur"], ...] }` |
 | À Vue de Nez | `server/content/estimation/` | `{ "name": "...", "icon": "📏", "questions": [{ "q": "...", "answer": 1665, "unit": "marches", "note": "..." }] }` |
+| Quatre à Quatre | `server/content/quatre/` | `{ "name": "...", "icon": "🔗", "puzzles": [{ "groups": [["Lien du groupe", "mot1", "mot2", "mot3", "mot4"], ... 4 groupes] }] }` (16 mots différents) |
+| Frise Express | `server/content/frise/` | `{ "name": "...", "icon": "📅", "events": [{ "label": "Prise de la Bastille", "year": 1789 }] }` (année négative avant J.-C. ; pas de date dans l'intitulé) |
+| Qui a dit ça ? | `server/content/quiadit/` | `{ "name": "...", "icon": "🗣️", "prompts": ["Ton surnom quand tu étais petit(e)", ...] }` |
+| Sondage Maison | `server/content/sondage/` | `{ "name": "...", "icon": "🔥", "questions": ["Qui serait le meilleur espion ?", ...] }` |
+| Vrai ou Faux Éclair | `server/content/eclair/` | `{ "name": "...", "icon": "🚦", "statements": [{ "q": "...", "correct": true, "explication": "..." }] }` |
 | Pousse-Lettres | `server/content/pousselettres/` | `{ "name": "...", "icon": "🔤", "categories": ["Un fruit", "Un métier"] }` |
 | Faux-Semblant | `server/content/bluff/` | `{ "name": "...", "icon": "📖", "words": [["Mot", "Vraie définition", "Fausse 1", "Fausse 2", "Fausse 3"]] }` |
 | Quiz Duel (et La Cagnotte) | `server/content/quizduel/` | `{ "name": "...", "icon": "🎬", "questions": [{ "q": "...", "choices": ["a","b","c","d"], "correct": 0, "explication": "..." }] }` (aussi `{ "type": "vrai_faux", "q": "...", "correct": true }`) — **chaque fichier = un thème jouable**, 37 fournis ; `tests/test_quizduel_contenu.js` vérifie qu'ils sont bien formés |

@@ -1,0 +1,77 @@
+{
+  "name": "Sport",
+  "icon": "🏅",
+  "tags": [
+    "sport"
+  ],
+  "events": [
+    {
+      "label": "Premier tournoi de Wimbledon",
+      "year": 1877
+    },
+    {
+      "label": "Premiers Jeux olympiques modernes, à Athènes",
+      "year": 1896
+    },
+    {
+      "label": "Premier Tour de France",
+      "year": 1903
+    },
+    {
+      "label": "Jeux olympiques de Paris où Johnny Weissmuller, futur Tarzan, gagne en natation",
+      "year": 1924
+    },
+    {
+      "label": "Première Coupe du monde de football",
+      "year": 1930
+    },
+    {
+      "label": "Premier championnat du monde de Formule 1",
+      "year": 1950
+    },
+    {
+      "label": "Premier Super Bowl",
+      "year": 1967
+    },
+    {
+      "label": "Combat Ali–Foreman à Kinshasa",
+      "year": 1974
+    },
+    {
+      "label": "Nadia Comăneci obtient le premier 10 parfait en gymnastique",
+      "year": 1976
+    },
+    {
+      "label": "Yannick Noah remporte Roland-Garros",
+      "year": 1983
+    },
+    {
+      "label": "Première Coupe du monde de rugby",
+      "year": 1987
+    },
+    {
+      "label": "Jeux olympiques d'hiver d'Albertville",
+      "year": 1992
+    },
+    {
+      "label": "La France championne du monde de football pour la première fois",
+      "year": 1998
+    },
+    {
+      "label": "Coup de tête de Zidane en finale de Coupe du monde",
+      "year": 2006
+    },
+    {
+      "label": "Usain Bolt court le 100 m en 9,58 s",
+      "year": 2009
+    },
+    {
+      "label": "La France championne du monde de football pour la deuxième fois",
+      "year": 2018
+    },
+    {
+      "label": "Jeux olympiques de Paris avec cérémonie d'ouverture sur la Seine",
+      "year": 2024
+    }
+  ]
+}

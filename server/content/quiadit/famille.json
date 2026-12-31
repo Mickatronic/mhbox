@@ -1,0 +1,24 @@
+{
+  "name": "En famille",
+  "icon": "🏡",
+  "tags": [
+    "famille"
+  ],
+  "prompts": [
+    "Ton meilleur souvenir de Noël",
+    "La recette de famille que tu préfères",
+    "Le jeu auquel tu jouais avec tes grands-parents",
+    "Ta plus grosse colère d'enfant",
+    "Ce que tu voulais absolument pour ton anniversaire à 10 ans",
+    "Ton doudou ou ton jouet préféré",
+    "Le lieu de vacances de ton enfance",
+    "La phrase que tes parents répétaient tout le temps",
+    "La corvée que tu détestes le plus à la maison",
+    "Le repas de fête que tu préfères",
+    "Ton meilleur ami ou ta meilleure amie d'enfance",
+    "Le premier animal de compagnie que tu as eu ou voulu",
+    "Ton jeu de récré préféré",
+    "Le cadeau le plus bizarre que tu aies reçu",
+    "Ton souvenir le plus drôle en famille"
+  ]
+}

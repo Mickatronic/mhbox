@@ -536,6 +536,50 @@ function renderGameParams(type) {
       </div>
       <p class="hint">Les questions viennent des thèmes de Quiz Duel cochés ci-dessus.</p>`;
   }
+  if (type === 'quatre') {
+    const num = (key, val, min, label, hint, max) => `<label class="num-row"><span>${label}${hint ? `<small>${hint}</small>` : ''}</span>
+      <input type="text" inputmode="numeric" value="${val}" onchange="setParam('quatre','${key}', this.value, ${min}${max ? ', ' + max : ''}); this.value = gp('quatre')['${key}']"></label>`;
+    return `<div class="opt-block"><h4>Partie</h4>
+        ${num('rounds', p.rounds || 3, 1, 'Nombre de grilles', 'de 1 à 8', 8)}
+        ${num('roundSeconds', p.roundSeconds || 150, 60, 'Temps par grille', 'secondes', 300)}
+        ${num('maxMistakes', p.maxMistakes || 4, 2, 'Erreurs autorisées', 'de 2 à 6', 6)}
+      </div><p class="hint">Points : 100 par groupe trouvé, +100 si la grille est complète, +50 au premier qui la termine.</p>`;
+  }
+  if (type === 'frise') {
+    const num = (key, val, min, label, hint, max) => `<label class="num-row"><span>${label}${hint ? `<small>${hint}</small>` : ''}</span>
+      <input type="text" inputmode="numeric" value="${val}" onchange="setParam('frise','${key}', this.value, ${min}${max ? ', ' + max : ''}); this.value = gp('frise')['${key}']"></label>`;
+    return `<div class="opt-block"><h4>Partie</h4>
+        ${num('rounds', p.rounds || 5, 1, 'Nombre de manches', 'de 1 à 12', 12)}
+        ${num('cards', p.cards || 5, 3, 'Cartes par manche', 'de 3 (facile) à 7 (difficile)', 7)}
+        ${num('roundSeconds', p.roundSeconds || 45, 20, 'Temps par manche', 'secondes', 120)}
+      </div><p class="hint">Points : 40 par carte bien placée, +100 si la frise est parfaite, +50 à la première frise parfaite.</p>`;
+  }
+  if (type === 'quiadit') {
+    const num = (key, val, min, label, hint, max) => `<label class="num-row"><span>${label}${hint ? `<small>${hint}</small>` : ''}</span>
+      <input type="text" inputmode="numeric" value="${val}" onchange="setParam('quiadit','${key}', this.value, ${min}${max ? ', ' + max : ''}); this.value = gp('quiadit')['${key}']"></label>`;
+    return `<div class="opt-block"><h4>Partie</h4>
+        ${num('questionsPerPlayer', p.questionsPerPlayer || 2, 1, 'Questions par joueur', 'de 1 à 4 (plus = partie plus longue)', 4)}
+        ${num('writeSeconds', p.writeSeconds || 90, 30, 'Temps pour répondre', 'secondes', 240)}
+        ${num('voteSeconds', p.voteSeconds || 20, 10, 'Temps de vote par réponse', 'secondes', 60)}
+      </div><p class="hint">Points : +100 par auteur bien deviné ; l'auteur gagne +50 par joueur qui se trompe.</p>`;
+  }
+  if (type === 'sondage') {
+    const num = (key, val, min, label, hint, max) => `<label class="num-row"><span>${label}${hint ? `<small>${hint}</small>` : ''}</span>
+      <input type="text" inputmode="numeric" value="${val}" onchange="setParam('sondage','${key}', this.value, ${min}${max ? ', ' + max : ''}); this.value = gp('sondage')['${key}']"></label>`;
+    return `<div class="opt-block"><h4>Partie</h4>
+        ${num('rounds', p.rounds || 8, 3, 'Nombre de questions', 'de 3 à 20', 20)}
+        ${num('voteSeconds', p.voteSeconds || 20, 8, 'Temps de vote', 'secondes', 60)}
+      </div><p class="hint">Points : +100 si tu votes comme la majorité ; +50 au joueur le plus désigné.</p>`;
+  }
+  if (type === 'eclair') {
+    const num = (key, val, min, label, hint, max) => `<label class="num-row"><span>${label}${hint ? `<small>${hint}</small>` : ''}</span>
+      <input type="text" inputmode="numeric" value="${val}" onchange="setParam('eclair','${key}', this.value, ${min}${max ? ', ' + max : ''}); this.value = gp('eclair')['${key}']"></label>`;
+    return `<div class="opt-block"><h4>Partie</h4>
+        ${num('count', p.count || 20, 5, 'Nombre d\'affirmations', 'de 5 à 40', 40)}
+        ${num('answerSeconds', p.answerSeconds || 6, 3, 'Temps pour répondre', 'secondes', 15)}
+        <label class="switch-row"><input type="checkbox" ${p.includeQuiz !== false ? 'checked' : ''} onchange="gp('eclair').includeQuiz = this.checked; saveDraft()"><span>🧠 Ajouter les vrai/faux du Quiz Duel<small>Pioche aussi dans les ~190 affirmations « vrai ou faux » des packs du Quiz Duel.</small></span></label>
+      </div><p class="hint">Points : 50 par bonne réponse + jusqu'à 50 de bonus de rapidité ; −20 par erreur (jamais sous 0).</p>`;
+  }
   if (type === 'estimation') {
     const num = (key, val, min, label, hint, max) => `<label class="num-row"><span>${label}${hint ? `<small>${hint}</small>` : ''}</span>
       <input type="text" inputmode="numeric" value="${val}" onchange="setParam('estimation','${key}', this.value, ${min}${max ? ', ' + max : ''}); this.value = gp('estimation')['${key}']"></label>`;
@@ -665,7 +709,7 @@ function renderStep2() {
   const sections = wizard.selectedGames.map((type, idx) => {
     const game = availableGames.find(g => g.type === type);
     const packs = wizard.packsCache[type] || [];
-    const needsPacks = ['quiplash', 'undercover', 'quizduel', 'headsup', 'drawchain', 'timesup', 'blancmanger', 'cagnotte', 'bluff', 'pousselettres', 'estimation'].includes(type);
+    const needsPacks = ['quiplash', 'undercover', 'quizduel', 'headsup', 'drawchain', 'timesup', 'blancmanger', 'cagnotte', 'bluff', 'pousselettres', 'estimation', 'eclair', 'sondage', 'quiadit', 'frise', 'quatre'].includes(type);
     let packSection = '';
     if (needsPacks) {
       const activeFilters = wizard.tagFilters[type] || [];
@@ -676,7 +720,7 @@ function renderStep2() {
         const checked = (wizard.selectedPacks[type] || []).includes(p.name) ? 'checked' : '';
         return `<label class="pack-tile" data-pack-of="${type}" data-name="${escHtml(p.name.toLowerCase())}">
           <input type="checkbox" ${checked} onchange="togglePack('${type}','${p.name.replace(/\\/g, '\\\\').replace(/'/g, "\\'")}'); this.closest('details').querySelector('.pk-count').textContent = packCount('${type}')">
-          ${p.icon ? `<span class="pt-ico">${p.icon}</span>` : ''}<span class="pt-name">${escHtml(p.name)}${p.count ? `<small>${p.count} ${type === 'bluff' ? 'mots' : type === 'pousselettres' ? 'catégories' : 'questions'}</small>` : ''}</span>
+          ${p.icon ? `<span class="pt-ico">${p.icon}</span>` : ''}<span class="pt-name">${escHtml(p.name)}${p.count ? `<small>${p.count} ${type === 'bluff' ? 'mots' : type === 'pousselettres' ? 'catégories' : type === 'eclair' ? 'affirmations' : type === 'sondage' ? 'questions' : type === 'quiadit' ? 'questions' : type === 'frise' ? 'événements' : type === 'quatre' ? 'grilles' : 'questions'}</small>` : ''}</span>
         </label>`;
       }).join('') || '<p class="hint">Aucun paquet pour ce filtre.</p>';
       packSection = `<div class="opt-block"><h4>Contenu</h4>
@@ -695,7 +739,7 @@ function renderStep2() {
       <details class="settings-group" ${idx === 0 || wizard.selectedGames.length === 1 ? 'open' : ''}>
         <summary>${gameIcon(game)} ${gameName(game)} <span class="hint pk-count" style="font-weight:600;margin-left:8px">${packCount(type)}</span></summary>
         ${packSection}
-        ${params ? (type === 'quizduel' || type === 'cagnotte' || type === 'bluff' || type === 'pousselettres' || type === 'estimation' ? params : `<div class="opt-block"><h4>Options</h4>${params}</div>`) : ''}
+        ${params ? (type === 'quizduel' || type === 'cagnotte' || type === 'bluff' || type === 'pousselettres' || type === 'estimation' || type === 'eclair' || type === 'sondage' || type === 'quiadit' || type === 'frise' || type === 'quatre' ? params : `<div class="opt-block"><h4>Options</h4>${params}</div>`) : ''}
       </details>`;
   }).join('');
 
@@ -728,6 +772,21 @@ function gameSummary(type) {
   if (type === 'cagnotte') {
     bits.push({ facile: '🙂 facile', mixte: '⚖️ mixte', difficile: '🔥 difficile' }[p.level || 'mixte']);
     bits.push(`manche de ${p.roundSeconds || 120} s`);
+  }
+  if (type === 'quatre') {
+    bits.push(`${p.rounds || 3} grilles`, `${p.maxMistakes || 4} erreurs autorisées`);
+  }
+  if (type === 'frise') {
+    bits.push(`${p.rounds || 5} manches`, `${p.cards || 5} cartes`);
+  }
+  if (type === 'quiadit') {
+    bits.push(`${p.questionsPerPlayer || 2} question(s) par joueur`);
+  }
+  if (type === 'sondage') {
+    bits.push(`${p.rounds || 8} questions`);
+  }
+  if (type === 'eclair') {
+    bits.push(`${p.count || 20} affirmations`, `${p.answerSeconds || 6} s`);
   }
   if (type === 'estimation') {
     bits.push({ proche: '🎯 le plus proche', sansdepasser: '🚫 sans dépasser', fourchette: '↔️ fourchette', plusmoins: '⬆️⬇️ plus ou moins', mixte: '🔀 mélange' }[p.variant || 'proche'], `${p.rounds || 8} questions`);
@@ -978,7 +1037,12 @@ socket.on('game:activate', (data) => {
     cagnotte: renderCagnotte,
     bluff: renderBluff,
     pousselettres: renderPousse,
-    estimation: renderEstimation
+    frise: renderFrise,
+    quiadit: renderQuiadit,
+    sondage: renderSondage,
+    eclair: renderEclair,
+    estimation: renderEstimation,
+    quatre: renderQuatre
   }[data.type] || (() => {}))(data);
 });
 
@@ -995,7 +1059,12 @@ socket.on('game:update', (data) => {
     cagnotte: updateCagnotte,
     bluff: updateBluff,
     pousselettres: updatePousse,
-    estimation: updateEstimation
+    frise: updateFrise,
+    quiadit: updateQuiadit,
+    sondage: updateSondage,
+    eclair: updateEclair,
+    estimation: updateEstimation,
+    quatre: updateQuatre
   }[data.type] || (() => {}))(data);
 });
 
@@ -1011,7 +1080,12 @@ socket.on('game:reveal', (data) => {
     cagnotte: revealCagnotte,
     bluff: revealBluff,
     pousselettres: revealPousse,
-    estimation: revealEstimation
+    frise: revealFrise,
+    quiadit: revealQuiadit,
+    sondage: revealSondage,
+    eclair: revealEclair,
+    estimation: revealEstimation,
+    quatre: revealQuatre
   }[data.type] || (() => {}))(data);
 });
 
@@ -1665,6 +1739,301 @@ function revealEstimation(data) {
       ${data.error ? `<h2 class="title-font">${escHtml(data.error)}</h2>` : `<h2 class="title-font" style="color:var(--yellow)">👃 Meilleur flair : ${escHtml(data.ranking[0].name)}</h2>`}
       <table class="cg-stats"><thead><tr><th>Joueur</th><th>🥇 Plus proche</th><th>🎯 Pile</th><th>Points</th></tr></thead><tbody>
         ${data.ranking.map(r => `<tr><td>${escHtml(r.name)}</td><td>${r.best}</td><td>${r.exact}</td><td><b>${r.points}</b></td></tr>`).join('')}
+      </tbody></table>
+      <div class="player-grid">${scorePills(data.scores)}</div>
+    </div>`;
+  addButton('yellow', '🏁 Terminer', () => hostAction('finish'));
+}
+
+// ============================================================
+// QUATRE À QUATRE — écran TV : la grille, la progression de chacun, les 4 groupes
+// ============================================================
+let q4LastKey = '';
+function q4Progress(players, maxMistakes) {
+  return players.map(p => `<div class="q4-pl ${p.done ? 'done' : ''}">
+      <b>${escHtml(p.name)}</b>
+      <span class="q4-slots">${[0, 1, 2, 3].map(i => `<i class="${p.levels[i] !== undefined ? `lv${p.levels[i]}` : ''}"></i>`).join('')}</span>
+      <span class="q4-miss">${Array.from({ length: maxMistakes }, (_, i) => `<em class="${i < p.mistakes ? 'on' : ''}"></em>`).join('')}</span>
+    </div>`).join('');
+}
+function renderQuatre(data) {
+  clearInterval(cgTicker);
+  if (data.phase === 'play') {
+    app.innerHTML = `${QD_LOGO}
+      ${roundBadge(`🔗 Quatre à Quatre · Grille ${data.round} / ${data.totalRounds}`)}
+      <div class="card wide q4-card">
+        <div class="cg-head"><span class="timer-ring" data-cg-deadline="${data.deadline}"></span></div>
+        <p class="hint">Trouvez les 4 groupes de 4 sur vos téléphones. Attention aux pièges !</p>
+        <div class="q4-grid">${data.words.map((w, i) => `<div class="q4-w" style="--d:${i * 0.03}s">${escHtml(w)}</div>`).join('')}</div>
+        <div class="q4-progress" id="q4prog">${q4Progress(data.players, data.maxMistakes)}</div>
+      </div>
+      <div class="toolbar" style="justify-content:center"><button class="secondary" onclick="hostAction('skipPhase')">⏭️ Révéler</button></div>`;
+    q4Max = data.maxMistakes;
+  } else if (data.phase === 'reveal') {
+    app.innerHTML = `${QD_LOGO}
+      ${roundBadge(`🔗 Quatre à Quatre · Grille ${data.round} / ${data.totalRounds}`)}
+      <div class="card wide q4-card">
+        <div class="q4-groups">${data.groups.map((g, i) => `<div class="q4-group lv${g.level}" style="--d:${0.2 + i * 0.35}s"><b>${escHtml(g.label)}</b><span>${g.words.map(escHtml).join(' · ')}</span></div>`).join('')}</div>
+        <div class="player-grid">${data.results.map(r => `<div class="pill">${r.first ? '⚡ ' : ''}${escHtml(r.name)} · ${r.found}/4 · +${r.points}</div>`).join('')}</div>
+        <p class="hint">${data.isLast ? 'Résultats' : 'Grille suivante'} dans <span data-cg-deadline="${data.nextAt}" data-cg-format="s"></span></p>
+      </div>
+      <div class="toolbar" style="justify-content:center"><button class="secondary" onclick="hostAction('skipPhase')">⏭️ ${data.isLast ? 'Résultats' : 'Grille suivante'}</button></div>`;
+  }
+  const key = `${data.phase}|${data.round}`;
+  if (key === q4LastKey) app.querySelectorAll('.card, .logo').forEach(el => { el.style.animation = 'none'; el.classList.add('hv-still'); });
+  q4LastKey = key;
+  cgStartTicker();
+}
+let q4Max = 4;
+function updateQuatre(data) {
+  if (data.kind !== 'progress') return;
+  const el = document.getElementById('q4prog');
+  if (el) el.innerHTML = q4Progress(data.players, q4Max);
+  if (window.HVSfx) HVSfx.play('tick', 200);
+}
+function revealQuatre(data) {
+  if (data.phase !== 'end') return;
+  clearInterval(cgTicker);
+  if (!data.error) confetti(80);
+  app.innerHTML = `${QD_LOGO}
+    ${roundBadge('🔗 Quatre à Quatre · résultat')}
+    <div class="card wide">
+      ${data.error ? `<h2 class="title-font">${escHtml(data.error)}</h2>` : `<h2 class="title-font" style="color:var(--yellow)">🔗 Champion des liens : ${escHtml(data.ranking[0].name)}</h2>`}
+      <table class="cg-stats"><thead><tr><th>Joueur</th><th>Groupes trouvés</th><th>Grilles parfaites</th><th>Points</th></tr></thead><tbody>
+        ${data.ranking.map(r => `<tr><td>${escHtml(r.name)}</td><td>${r.groups}</td><td>${r.perfect}</td><td><b>${r.points}</b></td></tr>`).join('')}
+      </tbody></table>
+      <div class="player-grid">${scorePills(data.scores)}</div>
+    </div>`;
+  addButton('yellow', '🏁 Terminer', () => hostAction('finish'));
+}
+
+// ============================================================
+// FRISE EXPRESS — écran TV : les cartes en vrac, puis la frise révélée carte par carte
+// ============================================================
+let frLastKey = '';
+const frYear = (y) => (y < 0 ? `${-y} av. J.-C.` : String(y));
+function renderFrise(data) {
+  clearInterval(cgTicker);
+  if (data.phase === 'order') {
+    app.innerHTML = `${QD_LOGO}
+      ${roundBadge(`📅 Frise Express · Manche ${data.round} / ${data.totalRounds}`)}
+      <div class="card wide fr-card">
+        <div class="cg-head"><span class="timer-ring" data-cg-deadline="${data.deadline}"></span></div>
+        <p class="es-lead">Rangez ces événements du <b>plus ancien</b> au <b>plus récent</b> sur vos téléphones !</p>
+        <div class="fr-pile">${data.cards.map((c, i) => `<div class="fr-card-item" style="--d:${i * 0.08}s;--rot:${(i % 2 ? 1 : -1) * (1 + (i % 3))}deg">${escHtml(c.label)}</div>`).join('')}</div>
+        <div class="bf-progress"><div class="bar"><span id="frprog" style="width:${Math.round(100 * data.received / Math.max(1, data.expected))}%"></span></div><small id="frtxt">${data.received} / ${data.expected} frise(s)</small></div>
+      </div>
+      <div class="toolbar" style="justify-content:center"><button class="secondary" onclick="hostAction('skipPhase')">⏭️ Révéler</button></div>`;
+  } else if (data.phase === 'reveal') {
+    app.innerHTML = `${QD_LOGO}
+      ${roundBadge(`📅 Frise Express · Manche ${data.round} / ${data.totalRounds}`)}
+      <div class="card wide fr-card">
+        <div class="fr-line">${data.cards.map((c, i) => `<div class="fr-step" style="--d:${0.3 + i * 0.45}s"><div class="fr-year">${frYear(c.year)}</div><div class="fr-dot"></div><div class="fr-label">${escHtml(c.label)}</div></div>`).join('')}</div>
+        <div class="player-grid fr-res" style="--d:${0.5 + data.cards.length * 0.45}s">${data.results.map(r => `<div class="pill">${r.perfect ? '🎯 ' : ''}${escHtml(r.name)} · ${r.answered ? `${r.correct}/${data.total}` : '—'} · +${r.points}</div>`).join('')}</div>
+        <p class="hint">${data.isLast ? 'Résultats' : 'Manche suivante'} dans <span data-cg-deadline="${data.nextAt}" data-cg-format="s"></span></p>
+      </div>
+      <div class="toolbar" style="justify-content:center"><button class="secondary" onclick="hostAction('skipPhase')">⏭️ ${data.isLast ? 'Résultats' : 'Manche suivante'}</button></div>`;
+    if (window.HVSfx && !document.body.classList.contains('no-anim')) data.cards.forEach((_, i) => setTimeout(() => HVSfx.play('count', 50), 300 + i * 450));
+  }
+  const key = `${data.phase}|${data.round}`;
+  if (key === frLastKey) app.querySelectorAll('.card, .logo').forEach(el => { el.style.animation = 'none'; el.classList.add('hv-still'); });
+  frLastKey = key;
+  cgStartTicker();
+}
+function updateFrise(data) {
+  if (data.kind !== 'progress') return;
+  const bar = document.getElementById('frprog'), txt = document.getElementById('frtxt');
+  if (bar) bar.style.width = `${Math.round((data.received / Math.max(1, data.expected)) * 100)}%`;
+  if (txt) txt.textContent = `${data.received} / ${data.expected} frise(s)`;
+}
+function revealFrise(data) {
+  if (data.phase !== 'end') return;
+  clearInterval(cgTicker);
+  if (!data.error) confetti(80);
+  app.innerHTML = `${QD_LOGO}
+    ${roundBadge('📅 Frise Express · résultat')}
+    <div class="card wide">
+      ${data.error ? `<h2 class="title-font">${escHtml(data.error)}</h2>` : `<h2 class="title-font" style="color:var(--yellow)">⏳ Maître du temps : ${escHtml(data.ranking[0].name)}</h2>`}
+      <table class="cg-stats"><thead><tr><th>Joueur</th><th>Cartes bien placées</th><th>Frises parfaites</th><th>Points</th></tr></thead><tbody>
+        ${data.ranking.map(r => `<tr><td>${escHtml(r.name)}</td><td>${r.placed}</td><td>${r.perfect}</td><td><b>${r.points}</b></td></tr>`).join('')}
+      </tbody></table>
+      <div class="player-grid">${scorePills(data.scores)}</div>
+    </div>`;
+  addButton('yellow', '🏁 Terminer', () => hostAction('finish'));
+}
+
+// ============================================================
+// QUI A DIT ÇA ? — écran TV : la réponse anonyme, le vote, puis l'auteur démasqué
+// ============================================================
+let qdaLastKey = '';
+function qdaProgress(data, what) {
+  return `<div class="bf-progress"><div class="bar"><span id="qdaprog" style="width:${Math.round(100 * data.received / Math.max(1, data.expected))}%"></span></div><small id="qdatxt">${data.received} / ${data.expected} ${what}</small></div>`;
+}
+function renderQuiadit(data) {
+  clearInterval(cgTicker);
+  let body = '', tool = '';
+  if (data.phase === 'write') {
+    body = `<div class="cg-head"><span class="timer-ring" data-cg-deadline="${data.deadline}"></span></div>
+      <p class="es-lead">🤫 Répondez en secret aux ${data.perPlayer > 1 ? `${data.perPlayer} questions` : 'questions'} sur vos téléphones.</p>
+      <p class="hint">Les réponses seront affichées sans nom : à vous de deviner qui a écrit quoi !</p>${qdaProgress(data, 'joueur(s) prêt(s)')}`;
+    tool = '⏭️ Passer au vote';
+  } else if (data.phase === 'vote') {
+    body = `<div class="cg-head"><span class="timer-ring" data-cg-deadline="${data.deadline}"></span></div>
+      <p class="qda-prompt">${escHtml(data.prompt)}</p>
+      <div class="qda-answer">« ${escHtml(data.answer)} »</div>
+      <p class="es-lead">🕵️ Qui a écrit ça ? Votez sur vos téléphones !</p>${qdaProgress(data, 'vote(s)')}`;
+    tool = '⏭️ Révéler';
+  } else if (data.phase === 'reveal') {
+    body = `<p class="qda-prompt">${escHtml(data.prompt)}</p>
+      <div class="qda-answer sm">« ${escHtml(data.answer)} »</div>
+      <div class="qda-author">C'était <b>${escHtml(data.authorName)}</b> !</div>
+      <div class="qda-votes">${data.votes.map((v, i) => `<span class="pill ${v.ok ? 'ok' : 'ko'}" style="--d:${0.6 + i * 0.08}s">${escHtml(v.voter)} → ${escHtml(v.target)} ${v.ok ? '✅' : '❌'}</span>`).join('') || '<span class="hint">Personne n\'a voté.</span>'}</div>
+      <div class="player-grid">${data.gains.sort((a, b) => b.points - a.points).map(g => `<div class="pill">${escHtml(g.name)} +${g.points}</div>`).join('')}</div>
+      <p class="hint">${data.isLast ? 'Résultats' : 'Réponse suivante'} dans <span data-cg-deadline="${data.nextAt}" data-cg-format="s"></span></p>`;
+    tool = data.isLast ? '⏭️ Résultats' : '⏭️ Suivante';
+  }
+  const badge = data.phase === 'write' ? '🗣️ Qui a dit ça ? · À vos réponses' : `🗣️ Qui a dit ça ? · Réponse ${data.index} / ${data.total}`;
+  app.innerHTML = `${QD_LOGO}${roundBadge(badge)}<div class="card wide qda-card">${body}</div>
+    <div class="toolbar" style="justify-content:center"><button class="secondary" onclick="hostAction('skipPhase')">${tool}</button></div>`;
+  const key = `${data.phase}|${data.index || 0}`;
+  if (key === qdaLastKey) app.querySelectorAll('.card, .logo').forEach(el => { el.style.animation = 'none'; el.classList.add('hv-still'); });
+  qdaLastKey = key;
+  cgStartTicker();
+}
+function updateQuiadit(data) {
+  if (data.kind !== 'progress') return;
+  const bar = document.getElementById('qdaprog'), txt = document.getElementById('qdatxt');
+  if (bar) bar.style.width = `${Math.round((data.received / Math.max(1, data.expected)) * 100)}%`;
+  if (txt) txt.textContent = txt.textContent.replace(/^\d+ \/ \d+/, `${data.received} / ${data.expected}`);
+}
+function revealQuiadit(data) {
+  if (data.phase !== 'end') return;
+  clearInterval(cgTicker);
+  if (!data.error) confetti(80);
+  app.innerHTML = `${QD_LOGO}
+    ${roundBadge('🗣️ Qui a dit ça ? · résultat')}
+    <div class="card wide">
+      ${data.error ? `<h2 class="title-font">${escHtml(data.error)}</h2>` : `<h2 class="title-font" style="color:var(--yellow)">🕵️ Meilleur détective : ${escHtml(data.ranking[0].name)}</h2>
+      ${data.sphinx ? `<p class="es-lead">🗿 Le plus mystérieux : <b>${escHtml(data.sphinx.name)}</b> (${data.sphinx.fooled} fois pas démasqué)</p>` : ''}`}
+      <table class="cg-stats"><thead><tr><th>Joueur</th><th>🕵️ Bien deviné</th><th>🗿 A dérouté</th><th>Points</th></tr></thead><tbody>
+        ${data.ranking.map(r => `<tr><td>${escHtml(r.name)}</td><td>${r.found}</td><td>${r.fooled}</td><td><b>${r.points}</b></td></tr>`).join('')}
+      </tbody></table>
+      <div class="player-grid">${scorePills(data.scores)}</div>
+    </div>`;
+  addButton('yellow', '🏁 Terminer', () => hostAction('finish'));
+}
+
+// ============================================================
+// SONDAGE MAISON — écran TV : la question, puis les barres de votes qui montent
+// ============================================================
+let soLastKey = '';
+function renderSondage(data) {
+  clearInterval(cgTicker);
+  const badge = roundBadge(`🔥 Sondage Maison · ${data.round} / ${data.totalRounds}`);
+  if (data.phase === 'vote') {
+    app.innerHTML = `${QD_LOGO}${badge}
+      <div class="card wide so-card">
+        <div class="cg-head"><span class="timer-ring" data-cg-deadline="${data.deadline}"></span></div>
+        <h2 class="so-q">${escHtml(data.question)}</h2>
+        <p class="es-lead">Votez en secret sur vos téléphones (on peut voter pour soi !)</p>
+        <div class="bf-progress"><div class="bar"><span id="soprog" style="width:${Math.round(100 * data.received / Math.max(1, data.expected))}%"></span></div><small id="sotxt">${data.received} / ${data.expected} vote(s)</small></div>
+      </div>
+      <div class="toolbar" style="justify-content:center"><button class="secondary" onclick="hostAction('skipPhase')">⏭️ Dévoiler</button></div>`;
+  } else if (data.phase === 'reveal') {
+    const max = Math.max(1, ...data.bars.map(b => b.votes));
+    app.innerHTML = `${QD_LOGO}${badge}
+      <div class="card wide so-card">
+        <h2 class="so-q sm">${escHtml(data.question)}</h2>
+        <div class="so-bars">${data.bars.map((b, i) => `<div class="so-row ${b.top ? 'top' : ''}" style="--d:${0.15 + i * 0.12}s">
+          <span class="so-name">${b.top ? '👑 ' : ''}${escHtml(b.name)}</span>
+          <span class="so-bar"><i style="--w:${Math.round(100 * b.votes / max)}%"></i></span>
+          <span class="so-n">${b.votes}</span>
+          <small class="so-voters">${b.voters.map(escHtml).join(', ')}</small></div>`).join('')}</div>
+        ${data.winners.length ? `<p class="es-lead">La maison a parlé : <b>${data.winners.map(escHtml).join(' & ')}</b></p>` : '<p class="hint">Aucun vote…</p>'}
+        <div class="player-grid">${data.gains.sort((a, b) => b.points - a.points).map(g => `<div class="pill">${escHtml(g.name)} +${g.points}</div>`).join('')}</div>
+        <p class="hint">${data.isLast ? 'Résultats' : 'Question suivante'} dans <span data-cg-deadline="${data.nextAt}" data-cg-format="s"></span></p>
+      </div>
+      <div class="toolbar" style="justify-content:center"><button class="secondary" onclick="hostAction('skipPhase')">⏭️ ${data.isLast ? 'Résultats' : 'Suivante'}</button></div>`;
+  }
+  const key = `${data.phase}|${data.round}`;
+  if (key === soLastKey) app.querySelectorAll('.card, .logo').forEach(el => { el.style.animation = 'none'; el.classList.add('hv-still'); });
+  else if (data.phase === 'reveal' && window.HVSfx) setTimeout(() => HVSfx.play('reveal', 200), 200);
+  soLastKey = key;
+  cgStartTicker();
+}
+function updateSondage(data) {
+  if (data.kind !== 'progress') return;
+  const bar = document.getElementById('soprog'), txt = document.getElementById('sotxt');
+  if (bar) bar.style.width = `${Math.round((data.received / Math.max(1, data.expected)) * 100)}%`;
+  if (txt) txt.textContent = `${data.received} / ${data.expected} vote(s)`;
+}
+function revealSondage(data) {
+  if (data.phase !== 'end') return;
+  clearInterval(cgTicker);
+  if (!data.error) confetti(80);
+  app.innerHTML = `${QD_LOGO}
+    ${roundBadge('🔥 Sondage Maison · résultat')}
+    <div class="card wide">
+      ${data.error ? `<h2 class="title-font">${escHtml(data.error)}</h2>` : `<h2 class="title-font" style="color:var(--yellow)">🔮 Meilleur sondeur : ${escHtml(data.ranking[0].name)}</h2>
+      ${data.star ? `<p class="es-lead">👑 Star de la soirée : <b>${escHtml(data.star.name)}</b> (élu·e ${data.star.elected} fois)</p>` : ''}`}
+      <table class="cg-stats"><thead><tr><th>Joueur</th><th>🔮 Avec la majorité</th><th>👑 Élu·e</th><th>Points</th></tr></thead><tbody>
+        ${data.ranking.map(r => `<tr><td>${escHtml(r.name)}</td><td>${r.majority}</td><td>${r.elected}</td><td><b>${r.points}</b></td></tr>`).join('')}
+      </tbody></table>
+      <div class="player-grid">${scorePills(data.scores)}</div>
+    </div>`;
+  addButton('yellow', '🏁 Terminer', () => hostAction('finish'));
+}
+
+// ============================================================
+// VRAI OU FAUX ÉCLAIR — écran TV : l'affirmation + barre de temps, puis VRAI / FAUX
+// ============================================================
+let ecLastKey = '';
+function renderEclair(data) {
+  clearInterval(cgTicker);
+  const badge = roundBadge(`🚦 Vrai ou Faux Éclair · ${data.index} / ${data.total}`);
+  const key = `${data.phase}|${data.index}`;
+  const same = key === ecLastKey;
+  if (data.phase === 'answer') {
+    const left = Math.max(0, data.deadline - Date.now());
+    app.innerHTML = `${QD_LOGO}${badge}
+      <div class="card wide ec-card">
+        <div class="ec-time"><i style="animation-duration:${left}ms"></i></div>
+        <h2 class="ec-q">${escHtml(data.statement)}</h2>
+        <div class="ec-choices"><span class="ec-v">VRAI</span><span class="ec-f">FAUX</span></div>
+        <div class="bf-progress"><div class="bar"><span id="ecprog" style="width:${Math.round(100 * data.received / Math.max(1, data.expected))}%"></span></div><small id="ectxt">${data.received} / ${data.expected} réponse(s)</small></div>
+      </div>
+      <div class="toolbar" style="justify-content:center"><button class="secondary" onclick="hostAction('skipPhase')">⏭️ Révéler</button></div>`;
+  } else if (data.phase === 'reveal') {
+    app.innerHTML = `${QD_LOGO}${badge}
+      <div class="card wide ec-card">
+        <h2 class="ec-q sm">${escHtml(data.statement)}</h2>
+        <div class="ec-answer ${data.correct ? 'v' : 'f'}">${data.correct ? 'VRAI' : 'FAUX'}</div>
+        ${data.explication ? `<p class="ec-expl">${escHtml(data.explication)}</p>` : ''}
+        <p class="es-lead">${data.good} bonne(s) réponse(s)${data.fastest ? ` · ⚡ ${escHtml(data.fastest.name)} en ${(data.fastest.ms / 1000).toFixed(1)} s` : ''}</p>
+        <div class="player-grid">${data.results.slice().sort((a, b) => b.points - a.points).map(r => `<div class="pill ${r.ok ? 'ok' : r.answered ? 'ko' : ''}">${escHtml(r.name)} ${r.points > 0 ? `+${r.points}` : r.points < 0 ? r.points : '·'}${r.streak >= 3 ? ` 🔥${r.streak}` : ''}</div>`).join('')}</div>
+      </div>
+      <div class="toolbar" style="justify-content:center"><button class="secondary" onclick="hostAction('skipPhase')">⏭️ ${data.isLast ? 'Résultats' : 'Suivante'}</button></div>`;
+    if (!same && window.HVSfx) HVSfx.play(data.good ? 'good' : 'bad', 200);
+  }
+  if (same) app.querySelectorAll('.card, .logo').forEach(el => { el.style.animation = 'none'; el.classList.add('hv-still'); });
+  ecLastKey = key;
+}
+function updateEclair(data) {
+  if (data.kind !== 'progress') return;
+  const bar = document.getElementById('ecprog'), txt = document.getElementById('ectxt');
+  if (bar) bar.style.width = `${Math.round((data.received / Math.max(1, data.expected)) * 100)}%`;
+  if (txt) txt.textContent = `${data.received} / ${data.expected} réponse(s)`;
+}
+function revealEclair(data) {
+  if (data.phase !== 'end') return;
+  clearInterval(cgTicker);
+  if (!data.error) confetti(80);
+  app.innerHTML = `${QD_LOGO}
+    ${roundBadge('🚦 Vrai ou Faux Éclair · résultat')}
+    <div class="card wide">
+      ${data.error ? `<h2 class="title-font">${escHtml(data.error)}</h2>` : `<h2 class="title-font" style="color:var(--yellow)">⚡ Plus rapide que l'éclair : ${escHtml(data.ranking[0].name)}</h2>`}
+      <table class="cg-stats"><thead><tr><th>Joueur</th><th>✅ Justes</th><th>❌ Fausses</th><th>🔥 Meilleure série</th><th>Points</th></tr></thead><tbody>
+        ${data.ranking.map(r => `<tr><td>${escHtml(r.name)}</td><td>${r.good} / ${data.total}</td><td>${r.bad}</td><td>${r.best}</td><td><b>${r.points}</b></td></tr>`).join('')}
       </tbody></table>
       <div class="player-grid">${scorePills(data.scores)}</div>
     </div>`;

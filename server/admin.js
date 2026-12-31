@@ -19,7 +19,11 @@ const SCHEMAS = {
   blancmanger: { itemType: 'blancmanger', fields: ['blackCards', 'whiteCards'] },
   bluff:       { field: 'words',     itemType: 'bluff' },
   pousselettres: { field: 'categories', itemType: 'text' },
-  estimation:  { field: 'questions', itemType: 'estimation' }
+  estimation:  { field: 'questions', itemType: 'estimation' },
+  eclair: { field: 'statements', itemType: 'eclair' },
+  sondage: { field: 'questions', itemType: 'text' },
+  quiadit: { field: 'prompts', itemType: 'text' },
+  frise: { field: 'events', itemType: 'frise' }
 };
 
 const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'changeme123';
@@ -195,6 +199,24 @@ router.put('/content/:gameType/:file', (req, res) => {
     items = items
       .map(p => Array.isArray(p) ? [String(p[0] || '').trim(), String(p[1] || '').trim()] : null)
       .filter(p => p && p[0] && p[1]);
+  } else if (schema.itemType === 'eclair') {
+    // Vrai ou Faux Éclair : { q, correct: bool, explication }.
+    items = items.map(it => ({
+      q: String((it && it.q) || '').trim(),
+      correct: it && (it.correct === true || it.correct === 'true'),
+      explication: String((it && it.explication) || '').trim(),
+    })).filter(it => it.q);
+  } else if (schema.itemType === 'frise') {
+    // Frise Express : { label, year } ; année entière (négative avant J.-C.).
+    const errors = [];
+    items = items.map((it, i) => {
+      const label = String((it && it.label) || '').trim();
+      const year = Number(String((it && it.year) ?? '').trim());
+      if (!label) return null;
+      if (!Number.isInteger(year)) { errors.push(`Événement ${i + 1} : l'année doit être un nombre entier (négatif avant J.-C.)`); return null; }
+      return { label, year };
+    }).filter(Boolean);
+    if (errors.length) return res.status(400).json({ error: errors.join(' · ') });
   } else if (schema.itemType === 'estimation') {
     // À Vue de Nez : { q, answer (nombre), unit, note } ; question et réponse numérique obligatoires.
     const errors = [];

@@ -10,6 +10,11 @@ const cagnotte = require('./cagnotte');
 const bluff = require('./bluff');
 const pousselettres = require('./pousselettres');
 const estimation = require('./estimation');
+const eclair = require('./eclair');
+const sondage = require('./sondage');
+const quiadit = require('./quiadit');
+const frise = require('./frise');
+const quatre = require('./quatre');
 
 // Chaque module doit exposer : start(room, io, config), onPlayerAction(room, io, playerId, action, payload), onHostAction(room, io, socket, action, payload)
 // desc : ce qu'est le jeu et comment on y joue ; kind : son genre ; duration : durée indicative.
@@ -38,6 +43,16 @@ const registry = {
     desc: 'Deux équipes, une piste de lettres et une catégorie par tour : trouvez un mot, et chacune de ses lettres glisse vers le camp adverse. La première équipe à sortir 5 lettres gagne.' },
   estimation:  { label: '📏 À Vue de Nez', kind: '🎯 Estimation', duration: '10-20 min', minPlayers: 2, mod: estimation,
     desc: 'Combien de marches compte la tour Eiffel ? Chacun donne son estimation sur son téléphone : le plus proche gagne. Variantes : sans dépasser, fourchette, plus ou moins.' },
+  quatre:      { label: '🔗 Quatre à Quatre', kind: '🧩 Réflexion', duration: '10-15 min', minPlayers: 1, mod: quatre,
+    desc: '16 mots, 4 groupes cachés de 4. Sur ton téléphone, retrouve ce qui relie les mots avant les autres… en évitant les pièges et sans dépasser 4 erreurs.' },
+  frise:       { label: '📅 Frise Express', kind: '🧠 Quiz', duration: '10-15 min', minPlayers: 1, mod: frise,
+    desc: 'Des événements, inventions et films arrivent en vrac : remets-les dans l\'ordre chronologique sur ton téléphone. La TV révèle la frise, date par date.' },
+  quiadit:     { label: '🗣️ Qui a dit ça ?', kind: '😂 Rire', duration: '10-20 min', minPlayers: 3, mod: quiadit,
+    desc: 'Chacun répond en secret à des questions sur lui-même. Les réponses s\'affichent sans nom à la TV : à toi de deviner qui a écrit quoi… et de brouiller les pistes.' },
+  sondage:     { label: '🔥 Sondage Maison', kind: '😂 Rire', duration: '5-10 min', minPlayers: 3, mod: sondage,
+    desc: '« Qui serait le premier à… ? » Chacun vote en secret pour un joueur, la TV dévoile les barres. Vote comme la majorité pour marquer des points !' },
+  eclair:      { label: '🚦 Vrai ou Faux Éclair', kind: '🧠 Quiz', duration: '5 min', minPlayers: 1, mod: eclair,
+    desc: 'Des affirmations à la chaîne, quelques secondes pour trancher : VRAI ou FAUX ? Plus tu es rapide, plus tu marques… mais une erreur coûte des points.' },
 };
 
 module.exports = { registry };

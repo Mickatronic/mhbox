@@ -1,0 +1,161 @@
+{
+  "name": "Inventions & sciences",
+  "icon": "💡",
+  "tags": [
+    "sciences"
+  ],
+  "events": [
+    {
+      "label": "Premier vol en montgolfière",
+      "year": 1783
+    },
+    {
+      "label": "Brevet de la machine à vapeur de James Watt",
+      "year": 1769
+    },
+    {
+      "label": "Première ligne de train de voyageurs Liverpool–Manchester",
+      "year": 1830
+    },
+    {
+      "label": "Inauguration du canal de Suez",
+      "year": 1869
+    },
+    {
+      "label": "Brevet du téléphone de Graham Bell",
+      "year": 1876
+    },
+    {
+      "label": "Ampoule à incandescence d'Edison",
+      "year": 1879
+    },
+    {
+      "label": "Premier vaccin contre la rage de Pasteur",
+      "year": 1885
+    },
+    {
+      "label": "Inauguration de la tour Eiffel",
+      "year": 1889
+    },
+    {
+      "label": "Découverte de la radioactivité par Becquerel",
+      "year": 1896
+    },
+    {
+      "label": "Première ligne du métro de Paris",
+      "year": 1900
+    },
+    {
+      "label": "Premier vol motorisé des frères Wright",
+      "year": 1903
+    },
+    {
+      "label": "Théorie de la relativité restreinte d'Einstein",
+      "year": 1905
+    },
+    {
+      "label": "Blériot traverse la Manche en avion",
+      "year": 1909
+    },
+    {
+      "label": "Ouverture du canal de Panama",
+      "year": 1914
+    },
+    {
+      "label": "Première démonstration de la télévision par John Logie Baird",
+      "year": 1926
+    },
+    {
+      "label": "Découverte de la pénicilline par Fleming",
+      "year": 1928
+    },
+    {
+      "label": "Présentation de l'ordinateur ENIAC",
+      "year": 1946
+    },
+    {
+      "label": "Découverte de la structure de l'ADN",
+      "year": 1953
+    },
+    {
+      "label": "Lancement de Spoutnik, premier satellite artificiel",
+      "year": 1957
+    },
+    {
+      "label": "Youri Gagarine, premier homme dans l'espace",
+      "year": 1961
+    },
+    {
+      "label": "Première greffe du cœur",
+      "year": 1967
+    },
+    {
+      "label": "Premiers pas de l'homme sur la Lune",
+      "year": 1969
+    },
+    {
+      "label": "Brevet de la carte à puce de Roland Moreno",
+      "year": 1974
+    },
+    {
+      "label": "Premier vol commercial du Concorde",
+      "year": 1976
+    },
+    {
+      "label": "Sortie du Walkman de Sony",
+      "year": 1979
+    },
+    {
+      "label": "Lancement du disque compact (CD)",
+      "year": 1982
+    },
+    {
+      "label": "Lancement du télescope spatial Hubble",
+      "year": 1990
+    },
+    {
+      "label": "Mise en ligne du premier site web",
+      "year": 1991
+    },
+    {
+      "label": "Envoi du premier SMS",
+      "year": 1992
+    },
+    {
+      "label": "Naissance de la brebis Dolly, premier mammifère cloné",
+      "year": 1996
+    },
+    {
+      "label": "Création de Google",
+      "year": 1998
+    },
+    {
+      "label": "Lancement de Wikipédia",
+      "year": 2001
+    },
+    {
+      "label": "Lancement de Facebook",
+      "year": 2004
+    },
+    {
+      "label": "Lancement de YouTube",
+      "year": 2005
+    },
+    {
+      "label": "Sortie du premier iPhone",
+      "year": 2007
+    },
+    {
+      "label": "Création du Bitcoin",
+      "year": 2009
+    },
+    {
+      "label": "Lancement d'Instagram",
+      "year": 2010
+    },
+    {
+      "label": "Le robot Curiosity se pose sur Mars",
+      "year": 2012
+    }
+  ]
+}

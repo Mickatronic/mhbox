@@ -1,0 +1,146 @@
+{
+  "name": "Pop culture",
+  "icon": "🎬",
+  "tags": [
+    "culture pop",
+    "cinéma"
+  ],
+  "events": [
+    {
+      "label": "Première apparition de Mickey dans « Steamboat Willie »",
+      "year": 1928
+    },
+    {
+      "label": "Début de la publication de Tintin",
+      "year": 1929
+    },
+    {
+      "label": "Sortie du Monopoly chez Parker Brothers",
+      "year": 1935
+    },
+    {
+      "label": "Sortie de Blanche-Neige et les Sept Nains de Disney",
+      "year": 1937
+    },
+    {
+      "label": "Première apparition de Superman",
+      "year": 1938
+    },
+    {
+      "label": "Première apparition de Batman",
+      "year": 1939
+    },
+    {
+      "label": "Premier concours Eurovision",
+      "year": 1956
+    },
+    {
+      "label": "Dépôt du brevet de la brique LEGO moderne",
+      "year": 1958
+    },
+    {
+      "label": "Lancement de la poupée Barbie",
+      "year": 1959
+    },
+    {
+      "label": "Parution du premier album d'Astérix",
+      "year": 1961
+    },
+    {
+      "label": "Sortie du premier film de James Bond au cinéma",
+      "year": 1962
+    },
+    {
+      "label": "Premier album des Beatles",
+      "year": 1963
+    },
+    {
+      "label": "Premier épisode de Star Trek",
+      "year": 1966
+    },
+    {
+      "label": "Festival de Woodstock",
+      "year": 1969
+    },
+    {
+      "label": "Invention du Rubik's Cube",
+      "year": 1974
+    },
+    {
+      "label": "Sortie du premier Star Wars",
+      "year": 1977
+    },
+    {
+      "label": "Sortie du jeu Pac-Man",
+      "year": 1980
+    },
+    {
+      "label": "Sortie de l'album Thriller de Michael Jackson",
+      "year": 1982
+    },
+    {
+      "label": "Création du jeu Tetris",
+      "year": 1984
+    },
+    {
+      "label": "Sortie de Super Mario Bros.",
+      "year": 1985
+    },
+    {
+      "label": "Sortie de la Game Boy",
+      "year": 1989
+    },
+    {
+      "label": "Jurassic Park au cinéma",
+      "year": 1993
+    },
+    {
+      "label": "Début de la série Friends",
+      "year": 1994
+    },
+    {
+      "label": "Toy Story au cinéma",
+      "year": 1995
+    },
+    {
+      "label": "Sortie des premiers jeux Pokémon au Japon",
+      "year": 1996
+    },
+    {
+      "label": "Titanic de James Cameron au cinéma",
+      "year": 1997
+    },
+    {
+      "label": "Premier film Harry Potter au cinéma",
+      "year": 2001
+    },
+    {
+      "label": "Avatar de James Cameron au cinéma",
+      "year": 2009
+    },
+    {
+      "label": "Début de la série Game of Thrones",
+      "year": 2011
+    },
+    {
+      "label": "La Reine des neiges de Disney au cinéma",
+      "year": 2013
+    },
+    {
+      "label": "Sortie du jeu Fortnite",
+      "year": 2017
+    },
+    {
+      "label": "Diffusion de la série Squid Game",
+      "year": 2021
+    },
+    {
+      "label": "Premier film parlant : Le Chanteur de jazz",
+      "year": 1927
+    },
+    {
+      "label": "Début de la série Les Simpson",
+      "year": 1989
+    }
+  ]
+}

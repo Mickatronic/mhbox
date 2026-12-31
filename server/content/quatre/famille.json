@@ -1,0 +1,170 @@
+{
+  "name": "En famille",
+  "icon": "🧸",
+  "tags": [
+    "famille",
+    "enfants"
+  ],
+  "puzzles": [
+    {
+      "groups": [
+        [
+          "Les sept nains",
+          "Prof",
+          "Joyeux",
+          "Grincheux",
+          "Simplet"
+        ],
+        [
+          "Émotions",
+          "Joie",
+          "Tristesse",
+          "Colère",
+          "Peur"
+        ],
+        [
+          "Animaux de la ferme",
+          "Cochon",
+          "Mouton",
+          "Chèvre",
+          "Dindon"
+        ],
+        [
+          "Couleurs de l'arc-en-ciel",
+          "Rouge",
+          "Orange",
+          "Indigo",
+          "Violet"
+        ]
+      ]
+    },
+    {
+      "groups": [
+        [
+          "Ils ont des touches",
+          "Calculatrice",
+          "Clavier",
+          "Télécommande",
+          "Accordéon"
+        ],
+        [
+          "Ils ont des cordes",
+          "Guitare",
+          "Violon",
+          "Harpe",
+          "Raquette"
+        ],
+        [
+          "Ils ont des roues",
+          "Vélo",
+          "Brouette",
+          "Trottinette",
+          "Roller"
+        ],
+        [
+          "Ils ont des ailes",
+          "Avion",
+          "Moulin",
+          "Papillon",
+          "Ange"
+        ]
+      ]
+    },
+    {
+      "groups": [
+        [
+          "Personnages de contes",
+          "Cendrillon",
+          "Raiponce",
+          "Blanche-Neige",
+          "Pinocchio"
+        ],
+        [
+          "Dinosaures",
+          "Tricératops",
+          "Diplodocus",
+          "Vélociraptor",
+          "Stégosaure"
+        ],
+        [
+          "Bébés animaux",
+          "Poussin",
+          "Agneau",
+          "Chaton",
+          "Poulain"
+        ],
+        [
+          "Jeux de récré",
+          "Marelle",
+          "Billes",
+          "Chat",
+          "Élastique"
+        ]
+      ]
+    },
+    {
+      "groups": [
+        [
+          "Ça rime avec « eau »",
+          "Bateau",
+          "Château",
+          "Gâteau",
+          "Chapeau"
+        ],
+        [
+          "Ça pique",
+          "Ortie",
+          "Guêpe",
+          "Cactus",
+          "Oursin"
+        ],
+        [
+          "Ça brille",
+          "Étoile",
+          "Luciole",
+          "Diamant",
+          "Paillette"
+        ],
+        [
+          "Ça colle",
+          "Glu",
+          "Scotch",
+          "Miel",
+          "Chewing-gum"
+        ]
+      ]
+    },
+    {
+      "groups": [
+        [
+          "Parties d'un livre",
+          "Couverture",
+          "Page",
+          "Chapitre",
+          "Sommaire"
+        ],
+        [
+          "Parties d'une maison",
+          "Toit",
+          "Cave",
+          "Grenier",
+          "Façade"
+        ],
+        [
+          "Parties d'un arbre",
+          "Racine",
+          "Tronc",
+          "Branche",
+          "Écorce"
+        ],
+        [
+          "Parties d'une chaussure",
+          "Semelle",
+          "Talon",
+          "Lacet",
+          "Languette"
+        ]
+      ]
+    }
+  ]
+}

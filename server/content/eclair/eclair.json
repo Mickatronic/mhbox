@@ -1,0 +1,279 @@
+{
+  "name": "Éclair : tout et n'importe quoi",
+  "icon": "🚦",
+  "tags": [
+    "tout public"
+  ],
+  "statements": [
+    {
+      "q": "Le cœur d'une crevette se trouve dans sa tête.",
+      "correct": true,
+      "explication": "Il est situé dans le céphalothorax, la partie avant qui réunit tête et thorax."
+    },
+    {
+      "q": "Les poissons rouges ont une mémoire de trois secondes.",
+      "correct": false,
+      "explication": "Des expériences montrent qu'ils retiennent des informations pendant des semaines, voire des mois."
+    },
+    {
+      "q": "Le Mont Blanc est le plus haut sommet d'Europe occidentale.",
+      "correct": true,
+      "explication": "Il culmine à environ 4 806 m ; l'Elbrouz, dans le Caucase, est plus haut mais situé à l'est."
+    },
+    {
+      "q": "La Joconde est exposée au musée d'Orsay.",
+      "correct": false,
+      "explication": "Elle est au musée du Louvre."
+    },
+    {
+      "q": "Le Soleil est une étoile.",
+      "correct": true,
+      "explication": "C'est une étoile naine jaune, située à environ 150 millions de km de la Terre."
+    },
+    {
+      "q": "L'eau bout à 100 °C au sommet de l'Everest.",
+      "correct": false,
+      "explication": "La pression y est plus faible : l'eau bout vers 70 °C."
+    },
+    {
+      "q": "Les chauves-souris sont des mammifères.",
+      "correct": true,
+      "explication": "Ce sont même les seuls mammifères capables de voler activement."
+    },
+    {
+      "q": "La Grande Muraille de Chine mesure moins de 1 000 km.",
+      "correct": false,
+      "explication": "Avec toutes ses sections, elle dépasse les 20 000 km."
+    },
+    {
+      "q": "Le français est une langue officielle au Canada.",
+      "correct": true,
+      "explication": "Le Canada a deux langues officielles : l'anglais et le français."
+    },
+    {
+      "q": "La pieuvre a trois cœurs.",
+      "correct": true,
+      "explication": "Deux cœurs pompent le sang vers les branchies, le troisième vers le reste du corps."
+    },
+    {
+      "q": "Mars est surnommée la planète bleue.",
+      "correct": false,
+      "explication": "Mars est la planète rouge ; la planète bleue, c'est la Terre."
+    },
+    {
+      "q": "Le diamant est composé de carbone.",
+      "correct": true,
+      "explication": "Comme le graphite des crayons, mais avec une structure cristalline différente."
+    },
+    {
+      "q": "La tour Eiffel a été construite pour l'Exposition universelle de 1889.",
+      "correct": true,
+      "explication": "Elle devait être démontée au bout de 20 ans, mais a été conservée."
+    },
+    {
+      "q": "Les autruches enfouissent leur tête dans le sable quand elles ont peur.",
+      "correct": false,
+      "explication": "C'est un mythe : elles se couchent au sol ou s'enfuient en courant."
+    },
+    {
+      "q": "Le Nil traverse l'Égypte.",
+      "correct": true,
+      "explication": "Il se jette dans la mer Méditerranée par un grand delta au nord du pays."
+    },
+    {
+      "q": "La baleine bleue est le plus gros animal vivant aujourd'hui.",
+      "correct": true,
+      "explication": "Elle peut dépasser 30 m de long et 150 tonnes."
+    },
+    {
+      "q": "Le Portugal a une frontière avec la France.",
+      "correct": false,
+      "explication": "Le Portugal ne touche que l'Espagne."
+    },
+    {
+      "q": "Le corps humain adulte compte 206 os.",
+      "correct": true,
+      "explication": "Un nouveau-né en a davantage : certains os fusionnent pendant la croissance."
+    },
+    {
+      "q": "La foudre ne tombe jamais deux fois au même endroit.",
+      "correct": false,
+      "explication": "Les points élevés comme l'Empire State Building sont frappés des dizaines de fois par an."
+    },
+    {
+      "q": "Le koala se nourrit presque uniquement de feuilles d'eucalyptus.",
+      "correct": true,
+      "explication": "Ces feuilles peu nourrissantes expliquent qu'il dorme près de 20 heures par jour."
+    },
+    {
+      "q": "Paris est traversée par la Loire.",
+      "correct": false,
+      "explication": "Paris est traversée par la Seine."
+    },
+    {
+      "q": "L'or est un bon conducteur d'électricité.",
+      "correct": true,
+      "explication": "On l'utilise dans les connecteurs électroniques car il conduit bien et ne s'oxyde pas."
+    },
+    {
+      "q": "Les manchots vivent au pôle Nord.",
+      "correct": false,
+      "explication": "Ils vivent presque tous dans l'hémisphère Sud ; au pôle Nord, on trouve des ours polaires, pas de manchots."
+    },
+    {
+      "q": "La lumière du Soleil met environ 8 minutes pour atteindre la Terre.",
+      "correct": true,
+      "explication": "Exactement environ 8 minutes et 20 secondes."
+    },
+    {
+      "q": "Napoléon Bonaparte est né en Corse.",
+      "correct": true,
+      "explication": "Il est né à Ajaccio en 1769, un an après le rattachement de la Corse à la France."
+    },
+    {
+      "q": "Le sang humain est bleu dans les veines.",
+      "correct": false,
+      "explication": "Il est toujours rouge ; les veines paraissent bleues à travers la peau à cause de la lumière."
+    },
+    {
+      "q": "Le sushi signifie « poisson cru » en japonais.",
+      "correct": false,
+      "explication": "Le mot désigne le riz vinaigré ; le poisson cru seul s'appelle sashimi."
+    },
+    {
+      "q": "Le cri du canard fait écho.",
+      "correct": true,
+      "explication": "Le mythe inverse a été démenti en laboratoire : son cri résonne comme n'importe quel son."
+    },
+    {
+      "q": "Les abeilles dansent pour indiquer où se trouvent les fleurs.",
+      "correct": true,
+      "explication": "Leur « danse frétillante » indique la direction et la distance de la nourriture."
+    },
+    {
+      "q": "Le verre est fabriqué principalement à partir de sable.",
+      "correct": true,
+      "explication": "Le sable (silice) est fondu à haute température avec d'autres composants."
+    },
+    {
+      "q": "Les éléphants sont les seuls animaux à ne pas pouvoir sauter.",
+      "correct": false,
+      "explication": "D'autres animaux ne sautent pas non plus, comme les paresseux ou les hippopotames adultes."
+    },
+    {
+      "q": "La Vénus de Milo a ses deux bras.",
+      "correct": false,
+      "explication": "La statue a été découverte sans ses bras, sur l'île grecque de Milo, en 1820."
+    },
+    {
+      "q": "La Suisse a pour capitale fédérale Zurich.",
+      "correct": false,
+      "explication": "La ville fédérale est Berne."
+    },
+    {
+      "q": "Le caméléon change de couleur uniquement pour se camoufler.",
+      "correct": false,
+      "explication": "Il change surtout de couleur selon son humeur, la température ou pour communiquer."
+    },
+    {
+      "q": "Le mot « robot » vient d'une langue slave.",
+      "correct": true,
+      "explication": "Il vient du tchèque « robota » (travail forcé), popularisé par la pièce R.U.R. de Karel Čapek."
+    },
+    {
+      "q": "Un litre d'eau pèse environ un kilogramme.",
+      "correct": true,
+      "explication": "C'était même la définition d'origine du kilogramme, à 4 °C."
+    },
+    {
+      "q": "Neptune est la planète la plus éloignée du Soleil.",
+      "correct": true,
+      "explication": "Depuis que Pluton a été reclassée planète naine, en 2006."
+    },
+    {
+      "q": "Les dauphins dorment avec un œil ouvert.",
+      "correct": true,
+      "explication": "Une moitié de leur cerveau se repose pendant que l'autre reste en éveil."
+    },
+    {
+      "q": "Le Sahara est le plus grand désert du monde.",
+      "correct": false,
+      "explication": "Le plus grand est l'Antarctique (désert froid) ; le Sahara est le plus grand désert chaud."
+    },
+    {
+      "q": "La moutarde de Dijon doit être fabriquée à Dijon.",
+      "correct": false,
+      "explication": "C'est une recette, pas une appellation géographique : elle peut être fabriquée ailleurs."
+    },
+    {
+      "q": "La girafe a autant de vertèbres cervicales que l'humain.",
+      "correct": true,
+      "explication": "Sept, comme presque tous les mammifères : elles sont simplement très longues."
+    },
+    {
+      "q": "Le croissant est une invention française.",
+      "correct": false,
+      "explication": "Il descend du « kipferl » autrichien, adapté à Paris au XIXe siècle."
+    },
+    {
+      "q": "Le cerveau humain est composé à environ 75 % d'eau.",
+      "correct": true,
+      "explication": "Les estimations varient entre 73 et 80 %."
+    },
+    {
+      "q": "Les escargots peuvent dormir pendant plusieurs mois.",
+      "correct": true,
+      "explication": "Ils entrent en hibernation ou en estivation quand il fait trop froid ou trop sec."
+    },
+    {
+      "q": "Le jeu d'échecs se joue sur un plateau de 100 cases.",
+      "correct": false,
+      "explication": "L'échiquier compte 64 cases ; 100 cases, c'est le damier des dames internationales."
+    },
+    {
+      "q": "Le premier homme à marcher sur la Lune est Neil Armstrong.",
+      "correct": true,
+      "explication": "Le 21 juillet 1969 (heure française), suivi de Buzz Aldrin."
+    },
+    {
+      "q": "Les chats ne peuvent pas sentir le goût sucré.",
+      "correct": true,
+      "explication": "Il leur manque un gène fonctionnel pour le récepteur du sucré."
+    },
+    {
+      "q": "Un marathon fait exactement 40 km.",
+      "correct": false,
+      "explication": "Il mesure 42,195 km."
+    },
+    {
+      "q": "Le cactus vient d'Afrique.",
+      "correct": false,
+      "explication": "Les cactus sont originaires d'Amérique ; une seule espèce pousse naturellement en Afrique."
+    },
+    {
+      "q": "La France métropolitaine compte 13 régions.",
+      "correct": true,
+      "explication": "Depuis la réforme de 2016 (en comptant la Corse)."
+    },
+    {
+      "q": "Le Pacifique est l'océan le plus profond.",
+      "correct": true,
+      "explication": "La fosse des Mariannes y dépasse les 10 900 m de profondeur."
+    },
+    {
+      "q": "Les araignées sont des insectes.",
+      "correct": false,
+      "explication": "Ce sont des arachnides : elles ont huit pattes, les insectes en ont six."
+    },
+    {
+      "q": "Le Big Ben est le nom de la tour de l'horloge à Londres.",
+      "correct": false,
+      "explication": "Big Ben est le nom de la grosse cloche ; la tour s'appelle Elizabeth Tower depuis 2012."
+    },
+    {
+      "q": "La fraise contient plus de sucre que le citron.",
+      "correct": true,
+      "explication": "Environ 5 g de sucres pour 100 g pour la fraise, contre 2 à 3 g pour le citron : le citron paraît surtout plus acide."
+    }
+  ]
+}

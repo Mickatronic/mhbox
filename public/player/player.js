@@ -147,19 +147,19 @@ socket.on('game:activate', (data) => {
   document.body.classList.add('hv-ingame');
   ({ quiplash: pQuiplashActivate, undercover: pUndercoverActivate, quizduel: pQuizduelActivate,
      headsup: pHeadsupActivate, drawchain: pDrawchainActivate, dixit: pDixitActivate,
-     timesup: pTimesupActivate, blancmanger: pBlancmangerActivate, cagnotte: pCagnotteActivate, bluff: pBluffActivate, pousselettres: pPousseActivate, estimation: pEstimationActivate }[data.type] || (() => {}))(data);
+     timesup: pTimesupActivate, blancmanger: pBlancmangerActivate, cagnotte: pCagnotteActivate, bluff: pBluffActivate, pousselettres: pPousseActivate, frise: pFriseActivate, quiadit: pQuiaditActivate, sondage: pSondageActivate, eclair: pEclairActivate, estimation: pEstimationActivate, quatre: pQuatreActivate }[data.type] || (() => {}))(data);
 });
 socket.on('game:privateData', (data) => {
   ({ quiplash: pQuiplashPrivate, undercover: pUndercoverPrivate, headsup: pHeadsupPrivate,
      drawchain: pDrawchainPrivate, dixit: pDixitPrivate, timesup: pTimesupPrivate,
-     blancmanger: pBlancmangerPrivate, bluff: pBluffPrivate, pousselettres: pPoussePrivate, estimation: pEstimationPrivate }[data.type] || (() => {}))(data);
+     blancmanger: pBlancmangerPrivate, bluff: pBluffPrivate, pousselettres: pPoussePrivate, frise: pFrisePrivate, quiadit: pQuiaditPrivate, sondage: pSondagePrivate, eclair: pEclairPrivate, estimation: pEstimationPrivate, quatre: pQuatrePrivate }[data.type] || (() => {}))(data);
 });
 socket.on('game:update', (data) => {
   ({ headsup: pHeadsupUpdate, timesup: pTimesupUpdate }[data.type] || (() => {}))(data);
 });
 socket.on('game:reveal', (data) => {
   ({ quiplash: pQuiplashReveal, undercover: pUndercoverReveal, quizduel: pQuizduelReveal,
-     dixit: pDixitReveal, blancmanger: pBlancmangerReveal, cagnotte: pCagnotteReveal, bluff: pBluffReveal, pousselettres: pPousseReveal, estimation: pEstimationReveal }[data.type] || (() => {}))(data);
+     dixit: pDixitReveal, blancmanger: pBlancmangerReveal, cagnotte: pCagnotteReveal, bluff: pBluffReveal, pousselettres: pPousseReveal, frise: pFriseReveal, quiadit: pQuiaditReveal, sondage: pSondageReveal, eclair: pEclairReveal, estimation: pEstimationReveal, quatre: pQuatreReveal }[data.type] || (() => {}))(data);
 });
 
 // ============================================================
@@ -788,6 +788,353 @@ function pEstimationReveal(data) {
   const idx = data.ranking.findIndex(r => r.id === myId);
   const r = data.ranking[idx];
   renderWaiting(r ? `À Vue de Nez terminé !<br><small>${idx + 1}e · 🥇 ${r.best} fois le plus proche · ${r.points} pts</small>` : 'À Vue de Nez terminé !', idx === 0 ? '🏆' : '📏');
+}
+
+// ============================================================
+// VRAI OU FAUX ÉCLAIR — sur le téléphone : deux gros boutons
+// ============================================================
+let pecData = null;
+let pecAns = null; // { index, value }
+function pEclairRender() {
+  const d = pecData;
+  if (!d) return;
+  const head = `${P_LOGO}<p class="hint" style="margin:0 0 4px">🚦 ${d.index} / ${d.total}</p>`;
+  if (d.phase === 'answer') {
+    const mine = pecAns && pecAns.index === d.index ? pecAns.value : null;
+    const left = Math.max(0, d.deadline - Date.now());
+    app.innerHTML = `${head}<div class="card ec-phone">
+      <div class="ec-time"><i style="animation-duration:${left}ms"></i></div>
+      <p class="ec-pq">${escAttr(d.statement)}</p>
+      <div class="ec-btns">
+        <button class="ec-btn v ${mine === true ? 'sel' : ''}" data-v="1" ${mine !== null ? 'disabled' : ''}>VRAI</button>
+        <button class="ec-btn f ${mine === false ? 'sel' : ''}" data-v="0" ${mine !== null ? 'disabled' : ''}>FAUX</button>
+      </div>${mine !== null ? '<p class="hint">Réponse envoyée</p>' : ''}</div>`;
+    app.querySelectorAll('[data-v]').forEach(b => b.onclick = () => {
+      if (pecAns && pecAns.index === d.index) return;
+      pecAns = { index: d.index, value: b.dataset.v === '1' };
+      playerAction('answer', { value: pecAns.value });
+      pEclairRender();
+    });
+  } else if (d.phase === 'reveal') {
+    const me = d.results.find(r => r.id === myId);
+    app.innerHTML = `${head}<div class="card ec-phone">
+      <div class="ec-answer sm ${d.correct ? 'v' : 'f'}">${d.correct ? 'VRAI' : 'FAUX'}</div>
+      <p style="font-size:1.5rem;font-weight:800">${!me || !me.answered ? '⏱️ Trop tard' : me.ok ? `✅ +${me.points}` : `❌ ${me.points || 0}`}</p>
+      ${me && me.streak >= 3 ? `<p>🔥 Série de ${me.streak} !</p>` : ''}</div>`;
+  }
+}
+function pEclairActivate(data) {
+  const same = pecData && pecData.index === data.index && pecData.phase === data.phase;
+  pecData = data;
+  if (!same) pEclairRender();
+}
+function pEclairPrivate(data) {
+  if (data.answer !== null && data.answer !== undefined) pecAns = { index: data.index, value: data.answer };
+  if (pecData && pecData.index === data.index && pecData.phase === 'answer') pEclairRender();
+}
+function pEclairReveal(data) {
+  if (data.phase !== 'end') return;
+  const idx = data.ranking.findIndex(r => r.id === myId);
+  const r = data.ranking[idx];
+  renderWaiting(r ? `Vrai ou Faux Éclair terminé !<br><small>${idx + 1}e · ${r.good}/${data.total} justes · ${r.points} pts</small>` : 'Partie terminée !', idx === 0 ? '🏆' : '🚦');
+}
+
+// ============================================================
+// SONDAGE MAISON — sur le téléphone : voter pour un joueur
+// ============================================================
+let psoData = null;
+let psoVoted = null; // { round, target }
+function pSondageRender() {
+  const d = psoData;
+  if (!d) return;
+  const head = `${P_LOGO}<p class="hint" style="margin:0 0 4px">🔥 Question ${d.round} / ${d.totalRounds}</p>`;
+  if (d.phase === 'vote') {
+    const voted = psoVoted && psoVoted.round === d.round ? d.candidates.find(c => c.id === psoVoted.target) : null;
+    app.innerHTML = `${head}<div class="card"><p class="es-mq">${escAttr(d.question)}</p>
+      ${voted ? `<p>🗳️ Tu as voté <b>${escAttr(voted.name)}</b></p><p class="hint">Regarde la TV…</p>`
+        : `<div class="qda-cands">${d.candidates.map(c => `<button class="secondary" data-t="${c.id}">${escAttr(c.name)}${c.id === myId ? ' (moi)' : ''}</button>`).join('')}</div>`}</div>`;
+    app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => {
+      psoVoted = { round: d.round, target: b.dataset.t };
+      playerAction('vote', { target: b.dataset.t });
+      pSondageRender();
+    });
+  } else if (d.phase === 'reveal') {
+    const me = d.gains.find(g => g.id === myId);
+    const mine = d.bars.find(b => b.id === myId);
+    app.innerHTML = `${head}<div class="card"><p class="hint">${escAttr(d.question)}</p>
+      <p style="font-size:1.2rem">${d.winners.length ? `👑 ${d.winners.map(escAttr).join(' & ')}` : 'Aucun vote'}</p>
+      <p>${mine && mine.votes ? `Tu as reçu ${mine.votes} vote(s)` : 'Personne n\'a voté pour toi'}</p>
+      <p style="font-size:1.4rem;font-weight:800">${me ? `+${me.points} pts` : '0 pt'}</p></div>`;
+  }
+}
+function pSondageActivate(data) {
+  const same = psoData && psoData.round === data.round && psoData.phase === data.phase;
+  psoData = data;
+  if (!same) pSondageRender();
+}
+function pSondagePrivate(data) {
+  psoVoted = data.voted ? { round: data.round, target: data.voted } : (psoVoted && psoVoted.round === data.round ? psoVoted : null);
+  if (psoData && psoData.round === data.round && psoData.phase === 'vote') pSondageRender();
+}
+function pSondageReveal(data) {
+  if (data.phase !== 'end') return;
+  const idx = data.ranking.findIndex(r => r.id === myId);
+  const r = data.ranking[idx];
+  renderWaiting(r ? `Sondage Maison terminé !<br><small>${idx + 1}e · 👑 élu·e ${r.elected} fois · ${r.points} pts</small>` : 'Partie terminée !', idx === 0 ? '🏆' : '🔥');
+}
+
+// ============================================================
+// QUI A DIT ÇA ? — sur le téléphone : répondre en secret, puis deviner l'auteur
+// ============================================================
+let pqdData = null;
+let pqdOwn = null;   // { prompts:[{id,text,answer}], mine, voted, index }
+let pqdTicker = null;
+function pqdTick() {
+  clearInterval(pqdTicker);
+  const tick = () => {
+    const els = document.querySelectorAll('[data-qd-deadline]');
+    if (!els.length) { clearInterval(pqdTicker); return; }
+    els.forEach(el => { el.textContent = `${Math.max(0, Math.ceil((Number(el.dataset.qdDeadline) - Date.now()) / 1000))}s`; });
+  };
+  tick();
+  pqdTicker = setInterval(tick, 500);
+}
+function pQuiaditRender() {
+  const d = pqdData, o = pqdOwn || {};
+  if (!d) return;
+  const head = `${P_LOGO}<p class="hint" style="margin:0 0 4px">🗣️ Qui a dit ça ?</p>`;
+  const timer = `<p class="hint"><span data-qd-deadline="${d.deadline}"></span></p>`;
+  if (d.phase === 'write') {
+    const todo = (o.prompts || []).find(q => !q.answer);
+    if (!o.prompts) { app.innerHTML = `${head}<div class="card"><p>Chargement…</p></div>`; return; }
+    if (!todo) {
+      app.innerHTML = `${head}<div class="card"><p>✅ Réponses envoyées !</p>${o.prompts.map(q => `<p class="hint" style="margin:4px 0">${escAttr(q.text)} : <b>${escAttr(q.answer)}</b></p>`).join('')}<p class="hint">En attente des autres…</p>${timer}</div>`;
+    } else {
+      const n = o.prompts.indexOf(todo) + 1;
+      app.innerHTML = `${head}<div class="card"><p class="hint">Question ${n} / ${o.prompts.length} · réponds sincèrement (ou pas !)</p>
+        <p class="es-mq">${escAttr(todo.text)}</p>
+        <input type="text" id="qdText" maxlength="120" autocomplete="off" placeholder="Ta réponse, en quelques mots">
+        <button class="yellow" id="qdSend" style="margin-top:10px">Envoyer</button>
+        <p class="hint">Personne ne saura que c'est toi… sauf s'ils devinent !</p>${timer}</div>`;
+      const send = () => {
+        const t = document.getElementById('qdText').value.trim();
+        if (!t) return;
+        todo.answer = t;
+        playerAction('answer', { promptId: todo.id, text: t });
+        pQuiaditRender();
+      };
+      document.getElementById('qdSend').onclick = send;
+      document.getElementById('qdText').onkeydown = (e) => { if (e.key === 'Enter') send(); };
+      document.getElementById('qdText').focus();
+    }
+  } else if (d.phase === 'vote') {
+    const quote = `<p class="hint">${escAttr(d.prompt)}</p><p class="qda-panswer">« ${escAttr(d.answer)} »</p>`;
+    if (o.index === d.index - 1 && o.mine) {
+      app.innerHTML = `${head}<div class="card">${quote}<p>🤫 C'est ta réponse ! Garde ton sérieux…</p>${timer}</div>`;
+    } else if (o.index === d.index - 1 && o.voted) {
+      const t = d.candidates.find(c => c.id === o.voted);
+      app.innerHTML = `${head}<div class="card">${quote}<p>🗳️ Tu as voté <b>${escAttr(t ? t.name : '')}</b></p>${timer}</div>`;
+    } else {
+      app.innerHTML = `${head}<div class="card">${quote}<p style="font-weight:700">Qui a écrit ça ?</p>
+        <div class="qda-cands">${d.candidates.filter(c => c.id !== myId).map(c => `<button class="secondary" data-t="${c.id}">${escAttr(c.name)}</button>`).join('')}</div>${timer}</div>`;
+      app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => {
+        pqdOwn = { ...o, index: d.index - 1, voted: b.dataset.t };
+        playerAction('vote', { target: b.dataset.t });
+        pQuiaditRender();
+      });
+    }
+  } else if (d.phase === 'reveal') {
+    const me = (d.gains || []).find(g => g.id === myId);
+    app.innerHTML = `${head}<div class="card"><p class="hint">${escAttr(d.prompt)}</p><p class="qda-panswer">« ${escAttr(d.answer)} »</p>
+      <p style="font-size:1.2rem">C'était <b>${escAttr(d.authorName)}</b> ${d.authorId === myId ? '(toi !)' : ''}</p>
+      <p style="font-size:1.4rem;font-weight:800">${me ? `+${me.points} pts` : '0 pt'}</p></div>`;
+  }
+  pqdTick();
+}
+function pQuiaditActivate(data) {
+  const typing = pqdData && pqdData.phase === 'write' && data.phase === 'write' && document.getElementById('qdText');
+  pqdData = data;
+  if (!typing) pQuiaditRender();
+}
+function pQuiaditPrivate(data) {
+  const typing = document.getElementById('qdText') && document.getElementById('qdText').value.trim();
+  pqdOwn = data;
+  if (pqdData && !typing) pQuiaditRender();
+}
+function pQuiaditReveal(data) {
+  if (data.phase !== 'end') return;
+  clearInterval(pqdTicker);
+  const idx = data.ranking.findIndex(r => r.id === myId);
+  const r = data.ranking[idx];
+  renderWaiting(r ? `Qui a dit ça ? terminé !<br><small>${idx + 1}e · 🕵️ ${r.found} bien deviné(s) · ${r.points} pts</small>` : 'Partie terminée !', idx === 0 ? '🏆' : '🗣️');
+}
+
+// ============================================================
+// FRISE EXPRESS — sur le téléphone : toucher les cartes dans l'ordre chronologique
+// ============================================================
+let pfrData = null;
+let pfrOrder = [];   // ids des cartes déjà placées, du plus ancien au plus récent
+let pfrSent = null;  // { round, order } une fois envoyé
+let pfrTicker = null;
+function pfrTick() {
+  clearInterval(pfrTicker);
+  const tick = () => {
+    const els = document.querySelectorAll('[data-fr-deadline]');
+    if (!els.length) { clearInterval(pfrTicker); return; }
+    els.forEach(el => { el.textContent = `${Math.max(0, Math.ceil((Number(el.dataset.frDeadline) - Date.now()) / 1000))}s`; });
+  };
+  tick();
+  pfrTicker = setInterval(tick, 500);
+}
+function pFriseRender() {
+  const d = pfrData;
+  if (!d) return;
+  const head = `${P_LOGO}<p class="hint" style="margin:0 0 4px">📅 Manche ${d.round} / ${d.totalRounds}</p>`;
+  if (d.phase === 'reveal') {
+    const me = d.results.find(r => r.id === myId);
+    const yr = (y) => (y < 0 ? `${-y} av. J.-C.` : y);
+    app.innerHTML = `${head}<div class="card"><div class="fr-mline">${d.cards.map((c, i) => {
+      const ok = me && me.order && me.order[i] === c.id;
+      return `<div class="fr-mitem ${me && me.order ? (ok ? 'ok' : 'ko') : ''}"><b>${yr(c.year)}</b><span>${escAttr(c.label)}</span></div>`;
+    }).join('')}</div>
+      <p style="font-size:1.3rem;font-weight:800">${me && me.answered ? `${me.correct}/${d.total} bien placées · +${me.points} pts` : 'Pas de frise envoyée'}</p></div>`;
+    return;
+  }
+  const label = (id) => (d.cards.find(c => c.id === id) || {}).label || '';
+  if (pfrSent && pfrSent.round === d.round) {
+    app.innerHTML = `${head}<div class="card"><p>✅ Frise envoyée :</p><ol class="fr-sent">${pfrSent.order.map(id => `<li>${escAttr(label(id))}</li>`).join('')}</ol>
+      <p class="hint">En attente des autres… <span data-fr-deadline="${d.deadline}"></span></p></div>`;
+    pfrTick();
+    return;
+  }
+  pfrOrder = pfrOrder.filter(id => d.cards.some(c => c.id === id));
+  const left = d.cards.filter(c => !pfrOrder.includes(c.id));
+  app.innerHTML = `${head}<div class="card">
+      <p class="hint" style="margin:0">⬆️ Plus ancien</p>
+      <div class="fr-slots">${d.cards.map((_, i) => {
+        const id = pfrOrder[i];
+        return id ? `<button class="fr-slot full" data-rm="${id}"><i>${i + 1}</i>${escAttr(label(id))}</button>` : `<div class="fr-slot"><i>${i + 1}</i></div>`;
+      }).join('')}</div>
+      <p class="hint" style="margin:0 0 8px">⬇️ Plus récent</p>
+      ${left.length ? `<p style="font-weight:700;margin:4px 0">Touche les cartes dans l'ordre :</p><div class="fr-left">${left.map(c => `<button class="fr-pick" data-add="${c.id}">${escAttr(c.label)}</button>`).join('')}</div>` : ''}
+      <div class="toolbar" style="justify-content:center;margin-top:10px">
+        <button class="secondary" id="frReset" ${pfrOrder.length ? '' : 'disabled'}>Recommencer</button>
+        <button class="yellow" id="frSend" ${left.length ? 'disabled' : ''}>Valider</button></div>
+      <p class="hint"><span data-fr-deadline="${d.deadline}"></span></p></div>`;
+  app.querySelectorAll('[data-add]').forEach(b => b.onclick = () => { pfrOrder.push(b.dataset.add); pFriseRender(); });
+  app.querySelectorAll('[data-rm]').forEach(b => b.onclick = () => { pfrOrder = pfrOrder.filter(x => x !== b.dataset.rm); pFriseRender(); });
+  document.getElementById('frReset').onclick = () => { pfrOrder = []; pFriseRender(); };
+  document.getElementById('frSend').onclick = () => {
+    if (pfrOrder.length !== d.cards.length) return;
+    pfrSent = { round: d.round, order: pfrOrder.slice() };
+    playerAction('order', { order: pfrOrder.slice() });
+    pFriseRender();
+  };
+  pfrTick();
+}
+function pFriseActivate(data) {
+  if (!pfrData || pfrData.round !== data.round) pfrOrder = [];
+  const same = pfrData && pfrData.round === data.round && pfrData.phase === data.phase;
+  pfrData = data;
+  if (!same || !pfrOrder.length) pFriseRender();
+}
+function pFrisePrivate(data) {
+  if (data.sent) pfrSent = { round: data.round, order: data.sent };
+  else if (pfrSent && pfrSent.round === data.round) pfrSent = null;
+  if (pfrData && pfrData.round === data.round && pfrData.phase === 'order' && data.sent) pFriseRender();
+}
+function pFriseReveal(data) {
+  if (data.phase !== 'end') return;
+  clearInterval(pfrTicker);
+  const idx = data.ranking.findIndex(r => r.id === myId);
+  const r = data.ranking[idx];
+  renderWaiting(r ? `Frise Express terminé !<br><small>${idx + 1}e · ${r.perfect} frise(s) parfaite(s) · ${r.points} pts</small>` : 'Frise Express terminé !', idx === 0 ? '🏆' : '📅');
+}
+
+// ============================================================
+// QUATRE À QUATRE — sur le téléphone : sélectionner 4 mots liés et valider
+// ============================================================
+let pq4Data = null;  // écran public
+let pq4Own = null;   // état personnel (mots restants, groupes trouvés, erreurs)
+let pq4Sel = [];
+let pq4Ticker = null;
+function pq4Tick() {
+  clearInterval(pq4Ticker);
+  const tick = () => {
+    const els = document.querySelectorAll('[data-q4-deadline]');
+    if (!els.length) { clearInterval(pq4Ticker); return; }
+    els.forEach(el => { el.textContent = `${Math.max(0, Math.ceil((Number(el.dataset.q4Deadline) - Date.now()) / 1000))}s`; });
+  };
+  tick();
+  pq4Ticker = setInterval(tick, 500);
+}
+function pQuatreRender(flash) {
+  const d = pq4Data, o = pq4Own;
+  if (!d) return;
+  const head = `${P_LOGO}<p class="hint" style="margin:0 0 4px">🔗 Grille ${d.round} / ${d.totalRounds}</p>`;
+  const bands = (groups) => groups.map(g => `<div class="q4-group lv${g.level} sm"><b>${escAttr(g.label)}</b><span>${g.words.map(escAttr).join(' · ')}</span></div>`).join('');
+  if (d.phase === 'reveal') {
+    const me = d.results.find(r => r.id === myId);
+    app.innerHTML = `${head}<div class="card"><div class="q4-groups">${bands(d.groups)}</div>
+      <p style="font-size:1.3rem;font-weight:800">${me ? `${me.found}/4 groupes · +${me.points} pts` : ''}</p></div>`;
+    return;
+  }
+  if (!o || o.round !== d.round) { app.innerHTML = `${head}<div class="card"><p>Chargement de la grille…</p></div>`; return; }
+  const miss = `<div class="q4-miss big">${Array.from({ length: o.maxMistakes }, (_, i) => `<em class="${i < o.mistakes ? 'on' : ''}"></em>`).join('')}</div>`;
+  if (o.done) {
+    app.innerHTML = `${head}<div class="card"><div class="q4-groups">${bands(o.found)}</div>
+      <p>${o.found.length === 4 ? '🎉 Grille terminée !' : '😬 Plus d\'essais…'}</p><p class="hint">Les autres cherchent encore. <span data-q4-deadline="${d.deadline}"></span></p></div>`;
+    pq4Tick();
+    return;
+  }
+  pq4Sel = pq4Sel.filter(w => o.remaining.includes(w));
+  const msg = flash ? { ok: `✅ ${escAttr(flash.label || '')}`, near: '🤏 Presque : 3 sur 4 !', ko: '❌ Raté', already: '🔁 Déjà essayé' }[flash.result] : '';
+  app.innerHTML = `${head}<div class="card q4-phone">
+      <div class="q4-groups">${bands(o.found)}</div>
+      <div class="q4-pgrid">${o.remaining.map(w => `<button class="q4-tile ${pq4Sel.includes(w) ? 'sel' : ''} ${w.length >= 11 ? 'xl' : w.length >= 8 ? 'l' : ''}" data-w="${escAttr(w)}">${escAttr(w)}</button>`).join('')}</div>
+      <p class="q4-flash ${flash ? flash.result : ''}">${msg || '&nbsp;'}</p>
+      ${miss}
+      <div class="toolbar" style="justify-content:center;gap:8px">
+        <button class="secondary" id="q4Shuffle">🔀</button>
+        <button class="secondary" id="q4Clear">Effacer</button>
+        <button class="yellow" id="q4Go" ${pq4Sel.length === 4 ? '' : 'disabled'}>Valider</button>
+      </div>
+      <p class="hint"><span data-q4-deadline="${d.deadline}"></span></p></div>`;
+  app.querySelectorAll('.q4-tile').forEach(b => b.onclick = () => {
+    const w = b.dataset.w;
+    if (pq4Sel.includes(w)) pq4Sel = pq4Sel.filter(x => x !== w);
+    else if (pq4Sel.length < 4) pq4Sel.push(w);
+    b.classList.toggle('sel', pq4Sel.includes(w));
+    document.getElementById('q4Go').disabled = pq4Sel.length !== 4;
+  });
+  document.getElementById('q4Shuffle').onclick = () => { o.remaining = o.remaining.slice().sort(() => Math.random() - 0.5); pQuatreRender(); };
+  document.getElementById('q4Clear').onclick = () => { pq4Sel = []; pQuatreRender(); };
+  document.getElementById('q4Go').onclick = () => {
+    if (pq4Sel.length !== 4) return;
+    document.getElementById('q4Go').disabled = true;
+    playerAction('guess', { words: pq4Sel.slice() });
+  };
+  pq4Tick();
+}
+function pQuatreActivate(data) {
+  const sameRound = pq4Data && pq4Data.round === data.round && pq4Data.phase === data.phase;
+  pq4Data = data;
+  if (!sameRound) pq4Sel = [];
+  pQuatreRender();
+}
+function pQuatrePrivate(data) {
+  const last = data.last;
+  pq4Own = data;
+  if (last && last.result !== 'already') pq4Sel = last.result === 'ok' ? [] : pq4Sel;
+  if (pq4Data) pQuatreRender(last);
+  if (last && navigator.vibrate) navigator.vibrate(last.result === 'ok' ? 40 : [30, 40, 30]);
+}
+function pQuatreReveal(data) {
+  if (data.phase !== 'end') return;
+  clearInterval(pq4Ticker);
+  const idx = data.ranking.findIndex(r => r.id === myId);
+  const r = data.ranking[idx];
+  renderWaiting(r ? `Quatre à Quatre terminé !<br><small>${idx + 1}e · ${r.groups} groupe(s) trouvé(s) · ${r.points} pts</small>` : 'Quatre à Quatre terminé !', idx === 0 ? '🏆' : '🔗');
 }
 
 // ============================================================

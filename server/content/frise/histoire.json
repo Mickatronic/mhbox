@@ -1,0 +1,201 @@
+{
+  "name": "Histoire",
+  "icon": "🏛️",
+  "tags": [
+    "histoire"
+  ],
+  "events": [
+    {
+      "label": "Fondation de Rome, selon la légende",
+      "year": -753
+    },
+    {
+      "label": "Assassinat de Jules César",
+      "year": -44
+    },
+    {
+      "label": "Mort de Cléopâtre",
+      "year": -30
+    },
+    {
+      "label": "Bataille d'Alésia : Vercingétorix se rend à César",
+      "year": -52
+    },
+    {
+      "label": "Couronnement de Charlemagne",
+      "year": 800
+    },
+    {
+      "label": "Bataille d'Hastings",
+      "year": 1066
+    },
+    {
+      "label": "Prise de Jérusalem lors de la première croisade",
+      "year": 1099
+    },
+    {
+      "label": "Signature de la Magna Carta en Angleterre",
+      "year": 1215
+    },
+    {
+      "label": "La peste noire arrive en Europe",
+      "year": 1347
+    },
+    {
+      "label": "Jeanne d'Arc est brûlée à Rouen",
+      "year": 1431
+    },
+    {
+      "label": "Chute de Constantinople",
+      "year": 1453
+    },
+    {
+      "label": "Christophe Colomb atteint l'Amérique",
+      "year": 1492
+    },
+    {
+      "label": "Bataille de Marignan",
+      "year": 1515
+    },
+    {
+      "label": "Luther affiche ses 95 thèses",
+      "year": 1517
+    },
+    {
+      "label": "Édit de Nantes",
+      "year": 1598
+    },
+    {
+      "label": "Assassinat d'Henri IV",
+      "year": 1610
+    },
+    {
+      "label": "Début du règne de Louis XIV",
+      "year": 1643
+    },
+    {
+      "label": "Révocation de l'édit de Nantes",
+      "year": 1685
+    },
+    {
+      "label": "Mort de Louis XIV",
+      "year": 1715
+    },
+    {
+      "label": "Déclaration d'indépendance des États-Unis",
+      "year": 1776
+    },
+    {
+      "label": "Prise de la Bastille",
+      "year": 1789
+    },
+    {
+      "label": "Exécution de Louis XVI",
+      "year": 1793
+    },
+    {
+      "label": "Sacre de Napoléon Ier",
+      "year": 1804
+    },
+    {
+      "label": "Bataille de Waterloo",
+      "year": 1815
+    },
+    {
+      "label": "Abolition définitive de l'esclavage en France",
+      "year": 1848
+    },
+    {
+      "label": "La Commune de Paris",
+      "year": 1871
+    },
+    {
+      "label": "Condamnation du capitaine Dreyfus",
+      "year": 1894
+    },
+    {
+      "label": "Loi de séparation des Églises et de l'État",
+      "year": 1905
+    },
+    {
+      "label": "Naufrage du Titanic",
+      "year": 1912
+    },
+    {
+      "label": "Début de la Première Guerre mondiale",
+      "year": 1914
+    },
+    {
+      "label": "Armistice de la Première Guerre mondiale",
+      "year": 1918
+    },
+    {
+      "label": "Découverte du tombeau de Toutânkhamon",
+      "year": 1922
+    },
+    {
+      "label": "Krach de Wall Street",
+      "year": 1929
+    },
+    {
+      "label": "Début de la Seconde Guerre mondiale",
+      "year": 1939
+    },
+    {
+      "label": "Débarquement en Normandie",
+      "year": 1944
+    },
+    {
+      "label": "Fin de la Seconde Guerre mondiale",
+      "year": 1945
+    },
+    {
+      "label": "Indépendance de l'Inde",
+      "year": 1947
+    },
+    {
+      "label": "Traité de Rome, acte fondateur de l'Europe",
+      "year": 1957
+    },
+    {
+      "label": "Indépendance de l'Algérie",
+      "year": 1962
+    },
+    {
+      "label": "Événements de Mai 68",
+      "year": 1968
+    },
+    {
+      "label": "Abolition de la peine de mort en France",
+      "year": 1981
+    },
+    {
+      "label": "Chute du mur de Berlin",
+      "year": 1989
+    },
+    {
+      "label": "Dissolution de l'URSS",
+      "year": 1991
+    },
+    {
+      "label": "Nelson Mandela élu président de l'Afrique du Sud",
+      "year": 1994
+    },
+    {
+      "label": "Attentats du 11 septembre aux États-Unis",
+      "year": 2001
+    },
+    {
+      "label": "Arrivée des pièces et billets en euros",
+      "year": 2002
+    },
+    {
+      "label": "Barack Obama élu président des États-Unis",
+      "year": 2008
+    },
+    {
+      "label": "Référendum du Brexit au Royaume-Uni",
+      "year": 2016
+    }
+  ]
+}

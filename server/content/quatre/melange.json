@@ -1,0 +1,681 @@
+{
+  "name": "Grand mélange",
+  "icon": "🔗",
+  "tags": [
+    "tout public"
+  ],
+  "puzzles": [
+    {
+      "groups": [
+        [
+          "Fruits rouges",
+          "Fraise",
+          "Framboise",
+          "Groseille",
+          "Cerise"
+        ],
+        [
+          "Pièces d'échecs",
+          "Roi",
+          "Fou",
+          "Tour",
+          "Cavalier"
+        ],
+        [
+          "Planètes",
+          "Mercure",
+          "Vénus",
+          "Saturne",
+          "Jupiter"
+        ],
+        [
+          "Notes de musique",
+          "Do",
+          "Ré",
+          "Mi",
+          "Sol"
+        ]
+      ]
+    },
+    {
+      "groups": [
+        [
+          "Ils ont des pieds",
+          "Table",
+          "Chaise",
+          "Lit",
+          "Lampe"
+        ],
+        [
+          "Ils ont des dents",
+          "Peigne",
+          "Scie",
+          "Fourchette",
+          "Râteau"
+        ],
+        [
+          "Ils ont une tête",
+          "Clou",
+          "Épingle",
+          "Ail",
+          "Allumette"
+        ],
+        [
+          "Ils ont une aiguille",
+          "Montre",
+          "Sapin",
+          "Seringue",
+          "Boussole"
+        ]
+      ]
+    },
+    {
+      "groups": [
+        [
+          "Capitales européennes",
+          "Rome",
+          "Berlin",
+          "Madrid",
+          "Lisbonne"
+        ],
+        [
+          "Fromages",
+          "Brie",
+          "Comté",
+          "Cantal",
+          "Munster"
+        ],
+        [
+          "Danses",
+          "Valse",
+          "Tango",
+          "Salsa",
+          "Rumba"
+        ],
+        [
+          "Pâtes italiennes",
+          "Penne",
+          "Farfalle",
+          "Fusilli",
+          "Tagliatelle"
+        ]
+      ]
+    },
+    {
+      "groups": [
+        [
+          "Animaux de la savane",
+          "Gazelle",
+          "Zèbre",
+          "Girafe",
+          "Hyène"
+        ],
+        [
+          "Signes du zodiaque",
+          "Lion",
+          "Bélier",
+          "Taureau",
+          "Scorpion"
+        ],
+        [
+          "Ustensiles de cuisine",
+          "Louche",
+          "Fouet",
+          "Passoire",
+          "Spatule"
+        ],
+        [
+          "Instruments à vent",
+          "Flûte",
+          "Trompette",
+          "Hautbois",
+          "Clarinette"
+        ]
+      ]
+    },
+    {
+      "groups": [
+        [
+          "Super-héros",
+          "Batman",
+          "Hulk",
+          "Thor",
+          "Flash"
+        ],
+        [
+          "Dieux grecs",
+          "Zeus",
+          "Hermès",
+          "Apollon",
+          "Athéna"
+        ],
+        [
+          "Marques de voitures françaises",
+          "Peugeot",
+          "Renault",
+          "Citroën",
+          "Alpine"
+        ],
+        [
+          "Fleuves de France",
+          "Seine",
+          "Loire",
+          "Rhône",
+          "Garonne"
+        ]
+      ]
+    },
+    {
+      "groups": [
+        [
+          "Sports de raquette",
+          "Tennis",
+          "Badminton",
+          "Squash",
+          "Padel"
+        ],
+        [
+          "Sports de combat",
+          "Judo",
+          "Karaté",
+          "Boxe",
+          "Escrime"
+        ],
+        [
+          "Sports nautiques",
+          "Aviron",
+          "Voile",
+          "Canoë",
+          "Surf"
+        ],
+        [
+          "Jeux de cartes",
+          "Belote",
+          "Tarot",
+          "Poker",
+          "Bridge"
+        ]
+      ]
+    },
+    {
+      "groups": [
+        [
+          "Pomme de…",
+          "Terre",
+          "Pin",
+          "Douche",
+          "Discorde"
+        ],
+        [
+          "… de mer",
+          "Étoile",
+          "Mal",
+          "Bras",
+          "Fruits"
+        ],
+        [
+          "Coup de…",
+          "Foudre",
+          "Soleil",
+          "Fil",
+          "Poing"
+        ],
+        [
+          "Pied de…",
+          "Biche",
+          "Nez",
+          "Page",
+          "Poule"
+        ]
+      ]
+    },
+    {
+      "groups": [
+        [
+          "Monnaies",
+          "Euro",
+          "Dollar",
+          "Yen",
+          "Rouble"
+        ],
+        [
+          "Pierres précieuses",
+          "Rubis",
+          "Saphir",
+          "Émeraude",
+          "Diamant"
+        ],
+        [
+          "Oiseaux qui ne volent pas",
+          "Autruche",
+          "Manchot",
+          "Kiwi",
+          "Émeu"
+        ],
+        [
+          "Langages informatiques",
+          "Python",
+          "Java",
+          "Ruby",
+          "Swift"
+        ]
+      ]
+    },
+    {
+      "groups": [
+        [
+          "Capitales hors d'Europe",
+          "Tokyo",
+          "Ottawa",
+          "Canberra",
+          "Nairobi"
+        ],
+        [
+          "Îles françaises",
+          "Corse",
+          "Ré",
+          "Oléron",
+          "Belle-Île"
+        ],
+        [
+          "Massifs montagneux",
+          "Alpes",
+          "Pyrénées",
+          "Vosges",
+          "Jura"
+        ],
+        [
+          "Océans",
+          "Atlantique",
+          "Pacifique",
+          "Arctique",
+          "Indien"
+        ]
+      ]
+    },
+    {
+      "groups": [
+        [
+          "Films Pixar",
+          "Cars",
+          "Coco",
+          "Soul",
+          "Ratatouille"
+        ],
+        [
+          "Méchants de Disney",
+          "Jafar",
+          "Ursula",
+          "Scar",
+          "Maléfique"
+        ],
+        [
+          "Films de James Bond",
+          "Skyfall",
+          "Goldfinger",
+          "Spectre",
+          "Moonraker"
+        ],
+        [
+          "Magiciens de fiction",
+          "Gandalf",
+          "Merlin",
+          "Dumbledore",
+          "Saroumane"
+        ]
+      ]
+    },
+    {
+      "groups": [
+        [
+          "Palindromes",
+          "Kayak",
+          "Radar",
+          "Ressasser",
+          "Été"
+        ],
+        [
+          "Mots anglais courants",
+          "Week-end",
+          "Parking",
+          "Shopping",
+          "Selfie"
+        ],
+        [
+          "Onomatopées",
+          "Boum",
+          "Miaou",
+          "Atchoum",
+          "Cocorico"
+        ],
+        [
+          "Mots en verlan",
+          "Relou",
+          "Teuf",
+          "Chelou",
+          "Meuf"
+        ]
+      ]
+    },
+    {
+      "groups": [
+        [
+          "Desserts",
+          "Tiramisu",
+          "Clafoutis",
+          "Éclair",
+          "Fondant"
+        ],
+        [
+          "Sauces",
+          "Béarnaise",
+          "Mayonnaise",
+          "Hollandaise",
+          "Vinaigrette"
+        ],
+        [
+          "Fromages italiens",
+          "Mozzarella",
+          "Parmesan",
+          "Gorgonzola",
+          "Ricotta"
+        ],
+        [
+          "Épices",
+          "Cannelle",
+          "Muscade",
+          "Curcuma",
+          "Paprika"
+        ]
+      ]
+    },
+    {
+      "groups": [
+        [
+          "Peintres",
+          "Monet",
+          "Picasso",
+          "Dalí",
+          "Matisse"
+        ],
+        [
+          "Compositeurs",
+          "Mozart",
+          "Chopin",
+          "Bach",
+          "Vivaldi"
+        ],
+        [
+          "Écrivains français",
+          "Hugo",
+          "Zola",
+          "Balzac",
+          "Proust"
+        ],
+        [
+          "Philosophes",
+          "Platon",
+          "Descartes",
+          "Kant",
+          "Sartre"
+        ]
+      ]
+    },
+    {
+      "groups": [
+        [
+          "… de poche",
+          "Lampe",
+          "Argent",
+          "Calculatrice",
+          "Couteau"
+        ],
+        [
+          "… de nuit",
+          "Chemise",
+          "Boîte",
+          "Table",
+          "Oiseau"
+        ],
+        [
+          "… de bain",
+          "Salle",
+          "Serviette",
+          "Sel",
+          "Maillot"
+        ],
+        [
+          "… de bord",
+          "Tableau",
+          "Journal",
+          "Commandant",
+          "Carnet"
+        ]
+      ]
+    },
+    {
+      "groups": [
+        [
+          "Gaz",
+          "Oxygène",
+          "Azote",
+          "Hélium",
+          "Néon"
+        ],
+        [
+          "Organes",
+          "Foie",
+          "Rein",
+          "Poumon",
+          "Cœur"
+        ],
+        [
+          "Os du corps",
+          "Fémur",
+          "Tibia",
+          "Radius",
+          "Crâne"
+        ],
+        [
+          "Unités de mesure",
+          "Watt",
+          "Volt",
+          "Ampère",
+          "Newton"
+        ]
+      ]
+    },
+    {
+      "groups": [
+        [
+          "Artistes francophones",
+          "Stromae",
+          "Angèle",
+          "Orelsan",
+          "Zaz"
+        ],
+        [
+          "Groupes britanniques",
+          "Queen",
+          "Coldplay",
+          "Oasis",
+          "Muse"
+        ],
+        [
+          "Percussions",
+          "Batterie",
+          "Djembé",
+          "Xylophone",
+          "Tambourin"
+        ],
+        [
+          "Styles de musique",
+          "Jazz",
+          "Reggae",
+          "Funk",
+          "Disco"
+        ]
+      ]
+    },
+    {
+      "groups": [
+        [
+          "Postes au football",
+          "Gardien",
+          "Défenseur",
+          "Milieu",
+          "Attaquant"
+        ],
+        [
+          "Footballeurs français",
+          "Zidane",
+          "Mbappé",
+          "Platini",
+          "Griezmann"
+        ],
+        [
+          "Sports d'hiver",
+          "Biathlon",
+          "Luge",
+          "Curling",
+          "Bobsleigh"
+        ],
+        [
+          "Villes avec un club de Ligue 1",
+          "Lens",
+          "Nantes",
+          "Brest",
+          "Rennes"
+        ]
+      ]
+    },
+    {
+      "groups": [
+        [
+          "Réseaux sociaux",
+          "Instagram",
+          "TikTok",
+          "Snapchat",
+          "Facebook"
+        ],
+        [
+          "Consoles de jeux",
+          "Switch",
+          "PlayStation",
+          "Xbox",
+          "Wii"
+        ],
+        [
+          "Moteurs de recherche",
+          "Google",
+          "Bing",
+          "Qwant",
+          "Yahoo"
+        ],
+        [
+          "Messageries",
+          "WhatsApp",
+          "Telegram",
+          "Signal",
+          "Messenger"
+        ]
+      ]
+    },
+    {
+      "groups": [
+        [
+          "Créatures imaginaires",
+          "Licorne",
+          "Dragon",
+          "Sirène",
+          "Griffon"
+        ],
+        [
+          "Monstres de cinéma",
+          "Dracula",
+          "Frankenstein",
+          "Alien",
+          "Predator"
+        ],
+        [
+          "Constellations",
+          "Orion",
+          "Cassiopée",
+          "Andromède",
+          "Grande Ourse"
+        ],
+        [
+          "Héros grecs",
+          "Ulysse",
+          "Achille",
+          "Hercule",
+          "Thésée"
+        ]
+      ]
+    },
+    {
+      "groups": [
+        [
+          "Spécialités régionales",
+          "Choucroute",
+          "Bouillabaisse",
+          "Cassoulet",
+          "Tartiflette"
+        ],
+        [
+          "Monuments parisiens",
+          "Louvre",
+          "Panthéon",
+          "Sacré-Cœur",
+          "Invalides"
+        ],
+        [
+          "Châteaux de la Loire",
+          "Chambord",
+          "Chenonceau",
+          "Amboise",
+          "Cheverny"
+        ],
+        [
+          "Vins et appellations",
+          "Bordeaux",
+          "Champagne",
+          "Beaujolais",
+          "Chablis"
+        ]
+      ]
+    },
+    {
+      "groups": [
+        [
+          "Poissons",
+          "Sole",
+          "Bar",
+          "Thon",
+          "Raie"
+        ],
+        [
+          "Oiseaux",
+          "Merle",
+          "Pie",
+          "Grue",
+          "Coq"
+        ],
+        [
+          "Outils",
+          "Marteau",
+          "Tournevis",
+          "Pince",
+          "Clé"
+        ],
+        [
+          "Insectes",
+          "Fourmi",
+          "Grillon",
+          "Mante",
+          "Puce"
+        ]
+      ]
+    }
+  ]
+}
