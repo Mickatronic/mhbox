@@ -19,6 +19,51 @@ const TV_MODE = location.pathname.replace(/\/+$/, '') === '/tv';
 const TV_KEY = 'hvlt_tv_code';
 if (TV_MODE) document.body.classList.add('tv-view');
 
+// ---- Ambiance : bruitages et animations ----
+// L'hôte choisit (réglages + boutons en bas à droite) ; le serveur relaie le choix à la TV et
+// aux téléphones (événement room:prefs). Mémorisé sur l'appareil de l'hôte.
+const PREFS_KEY = 'hvlt_prefs';
+let ambiance = (() => { try { return { sound: true, anim: true, ...JSON.parse(localStorage.getItem(PREFS_KEY) || '{}') }; } catch { return { sound: true, anim: true }; } })();
+function applyAmbiance() {
+  document.body.classList.toggle('no-anim', !ambiance.anim);
+  if (window.HVSfx) HVSfx.setEnabled(ambiance.sound);
+  const s = document.getElementById('ambSound'), a = document.getElementById('ambAnim');
+  if (s) { s.textContent = ambiance.sound ? '🔊' : '🔇'; s.title = ambiance.sound ? 'Couper les bruitages' : 'Activer les bruitages'; s.classList.toggle('off', !ambiance.sound); }
+  if (a) { a.textContent = '✨'; a.title = ambiance.anim ? 'Couper les animations' : 'Activer les animations'; a.classList.toggle('off', !ambiance.anim); }
+  document.querySelectorAll('[data-amb]').forEach(el => { el.checked = !!ambiance[el.dataset.amb]; });
+}
+function setAmbiance(key, on) {
+  ambiance[key] = on;
+  localStorage.setItem(PREFS_KEY, JSON.stringify(ambiance));
+  applyAmbiance();
+  if (key === 'sound' && on && window.HVSfx) HVSfx.play('next');
+  if (roomCode && !TV_MODE) socket.emit('host:prefs', { code: roomCode, [key]: on });
+}
+function pushAmbiance() { if (roomCode && !TV_MODE) socket.emit('host:prefs', { code: roomCode, sound: ambiance.sound, anim: ambiance.anim }); }
+function ambianceButtons() {
+  if (TV_MODE || document.getElementById('ambBar')) return;
+  const bar = document.createElement('div');
+  bar.id = 'ambBar'; bar.className = 'amb-bar';
+  bar.innerHTML = '<button id="ambSound" class="amb-btn"></button><button id="ambAnim" class="amb-btn"></button>';
+  document.body.appendChild(bar);
+  document.getElementById('ambSound').onclick = () => setAmbiance('sound', !ambiance.sound);
+  document.getElementById('ambAnim').onclick = () => setAmbiance('anim', !ambiance.anim);
+  applyAmbiance();
+}
+function ambianceBlock() {
+  return `<details class="settings-group"><summary>🎛️ Ambiance de l'écran TV</summary>
+    <div class="opt-block">
+      <label class="switch-row"><input type="checkbox" data-amb="sound" ${ambiance.sound ? 'checked' : ''} onchange="setAmbiance('sound', this.checked)"><span>🔊 Bruitages<small>Petits sons discrets aux moments clés (réponses reçues, révélation, fin du chrono…).</small></span></label>
+      <label class="switch-row"><input type="checkbox" data-amb="anim" ${ambiance.anim ? 'checked' : ''} onchange="setAmbiance('anim', this.checked)"><span>✨ Animations<small>Apparitions en douceur, halo sur la bonne réponse, lettres qui glissent… (TV et téléphones).</small></span></label>
+      <p class="hint">Modifiable à tout moment avec les boutons 🔊 et ✨ en bas à droite.</p>
+    </div></details>`;
+}
+socket.on('room:prefs', (p) => {
+  if (!p) return;
+  if (TV_MODE) { ambiance = { ...ambiance, ...p }; applyAmbiance(); }
+});
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', () => { applyAmbiance(); ambianceButtons(); }); else { applyAmbiance(); ambianceButtons(); }
+
 function hostAction(action, payload) {
   if (TV_MODE) return;
   socket.emit('host:action', { code: roomCode, action, payload: payload || {} });
@@ -156,6 +201,7 @@ function attemptResume() {
     if (!res || res.error) { clearSession(); return startWizard(); }
     roomCode = session.code;
     hostToken = session.hostToken;
+    pushAmbiance();
     if (res.phase === 'LOBBY') {
       // La sélection des jeux est un état client ; on la restaure depuis le brouillon local.
       const draft = loadDraft();
@@ -206,6 +252,7 @@ function ensureRoom() {
     if (!res || res.error) return alert((res && res.error) || 'Impossible de créer la partie');
     roomCode = res.code; hostToken = res.hostToken;
     saveSession();
+    pushAmbiance();
     renderWizard();
   });
 }
@@ -489,6 +536,17 @@ function renderGameParams(type) {
       </div>
       <p class="hint">Les questions viennent des thèmes de Quiz Duel cochés ci-dessus.</p>`;
   }
+  if (type === 'pousselettres') {
+    const num = (key, val, min, label, hint, max) => `<label class="num-row"><span>${label}${hint ? `<small>${hint}</small>` : ''}</span>
+      <input type="text" inputmode="numeric" value="${val}" onchange="setParam('pousselettres','${key}', this.value, ${min}${max ? ', ' + max : ''}); this.value = gp('pousselettres')['${key}']"></label>`;
+    return `<div class="opt-block"><h4>Partie</h4>
+        ${num('turnSeconds', p.turnSeconds || 30, 15, 'Temps par tour', 'secondes pour trouver un mot', 90)}
+        ${num('target', p.target || 5, 3, 'Lettres à sortir pour gagner', 'de 3 à 8', 8)}
+        ${num('depth', p.depth || 3, 2, 'Longueur de la piste', 'cases de chaque côté (2 = rapide, 4 = longue)', 4)}
+        <label class="switch-row"><input type="checkbox" ${p.contest !== false ? 'checked' : ''} onchange="gp('pousselettres').contest = this.checked; saveDraft()"><span>⚖️ Contestation<small>L'équipe adverse peut contester un mot (orthographe, catégorie) : tout le monde vote. Contestation rejetée = l'équipe rejoue.</small></span></label>
+      </div>
+      <p class="hint">Les équipes sont formées au hasard au lancement. Chaque joueur écrit le mot de son équipe à tour de rôle ; les autres l'aident à voix haute.</p>`;
+  }
   if (type === 'bluff') {
     const num = (key, val, min, label, hint, max) => `<label class="num-row"><span>${label}${hint ? `<small>${hint}</small>` : ''}</span>
       <input type="text" inputmode="numeric" value="${val}" onchange="setParam('bluff','${key}', this.value, ${min}${max ? ', ' + max : ''}); this.value = gp('bluff')['${key}']"></label>`;
@@ -588,7 +646,7 @@ function renderStep2() {
   const sections = wizard.selectedGames.map((type, idx) => {
     const game = availableGames.find(g => g.type === type);
     const packs = wizard.packsCache[type] || [];
-    const needsPacks = ['quiplash', 'undercover', 'quizduel', 'headsup', 'drawchain', 'timesup', 'blancmanger', 'cagnotte', 'bluff'].includes(type);
+    const needsPacks = ['quiplash', 'undercover', 'quizduel', 'headsup', 'drawchain', 'timesup', 'blancmanger', 'cagnotte', 'bluff', 'pousselettres'].includes(type);
     let packSection = '';
     if (needsPacks) {
       const activeFilters = wizard.tagFilters[type] || [];
@@ -599,7 +657,7 @@ function renderStep2() {
         const checked = (wizard.selectedPacks[type] || []).includes(p.name) ? 'checked' : '';
         return `<label class="pack-tile" data-pack-of="${type}" data-name="${escHtml(p.name.toLowerCase())}">
           <input type="checkbox" ${checked} onchange="togglePack('${type}','${p.name.replace(/\\/g, '\\\\').replace(/'/g, "\\'")}'); this.closest('details').querySelector('.pk-count').textContent = packCount('${type}')">
-          ${p.icon ? `<span class="pt-ico">${p.icon}</span>` : ''}<span class="pt-name">${escHtml(p.name)}${p.count ? `<small>${p.count} ${type === 'bluff' ? 'mots' : 'questions'}</small>` : ''}</span>
+          ${p.icon ? `<span class="pt-ico">${p.icon}</span>` : ''}<span class="pt-name">${escHtml(p.name)}${p.count ? `<small>${p.count} ${type === 'bluff' ? 'mots' : type === 'pousselettres' ? 'catégories' : 'questions'}</small>` : ''}</span>
         </label>`;
       }).join('') || '<p class="hint">Aucun paquet pour ce filtre.</p>';
       packSection = `<div class="opt-block"><h4>Contenu</h4>
@@ -618,13 +676,14 @@ function renderStep2() {
       <details class="settings-group" ${idx === 0 || wizard.selectedGames.length === 1 ? 'open' : ''}>
         <summary>${gameIcon(game)} ${gameName(game)} <span class="hint pk-count" style="font-weight:600;margin-left:8px">${packCount(type)}</span></summary>
         ${packSection}
-        ${params ? (type === 'quizduel' || type === 'cagnotte' || type === 'bluff' ? params : `<div class="opt-block"><h4>Options</h4>${params}</div>`) : ''}
+        ${params ? (type === 'quizduel' || type === 'cagnotte' || type === 'bluff' || type === 'pousselettres' ? params : `<div class="opt-block"><h4>Options</h4>${params}</div>`) : ''}
       </details>`;
   }).join('');
 
   wizardShell(`
       <div class="step-head"><h2>Réglages</h2><p class="hint">Tout est déjà réglé par défaut : ouvre un jeu seulement si tu veux changer quelque chose.</p></div>
       ${sections || '<p class="hint">Aucun jeu sélectionné.</p>'}
+      ${ambianceBlock()}
       <div class="toolbar" style="justify-content:space-between">
         <button class="secondary" id="backBtn">← Jeux</button>
         <button class="green" id="toStep3Btn">Suivant : lancer →</button>
@@ -650,6 +709,9 @@ function gameSummary(type) {
   if (type === 'cagnotte') {
     bits.push({ facile: '🙂 facile', mixte: '⚖️ mixte', difficile: '🔥 difficile' }[p.level || 'mixte']);
     bits.push(`manche de ${p.roundSeconds || 120} s`);
+  }
+  if (type === 'pousselettres') {
+    bits.push(`${p.turnSeconds || 30} s par tour`, `${p.target || 5} lettres à sortir`);
   }
   if (type === 'bluff') {
     bits.push(p.writeFakes === false ? '🔎 devinette seule' : '✍️ bluff');
@@ -892,7 +954,8 @@ socket.on('game:activate', (data) => {
     timesup: renderTimesup,
     blancmanger: renderBlancmanger,
     cagnotte: renderCagnotte,
-    bluff: renderBluff
+    bluff: renderBluff,
+    pousselettres: renderPousse
   }[data.type] || (() => {}))(data);
 });
 
@@ -907,7 +970,8 @@ socket.on('game:update', (data) => {
     timesup: updateTimesup,
     blancmanger: updateBlancmanger,
     cagnotte: updateCagnotte,
-    bluff: updateBluff
+    bluff: updateBluff,
+    pousselettres: updatePousse
   }[data.type] || (() => {}))(data);
 });
 
@@ -921,7 +985,8 @@ socket.on('game:reveal', (data) => {
     blancmanger: revealBlancmanger,
     timesup: revealTimesup,
     cagnotte: revealCagnotte,
-    bluff: revealBluff
+    bluff: revealBluff,
+    pousselettres: revealPousse
   }[data.type] || (() => {}))(data);
 });
 
@@ -1330,6 +1395,129 @@ function revealBluff(data) {
       </tbody></table>
       <div class="player-grid">${scorePills(data.scores)}</div>
     </div>`;
+  addButton('yellow', '🏁 Terminer', () => hostAction('finish'));
+}
+
+// ============================================================
+// POUSSE-LETTRES — écran TV : la piste de lettres entre les deux camps
+// ============================================================
+let plBoardEl = null;   // la piste est gardée d'un écran à l'autre pour que les lettres glissent
+let plBoardDepth = 0;
+let plLastKey = '';
+function plBuildBoard(depth, board) {
+  plBoardDepth = depth;
+  const el = document.createElement('div');
+  el.className = 'pl-board';
+  el.style.setProperty('--rows', 2 * depth + 3);
+  el.style.setProperty('--cols', board.length);
+  let rows = '';
+  for (let r = 0; r < 2 * depth + 3; r++) {
+    const cls = r === 0 ? 'camp top' : r === 2 * depth + 2 ? 'camp bottom' : r === depth + 1 ? 'mid' : '';
+    rows += `<div class="pl-row ${cls}" style="--r:${r}"></div>`;
+  }
+  el.innerHTML = rows + board.map((t, i) => `<div class="pl-tile" data-l="${t.letter}" style="--c:${i}">${t.letter}</div>`).join('');
+  plBoardEl = el;
+}
+function plSetTile(t) {
+  const tile = plBoardEl && plBoardEl.querySelector(`.pl-tile[data-l="${t.letter}"]`);
+  if (!tile) return;
+  tile.style.setProperty('--r', plBoardDepth + 1 - t.pos);
+  tile.classList.toggle('out', t.out !== null);
+  tile.classList.toggle('out0', t.out === 0);
+  tile.classList.toggle('out1', t.out === 1);
+}
+function plMountBoard(data, moves) {
+  if (!plBoardEl || plBoardDepth !== data.depth || data.turn === 1 && !moves && data.board.every(t => t.pos === 0)) plBuildBoard(data.depth, data.board);
+  const slot = document.getElementById('plSlot');
+  if (slot) slot.replaceWith(plBoardEl);
+  if (moves && moves.length && !document.body.classList.contains('no-anim')) {
+    // Les lettres glissent une à une, dans l'ordre du mot.
+    moves.forEach((m, i) => setTimeout(() => {
+      plSetTile(m);
+      const tile = plBoardEl.querySelector(`.pl-tile[data-l="${m.letter}"]`);
+      if (tile) { tile.classList.remove('bump'); void tile.offsetWidth; tile.classList.add('bump'); }
+      if (window.HVSfx) HVSfx.play(m.out !== null ? 'bank' : 'count', 60);
+    }, 350 + i * 260));
+    setTimeout(() => data.board.forEach(plSetTile), 400 + moves.length * 260);
+  } else {
+    data.board.forEach(plSetTile);
+  }
+}
+function plTeams(data) {
+  const t = data.teams;
+  const pill = (i) => `<div class="pl-team t${i} ${data.team === i ? 'on' : ''}">
+      <div class="pl-tname">${t[i].icon} ${escHtml(t[i].name)}</div>
+      <div class="pl-outs">${Array.from({ length: data.target }, (_, k) => `<span class="${k < t[i].outs ? 'full' : ''}"></span>`).join('')}</div>
+      <small>${t[i].players.map(p => escHtml(p.name)).join(' · ')}</small></div>`;
+  return { top: pill(1), bottom: pill(0) };
+}
+function renderPousse(data) {
+  clearInterval(cgTicker);
+  const T = plTeams(data);
+  const active = data.teams[data.team] || {};
+  let center = '';
+  let tools = '';
+  if (data.phase === 'turn') {
+    center = `<div class="pl-cat">${escHtml(data.category)}</div>
+      <p class="pl-sub">${active.icon} <b>${escHtml(active.name)}</b>${data.replay ? ' rejoue' : ''} · ${escHtml(data.captainName)} écrit le mot <span class="timer-ring sm" data-cg-deadline="${data.deadline}"></span></p>`;
+    tools = `<button class="secondary" onclick="hostAction('skipPhase')">⏭️ Passer le tour</button>`;
+  } else if (data.phase === 'check') {
+    center = `<div class="pl-cat dim">${escHtml(data.category)}</div>
+      <div class="pl-word">${escHtml(data.word)}</div>
+      <p class="pl-sub">${data.moves.length ? `${data.moves.length} déplacement${data.moves.length > 1 ? 's' : ''}` : 'Aucune lettre de ce mot sur la piste'} · l'équipe adverse peut contester <span data-cg-deadline="${data.deadline}" data-cg-format="s"></span></p>`;
+    tools = `<button class="secondary" onclick="hostAction('skipPhase')">✅ Valider</button>`;
+  } else if (data.phase === 'vote') {
+    center = `<div class="pl-cat dim">${escHtml(data.category)}</div>
+      <div class="pl-word">${escHtml(data.word)}</div>
+      <p class="pl-sub">⚖️ ${escHtml(data.contesterName)} conteste : votez sur vos téléphones (orthographe et catégorie) <span data-cg-deadline="${data.deadline}" data-cg-format="s"></span></p>
+      <div class="bf-progress"><div class="bar"><span id="bfprog" style="width:${Math.round(100 * data.received / Math.max(1, data.expected))}%"></span></div><small id="bftxt">${data.received} / ${data.expected} vote(s)</small></div>`;
+    tools = `<button class="secondary" onclick="hostAction('skipPhase')">⏭️ Clore le vote</button>`;
+  } else if (data.phase === 'verdict') {
+    center = `<div class="pl-word ${data.refused ? 'ko' : 'ok'}">${escHtml(data.word)}</div>
+      <p class="pl-sub">${data.refused ? `❌ Mot refusé (${data.no} contre ${data.yes}) : les lettres reviennent, tour perdu.` : `✅ Mot validé (${data.yes} pour, ${data.no} contre) : contestation rejetée, ${escHtml(active.name)} rejoue !`}</p>`;
+  } else if (data.phase === 'timeout') {
+    center = `<div class="pl-word ko">⌛ Temps écoulé</div><p class="pl-sub">${escHtml(active.name)} n'a pas trouvé de mot.</p>`;
+  }
+  const hist = (data.history || []).slice().reverse().map(h => `<span class="pill ${h.refused ? 'pl-ref' : ''}">${data.teams[h.team].icon} ${h.word ? escHtml(h.word) : '⌛'}</span>`).join('');
+  app.innerHTML = `${QD_LOGO}
+    ${roundBadge(`🔤 Pousse-Lettres · Tour ${data.turn}`)}
+    <div class="card wide pl-card">
+      ${T.top}
+      <div id="plSlot"></div>
+      ${T.bottom}
+      <div class="pl-center">${center}</div>
+      ${hist ? `<div class="pl-hist">${hist}</div>` : ''}
+    </div>
+    <div class="toolbar" style="justify-content:center">${tools}<button class="secondary" onclick="hostAction('finishNow')">🏁 Arrêter la partie</button></div>`;
+  plMountBoard(data, data.phase === 'check' ? data.moves : null);
+  const key = `${data.phase}|${data.turn}`;
+  if (key === plLastKey) app.querySelectorAll('.card, .logo').forEach(el => { el.style.animation = 'none'; el.classList.add('hv-still'); });
+  plLastKey = key;
+  if (window.HVSfx && data.phase === 'verdict') HVSfx.play(data.refused ? 'bad' : 'good');
+  if (window.HVSfx && data.phase === 'timeout') HVSfx.play('bad');
+  cgStartTicker();
+}
+function updatePousse(data) {
+  if (data.kind !== 'progress') return;
+  const bar = document.getElementById('bfprog'), txt = document.getElementById('bftxt');
+  if (bar) bar.style.width = `${Math.round((data.received / Math.max(1, data.expected)) * 100)}%`;
+  if (txt) txt.textContent = `${data.received} / ${data.expected} vote(s)`;
+}
+function revealPousse(data) {
+  if (data.phase !== 'end') return;
+  clearInterval(cgTicker);
+  const w = data.teams[data.winner];
+  if (!data.error) confetti(90);
+  app.innerHTML = `${QD_LOGO}
+    ${roundBadge('🔤 Pousse-Lettres · résultat')}
+    <div class="card wide pl-card">
+      ${data.error ? `<h2 class="title-font">${escHtml(data.error)}</h2>` : `<h2 class="title-font" style="color:var(--yellow)">${w.icon} ${escHtml(w.name)} gagne !</h2>
+      <p class="pl-sub">${data.outs[0]} lettre${data.outs[0] > 1 ? 's' : ''} sortie${data.outs[0] > 1 ? 's' : ''} pour ${escHtml(data.teams[0].name)}, ${data.outs[1]} pour ${escHtml(data.teams[1].name)}${data.tie ? ' : égalité, l\'équipe qui a joué en second l\'emporte' : ''} · ${data.words} mot${data.words > 1 ? 's' : ''} joués</p>`}
+      <div id="plSlot"></div>
+      <div class="player-grid">${scorePills(data.scores)}</div>
+    </div>`;
+  plMountBoard({ ...data, turn: 0 }, null);
+  plBoardEl = null;
   addButton('yellow', '🏁 Terminer', () => hostAction('finish'));
 }
 

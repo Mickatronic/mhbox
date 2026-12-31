@@ -25,6 +25,7 @@ class Room {
     this.activeGameType = null;
     this.gameState = {};              // état interne propre au module de jeu actif
     this.idCounter = 0;
+    this.prefs = { sound: true, anim: true }; // ambiance réglée par l'hôte, appliquée sur la TV et les téléphones
 
     // --- Cache pour la reconnexion (host & joueurs) : on rejoue simplement
     // le dernier événement pertinent au lieu de reconstruire un état complexe. ---
@@ -99,6 +100,7 @@ class Room {
   // Rejoue l'état courant vers UN socket qui vient de se (re)connecter
   resyncTo(io, socketId, playerId) {
     io.to(socketId).emit('room:players', this.playerList());
+    io.to(socketId).emit('room:prefs', this.prefs);
     if (this.phase === 'PLAYING') {
       if (this.lastActivate) io.to(socketId).emit('game:activate', this.lastActivate);
       if (this.lastReveal) io.to(socketId).emit('game:reveal', this.lastReveal);

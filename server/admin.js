@@ -17,7 +17,8 @@ const SCHEMAS = {
   headsup:     { field: 'names',     itemType: 'text' },
   drawchain:   { field: 'words',     itemType: 'text' },
   blancmanger: { itemType: 'blancmanger', fields: ['blackCards', 'whiteCards'] },
-  bluff:       { field: 'words',     itemType: 'bluff' }
+  bluff:       { field: 'words',     itemType: 'bluff' },
+  pousselettres: { field: 'categories', itemType: 'text' }
 };
 
 const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'changeme123';

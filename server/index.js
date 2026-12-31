@@ -80,6 +80,7 @@ function mountRoutes({ sessionMiddleware, sessionForHandshake }) {
       name: p.name, tags: p.data.tags || [],
       ...(icon ? { icon: icon(p), count: (p.data.questions || []).length } : {}),
       ...(contentType === 'bluff' ? { icon: p.data.icon || '📖', count: (p.data.words || []).length } : {}),
+      ...(contentType === 'pousselettres' ? { icon: p.data.icon || '🔤', count: (p.data.categories || []).length } : {}),
     })));
   });
 
@@ -171,6 +172,15 @@ io.on('connection', (socket) => {
     }
     const entry = registry[room.activeGameType];
     if (entry) safeRun(() => entry.mod.onHostAction(room, io, socket, action, payload || {}), `${room.activeGameType}.onHostAction(${action})`);
+  });
+
+  // Ambiance (bruitages / animations) : choisie par l'hôte, appliquée sur la TV et les téléphones.
+  socket.on('host:prefs', ({ code, sound, anim } = {}) => {
+    const room = games.get(code);
+    if (!room || !socket.data.isHost || socket.data.roomCode !== code) return;
+    if (typeof sound === 'boolean') room.prefs.sound = sound;
+    if (typeof anim === 'boolean') room.prefs.anim = anim;
+    io.to(room.code).emit('room:prefs', room.prefs);
   });
 
   // --- ÉCRAN TV (lecture seule) ---

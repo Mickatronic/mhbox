@@ -23,6 +23,8 @@ function clearSession() { localStorage.removeItem(SESSION_KEY); }
 // réseau reconnectée automatiquement par Socket.IO — retente de se rattacher à la
 // partie en cours avant de proposer l'écran de saisie du code.
 socket.on('connect', () => attemptResume());
+// Animations : l'hôte peut les couper pour tout le monde.
+socket.on('room:prefs', (p) => { if (p) document.body.classList.toggle('no-anim', p.anim === false); });
 
 function updateUrl(code, name) {
   const url = new URL(location.href);
@@ -145,19 +147,19 @@ socket.on('game:activate', (data) => {
   document.body.classList.add('hv-ingame');
   ({ quiplash: pQuiplashActivate, undercover: pUndercoverActivate, quizduel: pQuizduelActivate,
      headsup: pHeadsupActivate, drawchain: pDrawchainActivate, dixit: pDixitActivate,
-     timesup: pTimesupActivate, blancmanger: pBlancmangerActivate, cagnotte: pCagnotteActivate, bluff: pBluffActivate }[data.type] || (() => {}))(data);
+     timesup: pTimesupActivate, blancmanger: pBlancmangerActivate, cagnotte: pCagnotteActivate, bluff: pBluffActivate, pousselettres: pPousseActivate }[data.type] || (() => {}))(data);
 });
 socket.on('game:privateData', (data) => {
   ({ quiplash: pQuiplashPrivate, undercover: pUndercoverPrivate, headsup: pHeadsupPrivate,
      drawchain: pDrawchainPrivate, dixit: pDixitPrivate, timesup: pTimesupPrivate,
-     blancmanger: pBlancmangerPrivate, bluff: pBluffPrivate }[data.type] || (() => {}))(data);
+     blancmanger: pBlancmangerPrivate, bluff: pBluffPrivate, pousselettres: pPoussePrivate }[data.type] || (() => {}))(data);
 });
 socket.on('game:update', (data) => {
   ({ headsup: pHeadsupUpdate, timesup: pTimesupUpdate }[data.type] || (() => {}))(data);
 });
 socket.on('game:reveal', (data) => {
   ({ quiplash: pQuiplashReveal, undercover: pUndercoverReveal, quizduel: pQuizduelReveal,
-     dixit: pDixitReveal, blancmanger: pBlancmangerReveal, cagnotte: pCagnotteReveal, bluff: pBluffReveal }[data.type] || (() => {}))(data);
+     dixit: pDixitReveal, blancmanger: pBlancmangerReveal, cagnotte: pCagnotteReveal, bluff: pBluffReveal, pousselettres: pPousseReveal }[data.type] || (() => {}))(data);
 });
 
 // ============================================================
@@ -558,6 +560,116 @@ function pBluffReveal(data) {
   const idx = data.ranking.findIndex(r => r.id === myId);
   const r = data.ranking[idx];
   renderWaiting(r ? `Faux-Semblant terminé !<br><small>${idx + 1}e · 🔎 ${r.found} trouvée(s) · 🎭 ${r.fooled} piégé(s) · ${r.points} pts</small>` : 'Faux-Semblant terminé !', idx === 0 ? '🏆' : '🎭');
+}
+
+// ============================================================
+// POUSSE-LETTRES — sur le téléphone : le capitaine écrit, l'adversaire peut contester
+// ============================================================
+let pplData = null;
+let pplError = null;
+let pplSent = '';
+let pplVoted = '';
+let pplTicker = null;
+let pplLastKey = '';
+function pplTick() {
+  clearInterval(pplTicker);
+  const tick = () => {
+    const els = document.querySelectorAll('[data-pl-deadline]');
+    if (!els.length) { clearInterval(pplTicker); return; }
+    els.forEach(el => { el.textContent = `${Math.max(0, Math.ceil((Number(el.dataset.plDeadline) - Date.now()) / 1000))}s`; });
+  };
+  tick();
+  pplTicker = setInterval(tick, 500);
+}
+function pPousseRender() {
+  const d = pplData;
+  if (!d) return;
+  const myTeam = d.teams.findIndex(t => t.players.some(p => p.id === myId));
+  const mine = myTeam === d.team;
+  const T = d.teams;
+  const score = `<div class="pl-mscore">${[0, 1].map(i => `<span class="t${i} ${i === myTeam ? 'me' : ''}">${T[i].icon} ${T[i].outs}/${d.target}</span>`).join('')}</div>`;
+  const head = `${P_LOGO}<p class="hint" style="margin:0 0 4px">🔤 Tour ${d.turn} · tu es ${myTeam >= 0 ? `${T[myTeam].icon} ${escAttr(T[myTeam].name)}` : 'spectateur'}</p>${score}`;
+  const key = `${d.phase}|${d.turn}`;
+  if (d.phase === 'turn') {
+    const cat = `<p class="pl-mcat">${escAttr(d.category)}</p>`;
+    if (d.captainId === myId) {
+      const sent = pplSent === key;
+      app.innerHTML = `${head}<div class="card">${cat}
+        <p style="font-weight:700">C'est toi qui écris le mot de l'équipe !</p>
+        <input type="text" id="plWord" maxlength="30" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Un seul mot" ${sent ? 'disabled' : ''}>
+        ${pplError && pplError.turn === d.turn ? `<p class="pl-err">${escAttr(pplError.error)}</p>` : ''}
+        <div class="toolbar" style="justify-content:center;margin-top:10px">
+          <button class="yellow" id="plSend" ${sent ? 'disabled' : ''}>Valider</button>
+          <button class="secondary" id="plPass">Passer</button></div>
+        <p class="hint">Mettez-vous d'accord à voix haute avant de valider. <span data-pl-deadline="${d.deadline}"></span></p></div>`;
+      const input = document.getElementById('plWord');
+      const send = () => {
+        const w = input.value.trim();
+        if (!w) return;
+        pplError = null; pplSent = key;
+        document.getElementById('plSend').disabled = true;
+        playerAction('word', { word: w });
+        // Si le serveur refuse le mot (déjà joué…), il renvoie une erreur et on réactive.
+        setTimeout(() => { if (pplSent === key && pplData && pplData.phase === 'turn' && pplData.turn === d.turn) { pplSent = ''; pPousseRender(); } }, 1500);
+      };
+      document.getElementById('plSend').onclick = send;
+      input.onkeydown = (e) => { if (e.key === 'Enter') send(); };
+      document.getElementById('plPass').onclick = () => playerAction('pass');
+      if (!sent) input.focus();
+    } else if (mine) {
+      app.innerHTML = `${head}<div class="card">${cat}<p>✍️ <b>${escAttr(d.captainName)}</b> écrit le mot de ton équipe.</p><p class="hint">Aide-le à voix haute ! <span data-pl-deadline="${d.deadline}"></span></p></div>`;
+    } else {
+      app.innerHTML = `${head}<div class="card">${cat}<p>👀 L'équipe adverse cherche un mot…</p><p class="hint">Prépare-toi à contester si besoin. <span data-pl-deadline="${d.deadline}"></span></p></div>`;
+    }
+  } else if (d.phase === 'check') {
+    const canContest = myTeam >= 0 && !mine;
+    app.innerHTML = `${head}<div class="card"><p class="hint">${escAttr(d.category)}</p><p class="pl-mword">${escAttr(d.word)}</p>
+      ${canContest ? `<p>Mal orthographié ou hors catégorie ?</p><button class="secondary pl-contest" id="plContest">❌ Contester</button>` : '<p>Les lettres avancent…</p>'}
+      <p class="hint"><span data-pl-deadline="${d.deadline}"></span></p></div>`;
+    if (canContest) document.getElementById('plContest').onclick = () => playerAction('contest');
+  } else if (d.phase === 'vote') {
+    if (pplVoted === key) {
+      app.innerHTML = `${head}<div class="card"><p class="pl-mword">${escAttr(d.word)}</p><p>🗳️ Vote envoyé.</p><p class="hint">Résultat dans un instant… <span data-pl-deadline="${d.deadline}"></span></p></div>`;
+    } else {
+      app.innerHTML = `${head}<div class="card"><p class="hint">${escAttr(d.category)}</p><p class="pl-mword">${escAttr(d.word)}</p>
+        <p>⚖️ ${escAttr(d.contesterName)} conteste. Ce mot est-il bien écrit et dans la catégorie ?</p>
+        <div class="toolbar" style="justify-content:center"><button class="green" id="plYes">✅ Valide</button><button class="secondary" id="plNo">❌ Refusé</button></div>
+        <p class="hint">Soyez de bonne foi ! <span data-pl-deadline="${d.deadline}"></span></p></div>`;
+      const v = (ok) => { pplVoted = key; playerAction('vote', { ok }); pPousseRender(); };
+      document.getElementById('plYes').onclick = () => v(true);
+      document.getElementById('plNo').onclick = () => v(false);
+    }
+  } else if (d.phase === 'verdict') {
+    app.innerHTML = `${head}<div class="card"><p class="pl-mword">${escAttr(d.word)}</p><p>${d.refused ? '❌ Mot refusé : les lettres reviennent.' : `✅ Mot validé : ${escAttr(T[d.team].name)} rejoue !`}</p></div>`;
+  } else if (d.phase === 'timeout') {
+    app.innerHTML = `${head}<div class="card"><p class="pl-mword">⌛</p><p>Temps écoulé pour ${escAttr(T[d.team].name)}.</p></div>`;
+  }
+  if (key === pplLastKey) app.querySelectorAll('.card, .logo').forEach(el => { el.style.animation = 'none'; el.classList.add('hv-still'); });
+  pplLastKey = key;
+  pplTick();
+}
+function pPousseActivate(data) {
+  // Ne pas effacer un mot en cours de saisie si le même écran est réaffiché.
+  const typing = pplData && pplData.phase === 'turn' && data.phase === 'turn' && pplData.turn === data.turn && document.getElementById('plWord');
+  pplData = data;
+  if (!typing) pPousseRender();
+}
+function pPoussePrivate(data) {
+  if (!data.error) return;
+  pplError = data;
+  pplSent = '';
+  const input = document.getElementById('plWord');
+  const keep = input ? input.value : '';
+  pPousseRender();
+  const again = document.getElementById('plWord');
+  if (again) { again.value = keep; again.select(); }
+}
+function pPousseReveal(data) {
+  if (data.phase !== 'end') return;
+  clearInterval(pplTicker);
+  const myTeam = data.teams.findIndex(t => t.players.some(p => p.id === myId));
+  const won = myTeam === data.winner;
+  renderWaiting(data.error ? data.error : `${won ? 'Victoire' : 'Défaite'} !<br><small>${data.teams[0].icon} ${data.outs[0]} — ${data.outs[1]} ${data.teams[1].icon}</small>`, won ? '🏆' : '🔤');
 }
 
 // ============================================================

@@ -1,6 +1,6 @@
 // Bruitages discrets de l'écran hôte / TV, synthétisés à la volée (aucun fichier audio).
 // Sons courts et feutrés : sinus et triangles filtrés, attaque douce, volume bas.
-// Le bouton 🔊/🔇 (classe tv-keep : reste visible sur la TV) coupe tout ; choix mémorisé.
+// L'hôte active / coupe les bruitages (interrupteurs de host.js) ; la TV suit son choix.
 (function () {
   const KEY = 'hvSound';
   let actx = null, master = null;
@@ -56,16 +56,7 @@
     try { SOUNDS[name](); } catch { /* audio indisponible */ }
   }
 
-  // Bouton 🔊/🔇 fixe dans un coin.
-  function button() {
-    if (document.getElementById('hvSfxBtn')) return;
-    const b = document.createElement('button');
-    b.id = 'hvSfxBtn'; b.className = 'tv-keep sfx-toggle';
-    const paint = () => { b.textContent = enabled() ? '🔊' : '🔇'; b.title = enabled() ? 'Couper les bruitages' : 'Activer les bruitages'; };
-    b.onclick = () => { localStorage.setItem(KEY, enabled() ? 'off' : 'on'); paint(); if (enabled()) play('next'); };
-    paint();
-    document.body.appendChild(b);
-  }
+  function setEnabled(on) { localStorage.setItem(KEY, on ? 'on' : 'off'); }
 
   // Écoute les événements de partie et choisit le bon bruitage.
   function attach(socket) {
@@ -119,6 +110,5 @@
     lastSec = s;
   }, 200);
 
-  window.HVSfx = { play, attach, button, enabled };
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', button); else button();
+  window.HVSfx = { play, attach, enabled, setEnabled };
 })();

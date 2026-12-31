@@ -9,10 +9,10 @@ Plateforme de soirée jeux façon **Jackbox Party Pack**, auto-hébergeable : un
 (TV/vidéoprojecteur) + les joueurs qui répondent/votent/dessinent depuis leur téléphone.
 L'hôte compose une **playlist de mini-jeux** au lancement, le score est cumulé sur toute la soirée.
 
-## Les 10 mini-jeux
+## Les 11 mini-jeux
 
 À l'étape « Jeux » de l'assistant, chaque tuile affiche le **genre** du jeu (🧠 Quiz, 😂 Rire,
-🎭 Bluff, 🗣️ Oral, 🎨 Dessin, 🕵️ Déduction), une **description** (ce que c'est, comment on joue),
+🎭 Bluff, 🔤 Lettres, 🗣️ Oral, 🎨 Dessin, 🕵️ Déduction), une **description** (ce que c'est, comment on joue),
 le nombre de joueurs minimum et une **durée indicative** (champs `kind`, `desc`, `duration` de
 `server/games/index.js`).
 
@@ -170,6 +170,20 @@ le nombre de joueurs minimum et une **durée indicative** (champs `kind`, `desc`
   Mode **🔎 Devinette seule** : pas d'écriture, on cherche la vraie parmi les définitions du jeu.
   Contenu : `server/content/bluff/` (178 mots, chacun avec sa vraie définition et 3 fausses),
   éditable dans `/admin` (mot, vraie définition, fausses définitions).
+- **🔤 Pousse-Lettres** — jeu de lettres en équipes (2 joueurs minimum). Deux équipes formées au
+  hasard, une piste de 17 lettres (B C D F G H I L M N O P R S T U V) au milieu de l'écran. À chaque
+  tour une catégorie s'affiche ; le capitaine du tour (chacun son tour dans l'équipe) écrit **un
+  seul mot** sur son téléphone pendant que les autres l'aident à voix haute. Chaque lettre du mot
+  présente sur la piste avance d'une case vers le camp adverse, autant de fois qu'elle apparaît
+  dans le mot (les lettres glissent une à une sur la TV). Une lettre poussée depuis la dernière
+  case sort et compte pour l'équipe qui l'a poussée ; l'autre équipe peut ramener une lettre vers
+  le milieu. Un mot ne peut être joué qu'une fois. **Contestation** : l'équipe adverse peut
+  contester un mot (orthographe, catégorie) et tout le monde vote ; majorité de « refusé » → les
+  lettres reviennent et le tour est perdu, sinon l'équipe rejoue aussitôt. Fin dès qu'une équipe a
+  sorti l'objectif (5 par défaut) **et** que les deux équipes ont joué autant de tours ; égalité →
+  l'équipe qui a joué en second gagne. Points : 100 par lettre sortie par son équipe, +200 pour
+  l'équipe gagnante. Réglages : temps par tour, objectif, longueur de la piste, contestation.
+  Contenu : `server/content/pousselettres/` (268 catégories : Classiques, En famille, Pop culture).
 
 Podium animé + confettis à la fin de soirée. 2 à 10 joueurs selon les jeux choisis.
 
@@ -389,14 +403,20 @@ doit pouvoir créer des bases). `KEEP_TEST_DB=1` conserve la base après les tes
    recherche de paquets.
 4. **Étape 3 — Récapitulatif** : résumé de la soirée, puis le gros bouton de lancement.
 
-### 🔊 Bruitages de l'écran TV
+### 🎛️ Ambiance : bruitages et animations
 
 L'écran hôte / TV joue de petits sons synthétisés (aucun fichier audio, volume bas, sons
 feutrés) aux moments clés : un joueur rejoint, début d'un jeu ou d'une manche, nouvelle question,
 réponse reçue (clic discret), tout le monde a répondu, révélation, 3 dernières secondes d'un
 chrono, et pour La Cagnotte bonne / mauvaise réponse, mise à l'abri et élimination ; petit arpège
-en fin de jeu. Le bouton 🔊/🔇 en bas à droite (visible aussi sur la TV) coupe tout, et le choix est
-mémorisé. Code : `public/shared/sfx.js`.
+en fin de jeu. Des **animations** légères accompagnent la partie (apparitions en cascade, halo sur la
+bonne réponse, lettres qui glissent…), désactivées si l'appareil demande moins de mouvement.
+
+L'hôte active ou coupe **🔊 Bruitages** et **✨ Animations** dans l'étape « Réglages » (bloc
+« Ambiance de l'écran TV ») ou à tout moment avec les boutons 🔊 et ✨ en bas à droite. Le choix est
+mémorisé sur l'appareil de l'hôte et relayé par le serveur à la TV (`/tv`) et aux téléphones
+(événements `host:prefs` → `room:prefs`). Code : `public/shared/sfx.js`, `applyAmbiance()` dans
+`public/host/host.js`.
 
 ### 📺 Afficher la soirée sur la TV (`/tv`)
 
@@ -524,6 +544,7 @@ fichiers à la main (ou scripter un import en masse), chaque jeu lit tous les fi
 |---|---|---|
 | Quiplash | `server/content/quiplash/` | `{ "name": "...", "prompts": ["...", ...] }` |
 | Undercover | `server/content/undercover/` | `{ "name": "...", "pairs": [["MotCivil","MotImposteur"], ...] }` |
+| Pousse-Lettres | `server/content/pousselettres/` | `{ "name": "...", "icon": "🔤", "categories": ["Un fruit", "Un métier"] }` |
 | Faux-Semblant | `server/content/bluff/` | `{ "name": "...", "icon": "📖", "words": [["Mot", "Vraie définition", "Fausse 1", "Fausse 2", "Fausse 3"]] }` |
 | Quiz Duel (et La Cagnotte) | `server/content/quizduel/` | `{ "name": "...", "icon": "🎬", "questions": [{ "q": "...", "choices": ["a","b","c","d"], "correct": 0, "explication": "..." }] }` (aussi `{ "type": "vrai_faux", "q": "...", "correct": true }`) — **chaque fichier = un thème jouable**, 37 fournis ; `tests/test_quizduel_contenu.js` vérifie qu'ils sont bien formés |
 | Tête en l'air | `server/content/headsup/` | `{ "name": "...", "names": ["...", ...] }` |
