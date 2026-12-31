@@ -536,6 +536,25 @@ function renderGameParams(type) {
       </div>
       <p class="hint">Les questions viennent des thèmes de Quiz Duel cochés ci-dessus.</p>`;
   }
+  if (type === 'estimation') {
+    const num = (key, val, min, label, hint, max) => `<label class="num-row"><span>${label}${hint ? `<small>${hint}</small>` : ''}</span>
+      <input type="text" inputmode="numeric" value="${val}" onchange="setParam('estimation','${key}', this.value, ${min}${max ? ', ' + max : ''}); this.value = gp('estimation')['${key}']"></label>`;
+    const cur = p.variant || 'proche';
+    const opts = [
+      ['proche', '🎯 Le plus proche', 'La réponse la plus proche gagne (300 / 200 / 100 pts, +200 si pile).'],
+      ['sansdepasser', '🚫 Sans dépasser', 'Le plus proche sans aller au-dessus : qui dépasse ne marque rien.'],
+      ['fourchette', '↔️ Fourchette', 'Chacun donne un intervalle ; s\'il contient la réponse, le plus étroit gagne.'],
+      ['plusmoins', '⬆️⬇️ Plus ou moins', 'Un joueur estime (chacun son tour), les autres parient plus ou moins.'],
+      ['mixte', '🔀 Mélange', 'Les quatre variantes tournent d\'une question à l\'autre.'],
+    ];
+    return `<div class="opt-block"><h4>Variante</h4>
+        <div class="seg es-seg">${opts.map(([v, l, h]) => `<label class="${cur === v ? 'on' : ''}"><input type="radio" name="esVariant" ${cur === v ? 'checked' : ''} onchange="gp('estimation').variant = '${v}'; saveDraft(); renderStep2()"><b>${l}</b><small>${h}</small></label>`).join('')}</div></div>
+      <div class="opt-block"><h4>Partie</h4>
+        ${num('rounds', p.rounds || 8, 1, 'Nombre de questions', 'de 1 à 20', 20)}
+        ${num('answerSeconds', p.answerSeconds || 30, 10, 'Temps pour répondre', 'secondes', 90)}
+        ${num('revealSeconds', p.revealSeconds || 12, 5, 'Durée de la révélation', 'secondes', 60)}
+      </div>`;
+  }
   if (type === 'pousselettres') {
     const num = (key, val, min, label, hint, max) => `<label class="num-row"><span>${label}${hint ? `<small>${hint}</small>` : ''}</span>
       <input type="text" inputmode="numeric" value="${val}" onchange="setParam('pousselettres','${key}', this.value, ${min}${max ? ', ' + max : ''}); this.value = gp('pousselettres')['${key}']"></label>`;
@@ -646,7 +665,7 @@ function renderStep2() {
   const sections = wizard.selectedGames.map((type, idx) => {
     const game = availableGames.find(g => g.type === type);
     const packs = wizard.packsCache[type] || [];
-    const needsPacks = ['quiplash', 'undercover', 'quizduel', 'headsup', 'drawchain', 'timesup', 'blancmanger', 'cagnotte', 'bluff', 'pousselettres'].includes(type);
+    const needsPacks = ['quiplash', 'undercover', 'quizduel', 'headsup', 'drawchain', 'timesup', 'blancmanger', 'cagnotte', 'bluff', 'pousselettres', 'estimation'].includes(type);
     let packSection = '';
     if (needsPacks) {
       const activeFilters = wizard.tagFilters[type] || [];
@@ -676,7 +695,7 @@ function renderStep2() {
       <details class="settings-group" ${idx === 0 || wizard.selectedGames.length === 1 ? 'open' : ''}>
         <summary>${gameIcon(game)} ${gameName(game)} <span class="hint pk-count" style="font-weight:600;margin-left:8px">${packCount(type)}</span></summary>
         ${packSection}
-        ${params ? (type === 'quizduel' || type === 'cagnotte' || type === 'bluff' || type === 'pousselettres' ? params : `<div class="opt-block"><h4>Options</h4>${params}</div>`) : ''}
+        ${params ? (type === 'quizduel' || type === 'cagnotte' || type === 'bluff' || type === 'pousselettres' || type === 'estimation' ? params : `<div class="opt-block"><h4>Options</h4>${params}</div>`) : ''}
       </details>`;
   }).join('');
 
@@ -709,6 +728,9 @@ function gameSummary(type) {
   if (type === 'cagnotte') {
     bits.push({ facile: '🙂 facile', mixte: '⚖️ mixte', difficile: '🔥 difficile' }[p.level || 'mixte']);
     bits.push(`manche de ${p.roundSeconds || 120} s`);
+  }
+  if (type === 'estimation') {
+    bits.push({ proche: '🎯 le plus proche', sansdepasser: '🚫 sans dépasser', fourchette: '↔️ fourchette', plusmoins: '⬆️⬇️ plus ou moins', mixte: '🔀 mélange' }[p.variant || 'proche'], `${p.rounds || 8} questions`);
   }
   if (type === 'pousselettres') {
     bits.push(`${p.turnSeconds || 30} s par tour`, `${p.target || 5} lettres à sortir`);
@@ -955,7 +977,8 @@ socket.on('game:activate', (data) => {
     blancmanger: renderBlancmanger,
     cagnotte: renderCagnotte,
     bluff: renderBluff,
-    pousselettres: renderPousse
+    pousselettres: renderPousse,
+    estimation: renderEstimation
   }[data.type] || (() => {}))(data);
 });
 
@@ -971,7 +994,8 @@ socket.on('game:update', (data) => {
     blancmanger: updateBlancmanger,
     cagnotte: updateCagnotte,
     bluff: updateBluff,
-    pousselettres: updatePousse
+    pousselettres: updatePousse,
+    estimation: updateEstimation
   }[data.type] || (() => {}))(data);
 });
 
@@ -986,7 +1010,8 @@ socket.on('game:reveal', (data) => {
     timesup: revealTimesup,
     cagnotte: revealCagnotte,
     bluff: revealBluff,
-    pousselettres: revealPousse
+    pousselettres: revealPousse,
+    estimation: revealEstimation
   }[data.type] || (() => {}))(data);
 });
 
@@ -1518,6 +1543,131 @@ function revealPousse(data) {
     </div>`;
   plMountBoard({ ...data, turn: 0 }, null);
   plBoardEl = null;
+  addButton('yellow', '🏁 Terminer', () => hostAction('finish'));
+}
+
+// ============================================================
+// À VUE DE NEZ — écran TV : la question, puis la ligne graduée des estimations
+// ============================================================
+const ES_VARIANTS = {
+  proche: ['🎯 Le plus proche', 'La réponse la plus proche gagne.'],
+  sansdepasser: ['🚫 Sans dépasser', 'Le plus proche… sans aller au-dessus de la vraie valeur !'],
+  fourchette: ['↔️ Fourchette', 'Donnez un intervalle : s\'il contient la réponse, plus il est étroit, plus il rapporte.'],
+  plusmoins: ['⬆️⬇️ Plus ou moins', 'Un joueur estime, les autres parient : la vraie valeur est-elle au-dessus ou en dessous ?'],
+};
+let esLastKey = '';
+function esFmt(n, unit) {
+  if (typeof n !== 'number') return '?';
+  // Les années (sans unité) s'écrivent sans espace : 1789, pas 1 789.
+  return n.toLocaleString('fr-FR', { maximumFractionDigits: 3, useGrouping: !!unit || Math.abs(n) >= 10000 });
+}
+const esWithUnit = (n, unit) => `${esFmt(n, unit)}${unit ? ` ${escHtml(unit)}` : ''}`;
+function esHead(data) {
+  const v = ES_VARIANTS[data.variant] || ES_VARIANTS.proche;
+  return `${QD_LOGO}
+    ${roundBadge(`📏 À Vue de Nez · Question ${data.round} / ${data.totalRounds}`)}
+    <div class="es-variant">${v[0]}</div>`;
+}
+function esProgress(data, what) {
+  return `<div class="bf-progress"><div class="bar"><span id="esprog" style="width:${Math.round(100 * data.received / Math.max(1, data.expected))}%"></span></div>
+    <small id="estxt">${data.received} / ${data.expected} ${what}</small></div>`;
+}
+// Place les étiquettes sur plusieurs rangées pour qu'elles ne se chevauchent pas.
+function esLanes(items, minGap) {
+  const lanes = [];
+  items.slice().sort((a, b) => a.pct - b.pct).forEach(it => {
+    let k = lanes.findIndex(last => it.pct - last >= minGap);
+    if (k < 0) { k = lanes.length; lanes.push(-Infinity); }
+    lanes[k] = it.pct;
+    it.lane = k;
+  });
+  return lanes.length;
+}
+function esLine(data) {
+  const span = data.max - data.min || Math.max(1, Math.abs(data.answer) * 0.2);
+  const lo = data.min - span * 0.08, hi = data.max + span * 0.08;
+  const pct = (v) => Math.max(0, Math.min(100, ((v - lo) / (hi - lo)) * 100));
+  const ans = pct(data.answer);
+  let marks = '';
+  if (data.variant === 'fourchette') {
+    const bars = data.entries.map(e => ({ e, pct: pct(e.low), end: pct(e.high) }));
+    bars.sort((a, b) => a.pct - b.pct);
+    marks = bars.map((b, i) => `<div class="es-bar ${b.e.ok ? 'ok' : 'ko'} ${b.end > 62 ? 'lab-left' : ''}" style="--l:${b.pct}%;--w:${Math.max(0.8, b.end - b.pct)}%;--row:${i};--d:${i * 0.12}s">
+        <span>${escHtml(b.e.name)} · ${esFmt(b.e.low, data.unit)} – ${esFmt(b.e.high, data.unit)}</span></div>`).join('');
+    return `<div class="es-line fourchette" style="--rows:${bars.length}">${marks}
+      <div class="es-axis"></div>
+      <div class="es-answer" style="--l:${ans}%;--d:${0.4 + bars.length * 0.12}s"><b>${esWithUnit(data.answer, data.unit)}</b></div></div>`;
+  }
+  const items = data.entries.filter(e => typeof e.value === 'number').map(e => ({ e, pct: pct(e.value) }));
+  const lanes = esLanes(items, 11);
+  marks = items.map((it, i) => `<div class="es-mark ${it.e.ok ? 'ok' : 'ko'} ${it.e.rank === 1 ? 'best' : ''}" style="--l:${it.pct}%;--lane:${it.lane};--d:${i * 0.12}s">
+      <span>${escHtml(it.e.name)}<small>${esFmt(it.e.value, data.unit)}</small></span></div>`).join('');
+  return `<div class="es-line" style="--lanes:${Math.max(1, lanes)}">${marks}
+    <div class="es-axis"></div>
+    <div class="es-answer" style="--l:${ans}%;--d:${0.4 + items.length * 0.12}s"><b>${esWithUnit(data.answer, data.unit)}</b></div></div>`;
+}
+function renderEstimation(data) {
+  clearInterval(cgTicker);
+  const q = `<div class="es-q">${escHtml(data.question)}</div>${data.unit ? `<p class="es-unit">Réponse en <b>${escHtml(data.unit)}</b></p>` : ''}`;
+  const timer = `<div class="cg-head"><span class="timer-ring" data-cg-deadline="${data.deadline}"></span></div>`;
+  let body = '', tool = '';
+  if (data.phase === 'answer') {
+    body = `${timer}${q}<p class="hint">${(ES_VARIANTS[data.variant] || [])[1] || ''}</p>${esProgress(data, 'réponse(s)')}`;
+    tool = '⏭️ Révéler';
+  } else if (data.phase === 'estimate') {
+    body = `${timer}${q}<p class="es-lead">🎯 <b>${escHtml(data.estimatorName)}</b> donne son estimation…</p><p class="hint">Les autres parieront ensuite : plus ou moins ?</p>`;
+    tool = '⏭️ Passer';
+  } else if (data.phase === 'bet') {
+    body = `${timer}${q}<p class="es-lead">${escHtml(data.estimatorName)} dit :</p><div class="es-big">${esWithUnit(data.estimate, data.unit)}</div>
+      <p class="es-lead">⬆️ Plus ou ⬇️ moins ? Pariez sur vos téléphones !</p>${esProgress(data, 'pari(s)')}`;
+    tool = '⏭️ Révéler';
+  } else if (data.phase === 'reveal') {
+    let extra = '';
+    if (data.variant === 'plusmoins') {
+      const up = data.entries.filter(e => e.bet === 'plus'), down = data.entries.filter(e => e.bet === 'moins');
+      const truth = data.estimate === null ? null : data.answer > data.estimate ? 'plus' : data.answer < data.estimate ? 'moins' : 'exact';
+      extra = data.estimate === null ? '<p class="hint">Pas d\'estimation donnée : personne ne marque.</p>' : `
+        <p class="es-lead">${escHtml(data.estimatorName)} avait dit <b>${esWithUnit(data.estimate, data.unit)}</b> : ${truth === 'exact' ? '🎯 dans le mille !' : truth === 'plus' ? 'c\'était <b>plus</b> ⬆️' : 'c\'était <b>moins</b> ⬇️'}</p>
+        <div class="es-bets"><div class="${truth === 'plus' ? 'win' : ''}"><h4>⬆️ Plus</h4>${up.map(e => `<span class="pill">${escHtml(e.name)}</span>`).join('') || '<small>personne</small>'}</div>
+        <div class="${truth === 'moins' ? 'win' : ''}"><h4>⬇️ Moins</h4>${down.map(e => `<span class="pill">${escHtml(e.name)}</span>`).join('') || '<small>personne</small>'}</div></div>`;
+    }
+    const gains = data.entries.filter(e => e.points).sort((a, b) => b.points - a.points)
+      .map(e => `<div class="pill">${e.exact ? '🎯 ' : ''}${escHtml(e.name)} +${e.points}</div>`).join('');
+    body = `<div class="es-q sm">${escHtml(data.question)}</div>
+      ${data.variant === 'plusmoins' ? `<div class="es-big es-pop">${esWithUnit(data.answer, data.unit)}</div>` : (data.entries.length ? esLine(data) : `<div class="es-big es-pop">${esWithUnit(data.answer, data.unit)}</div><p class="hint">Personne n'a répondu.</p>`)}
+      ${extra}
+      ${data.note ? `<p class="es-note">💡 ${escHtml(data.note)}</p>` : ''}
+      <div class="player-grid">${gains || '<span class="hint">Personne ne marque sur cette question.</span>'}</div>
+      <p class="hint">${data.isLast ? 'Résultats' : 'Question suivante'} dans <span data-cg-deadline="${data.nextAt}" data-cg-format="s"></span></p>`;
+    tool = data.isLast ? '⏭️ Résultats' : '⏭️ Question suivante';
+  }
+  app.innerHTML = `${esHead(data)}<div class="card wide es-card">${body}</div>
+    ${tool ? `<div class="toolbar" style="justify-content:center"><button class="secondary" onclick="hostAction('skipPhase')">${tool}</button></div>` : ''}`;
+  const key = `${data.phase}|${data.round}`;
+  if (key === esLastKey) app.querySelectorAll('.card, .logo, .es-variant').forEach(el => { el.style.animation = 'none'; el.classList.add('hv-still'); });
+  esLastKey = key;
+  if (window.HVSfx && data.phase === 'reveal' && data.entries.some(e => e.exact)) setTimeout(() => HVSfx.play('good'), 900);
+  cgStartTicker();
+}
+function updateEstimation(data) {
+  if (data.kind !== 'progress') return;
+  const bar = document.getElementById('esprog'), txt = document.getElementById('estxt');
+  if (bar) bar.style.width = `${Math.round((data.received / Math.max(1, data.expected)) * 100)}%`;
+  if (txt) txt.textContent = txt.textContent.replace(/^\d+ \/ \d+/, `${data.received} / ${data.expected}`);
+}
+function revealEstimation(data) {
+  if (data.phase !== 'end') return;
+  clearInterval(cgTicker);
+  if (!data.error) confetti(80);
+  app.innerHTML = `${QD_LOGO}
+    ${roundBadge('📏 À Vue de Nez · résultat')}
+    <div class="card wide">
+      ${data.error ? `<h2 class="title-font">${escHtml(data.error)}</h2>` : `<h2 class="title-font" style="color:var(--yellow)">👃 Meilleur flair : ${escHtml(data.ranking[0].name)}</h2>`}
+      <table class="cg-stats"><thead><tr><th>Joueur</th><th>🥇 Plus proche</th><th>🎯 Pile</th><th>Points</th></tr></thead><tbody>
+        ${data.ranking.map(r => `<tr><td>${escHtml(r.name)}</td><td>${r.best}</td><td>${r.exact}</td><td><b>${r.points}</b></td></tr>`).join('')}
+      </tbody></table>
+      <div class="player-grid">${scorePills(data.scores)}</div>
+    </div>`;
   addButton('yellow', '🏁 Terminer', () => hostAction('finish'));
 }
 

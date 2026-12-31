@@ -147,19 +147,19 @@ socket.on('game:activate', (data) => {
   document.body.classList.add('hv-ingame');
   ({ quiplash: pQuiplashActivate, undercover: pUndercoverActivate, quizduel: pQuizduelActivate,
      headsup: pHeadsupActivate, drawchain: pDrawchainActivate, dixit: pDixitActivate,
-     timesup: pTimesupActivate, blancmanger: pBlancmangerActivate, cagnotte: pCagnotteActivate, bluff: pBluffActivate, pousselettres: pPousseActivate }[data.type] || (() => {}))(data);
+     timesup: pTimesupActivate, blancmanger: pBlancmangerActivate, cagnotte: pCagnotteActivate, bluff: pBluffActivate, pousselettres: pPousseActivate, estimation: pEstimationActivate }[data.type] || (() => {}))(data);
 });
 socket.on('game:privateData', (data) => {
   ({ quiplash: pQuiplashPrivate, undercover: pUndercoverPrivate, headsup: pHeadsupPrivate,
      drawchain: pDrawchainPrivate, dixit: pDixitPrivate, timesup: pTimesupPrivate,
-     blancmanger: pBlancmangerPrivate, bluff: pBluffPrivate, pousselettres: pPoussePrivate }[data.type] || (() => {}))(data);
+     blancmanger: pBlancmangerPrivate, bluff: pBluffPrivate, pousselettres: pPoussePrivate, estimation: pEstimationPrivate }[data.type] || (() => {}))(data);
 });
 socket.on('game:update', (data) => {
   ({ headsup: pHeadsupUpdate, timesup: pTimesupUpdate }[data.type] || (() => {}))(data);
 });
 socket.on('game:reveal', (data) => {
   ({ quiplash: pQuiplashReveal, undercover: pUndercoverReveal, quizduel: pQuizduelReveal,
-     dixit: pDixitReveal, blancmanger: pBlancmangerReveal, cagnotte: pCagnotteReveal, bluff: pBluffReveal, pousselettres: pPousseReveal }[data.type] || (() => {}))(data);
+     dixit: pDixitReveal, blancmanger: pBlancmangerReveal, cagnotte: pCagnotteReveal, bluff: pBluffReveal, pousselettres: pPousseReveal, estimation: pEstimationReveal }[data.type] || (() => {}))(data);
 });
 
 // ============================================================
@@ -670,6 +670,124 @@ function pPousseReveal(data) {
   const myTeam = data.teams.findIndex(t => t.players.some(p => p.id === myId));
   const won = myTeam === data.winner;
   renderWaiting(data.error ? data.error : `${won ? 'Victoire' : 'Défaite'} !<br><small>${data.teams[0].icon} ${data.outs[0]} — ${data.outs[1]} ${data.teams[1].icon}</small>`, won ? '🏆' : '🔤');
+}
+
+// ============================================================
+// À VUE DE NEZ — sur le téléphone : taper son estimation (ou sa fourchette, ou parier)
+// ============================================================
+let pesData = null;
+let pesOwn = null;   // { round, phase, mine, estimator }
+let pesTicker = null;
+let pesLastKey = '';
+function pesTick() {
+  clearInterval(pesTicker);
+  const tick = () => {
+    const els = document.querySelectorAll('[data-es-deadline]');
+    if (!els.length) { clearInterval(pesTicker); return; }
+    els.forEach(el => { el.textContent = `${Math.max(0, Math.ceil((Number(el.dataset.esDeadline) - Date.now()) / 1000))}s`; });
+  };
+  tick();
+  pesTicker = setInterval(tick, 500);
+}
+const pesFmt = (n, unit) => typeof n === 'number' ? `${n.toLocaleString('fr-FR', { maximumFractionDigits: 3, useGrouping: !!unit || Math.abs(n) >= 10000 })}${unit ? ' ' + unit : ''}` : '?';
+const pesNum = (v) => { const t = String(v || '').replace(/[\s\u00a0\u202f]/g, '').replace(',', '.'); return /^-?\d+(\.\d+)?$/.test(t) ? Number(t) : null; };
+function pEstimationRender() {
+  const d = pesData;
+  if (!d) return;
+  const own = pesOwn && pesOwn.round === d.round ? pesOwn : {};
+  const mine = own.mine;
+  const head = `${P_LOGO}<p class="hint" style="margin:0 0 4px">📏 Question ${d.round} / ${d.totalRounds}</p>`;
+  const q = `<p class="es-mq">${escAttr(d.question)}</p>${d.unit ? `<p class="hint" style="margin-top:-6px">en ${escAttr(d.unit)}</p>` : ''}`;
+  const timer = `<p class="hint"><span data-es-deadline="${d.deadline}"></span></p>`;
+  const numInput = (id, ph) => `<input type="text" id="${id}" inputmode="decimal" autocomplete="off" placeholder="${ph}" class="es-input">`;
+  if (d.phase === 'answer') {
+    if (mine) {
+      app.innerHTML = `${head}<div class="card">${q}<p>✅ Réponse envoyée :</p><p class="es-mine">${mine.low !== undefined ? `entre ${pesFmt(mine.low, d.unit)} et ${pesFmt(mine.high, d.unit)}` : pesFmt(mine.value, d.unit)}</p><p class="hint">En attente des autres…</p>${timer}</div>`;
+    } else if (d.variant === 'fourchette') {
+      app.innerHTML = `${head}<div class="card">${q}<p style="font-weight:700">↔️ Donne une fourchette</p>
+        <div class="es-range">${numInput('esLow', 'entre…')}<span>et</span>${numInput('esHigh', '…et')}</div>
+        <button class="yellow" id="esSend" style="margin-top:10px">Valider</button>
+        <p class="hint">Plus elle est étroite, plus elle rapporte, mais elle doit contenir la réponse !</p>${timer}</div>`;
+      document.getElementById('esSend').onclick = () => {
+        const lo = pesNum(document.getElementById('esLow').value), hi = pesNum(document.getElementById('esHigh').value);
+        if (lo === null || hi === null) return;
+        pesOwn = { round: d.round, mine: { low: Math.min(lo, hi), high: Math.max(lo, hi) } };
+        playerAction('answer', { low: lo, high: hi });
+        pEstimationRender();
+      };
+    } else {
+      app.innerHTML = `${head}<div class="card">${q}
+        <p style="font-weight:700">${d.variant === 'sansdepasser' ? '🚫 Ton estimation, sans dépasser !' : '🎯 Ton estimation'}</p>
+        ${numInput('esVal', 'Un nombre')}
+        <button class="yellow" id="esSend" style="margin-top:10px">Valider</button>${timer}</div>`;
+      const send = () => {
+        const v = pesNum(document.getElementById('esVal').value);
+        if (v === null) return;
+        pesOwn = { round: d.round, mine: { value: v } };
+        playerAction('answer', { value: v });
+        pEstimationRender();
+      };
+      document.getElementById('esSend').onclick = send;
+      document.getElementById('esVal').onkeydown = (e) => { if (e.key === 'Enter') send(); };
+    }
+  } else if (d.phase === 'estimate') {
+    if (d.estimatorId === myId && !mine) {
+      app.innerHTML = `${head}<div class="card">${q}<p style="font-weight:700">🎯 C'est toi qui estimes ! Les autres parieront plus ou moins.</p>
+        ${numInput('esVal', 'Ton estimation')}<button class="yellow" id="esSend" style="margin-top:10px">Valider</button>
+        <p class="hint">Vise juste : chaque joueur qui se trompe de sens te rapporte 100 pts.</p>${timer}</div>`;
+      document.getElementById('esSend').onclick = () => {
+        const v = pesNum(document.getElementById('esVal').value);
+        if (v === null) return;
+        pesOwn = { round: d.round, mine: { value: v } };
+        playerAction('answer', { value: v });
+        pEstimationRender();
+      };
+    } else {
+      app.innerHTML = `${head}<div class="card">${q}<p>${d.estimatorId === myId ? '✅ Estimation envoyée.' : `⏳ <b>${escAttr(d.estimatorName)}</b> donne son estimation…`}</p>${timer}</div>`;
+    }
+  } else if (d.phase === 'bet') {
+    if (d.estimatorId === myId) {
+      app.innerHTML = `${head}<div class="card">${q}<p>Tu as dit <b>${pesFmt(d.estimate, d.unit)}</b>.</p><p class="hint">Les autres parient…</p>${timer}</div>`;
+    } else if (mine) {
+      app.innerHTML = `${head}<div class="card">${q}<p>Pari envoyé : <b>${mine.bet === 'plus' ? '⬆️ Plus' : '⬇️ Moins'}</b> que ${pesFmt(d.estimate, d.unit)}</p>${timer}</div>`;
+    } else {
+      app.innerHTML = `${head}<div class="card">${q}<p>${escAttr(d.estimatorName)} dit :</p><p class="es-mine">${pesFmt(d.estimate, d.unit)}</p>
+        <div class="es-betbtns"><button class="green" id="esPlus">⬆️ Plus</button><button class="secondary" id="esMoins">⬇️ Moins</button></div>${timer}</div>`;
+      const bet = (b) => { pesOwn = { round: d.round, mine: { bet: b } }; playerAction('answer', { bet: b }); pEstimationRender(); };
+      document.getElementById('esPlus').onclick = () => bet('plus');
+      document.getElementById('esMoins').onclick = () => bet('moins');
+    }
+  } else if (d.phase === 'reveal') {
+    const me = d.entries.find(e => e.id === myId);
+    app.innerHTML = `${head}<div class="card"><p class="hint">${escAttr(d.question)}</p>
+      <p class="es-mine">${pesFmt(d.answer, d.unit)}</p>
+      ${me ? `<p>${me.exact ? '🎯 Pile poil !' : me.rank === 1 ? '🥇 Le plus proche !' : me.ok ? '👍 Bien vu' : d.variant === 'sansdepasser' && typeof me.value === 'number' && me.value > d.answer ? '🚫 Tu as dépassé' : '😅 Raté'}</p>` : '<p class="hint">Tu n\'as pas répondu.</p>'}
+      <p style="font-size:1.4rem;font-weight:800">${me && me.points ? `+${me.points} pts` : '0 pt'}</p></div>`;
+  }
+  const key = `${d.phase}|${d.round}`;
+  if (key === pesLastKey) app.querySelectorAll('.card, .logo').forEach(el => { el.style.animation = 'none'; el.classList.add('hv-still'); });
+  pesLastKey = key;
+  const input = document.getElementById('esVal') || document.getElementById('esLow');
+  if (input) input.focus();
+  pesTick();
+}
+function pEstimationActivate(data) {
+  // Ne pas effacer un nombre en cours de saisie si le même écran est réaffiché.
+  const typing = pesData && pesData.phase === data.phase && pesData.round === data.round && (document.getElementById('esVal') || document.getElementById('esLow'));
+  pesData = data;
+  if (!typing) pEstimationRender();
+}
+function pEstimationPrivate(data) {
+  pesOwn = data;
+  const typing = document.getElementById('esVal') || document.getElementById('esLow');
+  if (pesData && pesData.round === data.round && (!typing || data.mine)) pEstimationRender();
+}
+function pEstimationReveal(data) {
+  if (data.phase !== 'end') return;
+  clearInterval(pesTicker);
+  const idx = data.ranking.findIndex(r => r.id === myId);
+  const r = data.ranking[idx];
+  renderWaiting(r ? `À Vue de Nez terminé !<br><small>${idx + 1}e · 🥇 ${r.best} fois le plus proche · ${r.points} pts</small>` : 'À Vue de Nez terminé !', idx === 0 ? '🏆' : '📏');
 }
 
 // ============================================================

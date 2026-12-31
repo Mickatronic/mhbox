@@ -18,7 +18,8 @@ const SCHEMAS = {
   drawchain:   { field: 'words',     itemType: 'text' },
   blancmanger: { itemType: 'blancmanger', fields: ['blackCards', 'whiteCards'] },
   bluff:       { field: 'words',     itemType: 'bluff' },
-  pousselettres: { field: 'categories', itemType: 'text' }
+  pousselettres: { field: 'categories', itemType: 'text' },
+  estimation:  { field: 'questions', itemType: 'estimation' }
 };
 
 const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'changeme123';
@@ -194,6 +195,20 @@ router.put('/content/:gameType/:file', (req, res) => {
     items = items
       .map(p => Array.isArray(p) ? [String(p[0] || '').trim(), String(p[1] || '').trim()] : null)
       .filter(p => p && p[0] && p[1]);
+  } else if (schema.itemType === 'estimation') {
+    // À Vue de Nez : { q, answer (nombre), unit, note } ; question et réponse numérique obligatoires.
+    const errors = [];
+    items = items.map((it, i) => {
+      const q = String((it && it.q) || '').trim();
+      const answer = Number(String((it && it.answer) ?? '').replace(/[\s\u00a0\u202f]/g, '').replace(',', '.'));
+      if (!q) return null;
+      if (!Number.isFinite(answer)) { errors.push(`Question ${i + 1} : la réponse doit être un nombre`); return null; }
+      const out = { q, answer, unit: String((it && it.unit) || '').trim() };
+      const note = String((it && it.note) || '').trim();
+      if (note) out.note = note;
+      return out;
+    }).filter(Boolean);
+    if (errors.length) return res.status(400).json({ error: errors.join(' · ') });
   } else if (schema.itemType === 'bluff') {
     // Faux-Semblant : [mot, vraie définition, fausses définitions…] ; mot et vraie définition obligatoires.
     items = items

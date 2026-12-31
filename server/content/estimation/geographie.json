@@ -1,0 +1,167 @@
+{
+  "name": "Géographie & monde",
+  "icon": "🌍",
+  "tags": [
+    "géographie"
+  ],
+  "questions": [
+    {
+      "q": "Quelle est la hauteur du mont Everest ?",
+      "answer": 8849,
+      "unit": "mètres",
+      "note": "8 849 m (mesure de 2020)."
+    },
+    {
+      "q": "Combien de départements compte la France (outre-mer compris) ?",
+      "answer": 101,
+      "unit": "départements"
+    },
+    {
+      "q": "Combien de régions compte la France métropolitaine ?",
+      "answer": 13,
+      "unit": "régions",
+      "note": "Depuis 2016."
+    },
+    {
+      "q": "Combien de pays sont membres de l'Union européenne ?",
+      "answer": 27,
+      "unit": "pays",
+      "note": "Depuis la sortie du Royaume-Uni en 2020."
+    },
+    {
+      "q": "Combien d'États composent les États-Unis ?",
+      "answer": 50,
+      "unit": "États"
+    },
+    {
+      "q": "Combien de pays sont membres de l'ONU ?",
+      "answer": 193,
+      "unit": "pays"
+    },
+    {
+      "q": "Quelle est la distance à vol d'oiseau entre Paris et Marseille ?",
+      "answer": 660,
+      "unit": "km",
+      "note": "Environ 660 km."
+    },
+    {
+      "q": "Quelle est la longueur du Nil ?",
+      "answer": 6650,
+      "unit": "km",
+      "note": "Environ 6 650 km."
+    },
+    {
+      "q": "Quelle est la hauteur de la tour Eiffel, antennes comprises ?",
+      "answer": 330,
+      "unit": "mètres",
+      "note": "330 m depuis l'ajout d'une antenne en 2022."
+    },
+    {
+      "q": "Combien de marches faut-il gravir pour atteindre le sommet de la tour Eiffel ?",
+      "answer": 1665,
+      "unit": "marches",
+      "note": "Le public ne peut monter à pied que jusqu'au 2e étage (674 marches)."
+    },
+    {
+      "q": "Quelle est la hauteur de la Burj Khalifa, à Dubaï ?",
+      "answer": 828,
+      "unit": "mètres",
+      "note": "La plus haute tour du monde."
+    },
+    {
+      "q": "Combien d'habitants compte la France, en millions (1er janvier 2024) ?",
+      "answer": 68,
+      "unit": "millions",
+      "note": "Environ 68,4 millions (Insee)."
+    },
+    {
+      "q": "Combien de fuseaux horaires traversent la Russie ?",
+      "answer": 11,
+      "unit": "fuseaux"
+    },
+    {
+      "q": "Combien la population mondiale compte-t-elle d'habitants, en milliards (fin 2022) ?",
+      "answer": 8,
+      "unit": "milliards",
+      "note": "Le cap des 8 milliards a été franchi en novembre 2022 selon l'ONU."
+    },
+    {
+      "q": "Quelle est la longueur totale de la Grande Muraille de Chine, toutes sections comprises ?",
+      "answer": 21196,
+      "unit": "km",
+      "note": "21 196 km selon le relevé officiel chinois de 2012."
+    },
+    {
+      "q": "Quelle est la longueur de la Loire, plus long fleuve de France ?",
+      "answer": 1006,
+      "unit": "km",
+      "note": "Environ 1 006 km."
+    },
+    {
+      "q": "Quelle est la hauteur du mont Blanc ?",
+      "answer": 4806,
+      "unit": "mètres",
+      "note": "Environ 4 806 m : son sommet de neige varie de quelques mètres selon les années."
+    },
+    {
+      "q": "Quelle est la longueur du tunnel sous la Manche ?",
+      "answer": 50,
+      "unit": "km",
+      "note": "Environ 50 km, dont 38 sous la mer."
+    },
+    {
+      "q": "Quelle est la hauteur du viaduc de Millau, au sommet de son plus haut pylône ?",
+      "answer": 343,
+      "unit": "mètres",
+      "note": "343 m : plus haut que la tour Eiffel."
+    },
+    {
+      "q": "Quelle est la hauteur de la statue de la Liberté, sans son socle ?",
+      "answer": 46,
+      "unit": "mètres",
+      "note": "Environ 46 m (93 m avec le socle)."
+    },
+    {
+      "q": "Combien de spectateurs peut accueillir le Stade de France ?",
+      "answer": 80000,
+      "unit": "places",
+      "note": "Environ 80 000 places."
+    },
+    {
+      "q": "Combien de pays ont une frontière terrestre avec la France métropolitaine ?",
+      "answer": 8,
+      "unit": "pays",
+      "note": "Belgique, Luxembourg, Allemagne, Suisse, Italie, Monaco, Andorre, Espagne."
+    },
+    {
+      "q": "Quelle est la superficie du lac Léman ?",
+      "answer": 580,
+      "unit": "km²",
+      "note": "Environ 580 km², partagés entre la France et la Suisse."
+    },
+    {
+      "q": "Combien de km séparent Paris de New York à vol d'oiseau ?",
+      "answer": 5840,
+      "unit": "km",
+      "note": "Environ 5 840 km."
+    },
+    {
+      "q": "Quelle est l'altitude de La Paz, capitale administrative de la Bolivie ?",
+      "answer": 3640,
+      "unit": "mètres",
+      "note": "Environ 3 640 m."
+    },
+    {
+      "q": "Combien de pays compte le continent africain ?",
+      "answer": 54,
+      "unit": "pays",
+      "note": "54 États membres de l'ONU."
+    },
+    {
+      "q": "Combien de visiteurs le musée du Louvre a-t-il accueillis en 2023, en millions ?",
+      "answer": 8.9,
+      "unit": "millions",
+      "note": "8,9 millions : le musée le plus visité au monde."
+    }
+  ]
+}

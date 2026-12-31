@@ -1,0 +1,201 @@
+{
+  "name": "Sciences & nature",
+  "icon": "🔬",
+  "tags": [
+    "sciences",
+    "nature"
+  ],
+  "questions": [
+    {
+      "q": "Combien d'os compte le squelette d'un adulte ?",
+      "answer": 206,
+      "unit": "os"
+    },
+    {
+      "q": "Combien de dents a un adulte, dents de sagesse comprises ?",
+      "answer": 32,
+      "unit": "dents"
+    },
+    {
+      "q": "Combien de litres de sang circulent dans le corps d'un adulte ?",
+      "answer": 5,
+      "unit": "litres",
+      "note": "Environ 5 litres."
+    },
+    {
+      "q": "Combien de chromosomes possède une cellule humaine ?",
+      "answer": 46,
+      "unit": "chromosomes",
+      "note": "23 paires."
+    },
+    {
+      "q": "Quelle est la distance moyenne entre la Terre et la Lune ?",
+      "answer": 384400,
+      "unit": "km",
+      "note": "Environ 384 400 km."
+    },
+    {
+      "q": "Quelle est la distance moyenne entre la Terre et le Soleil, en millions de km ?",
+      "answer": 150,
+      "unit": "millions de km",
+      "note": "Environ 150 millions de km."
+    },
+    {
+      "q": "Quel est le diamètre de la Terre ?",
+      "answer": 12742,
+      "unit": "km",
+      "note": "Environ 12 742 km."
+    },
+    {
+      "q": "Quelle est la circonférence de la Terre à l'équateur ?",
+      "answer": 40075,
+      "unit": "km",
+      "note": "Environ 40 075 km."
+    },
+    {
+      "q": "Quelle est la vitesse de la lumière dans le vide ?",
+      "answer": 299792,
+      "unit": "km/s",
+      "note": "299 792 km par seconde."
+    },
+    {
+      "q": "Quelle est la température à la surface du Soleil ?",
+      "answer": 5500,
+      "unit": "°C",
+      "note": "Environ 5 500 °C."
+    },
+    {
+      "q": "Combien de jours terrestres dure une année sur Mars ?",
+      "answer": 687,
+      "unit": "jours"
+    },
+    {
+      "q": "Quel est l'âge de l'Univers, en milliards d'années ?",
+      "answer": 13.8,
+      "unit": "milliards d'années",
+      "note": "Environ 13,8 milliards d'années."
+    },
+    {
+      "q": "Quel est l'âge de la Terre, en milliards d'années ?",
+      "answer": 4.5,
+      "unit": "milliards d'années",
+      "note": "Environ 4,5 milliards d'années."
+    },
+    {
+      "q": "Quelle est la vitesse du son dans l'air (à 20 °C) ?",
+      "answer": 343,
+      "unit": "m/s",
+      "note": "Environ 343 mètres par seconde."
+    },
+    {
+      "q": "À quelle température se situe le zéro absolu ?",
+      "answer": -273.15,
+      "unit": "°C",
+      "note": "−273,15 °C, soit 0 kelvin."
+    },
+    {
+      "q": "Combien d'éléments compte le tableau périodique ?",
+      "answer": 118,
+      "unit": "éléments"
+    },
+    {
+      "q": "Quel est le numéro atomique de l'or ?",
+      "answer": 79,
+      "unit": "",
+      "note": "Symbole Au."
+    },
+    {
+      "q": "Combien de cœurs possède une pieuvre ?",
+      "answer": 3,
+      "unit": "cœurs"
+    },
+    {
+      "q": "Combien de mois dure la gestation d'une éléphante ?",
+      "answer": 22,
+      "unit": "mois",
+      "note": "Environ 22 mois, record chez les mammifères terrestres."
+    },
+    {
+      "q": "Quelle longueur peut atteindre une baleine bleue ?",
+      "answer": 30,
+      "unit": "mètres",
+      "note": "Jusqu'à environ 30 mètres : le plus grand animal connu."
+    },
+    {
+      "q": "Quelle hauteur peut atteindre une girafe mâle adulte ?",
+      "answer": 5.5,
+      "unit": "mètres",
+      "note": "Jusqu'à environ 5,5 mètres."
+    },
+    {
+      "q": "Quelle vitesse de pointe peut atteindre un guépard ?",
+      "answer": 110,
+      "unit": "km/h",
+      "note": "Environ 110 km/h, sur de courtes distances."
+    },
+    {
+      "q": "Combien de pattes a une araignée ?",
+      "answer": 8,
+      "unit": "pattes"
+    },
+    {
+      "q": "Quelle est la température normale du corps humain ?",
+      "answer": 37,
+      "unit": "°C",
+      "note": "Environ 37 °C."
+    },
+    {
+      "q": "Quelle part du corps d'un adulte est constituée d'eau ?",
+      "answer": 60,
+      "unit": "%",
+      "note": "Environ 60 %."
+    },
+    {
+      "q": "Combien de planètes compte le système solaire ?",
+      "answer": 8,
+      "unit": "planètes",
+      "note": "Pluton est une planète naine depuis 2006."
+    },
+    {
+      "q": "Combien de lunes (satellites naturels) a Mars ?",
+      "answer": 2,
+      "unit": "lunes",
+      "note": "Phobos et Déimos."
+    },
+    {
+      "q": "Combien de minutes la lumière du Soleil met-elle pour arriver sur Terre ?",
+      "answer": 8,
+      "unit": "minutes",
+      "note": "Environ 8 minutes et 20 secondes."
+    },
+    {
+      "q": "Quelle est la profondeur de la fosse des Mariannes, point le plus profond des océans ?",
+      "answer": 11000,
+      "unit": "mètres",
+      "note": "Environ 11 000 mètres."
+    },
+    {
+      "q": "Combien de temps faut-il à la Lune pour faire le tour de la Terre ?",
+      "answer": 27,
+      "unit": "jours",
+      "note": "Environ 27,3 jours."
+    },
+    {
+      "q": "Quelle est la vitesse de rotation de la Terre à l'équateur ?",
+      "answer": 1670,
+      "unit": "km/h",
+      "note": "Environ 1 670 km/h."
+    },
+    {
+      "q": "Combien de pattes a un insecte ?",
+      "answer": 6,
+      "unit": "pattes"
+    },
+    {
+      "q": "Combien d'yeux a une abeille ?",
+      "answer": 5,
+      "unit": "yeux",
+      "note": "Deux gros yeux composés et trois petits yeux simples (ocelles)."
+    }
+  ]
+}

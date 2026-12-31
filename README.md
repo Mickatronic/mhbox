@@ -9,10 +9,10 @@ Plateforme de soirée jeux façon **Jackbox Party Pack**, auto-hébergeable : un
 (TV/vidéoprojecteur) + les joueurs qui répondent/votent/dessinent depuis leur téléphone.
 L'hôte compose une **playlist de mini-jeux** au lancement, le score est cumulé sur toute la soirée.
 
-## Les 11 mini-jeux
+## Les 12 mini-jeux
 
 À l'étape « Jeux » de l'assistant, chaque tuile affiche le **genre** du jeu (🧠 Quiz, 😂 Rire,
-🎭 Bluff, 🔤 Lettres, 🗣️ Oral, 🎨 Dessin, 🕵️ Déduction), une **description** (ce que c'est, comment on joue),
+🎭 Bluff, 🔤 Lettres, 🎯 Estimation, 🗣️ Oral, 🎨 Dessin, 🕵️ Déduction), une **description** (ce que c'est, comment on joue),
 le nombre de joueurs minimum et une **durée indicative** (champs `kind`, `desc`, `duration` de
 `server/games/index.js`).
 
@@ -184,6 +184,20 @@ le nombre de joueurs minimum et une **durée indicative** (champs `kind`, `desc`
   l'équipe qui a joué en second gagne. Points : 100 par lettre sortie par son équipe, +200 pour
   l'équipe gagnante. Réglages : temps par tour, objectif, longueur de la piste, contestation.
   Contenu : `server/content/pousselettres/` (268 catégories : Classiques, En famille, Pop culture).
+- **📏 À Vue de Nez** — jeu d'estimation (2 joueurs minimum). Une question dont la réponse est un
+  nombre (« Combien de marches compte la tour Eiffel ? ») : chacun tape son estimation sur son
+  téléphone. À la révélation, les réponses de tous se placent sur une **ligne graduée** à la TV, puis
+  la vraie valeur tombe dessus, avec une petite explication. Variante choisie dans les réglages :
+  - 🎯 **Le plus proche** : 300 / 200 / 100 pts aux trois plus proches (égalités partagées), +200 si pile ;
+  - 🚫 **Sans dépasser** : pareil, mais une réponse au-dessus de la vraie valeur ne marque rien ;
+  - ↔️ **Fourchette** : chacun donne un intervalle ; parmi ceux qui contiennent la réponse, les plus
+    étroits marquent 300 / 200 / 100 pts (50 pour les suivants) ;
+  - ⬆️⬇️ **Plus ou moins** : un joueur (chacun son tour) estime, les autres parient « plus » ou
+    « moins » : +100 par pari juste, et l'estimateur gagne 100 pts par parieur trompé (300 si pile) ;
+  - 🔀 **Mélange** : les quatre variantes tournent d'une question à l'autre.
+  Réglages : variante, nombre de questions, temps de réponse, durée de la révélation. Contenu :
+  `server/content/estimation/` (174 questions en 6 paquets : histoire, sciences, géographie, sport
+  et jeux, pop culture, vie quotidienne), éditable dans `/admin` (question, réponse, unité, note).
 
 Podium animé + confettis à la fin de soirée. 2 à 10 joueurs selon les jeux choisis.
 
@@ -544,6 +558,7 @@ fichiers à la main (ou scripter un import en masse), chaque jeu lit tous les fi
 |---|---|---|
 | Quiplash | `server/content/quiplash/` | `{ "name": "...", "prompts": ["...", ...] }` |
 | Undercover | `server/content/undercover/` | `{ "name": "...", "pairs": [["MotCivil","MotImposteur"], ...] }` |
+| À Vue de Nez | `server/content/estimation/` | `{ "name": "...", "icon": "📏", "questions": [{ "q": "...", "answer": 1665, "unit": "marches", "note": "..." }] }` |
 | Pousse-Lettres | `server/content/pousselettres/` | `{ "name": "...", "icon": "🔤", "categories": ["Un fruit", "Un métier"] }` |
 | Faux-Semblant | `server/content/bluff/` | `{ "name": "...", "icon": "📖", "words": [["Mot", "Vraie définition", "Fausse 1", "Fausse 2", "Fausse 3"]] }` |
 | Quiz Duel (et La Cagnotte) | `server/content/quizduel/` | `{ "name": "...", "icon": "🎬", "questions": [{ "q": "...", "choices": ["a","b","c","d"], "correct": 0, "explication": "..." }] }` (aussi `{ "type": "vrai_faux", "q": "...", "correct": true }`) — **chaque fichier = un thème jouable**, 37 fournis ; `tests/test_quizduel_contenu.js` vérifie qu'ils sont bien formés |

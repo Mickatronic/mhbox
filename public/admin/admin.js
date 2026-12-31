@@ -70,7 +70,7 @@ function ratingsSection() {
     <p class="hint">Les questions les plus contestées en premier (${n} question${n > 1 ? 's' : ''} notée${n > 1 ? 's' : ''}). « Corriger » ouvre le paquet de la question.</p>${rows}</div>`;
 }
 
-const ITEM_WORD = { quiz: 'question', text: 'élément', pair: 'paire', taboo: 'carte', blancmanger: 'carte', bluff: 'mot' };
+const ITEM_WORD = { quiz: 'question', text: 'élément', pair: 'paire', taboo: 'carte', blancmanger: 'carte', bluff: 'mot', estimation: 'question' };
 
 function renderDashboard() {
   if (!adminTab || (adminTab !== 'ratings' && !overview.some(s => s.gameType === adminTab))) adminTab = (overview.find(s => s.gameType === 'quizduel') || overview[0] || {}).gameType;
@@ -242,6 +242,21 @@ function renderEditor(gameType, file, itemType, name, tags, items, icon) {
     wrap.appendChild(row);
   }
 
+  // À Vue de Nez : une question, sa réponse numérique, l'unité et une note affichée à la révélation.
+  function addEstimationRow(it) {
+    it = it || {};
+    const row = document.createElement('div');
+    row.className = 'item-row est-row';
+    row.style.flexWrap = 'wrap';
+    row.innerHTML = `<input type="text" class="es-q" placeholder="Question (ex : Combien de marches compte la tour Eiffel ?)" value="${escapeAttr(it.q || '')}" style="flex:3 1 360px">
+      <input type="text" class="es-a" inputmode="decimal" placeholder="Réponse (nombre)" value="${escapeAttr(it.answer === undefined ? '' : String(it.answer))}" style="flex:1 1 120px">
+      <input type="text" class="es-u" placeholder="Unité (km, ans…)" value="${escapeAttr(it.unit || '')}" style="flex:1 1 120px">
+      <input type="text" class="es-n" placeholder="Note affichée à la révélation (facultatif)" value="${escapeAttr(it.note || '')}" style="flex:3 1 360px">
+      <button class="del">✕</button>`;
+    row.querySelector('.del').onclick = () => row.remove();
+    wrap.appendChild(row);
+  }
+
   // Faux-Semblant : un mot rare, sa vraie définition et des fausses définitions crédibles.
   function addBluffRow(w) {
     w = Array.isArray(w) ? w : [];
@@ -364,6 +379,10 @@ function renderEditor(gameType, file, itemType, name, tags, items, icon) {
     items.forEach(p => addPairRow(p[0], p[1]));
     if (!items.length) addPairRow('', '');
     document.getElementById('addItemBtn').onclick = () => addPairRow('', '');
+  } else if (itemType === 'estimation') {
+    items.forEach(it => addEstimationRow(it));
+    if (!items.length) addEstimationRow();
+    document.getElementById('addItemBtn').onclick = () => addEstimationRow();
   } else if (itemType === 'bluff') {
     items.forEach(w => addBluffRow(w));
     if (!items.length) addBluffRow();
@@ -394,6 +413,11 @@ function renderEditor(gameType, file, itemType, name, tags, items, icon) {
         const inputs = r.querySelectorAll('input[type=text]');
         return [inputs[0].value.trim(), inputs[1].value.trim()];
       }).filter(p => p[0] && p[1]);
+    } else if (itemType === 'estimation') {
+      newItems = [...wrap.children].map(r => ({
+        q: r.querySelector('.es-q').value.trim(), answer: r.querySelector('.es-a').value.trim(),
+        unit: r.querySelector('.es-u').value.trim(), note: r.querySelector('.es-n').value.trim(),
+      })).filter(it => it.q);
     } else if (itemType === 'bluff') {
       newItems = [...wrap.children].map(r => [
         r.querySelector('.bf-word').value.trim(), r.querySelector('.bf-real').value.trim(),

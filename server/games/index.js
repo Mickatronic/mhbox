@@ -9,6 +9,7 @@ const blancmanger = require('./blancmanger');
 const cagnotte = require('./cagnotte');
 const bluff = require('./bluff');
 const pousselettres = require('./pousselettres');
+const estimation = require('./estimation');
 
 // Chaque module doit exposer : start(room, io, config), onPlayerAction(room, io, playerId, action, payload), onHostAction(room, io, socket, action, payload)
 // desc : ce qu'est le jeu et comment on y joue ; kind : son genre ; duration : durée indicative.
@@ -35,6 +36,8 @@ const registry = {
     desc: 'Un mot rare et plusieurs définitions : une seule est vraie. Invente une fausse définition crédible pour piéger les autres, puis retrouve la bonne.' },
   pousselettres: { label: '🔤 Pousse-Lettres', kind: '🔤 Lettres', duration: '15-20 min', minPlayers: 2, mod: pousselettres,
     desc: 'Deux équipes, une piste de lettres et une catégorie par tour : trouvez un mot, et chacune de ses lettres glisse vers le camp adverse. La première équipe à sortir 5 lettres gagne.' },
+  estimation:  { label: '📏 À Vue de Nez', kind: '🎯 Estimation', duration: '10-20 min', minPlayers: 2, mod: estimation,
+    desc: 'Combien de marches compte la tour Eiffel ? Chacun donne son estimation sur son téléphone : le plus proche gagne. Variantes : sans dépasser, fourchette, plus ou moins.' },
 };
 
 module.exports = { registry };

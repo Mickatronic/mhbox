@@ -1,0 +1,187 @@
+{
+  "name": "Pop culture",
+  "icon": "🎬",
+  "tags": [
+    "culture pop",
+    "cinéma"
+  ],
+  "questions": [
+    {
+      "q": "En quelle année est sorti le film Titanic de James Cameron ?",
+      "answer": 1997,
+      "unit": ""
+    },
+    {
+      "q": "En quelle année est sorti le premier film Star Wars ?",
+      "answer": 1977,
+      "unit": "",
+      "note": "Rebaptisé ensuite « Épisode IV : Un nouvel espoir »."
+    },
+    {
+      "q": "En quelle année est sorti le premier livre Harry Potter (en anglais) ?",
+      "answer": 1997,
+      "unit": ""
+    },
+    {
+      "q": "Combien de films compte la saga Harry Potter ?",
+      "answer": 8,
+      "unit": "films",
+      "note": "Les Reliques de la Mort sont en deux parties."
+    },
+    {
+      "q": "Combien de minutes dure le film Titanic ?",
+      "answer": 194,
+      "unit": "minutes",
+      "note": "3 h 14."
+    },
+    {
+      "q": "En quelle année est sorti Le Roi lion de Disney (dessin animé) ?",
+      "answer": 1994,
+      "unit": ""
+    },
+    {
+      "q": "En quelle année est sorti Blanche-Neige et les Sept Nains, premier long métrage de Disney ?",
+      "answer": 1937,
+      "unit": ""
+    },
+    {
+      "q": "En quelle année est sorti Toy Story, premier long métrage entièrement en images de synthèse ?",
+      "answer": 1995,
+      "unit": ""
+    },
+    {
+      "q": "En quelle année Mickey est-il apparu dans « Steamboat Willie » ?",
+      "answer": 1928,
+      "unit": ""
+    },
+    {
+      "q": "En quelle année Super Mario Bros. est-il sorti sur NES au Japon ?",
+      "answer": 1985,
+      "unit": ""
+    },
+    {
+      "q": "En quelle année la Game Boy est-elle sortie ?",
+      "answer": 1989,
+      "unit": ""
+    },
+    {
+      "q": "En quelle année la première PlayStation est-elle sortie au Japon ?",
+      "answer": 1994,
+      "unit": ""
+    },
+    {
+      "q": "Combien de Pokémon compte la toute première génération ?",
+      "answer": 151,
+      "unit": "Pokémon"
+    },
+    {
+      "q": "En quelle année est sorti le film Intouchables ?",
+      "answer": 2011,
+      "unit": ""
+    },
+    {
+      "q": "Combien d'entrées en France a fait Bienvenue chez les Ch'tis, en millions ?",
+      "answer": 20.5,
+      "unit": "millions",
+      "note": "Environ 20,5 millions d'entrées."
+    },
+    {
+      "q": "En quelle année est paru le premier album d'Astérix ?",
+      "answer": 1961,
+      "unit": "",
+      "note": "Astérix le Gaulois."
+    },
+    {
+      "q": "En quelle année est sorti l'album Thriller de Michael Jackson ?",
+      "answer": 1982,
+      "unit": ""
+    },
+    {
+      "q": "En quelle année a eu lieu le premier concours Eurovision ?",
+      "answer": 1956,
+      "unit": "",
+      "note": "À Lugano, en Suisse."
+    },
+    {
+      "q": "En quelle année la série Les Simpson a-t-elle débuté ?",
+      "answer": 1989,
+      "unit": ""
+    },
+    {
+      "q": "Combien de saisons compte la série Friends ?",
+      "answer": 10,
+      "unit": "saisons"
+    },
+    {
+      "q": "Combien de saisons compte la série Game of Thrones ?",
+      "answer": 8,
+      "unit": "saisons"
+    },
+    {
+      "q": "En quelle année la version complète de Minecraft est-elle sortie ?",
+      "answer": 2011,
+      "unit": ""
+    },
+    {
+      "q": "En quelle année le premier iPhone est-il sorti ?",
+      "answer": 2007,
+      "unit": ""
+    },
+    {
+      "q": "En quelle année Facebook a-t-il été lancé ?",
+      "answer": 2004,
+      "unit": ""
+    },
+    {
+      "q": "En quelle année Google a-t-il été fondé ?",
+      "answer": 1998,
+      "unit": ""
+    },
+    {
+      "q": "Combien de nains accompagnent Blanche-Neige ?",
+      "answer": 7,
+      "unit": "nains"
+    },
+    {
+      "q": "Combien de symphonies Beethoven a-t-il composées ?",
+      "answer": 9,
+      "unit": "symphonies"
+    },
+    {
+      "q": "Combien de livres compte la saga Harry Potter ?",
+      "answer": 7,
+      "unit": "livres"
+    },
+    {
+      "q": "Combien de vers compte un sonnet ?",
+      "answer": 14,
+      "unit": "vers"
+    },
+    {
+      "q": "Combien de syllabes compte un alexandrin ?",
+      "answer": 12,
+      "unit": "syllabes"
+    },
+    {
+      "q": "Quelle est la hauteur de La Joconde ?",
+      "answer": 77,
+      "unit": "cm",
+      "note": "77 × 53 cm : plus petite qu'on ne l'imagine."
+    },
+    {
+      "q": "En quelle année a été créé le premier épisode de Doctor Who ?",
+      "answer": 1963,
+      "unit": ""
+    },
+    {
+      "q": "En quelle année YouTube a-t-il été lancé ?",
+      "answer": 2005,
+      "unit": ""
+    },
+    {
+      "q": "En quelle année la première Nintendo Switch est-elle sortie ?",
+      "answer": 2017,
+      "unit": ""
+    }
+  ]
+}

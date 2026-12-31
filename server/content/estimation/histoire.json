@@ -1,0 +1,213 @@
+{
+  "name": "Histoire & dates",
+  "icon": "🏛️",
+  "tags": [
+    "histoire"
+  ],
+  "questions": [
+    {
+      "q": "En quelle année a eu lieu la prise de la Bastille ?",
+      "answer": 1789,
+      "unit": "",
+      "note": "Le 14 juillet 1789."
+    },
+    {
+      "q": "En quelle année l'homme a-t-il marché sur la Lune pour la première fois ?",
+      "answer": 1969,
+      "unit": "",
+      "note": "Neil Armstrong, le 21 juillet 1969 (heure de Paris)."
+    },
+    {
+      "q": "En quelle année le mur de Berlin est-il tombé ?",
+      "answer": 1989,
+      "unit": "",
+      "note": "Dans la nuit du 9 au 10 novembre 1989."
+    },
+    {
+      "q": "En quelle année Christophe Colomb a-t-il atteint l'Amérique ?",
+      "answer": 1492,
+      "unit": "",
+      "note": "Il aborde une île des Bahamas le 12 octobre 1492."
+    },
+    {
+      "q": "En quelle année Charlemagne a-t-il été couronné empereur ?",
+      "answer": 800,
+      "unit": "",
+      "note": "À Rome, le 25 décembre 800."
+    },
+    {
+      "q": "En quelle année a eu lieu la bataille de Marignan ?",
+      "answer": 1515,
+      "unit": "",
+      "note": "Victoire de François Ier."
+    },
+    {
+      "q": "En quelle année la Première Guerre mondiale a-t-elle commencé ?",
+      "answer": 1914,
+      "unit": ""
+    },
+    {
+      "q": "En quelle année le Titanic a-t-il fait naufrage ?",
+      "answer": 1912,
+      "unit": "",
+      "note": "Dans la nuit du 14 au 15 avril 1912."
+    },
+    {
+      "q": "En quelle année la tour Eiffel a-t-elle été inaugurée ?",
+      "answer": 1889,
+      "unit": "",
+      "note": "Pour l'Exposition universelle de Paris."
+    },
+    {
+      "q": "En quelle année l'esclavage a-t-il été définitivement aboli en France ?",
+      "answer": 1848,
+      "unit": "",
+      "note": "Décret du 27 avril 1848, porté par Victor Schœlcher."
+    },
+    {
+      "q": "En quelle année les Françaises ont-elles obtenu le droit de vote ?",
+      "answer": 1944,
+      "unit": "",
+      "note": "Ordonnance du 21 avril 1944 ; premier vote en 1945."
+    },
+    {
+      "q": "En quelle année les pièces et billets en euros sont-ils arrivés dans nos poches ?",
+      "answer": 2002,
+      "unit": "",
+      "note": "Le 1er janvier 2002."
+    },
+    {
+      "q": "En quelle année les frères Wright ont-ils réalisé leur premier vol motorisé ?",
+      "answer": 1903,
+      "unit": "",
+      "note": "Le 17 décembre 1903, en Caroline du Nord."
+    },
+    {
+      "q": "En quelle année Napoléon a-t-il été sacré empereur ?",
+      "answer": 1804,
+      "unit": "",
+      "note": "À Notre-Dame de Paris, le 2 décembre 1804."
+    },
+    {
+      "q": "En quelle année a eu lieu la bataille de Waterloo ?",
+      "answer": 1815,
+      "unit": "",
+      "note": "Le 18 juin 1815."
+    },
+    {
+      "q": "En quelle année Louis XIV est-il mort ?",
+      "answer": 1715,
+      "unit": "",
+      "note": "Après 72 ans de règne."
+    },
+    {
+      "q": "En quelle année les États-Unis ont-ils déclaré leur indépendance ?",
+      "answer": 1776,
+      "unit": "",
+      "note": "Le 4 juillet 1776."
+    },
+    {
+      "q": "En quelle année le tunnel sous la Manche a-t-il été inauguré ?",
+      "answer": 1994,
+      "unit": ""
+    },
+    {
+      "q": "En quelle année la Ve République a-t-elle été instaurée ?",
+      "answer": 1958,
+      "unit": "",
+      "note": "Constitution du 4 octobre 1958."
+    },
+    {
+      "q": "En quelle année a eu lieu le premier Tour de France ?",
+      "answer": 1903,
+      "unit": ""
+    },
+    {
+      "q": "En quelle année ont eu lieu les premiers Jeux olympiques modernes ?",
+      "answer": 1896,
+      "unit": "",
+      "note": "À Athènes."
+    },
+    {
+      "q": "En quelle année Youri Gagarine est-il devenu le premier homme dans l'espace ?",
+      "answer": 1961,
+      "unit": "",
+      "note": "Le 12 avril 1961."
+    },
+    {
+      "q": "En quelle année a eu lieu la bataille d'Hastings ?",
+      "answer": 1066,
+      "unit": "",
+      "note": "Guillaume le Conquérant devient roi d'Angleterre."
+    },
+    {
+      "q": "En quelle année Jeanne d'Arc a-t-elle été brûlée à Rouen ?",
+      "answer": 1431,
+      "unit": "",
+      "note": "Le 30 mai 1431."
+    },
+    {
+      "q": "En quelle année Constantinople est-elle tombée aux mains des Ottomans ?",
+      "answer": 1453,
+      "unit": ""
+    },
+    {
+      "q": "En quelle année les frères Lumière ont-ils organisé leur première projection publique payante ?",
+      "answer": 1895,
+      "unit": "",
+      "note": "Le 28 décembre 1895, à Paris."
+    },
+    {
+      "q": "En quelle année Mozart est-il né ?",
+      "answer": 1756,
+      "unit": "",
+      "note": "À Salzbourg."
+    },
+    {
+      "q": "En quelle année Victor Hugo est-il mort ?",
+      "answer": 1885,
+      "unit": "",
+      "note": "Plus d'un million de personnes assistent à ses funérailles."
+    },
+    {
+      "q": "En quelle année John F. Kennedy a-t-il été assassiné ?",
+      "answer": 1963,
+      "unit": "",
+      "note": "À Dallas, le 22 novembre 1963."
+    },
+    {
+      "q": "En quelle année a eu lieu la première Coupe du monde de football ?",
+      "answer": 1930,
+      "unit": "",
+      "note": "En Uruguay, qui la remporte."
+    },
+    {
+      "q": "En quelle année la statue de la Liberté a-t-elle été inaugurée à New York ?",
+      "answer": 1886,
+      "unit": ""
+    },
+    {
+      "q": "En quelle année Louis XVI a-t-il été guillotiné ?",
+      "answer": 1793,
+      "unit": "",
+      "note": "Le 21 janvier 1793."
+    },
+    {
+      "q": "Combien d'années a duré la guerre de Cent Ans ?",
+      "answer": 116,
+      "unit": "ans",
+      "note": "De 1337 à 1453."
+    },
+    {
+      "q": "Combien d'années Louis XIV a-t-il régné ?",
+      "answer": 72,
+      "unit": "ans",
+      "note": "De 1643 à 1715 : le plus long règne de l'histoire de France."
+    },
+    {
+      "q": "En quelle année le premier TGV commercial a-t-il circulé entre Paris et Lyon ?",
+      "answer": 1981,
+      "unit": ""
+    }
+  ]
+}

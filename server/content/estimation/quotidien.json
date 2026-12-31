@@ -1,0 +1,125 @@
+{
+  "name": "Vie quotidienne",
+  "icon": "🏠",
+  "tags": [
+    "famille",
+    "tout public"
+  ],
+  "questions": [
+    {
+      "q": "Combien de secondes y a-t-il dans une journée ?",
+      "answer": 86400,
+      "unit": "secondes",
+      "note": "24 × 60 × 60."
+    },
+    {
+      "q": "Combien d'heures y a-t-il dans une année non bissextile ?",
+      "answer": 8760,
+      "unit": "heures",
+      "note": "365 × 24."
+    },
+    {
+      "q": "Combien de lettres compte l'alphabet français ?",
+      "answer": 26,
+      "unit": "lettres"
+    },
+    {
+      "q": "Combien de semaines y a-t-il dans une année ?",
+      "answer": 52,
+      "unit": "semaines",
+      "note": "Et un ou deux jours."
+    },
+    {
+      "q": "Combien de cartes compte un jeu de belote ?",
+      "answer": 32,
+      "unit": "cartes"
+    },
+    {
+      "q": "Combien de grammes pèse un litre d'eau ?",
+      "answer": 1000,
+      "unit": "grammes",
+      "note": "Environ 1 kg."
+    },
+    {
+      "q": "Combien de centimètres mesure une feuille A4 dans sa longueur ?",
+      "answer": 29.7,
+      "unit": "cm",
+      "note": "21 × 29,7 cm."
+    },
+    {
+      "q": "Combien de minutes faut-il pour cuire un œuf dur ?",
+      "answer": 9,
+      "unit": "minutes",
+      "note": "Environ 9 à 10 minutes dans l'eau bouillante."
+    },
+    {
+      "q": "Combien de jours dure un mois de février d'une année bissextile ?",
+      "answer": 29,
+      "unit": "jours"
+    },
+    {
+      "q": "Combien de pièces différentes compte la série des pièces en euros ?",
+      "answer": 8,
+      "unit": "pièces",
+      "note": "1, 2, 5, 10, 20 et 50 centimes, 1 et 2 euros."
+    },
+    {
+      "q": "Combien de billets différents compte la série des billets en euros en circulation ?",
+      "answer": 7,
+      "unit": "billets",
+      "note": "De 5 à 500 € ; le billet de 500 € n'est plus émis depuis 2019 mais reste valable."
+    },
+    {
+      "q": "À combien de km/h est limitée la vitesse sur autoroute par temps sec en France ?",
+      "answer": 130,
+      "unit": "km/h"
+    },
+    {
+      "q": "Combien de chiffres compte un numéro de téléphone en France ?",
+      "answer": 10,
+      "unit": "chiffres"
+    },
+    {
+      "q": "Combien de zéros compte un milliard ?",
+      "answer": 9,
+      "unit": "zéros",
+      "note": "1 000 000 000."
+    },
+    {
+      "q": "Combien de grammes pèse une baguette de pain traditionnelle ?",
+      "answer": 250,
+      "unit": "grammes",
+      "note": "Environ 250 g."
+    },
+    {
+      "q": "Combien de calories apporte une cuillère à soupe d'huile d'olive ?",
+      "answer": 120,
+      "unit": "kcal",
+      "note": "Environ 120 kcal."
+    },
+    {
+      "q": "Combien de cases compte une grille de sudoku ?",
+      "answer": 81,
+      "unit": "cases",
+      "note": "9 × 9."
+    },
+    {
+      "q": "Combien de faces a un dé à 20 faces ?",
+      "answer": 20,
+      "unit": "faces",
+      "note": "Facile… ou pas !"
+    },
+    {
+      "q": "Combien de touches compte la rangée du haut d'un clavier AZERTY, de A à P ?",
+      "answer": 10,
+      "unit": "touches",
+      "note": "A Z E R T Y U I O P."
+    },
+    {
+      "q": "Combien de litres d'eau utilise-t-on en moyenne pour une douche de 5 minutes ?",
+      "answer": 60,
+      "unit": "litres",
+      "note": "Environ 60 litres avec un pommeau classique."
+    }
+  ]
+}

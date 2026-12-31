@@ -80,6 +80,7 @@ function mountRoutes({ sessionMiddleware, sessionForHandshake }) {
       name: p.name, tags: p.data.tags || [],
       ...(icon ? { icon: icon(p), count: (p.data.questions || []).length } : {}),
       ...(contentType === 'bluff' ? { icon: p.data.icon || '📖', count: (p.data.words || []).length } : {}),
+      ...(contentType === 'estimation' ? { icon: p.data.icon || '📏', count: (p.data.questions || []).length } : {}),
       ...(contentType === 'pousselettres' ? { icon: p.data.icon || '🔤', count: (p.data.categories || []).length } : {}),
     })));
   });
