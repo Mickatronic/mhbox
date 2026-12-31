@@ -63,7 +63,7 @@ function mountRoutes({ sessionMiddleware, sessionForHandshake }) {
   app.get('/epreuve', page('epreuve', 'index.html'));
 
   app.get('/api/games', (req, res) => {
-    const list = Object.entries(registry).map(([type, entry]) => ({ type, label: entry.label, desc: entry.desc, minPlayers: entry.minPlayers }));
+    const list = Object.entries(registry).map(([type, entry]) => ({ type, label: entry.label, desc: entry.desc, kind: entry.kind, duration: entry.duration, minPlayers: entry.minPlayers }));
     res.json(list);
   });
 
@@ -79,6 +79,7 @@ function mountRoutes({ sessionMiddleware, sessionForHandshake }) {
     res.json(loadPacks(contentType).map(p => ({
       name: p.name, tags: p.data.tags || [],
       ...(icon ? { icon: icon(p), count: (p.data.questions || []).length } : {}),
+      ...(contentType === 'bluff' ? { icon: p.data.icon || '📖', count: (p.data.words || []).length } : {}),
     })));
   });
 

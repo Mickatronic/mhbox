@@ -145,19 +145,19 @@ socket.on('game:activate', (data) => {
   document.body.classList.add('hv-ingame');
   ({ quiplash: pQuiplashActivate, undercover: pUndercoverActivate, quizduel: pQuizduelActivate,
      headsup: pHeadsupActivate, drawchain: pDrawchainActivate, dixit: pDixitActivate,
-     timesup: pTimesupActivate, blancmanger: pBlancmangerActivate, cagnotte: pCagnotteActivate }[data.type] || (() => {}))(data);
+     timesup: pTimesupActivate, blancmanger: pBlancmangerActivate, cagnotte: pCagnotteActivate, bluff: pBluffActivate }[data.type] || (() => {}))(data);
 });
 socket.on('game:privateData', (data) => {
   ({ quiplash: pQuiplashPrivate, undercover: pUndercoverPrivate, headsup: pHeadsupPrivate,
      drawchain: pDrawchainPrivate, dixit: pDixitPrivate, timesup: pTimesupPrivate,
-     blancmanger: pBlancmangerPrivate }[data.type] || (() => {}))(data);
+     blancmanger: pBlancmangerPrivate, bluff: pBluffPrivate }[data.type] || (() => {}))(data);
 });
 socket.on('game:update', (data) => {
   ({ headsup: pHeadsupUpdate, timesup: pTimesupUpdate }[data.type] || (() => {}))(data);
 });
 socket.on('game:reveal', (data) => {
   ({ quiplash: pQuiplashReveal, undercover: pUndercoverReveal, quizduel: pQuizduelReveal,
-     dixit: pDixitReveal, blancmanger: pBlancmangerReveal, cagnotte: pCagnotteReveal }[data.type] || (() => {}))(data);
+     dixit: pDixitReveal, blancmanger: pBlancmangerReveal, cagnotte: pCagnotteReveal, bluff: pBluffReveal }[data.type] || (() => {}))(data);
 });
 
 // ============================================================
@@ -411,7 +411,7 @@ function pCagnotteActivate(data) {
     }
     // Même question réaffichée (correction, mise à l'abri) : pas de nouvelle animation d'entrée.
     const key = `${data.phase}|${data.round || ''}|${data.question}`;
-    if (key === pcgLastKey) app.querySelectorAll('.card, .logo').forEach(el => { el.style.animation = 'none'; });
+    if (key === pcgLastKey) app.querySelectorAll('.card, .logo').forEach(el => { el.style.animation = 'none'; el.classList.add('hv-still'); });
     pcgLastKey = key;
     pcgTick();
   } else if (data.phase === 'roundEnd') {
@@ -457,6 +457,107 @@ function pCagnotteReveal(data) {
   const win = data.winner && data.winner.id === myId;
   const potTxt = data.pot > 0 ? `la cagnotte : ${data.pot} 🪙` : 'le duel final';
   renderWaiting(win ? `🏆 Tu remportes ${potTxt} !` : data.winner ? `${escAttr(data.winner.name)} remporte ${potTxt}.` : 'Partie terminée !', win ? '🏆' : '👏');
+}
+
+// ============================================================
+// FAUX-SEMBLANT — sur le téléphone : écrire une fausse définition, puis voter
+// ============================================================
+let pbfData = null;  // dernier écran public (write / vote / reveal)
+let pbfOwn = null;   // état personnel : { round, myText, ownOption, votedOption, knewIt }
+let pbfTicker = null;
+let pbfLastKey = '';
+function pbfTick() {
+  clearInterval(pbfTicker);
+  const tick = () => {
+    const els = document.querySelectorAll('[data-bf-deadline]');
+    if (!els.length) { clearInterval(pbfTicker); return; }
+    els.forEach(el => { el.textContent = `${Math.max(0, Math.ceil((Number(el.dataset.bfDeadline) - Date.now()) / 1000))}s`; });
+  };
+  tick();
+  pbfTicker = setInterval(tick, 500);
+}
+function pBluffRender() {
+  const data = pbfData;
+  if (!data) return;
+  const own = pbfOwn && pbfOwn.round === data.round ? pbfOwn : {};
+  const head = `${P_LOGO}<p class="hint" style="margin:0 0 4px">🎭 Mot ${data.round} / ${data.totalRounds}</p>`;
+  if (data.phase === 'write') {
+    if (own.myText) {
+      app.innerHTML = `${head}<div class="card"><p class="bf-word sm">${escAttr(data.word)}</p>
+        <p>✅ Définition envoyée :</p><p class="bf-mine">« ${escAttr(own.myText)} »</p>
+        <p class="hint">En attente des autres… <span data-bf-deadline="${data.deadline}"></span></p></div>`;
+    } else {
+      app.innerHTML = `${head}<div class="card"><p class="bf-word sm">${escAttr(data.word)}</p>
+        <p style="font-weight:700">Invente une fausse définition crédible</p>
+        <textarea id="bfText" maxlength="${data.maxLen || 140}" placeholder="ex : Petit instrument de musique à cordes…"></textarea>
+        <button class="yellow" id="bfSend" style="margin-top:10px">Envoyer</button>
+        <p class="hint">Plus elle a l'air vraie, plus tu piégeras de monde ! <span data-bf-deadline="${data.deadline}"></span></p></div>`;
+      const send = () => {
+        const t = document.getElementById('bfText').value.trim();
+        if (t.length < 3) return;
+        document.getElementById('bfSend').disabled = true;
+        pbfOwn = { ...(pbfOwn && pbfOwn.round === data.round ? pbfOwn : {}), round: data.round, myText: t };
+        playerAction('define', { text: t });
+        pBluffRender();
+      };
+      document.getElementById('bfSend').onclick = send;
+    }
+  } else if (data.phase === 'vote') {
+    if (own.knewIt) {
+      app.innerHTML = `${head}<div class="card"><p>🤓 Tu as écrit la vraie définition !</p><p class="hint">Les autres cherchent… <span data-bf-deadline="${data.deadline}"></span></p></div>`;
+    } else if (own.votedOption) {
+      const o = data.options.find(x => x.id === own.votedOption);
+      app.innerHTML = `${head}<div class="card"><p>🗳️ Vote envoyé :</p><p class="bf-mine">« ${escAttr(o ? o.text : '')} »</p><p class="hint">Résultat dans un instant… <span data-bf-deadline="${data.deadline}"></span></p></div>`;
+    } else {
+      app.innerHTML = `${head}<div class="card"><p class="bf-word sm">${escAttr(data.word)}</p>
+        <p style="font-weight:700">Laquelle est la vraie définition ?</p>
+        <div id="bfOpts"></div><p class="hint"><span data-bf-deadline="${data.deadline}"></span></p></div>`;
+      const wrap = document.getElementById('bfOpts');
+      data.options.forEach((o, i) => {
+        const mine = o.id === own.ownOption;
+        const div = document.createElement('div');
+        div.className = `answer-card bf-opt${mine ? ' disabled' : ''}`;
+        div.innerHTML = `<span class="qz-letter">${String.fromCharCode(65 + i)}</span><span class="qz-txt">${escAttr(o.text)}${mine ? ' <small>(la tienne)</small>' : ''}</span>`;
+        if (!mine) div.onclick = () => {
+          pbfOwn = { ...(pbfOwn && pbfOwn.round === data.round ? pbfOwn : {}), round: data.round, votedOption: o.id };
+          playerAction('vote', { option: o.id });
+          pBluffRender();
+        };
+        wrap.appendChild(div);
+      });
+    }
+  } else if (data.phase === 'reveal') {
+    const me = (data.gains || []).find(g => g.id === myId);
+    const mineOpt = data.options.find(o => o.id === own.ownOption);
+    const picked = data.options.find(o => o.id === own.votedOption);
+    app.innerHTML = `${head}<div class="card"><p class="bf-word sm">${escAttr(data.word)}</p>
+      <p class="bf-truth sm">✅ ${escAttr(data.definition)}</p>
+      ${picked ? `<p>${picked.real ? '🎉 Bien joué, tu as trouvé la vraie !' : picked.house ? '🎲 Raté : c\'était une fausse définition du jeu.' : `😅 Piégé par ${escAttr(picked.authors.join(', '))} !`}</p>` : ''}
+      ${mineOpt ? `<p>🎭 Ta définition a piégé <b>${mineOpt.voters.length}</b> joueur${mineOpt.voters.length > 1 ? 's' : ''}.</p>` : ''}
+      <p style="font-size:1.4rem;font-weight:800">${me && me.points ? `+${me.points} pts` : '0 pt sur ce mot'}</p></div>`;
+  }
+  const key = `${data.phase}|${data.round}`;
+  if (key === pbfLastKey) app.querySelectorAll('.card, .logo').forEach(el => { el.style.animation = 'none'; el.classList.add('hv-still'); });
+  pbfLastKey = key;
+  pbfTick();
+}
+function pBluffActivate(data) {
+  // Pendant l'écriture, ne pas effacer un texte en cours de saisie si l'écran est déjà affiché.
+  const typing = data.phase === 'write' && pbfData && pbfData.phase === 'write' && pbfData.round === data.round && document.getElementById('bfText');
+  pbfData = data;
+  if (!typing) pBluffRender();
+}
+function pBluffPrivate(data) {
+  const typing = document.getElementById('bfText') && document.getElementById('bfText').value.trim() && !data.myText;
+  pbfOwn = data;
+  if (pbfData && pbfData.round === data.round && !typing) pBluffRender();
+}
+function pBluffReveal(data) {
+  if (data.phase !== 'end') return;
+  clearInterval(pbfTicker);
+  const idx = data.ranking.findIndex(r => r.id === myId);
+  const r = data.ranking[idx];
+  renderWaiting(r ? `Faux-Semblant terminé !<br><small>${idx + 1}e · 🔎 ${r.found} trouvée(s) · 🎭 ${r.fooled} piégé(s) · ${r.points} pts</small>` : 'Faux-Semblant terminé !', idx === 0 ? '🏆' : '🎭');
 }
 
 // ============================================================

@@ -1,4 +1,6 @@
 const socket = io();
+// Bruitages discrets de l'écran TV (avancement de la partie) : voir /shared/sfx.js.
+if (window.HVSfx) HVSfx.attach(socket);
 const app = document.getElementById('app');
 let roomCode = null;
 let hostToken = null;
@@ -248,8 +250,9 @@ function renderStep1() {
     <div class="game-tile ${order >= 0 ? 'selected' : ''}" onclick="toggleGame('${g.type}')">
       <div class="gt-ico">${gameIcon(g)}</div>
       <div class="gt-title">${gameName(g)}</div>
+      ${g.kind ? `<div class="gt-kind">${g.kind}</div>` : ''}
       <div class="gt-desc">${g.desc}</div>
-      <div class="gt-meta">👥 ${g.minPlayers || 2} joueurs min.${order >= 0 ? ` · <b>n° ${order + 1}</b> de la soirée` : ''}</div>
+      <div class="gt-meta">👥 ${g.minPlayers || 2} joueurs min.${g.duration ? ` · ⏱️ ${g.duration}` : ''}${order >= 0 ? ` · <b>n° ${order + 1}</b> de la soirée` : ''}</div>
     </div>`;
   }).join('');
   wizardShell(`
@@ -486,6 +489,22 @@ function renderGameParams(type) {
       </div>
       <p class="hint">Les questions viennent des thèmes de Quiz Duel cochés ci-dessus.</p>`;
   }
+  if (type === 'bluff') {
+    const num = (key, val, min, label, hint, max) => `<label class="num-row"><span>${label}${hint ? `<small>${hint}</small>` : ''}</span>
+      <input type="text" inputmode="numeric" value="${val}" onchange="setParam('bluff','${key}', this.value, ${min}${max ? ', ' + max : ''}); this.value = gp('bluff')['${key}']"></label>`;
+    const write = p.writeFakes !== false;
+    return `<div class="opt-block"><h4>Façon de jouer</h4>
+        <div class="seg">
+          ${[[true, '✍️ Bluff', 'Chacun invente une fausse définition, puis on cherche la vraie.'], [false, '🔎 Devinette seule', 'Pas d\'écriture : on cherche la vraie parmi les définitions du jeu.']].map(([v, l, h]) => `<label class="${write === v ? 'on' : ''}"><input type="radio" name="bfMode" ${write === v ? 'checked' : ''} onchange="gp('bluff').writeFakes = ${v}; saveDraft(); renderStep2()"><b>${l}</b><small>${h}</small></label>`).join('')}
+        </div></div>
+      <div class="opt-block"><h4>Partie</h4>
+        ${num('rounds', p.rounds || 5, 1, 'Nombre de mots', 'de 1 à 15', 15)}
+        ${write ? num('writeSeconds', p.writeSeconds || 60, 20, 'Temps pour écrire', 'secondes', 180) : ''}
+        ${num('voteSeconds', p.voteSeconds || 40, 10, 'Temps pour voter', 'secondes', 120)}
+        ${write ? num('houseFakes', p.houseFakes === undefined ? 2 : p.houseFakes, 0, 'Fausses définitions du jeu ajoutées', '0 à 3, en plus de celles des joueurs (toujours au moins 4 choix)', 3) : ''}
+      </div>
+      <p class="hint">Points : 100 pour la vraie définition trouvée, 50 par joueur piégé par la tienne.</p>`;
+  }
   if (type === 'quiplash') {
     return `<label class="hint">Réponses par joueur (minimum) : <input type="text" style="width:60px;display:inline-block;margin:0 0 0 8px" value="${wizard.rounds.quiplash || 3}" onchange="setRounds('quiplash', this.value)"></label>
       <br><label class="hint">Secondes par question (réponse) : <input type="text" style="width:60px;display:inline-block;margin:0 0 0 8px" value="${wizard.answerSecondsPerQuestion || 60}" onchange="setQpTiming('answerSecondsPerQuestion', this.value)"></label>
@@ -569,7 +588,7 @@ function renderStep2() {
   const sections = wizard.selectedGames.map((type, idx) => {
     const game = availableGames.find(g => g.type === type);
     const packs = wizard.packsCache[type] || [];
-    const needsPacks = ['quiplash', 'undercover', 'quizduel', 'headsup', 'drawchain', 'timesup', 'blancmanger', 'cagnotte'].includes(type);
+    const needsPacks = ['quiplash', 'undercover', 'quizduel', 'headsup', 'drawchain', 'timesup', 'blancmanger', 'cagnotte', 'bluff'].includes(type);
     let packSection = '';
     if (needsPacks) {
       const activeFilters = wizard.tagFilters[type] || [];
@@ -580,7 +599,7 @@ function renderStep2() {
         const checked = (wizard.selectedPacks[type] || []).includes(p.name) ? 'checked' : '';
         return `<label class="pack-tile" data-pack-of="${type}" data-name="${escHtml(p.name.toLowerCase())}">
           <input type="checkbox" ${checked} onchange="togglePack('${type}','${p.name.replace(/\\/g, '\\\\').replace(/'/g, "\\'")}'); this.closest('details').querySelector('.pk-count').textContent = packCount('${type}')">
-          ${p.icon ? `<span class="pt-ico">${p.icon}</span>` : ''}<span class="pt-name">${escHtml(p.name)}${p.count ? `<small>${p.count} questions</small>` : ''}</span>
+          ${p.icon ? `<span class="pt-ico">${p.icon}</span>` : ''}<span class="pt-name">${escHtml(p.name)}${p.count ? `<small>${p.count} ${type === 'bluff' ? 'mots' : 'questions'}</small>` : ''}</span>
         </label>`;
       }).join('') || '<p class="hint">Aucun paquet pour ce filtre.</p>';
       packSection = `<div class="opt-block"><h4>Contenu</h4>
@@ -599,7 +618,7 @@ function renderStep2() {
       <details class="settings-group" ${idx === 0 || wizard.selectedGames.length === 1 ? 'open' : ''}>
         <summary>${gameIcon(game)} ${gameName(game)} <span class="hint pk-count" style="font-weight:600;margin-left:8px">${packCount(type)}</span></summary>
         ${packSection}
-        ${params ? (type === 'quizduel' || type === 'cagnotte' ? params : `<div class="opt-block"><h4>Options</h4>${params}</div>`) : ''}
+        ${params ? (type === 'quizduel' || type === 'cagnotte' || type === 'bluff' ? params : `<div class="opt-block"><h4>Options</h4>${params}</div>`) : ''}
       </details>`;
   }).join('');
 
@@ -631,6 +650,10 @@ function gameSummary(type) {
   if (type === 'cagnotte') {
     bits.push({ facile: '🙂 facile', mixte: '⚖️ mixte', difficile: '🔥 difficile' }[p.level || 'mixte']);
     bits.push(`manche de ${p.roundSeconds || 120} s`);
+  }
+  if (type === 'bluff') {
+    bits.push(p.writeFakes === false ? '🔎 devinette seule' : '✍️ bluff');
+    bits.push(`${p.rounds || 5} mots`);
   }
   return bits.filter(Boolean).join(' · ');
 }
@@ -868,7 +891,8 @@ socket.on('game:activate', (data) => {
     dixit: renderDixit,
     timesup: renderTimesup,
     blancmanger: renderBlancmanger,
-    cagnotte: renderCagnotte
+    cagnotte: renderCagnotte,
+    bluff: renderBluff
   }[data.type] || (() => {}))(data);
 });
 
@@ -882,7 +906,8 @@ socket.on('game:update', (data) => {
     dixit: updateDixit,
     timesup: updateTimesup,
     blancmanger: updateBlancmanger,
-    cagnotte: updateCagnotte
+    cagnotte: updateCagnotte,
+    bluff: updateBluff
   }[data.type] || (() => {}))(data);
 });
 
@@ -895,7 +920,8 @@ socket.on('game:reveal', (data) => {
     dixit: revealDixit,
     blancmanger: revealBlancmanger,
     timesup: revealTimesup,
-    cagnotte: revealCagnotte
+    cagnotte: revealCagnotte,
+    bluff: revealBluff
   }[data.type] || (() => {}))(data);
 });
 
@@ -1196,7 +1222,7 @@ function renderCagnotte(data) {
 let cgLastKey = '';
 function cgNoReplay(data) {
   const key = `${data.phase}|${data.round || ''}|${data.question || ''}`;
-  if (key === cgLastKey) app.querySelectorAll('.card, .logo').forEach(el => { el.style.animation = 'none'; });
+  if (key === cgLastKey) app.querySelectorAll('.card, .logo').forEach(el => { el.style.animation = 'none'; el.classList.add('hv-still'); });
   cgLastKey = key;
 }
 function cgStatsTable(stats, strongest, weakest) {
@@ -1219,6 +1245,89 @@ function revealCagnotte(data) {
     <div class="card wide">
       ${data.winner ? `<h2 class="title-font" style="color:var(--yellow)">🏆 ${escHtml(data.winner.name)} remporte ${data.pot > 0 ? cgMoney(data.pot) : 'le duel final'} !</h2>` : '<h2 class="title-font">Partie terminée</h2>'}
       <ol class="cg-ranking">${data.ranking.map(r => `<li>${escHtml(r.name)}</li>`).join('')}</ol>
+      <div class="player-grid">${scorePills(data.scores)}</div>
+    </div>`;
+  addButton('yellow', '🏁 Terminer', () => hostAction('finish'));
+}
+
+// ============================================================
+// FAUX-SEMBLANT — écran TV / hôte : le mot, les définitions, la révélation
+// ============================================================
+let bfLastKey = '';
+function bfNoReplay(data) {
+  const key = `${data.phase}|${data.round}`;
+  if (key === bfLastKey) app.querySelectorAll('.card, .logo').forEach(el => { el.style.animation = 'none'; el.classList.add('hv-still'); });
+  bfLastKey = key;
+}
+const bfLetter = (i) => String.fromCharCode(65 + i);
+function bfHead(data) {
+  return `${QD_LOGO}
+    ${roundBadge(`🎭 Faux-Semblant · Mot ${data.round} / ${data.totalRounds}`)}
+    <div class="bf-word">${escHtml(data.word)}</div>`;
+}
+function bfProgress(data, what) {
+  const pct = Math.round((data.received / Math.max(1, data.expected)) * 100);
+  return `<div class="bf-progress"><div class="bar"><span id="bfprog" style="width:${pct}%"></span></div>
+    <small id="bftxt">${data.received} / ${data.expected} ${what}</small></div>`;
+}
+function renderBluff(data) {
+  clearInterval(cgTicker);
+  if (data.phase === 'write') {
+    app.innerHTML = `${bfHead(data)}
+      <div class="card wide">
+        <div class="cg-head"><span class="timer-ring" data-cg-deadline="${data.deadline}"></span></div>
+        <p class="bf-lead">✍️ Sur vos téléphones, inventez une <b>fausse définition</b> crédible pour ce mot.</p>
+        <p class="hint">Chaque joueur qui choisira la vôtre vous rapportera des points. La vraie se cache parmi elles !</p>
+        ${bfProgress(data, 'définition(s)')}
+      </div>
+      <div class="toolbar" style="justify-content:center"><button class="secondary" onclick="hostAction('skipPhase')">⏭️ Passer au vote</button></div>`;
+  } else if (data.phase === 'vote') {
+    app.innerHTML = `${bfHead(data)}
+      <div class="card wide">
+        <div class="cg-head"><span class="timer-ring" data-cg-deadline="${data.deadline}"></span></div>
+        <p class="bf-lead">🔎 Une seule de ces définitions est la vraie. Votez sur vos téléphones !</p>
+        <ol class="bf-options">${data.options.map((o, i) => `<li><span class="qz-letter">${bfLetter(i)}</span><span>${escHtml(o.text)}</span></li>`).join('')}</ol>
+        ${bfProgress(data, 'vote(s)')}
+      </div>
+      <div class="toolbar" style="justify-content:center"><button class="secondary" onclick="hostAction('skipPhase')">⏭️ Révéler</button></div>`;
+  } else if (data.phase === 'reveal') {
+    const opts = data.options.slice().sort((a, b) => (b.real - a.real) || (b.voters.length - a.voters.length));
+    app.innerHTML = `${bfHead(data)}
+      <div class="card wide">
+        <p class="bf-truth">✅ ${escHtml(data.definition)}</p>
+        ${data.knewIt.length ? `<p class="hint">🤓 ${data.knewIt.map(escHtml).join(', ')} connaissai${data.knewIt.length > 1 ? 'en' : ''}t déjà la vraie définition !</p>` : ''}
+        <ol class="bf-options bf-reveal">${opts.map(o => `
+          <li class="${o.real ? 'real' : ''}">
+            <span>${o.real ? '✅' : o.house ? '🎲' : '🎭'}</span>
+            <div><div>${escHtml(o.text)}</div>
+              <small>${o.real ? 'La vraie définition' : o.house ? 'Fausse définition du jeu' : `Inventée par <b>${o.authors.map(escHtml).join(', ')}</b>`}
+              ${o.voters.length ? ` · ${o.real ? 'trouvée' : 'choisie'} par ${o.voters.map(escHtml).join(', ')}` : o.real ? ' · personne ne l\'a trouvée !' : ''}</small></div>
+          </li>`).join('')}</ol>
+        <div class="player-grid">${data.gains.filter(g => g.points).map(g => `<div class="pill">${escHtml(g.name)} +${g.points}</div>`).join('') || '<span class="hint">Personne ne marque sur ce mot.</span>'}</div>
+        <p class="hint">${data.isLast ? 'Résultats' : 'Mot suivant'} dans <span data-cg-deadline="${data.nextAt}" data-cg-format="s"></span></p>
+      </div>
+      <div class="toolbar" style="justify-content:center"><button class="secondary" onclick="hostAction('skipPhase')">⏭️ ${data.isLast ? 'Résultats' : 'Mot suivant'}</button></div>`;
+  }
+  bfNoReplay(data);
+  cgStartTicker();
+}
+function updateBluff(data) {
+  if (data.kind !== 'progress') return;
+  const bar = document.getElementById('bfprog'), txt = document.getElementById('bftxt');
+  if (bar) bar.style.width = `${Math.round((data.received / Math.max(1, data.expected)) * 100)}%`;
+  if (txt) txt.textContent = txt.textContent.replace(/^\d+ \/ \d+/, `${data.received} / ${data.expected}`);
+}
+function revealBluff(data) {
+  if (data.phase !== 'end') return;
+  clearInterval(cgTicker);
+  confetti(80);
+  app.innerHTML = `${QD_LOGO}
+    ${roundBadge('🎭 Faux-Semblant · résultat')}
+    <div class="card wide">
+      ${data.bestBluffer ? `<h2 class="title-font" style="color:var(--yellow)">🎭 Roi du bluff : ${escHtml(data.bestBluffer.name)} (${data.bestBluffer.fooled} joueur${data.bestBluffer.fooled > 1 ? 's' : ''} piégé${data.bestBluffer.fooled > 1 ? 's' : ''})</h2>` : '<h2 class="title-font">Partie terminée</h2>'}
+      <table class="cg-stats"><thead><tr><th>Joueur</th><th>🔎 Trouvées</th><th>🎭 Piégés</th><th>Points</th></tr></thead><tbody>
+        ${data.ranking.map(r => `<tr><td>${escHtml(r.name)}</td><td>${r.found}</td><td>${r.fooled}</td><td><b>${r.points}</b></td></tr>`).join('')}
+      </tbody></table>
       <div class="player-grid">${scorePills(data.scores)}</div>
     </div>`;
   addButton('yellow', '🏁 Terminer', () => hostAction('finish'));

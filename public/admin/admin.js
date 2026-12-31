@@ -70,7 +70,7 @@ function ratingsSection() {
     <p class="hint">Les questions les plus contestées en premier (${n} question${n > 1 ? 's' : ''} notée${n > 1 ? 's' : ''}). « Corriger » ouvre le paquet de la question.</p>${rows}</div>`;
 }
 
-const ITEM_WORD = { quiz: 'question', text: 'élément', pair: 'paire', taboo: 'carte', blancmanger: 'carte' };
+const ITEM_WORD = { quiz: 'question', text: 'élément', pair: 'paire', taboo: 'carte', blancmanger: 'carte', bluff: 'mot' };
 
 function renderDashboard() {
   if (!adminTab || (adminTab !== 'ratings' && !overview.some(s => s.gameType === adminTab))) adminTab = (overview.find(s => s.gameType === 'quizduel') || overview[0] || {}).gameType;
@@ -242,6 +242,20 @@ function renderEditor(gameType, file, itemType, name, tags, items, icon) {
     wrap.appendChild(row);
   }
 
+  // Faux-Semblant : un mot rare, sa vraie définition et des fausses définitions crédibles.
+  function addBluffRow(w) {
+    w = Array.isArray(w) ? w : [];
+    const row = document.createElement('div');
+    row.className = 'item-row bluff-row';
+    row.style.flexWrap = 'wrap';
+    row.innerHTML = `<input type="text" class="bf-word" placeholder="Mot rare (ex : Callipyge)" value="${escapeAttr(w[0] || '')}" style="flex:1 1 180px">
+      <input type="text" class="bf-real" placeholder="✅ Vraie définition" value="${escapeAttr(w[1] || '')}" style="flex:3 1 320px">
+      ${[0, 1, 2].map(i => `<input type="text" class="bf-fake" placeholder="❌ Fausse définition ${i + 1}" value="${escapeAttr(w[2 + i] || '')}" style="flex:1 1 220px">`).join('')}
+      <button class="del">✕</button>`;
+    row.querySelector('.del').onclick = () => row.remove();
+    wrap.appendChild(row);
+  }
+
   // Quiz Duel : une question = un type (QCM par défaut, format historique) + ses champs propres.
   const QUIZ_TYPES = [
     ['qcm', 'QCM'], ['vrai_faux', 'Vrai / Faux'], ['texte_libre', 'Réponse à écrire'],
@@ -350,6 +364,10 @@ function renderEditor(gameType, file, itemType, name, tags, items, icon) {
     items.forEach(p => addPairRow(p[0], p[1]));
     if (!items.length) addPairRow('', '');
     document.getElementById('addItemBtn').onclick = () => addPairRow('', '');
+  } else if (itemType === 'bluff') {
+    items.forEach(w => addBluffRow(w));
+    if (!items.length) addBluffRow();
+    document.getElementById('addItemBtn').onclick = () => addBluffRow();
   } else if (itemType === 'taboo') {
     items.forEach(c => addTabooRow(c));
     if (!items.length) addTabooRow();
@@ -376,6 +394,11 @@ function renderEditor(gameType, file, itemType, name, tags, items, icon) {
         const inputs = r.querySelectorAll('input[type=text]');
         return [inputs[0].value.trim(), inputs[1].value.trim()];
       }).filter(p => p[0] && p[1]);
+    } else if (itemType === 'bluff') {
+      newItems = [...wrap.children].map(r => [
+        r.querySelector('.bf-word').value.trim(), r.querySelector('.bf-real').value.trim(),
+        ...[...r.querySelectorAll('.bf-fake')].map(i => i.value.trim()).filter(Boolean),
+      ]).filter(w => w[0] && w[1]);
     } else if (itemType === 'taboo') {
       newItems = [...wrap.children].map(r => ({
         word: r.querySelector('.tb-word').value.trim(),

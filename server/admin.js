@@ -16,7 +16,8 @@ const SCHEMAS = {
   quizduel:    { field: 'questions', itemType: 'quiz' },
   headsup:     { field: 'names',     itemType: 'text' },
   drawchain:   { field: 'words',     itemType: 'text' },
-  blancmanger: { itemType: 'blancmanger', fields: ['blackCards', 'whiteCards'] }
+  blancmanger: { itemType: 'blancmanger', fields: ['blackCards', 'whiteCards'] },
+  bluff:       { field: 'words',     itemType: 'bluff' }
 };
 
 const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'changeme123';
@@ -192,6 +193,12 @@ router.put('/content/:gameType/:file', (req, res) => {
     items = items
       .map(p => Array.isArray(p) ? [String(p[0] || '').trim(), String(p[1] || '').trim()] : null)
       .filter(p => p && p[0] && p[1]);
+  } else if (schema.itemType === 'bluff') {
+    // Faux-Semblant : [mot, vraie définition, fausses définitions…] ; mot et vraie définition obligatoires.
+    items = items
+      .map(w => (Array.isArray(w) ? w : []).map(s => String(s || '').trim()))
+      .map(w => [w[0], w[1], ...w.slice(2).filter(Boolean)])
+      .filter(w => w[0] && w[1]);
   } else if (schema.itemType === 'taboo') {
     items = items
       .map(c => {

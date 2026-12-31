@@ -7,18 +7,31 @@ const dixit = require('./dixit');
 const timesup = require('./timesup');
 const blancmanger = require('./blancmanger');
 const cagnotte = require('./cagnotte');
+const bluff = require('./bluff');
 
 // Chaque module doit exposer : start(room, io, config), onPlayerAction(room, io, playerId, action, payload), onHostAction(room, io, socket, action, payload)
+// desc : ce qu'est le jeu et comment on y joue ; kind : son genre ; duration : durée indicative.
 const registry = {
-  quiplash:    { label: '🗯️ Quiplash',       desc: 'Duels de réponses drôles jugés par tous les autres, plusieurs manches par joueur.', minPlayers: 3, mod: quiplash },
-  undercover:  { label: '🕵️ Undercover',      desc: 'Un mot secret, un imposteur, des indices à l\'oral, un vote.', minPlayers: 3, mod: undercover },
-  quizduel:    { label: '⚡ Quiz Duel',       desc: 'Choix de thèmes, un joueur (ou une équipe) pioche le thème, tout le monde répond.', minPlayers: 2, mod: quizduel },
-  headsup:     { label: '🤳 Tête en l\'air',   desc: 'Le mot est sur TON téléphone, sur ton front, devine à l\'oral.', minPlayers: 3, mod: headsup },
-  timesup:     { label: '⏱️ Time\'s Up',      desc: 'Par équipes, 3 manches (décris, un mot, mime), même paquet de mots. Jouable à 2-3 en coopératif ou sur un seul écran.', minPlayers: 2, mod: timesup },
-  drawchain:   { label: '🎨 Dessine & Passe', desc: 'Dessine, fais deviner, ça tourne à la table façon téléphone arabe.', minPlayers: 3, mod: drawchain },
-  dixit:       { label: '🃏 Conteur',         desc: 'Cartes abstraites, indice mystérieux, retrouve la bonne carte.', minPlayers: 3, mod: dixit },
-  blancmanger: { label: '🍮 Blanc-Manger Coco', desc: 'Une carte noire à compléter, un juge choisit la carte la plus drôle.', minPlayers: 3, mod: blancmanger },
-  cagnotte:    { label: '💰 La Cagnotte',     desc: 'Quiz chronométré à tour de rôle : enchaînez les bonnes réponses, mettez à l\'abri, puis votez pour écarter un joueur. Duel final pour tout rafler.', minPlayers: 3, mod: cagnotte },
+  quiplash:    { label: '🗯️ Quiplash', kind: '😂 Rire', duration: '15-20 min', minPlayers: 3, mod: quiplash,
+    desc: 'Chacun répond sur son téléphone à des questions loufoques, puis les réponses s\'affrontent deux par deux : tout le monde vote pour la plus drôle.' },
+  undercover:  { label: '🕵️ Undercover', kind: '🕵️ Déduction', duration: '10-15 min', minPlayers: 3, mod: undercover,
+    desc: 'Tout le monde reçoit le même mot secret, sauf l\'imposteur qui a un mot proche. Chacun donne un indice à l\'oral, puis on vote pour démasquer l\'intrus.' },
+  quizduel:    { label: '⚡ Quiz Duel', kind: '🧠 Quiz', duration: '15-30 min', minPlayers: 2, mod: quizduel,
+    desc: 'Quiz de culture générale par thèmes (37 thèmes) : un joueur choisit le thème, tout le monde répond sur son téléphone. Rapidité, équipes et niveau réglables.' },
+  headsup:     { label: '🤳 Tête en l\'air', kind: '🗣️ Oral', duration: '10 min', minPlayers: 3, mod: headsup,
+    desc: 'Pose ton téléphone sur ton front : le mot s\'affiche, tu ne le vois pas. Les autres te le font deviner à l\'oral avant la fin du chrono.' },
+  timesup:     { label: '⏱️ Time\'s Up', kind: '🗣️ Oral', duration: '20-30 min', minPlayers: 2, mod: timesup,
+    desc: 'Par équipes, faites deviner les mêmes mots en 3 manches : description libre, puis un seul mot, puis mime. Jouable aussi sur un seul écran.' },
+  drawchain:   { label: '🎨 Dessine & Passe', kind: '🎨 Dessin', duration: '15 min', minPlayers: 3, mod: drawchain,
+    desc: 'Téléphone arabe en dessins : on dessine un mot, le suivant devine le dessin, le suivant dessine la devinette… On découvre à la fin comment tout a dérapé.' },
+  dixit:       { label: '🃏 Conteur', kind: '🎭 Bluff', duration: '15-20 min', minPlayers: 3, mod: dixit,
+    desc: 'Le conteur donne un indice mystérieux sur une carte illustrée ; les autres glissent une carte qui colle à l\'indice. Retrouvez la carte du conteur !' },
+  blancmanger: { label: '🍮 Blanc-Manger Coco', kind: '😂 Rire', duration: '15-20 min', minPlayers: 3, mod: blancmanger,
+    desc: 'Une phrase à trou s\'affiche : chacun la complète avec la carte la plus drôle de sa main, et le juge du tour choisit sa préférée.' },
+  cagnotte:    { label: '💰 La Cagnotte', kind: '🧠 Quiz', duration: '15-25 min', minPlayers: 3, mod: cagnotte,
+    desc: 'Quiz à élimination, chacun son tour : enchaînez les bonnes réponses, mettez les gains à l\'abri, puis votez pour écarter un joueur à chaque manche. Duel final pour la cagnotte.' },
+  bluff:       { label: '🎭 Faux-Semblant', kind: '🎭 Bluff', duration: '10-20 min', minPlayers: 3, mod: bluff,
+    desc: 'Un mot rare et plusieurs définitions : une seule est vraie. Invente une fausse définition crédible pour piéger les autres, puis retrouve la bonne.' },
 };
 
 module.exports = { registry };

@@ -9,7 +9,12 @@ Plateforme de soirée jeux façon **Jackbox Party Pack**, auto-hébergeable : un
 (TV/vidéoprojecteur) + les joueurs qui répondent/votent/dessinent depuis leur téléphone.
 L'hôte compose une **playlist de mini-jeux** au lancement, le score est cumulé sur toute la soirée.
 
-## Les 9 mini-jeux
+## Les 10 mini-jeux
+
+À l'étape « Jeux » de l'assistant, chaque tuile affiche le **genre** du jeu (🧠 Quiz, 😂 Rire,
+🎭 Bluff, 🗣️ Oral, 🎨 Dessin, 🕵️ Déduction), une **description** (ce que c'est, comment on joue),
+le nombre de joueurs minimum et une **durée indicative** (champs `kind`, `desc`, `duration` de
+`server/games/index.js`).
 
 - **🗯️ Quiplash** — se joue en 2 temps :
   1. **Réponses (en parallèle)** : chaque joueur reçoit en privé son propre lot de prompts
@@ -155,6 +160,16 @@ L'hôte compose une **playlist de mini-jeux** au lancement, le score est cumulé
   3. **Duel final** à deux : questions en alternance (5 chacun par défaut, puis mort subite),
      +100 par bonne réponse, et le vainqueur empoche toute la cagnotte.
   Réglages : durée de la première manche, temps par réponse, temps de vote, questions du duel.
+- **🎭 Faux-Semblant** — jeu de bluff sur les définitions (3 joueurs minimum). Un mot rare
+  s'affiche ; chacun invente sur son téléphone une **fausse définition crédible**. Toutes les
+  définitions sont mélangées : celles des joueurs (les doublons sont fusionnés), **des fausses
+  définitions fournies par le jeu** (2 par défaut, réglable de 0 à 3, toujours au moins 4 choix)
+  et la vraie. Chacun vote pour celle qu'il croit vraie (impossible de voter pour la sienne).
+  **100 pts** pour la vraie définition trouvée, **50 pts par joueur piégé** par la sienne. La TV
+  révèle qui a écrit quoi et qui s'est fait avoir ; fin de partie avec le « roi du bluff ».
+  Mode **🔎 Devinette seule** : pas d'écriture, on cherche la vraie parmi les définitions du jeu.
+  Contenu : `server/content/bluff/` (178 mots, chacun avec sa vraie définition et 3 fausses),
+  éditable dans `/admin` (mot, vraie définition, fausses définitions).
 
 Podium animé + confettis à la fin de soirée. 2 à 10 joueurs selon les jeux choisis.
 
@@ -374,6 +389,15 @@ doit pouvoir créer des bases). `KEEP_TEST_DB=1` conserve la base après les tes
    recherche de paquets.
 4. **Étape 3 — Récapitulatif** : résumé de la soirée, puis le gros bouton de lancement.
 
+### 🔊 Bruitages de l'écran TV
+
+L'écran hôte / TV joue de petits sons synthétisés (aucun fichier audio, volume bas, sons
+feutrés) aux moments clés : un joueur rejoint, début d'un jeu ou d'une manche, nouvelle question,
+réponse reçue (clic discret), tout le monde a répondu, révélation, 3 dernières secondes d'un
+chrono, et pour La Cagnotte bonne / mauvaise réponse, mise à l'abri et élimination ; petit arpège
+en fin de jeu. Le bouton 🔊/🔇 en bas à droite (visible aussi sur la TV) coupe tout, et le choix est
+mémorisé. Code : `public/shared/sfx.js`.
+
 ### 📺 Afficher la soirée sur la TV (`/tv`)
 
 Crée et pilote la soirée depuis ton PC (`/host`), puis ouvre **`/tv`** sur le navigateur de la
@@ -500,6 +524,7 @@ fichiers à la main (ou scripter un import en masse), chaque jeu lit tous les fi
 |---|---|---|
 | Quiplash | `server/content/quiplash/` | `{ "name": "...", "prompts": ["...", ...] }` |
 | Undercover | `server/content/undercover/` | `{ "name": "...", "pairs": [["MotCivil","MotImposteur"], ...] }` |
+| Faux-Semblant | `server/content/bluff/` | `{ "name": "...", "icon": "📖", "words": [["Mot", "Vraie définition", "Fausse 1", "Fausse 2", "Fausse 3"]] }` |
 | Quiz Duel (et La Cagnotte) | `server/content/quizduel/` | `{ "name": "...", "icon": "🎬", "questions": [{ "q": "...", "choices": ["a","b","c","d"], "correct": 0, "explication": "..." }] }` (aussi `{ "type": "vrai_faux", "q": "...", "correct": true }`) — **chaque fichier = un thème jouable**, 37 fournis ; `tests/test_quizduel_contenu.js` vérifie qu'ils sont bien formés |
 | Tête en l'air | `server/content/headsup/` | `{ "name": "...", "names": ["...", ...] }` |
 | Time's Up | `server/content/timesup/` (+ les paquets `headsup/`) | `{ "name": "...", "cards": [{ "word": "Climatisation", "forbidden": ["refroidir", "ventiler"] }, ...] }` |

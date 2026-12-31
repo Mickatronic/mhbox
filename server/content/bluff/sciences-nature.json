@@ -1,0 +1,458 @@
+{
+  "name": "Mots savants : sciences et nature",
+  "icon": "🔬",
+  "tags": [
+    "sciences",
+    "nature"
+  ],
+  "words": [
+    [
+      "Anémochorie",
+      "Dispersion des graines d'une plante par le vent.",
+      "Peur maladive des courants d'air.",
+      "Anémie due à un manque de fer.",
+      "Danse rituelle autour d'un feu."
+    ],
+    [
+      "Zoochorie",
+      "Dispersion des graines par les animaux.",
+      "Étude du comportement des animaux de zoo.",
+      "Chorale qui imite des cris d'animaux.",
+      "Maladie transmise par les animaux."
+    ],
+    [
+      "Myrmécophile",
+      "Se dit d'un organisme qui vit en association avec les fourmis.",
+      "Collectionneur de coquillages.",
+      "Qui aime les myrtilles.",
+      "Qui craint les insectes."
+    ],
+    [
+      "Héliotropisme",
+      "Orientation d'une plante en fonction de la lumière du soleil.",
+      "Goût pour les voyages en hélicoptère.",
+      "Maladie due à un excès de soleil.",
+      "Mouvement des marées."
+    ],
+    [
+      "Ptérophore",
+      "Petit papillon aux ailes découpées en plumes.",
+      "Fougère arborescente.",
+      "Dinosaure volant à crête.",
+      "Pierre qui flotte sur l'eau."
+    ],
+    [
+      "Xylophage",
+      "Qui se nourrit de bois.",
+      "Qui joue du xylophone.",
+      "Qui se nourrit de champignons.",
+      "Qui ne boit jamais d'eau."
+    ],
+    [
+      "Hématophage",
+      "Qui se nourrit de sang.",
+      "Qui se nourrit de foie.",
+      "Qui digère le fer.",
+      "Qui provoque des bleus."
+    ],
+    [
+      "Oophage",
+      "Qui se nourrit d'œufs.",
+      "Qui se nourrit d'oignons.",
+      "Qui ne mange qu'une fois par jour.",
+      "Qui avale des cailloux."
+    ],
+    [
+      "Ovovivipare",
+      "Se dit d'un animal dont les œufs éclosent à l'intérieur du corps de la mère.",
+      "Animal qui pond dans le nid des autres.",
+      "Qui pond des œufs sans coquille.",
+      "Qui change de sexe en vieillissant."
+    ],
+    [
+      "Estivation",
+      "Engourdissement de certains animaux pendant la saison chaude et sèche.",
+      "Migration des oiseaux vers l'est.",
+      "Taille des arbres en été.",
+      "Récolte des fruits d'été."
+    ],
+    [
+      "Albédo",
+      "Part de la lumière solaire qu'une surface réfléchit.",
+      "Partie blanche de l'œil.",
+      "Couche blanche sous l'écorce des orangers.",
+      "Nuage très blanc d'altitude."
+    ],
+    [
+      "Aphélie",
+      "Point de l'orbite d'une planète le plus éloigné du Soleil.",
+      "Fleur sans pétales.",
+      "Perte du sens du goût.",
+      "Absence totale de vent."
+    ],
+    [
+      "Périgée",
+      "Point de l'orbite d'un satellite le plus proche de la Terre.",
+      "Région viticole du Sud-Ouest.",
+      "Membrane qui entoure le cœur.",
+      "Contour extérieur d'une figure."
+    ],
+    [
+      "Syzygie",
+      "Alignement du Soleil, de la Terre et de la Lune.",
+      "Hoquet persistant.",
+      "Plante grimpante aux fleurs jaunes.",
+      "Instrument à cordes antique."
+    ],
+    [
+      "Gnomon",
+      "Tige dont l'ombre indique l'heure sur un cadran solaire.",
+      "Petit génie des mines.",
+      "Pierre précieuse verte.",
+      "Maxime gravée sur un fronton."
+    ],
+    [
+      "Clepsydre",
+      "Horloge à eau qui mesure le temps par l'écoulement d'un liquide.",
+      "Serpent d'eau des marais.",
+      "Voleur de bijoux.",
+      "Vase grec à long col."
+    ],
+    [
+      "Astrolabe",
+      "Ancien instrument servant à mesurer la hauteur des astres.",
+      "Laboratoire d'observation des étoiles.",
+      "Étoile filante très brillante.",
+      "Carte du ciel brodée."
+    ],
+    [
+      "Isobare",
+      "Ligne reliant les points de même pression atmosphérique.",
+      "Ligne reliant les points de même altitude.",
+      "Barre de fer de longueur fixe.",
+      "Chant à une seule note."
+    ],
+    [
+      "Virga",
+      "Pluie qui s'évapore avant d'atteindre le sol.",
+      "Branche de saule tressée.",
+      "Constellation de la Vierge.",
+      "Arc-en-ciel double."
+    ],
+    [
+      "Foehn",
+      "Vent chaud et sec qui descend le versant d'une montagne.",
+      "Sèche-cheveux en suisse allemand uniquement.",
+      "Torrent glaciaire.",
+      "Neige fondue de printemps."
+    ],
+    [
+      "Thalweg",
+      "Ligne qui relie les points les plus bas d'une vallée.",
+      "Sentier des douaniers.",
+      "Chemin de halage.",
+      "Crête d'une montagne."
+    ],
+    [
+      "Doline",
+      "Dépression circulaire creusée dans un relief calcaire.",
+      "Petite poupée russe.",
+      "Chien de traîneau.",
+      "Colline arrondie."
+    ],
+    [
+      "Aven",
+      "Puits naturel qui s'ouvre dans un plateau calcaire.",
+      "Petit port breton.",
+      "Rivière souterraine.",
+      "Champ d'avoine."
+    ],
+    [
+      "Moraine",
+      "Amas de débris rocheux transportés et déposés par un glacier.",
+      "Poisson des lacs alpins.",
+      "Marécage salé.",
+      "Vache des Alpes."
+    ],
+    [
+      "Sérac",
+      "Bloc de glace découpé par les crevasses d'un glacier.",
+      "Fromage de chèvre frais.",
+      "Vent froid des Alpes.",
+      "Abri de berger."
+    ],
+    [
+      "Fumerolle",
+      "Émission de gaz chauds s'échappant d'un volcan.",
+      "Petit poisson fumé.",
+      "Champignon qui pousse sur le fumier.",
+      "Feu de camp mal éteint."
+    ],
+    [
+      "Lahar",
+      "Coulée de boue d'origine volcanique.",
+      "Vent de sable du désert.",
+      "Lac salé d'altitude.",
+      "Pluie de cendres."
+    ],
+    [
+      "Chiroptère",
+      "Mammifère volant, comme la chauve-souris.",
+      "Insecte à quatre ailes.",
+      "Spécialiste des mains.",
+      "Dinosaure à plumes."
+    ],
+    [
+      "Plantigrade",
+      "Animal qui marche sur toute la plante des pieds, comme l'ours.",
+      "Plante qui pousse en escalier.",
+      "Animal qui grimpe aux arbres.",
+      "Herbivore strict."
+    ],
+    [
+      "Digitigrade",
+      "Animal qui marche sur ses doigts, comme le chat.",
+      "Animal qui compte avec ses doigts.",
+      "Oiseau à doigts palmés.",
+      "Singe à longs doigts."
+    ],
+    [
+      "Ongulé",
+      "Mammifère dont les doigts se terminent par des sabots.",
+      "Qui a des ongles très longs.",
+      "Couvert d'onguent.",
+      "Qui a la peau ondulée."
+    ],
+    [
+      "Nyctalope",
+      "Qui voit dans l'obscurité.",
+      "Qui ne voit pas la nuit.",
+      "Qui dort le jour.",
+      "Qui marche en dormant."
+    ],
+    [
+      "Frai",
+      "Ponte des œufs chez les poissons et les amphibiens.",
+      "Jeune poisson tout juste éclos.",
+      "Fraîcheur du petit matin.",
+      "Fraise des bois."
+    ],
+    [
+      "Couvain",
+      "Ensemble des œufs, larves et nymphes d'une ruche.",
+      "Petite couveuse pour poussins.",
+      "Couvercle de ruche.",
+      "Couverture de paille."
+    ],
+    [
+      "Propolis",
+      "Résine collectée par les abeilles pour boucher les fissures de la ruche.",
+      "Ville grecque antique.",
+      "Pollen mélangé au miel.",
+      "Reine des abeilles."
+    ],
+    [
+      "Épiphyte",
+      "Plante qui pousse sur une autre sans la parasiter, comme certaines orchidées.",
+      "Plante qui fleurit en épi.",
+      "Plante qui se mange.",
+      "Plante sans fleurs."
+    ],
+    [
+      "Sempervirent",
+      "Se dit d'un arbre qui garde ses feuilles toute l'année.",
+      "Qui vire au rouge en automne.",
+      "Qui fleurit sept fois par an.",
+      "Qui pousse en spirale."
+    ],
+    [
+      "Rhizome",
+      "Tige souterraine qui produit des racines et des pousses.",
+      "Champignon des rizières.",
+      "Graine de riz sauvage.",
+      "Racine aérienne des palétuviers."
+    ],
+    [
+      "Stolon",
+      "Tige rampante qui produit de nouvelles plantes, comme chez le fraisier.",
+      "Petite étole de fourrure.",
+      "Bourgeon d'un arbre fruitier.",
+      "Racine pivotante."
+    ],
+    [
+      "Lichen",
+      "Organisme formé de l'association d'un champignon et d'une algue.",
+      "Mousse des rivières.",
+      "Petit champignon vénéneux.",
+      "Fougère des rochers."
+    ],
+    [
+      "Mycélium",
+      "Partie souterraine et filamenteuse d'un champignon.",
+      "Muscle de la cuisse.",
+      "Microbe du sol.",
+      "Pollen de conifère."
+    ],
+    [
+      "Sporange",
+      "Organe qui produit et contient les spores.",
+      "Agrume amer.",
+      "Ancien sport de balle.",
+      "Poche à venin des serpents."
+    ],
+    [
+      "Sphaigne",
+      "Mousse des tourbières qui retient beaucoup d'eau.",
+      "Insecte des marais.",
+      "Coquillage d'eau douce.",
+      "Algue rouge."
+    ],
+    [
+      "Halophyte",
+      "Plante qui pousse sur des sols salés.",
+      "Plante qui brille la nuit.",
+      "Plante qui sent mauvais.",
+      "Plante aquatique flottante."
+    ],
+    [
+      "Xérophyte",
+      "Plante adaptée aux milieux très secs.",
+      "Plante qui photocopie la lumière.",
+      "Plante toxique pour le bétail.",
+      "Plante des sous-bois humides."
+    ],
+    [
+      "Carpophore",
+      "Partie visible d'un champignon, qui porte les spores.",
+      "Poisson de la famille des carpes.",
+      "Porte-fruits des arbres fruitiers.",
+      "Os du poignet."
+    ],
+    [
+      "Saprophyte",
+      "Organisme qui se nourrit de matières organiques en décomposition.",
+      "Arbre résineux.",
+      "Champignon des sapins.",
+      "Plante qui produit de la sève sucrée."
+    ],
+    [
+      "Commensalisme",
+      "Association où une espèce profite d'une autre sans lui nuire.",
+      "Repas pris en commun par des moines.",
+      "Partage égal de la nourriture.",
+      "Parasitisme mortel."
+    ],
+    [
+      "Parthénogenèse",
+      "Reproduction à partir d'un ovule non fécondé.",
+      "Construction du Parthénon.",
+      "Naissance d'une nouvelle espèce.",
+      "Croissance des plantes sans lumière."
+    ],
+    [
+      "Anadrome",
+      "Se dit d'un poisson qui remonte les rivières pour se reproduire, comme le saumon.",
+      "Poisson qui vit dans les grottes.",
+      "Poisson qui change de couleur.",
+      "Poisson qui vole au-dessus de l'eau."
+    ],
+    [
+      "Catadrome",
+      "Se dit d'un poisson qui descend en mer pour se reproduire, comme l'anguille.",
+      "Poisson qui vit au fond des lacs.",
+      "Poisson qui se cache dans le sable.",
+      "Poisson-chat."
+    ],
+    [
+      "Benthique",
+      "Qui vit au fond des mers ou des lacs.",
+      "Qui vit à la surface de l'eau.",
+      "Qui flotte au gré des vents.",
+      "Qui vit dans les rivières."
+    ],
+    [
+      "Pélagique",
+      "Qui vit en pleine mer, loin des côtes et du fond.",
+      "Qui a des poils.",
+      "Qui vit sur les plages.",
+      "Qui vit dans les marais."
+    ],
+    [
+      "Permafrost",
+      "Sol gelé en permanence des régions froides.",
+      "Brouillard givrant.",
+      "Glace qui flotte sur la mer.",
+      "Neige permanente des sommets."
+    ],
+    [
+      "Sénescence",
+      "Vieillissement naturel des cellules et des tissus.",
+      "Sagesse acquise avec l'âge.",
+      "Croissance rapide des jeunes pousses.",
+      "Ivresse légère."
+    ],
+    [
+      "Phosphène",
+      "Sensation lumineuse perçue sans lumière, par exemple en appuyant sur les paupières.",
+      "Gaz toxique utilisé comme arme.",
+      "Lueur des vers luisants.",
+      "Engrais phosphaté."
+    ],
+    [
+      "Myriapode",
+      "Animal au corps formé de nombreux anneaux et pattes, comme le mille-pattes.",
+      "Plante à mille feuilles.",
+      "Crustacé géant.",
+      "Ver de terre géant."
+    ],
+    [
+      "Coprophage",
+      "Qui se nourrit d'excréments.",
+      "Qui se nourrit de cuivre.",
+      "Qui mange des copeaux.",
+      "Qui se nourrit de corail."
+    ],
+    [
+      "Tropisme",
+      "Orientation de croissance d'un organisme en réponse à une stimulation extérieure.",
+      "Goût pour les pays tropicaux.",
+      "Rhumatisme des tropiques.",
+      "Excès de figures de style."
+    ],
+    [
+      "Diapause",
+      "Arrêt temporaire du développement chez certains insectes.",
+      "Pause entre deux diapositives.",
+      "Arrêt cardiaque bref.",
+      "Silence musical de deux temps."
+    ],
+    [
+      "Imago",
+      "Forme adulte et définitive d'un insecte.",
+      "Image pieuse.",
+      "Larve de libellule.",
+      "Reflet dans l'eau."
+    ],
+    [
+      "Exuvie",
+      "Ancienne peau ou carapace laissée par un animal après la mue.",
+      "Rosée du matin.",
+      "Sève d'un arbre blessé.",
+      "Déchet rejeté par la mer."
+    ],
+    [
+      "Nectarivore",
+      "Qui se nourrit du nectar des fleurs.",
+      "Qui produit du nectar.",
+      "Qui mange des nectarines.",
+      "Qui boit beaucoup d'eau."
+    ],
+    [
+      "Psammophile",
+      "Qui vit dans le sable.",
+      "Qui aime les psaumes.",
+      "Qui vit sous les pierres.",
+      "Qui craint le sable."
+    ]
+  ]
+}
