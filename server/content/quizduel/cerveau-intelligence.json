@@ -170,6 +170,486 @@
       ],
       "correct": 0,
       "explication": "Les fibres nerveuses se croisent : l'hémisphère gauche commande la moitié droite du corps, et inversement."
+    },
+    {
+      "q": "Quelle aire du cerveau, dans le lobe frontal gauche, est essentielle à la production du langage ?",
+      "choices": [
+        "L'aire de Broca",
+        "L'aire de Wernicke",
+        "Le gyrus angulaire",
+        "L'aire de Brodmann 17"
+      ],
+      "correct": 0,
+      "explication": "Paul Broca l'a identifiée en 1861 chez un patient qui ne pouvait prononcer que « tan ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle structure en forme de cheval de mer joue un rôle clé dans la formation des souvenirs ?",
+      "choices": [
+        "L'hippocampe",
+        "L'amygdale",
+        "Le thalamus",
+        "Le cervelet"
+      ],
+      "correct": 0,
+      "explication": "Son nom vient du grec « hippokampos », cheval de mer.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel patient célèbre, opéré en 1953, a perdu la capacité de former de nouveaux souvenirs, révolutionnant l'étude de la mémoire ?",
+      "choices": [
+        "Henry Molaison (H.M.)",
+        "Phineas Gage",
+        "Clive Wearing",
+        "Le patient Tan"
+      ],
+      "correct": 0,
+      "explication": "Phineas Gage est célèbre pour une barre de fer qui a traversé son lobe frontal en 1848.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Environ combien de neurones compte un cerveau humain adulte ?",
+      "choices": [
+        "86 milliards",
+        "8,6 milliards",
+        "860 milliards",
+        "860 millions"
+      ],
+      "correct": 0,
+      "explication": "L'estimation de Suzana Herculano-Houzel (2009) a remplacé le chiffre longtemps cité de 100 milliards.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel neurotransmetteur est principalement associé au circuit de la récompense ?",
+      "choices": [
+        "La dopamine",
+        "La sérotonine",
+        "Le GABA",
+        "L'acétylcholine"
+      ],
+      "correct": 0,
+      "explication": "Le GABA est le principal neurotransmetteur inhibiteur ; l'acétylcholine intervient notamment dans la contraction musculaire.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le principal neurotransmetteur excitateur du cerveau ?",
+      "choices": [
+        "Le glutamate",
+        "Le GABA",
+        "La glycine",
+        "L'adrénaline"
+      ],
+      "correct": 0,
+      "explication": "Le GABA et la glycine sont inhibiteurs ; l'adrénaline est surtout une hormone.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel psychologue a proposé la théorie des intelligences multiples en 1983 ?",
+      "choices": [
+        "Howard Gardner",
+        "Alfred Binet",
+        "Daniel Goleman",
+        "Jean Piaget"
+      ],
+      "correct": 0,
+      "explication": "Goleman a popularisé l'intelligence émotionnelle ; Binet a créé le premier test d'intelligence.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel biais cognitif pousse à privilégier les informations qui confirment nos croyances ?",
+      "choices": [
+        "Le biais de confirmation",
+        "L'effet Dunning-Kruger",
+        "Le biais d'ancrage",
+        "L'effet de halo"
+      ],
+      "correct": 0,
+      "explication": "Le biais d'ancrage consiste à se fier excessivement à la première information reçue.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel effet désigne la tendance des personnes peu compétentes à surestimer leurs compétences ?",
+      "choices": [
+        "L'effet Dunning-Kruger",
+        "L'effet Pygmalion",
+        "L'effet Barnum",
+        "L'effet Zeigarnik"
+      ],
+      "correct": 0,
+      "explication": "L'effet Zeigarnik : on se souvient mieux des tâches inachevées que des tâches terminées.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel psychologue a montré, avec sa courbe de l'oubli, la rapidité avec laquelle on oublie ce que l'on apprend ?",
+      "choices": [
+        "Hermann Ebbinghaus",
+        "Ivan Pavlov",
+        "Burrhus Skinner",
+        "Wilhelm Wundt"
+      ],
+      "correct": 0,
+      "explication": "Ebbinghaus a mené ses expériences sur lui-même avec des syllabes sans signification, dans les années 1880.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien d'éléments la mémoire de travail peut-elle retenir en moyenne, selon George Miller (1956) ?",
+      "choices": [
+        "7 plus ou moins 2",
+        "3 plus ou moins 1",
+        "12 plus ou moins 3",
+        "20 environ"
+      ],
+      "correct": 0,
+      "explication": "Des travaux plus récents, comme ceux de Nelson Cowan, estiment plutôt la capacité à environ 4 éléments.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle expérience des années 1960 a montré qu'une majorité de participants obéissaient à une autorité jusqu'à infliger des chocs électriques jugés dangereux ?",
+      "choices": [
+        "L'expérience de Milgram",
+        "L'expérience de Stanford",
+        "L'expérience d'Asch",
+        "L'expérience du petit Albert"
+      ],
+      "correct": 0,
+      "explication": "L'expérience de Stanford (1971) simulait une prison ; celle d'Asch portait sur le conformisme.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel phénomène permet au cerveau de se réorganiser et de créer de nouvelles connexions tout au long de la vie ?",
+      "choices": [
+        "La plasticité cérébrale",
+        "La myélinisation",
+        "La neurogenèse embryonnaire",
+        "L'apoptose"
+      ],
+      "correct": 0,
+      "explication": "La myélinisation entoure les axones d'une gaine qui accélère l'influx nerveux.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle phase du sommeil est associée aux rêves les plus vifs et aux mouvements rapides des yeux ?",
+      "choices": [
+        "Le sommeil paradoxal",
+        "Le sommeil lent profond",
+        "Le sommeil lent léger",
+        "L'endormissement"
+      ],
+      "correct": 0,
+      "explication": "Michel Jouvet a nommé ce stade « sommeil paradoxal » car le cerveau y est aussi actif qu'à l'éveil.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle glande, située dans le cerveau, sécrète la mélatonine ?",
+      "choices": [
+        "L'épiphyse (glande pinéale)",
+        "L'hypophyse",
+        "L'hypothalamus",
+        "La thyroïde"
+      ],
+      "correct": 0,
+      "explication": "Descartes y voyait le siège de l'âme ; l'hypophyse contrôle de nombreuses autres glandes.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel trouble neurologique se caractérise par l'incapacité à reconnaître les visages ?",
+      "choices": [
+        "La prosopagnosie",
+        "L'aphasie",
+        "L'apraxie",
+        "L'anosmie"
+      ],
+      "correct": 0,
+      "explication": "L'anosmie est la perte de l'odorat ; l'apraxie, l'incapacité à réaliser des gestes volontaires.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la bande de fibres qui relie les deux hémisphères cérébraux ?",
+      "choices": [
+        "Le corps calleux",
+        "Le tronc cérébral",
+        "La moelle épinière",
+        "Le fornix"
+      ],
+      "correct": 0,
+      "explication": "Roger Sperry a étudié les patients « split-brain » au corps calleux sectionné ; Nobel 1981.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel psychologue suisse a décrit les stades du développement cognitif de l'enfant ?",
+      "choices": [
+        "Jean Piaget",
+        "Lev Vygotski",
+        "Sigmund Freud",
+        "Carl Jung"
+      ],
+      "correct": 0,
+      "explication": "Piaget distingue quatre stades : sensori-moteur, préopératoire, opératoire concret et opératoire formel.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel test, proposé en 1950, évalue la capacité d'une machine à imiter une conversation humaine ?",
+      "choices": [
+        "Le test de Turing",
+        "Le test de Rorschach",
+        "Le test de Stroop",
+        "Le test de Wechsler"
+      ],
+      "correct": 0,
+      "explication": "Alan Turing l'appelait « le jeu de l'imitation ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel effet montre qu'il est plus long de nommer la couleur d'un mot quand celui-ci désigne une autre couleur ?",
+      "choices": [
+        "L'effet Stroop",
+        "L'effet McGurk",
+        "L'effet cocktail party",
+        "L'effet de récence"
+      ],
+      "correct": 0,
+      "explication": "L'effet McGurk mêle vue et audition : on « entend » une syllabe différente selon le mouvement des lèvres.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel lobe du cerveau traite principalement les informations visuelles ?",
+      "choices": [
+        "Le lobe occipital",
+        "Le lobe temporal",
+        "Le lobe pariétal",
+        "Le lobe frontal"
+      ],
+      "correct": 0,
+      "explication": "Le cortex visuel primaire se situe à l'arrière du crâne.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel scientifique a reçu le prix Nobel 1906 avec Golgi pour ses travaux sur la structure du système nerveux ?",
+      "choices": [
+        "Santiago Ramón y Cajal",
+        "Charles Sherrington",
+        "Ivan Pavlov",
+        "Santiago Grisolía"
+      ],
+      "correct": 0,
+      "explication": "Cajal a montré que le système nerveux est formé de cellules distinctes, les neurones.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel phénomène décrit la sensation d'avoir déjà vécu une situation nouvelle ?",
+      "choices": [
+        "Le déjà-vu",
+        "La paramnésie de reduplication",
+        "La cryptomnésie",
+        "Le jamais-vu"
+      ],
+      "correct": 0,
+      "explication": "La cryptomnésie consiste à prendre un souvenir oublié pour une idée originale.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du célèbre test de taches d'encre utilisé en psychologie ?",
+      "choices": [
+        "Le test de Rorschach",
+        "Le test TAT",
+        "Le test de Szondi",
+        "Le test de Bender"
+      ],
+      "correct": 0,
+      "explication": "Hermann Rorschach l'a publié en 1921 ; sa valeur scientifique est très discutée.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle partie du cerveau coordonne l'équilibre et la précision des mouvements ?",
+      "choices": [
+        "Le cervelet",
+        "Le bulbe rachidien",
+        "L'hypothalamus",
+        "Le noyau caudé"
+      ],
+      "correct": 0,
+      "explication": "Le cervelet contient à lui seul plus de la moitié des neurones du cerveau.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel biais nous fait juger un événement plus probable s'il nous vient facilement à l'esprit ?",
+      "choices": [
+        "L'heuristique de disponibilité",
+        "Le biais du survivant",
+        "Le biais rétrospectif",
+        "L'erreur fondamentale d'attribution"
+      ],
+      "correct": 0,
+      "explication": "Décrite par Tversky et Kahneman en 1973 ; elle explique par exemple la peur excessive de l'avion.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel économiste et psychologue a reçu le prix Nobel d'économie 2002 pour ses travaux sur les biais de décision ?",
+      "choices": [
+        "Daniel Kahneman",
+        "Richard Thaler",
+        "Amos Tversky",
+        "Herbert Simon"
+      ],
+      "correct": 0,
+      "explication": "Tversky, son collaborateur, était mort en 1996 ; Thaler a été récompensé en 2017.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle maladie neurodégénérative est associée à une perte des neurones dopaminergiques de la substance noire ?",
+      "choices": [
+        "La maladie de Parkinson",
+        "La maladie d'Alzheimer",
+        "La sclérose en plaques",
+        "La maladie de Huntington"
+      ],
+      "correct": 0,
+      "explication": "Elle provoque notamment tremblements, rigidité et lenteur des mouvements.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel physiologiste russe a étudié le conditionnement classique avec des chiens ?",
+      "choices": [
+        "Ivan Pavlov",
+        "Vladimir Bekhterev",
+        "Ivan Setchenov",
+        "Lev Vygotski"
+      ],
+      "correct": 0,
+      "explication": "Pavlov a reçu le prix Nobel de médecine 1904, pour ses travaux sur la digestion.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel test d'intelligence, conçu en 1905, est l'ancêtre des tests de QI ?",
+      "choices": [
+        "Le test Binet-Simon",
+        "Le test de Wechsler",
+        "Les matrices de Raven",
+        "Le test de Stanford-Binet"
+      ],
+      "correct": 0,
+      "explication": "Le Stanford-Binet en est l'adaptation américaine de 1916 par Lewis Terman.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel effet décrit la hausse des scores moyens aux tests de QI au fil des générations ?",
+      "choices": [
+        "L'effet Flynn",
+        "L'effet Mozart",
+        "L'effet Hawthorne",
+        "L'effet Matthieu"
+      ],
+      "correct": 0,
+      "explication": "L'effet Mozart, popularisé en 1993, n'a pas été confirmé par les études ultérieures.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la vitesse maximale approximative de l'influx nerveux dans les fibres les plus rapides ?",
+      "choices": [
+        "Environ 120 m/s",
+        "Environ 12 m/s",
+        "Environ 1 200 m/s",
+        "Environ 340 m/s"
+      ],
+      "correct": 0,
+      "explication": "Les fibres myélinisées de gros diamètre sont les plus rapides ; les fibres non myélinisées ne dépassent pas 2 m/s.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle technique d'imagerie mesure l'activité cérébrale via les variations d'oxygénation du sang ?",
+      "choices": [
+        "L'IRM fonctionnelle",
+        "Le scanner X",
+        "L'électroencéphalogramme",
+        "La radiographie"
+      ],
+      "correct": 0,
+      "explication": "L'EEG mesure l'activité électrique à la surface du crâne, avec une excellente précision temporelle.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel trouble se caractérise par l'ignorance d'une moitié de l'espace, souvent après une lésion de l'hémisphère droit ?",
+      "choices": [
+        "L'héminégligence",
+        "L'hémiplégie",
+        "L'agnosie auditive",
+        "L'achromatopsie"
+      ],
+      "correct": 0,
+      "explication": "Certains patients ne mangent que la moitié droite de leur assiette.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel effet psychologique montre que les attentes d'un enseignant influencent les résultats de ses élèves ?",
+      "choices": [
+        "L'effet Pygmalion",
+        "L'effet nocebo",
+        "L'effet Forer",
+        "L'effet de simple exposition"
+      ],
+      "correct": 0,
+      "explication": "Il a été étudié par Robert Rosenthal et Lenore Jacobson en 1968.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le terme pour la capacité à percevoir des couleurs en entendant des sons ou en lisant des lettres ?",
+      "choices": [
+        "La synesthésie",
+        "La paréidolie",
+        "L'hyperacousie",
+        "L'aphantasie"
+      ],
+      "correct": 0,
+      "explication": "L'aphantasie est l'incapacité à former des images mentales ; la paréidolie, voir des visages dans les objets.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel neurologue a écrit « L'homme qui prenait sa femme pour un chapeau » (1985) ?",
+      "choices": [
+        "Oliver Sacks",
+        "Antonio Damasio",
+        "Vilayanur Ramachandran",
+        "Boris Cyrulnik"
+      ],
+      "correct": 0,
+      "explication": "Le livre rassemble des cas cliniques étonnants de troubles neurologiques.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle région du cerveau joue un rôle central dans la peur et les émotions ?",
+      "choices": [
+        "L'amygdale",
+        "Le putamen",
+        "Le gyrus cingulaire",
+        "Le corps strié"
+      ],
+      "correct": 0,
+      "explication": "L'amygdale, en forme d'amande, est située dans le lobe temporal.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de paires de nerfs crâniens possède l'être humain ?",
+      "choices": [
+        "12",
+        "31",
+        "8",
+        "24"
+      ],
+      "correct": 0,
+      "explication": "Les 31 paires concernent les nerfs rachidiens, issus de la moelle épinière.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du phénomène par lequel on oublie l'ordre d'une liste sauf les premiers et derniers éléments ?",
+      "choices": [
+        "L'effet de position sérielle",
+        "L'effet de saillance",
+        "L'interférence proactive",
+        "L'effet de génération"
+      ],
+      "correct": 0,
+      "explication": "Il combine l'effet de primauté (début) et l'effet de récence (fin).",
+      "niveau": "difficile"
     }
   ]
 }

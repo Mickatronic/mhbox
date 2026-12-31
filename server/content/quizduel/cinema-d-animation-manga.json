@@ -170,6 +170,510 @@
       ],
       "correct": 0,
       "explication": "Le Chatbus est un chat géant à douze pattes qui sert de bus aux esprits de la forêt."
+    },
+    {
+      "q": "Quel studio a produit « Toy Story » (1995), premier long métrage entièrement réalisé en images de synthèse ?",
+      "choices": [
+        "Pixar",
+        "DreamWorks Animation",
+        "Blue Sky Studios",
+        "Industrial Light & Magic"
+      ],
+      "correct": 0,
+      "explication": "Le film était distribué par Disney, qui a racheté Pixar en 2006.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel réalisateur a fondé le Studio Ghibli avec Hayao Miyazaki en 1985 ?",
+      "choices": [
+        "Isao Takahata",
+        "Mamoru Oshii",
+        "Satoshi Kon",
+        "Katsuhiro Ōtomo"
+      ],
+      "correct": 0,
+      "explication": "Takahata a réalisé « Le Tombeau des lucioles » (1988) et « Le Conte de la princesse Kaguya » (2013).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film d'animation de Katsuhiro Ōtomo (1988) se déroule dans un Néo-Tokyo post-apocalyptique ?",
+      "choices": [
+        "Akira",
+        "Ghost in the Shell",
+        "Perfect Blue",
+        "Paprika"
+      ],
+      "correct": 0,
+      "explication": "Son succès a largement contribué à faire connaître l'animation japonaise en Occident.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel réalisateur a signé « Perfect Blue » (1997) et « Paprika » (2006) ?",
+      "choices": [
+        "Satoshi Kon",
+        "Mamoru Hosoda",
+        "Makoto Shinkai",
+        "Hideaki Anno"
+      ],
+      "correct": 0,
+      "explication": "Christopher Nolan a cité « Paprika » parmi les influences d'« Inception ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film de Makoto Shinkai a été un phénomène mondial en 2016 ?",
+      "choices": [
+        "Your Name",
+        "Les Enfants loups",
+        "Suzume",
+        "La Traversée du temps"
+      ],
+      "correct": 0,
+      "explication": "« Les Enfants loups » et « La Traversée du temps » sont de Mamoru Hosoda.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel créateur est à l'origine de « Neon Genesis Evangelion » ?",
+      "choices": [
+        "Hideaki Anno",
+        "Yoshiyuki Tomino",
+        "Shōji Kawamori",
+        "Kunihiko Ikuhara"
+      ],
+      "correct": 0,
+      "explication": "Tomino a créé « Mobile Suit Gundam » et Kawamori « Macross ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film de Paul Grimault, écrit avec Jacques Prévert, est sorti en 1980 après plus de trente ans de travail ?",
+      "choices": [
+        "Le Roi et l'Oiseau",
+        "La Planète sauvage",
+        "Les Maîtres du temps",
+        "Le Petit Prince"
+      ],
+      "correct": 0,
+      "explication": "C'est une refonte de « La Bergère et le Ramoneur » (1952), que Grimault avait reniée ; il s'inspire d'un conte d'Andersen.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel réalisateur français a signé « Kirikou et la Sorcière » (1998) ?",
+      "choices": [
+        "Michel Ocelot",
+        "Sylvain Chomet",
+        "René Laloux",
+        "Jean-François Laguionie"
+      ],
+      "correct": 0,
+      "explication": "Sylvain Chomet a réalisé « Les Triplettes de Belleville » (2003).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film d'animation de René Laloux, dessiné par Roland Topor, a reçu un prix spécial à Cannes en 1973 ?",
+      "choices": [
+        "La Planète sauvage",
+        "Les Maîtres du temps",
+        "Gandahar",
+        "Les Ogres"
+      ],
+      "correct": 0,
+      "explication": "Les Draags y élèvent les Oms comme des animaux domestiques.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel manga d'Eiichirō Oda est le plus vendu de l'histoire ?",
+      "choices": [
+        "One Piece",
+        "Dragon Ball",
+        "Naruto",
+        "Golgo 13"
+      ],
+      "correct": 0,
+      "explication": "Il a dépassé les 500 millions d'exemplaires dans le monde.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du magazine de prépublication où sont parus « Dragon Ball », « Naruto » et « One Piece » ?",
+      "choices": [
+        "Weekly Shōnen Jump",
+        "Shōnen Magazine",
+        "Shōnen Sunday",
+        "Monthly Afternoon"
+      ],
+      "correct": 0,
+      "explication": "Le Shōnen Jump, de l'éditeur Shūeisha, a dépassé 6 millions d'exemplaires par semaine en 1995.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel terme désigne un manga destiné principalement aux jeunes filles ?",
+      "choices": [
+        "Shōjo",
+        "Seinen",
+        "Shōnen",
+        "Josei"
+      ],
+      "correct": 0,
+      "explication": "Le seinen vise les jeunes adultes masculins et le josei les femmes adultes.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle technique d'animation est utilisée dans « Wallace et Gromit » ?",
+      "choices": [
+        "La pâte à modeler image par image",
+        "Le papier découpé",
+        "L'animation sur cellulo",
+        "La rotoscopie"
+      ],
+      "correct": 0,
+      "explication": "Les studios Aardman, à Bristol, ont aussi produit « Chicken Run ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film de Disney (1940) associe animation et musique classique dirigée par Leopold Stokowski ?",
+      "choices": [
+        "Fantasia",
+        "Pinocchio",
+        "Dumbo",
+        "La Mélodie du Sud"
+      ],
+      "correct": 0,
+      "explication": "On y voit Mickey en apprenti sorcier sur la musique de Paul Dukas.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui a réalisé « L'Étrange Noël de monsieur Jack » (1993) ?",
+      "choices": [
+        "Henry Selick",
+        "Tim Burton",
+        "Wes Anderson",
+        "Mike Johnson"
+      ],
+      "correct": 0,
+      "explication": "Tim Burton en a écrit l'histoire et l'a produit ; Selick a aussi réalisé « Coraline ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du personnage principal de « Ghost in the Shell » ?",
+      "choices": [
+        "Motoko Kusanagi",
+        "Asuka Langley",
+        "Rei Ayanami",
+        "Faye Valentine"
+      ],
+      "correct": 0,
+      "explication": "Asuka et Rei viennent d'« Evangelion », Faye de « Cowboy Bebop ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film d'animation a été le premier à être nommé à l'Oscar du meilleur film, en 1992 ?",
+      "choices": [
+        "La Belle et la Bête",
+        "Le Roi lion",
+        "Aladdin",
+        "Toy Story"
+      ],
+      "correct": 0,
+      "explication": "Seuls « Là-haut » et « Toy Story 3 » ont ensuite reçu cette nomination.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel mangaka a créé « Berserk » ?",
+      "choices": [
+        "Kentarō Miura",
+        "Hirohiko Araki",
+        "Naoki Urasawa",
+        "Takehiko Inoue"
+      ],
+      "correct": 0,
+      "explication": "Araki a créé « JoJo's Bizarre Adventure », Urasawa « Monster » et Inoue « Slam Dunk ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle série animée française de 1982 suit un jeune garçon à la recherche des sept cités d'or ?",
+      "choices": [
+        "Les Mystérieuses Cités d'or",
+        "Ulysse 31",
+        "Il était une fois… la vie",
+        "Les Mondes engloutis"
+      ],
+      "correct": 0,
+      "explication": "C'est une coproduction franco-japonaise réalisée avec le studio Pierrot.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans quel film de Miyazaki voit-on un château qui se déplace grâce à un démon du feu nommé Calcifer ?",
+      "choices": [
+        "Le Château ambulant",
+        "Le Château dans le ciel",
+        "Princesse Mononoké",
+        "Porco Rosso"
+      ],
+      "correct": 0,
+      "explication": "Il est adapté d'un roman de la Britannique Diana Wynne Jones.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel studio a produit « Shrek » (2001), premier lauréat de l'Oscar du meilleur film d'animation ?",
+      "choices": [
+        "DreamWorks Animation",
+        "Pixar",
+        "Illumination",
+        "Sony Pictures Animation"
+      ],
+      "correct": 0,
+      "explication": "La catégorie a été créée en 2002 ; « Shrek » l'a emporté face à « Monstres et Cie ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel studio français a animé les « Minions » et « Moi, moche et méchant » ?",
+      "choices": [
+        "Illumination Mac Guff",
+        "Xilam",
+        "Folivari",
+        "TeamTO"
+      ],
+      "correct": 0,
+      "explication": "Illumination, société américaine, fait fabriquer ses films par le studio parisien Illumination Mac Guff.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du célèbre chat-bus de « Mon voisin Totoro » ?",
+      "choices": [
+        "Le Chatbus",
+        "Jiji",
+        "Baron",
+        "Neko"
+      ],
+      "correct": 0,
+      "explication": "Jiji est le chat de « Kiki la petite sorcière » ; le Baron apparaît dans « Le Royaume des chats ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle œuvre de Naoki Urasawa suit un neurochirurgien traquant un ancien patient devenu tueur ?",
+      "choices": [
+        "Monster",
+        "20th Century Boys",
+        "Pluto",
+        "Master Keaton"
+      ],
+      "correct": 0,
+      "explication": "Le Dr Tenma poursuit Johan Liebert à travers l'Allemagne réunifiée.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel personnage de Tezuka, médecin sans licence, porte une cicatrice qui lui traverse le visage ?",
+      "choices": [
+        "Black Jack",
+        "Astro",
+        "Le Roi Léo",
+        "Princesse Saphir"
+      ],
+      "correct": 0,
+      "explication": "Tezuka, lui-même diplômé de médecine, a créé Black Jack en 1973.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film d'animation de Michel Ocelot met en scène deux garçons à la recherche de la fée des Djinns ?",
+      "choices": [
+        "Azur et Asmar",
+        "Princes et Princesses",
+        "Dilili à Paris",
+        "Les Contes de la nuit"
+      ],
+      "correct": 0,
+      "explication": "Sorti en 2006, il se déroule dans un Maghreb médiéval.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel réalisateur a dirigé « Le Roi lion » (1994) avec Roger Allers ?",
+      "choices": [
+        "Rob Minkoff",
+        "John Lasseter",
+        "Ron Clements",
+        "Chris Sanders"
+      ],
+      "correct": 0,
+      "explication": "Clements a coréalisé « La Petite Sirène » et « Aladdin » ; Sanders « Lilo et Stitch ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film d'animation sud-américain a été nommé aux Oscars en 2016 avec un style dessiné aux crayons de couleur ?",
+      "choices": [
+        "Le Garçon et le Monde",
+        "Les Nouveaux Héros",
+        "Ma vie de Courgette",
+        "Anomalisa"
+      ],
+      "correct": 0,
+      "explication": "Le film brésilien d'Alê Abreu a aussi remporté le Cristal du long métrage à Annecy en 2014.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel festival international du film d'animation se tient chaque année à Annecy depuis 1960 ?",
+      "choices": [
+        "Le festival d'Annecy",
+        "Le festival d'Ottawa",
+        "Le festival d'Hiroshima",
+        "Le festival de Zagreb"
+      ],
+      "correct": 0,
+      "explication": "Il remet le Cristal du long métrage ; c'est le plus ancien festival consacré à l'animation.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de l'héroïne de « Nausicaä de la vallée du vent » ?",
+      "choices": [
+        "Nausicaä",
+        "Sheeta",
+        "San",
+        "Kiki"
+      ],
+      "correct": 0,
+      "explication": "Le manga de Miyazaki, plus long et plus sombre que le film, s'est achevé en 1994.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle série animée met en scène l'équipage du vaisseau Bebop ?",
+      "choices": [
+        "Cowboy Bebop",
+        "Space Dandy",
+        "Trigun",
+        "Outlaw Star"
+      ],
+      "correct": 0,
+      "explication": "Réalisée par Shin'ichirō Watanabe, elle est célèbre pour sa musique jazz de Yoko Kanno.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel réalisateur a été le premier Japonais oscarisé pour un long métrage d'animation, en 2003 ?",
+      "choices": [
+        "Hayao Miyazaki",
+        "Isao Takahata",
+        "Mamoru Hosoda",
+        "Makoto Shinkai"
+      ],
+      "correct": 0,
+      "explication": "Il l'a reçu pour « Le Voyage de Chihiro » ; il en a obtenu un second en 2024 pour « Le Garçon et le Héron ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film de Jérémy Clapin, Grand Prix de la Semaine de la critique à Cannes en 2019, suit une main coupée ?",
+      "choices": [
+        "J'ai perdu mon corps",
+        "Ma vie de Courgette",
+        "Les Hirondelles de Kaboul",
+        "Calamity"
+      ],
+      "correct": 0,
+      "explication": "Le film a aussi été nommé à l'Oscar du meilleur film d'animation.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel manga de Hajime Isayama met en scène des humains réfugiés derrière d'immenses murs ?",
+      "choices": [
+        "L'Attaque des Titans",
+        "Tokyo Ghoul",
+        "Kaiju n° 8",
+        "Chainsaw Man"
+      ],
+      "correct": 0,
+      "explication": "Il s'est achevé en 2021 après 34 volumes.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel studio a réalisé « Spider-Man : New Generation », Oscar 2019 du meilleur film d'animation ?",
+      "choices": [
+        "Sony Pictures Animation",
+        "Pixar",
+        "Marvel Animation",
+        "Blue Sky Studios"
+      ],
+      "correct": 0,
+      "explication": "Son style mêlant BD et images de synthèse a beaucoup influencé l'animation depuis.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle série de Go Nagai met en scène un robot géant piloté par Actarus ?",
+      "choices": [
+        "Goldorak",
+        "Mazinger Z",
+        "Getter Robot",
+        "Grendizer Z"
+      ],
+      "correct": 0,
+      "explication": "En japonais la série s'appelle « UFO Robot Grendizer » ; elle fut un phénomène en France en 1978.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du royaume dirigé par Elsa dans « La Reine des neiges » ?",
+      "choices": [
+        "Arendelle",
+        "Corona",
+        "Agrabah",
+        "Atlantica"
+      ],
+      "correct": 0,
+      "explication": "Corona est le royaume de Raiponce, Agrabah celui d'Aladdin et Atlantica celui d'Ariel.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film de Pixar se déroule pendant la fête mexicaine du Jour des morts ?",
+      "choices": [
+        "Coco",
+        "Encanto",
+        "Luca",
+        "Soul"
+      ],
+      "correct": 0,
+      "explication": "« Encanto » est un film Disney se déroulant en Colombie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel réalisateur a signé « Le Tombeau des lucioles » (1988), sur deux enfants pendant la guerre ?",
+      "choices": [
+        "Isao Takahata",
+        "Hayao Miyazaki",
+        "Mamoru Oshii",
+        "Rintarō"
+      ],
+      "correct": 0,
+      "explication": "Le film est adapté d'une nouvelle autobiographique d'Akiyuki Nosaka.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film de Mamoru Hosoda met en scène un garçon recueilli par une créature-ours dans un monde parallèle ?",
+      "choices": [
+        "Le Garçon et la Bête",
+        "Miraï, ma petite sœur",
+        "Belle",
+        "Summer Wars"
+      ],
+      "correct": 0,
+      "explication": "Sorti en 2015, il suit Ren, rebaptisé Kyūta par son maître Kumatetsu.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le titre du premier long métrage d'animation de Pixar réalisé par Brad Bird ?",
+      "choices": [
+        "Les Indestructibles",
+        "Ratatouille",
+        "Le Géant de fer",
+        "Là-haut"
+      ],
+      "correct": 0,
+      "explication": "« Le Géant de fer » (1999) est son premier film, mais il a été produit par Warner ; « Ratatouille » est son second Pixar.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film franco-belge de Benjamin Renner raconte l'amitié d'une souris et d'un ours ?",
+      "choices": [
+        "Ernest et Célestine",
+        "Le Grand Méchant Renard",
+        "Zarafa",
+        "Loups tendres et loufoques"
+      ],
+      "correct": 0,
+      "explication": "Adapté des albums de Gabrielle Vincent, il a été nommé à l'Oscar en 2014.",
+      "niveau": "difficile"
     }
   ]
 }

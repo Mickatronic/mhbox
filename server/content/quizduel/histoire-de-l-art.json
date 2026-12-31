@@ -1111,6 +1111,486 @@
       ],
       "correct": 3,
       "explication": "Le Tres de Mayo montre les fusillades de Madrid par l'armée napoléonienne, au lendemain du soulèvement de 1808."
+    },
+    {
+      "q": "Quel peintre flamand a peint « Les Époux Arnolfini » (1434) ?",
+      "choices": [
+        "Jan van Eyck",
+        "Rogier van der Weyden",
+        "Hans Memling",
+        "Robert Campin"
+      ],
+      "correct": 0,
+      "explication": "Un miroir convexe au fond du tableau reflète deux personnages, dont peut-être le peintre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel retable de Jan et Hubert van Eyck est conservé à la cathédrale Saint-Bavon de Gand ?",
+      "choices": [
+        "L'Agneau mystique",
+        "Le Jardin des délices",
+        "Le Retable d'Issenheim",
+        "La Descente de croix"
+      ],
+      "correct": 0,
+      "explication": "Le Retable d'Issenheim est de Grünewald (Colmar) et le Jardin des délices de Bosch (Prado).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel peintre allemand a peint le Retable d'Issenheim ?",
+      "choices": [
+        "Matthias Grünewald",
+        "Albrecht Dürer",
+        "Lucas Cranach",
+        "Hans Holbein le Jeune"
+      ],
+      "correct": 0,
+      "explication": "Le retable est exposé au musée Unterlinden de Colmar.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel artiste de la Renaissance a écrit « Les Vies des meilleurs peintres, sculpteurs et architectes » (1550) ?",
+      "choices": [
+        "Giorgio Vasari",
+        "Leon Battista Alberti",
+        "Benvenuto Cellini",
+        "Cennino Cennini"
+      ],
+      "correct": 0,
+      "explication": "Vasari est considéré comme le premier historien de l'art.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel architecte a conçu la coupole de la cathédrale de Florence ?",
+      "choices": [
+        "Filippo Brunelleschi",
+        "Leon Battista Alberti",
+        "Donato Bramante",
+        "Michel-Ange"
+      ],
+      "correct": 0,
+      "explication": "Construite de 1420 à 1436 sans cintre, elle reste la plus grande coupole en maçonnerie du monde.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel peintre vénitien a réalisé « La Tempête », tableau à l'interprétation énigmatique ?",
+      "choices": [
+        "Giorgione",
+        "Titien",
+        "Tintoret",
+        "Véronèse"
+      ],
+      "correct": 0,
+      "explication": "Giorgione est mort jeune en 1510, probablement de la peste.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle technique picturale consiste à estomper les contours par des passages graduels d'ombre ?",
+      "choices": [
+        "Le sfumato",
+        "Le clair-obscur",
+        "Le trompe-l'œil",
+        "La grisaille"
+      ],
+      "correct": 0,
+      "explication": "Léonard de Vinci l'a utilisée notamment pour « La Joconde ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel peintre italien est célèbre pour ses violents contrastes de lumière, le ténébrisme ?",
+      "choices": [
+        "Le Caravage",
+        "Raphaël",
+        "Le Corrège",
+        "Annibal Carrache"
+      ],
+      "correct": 0,
+      "explication": "Il a influencé toute l'Europe, de Georges de La Tour à Rembrandt.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel peintre lorrain du XVIIe siècle est connu pour ses scènes éclairées à la bougie ?",
+      "choices": [
+        "Georges de La Tour",
+        "Nicolas Poussin",
+        "Claude Lorrain",
+        "Jacques Callot"
+      ],
+      "correct": 0,
+      "explication": "Callot, autre Lorrain, est célèbre pour ses gravures « Les Misères de la guerre ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel peintre a réalisé « Les Bergers d'Arcadie », avec l'inscription « Et in Arcadia ego » ?",
+      "choices": [
+        "Nicolas Poussin",
+        "Claude Lorrain",
+        "Antoine Watteau",
+        "Simon Vouet"
+      ],
+      "correct": 0,
+      "explication": "La phrase signifie « Moi aussi, je suis en Arcadie », la Mort rappelant sa présence même au paradis.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel peintre a inventé le genre de la « fête galante » avec « Pèlerinage à l'île de Cythère » (1717) ?",
+      "choices": [
+        "Antoine Watteau",
+        "François Boucher",
+        "Jean-Honoré Fragonard",
+        "Jean-Baptiste Greuze"
+      ],
+      "correct": 0,
+      "explication": "L'Académie dut créer cette catégorie pour accepter son morceau de réception.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel tableau de Jacques-Louis David montre Marat assassiné dans sa baignoire ?",
+      "choices": [
+        "La Mort de Marat",
+        "Le Serment des Horaces",
+        "Le Sacre de Napoléon",
+        "Les Sabines"
+      ],
+      "correct": 0,
+      "explication": "Charlotte Corday a poignardé Marat le 13 juillet 1793.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel tableau de Delacroix (1830) montre une femme portant le drapeau tricolore ?",
+      "choices": [
+        "La Liberté guidant le peuple",
+        "La Mort de Sardanapale",
+        "Les Massacres de Scio",
+        "Femmes d'Alger"
+      ],
+      "correct": 0,
+      "explication": "Il commémore les Trois Glorieuses de juillet 1830.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel tableau de Gustave Courbet a fait scandale par son réalisme en 1866 ?",
+      "choices": [
+        "L'Origine du monde",
+        "Un enterrement à Ornans",
+        "L'Atelier du peintre",
+        "Bonjour monsieur Courbet"
+      ],
+      "correct": 0,
+      "explication": "Il appartient au musée d'Orsay depuis 1995 ; il avait été la propriété du psychanalyste Jacques Lacan.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel tableau de Manet a été refusé au Salon de 1863 et exposé au Salon des refusés ?",
+      "choices": [
+        "Le Déjeuner sur l'herbe",
+        "Olympia",
+        "Un bar aux Folies Bergère",
+        "Le Fifre"
+      ],
+      "correct": 0,
+      "explication": "« Olympia » fit scandale au Salon de 1865.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel tableau de Monet a donné son nom à l'impressionnisme ?",
+      "choices": [
+        "Impression, soleil levant",
+        "Les Coquelicots",
+        "La Gare Saint-Lazare",
+        "Femmes au jardin"
+      ],
+      "correct": 0,
+      "explication": "Le critique Louis Leroy employa le mot par moquerie en 1874.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui a peint « Un dimanche après-midi à l'île de la Grande Jatte » avec la technique du pointillisme ?",
+      "choices": [
+        "Georges Seurat",
+        "Paul Signac",
+        "Camille Pissarro",
+        "Henri-Edmond Cross"
+      ],
+      "correct": 0,
+      "explication": "Le tableau, achevé en 1886, est conservé à l'Art Institute de Chicago.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel peintre s'est installé à Tahiti en 1891 ?",
+      "choices": [
+        "Paul Gauguin",
+        "Vincent van Gogh",
+        "Émile Bernard",
+        "Henri Rousseau"
+      ],
+      "correct": 0,
+      "explication": "Il mourut en 1903 aux îles Marquises, à Hiva Oa.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel peintre autrichien a réalisé « Le Baiser » (1908), à la feuille d'or ?",
+      "choices": [
+        "Gustav Klimt",
+        "Egon Schiele",
+        "Oskar Kokoschka",
+        "Koloman Moser"
+      ],
+      "correct": 0,
+      "explication": "Klimt fut le premier président de la Sécession viennoise en 1897.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel mouvement, autour de Matisse et Derain, a fait scandale au Salon d'automne de 1905 par ses couleurs pures ?",
+      "choices": [
+        "Le fauvisme",
+        "Le cubisme",
+        "L'expressionnisme",
+        "Le nabisme"
+      ],
+      "correct": 0,
+      "explication": "Le critique Louis Vauxcelles parla d'une « cage aux fauves ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel tableau de Picasso (1907) est considéré comme le point de départ du cubisme ?",
+      "choices": [
+        "Les Demoiselles d'Avignon",
+        "Guernica",
+        "La Vie",
+        "Le Vieux Guitariste aveugle"
+      ],
+      "correct": 0,
+      "explication": "Il est conservé au MoMA de New York.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel peintre russe est l'auteur du « Carré noir sur fond blanc » (1915) ?",
+      "choices": [
+        "Kasimir Malevitch",
+        "Vassily Kandinsky",
+        "El Lissitzky",
+        "Alexandre Rodtchenko"
+      ],
+      "correct": 0,
+      "explication": "Il fonde ainsi le suprématisme.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel peintre est souvent considéré comme l'auteur de la première œuvre abstraite, vers 1910 ?",
+      "choices": [
+        "Vassily Kandinsky",
+        "Piet Mondrian",
+        "František Kupka",
+        "Robert Delaunay"
+      ],
+      "correct": 0,
+      "explication": "La Suédoise Hilma af Klint avait toutefois peint des œuvres abstraites dès 1906.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel peintre néerlandais a fondé le mouvement De Stijl avec Theo van Doesburg ?",
+      "choices": [
+        "Piet Mondrian",
+        "Gerrit Rietveld",
+        "Kees van Dongen",
+        "M. C. Escher"
+      ],
+      "correct": 0,
+      "explication": "Ses compositions utilisent lignes noires et couleurs primaires.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel peintre surréaliste belge a peint « La Trahison des images » (« Ceci n'est pas une pipe ») ?",
+      "choices": [
+        "René Magritte",
+        "Paul Delvaux",
+        "James Ensor",
+        "Félicien Rops"
+      ],
+      "correct": 0,
+      "explication": "Le tableau de 1929 interroge le rapport entre l'objet et sa représentation.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel peintre catalan a peint « La Persistance de la mémoire », avec ses montres molles ?",
+      "choices": [
+        "Salvador Dalí",
+        "Joan Miró",
+        "Antoni Tàpies",
+        "Francis Picabia"
+      ],
+      "correct": 0,
+      "explication": "Le tableau de 1931 est conservé au MoMA de New York.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle artiste mexicaine est célèbre pour ses autoportraits, comme « Les Deux Frida » ?",
+      "choices": [
+        "Frida Kahlo",
+        "Leonora Carrington",
+        "Remedios Varo",
+        "Tina Modotti"
+      ],
+      "correct": 0,
+      "explication": "Elle était mariée au muraliste Diego Rivera.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel artiste américain a réalisé les sérigraphies des « Marilyn » et des boîtes de soupe Campbell ?",
+      "choices": [
+        "Andy Warhol",
+        "Roy Lichtenstein",
+        "Robert Indiana",
+        "James Rosenquist"
+      ],
+      "correct": 0,
+      "explication": "Lichtenstein est connu pour ses tableaux imitant les cases de comics.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel artiste français a créé un bleu breveté, l'IKB, en 1960 ?",
+      "choices": [
+        "Yves Klein",
+        "Pierre Soulages",
+        "Jean Dubuffet",
+        "Martial Raysse"
+      ],
+      "correct": 0,
+      "explication": "IKB signifie « International Klein Blue ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel peintre français est célèbre pour ses toiles noires, l'« outrenoir » ?",
+      "choices": [
+        "Pierre Soulages",
+        "Hans Hartung",
+        "Bernard Buffet",
+        "Nicolas de Staël"
+      ],
+      "correct": 0,
+      "explication": "Un musée lui est consacré à Rodez, sa ville natale.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel artiste a inventé l'« art brut » ?",
+      "choices": [
+        "Jean Dubuffet",
+        "André Breton",
+        "Jean Tinguely",
+        "Niki de Saint Phalle"
+      ],
+      "correct": 0,
+      "explication": "Il désignait ainsi les œuvres de créateurs autodidactes, hors du monde de l'art.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle sculpture antique, découverte en 1820 sur une île des Cyclades, est conservée au Louvre ?",
+      "choices": [
+        "La Vénus de Milo",
+        "La Victoire de Samothrace",
+        "Le Discobole",
+        "La Dame d'Auxerre"
+      ],
+      "correct": 0,
+      "explication": "La Victoire de Samothrace a été découverte en 1863 ; le Discobole est une copie romaine d'un bronze de Myron.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel sculpteur grec a réalisé la statue chryséléphantine de Zeus à Olympie ?",
+      "choices": [
+        "Phidias",
+        "Praxitèle",
+        "Polyclète",
+        "Lysippe"
+      ],
+      "correct": 0,
+      "explication": "Elle faisait partie des Sept Merveilles du monde ; Phidias a aussi dirigé le décor du Parthénon.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la tapisserie du XIe siècle racontant la conquête de l'Angleterre par Guillaume ?",
+      "choices": [
+        "La tapisserie de Bayeux",
+        "La Dame à la licorne",
+        "L'Apocalypse d'Angers",
+        "La tenture de Saint-Étienne"
+      ],
+      "correct": 0,
+      "explication": "C'est en réalité une broderie de près de 70 m de long.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle série de six tapisseries de la fin du XVe siècle est conservée au musée de Cluny ?",
+      "choices": [
+        "La Dame à la licorne",
+        "L'Apocalypse d'Angers",
+        "La Chasse à la licorne",
+        "Les Chasses de Maximilien"
+      ],
+      "correct": 0,
+      "explication": "Cinq tapisseries représentent les sens ; la sixième, « À mon seul désir », reste énigmatique.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel peintre espagnol a peint « Tres de Mayo » (1814) ?",
+      "choices": [
+        "Francisco de Goya",
+        "Diego Velázquez",
+        "Joaquín Sorolla",
+        "Francisco de Zurbarán"
+      ],
+      "correct": 0,
+      "explication": "Il représente l'exécution de civils madrilènes par les troupes napoléoniennes en 1808.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel peintre romantique allemand a peint « Le Voyageur contemplant une mer de nuages » ?",
+      "choices": [
+        "Caspar David Friedrich",
+        "Philipp Otto Runge",
+        "Arnold Böcklin",
+        "Adolph Menzel"
+      ],
+      "correct": 0,
+      "explication": "Le tableau, vers 1818, est conservé à la Kunsthalle de Hambourg.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel peintre anglais est surnommé « le peintre de la lumière », auteur de « Pluie, vapeur et vitesse » ?",
+      "choices": [
+        "William Turner",
+        "John Constable",
+        "Thomas Gainsborough",
+        "John Everett Millais"
+      ],
+      "correct": 0,
+      "explication": "Constable, son contemporain, peignait surtout les paysages du Suffolk.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel peintre vénitien du XVIIIe siècle est célèbre pour ses vues de Venise, les « vedute » ?",
+      "choices": [
+        "Canaletto",
+        "Giambattista Tiepolo",
+        "Francesco Guardi",
+        "Pietro Longhi"
+      ],
+      "correct": 0,
+      "explication": "Guardi est aussi un védutiste, mais Canaletto en est la figure majeure.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel peintre américain a peint « Nighthawks » (1942), des clients dans un café de nuit ?",
+      "choices": [
+        "Edward Hopper",
+        "Norman Rockwell",
+        "Grant Wood",
+        "Andrew Wyeth"
+      ],
+      "correct": 0,
+      "explication": "Grant Wood a peint « American Gothic » (1930).",
+      "niveau": "difficile"
     }
   ]
 }

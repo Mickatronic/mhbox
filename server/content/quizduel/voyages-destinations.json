@@ -1167,6 +1167,486 @@
       ],
       "correct": 3,
       "explication": "Le musée Guggenheim de Bilbao, inauguré en 1997, a transformé l'image de la ville."
+    },
+    {
+      "q": "Quelle est la capitale du Bhoutan ?",
+      "choices": [
+        "Thimphou",
+        "Katmandou",
+        "Dacca",
+        "Lhassa"
+      ],
+      "correct": 0,
+      "explication": "Katmandou est la capitale du Népal, Dacca celle du Bangladesh ; Lhassa est la capitale du Tibet.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la capitale du Kirghizistan ?",
+      "choices": [
+        "Bichkek",
+        "Douchanbé",
+        "Achgabat",
+        "Tachkent"
+      ],
+      "correct": 0,
+      "explication": "Douchanbé est la capitale du Tadjikistan et Achgabat celle du Turkménistan.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la capitale du Nigeria depuis 1991 ?",
+      "choices": [
+        "Abuja",
+        "Lagos",
+        "Kano",
+        "Ibadan"
+      ],
+      "correct": 0,
+      "explication": "Lagos reste la plus grande ville du pays.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la capitale du Burkina Faso ?",
+      "choices": [
+        "Ouagadougou",
+        "Bamako",
+        "Niamey",
+        "Bobo-Dioulasso"
+      ],
+      "correct": 0,
+      "explication": "Bamako est la capitale du Mali et Niamey celle du Niger.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans quelle ville se trouve le temple d'Angkor Vat ?",
+      "choices": [
+        "Siem Reap, au Cambodge",
+        "Bangkok, en Thaïlande",
+        "Luang Prabang, au Laos",
+        "Hué, au Vietnam"
+      ],
+      "correct": 0,
+      "explication": "C'est le plus grand monument religieux du monde, construit au XIIe siècle.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans quel pays se trouve la cité nabatéenne de Pétra ?",
+      "choices": [
+        "La Jordanie",
+        "L'Égypte",
+        "Le Liban",
+        "La Syrie"
+      ],
+      "correct": 0,
+      "explication": "Elle est taillée dans la roche rose ; « Indiana Jones et la Dernière Croisade » y a été tourné.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans quel pays se trouve le salar d'Uyuni, plus grand désert de sel du monde ?",
+      "choices": [
+        "La Bolivie",
+        "Le Chili",
+        "Le Pérou",
+        "L'Argentine"
+      ],
+      "correct": 0,
+      "explication": "Il couvre environ 10 000 km² à plus de 3 600 m d'altitude.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la plus haute chute d'eau du monde ?",
+      "choices": [
+        "Le Salto Ángel, au Venezuela",
+        "Les chutes Victoria",
+        "Les chutes d'Iguazú",
+        "Les chutes du Niagara"
+      ],
+      "correct": 0,
+      "explication": "Elle mesure environ 979 m, dont 807 m de chute ininterrompue.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Entre quels pays se trouvent les chutes Victoria ?",
+      "choices": [
+        "La Zambie et le Zimbabwe",
+        "Le Kenya et la Tanzanie",
+        "Le Botswana et la Namibie",
+        "L'Ouganda et le Rwanda"
+      ],
+      "correct": 0,
+      "explication": "Elles sont formées par le fleuve Zambèze ; leur nom local signifie « la fumée qui gronde ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Entre quels pays se trouvent les chutes d'Iguazú ?",
+      "choices": [
+        "L'Argentine et le Brésil",
+        "Le Brésil et le Paraguay",
+        "L'Argentine et l'Uruguay",
+        "La Bolivie et le Brésil"
+      ],
+      "correct": 0,
+      "explication": "Le Paraguay est tout proche, à la triple frontière.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le plus grand pays d'Amérique du Sud après le Brésil ?",
+      "choices": [
+        "L'Argentine",
+        "Le Pérou",
+        "La Colombie",
+        "La Bolivie"
+      ],
+      "correct": 0,
+      "explication": "Elle couvre environ 2,8 millions de km².",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle ville est surnommée « la Perle de l'Adriatique » ?",
+      "choices": [
+        "Dubrovnik",
+        "Split",
+        "Venise",
+        "Kotor"
+      ],
+      "correct": 0,
+      "explication": "Elle a servi de décor à Port-Réal dans « Game of Thrones ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle ville portugaise a donné son nom à un vin doux célèbre ?",
+      "choices": [
+        "Porto",
+        "Lisbonne",
+        "Coimbra",
+        "Faro"
+      ],
+      "correct": 0,
+      "explication": "Le vin est produit dans la vallée du Douro puis vieilli à Vila Nova de Gaia.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel pays européen compte le plus de sites inscrits au patrimoine mondial de l'UNESCO ?",
+      "choices": [
+        "L'Italie",
+        "La France",
+        "L'Espagne",
+        "L'Allemagne"
+      ],
+      "correct": 0,
+      "explication": "L'Italie en compte environ 60.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la route mythique qui reliait Chicago à Los Angeles ?",
+      "choices": [
+        "La Route 66",
+        "L'Interstate 95",
+        "La Pacific Coast Highway",
+        "La Lincoln Highway"
+      ],
+      "correct": 0,
+      "explication": "Elle a été retirée du réseau routier fédéral en 1985.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans quel État américain se trouve le Grand Canyon ?",
+      "choices": [
+        "L'Arizona",
+        "Le Nevada",
+        "L'Utah",
+        "Le Colorado"
+      ],
+      "correct": 0,
+      "explication": "Il a été creusé par le fleuve Colorado sur environ 446 km de long.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le plus grand temple bouddhiste du monde, sur l'île de Java ?",
+      "choices": [
+        "Borobudur",
+        "Prambanan",
+        "Angkor Vat",
+        "Bagan"
+      ],
+      "correct": 0,
+      "explication": "Prambanan est un ensemble de temples hindous, tout proche.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans quel pays se trouve la région des « cheminées de fées » de Cappadoce ?",
+      "choices": [
+        "La Turquie",
+        "La Grèce",
+        "L'Arménie",
+        "La Géorgie"
+      ],
+      "correct": 0,
+      "explication": "Les montgolfières au lever du soleil y attirent de nombreux touristes.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Sur quelle île d'Hawaï se trouvent les volcans Kīlauea et Mauna Loa ?",
+      "choices": [
+        "Hawaï (la « Big Island »)",
+        "Maui",
+        "Oahu",
+        "Kauai"
+      ],
+      "correct": 0,
+      "explication": "Oahu abrite Honolulu, la capitale, et Pearl Harbor.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel aéroport parisien est le plus fréquenté ?",
+      "choices": [
+        "Roissy-Charles-de-Gaulle",
+        "Orly",
+        "Beauvais",
+        "Le Bourget"
+      ],
+      "correct": 0,
+      "explication": "Le Bourget accueille surtout l'aviation d'affaires et le Salon de l'aéronautique.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle ville est desservie par l'aéroport international de Changi ?",
+      "choices": [
+        "Singapour",
+        "Hong Kong",
+        "Kuala Lumpur",
+        "Séoul"
+      ],
+      "correct": 0,
+      "explication": "Il est régulièrement élu meilleur aéroport du monde ; il abrite une cascade intérieure.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle ville d'Écosse accueille chaque été le plus grand festival des arts du monde, le Fringe ?",
+      "choices": [
+        "Édimbourg",
+        "Glasgow",
+        "Aberdeen",
+        "Inverness"
+      ],
+      "correct": 0,
+      "explication": "Il a lieu en août, en même temps que le festival international d'Édimbourg.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans quelle ville se déroule chaque année l'Oktoberfest ?",
+      "choices": [
+        "Munich",
+        "Berlin",
+        "Francfort",
+        "Cologne"
+      ],
+      "correct": 0,
+      "explication": "Elle commence en septembre, malgré son nom.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle ville espagnole est célèbre pour la « Tomatina », bataille de tomates annuelle ?",
+      "choices": [
+        "Buñol",
+        "Valence",
+        "Pampelune",
+        "Séville"
+      ],
+      "correct": 0,
+      "explication": "Pampelune est célèbre pour les fêtes de San Fermín et leurs lâchers de taureaux.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la plus longue ligne de chemin de fer du monde, entre Moscou et Vladivostok ?",
+      "choices": [
+        "Le Transsibérien",
+        "L'Orient-Express",
+        "Le Transmongolien",
+        "Le Glacier Express"
+      ],
+      "correct": 0,
+      "explication": "Elle mesure environ 9 300 km et traverse sept fuseaux horaires.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel train de luxe reliait historiquement Paris à Constantinople ?",
+      "choices": [
+        "L'Orient-Express",
+        "Le Mistral",
+        "Le Train Bleu",
+        "Le Transsibérien"
+      ],
+      "correct": 0,
+      "explication": "Il a inspiré le roman d'Agatha Christie « Le Crime de l'Orient-Express » (1934).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel pays a pour capitale Oulan-Bator ?",
+      "choices": [
+        "La Mongolie",
+        "Le Kazakhstan",
+        "Le Kirghizistan",
+        "Le Turkménistan"
+      ],
+      "correct": 0,
+      "explication": "C'est la capitale la plus froide du monde en moyenne annuelle.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le pays le plus visité au monde par les touristes internationaux ?",
+      "choices": [
+        "La France",
+        "L'Espagne",
+        "Les États-Unis",
+        "L'Italie"
+      ],
+      "correct": 0,
+      "explication": "Elle accueille environ 100 millions de touristes internationaux par an.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle île grecque est célèbre pour ses maisons blanches et dômes bleus au bord d'une caldeira ?",
+      "choices": [
+        "Santorin",
+        "Mykonos",
+        "Crète",
+        "Rhodes"
+      ],
+      "correct": 0,
+      "explication": "La caldeira est née d'une éruption gigantesque vers 1600 av. J.-C.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle ville est construite sur 118 îles reliées par plus de 400 ponts ?",
+      "choices": [
+        "Venise",
+        "Amsterdam",
+        "Bruges",
+        "Stockholm"
+      ],
+      "correct": 0,
+      "explication": "Stockholm est bâtie sur 14 îles et Amsterdam compte environ 1 500 ponts.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle ville marocaine est surnommée « la ville bleue » ?",
+      "choices": [
+        "Chefchaouen",
+        "Essaouira",
+        "Ouarzazate",
+        "Tanger"
+      ],
+      "correct": 0,
+      "explication": "Jodhpur, en Inde, porte aussi ce surnom.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle ville indienne est surnommée « la ville rose » ?",
+      "choices": [
+        "Jaipur",
+        "Jodhpur",
+        "Udaipur",
+        "Agra"
+      ],
+      "correct": 0,
+      "explication": "Elle fut peinte en rose en 1876 pour la visite du prince de Galles ; Jodhpur est « la ville bleue ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle ville du Pérou était la capitale de l'Empire inca ?",
+      "choices": [
+        "Cuzco",
+        "Lima",
+        "Arequipa",
+        "Quito"
+      ],
+      "correct": 0,
+      "explication": "Son nom signifierait « nombril » en quechua ; Lima a été fondée par Pizarro en 1535.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle ville est la plus peuplée du monde, agglomération comprise, selon l'ONU en 2025 ?",
+      "choices": [
+        "Jakarta",
+        "Tokyo",
+        "Delhi",
+        "Shanghai"
+      ],
+      "correct": 0,
+      "explication": "Une nouvelle méthode de l'ONU a placé Jakarta en tête, devant Dacca et Tokyo.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel pays est formé de plus de 17 000 îles ?",
+      "choices": [
+        "L'Indonésie",
+        "Les Philippines",
+        "Le Japon",
+        "La Malaisie"
+      ],
+      "correct": 0,
+      "explication": "Les Philippines en comptent environ 7 600.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel désert est le plus aride du monde, hors pôles ?",
+      "choices": [
+        "Le désert d'Atacama",
+        "Le Sahara",
+        "Le désert du Namib",
+        "Le désert de Gobi"
+      ],
+      "correct": 0,
+      "explication": "Certaines stations n'y ont jamais enregistré de pluie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle ville russe s'est appelée Leningrad de 1924 à 1991 ?",
+      "choices": [
+        "Saint-Pétersbourg",
+        "Volgograd",
+        "Iekaterinbourg",
+        "Nijni Novgorod"
+      ],
+      "correct": 0,
+      "explication": "Volgograd s'appelait Stalingrad et Iekaterinbourg Sverdlovsk.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la plus longue structure de pont au-dessus de l'eau du monde, ouverte en 2018 ?",
+      "choices": [
+        "Le pont Hong Kong-Zhuhai-Macao",
+        "Le pont du Bosphore",
+        "Le pont de l'Øresund",
+        "Le viaduc de Millau"
+      ],
+      "correct": 0,
+      "explication": "Il mesure environ 55 km, tunnel sous-marin compris.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la plus haute tour du monde, inaugurée en 2010 à Dubaï ?",
+      "choices": [
+        "Burj Khalifa",
+        "Shanghai Tower",
+        "Taipei 101",
+        "Merdeka 118"
+      ],
+      "correct": 0,
+      "explication": "Elle mesure 828 m ; la Merdeka 118 de Kuala Lumpur est la deuxième.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la capitale la plus australe du monde ?",
+      "choices": [
+        "Wellington",
+        "Canberra",
+        "Buenos Aires",
+        "Montevideo"
+      ],
+      "correct": 0,
+      "explication": "Elle est surnommée « Windy Wellington » à cause de ses vents violents.",
+      "niveau": "difficile"
     }
   ]
 }

@@ -1166,6 +1166,486 @@
       ],
       "correct": 3,
       "explication": "Chrétien de Troyes a inventé le personnage de Lancelot et la quête du Graal au XIIe siècle."
+    },
+    {
+      "q": "Quel est le premier roman de la série « À la recherche du temps perdu » ?",
+      "choices": [
+        "Du côté de chez Swann",
+        "Le Temps retrouvé",
+        "À l'ombre des jeunes filles en fleurs",
+        "Sodome et Gomorrhe"
+      ],
+      "correct": 0,
+      "explication": "Paru en 1913 ; « À l'ombre des jeunes filles en fleurs » a reçu le prix Goncourt 1919.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans quelle ville se déroule « Madame Bovary » au début du mariage d'Emma ?",
+      "choices": [
+        "Tostes",
+        "Yonville",
+        "Rouen",
+        "Paris"
+      ],
+      "correct": 0,
+      "explication": "Le couple s'installe ensuite à Yonville-l'Abbaye ; Emma retrouve Léon à Rouen.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel écrivain a signé « Voyage au bout de la nuit » (1932) ?",
+      "choices": [
+        "Louis-Ferdinand Céline",
+        "Henry de Montherlant",
+        "Jean Giono",
+        "Georges Bernanos"
+      ],
+      "correct": 0,
+      "explication": "Le roman manqua de peu le Goncourt, attribué à Guy Mazeline.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le vrai nom de Stendhal ?",
+      "choices": [
+        "Henri Beyle",
+        "Jean-Baptiste Poquelin",
+        "Marie-Henri Corneille",
+        "Henri Alban-Fournier"
+      ],
+      "correct": 0,
+      "explication": "Henri Alban-Fournier est Alain-Fournier, l'auteur du « Grand Meaulnes ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel poète a écrit « Les Fleurs du mal » (1857), condamné pour outrage à la morale ?",
+      "choices": [
+        "Charles Baudelaire",
+        "Paul Verlaine",
+        "Arthur Rimbaud",
+        "Gérard de Nerval"
+      ],
+      "correct": 0,
+      "explication": "Six poèmes furent censurés ; la condamnation fut annulée en 1949.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel poète a écrit « Une saison en enfer » à 19 ans ?",
+      "choices": [
+        "Arthur Rimbaud",
+        "Paul Verlaine",
+        "Lautréamont",
+        "Tristan Corbière"
+      ],
+      "correct": 0,
+      "explication": "Rimbaud cessa d'écrire vers 21 ans et partit pour l'Afrique.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel écrivain a utilisé le pseudonyme « Comte de Lautréamont » ?",
+      "choices": [
+        "Isidore Ducasse",
+        "Gérard Labrunie",
+        "Alexis Leger",
+        "Wilhelm de Kostrowitzky"
+      ],
+      "correct": 0,
+      "explication": "Gérard Labrunie est Nerval, Alexis Leger Saint-John Perse et Kostrowitzky Apollinaire.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel roman de Marguerite Yourcenar prend la forme d'une lettre d'un empereur romain ?",
+      "choices": [
+        "Mémoires d'Hadrien",
+        "L'Œuvre au noir",
+        "Alexis ou le Traité du vain combat",
+        "Le Coup de grâce"
+      ],
+      "correct": 0,
+      "explication": "En 1980, elle est devenue la première femme élue à l'Académie française.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui fut la première femme élue à l'Académie française ?",
+      "choices": [
+        "Marguerite Yourcenar",
+        "Simone de Beauvoir",
+        "Marguerite Duras",
+        "Colette"
+      ],
+      "correct": 0,
+      "explication": "Elle y fut élue en 1980 ; Colette n'y siégea jamais mais présida l'académie Goncourt.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel écrivain a reçu le premier prix Goncourt en 1903 ?",
+      "choices": [
+        "John-Antoine Nau",
+        "Marcel Proust",
+        "Romain Rolland",
+        "Anatole France"
+      ],
+      "correct": 0,
+      "explication": "Il fut récompensé pour « Force ennemie ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel écrivain est le seul à avoir reçu deux fois le prix Goncourt ?",
+      "choices": [
+        "Romain Gary",
+        "Patrick Modiano",
+        "Marcel Proust",
+        "Michel Houellebecq"
+      ],
+      "correct": 0,
+      "explication": "Il l'obtint en 1956 pour « Les Racines du ciel » et en 1975, sous le nom d'Émile Ajar, pour « La Vie devant soi ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel écrivain est l'auteur des « Liaisons dangereuses » (1782) ?",
+      "choices": [
+        "Choderlos de Laclos",
+        "Le marquis de Sade",
+        "Restif de la Bretonne",
+        "Crébillon fils"
+      ],
+      "correct": 0,
+      "explication": "Le roman épistolaire met en scène Valmont et Mme de Merteuil.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel roman de Victor Hugo se déroule à Guernesey ?",
+      "choices": [
+        "Les Travailleurs de la mer",
+        "L'Homme qui rit",
+        "Quatrevingt-treize",
+        "Notre-Dame de Paris"
+      ],
+      "correct": 0,
+      "explication": "Hugo y vécut en exil de 1855 à 1870, à Hauteville House.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel écrivain a écrit « Le Rouge et le Noir » ?",
+      "choices": [
+        "Stendhal",
+        "Honoré de Balzac",
+        "Alfred de Musset",
+        "Prosper Mérimée"
+      ],
+      "correct": 0,
+      "explication": "Le roman, paru en 1830, est inspiré du procès d'Antoine Berthet.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel personnage de Balzac s'exclame « À nous deux maintenant ! » face à Paris ?",
+      "choices": [
+        "Eugène de Rastignac",
+        "Lucien de Rubempré",
+        "Vautrin",
+        "Le père Goriot"
+      ],
+      "correct": 0,
+      "explication": "La scène clôt « Le Père Goriot » (1835), au cimetière du Père-Lachaise.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel personnage de Balzac est un forçat évadé, se faisant appeler Vautrin ?",
+      "choices": [
+        "Jacques Collin",
+        "Lucien de Rubempré",
+        "Henri de Marsay",
+        "Gobseck"
+      ],
+      "correct": 0,
+      "explication": "Son surnom est « Trompe-la-Mort » ; il s'inspire du policier Vidocq.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel écrivain russe a écrit « Les Frères Karamazov » ?",
+      "choices": [
+        "Fiodor Dostoïevski",
+        "Léon Tolstoï",
+        "Ivan Tourgueniev",
+        "Nicolas Gogol"
+      ],
+      "correct": 0,
+      "explication": "Achevé en 1880, c'est son dernier roman.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel roman de Tolstoï commence par « Toutes les familles heureuses se ressemblent » ?",
+      "choices": [
+        "Anna Karénine",
+        "Guerre et Paix",
+        "Résurrection",
+        "La Mort d'Ivan Ilitch"
+      ],
+      "correct": 0,
+      "explication": "Il paraît en feuilleton de 1875 à 1877.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel auteur irlandais a écrit « Ulysse » (1922), roman qui se déroule en une seule journée à Dublin ?",
+      "choices": [
+        "James Joyce",
+        "Samuel Beckett",
+        "Oscar Wilde",
+        "W. B. Yeats"
+      ],
+      "correct": 0,
+      "explication": "L'action se passe le 16 juin 1904, date célébrée chaque année sous le nom de « Bloomsday ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans quelle langue Samuel Beckett a-t-il écrit d'abord « En attendant Godot » ?",
+      "choices": [
+        "En français",
+        "En anglais",
+        "En allemand",
+        "En gaélique"
+      ],
+      "correct": 0,
+      "explication": "La pièce a été créée à Paris en 1953 avant que Beckett la traduise lui-même en anglais.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel écrivain argentin a écrit « Fictions » et « L'Aleph » ?",
+      "choices": [
+        "Jorge Luis Borges",
+        "Julio Cortázar",
+        "Ernesto Sábato",
+        "Adolfo Bioy Casares"
+      ],
+      "correct": 0,
+      "explication": "Cortázar a écrit « Marelle » ; Bioy Casares, ami de Borges, a écrit « L'Invention de Morel ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel écrivain colombien a écrit « Cent ans de solitude » (1967) ?",
+      "choices": [
+        "Gabriel García Márquez",
+        "Mario Vargas Llosa",
+        "Carlos Fuentes",
+        "Pablo Neruda"
+      ],
+      "correct": 0,
+      "explication": "L'histoire se déroule dans le village imaginaire de Macondo, sur sept générations de Buendía.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel poète chilien a reçu le prix Nobel de littérature en 1971 ?",
+      "choices": [
+        "Pablo Neruda",
+        "Gabriela Mistral",
+        "Vicente Huidobro",
+        "Nicanor Parra"
+      ],
+      "correct": 0,
+      "explication": "Gabriela Mistral, chilienne aussi, l'avait reçu en 1945.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel écrivain a écrit « Le Maître et Marguerite », publié après sa mort ?",
+      "choices": [
+        "Mikhaïl Boulgakov",
+        "Boris Pasternak",
+        "Vladimir Nabokov",
+        "Alexandre Soljenitsyne"
+      ],
+      "correct": 0,
+      "explication": "Écrit sous Staline, il ne parut qu'en 1966-1967, censuré.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel écrivain a refusé le prix Nobel de littérature en 1958 sous la pression des autorités soviétiques ?",
+      "choices": [
+        "Boris Pasternak",
+        "Alexandre Soljenitsyne",
+        "Ivan Bounine",
+        "Mikhaïl Cholokhov"
+      ],
+      "correct": 0,
+      "explication": "Il venait de publier « Le Docteur Jivago » en Italie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel écrivain japonais a reçu le prix Nobel de littérature en 1968 ?",
+      "choices": [
+        "Yasunari Kawabata",
+        "Yukio Mishima",
+        "Kenzaburō Ōe",
+        "Jun'ichirō Tanizaki"
+      ],
+      "correct": 0,
+      "explication": "Ōe l'a reçu en 1994 ; Mishima a été plusieurs fois pressenti.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel roman de Kafka commence par la transformation de Gregor Samsa en insecte ?",
+      "choices": [
+        "La Métamorphose",
+        "Le Procès",
+        "Le Château",
+        "L'Amérique"
+      ],
+      "correct": 0,
+      "explication": "La nouvelle paraît en 1915 ; Kafka avait demandé à Max Brod de brûler ses manuscrits.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel ami de Kafka a refusé de détruire ses manuscrits et les a publiés ?",
+      "choices": [
+        "Max Brod",
+        "Franz Werfel",
+        "Rainer Maria Rilke",
+        "Stefan Zweig"
+      ],
+      "correct": 0,
+      "explication": "Sans lui, « Le Procès » et « Le Château » n'auraient jamais été publiés.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel écrivain autrichien a écrit « Le Joueur d'échecs », publié en 1943 ?",
+      "choices": [
+        "Stefan Zweig",
+        "Arthur Schnitzler",
+        "Robert Musil",
+        "Joseph Roth"
+      ],
+      "correct": 0,
+      "explication": "Il l'acheva au Brésil juste avant son suicide en 1942.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle romancière anglaise a écrit « Mrs Dalloway » (1925) ?",
+      "choices": [
+        "Virginia Woolf",
+        "Jane Austen",
+        "Charlotte Brontë",
+        "George Eliot"
+      ],
+      "correct": 0,
+      "explication": "George Eliot est le pseudonyme de Mary Ann Evans.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le vrai nom de l'écrivaine George Eliot ?",
+      "choices": [
+        "Mary Ann Evans",
+        "Charlotte Brontë",
+        "Mary Shelley",
+        "Elizabeth Gaskell"
+      ],
+      "correct": 0,
+      "explication": "Elle a écrit « Middlemarch » (1871-1872).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle romancière a écrit « Frankenstein ou le Prométhée moderne » (1818) ?",
+      "choices": [
+        "Mary Shelley",
+        "Ann Radcliffe",
+        "Emily Brontë",
+        "Jane Austen"
+      ],
+      "correct": 0,
+      "explication": "Elle l'a imaginé à 18 ans lors d'un séjour près de Genève avec Byron et Percy Shelley.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel écrivain américain a écrit « Moby Dick » (1851) ?",
+      "choices": [
+        "Herman Melville",
+        "Nathaniel Hawthorne",
+        "Edgar Allan Poe",
+        "Mark Twain"
+      ],
+      "correct": 0,
+      "explication": "Hawthorne, à qui le livre est dédié, a écrit « La Lettre écarlate ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du narrateur de « Moby Dick » ?",
+      "choices": [
+        "Ismaël",
+        "Achab",
+        "Queequeg",
+        "Starbuck"
+      ],
+      "correct": 0,
+      "explication": "Le roman commence par « Appelez-moi Ismaël ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel écrivain a écrit « Le Bruit et la Fureur » (1929), dans le comté imaginaire de Yoknapatawpha ?",
+      "choices": [
+        "William Faulkner",
+        "John Steinbeck",
+        "Ernest Hemingway",
+        "Francis Scott Fitzgerald"
+      ],
+      "correct": 0,
+      "explication": "Le titre vient d'une réplique de « Macbeth ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle œuvre de Dante se compose de l'Enfer, du Purgatoire et du Paradis ?",
+      "choices": [
+        "La Divine Comédie",
+        "Le Décaméron",
+        "Le Canzoniere",
+        "La Vita Nuova"
+      ],
+      "correct": 0,
+      "explication": "« Le Décaméron » est de Boccace et « Le Canzoniere » de Pétrarque.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui guide Dante à travers l'Enfer et le Purgatoire ?",
+      "choices": [
+        "Virgile",
+        "Homère",
+        "Ovide",
+        "Béatrice"
+      ],
+      "correct": 0,
+      "explication": "Béatrice le guide ensuite au Paradis.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel écrivain a écrit « Gargantua » et « Pantagruel » ?",
+      "choices": [
+        "François Rabelais",
+        "Michel de Montaigne",
+        "Clément Marot",
+        "Pierre de Ronsard"
+      ],
+      "correct": 0,
+      "explication": "Il publia sous l'anagramme Alcofrybas Nasier.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel poète a écrit « Mignonne, allons voir si la rose » ?",
+      "choices": [
+        "Pierre de Ronsard",
+        "Joachim du Bellay",
+        "Clément Marot",
+        "Louise Labé"
+      ],
+      "correct": 0,
+      "explication": "L'ode, adressée à Cassandre Salviati, date de 1545 environ.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel auteur a écrit « Les Essais », commencés en 1572 ?",
+      "choices": [
+        "Michel de Montaigne",
+        "Étienne de La Boétie",
+        "Blaise Pascal",
+        "René Descartes"
+      ],
+      "correct": 0,
+      "explication": "La Boétie, son ami, est l'auteur du « Discours de la servitude volontaire ».",
+      "niveau": "difficile"
     }
   ]
 }

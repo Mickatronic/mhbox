@@ -1167,6 +1167,486 @@
       ],
       "correct": 3,
       "explication": "Le hibou a des aigrettes en forme d'oreilles ; la chouette a la tête ronde."
+    },
+    {
+      "q": "Quel scientifique suédois a calculé dès 1896 que doubler le CO₂ atmosphérique réchaufferait la Terre de plusieurs degrés ?",
+      "choices": [
+        "Svante Arrhenius",
+        "Joseph Fourier",
+        "John Tyndall",
+        "Charles Keeling"
+      ],
+      "correct": 0,
+      "explication": "Fourier a décrit l'effet de serre en 1824 ; Tyndall a mesuré l'absorption infrarouge des gaz.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel scientifique a commencé en 1958 les mesures continues du CO₂ au sommet du Mauna Loa ?",
+      "choices": [
+        "Charles David Keeling",
+        "Roger Revelle",
+        "James Hansen",
+        "Svante Arrhenius"
+      ],
+      "correct": 0,
+      "explication": "La « courbe de Keeling » montre la hausse continue de la concentration, avec une oscillation saisonnière.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle concentration de CO₂ dans l'atmosphère a été dépassée pour la première fois en 2013 à Mauna Loa ?",
+      "choices": [
+        "400 ppm",
+        "300 ppm",
+        "350 ppm",
+        "500 ppm"
+      ],
+      "correct": 0,
+      "explication": "Elle était d'environ 280 ppm avant la révolution industrielle et dépasse 420 ppm aujourd'hui.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel accord international de 1987 a organisé l'élimination des substances détruisant la couche d'ozone ?",
+      "choices": [
+        "Le protocole de Montréal",
+        "Le protocole de Kyoto",
+        "La convention de Rio",
+        "L'accord de Paris"
+      ],
+      "correct": 0,
+      "explication": "Il est souvent considéré comme l'accord environnemental le plus réussi de l'histoire.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle famille de gaz, utilisés autrefois dans les réfrigérateurs et les aérosols, détruit la couche d'ozone ?",
+      "choices": [
+        "Les CFC (chlorofluorocarbures)",
+        "Les oxydes d'azote",
+        "Les composés organiques volatils",
+        "Les PFAS"
+      ],
+      "correct": 0,
+      "explication": "Les PFAS, « polluants éternels », posent d'autres problèmes de santé et de pollution des eaux.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel groupe d'experts de l'ONU publie des rapports d'évaluation sur le climat depuis 1988 ?",
+      "choices": [
+        "Le GIEC",
+        "L'IPBES",
+        "Le PNUE",
+        "L'OMM"
+      ],
+      "correct": 0,
+      "explication": "L'IPBES est l'équivalent pour la biodiversité ; le GIEC a reçu le prix Nobel de la paix en 2007 avec Al Gore.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle biologiste américaine a dénoncé les pesticides dans « Printemps silencieux » (1962) ?",
+      "choices": [
+        "Rachel Carson",
+        "Jane Goodall",
+        "Dian Fossey",
+        "Wangari Maathai"
+      ],
+      "correct": 0,
+      "explication": "Le livre a contribué à l'interdiction du DDT aux États-Unis en 1972.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle militante kényane a reçu le prix Nobel de la paix en 2004 pour son mouvement de reboisement ?",
+      "choices": [
+        "Wangari Maathai",
+        "Vanessa Nakate",
+        "Ellen Johnson Sirleaf",
+        "Leymah Gbowee"
+      ],
+      "correct": 0,
+      "explication": "Son « Green Belt Movement » a fait planter plus de 50 millions d'arbres.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la grande extinction qui a fait disparaître les dinosaures non aviens il y a 66 millions d'années ?",
+      "choices": [
+        "L'extinction Crétacé-Paléogène",
+        "L'extinction Permien-Trias",
+        "L'extinction de l'Ordovicien",
+        "L'extinction du Dévonien"
+      ],
+      "correct": 0,
+      "explication": "L'extinction Permien-Trias, il y a 252 millions d'années, est la plus grave : environ 90 % des espèces marines ont disparu.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la plus grave des cinq grandes extinctions de masse ?",
+      "choices": [
+        "La crise Permien-Trias",
+        "La crise Crétacé-Paléogène",
+        "La crise Trias-Jurassique",
+        "La crise de l'Ordovicien"
+      ],
+      "correct": 0,
+      "explication": "Elle est surnommée « la Grande Mort ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel cratère mexicain est associé à l'impact de l'astéroïde responsable de l'extinction des dinosaures ?",
+      "choices": [
+        "Chicxulub",
+        "Meteor Crater",
+        "Vredefort",
+        "Popigai"
+      ],
+      "correct": 0,
+      "explication": "Il mesure environ 180 km de diamètre, dans la péninsule du Yucatán.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle forêt représente environ la moitié des forêts tropicales restantes dans le monde ?",
+      "choices": [
+        "L'Amazonie",
+        "La forêt du bassin du Congo",
+        "La forêt de Bornéo",
+        "La forêt de Nouvelle-Guinée"
+      ],
+      "correct": 0,
+      "explication": "Elle s'étend sur neuf pays, dont la Guyane française.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel courant marin chaud réchauffe le climat de l'Europe de l'Ouest ?",
+      "choices": [
+        "Le Gulf Stream",
+        "Le courant de Humboldt",
+        "Le courant du Labrador",
+        "Le courant des Canaries"
+      ],
+      "correct": 0,
+      "explication": "Le courant de Humboldt est un courant froid qui longe le Chili et le Pérou.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel phénomène climatique du Pacifique se caractérise par un réchauffement anormal des eaux au large du Pérou ?",
+      "choices": [
+        "El Niño",
+        "La Niña",
+        "La mousson",
+        "L'oscillation nord-atlantique"
+      ],
+      "correct": 0,
+      "explication": "La Niña correspond à la phase froide inverse.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la zone de faible oxygène où la vie marine ne peut survivre, comme dans le golfe du Mexique ?",
+      "choices": [
+        "Une zone morte",
+        "Une zone abyssale",
+        "Une zone d'upwelling",
+        "Une zone pélagique"
+      ],
+      "correct": 0,
+      "explication": "Elles sont souvent causées par l'excès d'engrais agricoles qui provoque l'eutrophisation.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Comment appelle-t-on l'enrichissement excessif des eaux en nutriments, qui provoque la prolifération d'algues ?",
+      "choices": [
+        "L'eutrophisation",
+        "La salinisation",
+        "L'acidification",
+        "La sédimentation"
+      ],
+      "correct": 0,
+      "explication": "En Bretagne, elle cause les marées vertes d'algues ulves.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le principal gaz à effet de serre émis par les rizières et les ruminants ?",
+      "choices": [
+        "Le méthane",
+        "Le protoxyde d'azote",
+        "Le dioxyde de carbone",
+        "L'ozone"
+      ],
+      "correct": 0,
+      "explication": "Il reste environ 12 ans dans l'atmosphère, contre des siècles pour une partie du CO₂.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel gaz à effet de serre, issu surtout des engrais azotés, a un pouvoir de réchauffement environ 270 fois supérieur au CO₂ ?",
+      "choices": [
+        "Le protoxyde d'azote",
+        "Le méthane",
+        "L'hexafluorure de soufre",
+        "La vapeur d'eau"
+      ],
+      "correct": 0,
+      "explication": "L'hexafluorure de soufre est le plus puissant, mais il est émis en très faible quantité.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la date du « jour du dépassement » mondial en 2024, selon le Global Footprint Network ?",
+      "choices": [
+        "Le 1er août",
+        "Le 15 octobre",
+        "Le 20 mars",
+        "Le 25 décembre"
+      ],
+      "correct": 0,
+      "explication": "Ce jour marque le moment où l'humanité a consommé ce que la Terre peut régénérer en un an.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle mer intérieure a perdu plus de 90 % de son volume à cause de l'irrigation du coton soviétique ?",
+      "choices": [
+        "La mer d'Aral",
+        "La mer Caspienne",
+        "La mer Morte",
+        "La mer Noire"
+      ],
+      "correct": 0,
+      "explication": "Le port de Moynaq, en Ouzbékistan, se trouve aujourd'hui à plus de 100 km de l'eau.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du gigantesque amas de déchets plastiques flottant dans le Pacifique Nord ?",
+      "choices": [
+        "Le vortex de déchets du Pacifique nord",
+        "La mer des Sargasses",
+        "La zone de Clarion-Clipperton",
+        "La gyre de Humboldt"
+      ],
+      "correct": 0,
+      "explication": "Il couvrirait environ 1,6 million de km², environ trois fois la France.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle catastrophe industrielle de 1984 en Inde a tué des milliers de personnes après une fuite de gaz toxique ?",
+      "choices": [
+        "Bhopal",
+        "Seveso",
+        "Tchernobyl",
+        "Minamata"
+      ],
+      "correct": 0,
+      "explication": "Seveso (Italie, 1976) a donné son nom à une directive européenne ; Minamata (Japon) est une pollution au mercure.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle directive européenne sur les risques industriels doit son nom à une catastrophe italienne de 1976 ?",
+      "choices": [
+        "La directive Seveso",
+        "La directive Natura 2000",
+        "La directive REACH",
+        "La directive Habitats"
+      ],
+      "correct": 0,
+      "explication": "REACH encadre l'usage des substances chimiques.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel réseau européen de sites naturels protégés a été créé à partir des directives Oiseaux et Habitats ?",
+      "choices": [
+        "Natura 2000",
+        "Ramsar",
+        "Man and Biosphere",
+        "Corine"
+      ],
+      "correct": 0,
+      "explication": "Les sites Ramsar protègent des zones humides au titre d'une convention de 1971.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle convention internationale de 1971 protège les zones humides ?",
+      "choices": [
+        "La convention de Ramsar",
+        "La convention de Berne",
+        "La convention de Washington",
+        "La convention de Bonn"
+      ],
+      "correct": 0,
+      "explication": "La convention de Washington (CITES) encadre le commerce des espèces menacées.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel parc est le plus ancien parc national du monde, créé en 1872 ?",
+      "choices": [
+        "Yellowstone",
+        "Yosemite",
+        "Le parc de la Vanoise",
+        "Le parc Kruger"
+      ],
+      "correct": 0,
+      "explication": "Le parc de la Vanoise est le premier parc national français, créé en 1963.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le premier parc national créé en France, en 1963 ?",
+      "choices": [
+        "La Vanoise",
+        "Les Écrins",
+        "Les Cévennes",
+        "Port-Cros"
+      ],
+      "correct": 0,
+      "explication": "Port-Cros a été créé la même année, quelques mois plus tard, premier parc marin européen.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la liste qui évalue le risque d'extinction des espèces, publiée par l'UICN ?",
+      "choices": [
+        "La Liste rouge",
+        "La Liste verte",
+        "L'Annexe I",
+        "Le Livre noir"
+      ],
+      "correct": 0,
+      "explication": "Elle classe les espèces de « préoccupation mineure » à « éteinte ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle espèce emblématique a été réintroduite dans les Pyrénées à partir de 1996, à partir d'individus slovènes ?",
+      "choices": [
+        "L'ours brun",
+        "Le loup gris",
+        "Le lynx boréal",
+        "Le bouquetin des Alpes"
+      ],
+      "correct": 0,
+      "explication": "Le bouquetin ibérique a été réintroduit à partir de 2014 ; le loup est revenu seul par l'Italie vers 1992.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel animal est revenu naturellement en France par les Alpes, depuis l'Italie, au début des années 1990 ?",
+      "choices": [
+        "Le loup gris",
+        "L'ours brun",
+        "Le lynx",
+        "Le chacal doré"
+      ],
+      "correct": 0,
+      "explication": "Il a été observé dans le parc du Mercantour en 1992.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel type de roche se forme par le refroidissement du magma ?",
+      "choices": [
+        "La roche magmatique",
+        "La roche sédimentaire",
+        "La roche métamorphique",
+        "La roche évaporitique"
+      ],
+      "correct": 0,
+      "explication": "Le granite et le basalte sont deux roches magmatiques.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel indicateur mesure la surface de Terre nécessaire pour subvenir aux besoins d'une personne ?",
+      "choices": [
+        "L'empreinte écologique",
+        "Le bilan carbone",
+        "L'indice de Gini",
+        "L'empreinte eau"
+      ],
+      "correct": 0,
+      "explication": "On l'exprime en hectares globaux par personne.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le seul continent sans reptiles ni amphibiens terrestres indigènes ?",
+      "choices": [
+        "L'Antarctique",
+        "L'Océanie",
+        "L'Europe",
+        "L'Amérique du Sud"
+      ],
+      "correct": 0,
+      "explication": "Le froid extrême empêche ces animaux à sang froid d'y vivre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la principale source d'énergie électrique en France ?",
+      "choices": [
+        "Le nucléaire",
+        "L'hydraulique",
+        "L'éolien",
+        "Le gaz"
+      ],
+      "correct": 0,
+      "explication": "Il fournit environ 65 à 70 % de l'électricité produite selon les années.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle catastrophe nucléaire de 1979 a eu lieu aux États-Unis ?",
+      "choices": [
+        "Three Mile Island",
+        "Tchernobyl",
+        "Fukushima",
+        "Kychtym"
+      ],
+      "correct": 0,
+      "explication": "Kychtym est un accident soviétique de 1957 longtemps tenu secret.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du phénomène de diminution du pH des océans dû à l'absorption de CO₂ ?",
+      "choices": [
+        "L'acidification des océans",
+        "L'eutrophisation",
+        "La thermocline",
+        "L'upwelling"
+      ],
+      "correct": 0,
+      "explication": "Elle menace les coraux et les organismes à coquille calcaire.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la grande barrière de corail menacée par le blanchissement, au large de l'Australie ?",
+      "choices": [
+        "La Grande Barrière de corail",
+        "La barrière de Nouvelle-Calédonie",
+        "Le récif mésoaméricain",
+        "Le triangle de corail"
+      ],
+      "correct": 0,
+      "explication": "Elle s'étend sur environ 2 300 km et est visible depuis l'espace.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel phénomène affecte les coraux lorsque l'eau est trop chaude ?",
+      "choices": [
+        "Le blanchissement",
+        "La calcification",
+        "La bioluminescence",
+        "La fossilisation"
+      ],
+      "correct": 0,
+      "explication": "Les coraux expulsent alors les algues symbiotiques qui les nourrissent et les colorent.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de temps faut-il environ pour qu'une bouteille en plastique se dégrade dans la nature ?",
+      "choices": [
+        "Plusieurs centaines d'années",
+        "Environ 5 ans",
+        "Environ 20 ans",
+        "Environ 50 ans"
+      ],
+      "correct": 0,
+      "explication": "Elle se fragmente en microplastiques sans disparaître vraiment.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel arbre est le symbole de la forêt méditerranéenne et résiste au feu grâce à son écorce épaisse ?",
+      "choices": [
+        "Le chêne-liège",
+        "Le pin d'Alep",
+        "Le cèdre",
+        "L'olivier"
+      ],
+      "correct": 0,
+      "explication": "Le pin d'Alep, au contraire, s'enflamme facilement mais ses graines germent après les incendies.",
+      "niveau": "difficile"
     }
   ]
 }

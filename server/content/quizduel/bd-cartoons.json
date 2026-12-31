@@ -170,6 +170,486 @@
       ],
       "correct": 0,
       "explication": "Joe, William, Jack et Averell Dalton, rangés du plus petit au plus grand, s'évadent sans cesse."
+    },
+    {
+      "q": "Quel dessinateur belge a créé Spirou en 1938 ?",
+      "choices": [
+        "Rob-Vel",
+        "André Franquin",
+        "Jijé",
+        "Fournier"
+      ],
+      "correct": 0,
+      "explication": "Rob-Vel, un Français, a créé le personnage pour l'éditeur Dupuis ; Franquin l'a repris en 1946 et lui a donné Fantasio et le Marsupilami.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans quel album de Tintin apparaît pour la première fois le capitaine Haddock ?",
+      "choices": [
+        "Le Crabe aux pinces d'or",
+        "L'Étoile mystérieuse",
+        "Le Secret de la Licorne",
+        "L'Oreille cassée"
+      ],
+      "correct": 0,
+      "explication": "Il apparaît en 1941 comme capitaine alcoolique du Karaboudjan.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du professeur sourd des aventures de Tintin ?",
+      "choices": [
+        "Tryphon Tournesol",
+        "Hippolyte Calys",
+        "Paul Cantonneau",
+        "Philémon Siclone"
+      ],
+      "correct": 0,
+      "explication": "Calys apparaît dans « L'Étoile mystérieuse », Cantonneau dans « Les 7 Boules de cristal ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui a scénarisé les premières aventures d'Astérix ?",
+      "choices": [
+        "René Goscinny",
+        "Albert Uderzo",
+        "Jean-Yves Ferri",
+        "Jean-Michel Charlier"
+      ],
+      "correct": 0,
+      "explication": "Goscinny en a écrit 24 albums jusqu'à sa mort en 1977 ; Ferri a pris le relais en 2013.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans quel magazine Astérix est-il apparu pour la première fois en 1959 ?",
+      "choices": [
+        "Pilote",
+        "Spirou",
+        "Tintin",
+        "Vaillant"
+      ],
+      "correct": 0,
+      "explication": "Le premier numéro de Pilote, daté du 29 octobre 1959, publie le début d'« Astérix le Gaulois ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel auteur a créé Gaston Lagaffe ?",
+      "choices": [
+        "André Franquin",
+        "Peyo",
+        "Morris",
+        "Roba"
+      ],
+      "correct": 0,
+      "explication": "Gaston apparaît en 1957 dans le journal de Spirou, d'abord comme un simple personnage de passage.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel dessinateur a créé Lucky Luke ?",
+      "choices": [
+        "Morris",
+        "Goscinny",
+        "Achdé",
+        "Uderzo"
+      ],
+      "correct": 0,
+      "explication": "Morris l'a créé en 1946 ; Goscinny en a été le scénariste de 1955 à 1977 et Achdé l'a repris en 2003.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel personnage de BD franco-belge a été créé par Peyo en 1958 dans « Johan et Pirlouit » ?",
+      "choices": [
+        "Les Schtroumpfs",
+        "Le Marsupilami",
+        "Boule et Bill",
+        "Les Petits Hommes"
+      ],
+      "correct": 0,
+      "explication": "Ils apparaissent dans « La Flûte à six trous » avant d'avoir leur propre série.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel album de Tintin, paru en 1931, a été retouché en 1946 par Hergé et fait aujourd'hui débat pour ses clichés coloniaux ?",
+      "choices": [
+        "Tintin au Congo",
+        "Tintin au pays des Soviets",
+        "Tintin en Amérique",
+        "Les Cigares du pharaon"
+      ],
+      "correct": 0,
+      "explication": "Hergé y retira notamment une leçon de géographie où Tintin enseignait « votre patrie : la Belgique ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel auteur japonais a créé « Dragon Ball » ?",
+      "choices": [
+        "Akira Toriyama",
+        "Eiichirō Oda",
+        "Masashi Kishimoto",
+        "Osamu Tezuka"
+      ],
+      "correct": 0,
+      "explication": "Oda a créé « One Piece » et Kishimoto « Naruto » ; Tezuka est surnommé le « dieu du manga ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel auteur américain a écrit et dessiné « Maus », prix Pulitzer en 1992 ?",
+      "choices": [
+        "Art Spiegelman",
+        "Will Eisner",
+        "Robert Crumb",
+        "Frank Miller"
+      ],
+      "correct": 0,
+      "explication": "Les Juifs y sont représentés en souris et les nazis en chats ; c'est la seule BD à avoir reçu un Pulitzer.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle maison d'édition publie les super-héros Superman et Batman ?",
+      "choices": [
+        "DC Comics",
+        "Marvel",
+        "Image Comics",
+        "Dark Horse"
+      ],
+      "correct": 0,
+      "explication": "Marvel publie Spider-Man, les X-Men et les Avengers.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "En quelle année Superman apparaît-il pour la première fois, dans « Action Comics n° 1 » ?",
+      "choices": [
+        "1938",
+        "1933",
+        "1941",
+        "1945"
+      ],
+      "correct": 0,
+      "explication": "Créé par Jerry Siegel et Joe Shuster, il lance l'âge d'or des comics.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel festival de bande dessinée remet chaque année le Fauve d'or ?",
+      "choices": [
+        "Le festival d'Angoulême",
+        "Le festival de Lucca",
+        "Quai des Bulles à Saint-Malo",
+        "Le festival de Blois"
+      ],
+      "correct": 0,
+      "explication": "Il a été créé en 1974 ; le Grand Prix de la ville d'Angoulême récompense un auteur pour l'ensemble de son œuvre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "D'où vient le pseudonyme d'Hergé ?",
+      "choices": [
+        "Des initiales inversées de Georges Remi",
+        "Du nom de sa ville natale",
+        "D'un personnage de son enfance",
+        "Du prénom de son épouse"
+      ],
+      "correct": 0,
+      "explication": "R.G. se prononce « Hergé » ; il signa ainsi dès 1924.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui a créé « Calvin et Hobbes » ?",
+      "choices": [
+        "Bill Watterson",
+        "Charles Schulz",
+        "Jim Davis",
+        "Gary Larson"
+      ],
+      "correct": 0,
+      "explication": "Schulz a créé « Peanuts », Davis « Garfield » et Larson « The Far Side ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans quelle ville se déroulent principalement les aventures de Batman ?",
+      "choices": [
+        "Gotham City",
+        "Metropolis",
+        "Central City",
+        "Star City"
+      ],
+      "correct": 0,
+      "explication": "Metropolis est la ville de Superman, Central City celle de Flash.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel personnage de Marvel est le roi du Wakanda ?",
+      "choices": [
+        "Black Panther",
+        "Luke Cage",
+        "Le Faucon",
+        "Blade"
+      ],
+      "correct": 0,
+      "explication": "Créé en 1966 par Stan Lee et Jack Kirby, il s'appelle T'Challa.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle série de Moebius et Jodorowsky raconte les aventures de John Difool ?",
+      "choices": [
+        "L'Incal",
+        "Blueberry",
+        "Arzach",
+        "Les Métabarons"
+      ],
+      "correct": 0,
+      "explication": "Moebius signait Gir pour « Blueberry » ; « Les Métabarons » sont dessinés par Juan Giménez.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel studio a produit les dessins animés « Tom et Jerry » à partir de 1940 ?",
+      "choices": [
+        "MGM",
+        "Warner Bros.",
+        "Walt Disney",
+        "Fleischer Studios"
+      ],
+      "correct": 0,
+      "explication": "Ils ont été créés par William Hanna et Joseph Barbera, qui fondèrent ensuite Hanna-Barbera.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel personnage de cartoon a pour réplique « Quoi de neuf, docteur ? » ?",
+      "choices": [
+        "Bugs Bunny",
+        "Daffy Duck",
+        "Woody Woodpecker",
+        "Porky Pig"
+      ],
+      "correct": 0,
+      "explication": "C'est la traduction française de « What's up, doc? ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel auteur a créé le personnage d'Adèle Blanc-Sec ?",
+      "choices": [
+        "Jacques Tardi",
+        "Enki Bilal",
+        "François Bourgeon",
+        "Philippe Druillet"
+      ],
+      "correct": 0,
+      "explication": "Luc Besson l'a adapté au cinéma en 2010.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « Les Simpson », quelle est la profession de Homer ?",
+      "choices": [
+        "Inspecteur de sécurité à la centrale nucléaire",
+        "Contrôleur aérien",
+        "Chauffeur de bus scolaire",
+        "Cuisinier"
+      ],
+      "correct": 0,
+      "explication": "Il travaille au secteur 7G de la centrale de Springfield, dirigée par M. Burns.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel auteur belge a créé le personnage du Chat en 1983, dans le quotidien Le Soir ?",
+      "choices": [
+        "Philippe Geluck",
+        "Zep",
+        "Pierre Kroll",
+        "François Walthéry"
+      ],
+      "correct": 0,
+      "explication": "Le Chat est passé ensuite par la télévision, notamment dans l'émission « Lollipop ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle série de Jean Van Hamme et William Vance met en scène un amnésique tatoué du chiffre XIII ?",
+      "choices": [
+        "XIII",
+        "Largo Winch",
+        "Thorgal",
+        "Blake et Mortimer"
+      ],
+      "correct": 0,
+      "explication": "Van Hamme a aussi scénarisé « Largo Winch » et « Thorgal ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel duo de détectives britanniques a été créé par Edgar P. Jacobs ?",
+      "choices": [
+        "Blake et Mortimer",
+        "Ric Hochet et Bourdon",
+        "Spirou et Fantasio",
+        "Tif et Tondu"
+      ],
+      "correct": 0,
+      "explication": "Leur première aventure, « Le Secret de l'Espadon », paraît en 1946 dans le journal Tintin.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle autrice iranienne a raconté son enfance dans « Persepolis » ?",
+      "choices": [
+        "Marjane Satrapi",
+        "Zeina Abirached",
+        "Riad Sattouf",
+        "Golshifteh Farahani"
+      ],
+      "correct": 0,
+      "explication": "Elle en a coréalisé l'adaptation animée, prix du jury à Cannes en 2007.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel auteur a dessiné « L'Arabe du futur » ?",
+      "choices": [
+        "Riad Sattouf",
+        "Joann Sfar",
+        "Guy Delisle",
+        "Marjane Satrapi"
+      ],
+      "correct": 0,
+      "explication": "La série raconte son enfance en Libye, en Syrie et en Bretagne.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du chien de Tintin dans la version anglaise ?",
+      "choices": [
+        "Snowy",
+        "Milou",
+        "Snoopy",
+        "Rex"
+      ],
+      "correct": 0,
+      "explication": "Milou devient Snowy en anglais, Struppi en allemand et Bobbie en néerlandais.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel créateur de mangas est l'auteur d'« Astro, le petit robot » ?",
+      "choices": [
+        "Osamu Tezuka",
+        "Leiji Matsumoto",
+        "Go Nagai",
+        "Katsuhiro Ōtomo"
+      ],
+      "correct": 0,
+      "explication": "Matsumoto a créé Albator, Nagai Goldorak et Ōtomo « Akira ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la ville des Schtroumpfs dans la version anglaise ?",
+      "choices": [
+        "Smurf Village",
+        "Smurfland",
+        "Bluetown",
+        "Smurfville"
+      ],
+      "correct": 0,
+      "explication": "En anglais, les Schtroumpfs sont les Smurfs, du néerlandais « Smurfen ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel auteur a créé la série de science-fiction « Yoko Tsuno » en 1970 ?",
+      "choices": [
+        "Roger Leloup",
+        "Pierre Christin",
+        "Jean-Claude Mézières",
+        "François Walthéry"
+      ],
+      "correct": 0,
+      "explication": "Leloup avait été coloriste et décorateur pour Hergé ; « Valérian » est de Christin et Mézières.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel dessin animé de Hanna-Barbera met en scène une famille de l'âge de pierre ?",
+      "choices": [
+        "Les Pierrafeu",
+        "Les Jetson",
+        "Scooby-Doo",
+        "Les Fous du volant"
+      ],
+      "correct": 0,
+      "explication": "« Les Pierrafeu » (The Flintstones) fut la première série animée diffusée en prime time aux États-Unis, en 1960.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du sorcier qui veut capturer les Schtroumpfs ?",
+      "choices": [
+        "Gargamel",
+        "Merlin",
+        "Olrik",
+        "Abraracourcix"
+      ],
+      "correct": 0,
+      "explication": "Il est accompagné de son chat Azraël ; Olrik est l'ennemi de Blake et Mortimer.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans la série de Raymond Macherot, quel animal est Chlorophylle ?",
+      "choices": [
+        "Un lérot",
+        "Un écureuil",
+        "Une souris",
+        "Un hérisson"
+      ],
+      "correct": 0,
+      "explication": "Son ennemi juré est le rat noir Anthracite ; Macherot a aussi créé la souris Sibylline.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle série de Christin et Mézières aurait, selon Mézières, inspiré certains décors de « Star Wars » ?",
+      "choices": [
+        "Valérian et Laureline",
+        "L'Incal",
+        "Yoko Tsuno",
+        "Les Naufragés du temps"
+      ],
+      "correct": 0,
+      "explication": "Luc Besson l'a adaptée en 2017 sous le titre « Valérian et la Cité des mille planètes ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel auteur américain a créé « Little Nemo in Slumberland » (1905), chef-d'œuvre de la BD onirique ?",
+      "choices": [
+        "Winsor McCay",
+        "George Herriman",
+        "Lyonel Feininger",
+        "Richard F. Outcault"
+      ],
+      "correct": 0,
+      "explication": "McCay a aussi réalisé « Gertie le dinosaure » (1914), l'un des premiers dessins animés à personnage.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel personnage a été créé par E. C. Segar en 1929 ?",
+      "choices": [
+        "Popeye",
+        "Betty Boop",
+        "Felix le chat",
+        "Mickey Mouse"
+      ],
+      "correct": 0,
+      "explication": "Popeye apparaît dans le comic strip « Thimble Theatre » ; Felix date de 1919 et Mickey de 1928.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le titre du premier long métrage d'animation des studios Disney, sorti en 1937 ?",
+      "choices": [
+        "Blanche-Neige et les Sept Nains",
+        "Pinocchio",
+        "Fantasia",
+        "Bambi"
+      ],
+      "correct": 0,
+      "explication": "Surnommé « la folie de Disney » pendant sa production, il fut un immense succès.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel auteur a créé le personnage de Corto Maltese ?",
+      "choices": [
+        "Hugo Pratt",
+        "Milo Manara",
+        "Guido Crepax",
+        "Sergio Toppi"
+      ],
+      "correct": 0,
+      "explication": "Corto Maltese apparaît en 1967 dans « La Ballade de la mer salée ».",
+      "niveau": "difficile"
     }
   ]
 }

@@ -170,6 +170,486 @@
       ],
       "correct": 0,
       "explication": "Très brillante à l'aube ou au crépuscule, Vénus est appelée l'étoile du Berger, même si c'est une planète."
+    },
+    {
+      "q": "Quelle est l'étoile la plus proche du Soleil ?",
+      "choices": [
+        "Proxima du Centaure",
+        "Alpha du Centaure A",
+        "Sirius",
+        "L'étoile de Barnard"
+      ],
+      "correct": 0,
+      "explication": "Elle se trouve à environ 4,24 années-lumière ; Sirius est l'étoile la plus brillante du ciel nocturne.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle sonde, lancée en 1977, est l'objet humain le plus éloigné de la Terre ?",
+      "choices": [
+        "Voyager 1",
+        "Voyager 2",
+        "Pioneer 10",
+        "New Horizons"
+      ],
+      "correct": 0,
+      "explication": "Elle a franchi l'héliopause en 2012 et est entrée dans l'espace interstellaire.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle planète possède le plus grand volcan connu du système solaire, Olympus Mons ?",
+      "choices": [
+        "Mars",
+        "Vénus",
+        "Io (lune de Jupiter)",
+        "Mercure"
+      ],
+      "correct": 0,
+      "explication": "Olympus Mons culmine à environ 22 km au-dessus des plaines environnantes.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la température moyenne à la surface de Vénus ?",
+      "choices": [
+        "Environ 465 °C",
+        "Environ 120 °C",
+        "Environ -60 °C",
+        "Environ 1 000 °C"
+      ],
+      "correct": 0,
+      "explication": "Son effet de serre extrême la rend plus chaude que Mercure, pourtant plus proche du Soleil.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle mission a déposé le premier atterrisseur sur une comète, en 2014 ?",
+      "choices": [
+        "Rosetta (atterrisseur Philae)",
+        "Giotto",
+        "Deep Impact",
+        "Stardust"
+      ],
+      "correct": 0,
+      "explication": "Philae s'est posé sur la comète 67P/Tchourioumov-Guérassimenko le 12 novembre 2014.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel astronome a établi les trois lois du mouvement des planètes au début du XVIIe siècle ?",
+      "choices": [
+        "Johannes Kepler",
+        "Galilée",
+        "Tycho Brahe",
+        "Nicolas Copernic"
+      ],
+      "correct": 0,
+      "explication": "Kepler a exploité les observations très précises de Tycho Brahe.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la distance moyenne entre la Terre et le Soleil, appelée unité astronomique ?",
+      "choices": [
+        "Environ 150 millions de km",
+        "Environ 15 millions de km",
+        "Environ 1,5 milliard de km",
+        "Environ 384 000 km"
+      ],
+      "correct": 0,
+      "explication": "La lumière met environ 8 minutes 20 secondes à la parcourir ; 384 000 km est la distance Terre-Lune.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la plus grande lune du système solaire ?",
+      "choices": [
+        "Ganymède",
+        "Titan",
+        "Callisto",
+        "Io"
+      ],
+      "correct": 0,
+      "explication": "Ganymède, satellite de Jupiter, est plus grande que la planète Mercure.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle lune de Saturne possède une atmosphère épaisse et des lacs de méthane ?",
+      "choices": [
+        "Titan",
+        "Encelade",
+        "Mimas",
+        "Japet"
+      ],
+      "correct": 0,
+      "explication": "La sonde Huygens s'y est posée en 2005 ; Encelade projette des geysers d'eau.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel physicien a prédit l'existence des trous noirs « qui s'évaporent » par émission de rayonnement ?",
+      "choices": [
+        "Stephen Hawking",
+        "Roger Penrose",
+        "Kip Thorne",
+        "Karl Schwarzschild"
+      ],
+      "correct": 0,
+      "explication": "Le rayonnement de Hawking a été proposé en 1974 ; Schwarzschild a trouvé en 1916 la première solution décrivant un trou noir.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "En quelle année a été publiée la première image d'un trou noir, celui de la galaxie M87 ?",
+      "choices": [
+        "2019",
+        "2015",
+        "2012",
+        "2022"
+      ],
+      "correct": 0,
+      "explication": "Obtenue par le réseau Event Horizon Telescope ; l'image de Sagittarius A*, au centre de notre galaxie, a suivi en 2022.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle détection historique a eu lieu en septembre 2015 grâce au détecteur LIGO ?",
+      "choices": [
+        "Des ondes gravitationnelles",
+        "Le boson de Higgs",
+        "La matière noire",
+        "Une exoplanète habitable"
+      ],
+      "correct": 0,
+      "explication": "Elles provenaient de la fusion de deux trous noirs ; le prix Nobel de physique 2017 a récompensé cette découverte.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Comment s'appelle la limite au-delà de laquelle rien, pas même la lumière, ne peut s'échapper d'un trou noir ?",
+      "choices": [
+        "L'horizon des événements",
+        "La limite de Roche",
+        "La sphère de Hill",
+        "La limite de Chandrasekhar"
+      ],
+      "correct": 0,
+      "explication": "La limite de Chandrasekhar (environ 1,4 masse solaire) est la masse maximale d'une naine blanche.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la galaxie spirale la plus proche de la Voie lactée ?",
+      "choices": [
+        "La galaxie d'Andromède",
+        "Le Grand Nuage de Magellan",
+        "La galaxie du Triangle",
+        "La galaxie du Sombrero"
+      ],
+      "correct": 0,
+      "explication": "Le Grand Nuage de Magellan est plus proche mais c'est une galaxie irrégulière ; Andromède est à environ 2,5 millions d'années-lumière.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui fut la première femme à aller dans l'espace, en 1963 ?",
+      "choices": [
+        "Valentina Terechkova",
+        "Svetlana Savitskaïa",
+        "Sally Ride",
+        "Claudie Haigneré"
+      ],
+      "correct": 0,
+      "explication": "Sally Ride fut la première Américaine (1983) et Claudie Haigneré la première Française (1996).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel astronaute français a réalisé la mission « Alpha » à bord de l'ISS en 2021 ?",
+      "choices": [
+        "Thomas Pesquet",
+        "Jean-Loup Chrétien",
+        "Léopold Eyharts",
+        "Philippe Perrin"
+      ],
+      "correct": 0,
+      "explication": "Jean-Loup Chrétien fut le premier Français dans l'espace, en 1982.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la durée d'une journée sur Vénus comparée à son année ?",
+      "choices": [
+        "Plus longue que son année",
+        "Égale à son année",
+        "Beaucoup plus courte",
+        "Inexistante"
+      ],
+      "correct": 0,
+      "explication": "Vénus tourne sur elle-même en 243 jours terrestres, contre 225 jours pour faire le tour du Soleil, et dans le sens rétrograde.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel télescope spatial, lancé le 25 décembre 2021, observe principalement dans l'infrarouge ?",
+      "choices": [
+        "James Webb",
+        "Hubble",
+        "Spitzer",
+        "Kepler"
+      ],
+      "correct": 0,
+      "explication": "Il est placé près du point de Lagrange L2, à environ 1,5 million de km de la Terre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la planète naine située dans la ceinture d'astéroïdes ?",
+      "choices": [
+        "Cérès",
+        "Pluton",
+        "Éris",
+        "Makémaké"
+      ],
+      "correct": 0,
+      "explication": "Cérès a été visitée par la sonde Dawn ; Pluton, Éris et Makémaké sont au-delà de Neptune.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la sonde qui a survolé Pluton en juillet 2015 ?",
+      "choices": [
+        "New Horizons",
+        "Cassini",
+        "Juno",
+        "Dawn"
+      ],
+      "correct": 0,
+      "explication": "Elle a révélé une grande plaine glacée en forme de cœur, Sputnik Planitia.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle planète a l'axe de rotation le plus incliné, au point de rouler sur son orbite ?",
+      "choices": [
+        "Uranus",
+        "Neptune",
+        "Saturne",
+        "Mars"
+      ],
+      "correct": 0,
+      "explication": "Son axe est incliné d'environ 98°, peut-être à la suite d'une collision géante.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle constellation contient l'étoile Bételgeuse ?",
+      "choices": [
+        "Orion",
+        "Le Taureau",
+        "Le Grand Chien",
+        "Les Gémeaux"
+      ],
+      "correct": 0,
+      "explication": "Bételgeuse, supergéante rouge, forme l'« épaule » d'Orion ; sa baisse d'éclat en 2019-2020 a fait parler d'elle.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du premier satellite artificiel, lancé par l'URSS en 1957 ?",
+      "choices": [
+        "Spoutnik 1",
+        "Vostok 1",
+        "Explorer 1",
+        "Luna 2"
+      ],
+      "correct": 0,
+      "explication": "Vostok 1 emporta Gagarine en 1961 ; Explorer 1 fut le premier satellite américain.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est l'âge estimé de l'Univers ?",
+      "choices": [
+        "Environ 13,8 milliards d'années",
+        "Environ 4,6 milliards d'années",
+        "Environ 25 milliards d'années",
+        "Environ 1 milliard d'années"
+      ],
+      "correct": 0,
+      "explication": "4,6 milliards d'années correspond à l'âge du système solaire.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel astronome a montré dans les années 1920 que les galaxies s'éloignent les unes des autres ?",
+      "choices": [
+        "Edwin Hubble",
+        "Georges Lemaître",
+        "Albert Einstein",
+        "Fred Hoyle"
+      ],
+      "correct": 0,
+      "explication": "Lemaître avait proposé l'expansion dès 1927 ; Hoyle a inventé l'expression « Big Bang » pour s'en moquer.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Comment s'appelle le rayonnement fossile émis environ 380 000 ans après le Big Bang ?",
+      "choices": [
+        "Le fond diffus cosmologique",
+        "Le vent solaire",
+        "Le rayonnement de Hawking",
+        "Le rayonnement cosmique"
+      ],
+      "correct": 0,
+      "explication": "Il a été découvert par hasard en 1964 par Penzias et Wilson, prix Nobel 1978.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle mission Apollo a connu une explosion en route vers la Lune, en 1970, sans faire de victime ?",
+      "choices": [
+        "Apollo 13",
+        "Apollo 11",
+        "Apollo 1",
+        "Apollo 17"
+      ],
+      "correct": 0,
+      "explication": "L'équipage d'Apollo 1 a péri dans un incendie au sol en 1967.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du point où l'orbite d'un objet est la plus proche du Soleil ?",
+      "choices": [
+        "Le périhélie",
+        "L'aphélie",
+        "Le périgée",
+        "L'apogée"
+      ],
+      "correct": 0,
+      "explication": "Le périgée et l'apogée désignent les points d'une orbite autour de la Terre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle planète géante possède la Grande Tache rouge, un anticyclone géant ?",
+      "choices": [
+        "Jupiter",
+        "Saturne",
+        "Neptune",
+        "Uranus"
+      ],
+      "correct": 0,
+      "explication": "Cette tempête est observée depuis au moins 1830 et rétrécit depuis plusieurs décennies.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du nuage hypothétique de comètes situé aux confins du système solaire ?",
+      "choices": [
+        "Le nuage d'Oort",
+        "La ceinture de Kuiper",
+        "La ceinture principale",
+        "Le nuage de Magellan"
+      ],
+      "correct": 0,
+      "explication": "La ceinture de Kuiper, plus proche, s'étend au-delà de Neptune et abrite Pluton.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle étoile est actuellement l'étoile polaire, indiquant le nord ?",
+      "choices": [
+        "Polaris (Alpha de la Petite Ourse)",
+        "Véga",
+        "Deneb",
+        "Arcturus"
+      ],
+      "correct": 0,
+      "explication": "En raison de la précession des équinoxes, Véga sera l'étoile polaire dans environ 12 000 ans.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle agence spatiale a fait atterrir le rover Perseverance sur Mars en 2021 ?",
+      "choices": [
+        "La NASA",
+        "L'ESA",
+        "La CNSA",
+        "L'ISRO"
+      ],
+      "correct": 0,
+      "explication": "Il a emporté le petit hélicoptère Ingenuity, premier engin motorisé à voler sur une autre planète.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel pays a réussi le premier alunissage sur la face cachée de la Lune, en 2019 ?",
+      "choices": [
+        "La Chine",
+        "L'Inde",
+        "Les États-Unis",
+        "La Russie"
+      ],
+      "correct": 0,
+      "explication": "La sonde Chang'e 4 s'est posée dans le cratère Von Kármán le 3 janvier 2019.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "À quoi correspond une année-lumière ?",
+      "choices": [
+        "Une distance d'environ 9 460 milliards de km",
+        "Une durée d'un an",
+        "Une distance de 150 millions de km",
+        "Une vitesse de 300 000 km/s"
+      ],
+      "correct": 0,
+      "explication": "150 millions de km correspond à l'unité astronomique, la distance moyenne Terre-Soleil.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la composition principale du Soleil ?",
+      "choices": [
+        "De l'hydrogène et de l'hélium",
+        "De l'hélium et du carbone",
+        "De l'oxygène et de l'azote",
+        "Du fer et du nickel"
+      ],
+      "correct": 0,
+      "explication": "L'hydrogène représente environ 73 % de sa masse et l'hélium environ 25 %.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel type d'étoile mourante est une étoile à neutrons qui émet des faisceaux réguliers ?",
+      "choices": [
+        "Un pulsar",
+        "Un quasar",
+        "Une naine brune",
+        "Une géante rouge"
+      ],
+      "correct": 0,
+      "explication": "Le premier pulsar a été découvert en 1967 par Jocelyn Bell Burnell.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel astronome polonais a proposé le modèle héliocentrique dans un ouvrage publié en 1543 ?",
+      "choices": [
+        "Nicolas Copernic",
+        "Johannes Hevelius",
+        "Tycho Brahe",
+        "Giordano Bruno"
+      ],
+      "correct": 0,
+      "explication": "« Des révolutions des sphères célestes » paraît l'année de sa mort.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de temps environ la lumière met-elle pour venir de la Lune jusqu'à la Terre ?",
+      "choices": [
+        "Un peu plus d'une seconde",
+        "Huit minutes",
+        "Une minute",
+        "Un dixième de seconde"
+      ],
+      "correct": 0,
+      "explication": "La Lune est à environ 384 000 km ; les miroirs déposés par Apollo permettent de mesurer cette distance au laser.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle station spatiale soviétique puis russe est restée en orbite de 1986 à 2001 ?",
+      "choices": [
+        "Mir",
+        "Saliout 7",
+        "Skylab",
+        "Tiangong"
+      ],
+      "correct": 0,
+      "explication": "Skylab était américaine (1973-1979) et Tiangong est chinoise.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la vitesse orbitale approximative de la Station spatiale internationale ?",
+      "choices": [
+        "Environ 28 000 km/h",
+        "Environ 2 800 km/h",
+        "Environ 280 000 km/h",
+        "Environ 11 000 km/h"
+      ],
+      "correct": 0,
+      "explication": "Elle fait le tour de la Terre en environ 90 minutes, soit environ 16 levers de soleil par jour.",
+      "niveau": "difficile"
     }
   ]
 }

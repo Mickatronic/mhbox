@@ -282,6 +282,486 @@
       ],
       "correct": 0,
       "explication": "Il a sauté d'environ 39 km d'altitude et dépassé la vitesse du son en chute libre."
+    },
+    {
+      "q": "Quel accord, signé fin 2020, encadre les relations commerciales entre le Royaume-Uni et l'UE après le Brexit ?",
+      "choices": [
+        "L'accord de commerce et de coopération",
+        "Le protocole de Windsor",
+        "L'accord de Chequers",
+        "Le traité de Lisbonne"
+      ],
+      "correct": 0,
+      "explication": "Le cadre de Windsor (2023) a ensuite réglé la question de l'Irlande du Nord ; le plan de Chequers était une proposition de Theresa May en 2018.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel Premier ministre britannique a organisé le référendum sur le Brexit ?",
+      "choices": [
+        "David Cameron",
+        "Theresa May",
+        "Boris Johnson",
+        "Gordon Brown"
+      ],
+      "correct": 0,
+      "explication": "Il a démissionné au lendemain du vote en faveur de la sortie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel pays a été le premier à adopter le bitcoin comme monnaie légale, en 2021 ?",
+      "choices": [
+        "Le Salvador",
+        "Le Venezuela",
+        "La République centrafricaine",
+        "L'Argentine"
+      ],
+      "correct": 0,
+      "explication": "La République centrafricaine l'a suivi en 2022 ; le Salvador a assoupli ce statut en 2025.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Sous quel pseudonyme se présente le créateur du bitcoin ?",
+      "choices": [
+        "Satoshi Nakamoto",
+        "Vitalik Buterin",
+        "Hal Finney",
+        "Nick Szabo"
+      ],
+      "correct": 0,
+      "explication": "Vitalik Buterin a cofondé Ethereum ; Hal Finney a reçu la première transaction en bitcoin.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle catastrophe a frappé la centrale nucléaire de Fukushima en mars 2011 ?",
+      "choices": [
+        "Un tsunami consécutif à un séisme",
+        "Une explosion due à une erreur humaine",
+        "Un incendie criminel",
+        "Une cyberattaque"
+      ],
+      "correct": 0,
+      "explication": "Le séisme de magnitude 9,0 a provoqué un tsunami qui a noyé les systèmes de refroidissement.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel lanceur d'alerte a révélé en 2013 la surveillance de masse de la NSA ?",
+      "choices": [
+        "Edward Snowden",
+        "Julian Assange",
+        "Chelsea Manning",
+        "Daniel Ellsberg"
+      ],
+      "correct": 0,
+      "explication": "Il vit depuis en Russie ; Ellsberg avait révélé les Pentagon Papers en 1971.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "En quelle année la cathédrale Notre-Dame de Paris a-t-elle été ravagée par un incendie ?",
+      "choices": [
+        "2019",
+        "2017",
+        "2020",
+        "2018"
+      ],
+      "correct": 0,
+      "explication": "Elle a rouvert au public le 7 décembre 2024.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel accord international sur le climat a été adopté en 2015 ?",
+      "choices": [
+        "L'accord de Paris",
+        "Le protocole de Kyoto",
+        "L'accord de Copenhague",
+        "Le pacte de Glasgow"
+      ],
+      "correct": 0,
+      "explication": "Il vise à limiter le réchauffement bien en dessous de 2 °C par rapport à l'ère préindustrielle.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle jeune militante suédoise a lancé la « grève scolaire pour le climat » en 2018 ?",
+      "choices": [
+        "Greta Thunberg",
+        "Malala Yousafzai",
+        "Vanessa Nakate",
+        "Luisa Neubauer"
+      ],
+      "correct": 0,
+      "explication": "Malala Yousafzai a reçu le prix Nobel de la paix en 2014 à 17 ans.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel mouvement social est né en France en novembre 2018, d'abord contre la hausse des taxes sur les carburants ?",
+      "choices": [
+        "Les Gilets jaunes",
+        "Nuit debout",
+        "Les Bonnets rouges",
+        "Les Indignés"
+      ],
+      "correct": 0,
+      "explication": "Nuit debout est né en 2016 contre la loi Travail ; les Bonnets rouges en Bretagne en 2013.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel pays a accueilli la Coupe du monde de football 2022 ?",
+      "choices": [
+        "Le Qatar",
+        "La Russie",
+        "L'Arabie saoudite",
+        "Les Émirats arabes unis"
+      ],
+      "correct": 0,
+      "explication": "Elle s'est déroulée pour la première fois en novembre-décembre, et l'Argentine l'a remportée.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel événement de 2008 a marqué la vie politique américaine ?",
+      "choices": [
+        "L'élection du premier président afro-américain",
+        "La première destitution d'un président",
+        "La réélection de George W. Bush",
+        "Le premier président indépendant"
+      ],
+      "correct": 0,
+      "explication": "Barack Obama a été élu le 4 novembre 2008.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel séisme de 2010 a dévasté un pays des Caraïbes, faisant plus de 200 000 morts ?",
+      "choices": [
+        "Le séisme d'Haïti",
+        "Le séisme du Chili",
+        "Le séisme de Cuba",
+        "Le séisme de la Jamaïque"
+      ],
+      "correct": 0,
+      "explication": "Port-au-Prince a été en grande partie détruite le 12 janvier 2010.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel mouvement de soulèvements populaires a commencé en Tunisie fin 2010 ?",
+      "choices": [
+        "Le Printemps arabe",
+        "La révolution de Velours",
+        "La révolution orange",
+        "La révolution des œillets"
+      ],
+      "correct": 0,
+      "explication": "La révolution orange a eu lieu en Ukraine (2004), celle de Velours en Tchécoslovaquie (1989) et celle des œillets au Portugal (1974).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel geste d'un jeune vendeur ambulant a déclenché la révolution tunisienne en décembre 2010 ?",
+      "choices": [
+        "Son immolation par le feu",
+        "Une grève de la faim",
+        "Un discours sur une place publique",
+        "Un message vidéo"
+      ],
+      "correct": 0,
+      "explication": "Mohamed Bouazizi s'est immolé à Sidi Bouzid le 17 décembre 2010.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel rover de la NASA s'est posé sur Mars en février 2021 avec un petit hélicoptère ?",
+      "choices": [
+        "Perseverance",
+        "Curiosity",
+        "Opportunity",
+        "Spirit"
+      ],
+      "correct": 0,
+      "explication": "L'hélicoptère Ingenuity a réalisé le premier vol motorisé sur une autre planète.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel télescope spatial, lancé en décembre 2021, a succédé à Hubble ?",
+      "choices": [
+        "Le télescope James-Webb",
+        "Le télescope Kepler",
+        "Le télescope Euclid",
+        "Le télescope Spitzer"
+      ],
+      "correct": 0,
+      "explication": "Il observe principalement dans l'infrarouge, depuis le point de Lagrange L2.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle entreprise d'Elon Musk a réussi la première récupération verticale d'un premier étage de fusée orbitale en 2015 ?",
+      "choices": [
+        "SpaceX",
+        "Blue Origin",
+        "Tesla",
+        "Rocket Lab"
+      ],
+      "correct": 0,
+      "explication": "Blue Origin avait posé une fusée suborbitale un mois plus tôt.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel réseau social Elon Musk a-t-il racheté en 2022 avant de le renommer X ?",
+      "choices": [
+        "Twitter",
+        "Facebook",
+        "Snapchat",
+        "Reddit"
+      ],
+      "correct": 0,
+      "explication": "Le rachat s'est conclu pour environ 44 milliards de dollars.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel pays a envahi l'Ukraine à grande échelle le 24 février 2022 ?",
+      "choices": [
+        "La Russie",
+        "La Biélorussie",
+        "La Moldavie",
+        "La Pologne"
+      ],
+      "correct": 0,
+      "explication": "La Russie avait déjà annexé la Crimée en 2014.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle souveraine est morte en septembre 2022 après plus de 70 ans de règne ?",
+      "choices": [
+        "Élisabeth II",
+        "Margrethe II du Danemark",
+        "Béatrix des Pays-Bas",
+        "Silvia de Suède"
+      ],
+      "correct": 0,
+      "explication": "Margrethe II a abdiqué en 2024 et Béatrix en 2013.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui est devenu roi du Royaume-Uni en 2022 ?",
+      "choices": [
+        "Charles III",
+        "William V",
+        "George VII",
+        "Édouard IX"
+      ],
+      "correct": 0,
+      "explication": "Son couronnement a eu lieu le 6 mai 2023 à l'abbaye de Westminster.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel pape a démissionné en 2013, une première depuis près de six siècles ?",
+      "choices": [
+        "Benoît XVI",
+        "Jean-Paul II",
+        "François",
+        "Paul VI"
+      ],
+      "correct": 0,
+      "explication": "Le précédent renoncement volontaire était celui de Grégoire XII en 1415.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel pape a été élu en mai 2025 après la mort du pape François ?",
+      "choices": [
+        "Léon XIV",
+        "Jean-Paul III",
+        "Pie XIII",
+        "Benoît XVII"
+      ],
+      "correct": 0,
+      "explication": "Le cardinal américain Robert Francis Prevost est le premier pape né aux États-Unis.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle ville a accueilli les Jeux olympiques d'été de 2016 ?",
+      "choices": [
+        "Rio de Janeiro",
+        "Londres",
+        "Tokyo",
+        "Pékin"
+      ],
+      "correct": 0,
+      "explication": "C'étaient les premiers Jeux organisés en Amérique du Sud.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Pourquoi les Jeux de Tokyo 2020 se sont-ils tenus en 2021 ?",
+      "choices": [
+        "À cause de la pandémie de COVID-19",
+        "À cause d'un séisme",
+        "À cause d'un boycott",
+        "À cause de travaux en retard"
+      ],
+      "correct": 0,
+      "explication": "Ils ont gardé le nom « Tokyo 2020 » et se sont déroulés presque sans public.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel programme d'intelligence artificielle, lancé par OpenAI en novembre 2022, a atteint 100 millions d'utilisateurs en deux mois ?",
+      "choices": [
+        "ChatGPT",
+        "Siri",
+        "Alexa",
+        "Watson"
+      ],
+      "correct": 0,
+      "explication": "Il est construit sur la famille de modèles GPT.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel nom de l'alphabet grec a été donné au variant du SARS-CoV-2 apparu fin 2021, très contagieux ?",
+      "choices": [
+        "Omicron",
+        "Delta",
+        "Alpha",
+        "Lambda"
+      ],
+      "correct": 0,
+      "explication": "L'OMS a choisi ces noms en 2021 pour éviter de stigmatiser des pays ; elle a sauté « Nu » et « Xi ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel virus a provoqué une épidémie meurtrière en Afrique de l'Ouest entre 2014 et 2016 ?",
+      "choices": [
+        "Ebola",
+        "Zika",
+        "H1N1",
+        "Le chikungunya"
+      ],
+      "correct": 0,
+      "explication": "Elle a fait plus de 11 000 morts, surtout en Guinée, au Sierra Leone et au Liberia.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel attentat a frappé la rédaction d'un journal satirique à Paris le 7 janvier 2015 ?",
+      "choices": [
+        "L'attentat contre Charlie Hebdo",
+        "L'attentat du Bataclan",
+        "L'attentat de l'Hyper Cacher",
+        "L'attentat de Nice"
+      ],
+      "correct": 0,
+      "explication": "Le Bataclan a été visé le 13 novembre 2015 et Nice le 14 juillet 2016.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle crise a été déclenchée en 2008 par l'effondrement des prêts immobiliers à risque aux États-Unis ?",
+      "choices": [
+        "La crise des subprimes",
+        "La bulle Internet",
+        "La crise de l'euro",
+        "La crise du pétrole"
+      ],
+      "correct": 0,
+      "explication": "La faillite de Lehman Brothers en septembre 2008 a marqué son point culminant.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel pays a été au centre de la crise de la dette de la zone euro à partir de 2010 ?",
+      "choices": [
+        "La Grèce",
+        "L'Italie",
+        "L'Espagne",
+        "Le Portugal"
+      ],
+      "correct": 0,
+      "explication": "L'Irlande, le Portugal et l'Espagne ont aussi reçu des aides, mais la Grèce a connu trois plans de sauvetage.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle personnalité est devenue en 2017 le plus jeune président de la Ve République ?",
+      "choices": [
+        "Emmanuel Macron",
+        "Nicolas Sarkozy",
+        "François Hollande",
+        "Gabriel Attal"
+      ],
+      "correct": 0,
+      "explication": "Il avait 39 ans ; Gabriel Attal est devenu en 2024 le plus jeune Premier ministre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel président américain a été élu pour un second mandat non consécutif en 2024 ?",
+      "choices": [
+        "Donald Trump",
+        "Joe Biden",
+        "Barack Obama",
+        "George W. Bush"
+      ],
+      "correct": 0,
+      "explication": "Seul Grover Cleveland l'avait fait auparavant, en 1884 et 1892.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle découverte a été annoncée en 2016 par les détecteurs LIGO ?",
+      "choices": [
+        "Les ondes gravitationnelles",
+        "Le boson de Higgs",
+        "Une planète habitable",
+        "La matière noire"
+      ],
+      "correct": 0,
+      "explication": "Elles provenaient de la fusion de deux trous noirs, comme l'avait prédit Einstein.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle première image a été publiée en avril 2019 par l'Event Horizon Telescope ?",
+      "choices": [
+        "Celle d'un trou noir",
+        "Celle d'une exoplanète",
+        "Celle de la matière noire",
+        "Celle du Big Bang"
+      ],
+      "correct": 0,
+      "explication": "Il s'agit du trou noir supermassif de la galaxie M87.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle technique d'édition génétique a valu le prix Nobel de chimie 2020 à Emmanuelle Charpentier et Jennifer Doudna ?",
+      "choices": [
+        "CRISPR-Cas9",
+        "La PCR",
+        "Le séquençage Sanger",
+        "La thérapie par ARN messager"
+      ],
+      "correct": 0,
+      "explication": "Ces « ciseaux génétiques » permettent de modifier l'ADN avec précision.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle technologie de vaccin a été utilisée pour la première fois à grande échelle contre la COVID-19 ?",
+      "choices": [
+        "L'ARN messager",
+        "Le virus atténué",
+        "Le vecteur viral",
+        "La protéine recombinante"
+      ],
+      "correct": 0,
+      "explication": "Katalin Karikó et Drew Weissman ont reçu le prix Nobel de médecine 2023 pour ces travaux.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel pays a réussi à poser une sonde près du pôle Sud de la Lune en août 2023, une première ?",
+      "choices": [
+        "L'Inde",
+        "La Chine",
+        "Le Japon",
+        "Les États-Unis"
+      ],
+      "correct": 0,
+      "explication": "La mission Chandrayaan-3 a fait de l'Inde le quatrième pays à se poser sur la Lune.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quels champions ont allumé ensemble la vasque olympique de Paris 2024 ?",
+      "choices": [
+        "Teddy Riner et Marie-José Pérec",
+        "Zinédine Zidane et Amélie Mauresmo",
+        "Tony Parker et Laure Manaudou",
+        "Kylian Mbappé et Renaud Lavillenie"
+      ],
+      "correct": 0,
+      "explication": "Zidane a été l'un des relayeurs ; la vasque, montgolfière lumineuse, s'élevait au-dessus du jardin des Tuileries.",
+      "niveau": "difficile"
     }
   ]
 }

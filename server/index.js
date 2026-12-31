@@ -6,7 +6,7 @@ const { Server } = require('socket.io');
 const { GameManager } = require('./room');
 const { loadPacks } = require('./content');
 const { registry } = require('./games');
-const { startNextGame, endPartyNow, cancelAutoNextGame } = require('./hub');
+const { startNextGame, endPartyNow, cancelAutoNextGame, resetRoom } = require('./hub');
 const adminRouter = require('./admin');
 const hostAuth = require('./hostAuth');
 const db = require('./db');
@@ -155,6 +155,10 @@ io.on('connection', (socket) => {
     }
     if (action === 'hub:end') {
       endPartyNow(room, io);
+      return;
+    }
+    if (action === 'hub:reset') {
+      safeRun(() => resetRoom(room, io), 'hub:reset');
       return;
     }
     if (action === 'hub:cancelAuto') {

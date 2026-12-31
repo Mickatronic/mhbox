@@ -1008,6 +1008,486 @@
       ],
       "correct": 1,
       "explication": "Lors du Ragnarök, les dieux et les géants s'affrontent et le monde est détruit, avant de renaître."
+    },
+    {
+      "q": "Quel Titan a été condamné à porter la voûte céleste sur ses épaules ?",
+      "choices": [
+        "Atlas",
+        "Prométhée",
+        "Cronos",
+        "Hypérion"
+      ],
+      "correct": 0,
+      "explication": "Prométhée fut enchaîné sur le Caucase, son foie dévoré chaque jour par un aigle.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel héros a tué la Méduse en utilisant un bouclier comme miroir ?",
+      "choices": [
+        "Persée",
+        "Thésée",
+        "Bellérophon",
+        "Jason"
+      ],
+      "correct": 0,
+      "explication": "Du sang de la Méduse naquit Pégase, que Bellérophon chevauchera plus tard.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du cheval ailé né du sang de la Méduse ?",
+      "choices": [
+        "Pégase",
+        "Arion",
+        "Bucéphale",
+        "Sleipnir"
+      ],
+      "correct": 0,
+      "explication": "Sleipnir est le cheval à huit jambes d'Odin ; Bucéphale celui d'Alexandre le Grand.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle princesse a aidé Thésée à sortir du Labyrinthe grâce à un fil ?",
+      "choices": [
+        "Ariane",
+        "Phèdre",
+        "Médée",
+        "Pasiphaé"
+      ],
+      "correct": 0,
+      "explication": "Thésée l'abandonna sur l'île de Naxos ; il épousa ensuite sa sœur Phèdre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui a construit le Labyrinthe de Crète pour le roi Minos ?",
+      "choices": [
+        "Dédale",
+        "Icare",
+        "Héphaïstos",
+        "Talos"
+      ],
+      "correct": 0,
+      "explication": "Dédale et son fils Icare s'en échappèrent avec des ailes de plumes et de cire.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel roi de Phrygie transformait en or tout ce qu'il touchait ?",
+      "choices": [
+        "Midas",
+        "Crésus",
+        "Tantale",
+        "Sisyphe"
+      ],
+      "correct": 0,
+      "explication": "Crésus était un roi de Lydie réputé pour sa fortune, bien réel.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel personnage fut condamné aux Enfers à pousser éternellement un rocher en haut d'une colline ?",
+      "choices": [
+        "Sisyphe",
+        "Tantale",
+        "Ixion",
+        "Prométhée"
+      ],
+      "correct": 0,
+      "explication": "Tantale souffre d'une faim et d'une soif éternelles ; Ixion est attaché à une roue enflammée.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de travaux Héraclès a-t-il dû accomplir ?",
+      "choices": [
+        "12",
+        "7",
+        "10",
+        "9"
+      ],
+      "correct": 0,
+      "explication": "Il les accomplit pour le roi Eurysthée afin d'expier le meurtre de sa famille.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel héros grec n'était vulnérable qu'au talon ?",
+      "choices": [
+        "Achille",
+        "Hector",
+        "Ulysse",
+        "Ajax"
+      ],
+      "correct": 0,
+      "explication": "Sa mère Thétis l'avait plongé dans le Styx en le tenant par le talon.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du chien à trois têtes qui garde les Enfers ?",
+      "choices": [
+        "Cerbère",
+        "Orthos",
+        "Typhon",
+        "Ladon"
+      ],
+      "correct": 0,
+      "explication": "Orthos, à deux têtes, gardait les troupeaux de Géryon ; Ladon gardait les pommes d'or des Hespérides.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel musicien est descendu aux Enfers pour ramener son épouse Eurydice ?",
+      "choices": [
+        "Orphée",
+        "Apollon",
+        "Pan",
+        "Amphion"
+      ],
+      "correct": 0,
+      "explication": "Il la perdit en se retournant pour la regarder avant la sortie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle déesse grecque est née de l'écume de la mer ?",
+      "choices": [
+        "Aphrodite",
+        "Athéna",
+        "Héra",
+        "Artémis"
+      ],
+      "correct": 0,
+      "explication": "Athéna est née tout armée du crâne de Zeus.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel dieu nordique manie le marteau Mjöllnir ?",
+      "choices": [
+        "Thor",
+        "Odin",
+        "Loki",
+        "Tyr"
+      ],
+      "correct": 0,
+      "explication": "Tyr a perdu une main dans la gueule du loup Fenrir.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de l'arbre-monde qui relie les neuf mondes dans la mythologie nordique ?",
+      "choices": [
+        "Yggdrasil",
+        "Valhalla",
+        "Midgard",
+        "Bifröst"
+      ],
+      "correct": 0,
+      "explication": "Bifröst est le pont arc-en-ciel menant à Asgard et Midgard est le monde des hommes.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Comment s'appelle la bataille de la fin du monde dans la mythologie nordique ?",
+      "choices": [
+        "Le Ragnarök",
+        "Le Valhalla",
+        "Le Fimbulvetr",
+        "Le Götterdämmerung"
+      ],
+      "correct": 0,
+      "explication": "Le Fimbulvetr est le grand hiver qui le précède ; « Götterdämmerung » est son nom allemand chez Wagner.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom des guerrières qui conduisent les guerriers morts au Valhalla ?",
+      "choices": [
+        "Les Valkyries",
+        "Les Nornes",
+        "Les Amazones",
+        "Les Dryades"
+      ],
+      "correct": 0,
+      "explication": "Les Nornes tissent le destin des hommes et des dieux.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel dieu égyptien à tête de chacal préside à l'embaumement ?",
+      "choices": [
+        "Anubis",
+        "Horus",
+        "Thot",
+        "Seth"
+      ],
+      "correct": 0,
+      "explication": "Thot a une tête d'ibis et Horus une tête de faucon.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle déesse égyptienne a reconstitué le corps d'Osiris démembré par Seth ?",
+      "choices": [
+        "Isis",
+        "Nephthys",
+        "Hathor",
+        "Bastet"
+      ],
+      "correct": 0,
+      "explication": "Elle conçut ensuite Horus avec Osiris.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel organe du défunt était pesé face à la plume de Maât lors du jugement égyptien ?",
+      "choices": [
+        "Le cœur",
+        "Le cerveau",
+        "Le foie",
+        "L'âme"
+      ],
+      "correct": 0,
+      "explication": "Un cœur plus lourd que la plume était dévoré par Ammit.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel héros sumérien part en quête de l'immortalité dans la plus ancienne épopée connue ?",
+      "choices": [
+        "Gilgamesh",
+        "Enkidu",
+        "Utnapishtim",
+        "Marduk"
+      ],
+      "correct": 0,
+      "explication": "Utnapishtim est le survivant du Déluge qui lui révèle le secret de la plante de jouvence.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel dieu aztèque est représenté sous la forme d'un « serpent à plumes » ?",
+      "choices": [
+        "Quetzalcoatl",
+        "Huitzilopochtli",
+        "Tlaloc",
+        "Tezcatlipoca"
+      ],
+      "correct": 0,
+      "explication": "Huitzilopochtli était le dieu du soleil et de la guerre, Tlaloc celui de la pluie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de l'épée du roi Arthur ?",
+      "choices": [
+        "Excalibur",
+        "Durandal",
+        "Joyeuse",
+        "Balmung"
+      ],
+      "correct": 0,
+      "explication": "Durandal est l'épée de Roland et Joyeuse celle de Charlemagne.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui est la mère de Mordred, selon de nombreuses versions de la légende arthurienne ?",
+      "choices": [
+        "Morgause",
+        "Morgane",
+        "Guenièvre",
+        "Viviane"
+      ],
+      "correct": 0,
+      "explication": "Dans les versions plus tardives, la sœur fautive d'Arthur est parfois Morgane.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle fée a élevé Lancelot dans un royaume sous un lac ?",
+      "choices": [
+        "Viviane, la Dame du Lac",
+        "Morgane",
+        "Mélusine",
+        "Guenièvre"
+      ],
+      "correct": 0,
+      "explication": "Viviane a aussi enfermé Merlin dans une prison invisible.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle fée de légende se transformait chaque samedi en femme-serpent ?",
+      "choices": [
+        "Mélusine",
+        "Morgane",
+        "Viviane",
+        "Iseut"
+      ],
+      "correct": 0,
+      "explication": "La famille de Lusignan la revendiquait comme ancêtre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans la légende de Tristan, quel breuvage lie à jamais Tristan et Iseut ?",
+      "choices": [
+        "Un philtre d'amour",
+        "Une potion d'immortalité",
+        "Un poison",
+        "Un élixir d'oubli"
+      ],
+      "correct": 0,
+      "explication": "Il était destiné à Iseut et au roi Marc, son futur époux.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel personnage mythologique est tombé amoureux de son reflet ?",
+      "choices": [
+        "Narcisse",
+        "Adonis",
+        "Hyacinthe",
+        "Ganymède"
+      ],
+      "correct": 0,
+      "explication": "Il donna son nom à la fleur et au narcissisme.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la nymphe qui ne pouvait que répéter les derniers mots des autres ?",
+      "choices": [
+        "Écho",
+        "Daphné",
+        "Calypso",
+        "Callisto"
+      ],
+      "correct": 0,
+      "explication": "Héra l'avait punie pour l'avoir distraite par ses bavardages.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle nymphe fut transformée en laurier pour échapper à Apollon ?",
+      "choices": [
+        "Daphné",
+        "Syrinx",
+        "Aréthuse",
+        "Io"
+      ],
+      "correct": 0,
+      "explication": "Syrinx fut changée en roseau pour échapper à Pan.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Sur quelle île la nymphe Calypso a-t-elle retenu Ulysse pendant sept ans ?",
+      "choices": [
+        "Ogygie",
+        "Ithaque",
+        "Aiaié",
+        "Schérie"
+      ],
+      "correct": 0,
+      "explication": "Aiaié est l'île de Circé et Schérie celle des Phéaciens.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du chien d'Ulysse, qui le reconnaît à son retour avant de mourir ?",
+      "choices": [
+        "Argos",
+        "Laelaps",
+        "Cerbère",
+        "Orthos"
+      ],
+      "correct": 0,
+      "explication": "Laelaps est un chien qui attrapait toujours sa proie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel héros grec a mené l'expédition des Argonautes pour la Toison d'or ?",
+      "choices": [
+        "Jason",
+        "Héraclès",
+        "Thésée",
+        "Pélée"
+      ],
+      "correct": 0,
+      "explication": "Médée l'aida avant d'être abandonnée par lui à Corinthe.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle créature, mi-femme mi-lion, posait une énigme aux voyageurs près de Thèbes ?",
+      "choices": [
+        "Le Sphinx",
+        "La Chimère",
+        "La Gorgone",
+        "La Harpie"
+      ],
+      "correct": 0,
+      "explication": "Œdipe résolut l'énigme et le Sphinx se jeta du haut de son rocher.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du monstre composé d'un lion, d'une chèvre et d'un serpent, tué par Bellérophon ?",
+      "choices": [
+        "La Chimère",
+        "L'Hydre de Lerne",
+        "Le Minotaure",
+        "Scylla"
+      ],
+      "correct": 0,
+      "explication": "L'Hydre de Lerne, aux têtes repoussantes, a été tuée par Héraclès.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel dieu romain correspond au dieu grec Héphaïstos ?",
+      "choices": [
+        "Vulcain",
+        "Mars",
+        "Mercure",
+        "Saturne"
+      ],
+      "correct": 0,
+      "explication": "Mars correspond à Arès, Mercure à Hermès et Saturne à Cronos.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle louve aurait allaité Romulus et Rémus ?",
+      "choices": [
+        "La Louve capitoline",
+        "Lupa Romana",
+        "Acca Larentia",
+        "Rhéa Silvia"
+      ],
+      "correct": 0,
+      "explication": "Rhéa Silvia est leur mère et Acca Larentia, femme du berger Faustulus, leur mère adoptive.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel créature légendaire écossaise vivrait dans un loch ?",
+      "choices": [
+        "Nessie, le monstre du loch Ness",
+        "Le kelpie de Morar",
+        "Le Bunyip",
+        "Le Kraken"
+      ],
+      "correct": 0,
+      "explication": "Le Bunyip vient d'Australie et le Kraken des légendes scandinaves.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la créature du folklore juif façonnée dans l'argile et animée par un mot sacré ?",
+      "choices": [
+        "Le golem",
+        "Le dibbouk",
+        "Le léviathan",
+        "Le béhémoth"
+      ],
+      "correct": 0,
+      "explication": "La légende la plus connue est celle du rabbin Loew à Prague, au XVIe siècle.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle cité légendaire, décrite par Platon, aurait été engloutie par les flots ?",
+      "choices": [
+        "L'Atlantide",
+        "Ys",
+        "Lyonesse",
+        "El Dorado"
+      ],
+      "correct": 0,
+      "explication": "La ville d'Ys est une cité engloutie de la légende bretonne.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel roi breton, selon la légende, a vu sa ville d'Ys engloutie à cause de sa fille Dahut ?",
+      "choices": [
+        "Gradlon",
+        "Arthur",
+        "Marc",
+        "Nominoë"
+      ],
+      "correct": 0,
+      "explication": "Dahut aurait ouvert les écluses de la ville, sur l'influence du diable.",
+      "niveau": "difficile"
     }
   ]
 }

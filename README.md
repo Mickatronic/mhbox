@@ -42,13 +42,19 @@ L'hôte compose une **playlist de mini-jeux** au lancement, le score est cumulé
   2. **Désignation** d'un joueur (ou d'une équipe) qui propose 3 thèmes parmi le bassin —
      méthode de désignation configurable : au hasard, chacun son tour, le plus faible, ou le
      plus fort.
-  3. Le joueur/l'équipe désigné(e) **choisit 1 des 3 thèmes proposés**, puis **3 questions** de
+  3. Le joueur/l'équipe désigné(e) **choisit 1 des 3 thèmes proposés**, puis **3 questions** (nombre réglable de 1 à 10 au lancement) de
      ce thème sont posées : tout le monde répond, la question et les 4 réponses sont affichées
      au vidéoprojecteur et sur les téléphones. Points selon justesse **et vitesse**.
   4. **Résultats de la manche** affichés sur le vidéoprojecteur et sur l'écran des joueurs
      (classement général, + classement par équipe en mode équipe).
   5. On reboucle à l'étape 2 pour la manche suivante, jusqu'au nombre de manches configuré
      (par défaut : une par joueur).
+
+  **Niveau des questions** (au lancement) : **Difficile** (par défaut : uniquement les
+  questions 🔥, au moins 40 par thème), **Mixte** (tout le paquet) ou **Facile** (questions
+  normales seulement). Si un thème n'a pas assez de questions du niveau choisi, il est
+  complété avec les autres. Dans `/admin`, chaque question a un sélecteur « Normale / 🔥 Difficile »
+  (champ `"niveau": "difficile"` dans les fichiers).
 
   **Pilotage automatique (par défaut)** : une fois lancé, l'hôte n'a plus rien à toucher —
   correction affichée N s (réglable, 10 s par défaut), puis question suivante ; **podium entre
@@ -364,11 +370,16 @@ partent sur les téléphones ; en Time's Up joué sur un seul écran, la carte r
 TV). La TV retient le code et se reconnecte seule après une coupure. En Quiz Duel automatique,
 l'enchaînement vers le jeu suivant est fait par le serveur : la soirée va jusqu'au bout même si
 l'onglet du PC est fermé. Les autres jeux se pilotent toujours depuis le PC.
+L'écran de l'hôte comme celui de la TV se **mettent à l'échelle de la fenêtre** pendant le jeu :
+tout tient à l'écran, sans avoir à faire défiler.
 
 Un bouton **🛑 Terminer la soirée** reste accessible en permanence (coin bas-droit de l'écran
 host) une fois la soirée lancée — il affiche immédiatement le classement final, à n'importe
 quel moment, sans attendre la fin du jeu en cours. Pratique pour arrêter et relancer une
-nouvelle soirée sans redémarrer le serveur.
+nouvelle soirée sans redémarrer le serveur. À l'écran final, **🔁 Nouvelle soirée · même code**
+remet la salle au lobby en gardant le code : les joueurs et la TV restent connectés (scores
+remis à zéro, joueurs déconnectés retirés), et le parcours de lancement repart avec les
+réglages de la soirée précédente.
 
 **Un refresh de la page host (ou une coupure réseau) ne fait plus perdre la partie** :
 l'hôte se reconnecte automatiquement à son salon (token stocké dans le navigateur) et

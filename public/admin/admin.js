@@ -255,6 +255,7 @@ function renderEditor(gameType, file, itemType, name, tags, items, icon) {
     block.innerHTML = `
       <div class="qb-top"><b>Question</b>
         <select class="qb-type" style="width:auto;margin:0 8px">${QUIZ_TYPES.map(([v, l]) => `<option value="${v}">${l}</option>`).join('')}</select>
+        <select class="qb-niveau" style="width:auto;margin:0 8px" title="Niveau de la question"><option value="">Normale</option><option value="difficile" ${q.niveau === 'difficile' ? 'selected' : ''}>🔥 Difficile</option></select>
         <button class="del">✕</button></div>
       ${ratingBadge(file, q.q)}
       <input type="text" class="qb-question" placeholder="Intitulé de la question" value="${escapeAttr(q.q || '')}">
@@ -383,7 +384,7 @@ function renderEditor(gameType, file, itemType, name, tags, items, icon) {
     } else if (itemType === 'quiz') {
       // Blocs sans intitulé ignorés ; le serveur valide le reste et signale les erreurs.
       newItems = [...wrap.children]
-        .map(block => ({ q: block.querySelector('.qb-question').value.trim(), ...block._collect(), explication: block.querySelector('.qb-explication').value.trim() }))
+        .map(block => ({ q: block.querySelector('.qb-question').value.trim(), ...block._collect(), explication: block.querySelector('.qb-explication').value.trim(), niveau: block.querySelector('.qb-niveau').value }))
         .filter(q => q.q);
     }
 

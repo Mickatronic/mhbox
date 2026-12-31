@@ -1166,6 +1166,486 @@
       ],
       "correct": 0,
       "explication": "Fulgence Bienvenüe, ingénieur breton, a dirigé la construction du métro parisien ; une station porte son nom."
+    },
+    {
+      "q": "Quelle femme est souvent considérée comme la première programmeuse de l'histoire, pour ses notes sur la machine analytique ?",
+      "choices": [
+        "Ada Lovelace",
+        "Grace Hopper",
+        "Hedy Lamarr",
+        "Margaret Hamilton"
+      ],
+      "correct": 0,
+      "explication": "Grace Hopper a créé l'un des premiers compilateurs ; Margaret Hamilton a dirigé le logiciel de vol d'Apollo.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel mathématicien britannique a conçu la « machine analytique » au XIXe siècle ?",
+      "choices": [
+        "Charles Babbage",
+        "Alan Turing",
+        "George Boole",
+        "John von Neumann"
+      ],
+      "correct": 0,
+      "explication": "La machine, jamais achevée, préfigurait l'ordinateur programmable.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel mathématicien a contribué à casser le code Enigma pendant la Seconde Guerre mondiale à Bletchley Park ?",
+      "choices": [
+        "Alan Turing",
+        "John von Neumann",
+        "Claude Shannon",
+        "Kurt Gödel"
+      ],
+      "correct": 0,
+      "explication": "Les mathématiciens polonais, dont Marian Rejewski, avaient fait les premières percées dès 1932.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel était le nom du premier ordinateur électronique généraliste, mis en service en 1945 aux États-Unis ?",
+      "choices": [
+        "L'ENIAC",
+        "L'UNIVAC",
+        "Le Colossus",
+        "Le Z3"
+      ],
+      "correct": 0,
+      "explication": "Le Colossus britannique était dédié au décryptage ; le Z3 de Konrad Zuse était électromécanique.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel physicien a inventé le World Wide Web au CERN en 1989 ?",
+      "choices": [
+        "Tim Berners-Lee",
+        "Vinton Cerf",
+        "Robert Cailliau",
+        "Marc Andreessen"
+      ],
+      "correct": 0,
+      "explication": "Vinton Cerf est l'un des pères du protocole TCP/IP ; Andreessen a créé le navigateur Mosaic.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel réseau de l'armée américaine, lancé en 1969, est l'ancêtre d'Internet ?",
+      "choices": [
+        "ARPANET",
+        "MILNET",
+        "NSFNET",
+        "CYCLADES"
+      ],
+      "correct": 0,
+      "explication": "Le réseau français CYCLADES, de Louis Pouzin, a inspiré le principe des datagrammes.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel ingénieur français a conçu le réseau CYCLADES dans les années 1970 ?",
+      "choices": [
+        "Louis Pouzin",
+        "Roland Moreno",
+        "François Gernelle",
+        "Jean-Loup Gailly"
+      ],
+      "correct": 0,
+      "explication": "Roland Moreno a inventé la carte à puce et François Gernelle le micro-ordinateur Micral.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel inventeur français a breveté la carte à puce en 1974 ?",
+      "choices": [
+        "Roland Moreno",
+        "Louis Pouzin",
+        "Michel Ugon",
+        "Philippe Kahn"
+      ],
+      "correct": 0,
+      "explication": "Michel Ugon, chez Bull, a ensuite inventé la carte à microprocesseur.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel micro-ordinateur français de 1973 est considéré comme l'un des premiers micro-ordinateurs commerciaux ?",
+      "choices": [
+        "Le Micral N",
+        "Le Thomson MO5",
+        "L'Amstrad CPC",
+        "Le Minitel"
+      ],
+      "correct": 0,
+      "explication": "Il a été conçu par François Gernelle pour la société R2E.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel terminal télématique français a été déployé massivement à partir de 1982 ?",
+      "choices": [
+        "Le Minitel",
+        "Le Télétel Plus",
+        "Le Bitel",
+        "L'Audiotel"
+      ],
+      "correct": 0,
+      "explication": "Il a été arrêté le 30 juin 2012.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle loi prévoit que le nombre de transistors sur une puce double environ tous les deux ans ?",
+      "choices": [
+        "La loi de Moore",
+        "La loi de Metcalfe",
+        "La loi de Kryder",
+        "La loi d'Amdahl"
+      ],
+      "correct": 0,
+      "explication": "Gordon Moore, cofondateur d'Intel, l'a formulée en 1965 puis révisée en 1975.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du premier microprocesseur commercial, lancé par Intel en 1971 ?",
+      "choices": [
+        "L'Intel 4004",
+        "L'Intel 8086",
+        "L'Intel 8080",
+        "Le Pentium"
+      ],
+      "correct": 0,
+      "explication": "Le 8086, en 1978, a donné son nom à l'architecture x86.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel inventeur a déposé le premier brevet du téléphone en 1876 ?",
+      "choices": [
+        "Alexander Graham Bell",
+        "Antonio Meucci",
+        "Elisha Gray",
+        "Thomas Edison"
+      ],
+      "correct": 0,
+      "explication": "Elisha Gray déposa un dossier le même jour ; Meucci a été reconnu par le Congrès américain en 2002.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel savant italien a réalisé les premières transmissions radio transatlantiques en 1901 ?",
+      "choices": [
+        "Guglielmo Marconi",
+        "Nikola Tesla",
+        "Heinrich Hertz",
+        "Édouard Branly"
+      ],
+      "correct": 0,
+      "explication": "Branly a inventé le cohéreur, détecteur d'ondes, utilisé par Marconi.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel ingénieur serbo-américain a développé le courant alternatif face à Thomas Edison ?",
+      "choices": [
+        "Nikola Tesla",
+        "George Westinghouse",
+        "Michael Faraday",
+        "Werner von Siemens"
+      ],
+      "correct": 0,
+      "explication": "La « guerre des courants » opposa Edison (continu) à Tesla et Westinghouse (alternatif).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel ingénieur français a inventé le premier véhicule automobile à vapeur en 1769 ?",
+      "choices": [
+        "Nicolas-Joseph Cugnot",
+        "Denis Papin",
+        "Étienne Lenoir",
+        "Amédée Bollée"
+      ],
+      "correct": 0,
+      "explication": "Son « fardier » était destiné à tracter des canons ; Lenoir a créé un moteur à explosion en 1860.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quels frères ont réalisé le premier vol habité en montgolfière en 1783 ?",
+      "choices": [
+        "Les frères Montgolfier",
+        "Les frères Wright",
+        "Les frères Lumière",
+        "Les frères Caudron"
+      ],
+      "correct": 0,
+      "explication": "Pilâtre de Rozier et le marquis d'Arlandes ont été les premiers aéronautes, le 21 novembre 1783.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel ingénieur a conçu le premier avion à réaction opérationnel, le Heinkel He 178, en 1939 ?",
+      "choices": [
+        "Hans von Ohain",
+        "Frank Whittle",
+        "Wernher von Braun",
+        "Willy Messerschmitt"
+      ],
+      "correct": 0,
+      "explication": "Frank Whittle avait breveté un turboréacteur en 1930, mais son avion n'a volé qu'en 1941.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel avion de ligne supersonique franco-britannique a volé de 1976 à 2003 ?",
+      "choices": [
+        "Le Concorde",
+        "Le Tupolev Tu-144",
+        "La Caravelle",
+        "Le Mercure"
+      ],
+      "correct": 0,
+      "explication": "Le Tu-144 soviétique a volé le premier, en décembre 1968.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de l'algorithme de recherche qui a fondé le succès de Google ?",
+      "choices": [
+        "PageRank",
+        "MapReduce",
+        "BigTable",
+        "AdWords"
+      ],
+      "correct": 0,
+      "explication": "Il classe les pages selon le nombre et la qualité des liens qui pointent vers elles.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du système de navigation par satellite européen ?",
+      "choices": [
+        "Galileo",
+        "GLONASS",
+        "BeiDou",
+        "GPS"
+      ],
+      "correct": 0,
+      "explication": "GLONASS est russe, BeiDou chinois et le GPS américain.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de satellites minimum un récepteur GPS doit-il capter pour connaître sa position en 3D ?",
+      "choices": [
+        "4",
+        "2",
+        "3",
+        "6"
+      ],
+      "correct": 0,
+      "explication": "Trois suffiraient en théorie, le quatrième corrige l'erreur d'horloge du récepteur.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du langage de programmation créé par Guido van Rossum en 1991 ?",
+      "choices": [
+        "Python",
+        "Ruby",
+        "Perl",
+        "Java"
+      ],
+      "correct": 0,
+      "explication": "Son nom vient des Monty Python, pas du serpent.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel langage de programmation a été créé par Dennis Ritchie aux laboratoires Bell vers 1972 ?",
+      "choices": [
+        "Le C",
+        "Le Pascal",
+        "Le Fortran",
+        "Le COBOL"
+      ],
+      "correct": 0,
+      "explication": "Il a servi à réécrire le système Unix ; Fortran date de 1957 et COBOL de 1959.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du noyau de système d'exploitation créé par Linus Torvalds en 1991 ?",
+      "choices": [
+        "Linux",
+        "Unix",
+        "Minix",
+        "BSD"
+      ],
+      "correct": 0,
+      "explication": "Minix, d'Andrew Tanenbaum, l'a inspiré.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la technique de chiffrement asymétrique publiée en 1977 par Rivest, Shamir et Adleman ?",
+      "choices": [
+        "RSA",
+        "AES",
+        "DES",
+        "SHA"
+      ],
+      "correct": 0,
+      "explication": "AES et DES sont des chiffrements symétriques ; SHA est une famille de fonctions de hachage.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle entreprise a commercialisé la première souris d'ordinateur grand public avec le Lisa puis le Macintosh ?",
+      "choices": [
+        "Apple",
+        "Xerox",
+        "IBM",
+        "Microsoft"
+      ],
+      "correct": 0,
+      "explication": "La souris avait été inventée par Douglas Engelbart dans les années 1960 et perfectionnée au Xerox PARC.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui a inventé la souris d'ordinateur dans les années 1960 ?",
+      "choices": [
+        "Douglas Engelbart",
+        "Steve Jobs",
+        "Alan Kay",
+        "Ivan Sutherland"
+      ],
+      "correct": 0,
+      "explication": "Il l'a présentée en 1968 lors de « la mère de toutes les démos ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du premier satellite artificiel, lancé par l'URSS en 1957 ?",
+      "choices": [
+        "Spoutnik 1",
+        "Vostok 1",
+        "Explorer 1",
+        "Luna 1"
+      ],
+      "correct": 0,
+      "explication": "Explorer 1 a été le premier satellite américain, en 1958.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel matériau, isolé en 2004 à Manchester, est formé d'une seule couche d'atomes de carbone ?",
+      "choices": [
+        "Le graphène",
+        "Le kevlar",
+        "Le nanotube",
+        "Le fullerène"
+      ],
+      "correct": 0,
+      "explication": "Andre Geim et Konstantin Novoselov ont reçu le prix Nobel de physique 2010.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le plus grand accélérateur de particules du monde, situé près de Genève ?",
+      "choices": [
+        "Le Grand Collisionneur de hadrons (LHC)",
+        "Le Tevatron",
+        "Le SLAC",
+        "Le RHIC"
+      ],
+      "correct": 0,
+      "explication": "Son anneau mesure 27 km de circonférence, à environ 100 m sous terre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle unité mesure la quantité d'informations, égale à 8 bits ?",
+      "choices": [
+        "L'octet",
+        "Le baud",
+        "Le hertz",
+        "Le nibble"
+      ],
+      "correct": 0,
+      "explication": "Le nibble (ou quartet) vaut 4 bits ; le baud mesure une rapidité de modulation.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel ingénieur a inventé la dynamo industrielle en 1869 ?",
+      "choices": [
+        "Zénobe Gramme",
+        "Werner von Siemens",
+        "Hippolyte Pixii",
+        "Michael Faraday"
+      ],
+      "correct": 0,
+      "explication": "Pixii avait construit une première génératrice en 1832 à partir des travaux de Faraday.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du projet de réacteur expérimental de fusion nucléaire en construction en Provence ?",
+      "choices": [
+        "ITER",
+        "EPR",
+        "Superphénix",
+        "Tokamak Sud"
+      ],
+      "correct": 0,
+      "explication": "L'EPR est un réacteur de fission ; Superphénix était un surgénérateur arrêté en 1997.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du protocole de chiffrement qui sécurise les sites en « https » ?",
+      "choices": [
+        "TLS",
+        "FTP",
+        "SMTP",
+        "DNS"
+      ],
+      "correct": 0,
+      "explication": "TLS a succédé à SSL ; le DNS traduit les noms de domaine en adresses IP.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel physicien a inventé le transistor avec John Bardeen et Walter Brattain en 1947 ?",
+      "choices": [
+        "William Shockley",
+        "Robert Noyce",
+        "Jack Kilby",
+        "Gordon Moore"
+      ],
+      "correct": 0,
+      "explication": "Kilby et Noyce ont inventé indépendamment le circuit intégré en 1958-1959.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la première machine à calculer mécanique, inventée par Blaise Pascal en 1642 ?",
+      "choices": [
+        "La Pascaline",
+        "La Leibnizienne",
+        "L'Arithmomètre",
+        "La Calculette"
+      ],
+      "correct": 0,
+      "explication": "L'arithmomètre de Thomas de Colmar (1820) a été la première calculatrice produite en série.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel métier à tisser programmable par cartes perforées a été inventé en 1801 ?",
+      "choices": [
+        "Le métier Jacquard",
+        "Le métier de Vaucanson",
+        "La Spinning Jenny",
+        "La mule-jenny"
+      ],
+      "correct": 0,
+      "explication": "Ses cartes perforées ont inspiré Charles Babbage puis les premiers ordinateurs.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle entreprise japonaise a lancé le Walkman en 1979 ?",
+      "choices": [
+        "Sony",
+        "Panasonic",
+        "Toshiba",
+        "Sharp"
+      ],
+      "correct": 0,
+      "explication": "Il a été vendu à plus de 400 millions d'exemplaires toutes versions confondues.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel inventeur a créé le premier enregistrement sonore connu, le phonautographe, en 1857 ?",
+      "choices": [
+        "Édouard-Léon Scott de Martinville",
+        "Thomas Edison",
+        "Charles Cros",
+        "Emile Berliner"
+      ],
+      "correct": 0,
+      "explication": "Edison a inventé le phonographe en 1877, capable de rejouer les sons ; Berliner le gramophone.",
+      "niveau": "difficile"
     }
   ]
 }

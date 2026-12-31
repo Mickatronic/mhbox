@@ -119,8 +119,7 @@ function renderWaiting(msg, emoji) {
 
 socket.on('game:finished', () => renderWaiting('Manche terminée ! Regarde l\'écran pour les scores…', '🏆'));
 socket.on('party:end', ({ scores }) => {
-  clearSession();
-  history.replaceState(null, '', location.pathname);
+  // On garde la session : si l'hôte relance une soirée avec le même code, on y reste.
   const me = scores.find(p => p.id === myId);
   const rank = me ? (me.rank || scores.indexOf(me) + 1) : 0;
   const tied = me && scores.filter(p => p.rank === me.rank).length > 1;
@@ -129,8 +128,14 @@ socket.on('party:end', ({ scores }) => {
     <div class="card">
       <div style="font-size:3rem">${rank === 1 ? '🥇' : rank === 2 ? '🥈' : rank === 3 ? '🥉' : '🎉'}</div>
       <p style="font-size:1.3rem">Tu termines <b>${rank}${rank === 1 ? 'er' : 'ème'}${tied ? ' ex aequo' : ''}</b> avec <b>${me ? me.score : 0}</b> points !</p>
-      <button onclick="location.href = location.pathname" class="secondary">Rejouer</button>
+      <p class="hint">⏳ Reste là : si l'hôte relance une soirée, tu y seras automatiquement.</p>
+      <button onclick="clearSession(); location.href = location.pathname" class="secondary">Quitter</button>
     </div>`;
+});
+
+socket.on('room:reset', () => {
+  document.body.classList.remove('hv-ingame');
+  renderWaiting('Nouvelle soirée ! En attente que l\'hôte lance la partie…', '🔁');
 });
 
 // ============================================================
@@ -432,7 +437,7 @@ function renderQzQuestion(data) {
   app.innerHTML = `
     <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
     <div class="card">
-      <p class="hint">${data.themeIcon || ''} ${data.themeName} — Question ${data.questionIndex + 1}/${data.totalQuestions}${label ? ` · ${label}` : ''}</p>
+      <p class="hint">${data.themeIcon || ''} ${data.themeName} — Question ${data.questionIndex + 1}/${data.totalQuestions}${data.hard ? ' · 🔥' : ''}${label ? ` · ${label}` : ''}</p>
       <div class="prompt-box">${data.question}</div>
       <div id="qzOpts"></div>
     </div>`;

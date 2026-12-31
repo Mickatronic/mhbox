@@ -1138,6 +1138,486 @@
       ],
       "correct": 1,
       "explication": "Emmenée par Michel Platini, auteur de 9 buts, la France gagne l'Euro 1984 : son premier grand titre."
+    },
+    {
+      "q": "Quel traité de 843 partage l'empire carolingien entre les trois petits-fils de Charlemagne ?",
+      "choices": [
+        "Le traité de Verdun",
+        "Le traité de Meerssen",
+        "Le serment de Strasbourg",
+        "Le traité de Saint-Clair-sur-Epte"
+      ],
+      "correct": 0,
+      "explication": "Lothaire, Louis le Germanique et Charles le Chauve se partagent l'empire ; les serments de Strasbourg (842) les avaient précédés.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle bataille de 1214 voit Philippe Auguste vaincre une coalition menée par l'empereur Otton IV ?",
+      "choices": [
+        "Bouvines",
+        "Crécy",
+        "Azincourt",
+        "Poitiers"
+      ],
+      "correct": 0,
+      "explication": "Cette victoire renforce considérablement le pouvoir royal capétien.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel édit d'Henri IV, signé en 1598, accorde la liberté de culte aux protestants ?",
+      "choices": [
+        "L'édit de Nantes",
+        "L'édit de Fontainebleau",
+        "L'édit de Villers-Cotterêts",
+        "La paix d'Amboise"
+      ],
+      "correct": 0,
+      "explication": "Louis XIV le révoque en 1685 par l'édit de Fontainebleau.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle ordonnance de 1539 impose le français dans les actes officiels ?",
+      "choices": [
+        "L'ordonnance de Villers-Cotterêts",
+        "L'ordonnance de Blois",
+        "L'édit de Moulins",
+        "L'ordonnance de Montils-lès-Tours"
+      ],
+      "correct": 0,
+      "explication": "Signée par François Ier, elle impose aussi la tenue des registres de baptêmes par les curés.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel empereur byzantin a fait compiler le célèbre « Code » de droit romain au VIe siècle ?",
+      "choices": [
+        "Justinien",
+        "Constantin",
+        "Théodose II",
+        "Héraclius"
+      ],
+      "correct": 0,
+      "explication": "Le « Corpus juris civilis » a profondément influencé le droit européen, dont le Code civil.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "En quelle année la ville de Constantinople est-elle prise par les Ottomans ?",
+      "choices": [
+        "1453",
+        "1204",
+        "1492",
+        "1389"
+      ],
+      "correct": 0,
+      "explication": "Mehmed II s'en empare le 29 mai 1453 ; en 1204, elle avait été pillée par les croisés.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle dynastie chinoise a fait construire l'essentiel de la Grande Muraille visible aujourd'hui ?",
+      "choices": [
+        "Les Ming",
+        "Les Qin",
+        "Les Han",
+        "Les Tang"
+      ],
+      "correct": 0,
+      "explication": "Les Qin ont relié des murs plus anciens, mais la maçonnerie actuelle date surtout des Ming (1368-1644).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui était le roi de France lors de la bataille d'Azincourt en 1415 ?",
+      "choices": [
+        "Charles VI",
+        "Charles VII",
+        "Jean le Bon",
+        "Louis XI"
+      ],
+      "correct": 0,
+      "explication": "Charles VI, atteint de folie, ne commandait pas l'armée ; la défaite ouvre la voie au traité de Troyes (1420).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel traité de 1648 met fin à la guerre de Trente Ans ?",
+      "choices": [
+        "Les traités de Westphalie",
+        "Le traité des Pyrénées",
+        "Le traité d'Utrecht",
+        "La paix d'Augsbourg"
+      ],
+      "correct": 0,
+      "explication": "On y voit souvent l'origine du système des États souverains en Europe.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel ministre de Louis XIV a fondé la manufacture des Gobelins et la Compagnie des Indes orientales ?",
+      "choices": [
+        "Jean-Baptiste Colbert",
+        "Louvois",
+        "Nicolas Fouquet",
+        "Mazarin"
+      ],
+      "correct": 0,
+      "explication": "Le colbertisme désigne une politique économique mercantiliste et protectionniste.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel épisode de 1572 voit le massacre de milliers de protestants à Paris ?",
+      "choices": [
+        "La Saint-Barthélemy",
+        "La conjuration d'Amboise",
+        "La journée des Barricades",
+        "Le massacre de Wassy"
+      ],
+      "correct": 0,
+      "explication": "Le massacre commence dans la nuit du 23 au 24 août, quelques jours après le mariage d'Henri de Navarre et de Marguerite de Valois.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle loi du 9 décembre 1905 a été portée notamment par Aristide Briand ?",
+      "choices": [
+        "La loi de séparation des Églises et de l'État",
+        "La loi sur les associations",
+        "La loi Ferry sur l'école",
+        "La loi sur les congés payés"
+      ],
+      "correct": 0,
+      "explication": "La loi sur les associations date de 1901 et les lois Ferry de 1881-1882.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Outre la prise de la Bastille, quel événement la loi de 1880 sur la fête nationale du 14 juillet permet-elle aussi de commémorer ?",
+      "choices": [
+        "La fête de la Fédération de 1790",
+        "La prise des Tuileries de 1792",
+        "Le serment du Jeu de paume",
+        "L'abolition des privilèges"
+      ],
+      "correct": 0,
+      "explication": "La loi ne précise pas l'année : la fête de la Fédération, symbole d'union, permettait un consensus plus large.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du coup d'État de Napoléon Bonaparte du 9 novembre 1799 ?",
+      "choices": [
+        "Le 18 Brumaire",
+        "Le 9 Thermidor",
+        "Le 13 Vendémiaire",
+        "Le 2 Décembre"
+      ],
+      "correct": 0,
+      "explication": "Le 9 Thermidor marque la chute de Robespierre ; le 2 décembre 1851 est le coup d'État de Louis-Napoléon.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle bataille de 1805 est surnommée « la bataille des Trois Empereurs » ?",
+      "choices": [
+        "Austerlitz",
+        "Iéna",
+        "Wagram",
+        "Eylau"
+      ],
+      "correct": 0,
+      "explication": "Napoléon y bat les empereurs d'Autriche et de Russie, le 2 décembre 1805.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel congrès réorganise l'Europe après la chute de Napoléon, en 1814-1815 ?",
+      "choices": [
+        "Le congrès de Vienne",
+        "Le congrès de Berlin",
+        "Le congrès d'Aix-la-Chapelle",
+        "Le congrès de Paris"
+      ],
+      "correct": 0,
+      "explication": "Metternich et Talleyrand y jouèrent un rôle majeur ; le congrès de Berlin date de 1878.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle révolution de 1830 renverse Charles X ?",
+      "choices": [
+        "Les Trois Glorieuses",
+        "La révolution de Février",
+        "La Commune",
+        "La Fronde"
+      ],
+      "correct": 0,
+      "explication": "Les 27, 28 et 29 juillet 1830 ; Louis-Philippe devient « roi des Français ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel ministre a fait voter en 1848 l'abolition définitive de l'esclavage dans les colonies françaises ?",
+      "choices": [
+        "Victor Schœlcher",
+        "Alexandre Ledru-Rollin",
+        "Alphonse de Lamartine",
+        "Adolphe Crémieux"
+      ],
+      "correct": 0,
+      "explication": "Schœlcher était sous-secrétaire d'État à la Marine ; le décret date du 27 avril 1848.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle bataille de 1870 voit la capture de Napoléon III par les Prussiens ?",
+      "choices": [
+        "Sedan",
+        "Gravelotte",
+        "Reichshoffen",
+        "Metz"
+      ],
+      "correct": 0,
+      "explication": "La défaite entraîne la proclamation de la République le 4 septembre 1870.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans quelle salle l'Empire allemand est-il proclamé le 18 janvier 1871 ?",
+      "choices": [
+        "La galerie des Glaces de Versailles",
+        "Le Reichstag",
+        "La salle du trône de Potsdam",
+        "La cathédrale de Cologne"
+      ],
+      "correct": 0,
+      "explication": "En 1919, le traité de paix fut signé au même endroit, en symbole de revanche.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel attentat du 28 juin 1914 déclenche la crise menant à la Première Guerre mondiale ?",
+      "choices": [
+        "L'assassinat de François-Ferdinand à Sarajevo",
+        "L'assassinat de Jean Jaurès",
+        "L'assassinat du tsar Nicolas II",
+        "L'attentat de Marseille contre Alexandre Ier"
+      ],
+      "correct": 0,
+      "explication": "Gavrilo Princip tue l'archiduc héritier d'Autriche-Hongrie ; Jaurès est assassiné le 31 juillet 1914.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle bataille de 1916 est la plus longue de la Première Guerre mondiale, avec environ 300 jours de combats ?",
+      "choices": [
+        "Verdun",
+        "La Somme",
+        "Le Chemin des Dames",
+        "La Marne"
+      ],
+      "correct": 0,
+      "explication": "Elle dura de février à décembre 1916 et fit plus de 700 000 victimes, tués, blessés et disparus.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel traité de 1920 démantèle l'Empire ottoman avant d'être remplacé par celui de Lausanne ?",
+      "choices": [
+        "Le traité de Sèvres",
+        "Le traité de Trianon",
+        "Le traité de Saint-Germain",
+        "Le traité de Neuilly"
+      ],
+      "correct": 0,
+      "explication": "Trianon concerne la Hongrie, Saint-Germain l'Autriche et Neuilly la Bulgarie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du plan de débarquement allié en Normandie du 6 juin 1944 ?",
+      "choices": [
+        "Overlord",
+        "Torch",
+        "Barbarossa",
+        "Market Garden"
+      ],
+      "correct": 0,
+      "explication": "Neptune désignait sa phase navale ; Barbarossa est l'invasion allemande de l'URSS en 1941.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel homme d'État a lancé l'appel du 18 juin 1940 sur les ondes de la BBC ?",
+      "choices": [
+        "Charles de Gaulle",
+        "Jean Moulin",
+        "Georges Bidault",
+        "Philippe Leclerc"
+      ],
+      "correct": 0,
+      "explication": "Très peu de Français l'ont entendu en direct ; il n'en existe aucun enregistrement original.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle conférence de février 1945 réunit Roosevelt, Churchill et Staline en Crimée ?",
+      "choices": [
+        "Yalta",
+        "Potsdam",
+        "Téhéran",
+        "Casablanca"
+      ],
+      "correct": 0,
+      "explication": "Potsdam (été 1945) réunit Truman, Staline, Churchill puis Attlee.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel événement de 1962 voit les États-Unis et l'URSS au bord de la guerre nucléaire ?",
+      "choices": [
+        "La crise des missiles de Cuba",
+        "La crise de Berlin",
+        "La guerre de Corée",
+        "Le blocus de Berlin"
+      ],
+      "correct": 0,
+      "explication": "La crise dure treize jours en octobre 1962 ; le blocus de Berlin date de 1948-1949.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quels accords de 1962 mettent fin à la guerre d'Algérie ?",
+      "choices": [
+        "Les accords d'Évian",
+        "Les accords de Genève",
+        "Les accords de Matignon",
+        "Les accords de Lancaster House"
+      ],
+      "correct": 0,
+      "explication": "Les accords de Genève de 1954 avaient mis fin à la guerre d'Indochine.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel pharaon a tenté d'imposer le culte unique du dieu Aton ?",
+      "choices": [
+        "Akhénaton",
+        "Toutânkhamon",
+        "Ramsès II",
+        "Khéphren"
+      ],
+      "correct": 0,
+      "explication": "Il fonda une nouvelle capitale, Akhetaton (Amarna) ; son fils Toutânkhamon revint au culte d'Amon.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle cité grecque a remporté la bataille de Marathon contre les Perses en 490 av. J.-C. ?",
+      "choices": [
+        "Athènes",
+        "Sparte",
+        "Thèbes",
+        "Corinthe"
+      ],
+      "correct": 0,
+      "explication": "Les Spartiates, retenus par une fête religieuse, arrivèrent après la bataille.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel général carthaginois a franchi les Alpes avec des éléphants en 218 av. J.-C. ?",
+      "choices": [
+        "Hannibal",
+        "Hamilcar",
+        "Hasdrubal",
+        "Scipion"
+      ],
+      "correct": 0,
+      "explication": "Il remporta notamment la bataille de Cannes en 216 av. J.-C. avant d'être battu à Zama par Scipion.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "En quelle année Jules César est-il assassiné ?",
+      "choices": [
+        "44 av. J.-C.",
+        "27 av. J.-C.",
+        "52 av. J.-C.",
+        "31 av. J.-C."
+      ],
+      "correct": 0,
+      "explication": "Assassiné aux ides de mars ; 27 av. J.-C. marque le début du règne d'Auguste et 52 av. J.-C. la bataille d'Alésia.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel roi franc a été baptisé à Reims, vers 496-499, par l'évêque Remi ?",
+      "choices": [
+        "Clovis",
+        "Pépin le Bref",
+        "Mérovée",
+        "Dagobert"
+      ],
+      "correct": 0,
+      "explication": "Ce baptême scelle l'alliance entre les Francs et l'Église catholique.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle reine d'Angleterre a régné de 1558 à 1603 et vaincu l'Invincible Armada ?",
+      "choices": [
+        "Élisabeth Ire",
+        "Marie Tudor",
+        "Marie Stuart",
+        "Anne"
+      ],
+      "correct": 0,
+      "explication": "L'Armada espagnole de Philippe II fut défaite en 1588.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel navigateur portugais a été le premier à atteindre l'Inde par la mer en contournant l'Afrique, en 1498 ?",
+      "choices": [
+        "Vasco de Gama",
+        "Bartolomeu Dias",
+        "Pedro Álvares Cabral",
+        "Fernand de Magellan"
+      ],
+      "correct": 0,
+      "explication": "Dias avait franchi le cap de Bonne-Espérance dix ans plus tôt ; Cabral atteignit le Brésil en 1500.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel empire précolombien avait pour capitale Tenochtitlan ?",
+      "choices": [
+        "L'Empire aztèque",
+        "L'Empire inca",
+        "La civilisation maya",
+        "L'Empire olmèque"
+      ],
+      "correct": 0,
+      "explication": "Tenochtitlan, bâtie sur un lac, se trouvait sur le site de l'actuelle Mexico.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle révolution de 1917 porte les bolcheviks au pouvoir en Russie ?",
+      "choices": [
+        "La révolution d'Octobre",
+        "La révolution de Février",
+        "La révolution de 1905",
+        "La révolution de Velours"
+      ],
+      "correct": 0,
+      "explication": "Elle eut lieu en novembre selon notre calendrier, la Russie utilisant encore le calendrier julien.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel traité de 1957 institue la Communauté économique européenne ?",
+      "choices": [
+        "Le traité de Rome",
+        "Le traité de Paris",
+        "Le traité de Maastricht",
+        "Le traité de Lisbonne"
+      ],
+      "correct": 0,
+      "explication": "Le traité de Paris (1951) créait la CECA ; Maastricht (1992) l'Union européenne.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel mur est tombé dans la nuit du 9 au 10 novembre 1989 ?",
+      "choices": [
+        "Le mur de Berlin",
+        "Le mur de Nicosie",
+        "Le mur d'Hadrien",
+        "Le mur de Belfast"
+      ],
+      "correct": 0,
+      "explication": "Construit en 1961, il séparait Berlin-Ouest de Berlin-Est et de la RDA.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel président sud-africain a mis fin à l'apartheid avec Nelson Mandela, prix Nobel de la paix 1993 avec lui ?",
+      "choices": [
+        "Frederik de Klerk",
+        "Pieter Willem Botha",
+        "Thabo Mbeki",
+        "Jacob Zuma"
+      ],
+      "correct": 0,
+      "explication": "De Klerk libéra Mandela en 1990 ; les premières élections multiraciales eurent lieu en 1994.",
+      "niveau": "difficile"
     }
   ]
 }

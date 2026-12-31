@@ -170,6 +170,486 @@
       ],
       "correct": 0,
       "explication": "On réunit les six membres d'une famille : le grand-père, la grand-mère, le père, la mère, le fils et la fille."
+    },
+    {
+      "q": "Aux échecs, comment s'appelle le coup spécial où un pion capture un pion adverse qui vient d'avancer de deux cases ?",
+      "choices": [
+        "La prise en passant",
+        "Le roque",
+        "La promotion",
+        "Le pat"
+      ],
+      "correct": 0,
+      "explication": "Elle doit être jouée immédiatement, sinon le droit est perdu.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Aux échecs, quelle situation donne match nul quand le joueur au trait n'a aucun coup légal sans être en échec ?",
+      "choices": [
+        "Le pat",
+        "Le mat",
+        "La nulle par répétition",
+        "Le zugzwang"
+      ],
+      "correct": 0,
+      "explication": "Le zugzwang désigne l'obligation de jouer un coup qui affaiblit sa position.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel joueur a été le premier champion du monde d'échecs officiel, en 1886 ?",
+      "choices": [
+        "Wilhelm Steinitz",
+        "Emanuel Lasker",
+        "José Raúl Capablanca",
+        "Paul Morphy"
+      ],
+      "correct": 0,
+      "explication": "Lasker lui succéda en 1894 et garda le titre 27 ans, un record.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel ordinateur d'IBM a battu le champion du monde Garry Kasparov en 1997 ?",
+      "choices": [
+        "Deep Blue",
+        "Watson",
+        "AlphaZero",
+        "Stockfish"
+      ],
+      "correct": 0,
+      "explication": "AlphaZero, de DeepMind, a appris les échecs seul en 2017 ; Stockfish est un moteur libre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel programme de DeepMind a battu le champion de go Lee Sedol en 2016 ?",
+      "choices": [
+        "AlphaGo",
+        "Deep Blue",
+        "Leela Zero",
+        "Watson"
+      ],
+      "correct": 0,
+      "explication": "Le go était considéré comme bien plus difficile à maîtriser pour une machine que les échecs.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de pierres compte le plateau du jeu de go standard au départ ?",
+      "choices": [
+        "Aucune : le plateau est vide",
+        "19",
+        "361",
+        "181"
+      ],
+      "correct": 0,
+      "explication": "Le goban de 19 × 19 lignes offre 361 intersections ; les pierres sont posées au fil de la partie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans quel pays est né le jeu de go ?",
+      "choices": [
+        "La Chine",
+        "Le Japon",
+        "La Corée",
+        "Le Vietnam"
+      ],
+      "correct": 0,
+      "explication": "Appelé weiqi en chinois et baduk en coréen, il a plus de 2 500 ans.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de cases compte le parcours d'un plateau de Monopoly classique ?",
+      "choices": [
+        "40",
+        "36",
+        "44",
+        "48"
+      ],
+      "correct": 0,
+      "explication": "Il comprend 22 terrains, 4 gares, 2 compagnies et des cases spéciales.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui a déposé le brevet du jeu « The Landlord's Game » en 1904, ancêtre du Monopoly ?",
+      "choices": [
+        "Elizabeth Magie",
+        "Charles Darrow",
+        "Parker Brothers",
+        "Clarence Darrow"
+      ],
+      "correct": 0,
+      "explication": "Elle voulait dénoncer les méfaits des monopoles fonciers ; Darrow a revendu sa version à Parker Brothers en 1935.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel mathématicien hongrois a inventé un célèbre casse-tête en forme de cube en 1974 ?",
+      "choices": [
+        "Ernő Rubik",
+        "Paul Erdős",
+        "John von Neumann",
+        "Ferenc Molnár"
+      ],
+      "correct": 0,
+      "explication": "Rubik était professeur d'architecture ; il lui fallut environ un mois pour résoudre son propre cube.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de combinaisons possède environ un Rubik's Cube 3 × 3 ?",
+      "choices": [
+        "Environ 43 milliards de milliards",
+        "Environ 43 millions",
+        "Environ 4 300 milliards",
+        "Environ 4,3 milliards"
+      ],
+      "correct": 0,
+      "explication": "Précisément 43 252 003 274 489 856 000 positions.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le « nombre de Dieu », nombre maximal de mouvements nécessaires pour résoudre n'importe quel Rubik's Cube ?",
+      "choices": [
+        "20",
+        "14",
+        "26",
+        "52"
+      ],
+      "correct": 0,
+      "explication": "Démontré en 2010 grâce à des calculs informatiques massifs offerts par Google.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu de stratégie allemand de 1995, de Klaus Teuber, a popularisé les jeux de société modernes ?",
+      "choices": [
+        "Les Colons de Catane",
+        "Carcassonne",
+        "Les Aventuriers du rail",
+        "Puerto Rico"
+      ],
+      "correct": 0,
+      "explication": "Carcassonne date de 2000 et Les Aventuriers du rail de 2004.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le prix allemand le plus prestigieux pour les jeux de société ?",
+      "choices": [
+        "Le Spiel des Jahres",
+        "L'As d'or",
+        "Le Tric Trac d'or",
+        "Le Golden Geek"
+      ],
+      "correct": 0,
+      "explication": "L'As d'or est remis au festival international des jeux de Cannes.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans quelle ville se tient chaque année le Festival international des jeux, qui remet l'As d'or ?",
+      "choices": [
+        "Cannes",
+        "Essen",
+        "Paris",
+        "Lyon"
+      ],
+      "correct": 0,
+      "explication": "Essen accueille le Spiel, plus grand salon de jeux de société au monde.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Au Scrabble anglais, quelle lettre a la valeur la plus élevée avec la lettre Q ?",
+      "choices": [
+        "Z",
+        "X",
+        "K",
+        "J"
+      ],
+      "correct": 0,
+      "explication": "Q et Z valent 10 points en anglais ; en français, K, W, X, Y et Z valent 10 points.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Au Scrabble, combien de points rapporte un « scrabble », c'est-à-dire la pose des sept lettres ?",
+      "choices": [
+        "50 points de bonus",
+        "100 points de bonus",
+        "25 points de bonus",
+        "Le double du mot"
+      ],
+      "correct": 0,
+      "explication": "Ce bonus de 50 points s'ajoute à la valeur du mot.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu de cartes traditionnel français se joue avec un « chien » et des « bouts » ?",
+      "choices": [
+        "Le tarot",
+        "La belote",
+        "Le piquet",
+        "La manille"
+      ],
+      "correct": 0,
+      "explication": "Les trois bouts sont le petit, le 21 et l'excuse.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "À la belote, comment s'appelle l'annonce du roi et de la dame d'atout ?",
+      "choices": [
+        "La belote-rebelote",
+        "Le carré",
+        "La tierce",
+        "Le capot"
+      ],
+      "correct": 0,
+      "explication": "Le capot consiste à remporter tous les plis d'une donne.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu de déduction policière de 1949 se joue avec un manoir, six suspects et six armes ?",
+      "choices": [
+        "Cluedo",
+        "Mystères de Pékin",
+        "Sherlock Holmes détective conseil",
+        "Scotland Yard"
+      ],
+      "correct": 0,
+      "explication": "Il a été inventé par l'Anglais Anthony Pratt ; il s'appelle « Clue » en Amérique du Nord.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu de société japonais oppose deux armées dont les pièces capturées peuvent être réutilisées ?",
+      "choices": [
+        "Le shōgi",
+        "Le go",
+        "Le mahjong",
+        "Le xiangqi"
+      ],
+      "correct": 0,
+      "explication": "Le xiangqi est le jeu d'échecs chinois, qui se joue sur les intersections.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu chinois se joue avec 144 tuiles ?",
+      "choices": [
+        "Le mahjong",
+        "Le domino chinois",
+        "Le pai gow",
+        "Le xiangqi"
+      ],
+      "correct": 0,
+      "explication": "Il compte des familles (bambous, cercles, caractères), des vents, des dragons, des fleurs et des saisons.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle grille logique de 9 × 9 a été popularisée au Japon par l'éditeur Nikoli dans les années 1980 ?",
+      "choices": [
+        "Le sudoku",
+        "Le kakuro",
+        "Le picross",
+        "Le hashi"
+      ],
+      "correct": 0,
+      "explication": "Il dérive du « Number Place » américain publié dès 1979 par Dell Magazines.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel casse-tête consiste à déplacer une pile de disques d'un piquet à un autre sans poser un grand disque sur un petit ?",
+      "choices": [
+        "Les tours de Hanoï",
+        "Le taquin",
+        "Le tangram",
+        "Le solitaire"
+      ],
+      "correct": 0,
+      "explication": "Inventé par le mathématicien Édouard Lucas en 1883 ; avec n disques, il faut 2ⁿ - 1 déplacements.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de pièces compose un tangram ?",
+      "choices": [
+        "7",
+        "5",
+        "9",
+        "12"
+      ],
+      "correct": 0,
+      "explication": "Cinq triangles, un carré et un parallélogramme permettent de former des milliers de figures.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu à 15 pièces glissantes a provoqué un engouement mondial vers 1880 ?",
+      "choices": [
+        "Le taquin",
+        "Le solitaire",
+        "Le Rubik's Cube",
+        "Le casse-tête chinois"
+      ],
+      "correct": 0,
+      "explication": "Sam Loyd prétendait l'avoir inventé et offrait une prime pour une position impossible à résoudre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu de lettres télévisé français oppose deux candidats sur « Le mot le plus long » et « Le compte est bon » ?",
+      "choices": [
+        "Des chiffres et des lettres",
+        "Motus",
+        "Questions pour un champion",
+        "Pyramide"
+      ],
+      "correct": 0,
+      "explication": "L'émission a été créée en 1965 par Armand Jammot ; elle est restée à l'antenne jusqu'en 2024.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de dames chaque joueur possède-t-il au départ aux dames internationales ?",
+      "choices": [
+        "20",
+        "12",
+        "16",
+        "15"
+      ],
+      "correct": 0,
+      "explication": "Le damier de 100 cases est utilisé en France ; les dames anglaises se jouent avec 12 pions sur 64 cases.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Au jeu d'échecs, quelle est la seule pièce qui peut sauter par-dessus les autres ?",
+      "choices": [
+        "Le cavalier",
+        "Le fou",
+        "La tour",
+        "Le roi"
+      ],
+      "correct": 0,
+      "explication": "Le roque permet toutefois au roi et à la tour de se croiser en un seul coup.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu de rôle, créé en 1974 par Gary Gygax et Dave Arneson, a fondé le genre ?",
+      "choices": [
+        "Donjons et Dragons",
+        "L'Appel de Cthulhu",
+        "Warhammer",
+        "Rêve de dragon"
+      ],
+      "correct": 0,
+      "explication": "« L'Appel de Cthulhu » date de 1981 et s'inspire de Lovecraft.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu de cartes à collectionner, créé par Richard Garfield en 1993, met en scène des sorciers ?",
+      "choices": [
+        "Magic : l'Assemblée",
+        "Pokémon JCC",
+        "Yu-Gi-Oh!",
+        "Hearthstone"
+      ],
+      "correct": 0,
+      "explication": "Hearthstone est un jeu vidéo de Blizzard, sorti en 2014.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel joueur norvégien a été champion du monde d'échecs de 2013 à 2023 ?",
+      "choices": [
+        "Magnus Carlsen",
+        "Viswanathan Anand",
+        "Fabiano Caruana",
+        "Ding Liren"
+      ],
+      "correct": 0,
+      "explication": "Carlsen a renoncé à défendre son titre en 2023 ; Ding Liren l'a remporté puis Gukesh en 2024.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeune Indien est devenu le plus jeune champion du monde d'échecs, en 2024 ?",
+      "choices": [
+        "Gukesh Dommaraju",
+        "Praggnanandhaa",
+        "Arjun Erigaisi",
+        "Viswanathan Anand"
+      ],
+      "correct": 0,
+      "explication": "Il a battu Ding Liren à 18 ans, battant le record de Garry Kasparov.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de l'ouverture d'échecs commençant par 1.e4 c5 ?",
+      "choices": [
+        "La défense sicilienne",
+        "La défense française",
+        "Le gambit dame",
+        "La partie espagnole"
+      ],
+      "correct": 0,
+      "explication": "La française commence par 1.e4 e6 et l'espagnole par 1.e4 e5 2.Cf3 Cc6 3.Fb5.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu de société de dés de Milton Bradley consiste à réaliser des combinaisons comme le full ou la grande suite ?",
+      "choices": [
+        "Le Yahtzee",
+        "Le 421",
+        "Le Perudo",
+        "Le Zanzibar"
+      ],
+      "correct": 0,
+      "explication": "Le Perudo est un jeu de bluff d'origine sud-américaine.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu de bluff consiste à annoncer des enchères sur l'ensemble des dés cachés sous des gobelets ?",
+      "choices": [
+        "Le Perudo",
+        "Le Yams",
+        "Le 421",
+        "Le Backgammon"
+      ],
+      "correct": 0,
+      "explication": "Il est aussi appelé « dés menteurs » ; il apparaît dans « Pirates des Caraïbes 2 ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de dames chaque joueur a-t-il au backgammon ?",
+      "choices": [
+        "15",
+        "12",
+        "16",
+        "20"
+      ],
+      "correct": 0,
+      "explication": "Le plateau compte 24 flèches et le jeu se joue avec deux dés et un videau.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du célèbre problème mathématique consistant à placer 8 dames sur un échiquier sans qu'elles se menacent ?",
+      "choices": [
+        "Le problème des huit dames",
+        "Le problème du cavalier",
+        "Le problème des ponts de Königsberg",
+        "Le problème de Monty Hall"
+      ],
+      "correct": 0,
+      "explication": "Il admet 92 solutions, dont 12 essentiellement différentes.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui a résolu en 1736 le problème des sept ponts de Königsberg, fondant la théorie des graphes ?",
+      "choices": [
+        "Leonhard Euler",
+        "Carl Friedrich Gauss",
+        "Blaise Pascal",
+        "Pierre de Fermat"
+      ],
+      "correct": 0,
+      "explication": "Il a montré qu'il était impossible de traverser chaque pont une seule fois.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu coopératif de 2008, de Matt Leacock, consiste à endiguer des épidémies mondiales ?",
+      "choices": [
+        "Pandemic",
+        "L'Île interdite",
+        "Hanabi",
+        "Les Chevaliers de la Table ronde"
+      ],
+      "correct": 0,
+      "explication": "Matt Leacock a aussi créé « L'Île interdite » en 2010.",
+      "niveau": "difficile"
     }
   ]
 }

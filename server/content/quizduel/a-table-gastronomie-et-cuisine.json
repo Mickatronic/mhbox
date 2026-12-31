@@ -1164,6 +1164,486 @@
       ],
       "correct": 3,
       "explication": "Popeye avale ses épinards en boîte pour devenir surpuissant ; le dessin animé a dopé les ventes aux États-Unis."
+    },
+    {
+      "q": "Quelle sauce mère de la cuisine française est à base de roux blanc et de lait ?",
+      "choices": [
+        "La béchamel",
+        "Le velouté",
+        "La sauce espagnole",
+        "La sauce hollandaise"
+      ],
+      "correct": 0,
+      "explication": "Escoffier classait cinq sauces mères : béchamel, velouté, espagnole, tomate et hollandaise.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel chef a codifié la cuisine française dans « Le Guide culinaire » publié en 1903 ?",
+      "choices": [
+        "Auguste Escoffier",
+        "Marie-Antoine Carême",
+        "Fernand Point",
+        "Paul Bocuse"
+      ],
+      "correct": 0,
+      "explication": "Escoffier a aussi organisé les cuisines en « brigades », encore utilisées aujourd'hui.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans quelles caves naturelles le roquefort doit-il être affiné ?",
+      "choices": [
+        "Celles de Roquefort-sur-Soulzon",
+        "Celles de Saint-Flour",
+        "Celles d'Ambert",
+        "Celles de Millau"
+      ],
+      "correct": 0,
+      "explication": "Il est fabriqué au lait cru de brebis et ensemencé avec Penicillium roqueforti, puis affiné dans les caves du Combalou.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle épice, la plus chère du monde au poids, provient des stigmates d'une fleur ?",
+      "choices": [
+        "Le safran",
+        "La vanille",
+        "La cardamome",
+        "La fève tonka"
+      ],
+      "correct": 0,
+      "explication": "Il faut environ 150 000 fleurs de Crocus sativus pour obtenir un kilo de safran.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle réaction chimique explique le brunissement et les arômes d'une viande saisie ?",
+      "choices": [
+        "La réaction de Maillard",
+        "La caramélisation",
+        "La fermentation",
+        "La saponification"
+      ],
+      "correct": 0,
+      "explication": "Elle se produit entre sucres et acides aminés ; la caramélisation, elle, ne concerne que les sucres.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel terme désigne la découpe des légumes en très petits dés de 1 à 2 mm ?",
+      "choices": [
+        "La brunoise",
+        "La julienne",
+        "La mirepoix",
+        "La chiffonnade"
+      ],
+      "correct": 0,
+      "explication": "La julienne est en fins bâtonnets, la mirepoix en gros dés et la chiffonnade en lanières de feuilles.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel vin effervescent italien est principalement produit avec le cépage glera ?",
+      "choices": [
+        "Le prosecco",
+        "Le lambrusco",
+        "L'asti spumante",
+        "Le franciacorta"
+      ],
+      "correct": 0,
+      "explication": "Le prosecco est surtout élaboré en cuve close (méthode Charmat), contrairement au champagne.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans quelle préfecture japonaise doivent naître et être élevés les bovins pour l'appellation « bœuf de Kobe » ?",
+      "choices": [
+        "Hyōgo",
+        "Hokkaidō",
+        "Okinawa",
+        "Miyazaki"
+      ],
+      "correct": 0,
+      "explication": "Kobe est la capitale de Hyōgo ; l'appellation exige des bovins de lignée Tajima.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qu'est-ce qui distingue un roux blanc, un roux blond et un roux brun ?",
+      "choices": [
+        "Son temps de cuisson",
+        "La matière grasse utilisée",
+        "Le type de farine",
+        "L'ajout de lait"
+      ],
+      "correct": 0,
+      "explication": "Le mélange beurre-farine est simplement cuit plus ou moins longtemps.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel champignon parasite du seigle a provoqué au Moyen Âge le « mal des ardents » ?",
+      "choices": [
+        "L'ergot",
+        "La truffe",
+        "Le mildiou",
+        "L'oïdium"
+      ],
+      "correct": 0,
+      "explication": "L'ergot contient des alcaloïdes proches du LSD, qui provoquaient gangrènes et hallucinations.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel plat provençal porte un nom qui signifie « quand ça bout, tu baisses » ?",
+      "choices": [
+        "La bouillabaisse",
+        "La bourride",
+        "La ratatouille",
+        "Le pistou"
+      ],
+      "correct": 0,
+      "explication": "De l'occitan « bolh » (bout) et « abaissa » (abaisse) : on baisse le feu dès l'ébullition.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle appellation désigne les huîtres creuses affinées quelques semaines en claires à Marennes-Oléron ?",
+      "choices": [
+        "Fines de claire",
+        "Belons",
+        "Pieds de cheval",
+        "Spéciales Gillardeau"
+      ],
+      "correct": 0,
+      "explication": "La belon est une huître plate de Bretagne ; Gillardeau est une maison d'ostréiculteurs.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel cocktail est composé de gin, de vermouth rouge et de Campari à parts égales ?",
+      "choices": [
+        "Le negroni",
+        "Le spritz",
+        "L'americano",
+        "Le manhattan"
+      ],
+      "correct": 0,
+      "explication": "L'americano remplace le gin par de l'eau gazeuse ; le manhattan est à base de whisky.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom japonais de la cinquième saveur, liée au glutamate ?",
+      "choices": [
+        "Umami",
+        "Kokumi",
+        "Wasabi",
+        "Dashi"
+      ],
+      "correct": 0,
+      "explication": "Le mot a été proposé en 1908 par le chimiste Kikunae Ikeda.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans quelle commune de Sologne serait née la tarte Tatin ?",
+      "choices": [
+        "Lamotte-Beuvron",
+        "Tours",
+        "Orléans",
+        "Blois"
+      ],
+      "correct": 0,
+      "explication": "Les sœurs Tatin y tenaient un hôtel face à la gare, à la fin du XIXe siècle.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle eau-de-vie de vin, vieillie en fût, est produite dans le Gers et les Landes ?",
+      "choices": [
+        "L'armagnac",
+        "Le cognac",
+        "Le calvados",
+        "Le marc de Bourgogne"
+      ],
+      "correct": 0,
+      "explication": "Le cognac vient des Charentes et le calvados est distillé à partir de cidre normand.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel cépage blanc est le seul autorisé pour le chablis ?",
+      "choices": [
+        "Le chardonnay",
+        "Le sauvignon",
+        "Le chenin",
+        "L'aligoté"
+      ],
+      "correct": 0,
+      "explication": "Le sauvignon domine à Sancerre, le chenin à Vouvray ; l'aligoté sert au bourgogne aligoté.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel poisson est traditionnellement utilisé pour la brandade de Nîmes ?",
+      "choices": [
+        "La morue",
+        "Le maquereau",
+        "Le merlu",
+        "Le lieu noir"
+      ],
+      "correct": 0,
+      "explication": "La morue dessalée est émulsionnée avec de l'huile d'olive, souvent du lait et de l'ail.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel piment a détenu le record Guinness du plus fort du monde de 2013 à 2023 ?",
+      "choices": [
+        "Le Carolina Reaper",
+        "Le Bhut Jolokia",
+        "Le Habanero",
+        "Le Trinidad Scorpion"
+      ],
+      "correct": 0,
+      "explication": "Il dépasse en moyenne 1,6 million d'unités Scoville ; le Pepper X l'a détrôné en 2023.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle famille de chefs a gardé trois étoiles Michelin à Collonges-au-Mont-d'Or de 1965 à 2020 ?",
+      "choices": [
+        "Bocuse",
+        "Troisgros",
+        "Haeberlin",
+        "Pic"
+      ],
+      "correct": 0,
+      "explication": "L'Auberge du Pont de Collonges a perdu sa troisième étoile en 2020, deux ans après la mort de Paul Bocuse.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "De quel pays la feta est-elle une appellation protégée dans l'Union européenne ?",
+      "choices": [
+        "La Grèce",
+        "La Turquie",
+        "Chypre",
+        "La Bulgarie"
+      ],
+      "correct": 0,
+      "explication": "Depuis 2002, seul un fromage grec de brebis (avec au plus 30 % de chèvre) peut s'appeler feta dans l'UE.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle pâte, à la fois levée et tourée au beurre, sert à faire les croissants ?",
+      "choices": [
+        "La pâte levée feuilletée",
+        "La pâte brisée",
+        "La pâte sablée",
+        "La pâte à choux"
+      ],
+      "correct": 0,
+      "explication": "La pâte feuilletée classique, elle, ne contient pas de levure.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle variété de riz est traditionnellement utilisée pour le risotto ?",
+      "choices": [
+        "L'arborio",
+        "Le basmati",
+        "Le thaï jasmin",
+        "Le riz rouge de Camargue"
+      ],
+      "correct": 0,
+      "explication": "L'arborio, le carnaroli et le vialone nano libèrent l'amidon qui donne le crémeux.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Comment s'appelle la natte en bambou qui sert à rouler les makis ?",
+      "choices": [
+        "Le makisu",
+        "Le hangiri",
+        "Le shamoji",
+        "Le donabe"
+      ],
+      "correct": 0,
+      "explication": "Le hangiri est le baquet à riz, le shamoji la spatule et le donabe une marmite en terre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle pâtisserie viennoise est faite d'une pâte étirée très finement enroulée autour de pommes ?",
+      "choices": [
+        "Le strudel",
+        "La sachertorte",
+        "Le kouglof",
+        "La linzertorte"
+      ],
+      "correct": 0,
+      "explication": "La sachertorte est un gâteau au chocolat et à l'abricot créé à Vienne en 1832.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qu'est-ce qui donne sa couleur noire au « risotto al nero » ?",
+      "choices": [
+        "L'encre de seiche",
+        "La truffe noire",
+        "Le charbon végétal",
+        "Le riz vénéré"
+      ],
+      "correct": 0,
+      "explication": "L'encre de seiche ou de calamar colore aussi les pâtes « nere ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Comment appelle-t-on le sucre cuit au-delà de 160 °C environ, qui devient brun ?",
+      "choices": [
+        "Le caramel",
+        "Le grand boulé",
+        "Le petit cassé",
+        "Le filet"
+      ],
+      "correct": 0,
+      "explication": "Le filet, le boulé et le cassé sont des stades atteints avant le caramel.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel fromage italien AOP n'est fabriqué que dans les provinces de Parme, Reggio d'Émilie, Modène, Bologne (en partie) et Mantoue (en partie) ?",
+      "choices": [
+        "Le parmigiano reggiano",
+        "Le grana padano",
+        "Le pecorino romano",
+        "L'asiago"
+      ],
+      "correct": 0,
+      "explication": "Il est affiné au minimum 12 mois ; le grana padano a une zone de production bien plus vaste.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel alcool mexicain doit être distillé à partir d'agave bleu, principalement dans l'État de Jalisco ?",
+      "choices": [
+        "La tequila",
+        "Le mezcal",
+        "Le pulque",
+        "Le pisco"
+      ],
+      "correct": 0,
+      "explication": "Le mezcal peut venir d'autres agaves ; le pulque est fermenté, non distillé ; le pisco est péruvien ou chilien.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle sauce émulsionnée contient jaunes d'œufs, beurre, estragon et réduction d'échalote au vinaigre ?",
+      "choices": [
+        "La béarnaise",
+        "La hollandaise",
+        "La mousseline",
+        "La gribiche"
+      ],
+      "correct": 0,
+      "explication": "La hollandaise n'a pas d'estragon ; la mousseline est une hollandaise allégée de crème fouettée.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "En Hongrie, comment s'appelle le ragoût épais au paprika que l'on nomme souvent « goulash » en France ?",
+      "choices": [
+        "Le pörkölt",
+        "Le gulyás",
+        "Le lecsó",
+        "Le paprikás"
+      ],
+      "correct": 0,
+      "explication": "En hongrois, le gulyás est une soupe ; le pörkölt est le ragoût épais.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel vin doux naturel, muté à l'alcool et à base de grenache, est produit sur la côte Vermeille ?",
+      "choices": [
+        "Le banyuls",
+        "Le sauternes",
+        "Le jurançon",
+        "Le pineau des Charentes"
+      ],
+      "correct": 0,
+      "explication": "Le sauternes est un liquoreux botrytisé ; le pineau mélange moût de raisin et cognac.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle confiserie d'Aix-en-Provence associe pâte d'amande, melon confit et glace royale ?",
+      "choices": [
+        "Le calisson",
+        "Le nougat",
+        "Le berlingot",
+        "La praline"
+      ],
+      "correct": 0,
+      "explication": "Le nougat est la spécialité de Montélimar, le berlingot celle de Carpentras.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel pain plat indien est cuit contre la paroi d'un four tandoor ?",
+      "choices": [
+        "Le naan",
+        "Le chapati",
+        "Le paratha",
+        "Le puri"
+      ],
+      "correct": 0,
+      "explication": "Le chapati se cuit à sec sur une plaque, le puri est frit.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel vin, élevé plus de six ans sous un voile de levures, est vendu en clavelin de 62 cl ?",
+      "choices": [
+        "Le vin jaune du Jura",
+        "Le vin de paille",
+        "Le xérès fino",
+        "Le vin de voile de Gaillac"
+      ],
+      "correct": 0,
+      "explication": "Il est fait exclusivement de savagnin ; le xérès fino est espagnol et vendu en bouteille classique.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel chef a été le premier à obtenir trois étoiles Michelin dans trois pays à la fois ?",
+      "choices": [
+        "Alain Ducasse",
+        "Joël Robuchon",
+        "Paul Bocuse",
+        "Gordon Ramsay"
+      ],
+      "correct": 0,
+      "explication": "En 2005, Ducasse avait trois étoiles à Paris, Monaco et New York.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel légume-feuille donne sa couleur au pesto genovese ?",
+      "choices": [
+        "Le basilic",
+        "Les épinards",
+        "La roquette",
+        "Le persil"
+      ],
+      "correct": 0,
+      "explication": "Le pesto genovese associe basilic, pignons, parmesan, pecorino, ail et huile d'olive.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "De quel fruit tire-t-on le kirsch ?",
+      "choices": [
+        "La cerise",
+        "La prune",
+        "La poire",
+        "La framboise"
+      ],
+      "correct": 0,
+      "explication": "Kirsch vient de l'allemand « Kirsche », cerise ; la mirabelle et la quetsche donnent d'autres eaux-de-vie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel fromage à pâte persillée est surnommé « le roi des fromages anglais » ?",
+      "choices": [
+        "Le stilton",
+        "Le cheddar",
+        "Le wensleydale",
+        "Le red leicester"
+      ],
+      "correct": 0,
+      "explication": "Le stilton AOP ne peut être produit que dans trois comtés : Derbyshire, Leicestershire et Nottinghamshire.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle technique de conservation consiste à cuire et conserver une viande dans sa propre graisse ?",
+      "choices": [
+        "Le confit",
+        "La salaison",
+        "Le fumage",
+        "La lyophilisation"
+      ],
+      "correct": 0,
+      "explication": "Le confit de canard, spécialité du Sud-Ouest, se conserve plusieurs mois sous la graisse.",
+      "niveau": "difficile"
     }
   ]
 }

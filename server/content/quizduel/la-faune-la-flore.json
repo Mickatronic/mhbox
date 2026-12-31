@@ -282,6 +282,486 @@
       ],
       "correct": 0,
       "explication": "Jeune, le tournesol suit le soleil d'est en ouest ; une fois en fleur, il reste tourné vers l'est."
+    },
+    {
+      "q": "Quel est le plus grand animal ayant jamais vécu sur Terre ?",
+      "choices": [
+        "La baleine bleue",
+        "L'Argentinosaurus",
+        "Le mégalodon",
+        "Le Patagotitan"
+      ],
+      "correct": 0,
+      "explication": "Elle peut dépasser 30 m et 150 tonnes, davantage que les plus grands dinosaures connus.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel mammifère pond des œufs, possède un bec de canard et des ergots venimeux ?",
+      "choices": [
+        "L'ornithorynque",
+        "L'échidné",
+        "Le pangolin",
+        "Le tatou"
+      ],
+      "correct": 0,
+      "explication": "L'échidné pond aussi des œufs mais n'a pas de bec de canard ; ce sont les deux seuls monotrèmes actuels.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est l'arbre le plus haut du monde actuellement mesuré ?",
+      "choices": [
+        "Un séquoia à feuilles d'if (Hyperion)",
+        "Un séquoia géant (General Sherman)",
+        "Un eucalyptus royal",
+        "Un pin de Douglas"
+      ],
+      "correct": 0,
+      "explication": "Hyperion mesure environ 116 m ; General Sherman est l'arbre le plus volumineux.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle plante détient le record de la plus grande fleur individuelle ?",
+      "choices": [
+        "La rafflésie (Rafflesia arnoldii)",
+        "L'arum titan",
+        "Le tournesol géant",
+        "Le nénuphar géant"
+      ],
+      "correct": 0,
+      "explication": "L'arum titan possède la plus grande inflorescence, mais ce n'est pas une fleur unique.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel animal a la morsure la plus puissante mesurée parmi les animaux vivants ?",
+      "choices": [
+        "Le crocodile marin",
+        "Le requin blanc",
+        "L'hippopotame",
+        "Le lion"
+      ],
+      "correct": 0,
+      "explication": "Elle dépasse 16 000 newtons selon les mesures de Gregory Erickson.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel oiseau est capable de voler en marche arrière ?",
+      "choices": [
+        "Le colibri",
+        "Le martinet",
+        "Le faucon pèlerin",
+        "L'hirondelle"
+      ],
+      "correct": 0,
+      "explication": "Ses ailes battent jusqu'à 80 fois par seconde chez certaines espèces.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est l'animal le plus rapide en piqué ?",
+      "choices": [
+        "Le faucon pèlerin",
+        "L'aigle royal",
+        "Le guépard",
+        "Le martinet épineux"
+      ],
+      "correct": 0,
+      "explication": "Il dépasse 300 km/h en piqué ; le guépard est le plus rapide des animaux terrestres.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel arbre est surnommé « l'arbre aux quarante écus » et existait déjà au temps des dinosaures ?",
+      "choices": [
+        "Le ginkgo biloba",
+        "Le séquoia",
+        "L'araucaria",
+        "Le cèdre du Liban"
+      ],
+      "correct": 0,
+      "explication": "Des ginkgos ont survécu à la bombe d'Hiroshima, à environ 1 km de l'hypocentre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le seul mammifère capable de vol actif ?",
+      "choices": [
+        "La chauve-souris",
+        "Le phalanger volant",
+        "L'écureuil volant",
+        "Le galéopithèque"
+      ],
+      "correct": 0,
+      "explication": "Les autres « volants » ne font que planer grâce à une membrane de peau.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel animal possède le plus grand nombre de dents, souvent plus de 20 000 ?",
+      "choices": [
+        "L'escargot (grâce à sa radula)",
+        "Le requin blanc",
+        "Le dauphin",
+        "Le crocodile"
+      ],
+      "correct": 0,
+      "explication": "Sa langue râpeuse, la radula, porte des milliers de minuscules dents.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle plante carnivore referme ses feuilles en piège sur les insectes ?",
+      "choices": [
+        "La dionée attrape-mouche",
+        "Le népenthès",
+        "La sarracénie",
+        "Le droséra"
+      ],
+      "correct": 0,
+      "explication": "Le népenthès et la sarracénie piègent les insectes dans des urnes ; le droséra les colle.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel félin ne peut pas rétracter complètement ses griffes ?",
+      "choices": [
+        "Le guépard",
+        "Le léopard",
+        "Le lynx",
+        "Le puma"
+      ],
+      "correct": 0,
+      "explication": "Ses griffes semi-rétractiles lui servent de crampons pendant ses sprints au-delà de 100 km/h.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom scientifique du loup gris ?",
+      "choices": [
+        "Canis lupus",
+        "Vulpes vulpes",
+        "Canis latrans",
+        "Lupus canis"
+      ],
+      "correct": 0,
+      "explication": "Vulpes vulpes est le renard roux et Canis latrans le coyote.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de cœurs possède un ver de terre ?",
+      "choices": [
+        "Cinq paires d'arcs aortiques",
+        "Un seul",
+        "Trois",
+        "Aucun"
+      ],
+      "correct": 0,
+      "explication": "On parle souvent de « cinq cœurs » : ces arcs musculaires pompent le sang.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel animal marin peut régénérer un bras entier, voire un corps complet à partir d'un bras ?",
+      "choices": [
+        "L'étoile de mer",
+        "L'oursin",
+        "Le concombre de mer",
+        "La méduse"
+      ],
+      "correct": 0,
+      "explication": "Chez certaines espèces, un bras avec une partie du disque central suffit à régénérer un animal entier.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle orchidée sauvage d'Europe, rare et protégée, a une fleur en forme de sabot ?",
+      "choices": [
+        "Le sabot de Vénus",
+        "L'ophrys abeille",
+        "L'orchis pourpre",
+        "L'épipactis des marais"
+      ],
+      "correct": 0,
+      "explication": "Elle peut mettre une quinzaine d'années à fleurir pour la première fois.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel animal est le symbole du WWF ?",
+      "choices": [
+        "Le panda géant",
+        "Le tigre",
+        "L'ours polaire",
+        "L'éléphant d'Afrique"
+      ],
+      "correct": 0,
+      "explication": "Le logo a été dessiné en 1961 à partir de Chi Chi, une femelle panda du zoo de Londres.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel insecte est capable de soulever environ 50 fois son poids ?",
+      "choices": [
+        "La fourmi",
+        "La coccinelle",
+        "Le grillon",
+        "La mouche"
+      ],
+      "correct": 0,
+      "explication": "Certains bousiers peuvent tirer plus de 1 000 fois leur poids.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel papillon de nuit est souvent confondu avec un colibri lorsqu'il butine en vol stationnaire ?",
+      "choices": [
+        "Le moro-sphinx",
+        "Le grand paon de nuit",
+        "Le bombyx du mûrier",
+        "La zygène"
+      ],
+      "correct": 0,
+      "explication": "Le moro-sphinx déroule une longue trompe en battant des ailes très vite devant les fleurs, de jour.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle espèce d'arbre peut vivre plus de 4 800 ans, comme le célèbre « Mathusalem » ?",
+      "choices": [
+        "Le pin de Bristlecone",
+        "Le séquoia géant",
+        "L'olivier",
+        "L'if commun"
+      ],
+      "correct": 0,
+      "explication": "Mathusalem pousse dans les White Mountains de Californie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel mammifère marin peut plonger à près de 3 000 m de profondeur ?",
+      "choices": [
+        "La baleine à bec de Cuvier",
+        "Le cachalot",
+        "L'éléphant de mer",
+        "L'orque"
+      ],
+      "correct": 0,
+      "explication": "Elle détient le record de profondeur (2 992 m) et de durée (plus de 2 heures) chez les mammifères.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le plus grand reptile vivant ?",
+      "choices": [
+        "Le crocodile marin",
+        "Le dragon de Komodo",
+        "L'anaconda vert",
+        "La tortue luth"
+      ],
+      "correct": 0,
+      "explication": "Les mâles peuvent dépasser 6 m et une tonne.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel champignon est considéré comme le plus grand organisme vivant connu ?",
+      "choices": [
+        "Un armillaire d'Oregon",
+        "Une truffe du Périgord",
+        "Un cèpe de Bordeaux",
+        "Une amanite phalloïde"
+      ],
+      "correct": 0,
+      "explication": "Il s'étend sous terre sur près de 9 km² dans la forêt nationale de Malheur.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel animal a un lait si riche qu'il peut contenir jusqu'à 60 % de matières grasses ?",
+      "choices": [
+        "Le phoque à capuchon",
+        "La vache",
+        "La baleine bleue",
+        "La chèvre"
+      ],
+      "correct": 0,
+      "explication": "Ses petits doublent de poids en quatre jours d'allaitement seulement.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel insecte pollinisateur effectue une « danse frétillante » pour indiquer la direction des fleurs ?",
+      "choices": [
+        "L'abeille domestique",
+        "Le bourdon",
+        "La guêpe",
+        "Le papillon"
+      ],
+      "correct": 0,
+      "explication": "Karl von Frisch a décrypté ce langage, ce qui lui valut le prix Nobel en 1973.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le seul cervidé dont les femelles portent aussi des bois ?",
+      "choices": [
+        "Le renne (caribou)",
+        "Le cerf élaphe",
+        "L'élan",
+        "Le chevreuil"
+      ],
+      "correct": 0,
+      "explication": "Les femelles gardent leurs bois en hiver, ce qui les aide à protéger les zones de nourriture.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle plante produit la vanille ?",
+      "choices": [
+        "Une orchidée",
+        "Un palmier",
+        "Une liane de la famille du poivre",
+        "Un arbuste de la famille du café"
+      ],
+      "correct": 0,
+      "explication": "La vanille est le fruit d'une orchidée originaire du Mexique, pollinisée à la main hors de son aire d'origine.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui a découvert en 1841 la technique de pollinisation manuelle de la vanille, à La Réunion ?",
+      "choices": [
+        "Edmond Albius",
+        "Pierre Poivre",
+        "Philibert Commerson",
+        "Jean-Baptiste Lamarck"
+      ],
+      "correct": 0,
+      "explication": "Edmond Albius, esclave de 12 ans, a permis l'essor de la culture de la vanille dans le monde.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le plus petit oiseau du monde ?",
+      "choices": [
+        "Le colibri d'Elena",
+        "Le roitelet huppé",
+        "Le troglodyte mignon",
+        "La mésange bleue"
+      ],
+      "correct": 0,
+      "explication": "Ce colibri cubain mesure environ 5 à 6 cm et pèse moins de 2 grammes.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel animal peut survivre dans le vide spatial et résister à des températures extrêmes ?",
+      "choices": [
+        "Le tardigrade",
+        "La blatte",
+        "Le scorpion",
+        "Le ver de terre"
+      ],
+      "correct": 0,
+      "explication": "Des tardigrades ont survécu à une exposition directe à l'espace lors de l'expérience européenne TARDIS en 2007.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel arbre fournit le liège ?",
+      "choices": [
+        "Le chêne-liège",
+        "Le hêtre",
+        "Le bouleau",
+        "Le platane"
+      ],
+      "correct": 0,
+      "explication": "Son écorce est récoltée tous les 9 à 12 ans sans abattre l'arbre ; le Portugal est le premier producteur.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est l'animal terrestre le plus lourd ?",
+      "choices": [
+        "L'éléphant d'Afrique de savane",
+        "Le rhinocéros blanc",
+        "L'hippopotame",
+        "L'éléphant d'Asie"
+      ],
+      "correct": 0,
+      "explication": "Un mâle peut dépasser 6 tonnes.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la particularité du poisson-clown ?",
+      "choices": [
+        "Il peut changer de sexe",
+        "Il est venimeux",
+        "Il vit en eau douce",
+        "Il ne nage que la nuit"
+      ],
+      "correct": 0,
+      "explication": "Tous naissent mâles ; le plus grand du groupe devient femelle si la femelle dominante disparaît.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la symbiose entre un champignon et une algue ?",
+      "choices": [
+        "Le lichen",
+        "La mycorhize",
+        "La mousse",
+        "Le plancton"
+      ],
+      "correct": 0,
+      "explication": "La mycorhize associe un champignon aux racines d'une plante.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel animal produit le son le plus puissant du règne animal ?",
+      "choices": [
+        "Le cachalot",
+        "La baleine bleue",
+        "Le lion",
+        "L'oiseau-cloche"
+      ],
+      "correct": 0,
+      "explication": "Ses clics d'écholocation peuvent dépasser 230 décibels sous l'eau.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel animal australien est le seul mammifère connu à produire des excréments cubiques ?",
+      "choices": [
+        "Le wombat",
+        "Le koala",
+        "Le kangourou",
+        "Le diable de Tasmanie"
+      ],
+      "correct": 0,
+      "explication": "Leur intestin a des parois d'élasticité variable qui façonnent ces cubes.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel oiseau marin a la plus grande envergure ?",
+      "choices": [
+        "L'albatros hurleur",
+        "Le pélican blanc",
+        "Le condor des Andes",
+        "Le fou de Bassan"
+      ],
+      "correct": 0,
+      "explication": "Elle peut dépasser 3,5 m ; le condor des Andes est l'un des plus grands oiseaux terrestres.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le seul primate vivant naturellement en Europe ?",
+      "choices": [
+        "Le magot (macaque de Barbarie) de Gibraltar",
+        "Le chimpanzé",
+        "Le mandrill",
+        "Le gibbon"
+      ],
+      "correct": 0,
+      "explication": "Selon la légende, les Britanniques quitteront Gibraltar le jour où les singes disparaîtront.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle plante tropicale donne le fruit appelé « durian », célèbre pour son odeur ?",
+      "choices": [
+        "Le durian (Durio zibethinus)",
+        "Le jacquier",
+        "Le ramboutan",
+        "Le mangoustan"
+      ],
+      "correct": 0,
+      "explication": "Son odeur est si forte qu'il est interdit dans les transports publics de Singapour.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel animal change de couleur grâce à des cellules appelées chromatophores ?",
+      "choices": [
+        "Le caméléon",
+        "Le gecko",
+        "L'iguane",
+        "La salamandre"
+      ],
+      "correct": 0,
+      "explication": "Les pieuvres et les seiches utilisent aussi des chromatophores, encore plus rapidement.",
+      "niveau": "difficile"
     }
   ]
 }

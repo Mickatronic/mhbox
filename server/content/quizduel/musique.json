@@ -1167,6 +1167,486 @@
       ],
       "correct": 3,
       "explication": "Bob Dylan est le premier musicien à avoir reçu le prix Nobel de littérature, notamment pour Blowin' in the Wind."
+    },
+    {
+      "q": "Combien de symphonies Gustav Mahler a-t-il achevées ?",
+      "choices": [
+        "9",
+        "7",
+        "10",
+        "12"
+      ],
+      "correct": 0,
+      "explication": "Sa dixième est restée inachevée ; il craignait la « malédiction de la neuvième ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel compositeur a écrit « Le Sacre du printemps », dont la création en 1913 provoqua un scandale ?",
+      "choices": [
+        "Igor Stravinsky",
+        "Serge Prokofiev",
+        "Claude Debussy",
+        "Maurice Ravel"
+      ],
+      "correct": 0,
+      "explication": "Il a été créé au théâtre des Champs-Élysées par les Ballets russes de Diaghilev.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel compositeur français a écrit le « Boléro » (1928) ?",
+      "choices": [
+        "Maurice Ravel",
+        "Claude Debussy",
+        "Erik Satie",
+        "Camille Saint-Saëns"
+      ],
+      "correct": 0,
+      "explication": "Il a été commandé par la danseuse Ida Rubinstein.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel compositeur a écrit les « Gymnopédies » (1888) ?",
+      "choices": [
+        "Erik Satie",
+        "Gabriel Fauré",
+        "Claude Debussy",
+        "Francis Poulenc"
+      ],
+      "correct": 0,
+      "explication": "Debussy en a orchestré deux en 1897.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel compositeur a écrit « La Mer », trois esquisses symphoniques ?",
+      "choices": [
+        "Claude Debussy",
+        "Maurice Ravel",
+        "Paul Dukas",
+        "Albert Roussel"
+      ],
+      "correct": 0,
+      "explication": "Paul Dukas a composé « L'Apprenti sorcier ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel compositeur italien a écrit « Le Barbier de Séville » (1816) ?",
+      "choices": [
+        "Gioachino Rossini",
+        "Giuseppe Verdi",
+        "Gaetano Donizetti",
+        "Vincenzo Bellini"
+      ],
+      "correct": 0,
+      "explication": "Mozart avait mis en musique la suite de la pièce de Beaumarchais, « Les Noces de Figaro ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien d'opéras compose la « Tétralogie » de Wagner, « L'Anneau du Nibelung » ?",
+      "choices": [
+        "4",
+        "3",
+        "5",
+        "2"
+      ],
+      "correct": 0,
+      "explication": "L'Or du Rhin, La Walkyrie, Siegfried et Le Crépuscule des dieux.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans quelle ville se trouve le festival consacré aux opéras de Wagner ?",
+      "choices": [
+        "Bayreuth",
+        "Salzbourg",
+        "Munich",
+        "Leipzig"
+      ],
+      "correct": 0,
+      "explication": "Wagner l'a fondé en 1876 ; Salzbourg accueille un festival associé à Mozart.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel compositeur a écrit le « Requiem » laissé inachevé à sa mort en 1791 ?",
+      "choices": [
+        "Wolfgang Amadeus Mozart",
+        "Joseph Haydn",
+        "Antonio Salieri",
+        "Luigi Cherubini"
+      ],
+      "correct": 0,
+      "explication": "Franz Xaver Süssmayr l'a complété.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel compositeur a écrit « Le Messie » (1741), avec le célèbre « Alléluia » ?",
+      "choices": [
+        "Georg Friedrich Haendel",
+        "Jean-Sébastien Bach",
+        "Henry Purcell",
+        "Georg Philipp Telemann"
+      ],
+      "correct": 0,
+      "explication": "Selon la tradition, le roi George II se serait levé pendant l'« Alléluia ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de l'intervalle entre deux notes de même nom séparées de huit degrés ?",
+      "choices": [
+        "L'octave",
+        "La quinte",
+        "La septième",
+        "La tierce"
+      ],
+      "correct": 0,
+      "explication": "La fréquence d'une note double à chaque octave supérieure.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de touches compte un piano moderne standard ?",
+      "choices": [
+        "88",
+        "76",
+        "96",
+        "64"
+      ],
+      "correct": 0,
+      "explication": "52 touches blanches et 36 noires.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel chanteur français a été surnommé « l'homme à la tête de chou », titre de l'un de ses albums ?",
+      "choices": [
+        "Serge Gainsbourg",
+        "Jacques Dutronc",
+        "Alain Bashung",
+        "Léo Ferré"
+      ],
+      "correct": 0,
+      "explication": "L'album de 1976 doit son titre à une sculpture de Claude Lalanne.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle chanteuse a interprété « L'Hymne à l'amour » en 1950 ?",
+      "choices": [
+        "Édith Piaf",
+        "Juliette Gréco",
+        "Barbara",
+        "Dalida"
+      ],
+      "correct": 0,
+      "explication": "Elle l'a écrite pour le boxeur Marcel Cerdan, mort en 1949.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel chanteur belge a écrit « Ne me quitte pas » (1959) ?",
+      "choices": [
+        "Jacques Brel",
+        "Salvatore Adamo",
+        "Arno",
+        "Maurane"
+      ],
+      "correct": 0,
+      "explication": "Brel est mort en 1978 et repose aux îles Marquises, près de Gauguin.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel artiste a composé « La Javanaise » en 1963 ?",
+      "choices": [
+        "Serge Gainsbourg",
+        "Boris Vian",
+        "Georges Brassens",
+        "Charles Aznavour"
+      ],
+      "correct": 0,
+      "explication": "Elle a d'abord été chantée par Juliette Gréco.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel album des Beatles est sorti en 1967 avec une pochette conçue par Peter Blake ?",
+      "choices": [
+        "Sgt. Pepper's Lonely Hearts Club Band",
+        "Abbey Road",
+        "Revolver",
+        "Let It Be"
+      ],
+      "correct": 0,
+      "explication": "La pochette d'« Abbey Road » montre les quatre Beatles sur un passage piéton.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le dernier album enregistré par les Beatles ?",
+      "choices": [
+        "Abbey Road",
+        "Let It Be",
+        "The White Album",
+        "Help!"
+      ],
+      "correct": 0,
+      "explication": "« Let It Be » est sorti après, en 1970, mais avait été enregistré avant.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel groupe a sorti l'album « The Dark Side of the Moon » en 1973 ?",
+      "choices": [
+        "Pink Floyd",
+        "Led Zeppelin",
+        "Genesis",
+        "Yes"
+      ],
+      "correct": 0,
+      "explication": "Il est resté plus de 900 semaines dans le classement Billboard 200.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel guitariste a fondé Led Zeppelin en 1968 ?",
+      "choices": [
+        "Jimmy Page",
+        "Jeff Beck",
+        "Eric Clapton",
+        "Ritchie Blackmore"
+      ],
+      "correct": 0,
+      "explication": "Page et Beck avaient joué ensemble dans les Yardbirds.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le vrai nom de Freddie Mercury ?",
+      "choices": [
+        "Farrokh Bulsara",
+        "Reginald Dwight",
+        "David Jones",
+        "Gordon Sumner"
+      ],
+      "correct": 0,
+      "explication": "Reginald Dwight est Elton John, David Jones David Bowie et Gordon Sumner Sting.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le vrai nom de David Bowie ?",
+      "choices": [
+        "David Robert Jones",
+        "David Bowman",
+        "David Robert Bowles",
+        "David Evans"
+      ],
+      "correct": 0,
+      "explication": "Il changea de nom pour ne pas être confondu avec Davy Jones des Monkees.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel mouvement musical est né à Détroit dans les années 1980 avec Juan Atkins et Derrick May ?",
+      "choices": [
+        "La techno",
+        "La house",
+        "La jungle",
+        "La trance"
+      ],
+      "correct": 0,
+      "explication": "La house est née à Chicago au début des années 1980.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans quelle ville est née la house music ?",
+      "choices": [
+        "Chicago",
+        "Détroit",
+        "New York",
+        "Londres"
+      ],
+      "correct": 0,
+      "explication": "Son nom viendrait du club The Warehouse, où mixait Frankie Knuckles.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel duo français a sorti l'album « Discovery » en 2001 ?",
+      "choices": [
+        "Daft Punk",
+        "Justice",
+        "Air",
+        "Cassius"
+      ],
+      "correct": 0,
+      "explication": "Le duo a annoncé sa séparation en 2021.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel album de Michael Jackson est le plus vendu de l'histoire ?",
+      "choices": [
+        "Thriller",
+        "Bad",
+        "Off the Wall",
+        "Dangerous"
+      ],
+      "correct": 0,
+      "explication": "On estime ses ventes à environ 70 millions d'exemplaires.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du festival de musique organisé en 1969 dans l'État de New York ?",
+      "choices": [
+        "Woodstock",
+        "Monterey Pop",
+        "Altamont",
+        "Isle of Wight"
+      ],
+      "correct": 0,
+      "explication": "Le festival de Monterey a eu lieu en 1967 ; celui d'Altamont, en 1969, fut marqué par un meurtre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel pianiste de jazz a enregistré « Kind of Blue » avec Miles Davis en 1959 ?",
+      "choices": [
+        "Bill Evans",
+        "Thelonious Monk",
+        "Herbie Hancock",
+        "McCoy Tyner"
+      ],
+      "correct": 0,
+      "explication": "C'est l'album de jazz le plus vendu de l'histoire.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel saxophoniste a enregistré « A Love Supreme » en 1964 ?",
+      "choices": [
+        "John Coltrane",
+        "Charlie Parker",
+        "Sonny Rollins",
+        "Stan Getz"
+      ],
+      "correct": 0,
+      "explication": "Charlie Parker, surnommé « Bird », est l'un des pères du bebop.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel guitariste manouche belge a fondé le Quintette du Hot Club de France avec Stéphane Grappelli ?",
+      "choices": [
+        "Django Reinhardt",
+        "Biréli Lagrène",
+        "Stochelo Rosenberg",
+        "Tchavolo Schmitt"
+      ],
+      "correct": 0,
+      "explication": "Il jouait avec deux doigts de la main gauche après un incendie de sa roulotte.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel instrument joue Yo-Yo Ma ?",
+      "choices": [
+        "Le violoncelle",
+        "Le violon",
+        "Le piano",
+        "La contrebasse"
+      ],
+      "correct": 0,
+      "explication": "Il est né à Paris en 1955 de parents chinois.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel compositeur a écrit la musique du film « Le Bon, la Brute et le Truand » ?",
+      "choices": [
+        "Ennio Morricone",
+        "Nino Rota",
+        "John Williams",
+        "Maurice Jarre"
+      ],
+      "correct": 0,
+      "explication": "Nino Rota a composé la musique du « Parrain » et Maurice Jarre celle de « Lawrence d'Arabie ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle chanteuse islandaise a sorti l'album « Homogenic » en 1997 ?",
+      "choices": [
+        "Björk",
+        "Emilíana Torrini",
+        "Sóley",
+        "Hafdís Huld"
+      ],
+      "correct": 0,
+      "explication": "Elle a été la chanteuse du groupe The Sugarcubes.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le titre de l'hymne national britannique ?",
+      "choices": [
+        "God Save the King",
+        "Rule, Britannia!",
+        "Land of Hope and Glory",
+        "Jerusalem"
+      ],
+      "correct": 0,
+      "explication": "Le titre change selon le sexe du souverain ; c'est « God Save the King » depuis 2022.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui a composé la musique de l'hymne européen, « l'Ode à la joie » ?",
+      "choices": [
+        "Ludwig van Beethoven",
+        "Friedrich Schiller",
+        "Herbert von Karajan",
+        "Johannes Brahms"
+      ],
+      "correct": 0,
+      "explication": "Schiller a écrit le poème ; Karajan a réalisé l'arrangement officiel de l'hymne.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel chanteur a écrit et créé « Le Déserteur » en 1954 ?",
+      "choices": [
+        "Boris Vian",
+        "Georges Brassens",
+        "Léo Ferré",
+        "Jean Ferrat"
+      ],
+      "correct": 0,
+      "explication": "La chanson, antimilitariste, a été censurée pendant la guerre d'Algérie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel groupe de rock français a chanté « L'Aventurier » en 1982 ?",
+      "choices": [
+        "Indochine",
+        "Téléphone",
+        "Noir Désir",
+        "Trust"
+      ],
+      "correct": 0,
+      "explication": "Téléphone était le groupe de Jean-Louis Aubert.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel compositeur russe a écrit le ballet « Casse-Noisette » ?",
+      "choices": [
+        "Piotr Ilitch Tchaïkovski",
+        "Nikolaï Rimski-Korsakov",
+        "Sergueï Rachmaninov",
+        "Modeste Moussorgski"
+      ],
+      "correct": 0,
+      "explication": "Rimski-Korsakov a composé « Shéhérazade ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel compositeur a écrit « Les Tableaux d'une exposition » pour piano, orchestrés ensuite par Ravel ?",
+      "choices": [
+        "Modeste Moussorgski",
+        "Alexandre Borodine",
+        "Mili Balakirev",
+        "César Cui"
+      ],
+      "correct": 0,
+      "explication": "Il les a composés en 1874 en hommage à son ami peintre Viktor Hartmann.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel type de voix est la plus grave chez l'homme ?",
+      "choices": [
+        "La basse",
+        "Le baryton",
+        "Le ténor",
+        "Le contre-ténor"
+      ],
+      "correct": 0,
+      "explication": "Le contre-ténor chante dans un registre proche de celui de l'alto féminin.",
+      "niveau": "difficile"
     }
   ]
 }

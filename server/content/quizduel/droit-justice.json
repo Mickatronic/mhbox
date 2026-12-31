@@ -1165,6 +1165,486 @@
       ],
       "correct": 3,
       "explication": "Une contravention est jugée par le tribunal de police et punie d'une amende, sans prison."
+    },
+    {
+      "q": "Quelle juridiction contrôle la conformité des lois à la Constitution en France ?",
+      "choices": [
+        "Le Conseil constitutionnel",
+        "Le Conseil d'État",
+        "La Cour de cassation",
+        "La Cour des comptes"
+      ],
+      "correct": 0,
+      "explication": "Créé en 1958, il peut aussi être saisi par les citoyens via la question prioritaire de constitutionnalité depuis 2010.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Depuis quelle année la question prioritaire de constitutionnalité (QPC) existe-t-elle ?",
+      "choices": [
+        "2010",
+        "1958",
+        "1974",
+        "2000"
+      ],
+      "correct": 0,
+      "explication": "Introduite par la révision constitutionnelle de 2008, elle est entrée en vigueur le 1er mars 2010.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle révision de 1974 a permis à 60 députés ou 60 sénateurs de saisir le Conseil constitutionnel ?",
+      "choices": [
+        "La révision voulue par Valéry Giscard d'Estaing",
+        "La révision voulue par le général de Gaulle",
+        "La révision voulue par François Mitterrand",
+        "La révision voulue par Jacques Chirac"
+      ],
+      "correct": 0,
+      "explication": "Elle a donné à l'opposition parlementaire un moyen de contester les lois.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "En quelle année le Code civil des Français a-t-il été promulgué ?",
+      "choices": [
+        "1804",
+        "1789",
+        "1810",
+        "1792"
+      ],
+      "correct": 0,
+      "explication": "Le Code pénal napoléonien date de 1810.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel garde des Sceaux a porté l'abolition de la peine de mort en France ?",
+      "choices": [
+        "Robert Badinter",
+        "Simone Veil",
+        "Élisabeth Guigou",
+        "Gaston Defferre"
+      ],
+      "correct": 0,
+      "explication": "La loi a été promulguée le 9 octobre 1981 ; l'abolition est inscrite dans la Constitution depuis 2007.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le délai de prescription de droit commun pour les crimes en France, depuis la réforme de 2017 ?",
+      "choices": [
+        "20 ans",
+        "10 ans",
+        "30 ans",
+        "6 ans"
+      ],
+      "correct": 0,
+      "explication": "La loi du 27 février 2017 a doublé les délais : 20 ans pour les crimes, 6 ans pour les délits.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle cour siège à Strasbourg et juge les violations de la Convention européenne des droits de l'homme ?",
+      "choices": [
+        "La Cour européenne des droits de l'homme",
+        "La Cour de justice de l'Union européenne",
+        "La Cour pénale internationale",
+        "La Cour internationale de justice"
+      ],
+      "correct": 0,
+      "explication": "La CJUE siège à Luxembourg, la CPI et la CIJ à La Haye.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel principe veut qu'on ne puisse être jugé deux fois pour les mêmes faits ?",
+      "choices": [
+        "Non bis in idem",
+        "Nullum crimen sine lege",
+        "Habeas corpus",
+        "Pacta sunt servanda"
+      ],
+      "correct": 0,
+      "explication": "« Nullum crimen sine lege » : pas de crime sans loi ; « pacta sunt servanda » : les conventions doivent être respectées.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de jurés populaires siègent en première instance dans une cour d'assises française depuis 2012 ?",
+      "choices": [
+        "6",
+        "9",
+        "12",
+        "3"
+      ],
+      "correct": 0,
+      "explication": "Ils sont 9 en appel ; les cours criminelles départementales jugent sans jury certains crimes depuis 2023.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel texte anglais de 1679 protège contre la détention arbitraire ?",
+      "choices": [
+        "L'Habeas Corpus Act",
+        "La Magna Carta",
+        "Le Bill of Rights",
+        "La Petition of Right"
+      ],
+      "correct": 0,
+      "explication": "La Magna Carta date de 1215 et le Bill of Rights de 1689.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la plus haute juridiction de l'ordre judiciaire en France ?",
+      "choices": [
+        "La Cour de cassation",
+        "Le Conseil d'État",
+        "Le Conseil constitutionnel",
+        "La Haute Cour"
+      ],
+      "correct": 0,
+      "explication": "Elle ne juge pas les faits mais vérifie la bonne application du droit.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel article de la Constitution de 1958 permet au gouvernement de faire adopter un texte sans vote, sauf motion de censure ?",
+      "choices": [
+        "L'article 49.3",
+        "L'article 16",
+        "L'article 89",
+        "L'article 11"
+      ],
+      "correct": 0,
+      "explication": "L'article 16 donne des pouvoirs exceptionnels au président, l'article 89 encadre la révision et l'article 11 le référendum.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la majorité requise au Congrès pour réviser la Constitution sans référendum ?",
+      "choices": [
+        "Les trois cinquièmes des suffrages exprimés",
+        "La majorité absolue",
+        "Les deux tiers",
+        "L'unanimité"
+      ],
+      "correct": 0,
+      "explication": "Le Congrès réunit députés et sénateurs à Versailles.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel statut a créé la Cour pénale internationale en 1998 ?",
+      "choices": [
+        "Le statut de Rome",
+        "Le traité de La Haye",
+        "La convention de Genève",
+        "Le statut de Nuremberg"
+      ],
+      "correct": 0,
+      "explication": "Elle est entrée en fonction en 2002 ; les États-Unis, la Chine et la Russie n'en sont pas membres.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle loi de 1975 a dépénalisé l'interruption volontaire de grossesse en France ?",
+      "choices": [
+        "La loi Veil",
+        "La loi Neuwirth",
+        "La loi Roudy",
+        "La loi Pelletier"
+      ],
+      "correct": 0,
+      "explication": "La loi Neuwirth (1967) a autorisé la contraception ; l'IVG est inscrite dans la Constitution depuis 2024.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "En quelle année l'IVG a-t-elle été inscrite dans la Constitution française ?",
+      "choices": [
+        "2024",
+        "2020",
+        "2022",
+        "2017"
+      ],
+      "correct": 0,
+      "explication": "Le Congrès l'a adoptée le 4 mars 2024 ; la France est le premier pays à l'inscrire explicitement.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du procès qui a jugé les principaux dirigeants nazis en 1945-1946 ?",
+      "choices": [
+        "Le procès de Nuremberg",
+        "Le procès de Tokyo",
+        "Le procès Eichmann",
+        "Le procès de Riom"
+      ],
+      "correct": 0,
+      "explication": "Le procès Eichmann s'est tenu à Jérusalem en 1961 ; celui de Riom jugeait des responsables de la IIIe République.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle juridiction juge les litiges entre salariés et employeurs ?",
+      "choices": [
+        "Le conseil de prud'hommes",
+        "Le tribunal de commerce",
+        "Le tribunal administratif",
+        "Le tribunal judiciaire"
+      ],
+      "correct": 0,
+      "explication": "Il est composé de juges non professionnels, élus puis désignés, représentant salariés et employeurs.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Comment appelle-t-on l'ensemble des magistrats chargés de représenter la société et de requérir les peines ?",
+      "choices": [
+        "Le ministère public (parquet)",
+        "Le siège",
+        "Le greffe",
+        "Le barreau"
+      ],
+      "correct": 0,
+      "explication": "Les magistrats du siège jugent ; le barreau réunit les avocats.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle affaire de la fin du XIXe siècle a vu Émile Zola publier « J'accuse… ! » ?",
+      "choices": [
+        "L'affaire Dreyfus",
+        "L'affaire Calas",
+        "L'affaire Seznec",
+        "L'affaire du collier de la reine"
+      ],
+      "correct": 0,
+      "explication": "Voltaire s'était engagé dans l'affaire Calas au XVIIIe siècle.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel juriste et magistrat a écrit « De l'esprit des lois » (1748), théorisant la séparation des pouvoirs ?",
+      "choices": [
+        "Montesquieu",
+        "Jean Bodin",
+        "Beccaria",
+        "Portalis"
+      ],
+      "correct": 0,
+      "explication": "Beccaria a écrit « Des délits et des peines » ; Portalis a été l'un des rédacteurs du Code civil.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle déclaration a été adoptée par l'Assemblée constituante le 26 août 1789 ?",
+      "choices": [
+        "La Déclaration des droits de l'homme et du citoyen",
+        "La Déclaration universelle des droits de l'homme",
+        "La Constitution de l'an I",
+        "La Charte constitutionnelle"
+      ],
+      "correct": 0,
+      "explication": "La Déclaration universelle des droits de l'homme date de 1948.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui a principalement rédigé la Déclaration universelle des droits de l'homme adoptée en 1948 ?",
+      "choices": [
+        "René Cassin (avec Eleanor Roosevelt)",
+        "Robert Schuman",
+        "Jean Monnet",
+        "Léon Blum"
+      ],
+      "correct": 0,
+      "explication": "Cassin a reçu le prix Nobel de la paix en 1968.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la durée maximale de la garde à vue de droit commun en France, prolongation comprise ?",
+      "choices": [
+        "48 heures",
+        "24 heures",
+        "72 heures",
+        "96 heures"
+      ],
+      "correct": 0,
+      "explication": "Elle peut atteindre 96 heures, voire 144 heures, en matière de terrorisme ou de criminalité organisée.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel tribunal juge les contraventions les plus graves (5e classe) ?",
+      "choices": [
+        "Le tribunal de police",
+        "Le tribunal correctionnel",
+        "La cour d'assises",
+        "Le juge de proximité"
+      ],
+      "correct": 0,
+      "explication": "Le tribunal correctionnel juge les délits et la cour d'assises les crimes.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la règle qui fait primer un traité international sur une loi postérieure, selon l'article 55 de la Constitution ?",
+      "choices": [
+        "La supériorité des traités sur les lois",
+        "La hiérarchie des normes inversée",
+        "Le principe de légalité",
+        "La règle du précédent"
+      ],
+      "correct": 0,
+      "explication": "La Cour de cassation l'a appliquée dans l'arrêt Jacques Vabre (1975), le Conseil d'État dans l'arrêt Nicolo (1989).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel arrêt du Conseil d'État de 1989 a reconnu la supériorité des traités sur une loi postérieure ?",
+      "choices": [
+        "L'arrêt Nicolo",
+        "L'arrêt Blanco",
+        "L'arrêt Jacques Vabre",
+        "L'arrêt Cadot"
+      ],
+      "correct": 0,
+      "explication": "L'arrêt Blanco (1873, Tribunal des conflits) fonde la responsabilité administrative.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la sanction pénale la plus lourde prévue par le Code pénal français ?",
+      "choices": [
+        "La réclusion criminelle à perpétuité",
+        "La peine de mort",
+        "30 ans de prison",
+        "La dégradation civique"
+      ],
+      "correct": 0,
+      "explication": "La peine de mort a été abolie en 1981.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la décision qui met fin à une procédure sans renvoi devant une juridiction de jugement ?",
+      "choices": [
+        "Le non-lieu",
+        "L'acquittement",
+        "La relaxe",
+        "Le classement sans suite"
+      ],
+      "correct": 0,
+      "explication": "L'acquittement est prononcé par une cour d'assises, la relaxe par un tribunal correctionnel ou de police.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle juridiction tranche les conflits de compétence entre ordres judiciaire et administratif ?",
+      "choices": [
+        "Le Tribunal des conflits",
+        "Le Conseil constitutionnel",
+        "La Cour de cassation",
+        "Le Conseil d'État"
+      ],
+      "correct": 0,
+      "explication": "Il a été créé en 1872 et est composé à parité de membres des deux ordres.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle était la principale innovation de la loi Badinter du 5 juillet 1985 ?",
+      "choices": [
+        "L'indemnisation des victimes d'accidents de la circulation",
+        "L'abolition de la peine de mort",
+        "La réforme du divorce",
+        "La création du PACS"
+      ],
+      "correct": 0,
+      "explication": "Elle facilite l'indemnisation des victimes, notamment piétons et cyclistes.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "En quelle année le PACS a-t-il été créé en France ?",
+      "choices": [
+        "1999",
+        "2004",
+        "2013",
+        "1993"
+      ],
+      "correct": 0,
+      "explication": "Le mariage pour tous a été adopté en 2013.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Depuis le Code de la justice pénale des mineurs (2021), en dessous de quel âge un mineur est-il présumé non capable de discernement ?",
+      "choices": [
+        "13 ans",
+        "10 ans",
+        "16 ans",
+        "12 ans"
+      ],
+      "correct": 0,
+      "explication": "Cette présomption peut être renversée ; le code est entré en vigueur le 30 septembre 2021.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle cour juge les infractions commises par les membres du gouvernement dans l'exercice de leurs fonctions ?",
+      "choices": [
+        "La Cour de justice de la République",
+        "La Haute Cour",
+        "Le Conseil d'État",
+        "La cour d'assises spéciale"
+      ],
+      "correct": 0,
+      "explication": "La Haute Cour peut destituer le président de la République.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du contrat par lequel une personne s'engage à garantir la dette d'une autre ?",
+      "choices": [
+        "Le cautionnement",
+        "Le nantissement",
+        "L'hypothèque",
+        "Le gage"
+      ],
+      "correct": 0,
+      "explication": "Le gage et le nantissement portent sur des biens meubles, l'hypothèque sur un immeuble.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel adage latin signifie « nul n'est censé ignorer la loi » ?",
+      "choices": [
+        "Nemo censetur ignorare legem",
+        "Dura lex, sed lex",
+        "In dubio pro reo",
+        "Ubi lex non distinguit"
+      ],
+      "correct": 0,
+      "explication": "« Dura lex, sed lex » : la loi est dure, mais c'est la loi ; « in dubio pro reo » : le doute profite à l'accusé.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle autorité administrative indépendante protège les données personnelles en France ?",
+      "choices": [
+        "La CNIL",
+        "L'Arcom",
+        "Le Défenseur des droits",
+        "La CADA"
+      ],
+      "correct": 0,
+      "explication": "L'Arcom régule l'audiovisuel et le numérique ; la CADA traite l'accès aux documents administratifs.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de membres compte le Conseil constitutionnel, hors anciens présidents de la République ?",
+      "choices": [
+        "9",
+        "12",
+        "7",
+        "15"
+      ],
+      "correct": 0,
+      "explication": "Ils sont nommés pour neuf ans, par tiers tous les trois ans.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel juge est chargé d'enquêter à charge et à décharge sur les affaires criminelles complexes ?",
+      "choices": [
+        "Le juge d'instruction",
+        "Le juge des enfants",
+        "Le juge de l'application des peines",
+        "Le procureur"
+      ],
+      "correct": 0,
+      "explication": "Il est saisi obligatoirement pour les crimes, facultativement pour les délits.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle convention internationale de 1989 protège les droits de l'enfant ?",
+      "choices": [
+        "La Convention internationale des droits de l'enfant",
+        "La convention de Genève",
+        "La convention d'Istanbul",
+        "La convention de La Haye"
+      ],
+      "correct": 0,
+      "explication": "C'est le traité relatif aux droits de l'homme le plus ratifié au monde.",
+      "niveau": "difficile"
     }
   ]
 }

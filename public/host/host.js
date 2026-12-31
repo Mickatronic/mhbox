@@ -358,10 +358,11 @@ function setQpTiming(field, value) {
 
 function gp(type) { wizard.gameParams[type] = wizard.gameParams[type] || {}; return wizard.gameParams[type]; }
 
-function setParam(type, key, value, min) {
+function setParam(type, key, value, min, max) {
   const floor = min === undefined ? 5 : min;
   const parsed = parseInt(value, 10);
-  const n = Math.max(floor, isNaN(parsed) ? floor : parsed);
+  let n = Math.max(floor, isNaN(parsed) ? floor : parsed);
+  if (max !== undefined) n = Math.min(max, n);
   gp(type)[key] = n;
   saveDraft();
 }
@@ -422,8 +423,8 @@ function renderGameParams(type) {
     const auto = p.autoMode !== false;
     const method = p.pickerMethod || 'random';
     const methodOption = (val, label) => `<option value="${val}" ${method === val ? 'selected' : ''}>${label}</option>`;
-    const num = (key, val, min, label, hint) => `<label class="num-row"><span>${label}${hint ? `<small>${hint}</small>` : ''}</span>
-      <input type="text" inputmode="numeric" value="${val}" onchange="setParam('quizduel','${key}', this.value, ${min})"></label>`;
+    const num = (key, val, min, label, hint, max) => `<label class="num-row"><span>${label}${hint ? `<small>${hint}</small>` : ''}</span>
+      <input type="text" inputmode="numeric" value="${val}" onchange="setParam('quizduel','${key}', this.value, ${min}${max ? ', ' + max : ''}); this.value = gp('quizduel')['${key}']"></label>`;
     const sw = (key, on, def, label, hint) => `<label class="switch-row"><input type="checkbox" ${on ? 'checked' : ''} onchange="toggleParam('quizduel','${key}', ${def})">
       <span>${label}<small>${hint}</small></span></label>`;
     return `
@@ -437,9 +438,18 @@ function renderGameParams(type) {
         ${auto ? `${num('revealSeconds', p.revealSeconds || 10, 3, 'Durée de la correction', 'réponse, explication et vote (secondes)')}
         ${num('podiumSeconds', p.podiumSeconds || 10, 3, 'Durée du podium', 'entre deux manches (secondes)')}` : ''}
       </div>
+      <div class="opt-block"><h4>Niveau des questions</h4>
+        <div class="seg seg-3">
+          ${[['facile', '🙂 Facile', 'Les questions classiques, pour tout le monde.'], ['mixte', '⚖️ Mixte', 'Un mélange de classiques et de questions pointues.'], ['difficile', '🔥 Difficile', 'Les questions pointues, pour les connaisseurs.']].map(([v, l, h]) => {
+            const on = (p.level || 'difficile') === v;
+            return `<label class="${on ? 'on' : ''}"><input type="radio" name="qdLevel" ${on ? 'checked' : ''} onchange="setRadioParam('quizduel','level','${v}')"><b>${l}</b><small>${h}</small></label>`;
+          }).join('')}
+        </div>
+      </div>
       <div class="opt-block"><h4>Partie</h4>
-        <label class="num-row"><span>Nombre de manches<small>1 manche = 1 thème, 3 questions</small></span>
+        <label class="num-row"><span>Nombre de manches<small>1 manche = 1 thème</small></span>
           <input type="text" inputmode="numeric" value="${wizard.rounds.quizduel || ''}" placeholder="1 / joueur" onchange="setRounds('quizduel', this.value)"></label>
+        ${num('questionsPerRound', p.questionsPerRound || 3, 1, 'Questions par manche', 'de 1 à 10', 10)}
         ${num('questionSeconds', p.questionSeconds || 20, 5, 'Temps par question', 'secondes')}
         ${sw('speedScoring', p.speedScoring !== false, true, 'Points selon la rapidité', p.speedScoring !== false ? 'Une bonne réponse rapide rapporte jusqu\'à 200 pts.' : 'Chaque bonne réponse vaut 100 pts : égalités possibles.')}
         ${sw('questionVotes', !!p.questionVotes, false, 'Vote 👍 / 👎 sur chaque question', 'Pendant la correction, chacun dit si la question était bonne ou à revoir. Avis visibles dans les Coulisses.')}
@@ -594,6 +604,8 @@ function gameSummary(type) {
   if (type === 'quizduel') {
     bits.push(p.autoMode !== false ? '🤖 automatique' : '🎛️ manuel');
     bits.push(`${wizard.rounds.quizduel || '1 manche / joueur'}${wizard.rounds.quizduel ? ' manches' : ''}`);
+    bits.push(`${Math.min(10, Math.max(1, parseInt((wizard.gameParams.quizduel || {}).questionsPerRound, 10) || 3))} questions / manche`);
+    bits.push({ facile: '🙂 facile', mixte: '⚖️ mixte', difficile: '🔥 difficile' }[p.level || 'difficile']);
     if (p.teamMode) bits.push(`${p.teamCount || 2} équipes`);
     if (p.questionVotes) bits.push('vote 👍/👎');
     if (p.speedScoring === false) bits.push('points fixes');
@@ -652,6 +664,20 @@ function tuWillBeLocal() {
   return !!p.localMode || players.filter(x => x.connected).length < 2;
 }
 
+// Nouvelle soirée dans le même salon : tout le monde reste connecté, on revient à l'assistant
+// en gardant les jeux et réglages de la soirée précédente.
+const LAST_WIZARD_KEY = 'partyclash_host_last_wizard';
+socket.on('room:reset', () => {
+  clearInterval(autoNextGameTimer);
+  activeGameType = null;
+  removeEndPartyButton();
+  document.body.classList.remove('hv-ingame');
+  if (TV_MODE) { renderTvLobby(); return; }
+  let last = null;
+  try { last = JSON.parse(localStorage.getItem(LAST_WIZARD_KEY) || 'null'); } catch { last = null; }
+  if (last) { wizard = last; wizard.step = 1; saveDraft(); renderWizard(); } else startWizard();
+});
+
 function startParty() {
   const minRequired = requiredPhones();
   if ((players.filter(p => p.connected).length < minRequired && !tuWillBeLocal()) || wizard.selectedGames.length === 0 || !tuLocalOk()) return;
@@ -673,6 +699,7 @@ function startParty() {
       delete config[t].localMode;
     }
   });
+  localStorage.setItem(LAST_WIZARD_KEY, JSON.stringify(wizard));
   clearDraft();
   socket.emit('host:startParty', { code: roomCode, playlist: wizard.selectedGames, config });
   ensureEndPartyButton();
@@ -759,8 +786,7 @@ socket.on('hub:autoCancelled', () => {
 
 socket.on('party:end', ({ scores }) => {
   confetti(120);
-  clearSession();
-  removeEndPartyButton();
+  removeEndPartyButton(); // le salon (et son code) est gardé pour une nouvelle soirée
   // Ex aequo : tous les joueurs d'un même rang partagent la marche (2 médailles d'or → pas d'argent).
   const atRank = (r) => scores.filter((p, i) => (p.rank || i + 1) === r);
   const step = (r, cls, medal) => {
@@ -777,11 +803,32 @@ socket.on('party:end', ({ scores }) => {
       </div>
       <div class="player-grid" style="margin-top:24px">${scorePills(scores)}</div>
       ${TV_MODE ? `<p class="hint">Nouvelle soirée ? <a href="#" onclick="localStorage.removeItem(TV_KEY);renderTvCode();return false">Changer de code</a></p>`
-        : '<button onclick="location.reload()" class="secondary">🔁 Nouvelle soirée</button>'}
+        : `<button onclick="hostAction('hub:reset')" class="green">🔁 Nouvelle soirée · même code ${roomCode || ''}</button>
+           <p class="hint">Les joueurs et l'écran TV restent connectés : pas besoin de rejoindre à nouveau.</p>`}
     </div>`;
 });
 
 boot();
+
+// ============================================================
+// AJUSTEMENT À L'ÉCRAN : sur la TV (/tv) et pendant les jeux, l'écran entier doit tenir sans
+// défiler (impossible de faire défiler avec une télécommande). On réduit l'ensemble juste ce
+// qu'il faut à chaque changement d'écran ou de taille de fenêtre.
+// ============================================================
+let fitQueued = false;
+function fitScreen() {
+  fitQueued = false;
+  const body = document.body;
+  const active = TV_MODE || body.classList.contains('hv-ingame');
+  body.style.zoom = '';
+  if (!active) return;
+  const needed = document.documentElement.scrollHeight;
+  const avail = window.innerHeight;
+  if (needed > avail + 2) body.style.zoom = String(Math.max(0.5, Math.floor((avail / needed) * 1000) / 1000));
+}
+function queueFit() { if (!fitQueued) { fitQueued = true; requestAnimationFrame(fitScreen); } }
+new MutationObserver(queueFit).observe(app, { childList: true, subtree: true, characterData: true });
+window.addEventListener('resize', queueFit);
 
 // ============================================================
 // DISPATCH générique
@@ -1112,7 +1159,7 @@ function renderQuizduel(data) {
   } else if (data.phase === 'question') {
     app.innerHTML = `
       ${QD_LOGO}
-      ${roundBadge(`${data.themeIcon || '⚡'} ${escHtml(data.themeName)} · question ${data.questionIndex + 1} / ${data.totalQuestions}`)}
+      ${roundBadge(`${data.themeIcon || '⚡'} ${escHtml(data.themeName)} · question ${data.questionIndex + 1} / ${data.totalQuestions}${data.hard ? ' · 🔥 difficile' : ''}`)}
       <div class="card wide">
         <div class="timer-ring" id="miscTimer">--:--</div>
         ${qzTypeHint(data)}
@@ -1155,7 +1202,9 @@ function qzQuestionBody(data) {
   const v = data.view || { type: 'qcm', choices: data.choices };
   const cards = (list, idPrefix) => `<div class="matchup" style="flex-wrap:wrap">${list}</div>`;
   if (v.type === 'qcm' || v.type === 'vrai_faux') {
-    return cards(v.choices.map((c, i) => `<div class="answer-card" id="qzc${i}" style="width:220px">${v.type === 'qcm' ? String.fromCharCode(65 + i) + '. ' : ''}${c}</div>`).join(''));
+    // Grille régulière : 2 colonnes pour 4 choix (2 + 2 au lieu de 3 + 1), une seule ligne pour 2 ou 3.
+    const n = v.choices.length;
+    return `<div class="qz-choices" style="--cols:${n === 4 || n > 4 ? 2 : n}">${v.choices.map((c, i) => `<div class="answer-card" id="qzc${i}"><span class="qz-letter">${v.type === 'qcm' ? String.fromCharCode(65 + i) : i === 0 ? '✓' : '✗'}</span><span class="qz-txt">${c}</span></div>`).join('')}</div>`;
   }
   if (v.type === 'texte_libre') return `<p style="font-size:1.2rem">✍️ Écrivez votre réponse sur votre téléphone</p>`;
   if (v.type === 'curseur') return `<p style="font-size:1.2rem">🎚️ Placez le curseur entre <b>${v.min}</b> et <b>${v.max}</b>${v.unit ? ' ' + v.unit : ''}</p>`;

@@ -38,6 +38,27 @@ class Room {
   }
 
   touch() { this.lastActivityAt = Date.now(); }
+
+  // Nouvelle soirée dans le MÊME salon : même code, mêmes joueurs (scores remis à zéro),
+  // l'écran TV et les téléphones restent connectés. Les joueurs partis sont retirés.
+  resetForNewParty() {
+    for (const [id, p] of this.players) {
+      if (!p.connected) this.players.delete(id);
+      else p.score = 0;
+    }
+    this.phase = 'LOBBY';
+    this.playlist = [];
+    this.playlistIndex = -1;
+    this.activeGameType = null;
+    this.gameState = {};
+    this.partyConfig = {};
+    this.lastActivate = null;
+    this.lastReveal = null;
+    this.lastFinished = null;
+    this.lastPartyEnd = null;
+    this.lastPrivateData.clear();
+    this.touch();
+  }
   nextId() { return ++this.idCounter; }
   hostRoom() { return `host:${this.code}`; }
 

@@ -136,6 +136,486 @@
       ],
       "correct": 0,
       "explication": "La lumière met environ 8 minutes 20 secondes pour parcourir les 150 millions de km qui nous séparent du Soleil."
+    },
+    {
+      "q": "Quel est le seul pays au monde dont le drapeau n'est ni rectangulaire ni carré ?",
+      "choices": [
+        "Le Népal",
+        "La Suisse",
+        "Le Vatican",
+        "Le Bhoutan"
+      ],
+      "correct": 0,
+      "explication": "Le drapeau népalais est formé de deux triangles superposés ; ceux de la Suisse et du Vatican sont carrés.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la capitale du Kazakhstan depuis 1997 ?",
+      "choices": [
+        "Astana",
+        "Almaty",
+        "Bichkek",
+        "Tachkent"
+      ],
+      "correct": 0,
+      "explication": "Almaty était l'ancienne capitale ; Bichkek est la capitale du Kirghizistan et Tachkent celle de l'Ouzbékistan.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de pays bordent la France métropolitaine (en comptant Andorre et Monaco) ?",
+      "choices": [
+        "8",
+        "6",
+        "7",
+        "9"
+      ],
+      "correct": 0,
+      "explication": "Belgique, Luxembourg, Allemagne, Suisse, Italie, Monaco, Espagne et Andorre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel écrivain a refusé le prix Nobel de littérature en 1964 ?",
+      "choices": [
+        "Jean-Paul Sartre",
+        "Albert Camus",
+        "André Malraux",
+        "Louis Aragon"
+      ],
+      "correct": 0,
+      "explication": "Sartre refusait par principe toutes les distinctions officielles.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la plus longue frontière terrestre entre deux pays ?",
+      "choices": [
+        "Canada – États-Unis",
+        "Russie – Kazakhstan",
+        "Argentine – Chili",
+        "Chine – Mongolie"
+      ],
+      "correct": 0,
+      "explication": "Elle mesure environ 8 900 km, en comptant celle de l'Alaska.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de faces possède un icosaèdre ?",
+      "choices": [
+        "20",
+        "12",
+        "8",
+        "30"
+      ],
+      "correct": 0,
+      "explication": "Le dodécaèdre en a 12, l'octaèdre 8 ; l'icosaèdre a 30 arêtes.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel pays a la plus grande superficie en Afrique ?",
+      "choices": [
+        "L'Algérie",
+        "La République démocratique du Congo",
+        "Le Soudan",
+        "La Libye"
+      ],
+      "correct": 0,
+      "explication": "L'Algérie est devenue le plus grand pays d'Afrique en 2011, après la partition du Soudan.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle langue possède le plus grand nombre de locuteurs natifs au monde ?",
+      "choices": [
+        "Le chinois mandarin",
+        "L'anglais",
+        "L'espagnol",
+        "L'hindi"
+      ],
+      "correct": 0,
+      "explication": "L'anglais compte davantage de locuteurs au total si l'on inclut les langues secondes.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel physicien a énoncé le principe d'incertitude en 1927 ?",
+      "choices": [
+        "Werner Heisenberg",
+        "Niels Bohr",
+        "Erwin Schrödinger",
+        "Max Planck"
+      ],
+      "correct": 0,
+      "explication": "Il est impossible de connaître simultanément avec précision la position et la vitesse d'une particule.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans quel pays se trouve la ville de Tombouctou ?",
+      "choices": [
+        "Le Mali",
+        "Le Niger",
+        "Le Burkina Faso",
+        "La Mauritanie"
+      ],
+      "correct": 0,
+      "explication": "Ses mosquées et manuscrits sont classés au patrimoine mondial de l'UNESCO.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle mer intérieure d'Asie centrale a perdu l'essentiel de sa surface à cause de l'irrigation ?",
+      "choices": [
+        "La mer d'Aral",
+        "La mer Caspienne",
+        "La mer Morte",
+        "Le lac Balkhach"
+      ],
+      "correct": 0,
+      "explication": "Le détournement de l'Amou-Daria et du Syr-Daria pour le coton l'a presque asséchée.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel peintre a coupé une partie de son oreille en 1888 à Arles ?",
+      "choices": [
+        "Vincent van Gogh",
+        "Paul Gauguin",
+        "Paul Cézanne",
+        "Henri de Toulouse-Lautrec"
+      ],
+      "correct": 0,
+      "explication": "L'épisode a eu lieu après une dispute avec Gauguin, qui séjournait chez lui.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le point culminant de l'Afrique ?",
+      "choices": [
+        "Le Kilimandjaro",
+        "Le mont Kenya",
+        "Le Ruwenzori",
+        "Le mont Cameroun"
+      ],
+      "correct": 0,
+      "explication": "Le Kibo, son sommet, culmine à 5 895 m en Tanzanie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel philosophe grec était le maître d'Alexandre le Grand ?",
+      "choices": [
+        "Aristote",
+        "Platon",
+        "Socrate",
+        "Diogène"
+      ],
+      "correct": 0,
+      "explication": "Platon fut le maître d'Aristote, lui-même élève de Socrate.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est l'organe principal de l'ONU où siègent cinq membres permanents ?",
+      "choices": [
+        "Le Conseil de sécurité",
+        "L'Assemblée générale",
+        "Le Conseil économique et social",
+        "La Cour internationale de justice"
+      ],
+      "correct": 0,
+      "explication": "Les cinq membres permanents (Chine, États-Unis, France, Royaume-Uni, Russie) disposent d'un droit de veto.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le seul métal liquide à température ambiante ?",
+      "choices": [
+        "Le mercure",
+        "Le gallium",
+        "Le césium",
+        "Le sodium"
+      ],
+      "correct": 0,
+      "explication": "Le gallium et le césium fondent juste au-dessus, vers 30 °C et 28 °C.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle ville est surnommée « la Venise du Nord » ?",
+      "choices": [
+        "Bruges",
+        "Amsterdam",
+        "Saint-Pétersbourg",
+        "Stockholm"
+      ],
+      "correct": 0,
+      "explication": "Plusieurs villes revendiquent le surnom ; il est le plus souvent attribué à Bruges et Amsterdam.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le vrai nom de Voltaire ?",
+      "choices": [
+        "François-Marie Arouet",
+        "Jean-Baptiste Poquelin",
+        "Henri Beyle",
+        "Aurore Dupin"
+      ],
+      "correct": 0,
+      "explication": "Poquelin est Molière, Henri Beyle Stendhal et Aurore Dupin George Sand.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la plus grande île de la Méditerranée ?",
+      "choices": [
+        "La Sicile",
+        "La Sardaigne",
+        "Chypre",
+        "La Corse"
+      ],
+      "correct": 0,
+      "explication": "La Sardaigne est deuxième, Chypre troisième et la Corse quatrième.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la planète qui tourne le plus vite sur elle-même dans le système solaire ?",
+      "choices": [
+        "Jupiter",
+        "Saturne",
+        "Mercure",
+        "La Terre"
+      ],
+      "correct": 0,
+      "explication": "Une journée sur Jupiter dure moins de 10 heures.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel peuple a fondé la ville de Marseille vers 600 av. J.-C. ?",
+      "choices": [
+        "Les Phocéens (Grecs)",
+        "Les Romains",
+        "Les Phéniciens",
+        "Les Celtes"
+      ],
+      "correct": 0,
+      "explication": "Les Grecs de Phocée l'appelaient Massalia.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui a écrit « Le Prince » (1532), traité de politique ?",
+      "choices": [
+        "Nicolas Machiavel",
+        "Thomas More",
+        "Érasme",
+        "Baldassare Castiglione"
+      ],
+      "correct": 0,
+      "explication": "Thomas More a écrit « L'Utopie » et Castiglione « Le Livre du courtisan ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel métal a pour symbole chimique « W », d'après son ancien nom wolfram ?",
+      "choices": [
+        "Le tungstène",
+        "Le vanadium",
+        "Le molybdène",
+        "Le cobalt"
+      ],
+      "correct": 0,
+      "explication": "C'est le métal qui a le point de fusion le plus élevé, environ 3 422 °C.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel pays possède le plus de fuseaux horaires, territoires d'outre-mer compris ?",
+      "choices": [
+        "La France",
+        "La Russie",
+        "Les États-Unis",
+        "Le Royaume-Uni"
+      ],
+      "correct": 0,
+      "explication": "Grâce à ses territoires ultramarins, la France en couvre 12 (13 avec la Terre Adélie).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel détroit sépare l'Asie de l'Amérique ?",
+      "choices": [
+        "Le détroit de Béring",
+        "Le détroit de Magellan",
+        "Le détroit de Malacca",
+        "Le détroit d'Ormuz"
+      ],
+      "correct": 0,
+      "explication": "Il ne mesure qu'environ 82 km de large ; Magellan est au sud de l'Amérique, Malacca et Ormuz en Asie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le pays le plus peuplé d'Afrique ?",
+      "choices": [
+        "Le Nigeria",
+        "L'Éthiopie",
+        "L'Égypte",
+        "La République démocratique du Congo"
+      ],
+      "correct": 0,
+      "explication": "Il dépasse les 220 millions d'habitants ; Lagos est l'une des plus grandes villes du continent.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la capitale de la Birmanie (Myanmar) depuis 2005 ?",
+      "choices": [
+        "Naypyidaw",
+        "Rangoun",
+        "Mandalay",
+        "Bago"
+      ],
+      "correct": 0,
+      "explication": "Rangoun (Yangon) reste la plus grande ville du pays.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel mathématicien a démontré en 1994 le dernier théorème de Fermat ?",
+      "choices": [
+        "Andrew Wiles",
+        "Grigori Perelman",
+        "Alexandre Grothendieck",
+        "Terence Tao"
+      ],
+      "correct": 0,
+      "explication": "Perelman a démontré la conjecture de Poincaré en 2003 et refusé la médaille Fields.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est l'ancien nom de la ville d'Istanbul avant Constantinople ?",
+      "choices": [
+        "Byzance",
+        "Nicée",
+        "Éphèse",
+        "Chalcédoine"
+      ],
+      "correct": 0,
+      "explication": "Constantin la refonda en 330 sous le nom de Nouvelle Rome, vite appelée Constantinople.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de pays compte l'Union européenne depuis le départ du Royaume-Uni en 2020 ?",
+      "choices": [
+        "27",
+        "28",
+        "25",
+        "26"
+      ],
+      "correct": 0,
+      "explication": "La Croatie, entrée en 2013, est le dernier pays à l'avoir rejointe.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du point le plus profond des océans ?",
+      "choices": [
+        "Le Challenger Deep (fosse des Mariannes)",
+        "La fosse de Porto Rico",
+        "La fosse des Tonga",
+        "Le Molloy Deep"
+      ],
+      "correct": 0,
+      "explication": "Il atteint environ 10 935 m de profondeur ; James Cameron y est descendu seul en 2012.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le seul pays traversé à la fois par l'équateur et le tropique du Capricorne ?",
+      "choices": [
+        "Le Brésil",
+        "L'Indonésie",
+        "Le Kenya",
+        "L'Équateur"
+      ],
+      "correct": 0,
+      "explication": "L'équateur traverse le nord du Brésil et le tropique du Capricorne passe près de São Paulo.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le plus long fleuve d'Europe ?",
+      "choices": [
+        "La Volga",
+        "Le Danube",
+        "Le Rhin",
+        "Le Dniepr"
+      ],
+      "correct": 0,
+      "explication": "La Volga mesure environ 3 530 km ; le Danube environ 2 850 km.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel peintre a réalisé « Guernica » en 1937 ?",
+      "choices": [
+        "Pablo Picasso",
+        "Joan Miró",
+        "Salvador Dalí",
+        "Juan Gris"
+      ],
+      "correct": 0,
+      "explication": "Commandé pour le pavillon espagnol de l'Exposition universelle de Paris, il dénonce le bombardement de la ville basque.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel économiste a écrit « La Richesse des nations » en 1776 ?",
+      "choices": [
+        "Adam Smith",
+        "David Ricardo",
+        "John Stuart Mill",
+        "Thomas Malthus"
+      ],
+      "correct": 0,
+      "explication": "Smith y développe l'image de la « main invisible » du marché.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la monnaie de la Suisse ?",
+      "choices": [
+        "Le franc suisse",
+        "L'euro",
+        "La couronne suisse",
+        "Le thaler"
+      ],
+      "correct": 0,
+      "explication": "Son code ISO est CHF, pour « Confoederatio Helvetica Franc ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel prix récompense les mathématiciens de moins de 40 ans tous les quatre ans ?",
+      "choices": [
+        "La médaille Fields",
+        "Le prix Abel",
+        "Le prix Turing",
+        "Le prix Wolf"
+      ],
+      "correct": 0,
+      "explication": "Le prix Abel, sans limite d'âge, est remis chaque année ; le prix Turing récompense l'informatique.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de l'alphabet utilisé en russe ?",
+      "choices": [
+        "Le cyrillique",
+        "Le glagolitique",
+        "Le grec",
+        "Le latin"
+      ],
+      "correct": 0,
+      "explication": "Il doit son nom à saint Cyrille, bien qu'il ait été élaboré par ses disciples ; le glagolitique l'a précédé.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel pays d'Amérique du Sud n'a aucun accès à la mer, avec le Paraguay ?",
+      "choices": [
+        "La Bolivie",
+        "L'Équateur",
+        "Le Venezuela",
+        "L'Uruguay"
+      ],
+      "correct": 0,
+      "explication": "La Bolivie a perdu son littoral au profit du Chili lors de la guerre du Pacifique (1879-1884).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel oiseau figure au centre du drapeau de l'Ouganda ?",
+      "choices": [
+        "La grue royale",
+        "L'aigle de Saladin",
+        "Le lion",
+        "Le condor"
+      ],
+      "correct": 0,
+      "explication": "La grue royale figure au centre du drapeau ougandais ; l'aigle de Saladin est sur celui de l'Égypte.",
+      "niveau": "difficile"
     }
   ]
 }

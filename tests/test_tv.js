@@ -1,6 +1,7 @@
 // Écran TV (/tv) : un écran en lecture seule rejoint une soirée avec son code, reçoit tout ce
 // que reçoit l'hôte (salon, jeu, progression, fin), ne peut rien piloter, et la soirée en
-// pilotage automatique continue jusqu'au bout même si l'écran de l'hôte est fermé.
+// pilotage automatique continue jusqu'au bout même si l'écran de l'hôte est fermé. Une nouvelle
+// soirée garde le même code : joueurs et TV restent connectés.
 const { URL, connectHost, connectPlayer } = require('./helpers');
 const { io } = require('socket.io-client');
 
@@ -87,7 +88,29 @@ async function main() {
   const next = nextEvent(tv, 'game:activate', (d) => d.type === 'quizduel', 3000);
   s2.host.emit('host:action', { code: s2.code, action: 'hub:next' });
   check((await next).phase === 'pick', 'l\'hôte relance à la main quand il veut');
+  const ended = nextEvent(tv, 'party:end', () => true, 3000);
   s2.host.emit('host:action', { code: s2.code, action: 'hub:end' });
+  await ended;
+
+  console.log('▶ Nouvelle soirée avec le même code');
+  const resetTv = nextEvent(tv, 'room:reset', () => true, 3000);
+  const resetPlayer = nextEvent(s2.players[0], 'room:reset', () => true, 3000);
+  const listAfter = nextEvent(tv, 'room:players', () => true, 3000);
+  s2.host.emit('host:action', { code: s2.code, action: 'hub:reset' });
+  check((await resetTv).code === s2.code && !!(await resetPlayer), 'la TV et les joueurs sont prévenus, le code ne change pas');
+  const list = await listAfter;
+  check(list.length === 2 && list.every((p) => p.score === 0 && p.connected), 'mêmes joueurs, toujours connectés, scores remis à zéro');
+  const re = await connectTv();
+  check((await tvJoin(re, s2.code)).phase === 'LOBBY', 'le salon est revenu à l\'accueil');
+  re.close();
+  const newcomer = connectPlayer();
+  await new Promise((r) => newcomer.on('connect', r));
+  check((await new Promise((r) => newcomer.emit('player:join', { code: s2.code, name: 'Emma' }, r))).ok, 'un nouveau joueur peut rejoindre avec le même code');
+  const relaunch = nextEvent(s2.players[1], 'game:activate', (d) => d.type === 'quizduel', 5000);
+  s2.host.emit('host:startParty', { code: s2.code, playlist: ['quizduel'], config: { quizduel: { ...QD, packNames: ['Culture générale'] } } });
+  check((await relaunch).phase === 'pick', 'nouvelle partie lancée sans que personne ne se reconnecte');
+  s2.host.emit('host:action', { code: s2.code, action: 'hub:end' });
+  newcomer.close();
 
   [tv, again, s2.host, ...players, ...s2.players].forEach((s) => s.close());
   console.log(failures ? `\n❌ ${failures} échec(s)` : '\n✅ Écran TV : tout est OK');

@@ -1109,6 +1109,486 @@
       ],
       "correct": 1,
       "explication": "Brooklyn Nine-Nine se déroule au 99e district de police de Brooklyn ; Jake Peralta en est le héros."
+    },
+    {
+      "q": "Dans « Breaking Bad », quel est le nom de code de Walter White dans le monde de la drogue ?",
+      "choices": [
+        "Heisenberg",
+        "Gus",
+        "Saul",
+        "Mike"
+      ],
+      "correct": 0,
+      "explication": "Il l'emprunte au physicien Werner Heisenberg, auteur du principe d'incertitude.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la chaîne de restauration rapide qui sert de couverture à Gus Fring dans « Breaking Bad » ?",
+      "choices": [
+        "Los Pollos Hermanos",
+        "Big Kahuna Burger",
+        "Krusty Burger",
+        "Monk's Café"
+      ],
+      "correct": 0,
+      "explication": "Big Kahuna Burger apparaît dans les films de Tarantino et Monk's Café dans « Seinfeld ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « Game of Thrones », quel est le nom de la famille dont la devise est « L'hiver vient » ?",
+      "choices": [
+        "Les Stark",
+        "Les Lannister",
+        "Les Targaryen",
+        "Les Baratheon"
+      ],
+      "correct": 0,
+      "explication": "La devise des Lannister est « Je rugis ! » et celle des Targaryen « Feu et sang ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Comment s'appelle l'auteur des romans adaptés dans « Game of Thrones » ?",
+      "choices": [
+        "George R. R. Martin",
+        "J. R. R. Tolkien",
+        "Robert Jordan",
+        "Brandon Sanderson"
+      ],
+      "correct": 0,
+      "explication": "La saga s'appelle « Le Trône de fer » (« A Song of Ice and Fire »).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « Les Soprano », dans quel État américain vit Tony Soprano ?",
+      "choices": [
+        "Le New Jersey",
+        "New York",
+        "L'Illinois",
+        "Le Massachusetts"
+      ],
+      "correct": 0,
+      "explication": "La série de HBO a été diffusée de 1999 à 2007.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle série de HBO suit des policiers et des trafiquants de drogue à Baltimore ?",
+      "choices": [
+        "The Wire",
+        "The Shield",
+        "Homicide",
+        "NYPD Blue"
+      ],
+      "correct": 0,
+      "explication": "« Homicide » se déroulait aussi à Baltimore, d'après un livre de David Simon, créateur de « The Wire ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la ville fictive où se déroule « Twin Peaks » ?",
+      "choices": [
+        "Twin Peaks",
+        "Hawkins",
+        "Sunnydale",
+        "Springfield"
+      ],
+      "correct": 0,
+      "explication": "Hawkins est la ville de « Stranger Things » et Sunnydale celle de « Buffy ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle question lance l'intrigue de « Twin Peaks » en 1990 ?",
+      "choices": [
+        "Qui a tué Laura Palmer ?",
+        "Qui a tiré sur J.R. ?",
+        "Où est passé Will Byers ?",
+        "Qui est Gossip Girl ?"
+      ],
+      "correct": 0,
+      "explication": "« Qui a tiré sur J.R. ? » était le cliffhanger de « Dallas » en 1980.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans quelle ville se déroule « Stranger Things » ?",
+      "choices": [
+        "Hawkins, dans l'Indiana",
+        "Derry, dans le Maine",
+        "Castle Rock, dans le Maine",
+        "Riverdale"
+      ],
+      "correct": 0,
+      "explication": "Derry et Castle Rock sont des villes fictives de Stephen King.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du pays imaginaire de la série « Kaamelott » ?",
+      "choices": [
+        "Le royaume de Logres",
+        "La Bretagne",
+        "Camelot",
+        "Avalon"
+      ],
+      "correct": 0,
+      "explication": "Kaamelott est le nom du château d'Arthur.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui a créé et interprète le roi Arthur dans « Kaamelott » ?",
+      "choices": [
+        "Alexandre Astier",
+        "Franck Pitiot",
+        "Jean-Christophe Hembert",
+        "Lionnel Astier"
+      ],
+      "correct": 0,
+      "explication": "Franck Pitiot joue Perceval et Lionnel Astier, son père, joue Léodagan.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle série française de Canal+ (2005-2012) racontait la vie d'une brigade de police parisienne ?",
+      "choices": [
+        "Engrenages",
+        "Braquo",
+        "Le Bureau des légendes",
+        "Les Revenants"
+      ],
+      "correct": 0,
+      "explication": "« Le Bureau des légendes » se déroule à la DGSE.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle série d'Éric Rochant se déroule au sein de la DGSE ?",
+      "choices": [
+        "Le Bureau des légendes",
+        "Engrenages",
+        "Baron noir",
+        "Mafiosa"
+      ],
+      "correct": 0,
+      "explication": "« Baron noir » suit un homme politique interprété par Kad Merad.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle série française de Netflix met en scène un gentleman cambrioleur joué par Omar Sy ?",
+      "choices": [
+        "Lupin",
+        "Arsène",
+        "Le Cambrioleur",
+        "Assane"
+      ],
+      "correct": 0,
+      "explication": "Le personnage, Assane Diop, s'inspire d'Arsène Lupin.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle série britannique suit une famille aristocratique et ses domestiques au début du XXe siècle ?",
+      "choices": [
+        "Downton Abbey",
+        "The Crown",
+        "Peaky Blinders",
+        "Bridgerton"
+      ],
+      "correct": 0,
+      "explication": "« Peaky Blinders » suit un gang de Birmingham après la Première Guerre mondiale.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel acteur incarne Thomas Shelby dans « Peaky Blinders » ?",
+      "choices": [
+        "Cillian Murphy",
+        "Tom Hardy",
+        "Paul Anderson",
+        "Benedict Cumberbatch"
+      ],
+      "correct": 0,
+      "explication": "Il a reçu l'Oscar du meilleur acteur en 2024 pour « Oppenheimer ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel acteur a incarné Sherlock Holmes dans la série « Sherlock » de la BBC ?",
+      "choices": [
+        "Benedict Cumberbatch",
+        "Martin Freeman",
+        "Jonny Lee Miller",
+        "Robert Downey Jr."
+      ],
+      "correct": 0,
+      "explication": "Martin Freeman jouait Watson ; Jonny Lee Miller a été Holmes dans « Elementary ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du vaisseau dans « Star Trek » (série originale) ?",
+      "choices": [
+        "L'USS Enterprise",
+        "Le Millennium Falcon",
+        "Le Serenity",
+        "Le Galactica"
+      ],
+      "correct": 0,
+      "explication": "Le Serenity est le vaisseau de « Firefly » et le Millennium Falcon celui de « Star Wars ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle série britannique, lancée en 1963, met en scène un extraterrestre voyageant dans le temps avec son TARDIS ?",
+      "choices": [
+        "Doctor Who",
+        "Red Dwarf",
+        "The Prisoner",
+        "Blake's 7"
+      ],
+      "correct": 0,
+      "explication": "C'est la plus longue série de science-fiction de l'histoire.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle série met en scène des amis étudiants en médecine à l'hôpital Seattle Grace ?",
+      "choices": [
+        "Grey's Anatomy",
+        "Urgences",
+        "Scrubs",
+        "Dr House"
+      ],
+      "correct": 0,
+      "explication": "« Urgences » se déroulait à Chicago et « Scrubs » au Sacré-Cœur.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel acteur incarne le docteur Gregory House dans « Dr House » ?",
+      "choices": [
+        "Hugh Laurie",
+        "Hugh Grant",
+        "Kiefer Sutherland",
+        "Patrick Dempsey"
+      ],
+      "correct": 0,
+      "explication": "Kiefer Sutherland jouait Jack Bauer dans « 24 heures chrono ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du bar où se retrouvent les personnages de « How I Met Your Mother » ?",
+      "choices": [
+        "Le MacLaren's",
+        "Le Cheers",
+        "Le Paddy's Pub",
+        "Le Moe's"
+      ],
+      "correct": 0,
+      "explication": "Le Paddy's Pub est celui de « It's Always Sunny in Philadelphia » et le Moe's celui des Simpson.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « The Office » (version américaine), pour quelle entreprise de papier travaillent les personnages ?",
+      "choices": [
+        "Dunder Mifflin",
+        "Wernham Hogg",
+        "Initech",
+        "Sterling Cooper"
+      ],
+      "correct": 0,
+      "explication": "Wernham Hogg est l'entreprise de la version britannique ; Sterling Cooper l'agence de « Mad Men ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle série met en scène une agence de publicité new-yorkaise des années 1960 ?",
+      "choices": [
+        "Mad Men",
+        "Suits",
+        "Succession",
+        "Billions"
+      ],
+      "correct": 0,
+      "explication": "Don Draper, son héros, est joué par Jon Hamm.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle série sud-coréenne de Netflix, sortie en 2021, met en scène des jeux d'enfants mortels ?",
+      "choices": [
+        "Squid Game",
+        "Kingdom",
+        "Alice in Borderland",
+        "All of Us Are Dead"
+      ],
+      "correct": 0,
+      "explication": "« Alice in Borderland » est une série japonaise au concept proche.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle série espagnole met en scène le braquage de la Fabrique nationale de la monnaie ?",
+      "choices": [
+        "La casa de papel",
+        "Élite",
+        "Vis a vis",
+        "Money Heist Korea"
+      ],
+      "correct": 0,
+      "explication": "Le Professeur dirige des braqueurs portant des noms de villes.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de l'émission culte de Canal+ présentée par Antoine de Caunes et José Garcia ?",
+      "choices": [
+        "Nulle part ailleurs",
+        "Les Guignols de l'info",
+        "Le Grand Journal",
+        "Groland"
+      ],
+      "correct": 0,
+      "explication": "Les Guignols ont été diffusés de 1988 à 2018.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle émission de télévision française a été présentée par Jacques Martin le dimanche de 1977 à 1998 ?",
+      "choices": [
+        "L'École des fans",
+        "Champs-Élysées",
+        "Le Grand Échiquier",
+        "Sacrée Soirée"
+      ],
+      "correct": 0,
+      "explication": "« Champs-Élysées » était présentée par Michel Drucker.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel animateur a présenté « Questions pour un champion » de 1988 à 2015 ?",
+      "choices": [
+        "Julien Lepers",
+        "Samuel Étienne",
+        "Laurent Romejko",
+        "Jean-Pierre Foucault"
+      ],
+      "correct": 0,
+      "explication": "Samuel Étienne lui a succédé en 2016.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui a créé le jeu télévisé « Fort Boyard », lancé en 1990 ?",
+      "choices": [
+        "Jacques Antoine",
+        "Jacques Martin",
+        "Guy Lux",
+        "Pierre Bellemare"
+      ],
+      "correct": 0,
+      "explication": "Jacques Antoine a aussi créé « La Chasse aux trésors » ; Guy Lux a lancé « Intervilles ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle émission de M6, lancée en 2001, a été l'une des premières télé-réalités françaises ?",
+      "choices": [
+        "Loft Story",
+        "Star Academy",
+        "Koh-Lanta",
+        "Secret Story"
+      ],
+      "correct": 0,
+      "explication": "Koh-Lanta, sur TF1, a été lancé en 2001 aussi, quelques semaines après Loft Story.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la profession d'Homer Simpson ?",
+      "choices": [
+        "Inspecteur de la sécurité à la centrale nucléaire",
+        "Barman",
+        "Conducteur de bus",
+        "Policier"
+      ],
+      "correct": 0,
+      "explication": "Il travaille au secteur 7G de la centrale de M. Burns.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « Les Simpson », quel est le nom du bar de Moe ?",
+      "choices": [
+        "La taverne de Moe",
+        "Le Paddy's Pub",
+        "Le MacLaren's",
+        "Le Cheers"
+      ],
+      "correct": 0,
+      "explication": "Homer y boit la bière Duff.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle série animée met en scène quatre garçons dans une petite ville du Colorado ?",
+      "choices": [
+        "South Park",
+        "Les Griffin",
+        "American Dad",
+        "Bob's Burgers"
+      ],
+      "correct": 0,
+      "explication": "Elle a été créée par Trey Parker et Matt Stone en 1997.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle série de HBO, sortie en 2019, retrace la catastrophe nucléaire de 1986 ?",
+      "choices": [
+        "Chernobyl",
+        "The Terror",
+        "Band of Brothers",
+        "The Pacific"
+      ],
+      "correct": 0,
+      "explication": "Elle a remporté l'Emmy de la meilleure mini-série en 2019.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel personnage de « The Crown » est incarné successivement par Claire Foy, Olivia Colman et Imelda Staunton ?",
+      "choices": [
+        "Élisabeth II",
+        "La princesse Margaret",
+        "Diana",
+        "Camilla"
+      ],
+      "correct": 0,
+      "explication": "Vanessa Kirby, Helena Bonham Carter et Lesley Manville ont incarné Margaret.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle série suit la famille Roy, à la tête d'un empire médiatique ?",
+      "choices": [
+        "Succession",
+        "Billions",
+        "Dallas",
+        "Dynastie"
+      ],
+      "correct": 0,
+      "explication": "Elle a remporté l'Emmy de la meilleure série dramatique en 2020, 2022 et 2023.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle série dérivée de « Breaking Bad » suit l'avocat Jimmy McGill ?",
+      "choices": [
+        "Better Call Saul",
+        "El Camino",
+        "Saul Goodman & Co",
+        "The Lawyer"
+      ],
+      "correct": 0,
+      "explication": "« El Camino » est un film suite centré sur Jesse Pinkman.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle série française a été adaptée aux États-Unis sous le nom de « The Returned » ?",
+      "choices": [
+        "Les Revenants",
+        "Les Témoins",
+        "Zone blanche",
+        "Marianne"
+      ],
+      "correct": 0,
+      "explication": "La série de Canal+ a été diffusée à partir de 2012.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle série française a été la première produite par Netflix en France, en 2016 ?",
+      "choices": [
+        "Marseille",
+        "Plan cœur",
+        "Lupin",
+        "Dix pour cent"
+      ],
+      "correct": 0,
+      "explication": "Elle met en scène Gérard Depardieu dans le rôle du maire de Marseille.",
+      "niveau": "difficile"
     }
   ]
 }

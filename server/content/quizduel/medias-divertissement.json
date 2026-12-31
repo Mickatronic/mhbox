@@ -1108,6 +1108,486 @@
       ],
       "correct": 1,
       "explication": "Fortnite, d'Epic Games, a popularisé le battle royale en 2017 avec un mode gratuit."
+    },
+    {
+      "q": "Quel journal français a été fondé en 1944 à la demande du général de Gaulle, par Hubert Beuve-Méry ?",
+      "choices": [
+        "Le Monde",
+        "Le Figaro",
+        "Libération",
+        "France-Soir"
+      ],
+      "correct": 0,
+      "explication": "Le Figaro date de 1826 et Libération de 1973, cofondé par Jean-Paul Sartre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le plus ancien quotidien français encore publié ?",
+      "choices": [
+        "Le Figaro",
+        "Le Monde",
+        "L'Humanité",
+        "La Croix"
+      ],
+      "correct": 0,
+      "explication": "Fondé en 1826 comme hebdomadaire satirique, il est devenu quotidien en 1866.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel philosophe a cofondé le quotidien Libération en 1973 ?",
+      "choices": [
+        "Jean-Paul Sartre",
+        "Michel Foucault",
+        "Gilles Deleuze",
+        "Raymond Aron"
+      ],
+      "correct": 0,
+      "explication": "Serge July l'a ensuite dirigé pendant plus de trente ans.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel journaliste américain a révélé le scandale du Watergate avec Bob Woodward ?",
+      "choices": [
+        "Carl Bernstein",
+        "Seymour Hersh",
+        "Walter Cronkite",
+        "Ben Bradlee"
+      ],
+      "correct": 0,
+      "explication": "Ben Bradlee dirigeait alors la rédaction du Washington Post.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le surnom de l'informateur des journalistes du Watergate, révélé en 2005 ?",
+      "choices": [
+        "Gorge profonde",
+        "L'homme de l'ombre",
+        "Le Corbeau",
+        "Le Fantôme"
+      ],
+      "correct": 0,
+      "explication": "Il s'agissait de Mark Felt, numéro deux du FBI.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel magnat de la presse a inspiré le film « Citizen Kane » d'Orson Welles ?",
+      "choices": [
+        "William Randolph Hearst",
+        "Joseph Pulitzer",
+        "Rupert Murdoch",
+        "Henry Luce"
+      ],
+      "correct": 0,
+      "explication": "Hearst tenta d'empêcher la sortie du film en 1941.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel prix journalistique américain doit son nom à un éditeur de presse né en Hongrie ?",
+      "choices": [
+        "Le prix Pulitzer",
+        "Le prix Albert-Londres",
+        "Le prix Peabody",
+        "Le prix Emmy"
+      ],
+      "correct": 0,
+      "explication": "Le prix Albert-Londres est la grande récompense du journalisme francophone.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du prix récompensant chaque année le meilleur grand reporter de la presse écrite francophone ?",
+      "choices": [
+        "Le prix Albert-Londres",
+        "Le prix Bayeux",
+        "Le prix Pulitzer",
+        "Le prix Varenne"
+      ],
+      "correct": 0,
+      "explication": "Albert Londres a disparu en 1932 dans l'incendie du paquebot Georges Philippar.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle agence de presse française est la plus ancienne du monde, héritière de l'agence Havas fondée en 1835 ?",
+      "choices": [
+        "L'Agence France-Presse",
+        "Reuters",
+        "Associated Press",
+        "L'ANSA"
+      ],
+      "correct": 0,
+      "explication": "Reuters a été fondée en 1851 à Londres par un ancien employé de Havas.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle radio dite « pirate » émettait depuis un bateau au large des côtes anglaises à partir de 1964 ?",
+      "choices": [
+        "Radio Caroline",
+        "Radio Luxembourg",
+        "Radio Free Europe",
+        "Radio Nova"
+      ],
+      "correct": 0,
+      "explication": "Elle contournait le monopole de la BBC ; Radio Free Europe était financée par les États-Unis pendant la guerre froide.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle émission de radio de Pierre Bellemare racontait des histoires vraies extraordinaires ?",
+      "choices": [
+        "Les Dossiers extraordinaires",
+        "Les Grosses Têtes",
+        "Le Masque et la Plume",
+        "Rendez-vous avec X"
+      ],
+      "correct": 0,
+      "explication": "Les Grosses Têtes ont été créées par Philippe Bouvard en 1977.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle émission de radio littéraire et critique existe depuis 1955 sur France Inter ?",
+      "choices": [
+        "Le Masque et la Plume",
+        "Apostrophes",
+        "La Grande Librairie",
+        "Bouillon de culture"
+      ],
+      "correct": 0,
+      "explication": "« Apostrophes » était l'émission de télévision de Bernard Pivot.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel événement radiophonique de 1938 aurait semé la panique aux États-Unis en simulant une invasion martienne ?",
+      "choices": [
+        "« La Guerre des mondes » d'Orson Welles",
+        "« Le Voyage dans la Lune »",
+        "« Le Monde perdu »",
+        "« Le Jour où la Terre s'arrêta »"
+      ],
+      "correct": 0,
+      "explication": "L'ampleur de la panique a été largement exagérée par la presse de l'époque.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle chaîne française a été la première chaîne privée en clair, lancée en 1984 ?",
+      "choices": [
+        "Canal+",
+        "TF1",
+        "M6",
+        "La Cinq"
+      ],
+      "correct": 0,
+      "explication": "Canal+ était cryptée ; La Cinq, lancée en 1986, fut la première chaîne privée gratuite.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle première chaîne privée gratuite française a disparu en 1992 ?",
+      "choices": [
+        "La Cinq",
+        "TV6",
+        "Canal+",
+        "La Sept"
+      ],
+      "correct": 0,
+      "explication": "La Sept, chaîne culturelle, est l'ancêtre d'Arte.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "En quelle année TF1 a-t-elle été privatisée ?",
+      "choices": [
+        "1987",
+        "1982",
+        "1990",
+        "1995"
+      ],
+      "correct": 0,
+      "explication": "Elle a été cédée au groupe Bouygues.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel service de vidéo à la demande, fondé en 1997, louait d'abord des DVD par courrier ?",
+      "choices": [
+        "Netflix",
+        "Blockbuster",
+        "Hulu",
+        "Amazon Prime Video"
+      ],
+      "correct": 0,
+      "explication": "Reed Hastings et Marc Randolph l'ont fondé ; le streaming est arrivé en 2007.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu vidéo est devenu en 2023 le plus vendu de l'histoire, avec plus de 300 millions d'exemplaires ?",
+      "choices": [
+        "Minecraft",
+        "Tetris",
+        "GTA V",
+        "Wii Sports"
+      ],
+      "correct": 0,
+      "explication": "Minecraft a été créé par Markus Persson et racheté par Microsoft en 2014.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle plateforme de vidéos a été rachetée par Google en 2006 pour 1,65 milliard de dollars ?",
+      "choices": [
+        "YouTube",
+        "Dailymotion",
+        "Vimeo",
+        "Twitch"
+      ],
+      "correct": 0,
+      "explication": "La première vidéo, « Me at the zoo », a été mise en ligne en 2005.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle plateforme française de vidéos a été lancée en 2005, la même année que YouTube ?",
+      "choices": [
+        "Dailymotion",
+        "Vimeo",
+        "Deezer",
+        "Wat"
+      ],
+      "correct": 0,
+      "explication": "Deezer est un service de musique en ligne français lancé en 2007.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel service de streaming musical a été fondé en Suède en 2006 ?",
+      "choices": [
+        "Spotify",
+        "Deezer",
+        "SoundCloud",
+        "Tidal"
+      ],
+      "correct": 0,
+      "explication": "Tidal appartient à Block, l'entreprise de Jack Dorsey.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle plateforme de diffusion en direct, centrée sur les jeux vidéo, a été rachetée par Amazon en 2014 ?",
+      "choices": [
+        "Twitch",
+        "Kick",
+        "Discord",
+        "Steam"
+      ],
+      "correct": 0,
+      "explication": "Elle était issue de Justin.tv.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel réseau social chinois est connu hors de Chine sous le nom de TikTok ?",
+      "choices": [
+        "Douyin",
+        "Weibo",
+        "WeChat",
+        "Kuaishou"
+      ],
+      "correct": 0,
+      "explication": "Les deux applications sont développées par ByteDance, mais séparées.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle série a battu en 2019 le record du nombre de nominations aux Emmy Awards pour une saison ?",
+      "choices": [
+        "Game of Thrones",
+        "Breaking Bad",
+        "The Crown",
+        "Succession"
+      ],
+      "correct": 0,
+      "explication": "Elle a obtenu 32 nominations pour sa dernière saison.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel magazine américain désigne chaque année sa « Personnalité de l'année » ?",
+      "choices": [
+        "Time",
+        "Newsweek",
+        "Forbes",
+        "Rolling Stone"
+      ],
+      "correct": 0,
+      "explication": "Charles Lindbergh a été le premier désigné, en 1927.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel animateur a présenté le journal de TF1 de 1987 à 2008 ?",
+      "choices": [
+        "Patrick Poivre d'Arvor",
+        "Jean-Pierre Pernaut",
+        "Claire Chazal",
+        "Laurent Delahousse"
+      ],
+      "correct": 0,
+      "explication": "Pernaut présentait le journal de 13 heures de 1988 à 2020.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel animateur a présenté « Apostrophes » de 1975 à 1990 ?",
+      "choices": [
+        "Bernard Pivot",
+        "Michel Polac",
+        "Jacques Chancel",
+        "Frédéric Mitterrand"
+      ],
+      "correct": 0,
+      "explication": "Il a ensuite présenté « Bouillon de culture » de 1991 à 2001.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle émission de Jacques Chancel, diffusée à la radio de 1968 à 1982, portait le nom d'un mot latin ?",
+      "choices": [
+        "Radioscopie",
+        "Le Grand Échiquier",
+        "Ex libris",
+        "Hebdo"
+      ],
+      "correct": 0,
+      "explication": "« Le Grand Échiquier » était son émission de télévision.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film a remporté la toute première Palme d'or, sous ce nom, en 1955 ?",
+      "choices": [
+        "Marty",
+        "Le Salaire de la peur",
+        "Orfeu Negro",
+        "La Dolce Vita"
+      ],
+      "correct": 0,
+      "explication": "Avant 1955, le festival de Cannes remettait un « Grand Prix » ; « Le Salaire de la peur » l'avait reçu en 1953.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la récompense de la Mostra de Venise ?",
+      "choices": [
+        "Le Lion d'or",
+        "L'Ours d'or",
+        "La Coquille d'or",
+        "Le Léopard d'or"
+      ],
+      "correct": 0,
+      "explication": "La Coquille d'or est décernée à Saint-Sébastien et le Léopard d'or à Locarno.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle chaîne d'information en continu américaine a été lancée en 1980 par Ted Turner ?",
+      "choices": [
+        "CNN",
+        "Fox News",
+        "MSNBC",
+        "CNBC"
+      ],
+      "correct": 0,
+      "explication": "Fox News a été lancée en 1996 par Rupert Murdoch.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle chaîne d'information qatarie a été lancée en 1996 ?",
+      "choices": [
+        "Al Jazeera",
+        "Al Arabiya",
+        "France 24",
+        "Sky News Arabia"
+      ],
+      "correct": 0,
+      "explication": "Al Arabiya est saoudienne et a été lancée en 2003.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel journal satirique français est surnommé « le Canard » ?",
+      "choices": [
+        "Le Canard enchaîné",
+        "Charlie Hebdo",
+        "Hara-Kiri",
+        "Fluide glacial"
+      ],
+      "correct": 0,
+      "explication": "Fondé en 1915, il ne publie pas de publicité.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la fausse information publiée en 1835 par le New York Sun sur des habitants de la Lune ?",
+      "choices": [
+        "The Great Moon Hoax",
+        "The Lunar Fraud",
+        "The Moon Men Affair",
+        "The Selenite Scandal"
+      ],
+      "correct": 0,
+      "explication": "Le journal attribuait faussement la découverte à l'astronome John Herschel.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle web-série française de 2008, réalisée par Kyan Khojandi, est devenue une série courte sur Canal+ ?",
+      "choices": [
+        "Bref",
+        "Kaamelott",
+        "Les Kassos",
+        "Serge le Mytho"
+      ],
+      "correct": 0,
+      "explication": "« Bref » a été diffusée en 2011-2012 ; une saison 2 est sortie en 2025.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel présentateur a animé « Des chiffres et des lettres » de 1965 à 1989 ?",
+      "choices": [
+        "Patrice Laffont",
+        "Laurent Romejko",
+        "Max Favalelli",
+        "Bernard Pivot"
+      ],
+      "correct": 0,
+      "explication": "Max Favalelli en a été un arbitre emblématique des lettres.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle émission de France 2 a été présentée par Jean-Luc Delarue de 1994 à 2007 ?",
+      "choices": [
+        "Ça se discute",
+        "Nulle part ailleurs",
+        "Envoyé spécial",
+        "Le Droit de savoir"
+      ],
+      "correct": 0,
+      "explication": "« Envoyé spécial » est un magazine d'information de France 2 depuis 1990.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu télévisé britannique a donné naissance à « Qui veut gagner des millions ? » ?",
+      "choices": [
+        "Who Wants to Be a Millionaire?",
+        "The Chase",
+        "Mastermind",
+        "The Weakest Link"
+      ],
+      "correct": 0,
+      "explication": "La version britannique a été lancée en 1998 et adaptée dans plus de 100 pays.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel acteur a reçu le premier César du meilleur acteur, en 1976 ?",
+      "choices": [
+        "Philippe Noiret",
+        "Jean Gabin",
+        "Gérard Depardieu",
+        "Michel Serrault"
+      ],
+      "correct": 0,
+      "explication": "Il l'obtint pour « Le Vieux Fusil » de Robert Enrico, qui reçut aussi le César du meilleur film.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de l'organisme de mesure d'audience de la télévision en France ?",
+      "choices": [
+        "Médiamétrie",
+        "Ipsos",
+        "GfK",
+        "Kantar"
+      ],
+      "correct": 0,
+      "explication": "Créé en 1985, il mesure aussi la radio et Internet.",
+      "niveau": "difficile"
     }
   ]
 }

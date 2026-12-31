@@ -1111,6 +1111,486 @@
       ],
       "correct": 0,
       "explication": "« Kratos », le pouvoir, se retrouve dans « aristocratie » (pouvoir des meilleurs) ou « bureaucratie »."
+    },
+    {
+      "q": "De quelle langue vient le mot français « algèbre » ?",
+      "choices": [
+        "L'arabe",
+        "Le grec",
+        "Le persan",
+        "Le latin"
+      ],
+      "correct": 0,
+      "explication": "« Al-jabr » signifie « la réduction » ; il figure dans le titre d'un traité d'al-Khwârizmî au IXe siècle.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Le mot « algorithme » vient du nom de quel savant ?",
+      "choices": [
+        "Al-Khwârizmî",
+        "Avicenne",
+        "Averroès",
+        "Al-Biruni"
+      ],
+      "correct": 0,
+      "explication": "Son nom latinisé, « Algoritmi », a donné le mot.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel mot français vient du nahuatl, la langue des Aztèques ?",
+      "choices": [
+        "Chocolat",
+        "Café",
+        "Sucre",
+        "Vanille"
+      ],
+      "correct": 0,
+      "explication": "« Xocolatl » a donné chocolat ; tomate et avocat viennent aussi du nahuatl, café de l'arabe par le turc.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "De quelle langue vient le mot « kayak » ?",
+      "choices": [
+        "L'inuktitut",
+        "Le norvégien",
+        "Le finnois",
+        "L'aléoute"
+      ],
+      "correct": 0,
+      "explication": "Le kayak inuit était fait d'une armature de bois couverte de peaux de phoque.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel mot français vient du malais ?",
+      "choices": [
+        "Orang-outan",
+        "Kangourou",
+        "Jungle",
+        "Bungalow"
+      ],
+      "correct": 0,
+      "explication": "« Orang hutan » signifie « homme de la forêt » ; jungle et bungalow viennent de l'hindi et du bengali.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle langue a donné au français le mot « bizarre », d'abord au sens de « vaillant » ?",
+      "choices": [
+        "L'italien",
+        "L'espagnol",
+        "Le basque",
+        "Le provençal"
+      ],
+      "correct": 0,
+      "explication": "En italien, « bizzarro » signifiait « emporté, coléreux ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « tirer le diable par la queue » ?",
+      "choices": [
+        "Avoir du mal à subvenir à ses besoins",
+        "Défier le destin",
+        "Provoquer la colère de quelqu'un",
+        "Faire une bêtise"
+      ],
+      "correct": 0,
+      "explication": "L'image est celle d'un effort vain et sans fin pour obtenir quelque chose du diable.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que désigne un « hapax » en linguistique ?",
+      "choices": [
+        "Un mot qui n'apparaît qu'une seule fois dans un corpus",
+        "Un mot qui se lit dans les deux sens",
+        "Un mot emprunté sans adaptation",
+        "Un mot dont le sens s'est inversé"
+      ],
+      "correct": 0,
+      "explication": "Un mot qui se lit dans les deux sens est un palindrome.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Comment appelle-t-on un mot formé des initiales d'autres mots et qui se prononce comme un mot ordinaire, comme « Unesco » ?",
+      "choices": [
+        "Un acronyme",
+        "Un sigle",
+        "Un apocope",
+        "Un mot-valise"
+      ],
+      "correct": 0,
+      "explication": "Un sigle s'épelle lettre par lettre, comme « SNCF ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Comment appelle-t-on un mot formé par la fusion de deux mots, comme « franglais » ?",
+      "choices": [
+        "Un mot-valise",
+        "Un calque",
+        "Un néologisme",
+        "Un paronyme"
+      ],
+      "correct": 0,
+      "explication": "Le terme vient de Lewis Carroll (« portmanteau word »).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle figure de style consiste à dire moins pour suggérer plus, comme « Va, je ne te hais point » ?",
+      "choices": [
+        "La litote",
+        "L'euphémisme",
+        "L'hyperbole",
+        "L'antiphrase"
+      ],
+      "correct": 0,
+      "explication": "L'euphémisme atténue une réalité désagréable ; la litote en dit moins pour signifier davantage.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle figure de style réunit deux mots de sens contraire, comme « cette obscure clarté » ?",
+      "choices": [
+        "L'oxymore",
+        "L'antithèse",
+        "Le chiasme",
+        "La métonymie"
+      ],
+      "correct": 0,
+      "explication": "L'antithèse oppose deux idées dans une phrase ; l'oxymore les accole dans un même groupe.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression latine « hic et nunc » ?",
+      "choices": [
+        "Ici et maintenant",
+        "Ceci et cela",
+        "Ici et là",
+        "Désormais et pour toujours"
+      ],
+      "correct": 0,
+      "explication": "Elle s'emploie en philosophie et en psychologie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de langues officielles compte l'Union européenne ?",
+      "choices": [
+        "24",
+        "27",
+        "20",
+        "12"
+      ],
+      "correct": 0,
+      "explication": "Le gaélique irlandais, le maltais et l'estonien en font partie ; le luxembourgeois non.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle langue est parlée par le plus grand nombre de personnes en Afrique comme langue véhiculaire ?",
+      "choices": [
+        "Le swahili",
+        "L'amharique",
+        "Le haoussa",
+        "Le yoruba"
+      ],
+      "correct": 0,
+      "explication": "Le swahili est langue officielle au Kenya, en Tanzanie et en Ouganda, et langue de travail de l'Union africaine.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle langue isolée, sans parenté connue, est parlée de part et d'autre des Pyrénées ?",
+      "choices": [
+        "Le basque",
+        "Le catalan",
+        "L'occitan",
+        "L'aragonais"
+      ],
+      "correct": 0,
+      "explication": "Le catalan, l'occitan et l'aragonais sont des langues romanes.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "À quelle famille de langues appartient le hongrois ?",
+      "choices": [
+        "Finno-ougrienne",
+        "Slave",
+        "Germanique",
+        "Turque"
+      ],
+      "correct": 0,
+      "explication": "Le finnois et l'estonien sont ses cousins lointains.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle langue le roi François Ier a-t-il imposée dans les actes officiels par l'ordonnance de Villers-Cotterêts en 1539 ?",
+      "choices": [
+        "Le français",
+        "Le latin",
+        "L'occitan",
+        "Le francien"
+      ],
+      "correct": 0,
+      "explication": "Elle remplace le latin dans les actes de justice et l'administration.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « faire chou blanc » ?",
+      "choices": [
+        "Échouer, ne rien obtenir",
+        "Se montrer naïf",
+        "Faire un mauvais repas",
+        "Gagner sans effort"
+      ],
+      "correct": 0,
+      "explication": "Elle viendrait du jeu de quilles, où « coup » se disait « choup » en Berry.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "D'où vient l'expression « être sur la sellette » ?",
+      "choices": [
+        "Du petit siège bas des accusés lors des interrogatoires",
+        "De l'équitation",
+        "D'un instrument de torture",
+        "De la selle des sculpteurs"
+      ],
+      "correct": 0,
+      "explication": "La sellette était un petit tabouret sur lequel on faisait asseoir l'accusé.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « avoir maille à partir avec quelqu'un » ?",
+      "choices": [
+        "Avoir un différend avec lui",
+        "Lui devoir de l'argent",
+        "Partager un secret avec lui",
+        "Partir en voyage avec lui"
+      ],
+      "correct": 0,
+      "explication": "La maille était une petite pièce de monnaie difficile à partager (« partir » signifiait partager).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le pluriel de « un aïeul » quand il désigne les ancêtres en général ?",
+      "choices": [
+        "Des aïeux",
+        "Des aïeuls",
+        "Des aïeuxs",
+        "Des aïeules"
+      ],
+      "correct": 0,
+      "explication": "« Aïeuls » désigne précisément les grands-parents.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le sens premier du mot « travail », venu du latin « tripalium » ?",
+      "choices": [
+        "Un instrument de torture ou de contention",
+        "Un outil agricole",
+        "Un lieu de rassemblement",
+        "Une mesure de temps"
+      ],
+      "correct": 0,
+      "explication": "L'étymologie par « tripalium » est la plus répandue, bien que discutée.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que désigne le mot « callipyge » ?",
+      "choices": [
+        "Qui a de belles fesses",
+        "Qui a une belle écriture",
+        "Qui a une belle voix",
+        "Qui a de beaux cheveux"
+      ],
+      "correct": 0,
+      "explication": "Du grec « kallos » (beauté) et « pugê » (fesses) ; la Vénus callipyge est une statue antique célèbre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel mot désigne la peur irrationnelle du nombre 13 ?",
+      "choices": [
+        "La triskaïdékaphobie",
+        "L'hexakosioihexekontahexaphobie",
+        "La paraskevidékatriaphobie",
+        "La numérophobie"
+      ],
+      "correct": 0,
+      "explication": "La paraskevidékatriaphobie est la peur du vendredi 13 et l'hexakosioihexekontahexaphobie celle du nombre 666.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'adjectif « ubuesque » ?",
+      "choices": [
+        "D'une absurdité grotesque",
+        "D'une grande richesse",
+        "D'une cruauté raffinée",
+        "D'une rare élégance"
+      ],
+      "correct": 0,
+      "explication": "Il vient de « Ubu roi », pièce d'Alfred Jarry créée en 1896.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "De quel personnage littéraire vient le mot « tartufe » ?",
+      "choices": [
+        "Du faux dévot de Molière",
+        "Du valet de Beaumarchais",
+        "D'un héros de Rabelais",
+        "D'un personnage de Balzac"
+      ],
+      "correct": 0,
+      "explication": "« Le Tartuffe ou l'Imposteur » a été créé en 1664 puis interdit pendant cinq ans.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que désigne le mot « procrastination » ?",
+      "choices": [
+        "La tendance à remettre au lendemain",
+        "Le goût du luxe",
+        "La peur de la foule",
+        "L'art de parler en public"
+      ],
+      "correct": 0,
+      "explication": "Du latin « crastinus », « du lendemain ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle langue a donné au français le mot « chiffre » ?",
+      "choices": [
+        "L'arabe",
+        "Le grec",
+        "Le latin",
+        "L'hébreu"
+      ],
+      "correct": 0,
+      "explication": "« Sifr » signifiait « vide », c'est-à-dire le zéro ; « zéro » vient du même mot via l'italien.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel mot désigne une phrase qui contient toutes les lettres de l'alphabet ?",
+      "choices": [
+        "Un pangramme",
+        "Un lipogramme",
+        "Un anagramme",
+        "Un tautogramme"
+      ],
+      "correct": 0,
+      "explication": "Un lipogramme exclut volontairement une lettre ; Perec a écrit « La Disparition » sans la lettre e.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel écrivain a écrit un roman entier sans la lettre « e » ?",
+      "choices": [
+        "Georges Perec",
+        "Raymond Queneau",
+        "Italo Calvino",
+        "Boris Vian"
+      ],
+      "correct": 0,
+      "explication": "« La Disparition » (1969) ; Perec appartenait à l'Oulipo, fondé par Queneau et François Le Lionnais.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Être né coiffé » ?",
+      "choices": [
+        "Avoir de la chance",
+        "Être prétentieux",
+        "Être chauve",
+        "Être né dans une famille noble"
+      ],
+      "correct": 0,
+      "explication": "Elle fait référence au bébé qui naît avec une partie de la poche des eaux sur la tête, réputée porte-bonheur.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le sens de l'expression « Mettre la puce à l'oreille » au Moyen Âge ?",
+      "choices": [
+        "Éveiller le désir amoureux",
+        "Éveiller un soupçon",
+        "Faire taire quelqu'un",
+        "Rendre fou"
+      ],
+      "correct": 0,
+      "explication": "Le sens amoureux s'est effacé au profit de l'idée de soupçon au XVIIe siècle.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Tenir le haut du pavé » ?",
+      "choices": [
+        "Occuper une position sociale élevée",
+        "Être sans domicile",
+        "Être le plus bruyant",
+        "Marcher très vite"
+      ],
+      "correct": 0,
+      "explication": "Les rues étaient bombées : le haut du pavé, loin du caniveau, était réservé aux gens importants.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel mot désigne l'emploi d'un mot étranger traduit littéralement, comme « gratte-ciel » de « skyscraper » ?",
+      "choices": [
+        "Un calque",
+        "Un emprunt",
+        "Un barbarisme",
+        "Un néologisme"
+      ],
+      "correct": 0,
+      "explication": "L'emprunt reprend le mot tel quel, comme « week-end ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel organisme publie en France les recommandations officielles pour remplacer les anglicismes ?",
+      "choices": [
+        "La Commission d'enrichissement de la langue française",
+        "L'Académie Goncourt",
+        "Le Conseil supérieur de l'audiovisuel",
+        "L'Institut de France"
+      ],
+      "correct": 0,
+      "explication": "Ses termes, comme « courriel » ou « mot-dièse », paraissent au Journal officiel.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel terme officiel la Commission d'enrichissement recommande-t-elle pour « hashtag » ?",
+      "choices": [
+        "Mot-dièse",
+        "Mot-clé",
+        "Croisillon",
+        "Mot-signe"
+      ],
+      "correct": 0,
+      "explication": "Il a été publié au Journal officiel en 2013.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est l'origine du mot « boycott » ?",
+      "choices": [
+        "Le nom d'un régisseur irlandais mis à l'index en 1880",
+        "Une tribu amérindienne",
+        "Un mot néerlandais signifiant « refus »",
+        "Le nom d'un syndicaliste américain"
+      ],
+      "correct": 0,
+      "explication": "Charles Boycott fut ostracisé par les fermiers irlandais pendant la « guerre de la terre ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est l'origine du mot « poubelle » ?",
+      "choices": [
+        "Le nom du préfet Eugène Poubelle",
+        "Un mot normand désignant un seau",
+        "Un mot latin pour « déchet »",
+        "Le nom d'un fabricant de boîtes"
+      ],
+      "correct": 0,
+      "explication": "Le préfet de la Seine imposa les récipients à ordures à Paris en 1884.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel mot provient du nom d'un médecin qui proposa une machine d'exécution « plus humaine » en 1789 ?",
+      "choices": [
+        "Guillotine",
+        "Potence",
+        "Garrot",
+        "Échafaud"
+      ],
+      "correct": 0,
+      "explication": "Joseph-Ignace Guillotin n'en est pas l'inventeur ; la machine fut mise au point par le chirurgien Antoine Louis.",
+      "niveau": "difficile"
     }
   ]
 }

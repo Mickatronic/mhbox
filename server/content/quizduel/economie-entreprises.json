@@ -1165,6 +1165,486 @@
       ],
       "correct": 3,
       "explication": "L'Insee, créé en 1946, publie le taux de chômage, l'inflation et réalise le recensement de la population."
+    },
+    {
+      "q": "Quel économiste a théorisé dans les années 1930 le rôle de la demande et de l'intervention de l'État contre le chômage ?",
+      "choices": [
+        "John Maynard Keynes",
+        "Friedrich Hayek",
+        "Milton Friedman",
+        "Joseph Schumpeter"
+      ],
+      "correct": 0,
+      "explication": "Sa « Théorie générale de l'emploi, de l'intérêt et de la monnaie » est parue en 1936.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel économiste autrichien a popularisé l'expression « destruction créatrice » ?",
+      "choices": [
+        "Joseph Schumpeter",
+        "Ludwig von Mises",
+        "Carl Menger",
+        "Eugen von Böhm-Bawerk"
+      ],
+      "correct": 0,
+      "explication": "Il désigne ainsi le processus par lequel l'innovation fait disparaître des activités anciennes au profit de nouvelles.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel indice mesure les inégalités de revenus, de 0 (égalité parfaite) à 1 ?",
+      "choices": [
+        "Le coefficient de Gini",
+        "L'indice de développement humain",
+        "L'indice de Laspeyres",
+        "Le ratio de Sharpe"
+      ],
+      "correct": 0,
+      "explication": "L'indice de Laspeyres sert à calculer des indices de prix ; le ratio de Sharpe mesure la performance d'un placement.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle courbe relie, selon son auteur, l'inflation et le chômage de façon inverse ?",
+      "choices": [
+        "La courbe de Phillips",
+        "La courbe de Laffer",
+        "La courbe de Kuznets",
+        "La courbe en J"
+      ],
+      "correct": 0,
+      "explication": "La courbe de Laffer relie taux d'imposition et recettes fiscales.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle institution fixe les taux directeurs de la zone euro ?",
+      "choices": [
+        "La Banque centrale européenne",
+        "La Commission européenne",
+        "Le Fonds monétaire international",
+        "La Banque européenne d'investissement"
+      ],
+      "correct": 0,
+      "explication": "La BCE siège à Francfort ; son objectif principal est la stabilité des prix, autour de 2 % d'inflation.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel accord de 1944 a établi un système de changes fixes autour du dollar ?",
+      "choices": [
+        "Les accords de Bretton Woods",
+        "Les accords de la Jamaïque",
+        "Les accords du Plaza",
+        "Le traité de Maastricht"
+      ],
+      "correct": 0,
+      "explication": "Le système a pris fin en 1971 quand Nixon a suspendu la convertibilité du dollar en or.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel président américain a mis fin à la convertibilité du dollar en or en 1971 ?",
+      "choices": [
+        "Richard Nixon",
+        "Lyndon Johnson",
+        "Gerald Ford",
+        "Ronald Reagan"
+      ],
+      "correct": 0,
+      "explication": "On parle du « Nixon shock » ; les accords de la Jamaïque (1976) ont officialisé les changes flottants.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle crise financière a été déclenchée par la faillite de Lehman Brothers en septembre 2008 ?",
+      "choices": [
+        "La crise des subprimes",
+        "La bulle Internet",
+        "Le krach de 1987",
+        "La crise asiatique"
+      ],
+      "correct": 0,
+      "explication": "Elle trouve son origine dans les prêts immobiliers à risque accordés aux ménages américains.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel économiste a reçu le prix Nobel 2001 pour ses travaux sur les asymétries d'information, avec Akerlof et Spence ?",
+      "choices": [
+        "Joseph Stiglitz",
+        "Paul Krugman",
+        "Amartya Sen",
+        "Gary Becker"
+      ],
+      "correct": 0,
+      "explication": "Akerlof est connu pour son article sur le « marché des tacots » (lemons), qui explique la défiance sur l'occasion.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel économiste français a publié « Le Capital au XXIe siècle » en 2013 ?",
+      "choices": [
+        "Thomas Piketty",
+        "Esther Duflo",
+        "Jean Tirole",
+        "Gabriel Zucman"
+      ],
+      "correct": 0,
+      "explication": "Jean Tirole a reçu le Nobel 2014 et Esther Duflo le Nobel 2019.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle Française a reçu le prix Nobel d'économie en 2019 pour ses travaux sur la pauvreté ?",
+      "choices": [
+        "Esther Duflo",
+        "Christine Lagarde",
+        "Laurence Boone",
+        "Hélène Rey"
+      ],
+      "correct": 0,
+      "explication": "Elle l'a partagé avec Abhijit Banerjee et Michael Kremer pour l'approche expérimentale.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel indice boursier américain, créé en 1896, ne compte que 30 valeurs ?",
+      "choices": [
+        "Le Dow Jones Industrial Average",
+        "Le S&P 500",
+        "Le Nasdaq Composite",
+        "Le Russell 2000"
+      ],
+      "correct": 0,
+      "explication": "Il est pondéré par les prix des actions, et non par la capitalisation comme le S&P 500.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle bulle spéculative du XVIIe siècle concernait des bulbes de fleurs aux Pays-Bas ?",
+      "choices": [
+        "La tulipomanie",
+        "La bulle des mers du Sud",
+        "La bulle du Mississippi",
+        "La crise de la Banque d'Amsterdam"
+      ],
+      "correct": 0,
+      "explication": "La bulle du Mississippi (1720) est liée au système de John Law en France.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel économiste écossais a fondé un système financier en France sous la Régence, qui s'effondra en 1720 ?",
+      "choices": [
+        "John Law",
+        "Adam Smith",
+        "David Hume",
+        "James Steuart"
+      ],
+      "correct": 0,
+      "explication": "Il fit émettre du papier-monnaie adossé à la Compagnie du Mississippi.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle entreprise a été la première au monde à dépasser 3 000 milliards de dollars de capitalisation boursière, en 2022 ?",
+      "choices": [
+        "Apple",
+        "Microsoft",
+        "Saudi Aramco",
+        "Nvidia"
+      ],
+      "correct": 0,
+      "explication": "Microsoft puis Nvidia ont franchi ce cap ensuite.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel terme désigne une période de hausse simultanée de l'inflation et du chômage, avec une croissance faible ?",
+      "choices": [
+        "La stagflation",
+        "La déflation",
+        "La récession",
+        "La désinflation"
+      ],
+      "correct": 0,
+      "explication": "Elle a marqué les années 1970 après les chocs pétroliers.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel organisme international, créé en 1995, a succédé au GATT ?",
+      "choices": [
+        "L'Organisation mondiale du commerce",
+        "L'OCDE",
+        "La CNUCED",
+        "La Banque mondiale"
+      ],
+      "correct": 0,
+      "explication": "L'OMC siège à Genève ; le GATT datait de 1947.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel économiste a formulé la théorie des avantages comparatifs en 1817 ?",
+      "choices": [
+        "David Ricardo",
+        "Adam Smith",
+        "Jean-Baptiste Say",
+        "Thomas Malthus"
+      ],
+      "correct": 0,
+      "explication": "Il l'illustrait avec le drap anglais et le vin portugais.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle loi, attribuée à Jean-Baptiste Say, affirme que « l'offre crée sa propre demande » ?",
+      "choices": [
+        "La loi des débouchés",
+        "La loi de Gresham",
+        "La loi d'Engel",
+        "La loi de Wagner"
+      ],
+      "correct": 0,
+      "explication": "La loi de Gresham dit que « la mauvaise monnaie chasse la bonne ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qu'énonce la loi d'Engel ?",
+      "choices": [
+        "La part de l'alimentation dans le budget baisse quand le revenu augmente",
+        "Les dépenses publiques augmentent avec le développement",
+        "La mauvaise monnaie chasse la bonne",
+        "Le prix baisse quand l'offre augmente"
+      ],
+      "correct": 0,
+      "explication": "La loi de Wagner porte sur la hausse des dépenses publiques avec le développement.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel économiste américain, chef de file de l'école de Chicago, a reçu le Nobel 1976 ?",
+      "choices": [
+        "Milton Friedman",
+        "Paul Samuelson",
+        "Robert Solow",
+        "James Tobin"
+      ],
+      "correct": 0,
+      "explication": "Friedman est le grand théoricien du monétarisme.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la taxe sur les transactions financières proposée par un économiste américain en 1972 ?",
+      "choices": [
+        "La taxe Tobin",
+        "La taxe Pigou",
+        "La taxe Laffer",
+        "La taxe Keynes"
+      ],
+      "correct": 0,
+      "explication": "La taxe pigouvienne vise à corriger une externalité, comme la pollution.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel pays a la plus importante dette publique en pourcentage de son PIB parmi les grandes économies ?",
+      "choices": [
+        "Le Japon",
+        "Les États-Unis",
+        "L'Italie",
+        "La France"
+      ],
+      "correct": 0,
+      "explication": "Elle dépasse 250 % du PIB, mais elle est détenue en grande partie par des résidents japonais.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle entreprise française de luxe est dirigée par Bernard Arnault ?",
+      "choices": [
+        "LVMH",
+        "Kering",
+        "Hermès",
+        "Chanel"
+      ],
+      "correct": 0,
+      "explication": "Kering est dirigé par la famille Pinault ; Hermès reste contrôlé par la famille Hermès.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel terme désigne une entreprise non cotée valorisée à plus d'un milliard de dollars ?",
+      "choices": [
+        "Une licorne",
+        "Un dragon",
+        "Un décacorne",
+        "Une gazelle"
+      ],
+      "correct": 0,
+      "explication": "Une décacorne vaut plus de 10 milliards ; une gazelle est une PME à croissance rapide.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du ratio rapportant le cours d'une action au bénéfice par action ?",
+      "choices": [
+        "Le PER (price earning ratio)",
+        "Le ROE",
+        "L'EBITDA",
+        "Le BFR"
+      ],
+      "correct": 0,
+      "explication": "L'EBITDA mesure un résultat avant intérêts, impôts et amortissements ; le BFR est le besoin en fonds de roulement.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle crise a frappé les monnaies d'Asie de l'Est en 1997, à partir de la Thaïlande ?",
+      "choices": [
+        "La crise asiatique",
+        "La crise de la dette latino-américaine",
+        "La crise du rouble",
+        "La tequila crisis"
+      ],
+      "correct": 0,
+      "explication": "La crise du rouble russe a suivi en 1998 ; la « crise tequila » mexicaine date de 1994.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel économiste a publié « Essai sur le principe de population » en 1798 ?",
+      "choices": [
+        "Thomas Malthus",
+        "David Ricardo",
+        "John Stuart Mill",
+        "Jeremy Bentham"
+      ],
+      "correct": 0,
+      "explication": "Il craignait que la population croisse plus vite que les ressources alimentaires.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle équation relie masse monétaire, vitesse de circulation, prix et volume des transactions ?",
+      "choices": [
+        "L'équation quantitative de la monnaie (MV = PT)",
+        "L'équation de Fisher-Black",
+        "L'identité comptable du PIB",
+        "La règle de Taylor"
+      ],
+      "correct": 0,
+      "explication": "Irving Fisher l'a formalisée en 1911 ; la règle de Taylor guide la fixation des taux directeurs.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle entreprise a été fondée par Steve Jobs, Steve Wozniak et Ronald Wayne en 1976 ?",
+      "choices": [
+        "Apple",
+        "Microsoft",
+        "Atari",
+        "Intel"
+      ],
+      "correct": 0,
+      "explication": "Ronald Wayne a revendu ses 10 % pour 800 dollars douze jours après la fondation.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le principe de l'« effet de levier » en finance ?",
+      "choices": [
+        "Utiliser l'endettement pour augmenter la rentabilité des fonds propres",
+        "Diversifier un portefeuille",
+        "Couvrir un risque de change",
+        "Racheter ses propres actions"
+      ],
+      "correct": 0,
+      "explication": "Il amplifie les gains comme les pertes.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle forme de marché se caractérise par un seul acheteur face à de nombreux vendeurs ?",
+      "choices": [
+        "Le monopsone",
+        "Le monopole",
+        "L'oligopole",
+        "Le duopole"
+      ],
+      "correct": 0,
+      "explication": "Le monopole est un seul vendeur ; l'oligopole, quelques vendeurs.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle entreprise néerlandaise est considérée comme la première société par actions cotée en bourse, en 1602 ?",
+      "choices": [
+        "La Compagnie néerlandaise des Indes orientales",
+        "La Banque d'Amsterdam",
+        "Royal Dutch Shell",
+        "La Compagnie des Indes occidentales"
+      ],
+      "correct": 0,
+      "explication": "La VOC a émis des actions négociables à la bourse d'Amsterdam.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qu'est-ce qu'une OPA ?",
+      "choices": [
+        "Une offre publique d'achat des actions d'une société",
+        "Une opération de prêt bancaire",
+        "Une ouverture de capital en bourse",
+        "Une obligation à taux variable"
+      ],
+      "correct": 0,
+      "explication": "L'introduction en bourse s'appelle une IPO ou introduction.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la monnaie de réserve créée par le FMI en 1969 ?",
+      "choices": [
+        "Le droit de tirage spécial (DTS)",
+        "L'écu",
+        "Le bancor",
+        "Le dollar-or"
+      ],
+      "correct": 0,
+      "explication": "Le bancor était la monnaie internationale proposée par Keynes à Bretton Woods.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion désigne l'impact d'une activité sur des tiers, non pris en compte par le marché ?",
+      "choices": [
+        "Une externalité",
+        "Un coût marginal",
+        "Une rente",
+        "Un bien public"
+      ],
+      "correct": 0,
+      "explication": "La pollution est l'exemple classique d'externalité négative.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de l'agence de notation qui a retiré le triple A des États-Unis en 2011 ?",
+      "choices": [
+        "Standard & Poor's",
+        "Moody's",
+        "Fitch",
+        "Scope"
+      ],
+      "correct": 0,
+      "explication": "C'était la première dégradation de la note américaine de l'histoire ; Fitch l'a imitée en 2023.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel concept désigne la quantité supplémentaire produite par une unité de facteur en plus ?",
+      "choices": [
+        "La productivité marginale",
+        "Le rendement d'échelle",
+        "Le coût moyen",
+        "L'élasticité-prix"
+      ],
+      "correct": 0,
+      "explication": "Selon la loi des rendements décroissants, elle finit par diminuer.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel économiste a formulé le « paradoxe de l'épargne », selon lequel une épargne accrue de tous peut réduire le revenu global ?",
+      "choices": [
+        "John Maynard Keynes",
+        "Adam Smith",
+        "Irving Fisher",
+        "Knut Wicksell"
+      ],
+      "correct": 0,
+      "explication": "Si chacun épargne davantage, la demande baisse, la production recule et l'épargne totale peut finalement diminuer.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel économiste indien a reçu le prix Nobel 1998 pour ses travaux sur le bien-être et les famines ?",
+      "choices": [
+        "Amartya Sen",
+        "Abhijit Banerjee",
+        "Raghuram Rajan",
+        "Jagdish Bhagwati"
+      ],
+      "correct": 0,
+      "explication": "Il a montré que les famines tiennent davantage à l'accès à la nourriture qu'à sa quantité.",
+      "niveau": "difficile"
     }
   ]
 }

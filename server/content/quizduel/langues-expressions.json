@@ -1166,6 +1166,486 @@
       ],
       "correct": 3,
       "explication": "Le vin qui a vieilli en bouteille se bonifie : avoir de la bouteille, c'est avoir de l'expérience."
+    },
+    {
+      "q": "Que signifie l'expression « Payer en monnaie de singe » ?",
+      "choices": [
+        "Ne pas payer, s'acquitter par des grimaces ou des belles paroles",
+        "Payer avec de la fausse monnaie",
+        "Payer en petites pièces",
+        "Payer beaucoup trop cher"
+      ],
+      "correct": 0,
+      "explication": "Saint Louis exemptait de péage les montreurs de singes, qui payaient en faisant faire des tours à leur animal.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "D'où vient l'expression « Être à la bourre » ?",
+      "choices": [
+        "Du jeu de cartes la bourre, où le perdant doit remettre au pot",
+        "De la bourre de laine des matelas",
+        "Du verbe bourrer, remplir",
+        "De l'argot militaire"
+      ],
+      "correct": 0,
+      "explication": "Au jeu de la bourre, celui qui ne fait pas de pli est « bourré » et doit payer ; l'idée de retard est venue ensuite.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Battre la chamade » ?",
+      "choices": [
+        "Pour le cœur, battre très fort sous l'émotion",
+        "Battre un ennemi à plate couture",
+        "Jouer du tambour faux",
+        "Partir en courant"
+      ],
+      "correct": 0,
+      "explication": "La chamade était à l'origine un roulement de tambour annonçant qu'une place assiégée se rendait.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Faire florès » ?",
+      "choices": [
+        "Obtenir un grand succès",
+        "Fleurir au printemps",
+        "Se ruiner en dépenses",
+        "Échouer brillamment"
+      ],
+      "correct": 0,
+      "explication": "L'origine est incertaine ; on l'a rapprochée de l'occitan « faire flori », être dans un état prospère.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Ne pas être piqué des hannetons » ?",
+      "choices": [
+        "Être remarquable dans son genre, intense",
+        "Être en bonne santé",
+        "Ne rien craindre",
+        "Être très naïf"
+      ],
+      "correct": 0,
+      "explication": "Elle s'emploie souvent par ironie, pour dire qu'une chose est d'une intensité rare.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Tenir la dragée haute » ?",
+      "choices": [
+        "Faire payer cher ce qu'on accorde, se montrer exigeant",
+        "Être très gourmand",
+        "Célébrer un baptême",
+        "Se vanter de sa richesse"
+      ],
+      "correct": 0,
+      "explication": "L'image est celle d'une friandise tenue hors de portée de celui qui la convoite.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Être au bout du rouleau » ?",
+      "choices": [
+        "Être épuisé, à bout de ressources",
+        "Avoir fini un travail",
+        "Être très riche",
+        "Avoir dit tout ce qu'on savait"
+      ],
+      "correct": 0,
+      "explication": "Le rouleau désignait le parchemin de l'acteur ou le rouleau de pièces de monnaie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Avoir voix au chapitre » ?",
+      "choices": [
+        "Avoir le droit de donner son avis",
+        "Être le narrateur d'un livre",
+        "Avoir une belle voix",
+        "Prendre la parole sans y être invité"
+      ],
+      "correct": 0,
+      "explication": "Le chapitre était l'assemblée des chanoines ou des moines où seuls certains pouvaient voter.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Faire le pied de grue » ?",
+      "choices": [
+        "Attendre longtemps debout",
+        "Faire le guet",
+        "Danser de manière ridicule",
+        "Fuir discrètement"
+      ],
+      "correct": 0,
+      "explication": "La grue se tient souvent sur une seule patte, immobile.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Rire comme une baleine » ?",
+      "choices": [
+        "Rire bouche grande ouverte, très fort",
+        "Rire de façon moqueuse",
+        "Rire en silence",
+        "Rire jaune"
+      ],
+      "correct": 0,
+      "explication": "L'image évoque l'énorme gueule ouverte du cétacé.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Rire jaune » ?",
+      "choices": [
+        "Rire de façon forcée, sans en avoir envie",
+        "Rire de bon cœur",
+        "Rire de façon maladive",
+        "Rire de quelqu'un d'étranger"
+      ],
+      "correct": 0,
+      "explication": "Le jaune est associé à la bile, donc au dépit et à l'amertume.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Être chocolat » ?",
+      "choices": [
+        "Être trompé, frustré dans ses espérances",
+        "Être très gourmand",
+        "Être bronzé",
+        "Être de bonne humeur"
+      ],
+      "correct": 0,
+      "explication": "Elle viendrait du clown Chocolat, partenaire souffre-douleur de Foottit au début du XXe siècle.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Faire un bœuf » ?",
+      "choices": [
+        "Improviser de la musique entre musiciens",
+        "Faire un repas copieux",
+        "Travailler très dur",
+        "Se tromper lourdement"
+      ],
+      "correct": 0,
+      "explication": "Elle viendrait du cabaret parisien « Le Bœuf sur le toit », où des musiciens improvisaient dans les années 1920.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Croquer le marmot » ?",
+      "choices": [
+        "Attendre longtemps",
+        "Manger goulûment",
+        "Garder des enfants",
+        "Se moquer d'un enfant"
+      ],
+      "correct": 0,
+      "explication": "Le « marmot » désignait la figurine du heurtoir de porte, que l'on « croquait » (frappait) en attendant qu'on ouvre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Tirer à hue et à dia » ?",
+      "choices": [
+        "Agir de façon contradictoire, aller dans des directions opposées",
+        "Crier très fort",
+        "Conduire un attelage avec talent",
+        "Mener une course de chevaux"
+      ],
+      "correct": 0,
+      "explication": "« Hue » faisait tourner les chevaux à droite et « dia » à gauche.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Bayer aux corneilles » ?",
+      "choices": [
+        "Regarder en l'air niaisement, perdre son temps",
+        "Chasser les oiseaux",
+        "Parler fort",
+        "Bâiller de fatigue"
+      ],
+      "correct": 0,
+      "explication": "« Bayer » signifie avoir la bouche ouverte ; on l'écrit à tort « bailler » ou « bâiller ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Mener une vie de bâton de chaise » ?",
+      "choices": [
+        "Mener une vie agitée, de débauche",
+        "Mener une vie monotone",
+        "Vivre dans la pauvreté",
+        "Vivre en ermite"
+      ],
+      "correct": 0,
+      "explication": "Les bâtons servaient à porter les chaises à porteurs et ne cessaient de se déplacer.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Faire long feu » ?",
+      "choices": [
+        "Échouer, ne pas aboutir",
+        "Durer longtemps",
+        "Prendre son temps pour réagir",
+        "Allumer un feu de camp"
+      ],
+      "correct": 0,
+      "explication": "Une cartouche qui fait long feu brûle trop lentement et rate son coup ; « ne pas faire long feu » signifie ne pas durer.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Être sur les dents » ?",
+      "choices": [
+        "Être sur le qui-vive, très occupé et tendu",
+        "Avoir faim",
+        "Être agressif",
+        "Avoir mal aux dents"
+      ],
+      "correct": 0,
+      "explication": "Elle viendrait des chevaux épuisés qui s'appuyaient sur le mors avec les dents.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Avoir la gueule de bois » ?",
+      "choices": [
+        "Souffrir des effets d'un excès d'alcool",
+        "Être muet",
+        "Avoir mauvais caractère",
+        "Parler sans réfléchir"
+      ],
+      "correct": 0,
+      "explication": "Elle évoque la bouche sèche et pâteuse, comme du bois, au réveil.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Ne pas être sorti de l'auberge » ?",
+      "choices": [
+        "Ne pas être tiré d'affaire",
+        "Ne pas avoir payé sa note",
+        "Être très casanier",
+        "Avoir trop bu"
+      ],
+      "correct": 0,
+      "explication": "« L'auberge » désignait en argot la prison.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Tailler une bavette » ?",
+      "choices": [
+        "Bavarder",
+        "Faire un repas de viande",
+        "Se disputer",
+        "Coudre un vêtement d'enfant"
+      ],
+      "correct": 0,
+      "explication": "La bavette évoque la bave et le bavardage, d'où l'image d'une conversation qui s'étire.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Avoir du pain sur la planche » ?",
+      "choices": [
+        "Avoir beaucoup de travail devant soi",
+        "Être riche",
+        "Avoir des provisions",
+        "Être prisonnier"
+      ],
+      "correct": 0,
+      "explication": "Elle désignait autrefois le fait d'avoir des réserves, avant de prendre le sens de tâche à accomplir.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Mettre au pilori » ?",
+      "choices": [
+        "Désigner publiquement au mépris",
+        "Mettre en prison",
+        "Interroger sous la torture",
+        "Exiler"
+      ],
+      "correct": 0,
+      "explication": "Le pilori était un poteau où l'on exposait les condamnés aux yeux de la foule.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Être fait comme un rat » ?",
+      "choices": [
+        "Être pris au piège, sans issue",
+        "Être malin",
+        "Être sale",
+        "Être très maigre"
+      ],
+      "correct": 0,
+      "explication": "Comme le rat enfermé dans une ratière.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Prendre son pied » ?",
+      "choices": [
+        "Éprouver un grand plaisir",
+        "Se blesser au pied",
+        "Partir en marchant",
+        "Recevoir sa part"
+      ],
+      "correct": 0,
+      "explication": "« Pied » désignait autrefois en argot la part du butin.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Faire les quatre cents coups » ?",
+      "choices": [
+        "Mener une vie désordonnée, faire toutes les bêtises",
+        "Se battre dans une bagarre",
+        "Travailler sans relâche",
+        "Faire beaucoup de bruit"
+      ],
+      "correct": 0,
+      "explication": "Elle aurait pour origine les 400 coups de canon tirés par Louis XIII devant Montauban en 1621.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Avoir les chevilles qui enflent » ?",
+      "choices": [
+        "Être prétentieux",
+        "Être fatigué",
+        "Être malade",
+        "Grossir"
+      ],
+      "correct": 0,
+      "explication": "Elle est une variante de « avoir la grosse tête ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Être né sous une bonne étoile » ?",
+      "choices": [
+        "Avoir de la chance",
+        "Être astrologue",
+        "Être né la nuit",
+        "Être riche"
+      ],
+      "correct": 0,
+      "explication": "Elle vient de la croyance astrologique en l'influence des astres sur le destin.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Se faire tirer l'oreille » ?",
+      "choices": [
+        "Se faire prier, accepter avec réticence",
+        "Se faire punir",
+        "Se faire remarquer",
+        "Écouter attentivement"
+      ],
+      "correct": 0,
+      "explication": "L'image vient de l'animal qu'il faut tirer par l'oreille pour qu'il avance.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Damer le pion » ?",
+      "choices": [
+        "Prendre l'avantage sur quelqu'un",
+        "Rendre service",
+        "Céder sa place",
+        "Tricher au jeu"
+      ],
+      "correct": 0,
+      "explication": "Aux dames, un pion qui atteint la dernière rangée est « damé », transformé en dame plus puissante.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Mettre en boîte » ?",
+      "choices": [
+        "Se moquer de quelqu'un",
+        "Emprisonner",
+        "Terminer un travail",
+        "Enregistrer un film"
+      ],
+      "correct": 0,
+      "explication": "L'expression vient peut-être de la boîte, cachot militaire, puis du sens de moquerie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Faire tache d'huile » ?",
+      "choices": [
+        "Se propager progressivement",
+        "Commettre une maladresse",
+        "Laisser une trace indélébile",
+        "Faire une erreur gênante"
+      ],
+      "correct": 0,
+      "explication": "Une tache d'huile s'étend lentement et sûrement.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Être sur la paille » ?",
+      "choices": [
+        "Être ruiné",
+        "Être en prison",
+        "Être à la campagne",
+        "Être très fatigué"
+      ],
+      "correct": 0,
+      "explication": "Les plus pauvres n'avaient que de la paille pour dormir.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Être tiré à quatre épingles » ?",
+      "choices": [
+        "Être habillé avec un soin minutieux",
+        "Être tendu nerveusement",
+        "Être pris dans un piège",
+        "Être pressé"
+      ],
+      "correct": 0,
+      "explication": "Les épingles servaient à tendre une étoffe pour qu'elle ne fasse aucun pli.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Tomber des nues » ?",
+      "choices": [
+        "Être extrêmement surpris",
+        "Tomber de haut physiquement",
+        "Être en disgrâce",
+        "Arriver par surprise"
+      ],
+      "correct": 0,
+      "explication": "Les « nues » sont les nuages ; on est surpris comme si l'on tombait du ciel.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Sabler le champagne » ?",
+      "choices": [
+        "Boire du champagne pour célébrer",
+        "Ouvrir une bouteille avec un sabre",
+        "Boire très vite",
+        "Faire un dépôt dans une bouteille"
+      ],
+      "correct": 0,
+      "explication": "« Sabler » signifiait boire d'un trait ; ouvrir avec un sabre se dit « sabrer ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Ne pas être dans son assiette » ?",
+      "choices": [
+        "Ne pas se sentir bien",
+        "Ne pas avoir faim",
+        "Être mal installé à table",
+        "Être de mauvaise humeur"
+      ],
+      "correct": 0,
+      "explication": "L'« assiette » désignait autrefois la position, l'assise, la manière d'être.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Faire amende honorable » ?",
+      "choices": [
+        "Reconnaître ses torts publiquement",
+        "Payer une amende",
+        "Être décoré",
+        "Faire une bonne action"
+      ],
+      "correct": 0,
+      "explication": "C'était une peine infamante où le condamné devait avouer son crime devant une église.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie l'expression « Faire fi de quelque chose » ?",
+      "choices": [
+        "N'en faire aucun cas, le dédaigner",
+        "S'en méfier",
+        "S'en réjouir",
+        "L'oublier par accident"
+      ],
+      "correct": 0,
+      "explication": "« Fi » est une ancienne interjection de mépris, comme dans « Fi donc ! ».",
+      "niveau": "difficile"
     }
   ]
 }

@@ -170,6 +170,486 @@
       ],
       "correct": 0,
       "explication": "Les tétrominos sont formés de quatre carrés ; Tetris a été inventé par Alexeï Pajitnov en 1984."
+    },
+    {
+      "q": "Quel jeu, sorti en 1972 par Atari, est considéré comme le premier grand succès commercial du jeu vidéo ?",
+      "choices": [
+        "Pong",
+        "Spacewar!",
+        "Computer Space",
+        "Tennis for Two"
+      ],
+      "correct": 0,
+      "explication": "« Computer Space » (1971) l'a précédé sans succès ; « Tennis for Two » (1958) était une expérience de laboratoire.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle console de salon Nintendo est sortie au Japon en 1983 sous le nom de Famicom ?",
+      "choices": [
+        "La NES",
+        "La Super Nintendo",
+        "La Game Boy",
+        "La Nintendo 64"
+      ],
+      "correct": 0,
+      "explication": "Elle a été lancée en Amérique du Nord en 1985 et en Europe en 1986.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel créateur japonais est à l'origine de Mario, Donkey Kong et The Legend of Zelda ?",
+      "choices": [
+        "Shigeru Miyamoto",
+        "Hideo Kojima",
+        "Satoru Iwata",
+        "Gunpei Yokoi"
+      ],
+      "correct": 0,
+      "explication": "Gunpei Yokoi a conçu la Game Boy ; Kojima a créé Metal Gear.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle crise a frappé le marché américain du jeu vidéo en 1983 ?",
+      "choices": [
+        "Le krach du jeu vidéo",
+        "La pénurie de puces",
+        "La guerre des formats",
+        "La crise des cartouches piratées"
+      ],
+      "correct": 0,
+      "explication": "La saturation du marché et des jeux bâclés, comme E.T. sur Atari 2600, ont fait chuter les ventes de près de 97 %.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le jeu vidéo le plus vendu de tous les temps ?",
+      "choices": [
+        "Minecraft",
+        "Tetris",
+        "GTA V",
+        "Wii Sports"
+      ],
+      "correct": 0,
+      "explication": "Minecraft a dépassé les 300 millions d'exemplaires vendus.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui a créé Tetris en 1984 ?",
+      "choices": [
+        "Alekseï Pajitnov",
+        "Vadim Guerassimov",
+        "Henk Rogers",
+        "Nolan Bushnell"
+      ],
+      "correct": 0,
+      "explication": "Pajitnov travaillait à l'Académie des sciences de Moscou ; Henk Rogers a négocié les droits pour la Game Boy.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel studio français a créé les séries Rayman et Assassin's Creed ?",
+      "choices": [
+        "Ubisoft",
+        "Quantic Dream",
+        "Don't Nod",
+        "Infogrames"
+      ],
+      "correct": 0,
+      "explication": "Ubisoft a été fondé en 1986 par les cinq frères Guillemot, en Bretagne.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la console portable de Sega sortie en 1990 pour concurrencer la Game Boy ?",
+      "choices": [
+        "La Game Gear",
+        "La Nomad",
+        "La Dreamcast",
+        "La Saturn"
+      ],
+      "correct": 0,
+      "explication": "Plus puissante et en couleur, la Game Gear souffrait d'une autonomie très faible.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la dernière console de salon fabriquée par Sega ?",
+      "choices": [
+        "La Dreamcast",
+        "La Saturn",
+        "La Mega Drive",
+        "La Master System"
+      ],
+      "correct": 0,
+      "explication": "Sortie en 1998 au Japon, elle a été arrêtée en 2001 ; Sega est ensuite devenu éditeur tiers.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu de 1993 d'id Software a popularisé le genre du jeu de tir à la première personne ?",
+      "choices": [
+        "Doom",
+        "Wolfenstein 3D",
+        "Quake",
+        "Half-Life"
+      ],
+      "correct": 0,
+      "explication": "Wolfenstein 3D (1992) l'a précédé, mais Doom a imposé le genre et le multijoueur en réseau.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel personnage est la mascotte historique de Sega ?",
+      "choices": [
+        "Sonic",
+        "Alex Kidd",
+        "Crash Bandicoot",
+        "Opa-Opa"
+      ],
+      "correct": 0,
+      "explication": "Alex Kidd était la mascotte de la Master System avant l'arrivée de Sonic en 1991 ; Crash est associé à PlayStation.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu de Nintendo de 1996 a révolutionné la 3D avec un stick analogique ?",
+      "choices": [
+        "Super Mario 64",
+        "GoldenEye 007",
+        "The Legend of Zelda: Ocarina of Time",
+        "Star Fox 64"
+      ],
+      "correct": 0,
+      "explication": "Il est sorti avec la Nintendo 64, dont la manette introduisait le stick analogique.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu de rôle japonais de 1997 a popularisé le genre en Occident sur PlayStation ?",
+      "choices": [
+        "Final Fantasy VII",
+        "Dragon Quest VII",
+        "Chrono Trigger",
+        "Xenogears"
+      ],
+      "correct": 0,
+      "explication": "Chrono Trigger (1995) n'était pas sorti en Europe à l'époque.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel créateur est derrière la série Metal Gear ?",
+      "choices": [
+        "Hideo Kojima",
+        "Shinji Mikami",
+        "Yuji Naka",
+        "Fumito Ueda"
+      ],
+      "correct": 0,
+      "explication": "Mikami a créé Resident Evil, Naka a cofondé Sonic et Ueda a réalisé « Ico » et « Shadow of the Colossus ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien d'exemplaires de la PlayStation 2, console de salon la plus vendue, ont été écoulés environ ?",
+      "choices": [
+        "Environ 160 millions",
+        "Environ 80 millions",
+        "Environ 250 millions",
+        "Environ 40 millions"
+      ],
+      "correct": 0,
+      "explication": "La Nintendo DS approche aussi les 155 millions, mais c'est une console portable.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu de Blizzard, sorti en 2004, est le MMORPG le plus populaire de l'histoire ?",
+      "choices": [
+        "World of Warcraft",
+        "EverQuest",
+        "Ultima Online",
+        "Final Fantasy XIV"
+      ],
+      "correct": 0,
+      "explication": "Il a compté plus de 12 millions d'abonnés à son apogée, en 2010.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu indépendant de 2016 propose de survivre dans un monde généré procéduralement de 18 trillions de planètes ?",
+      "choices": [
+        "No Man's Sky",
+        "Starbound",
+        "Elite Dangerous",
+        "Outer Wilds"
+      ],
+      "correct": 0,
+      "explication": "Son lancement décevant a été suivi d'années de mises à jour gratuites qui l'ont réhabilité.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel personnage, apparu en 2000 dans « Mario Tennis », est le comparse de Wario ?",
+      "choices": [
+        "Waluigi",
+        "Luigi",
+        "Toad",
+        "Yoshi"
+      ],
+      "correct": 0,
+      "explication": "Wario, lui, a été créé en 1992 comme antagoniste de « Super Mario Land 2 ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle entreprise a fabriqué la console Neo-Geo, célèbre pour ses cartouches très coûteuses ?",
+      "choices": [
+        "SNK",
+        "Capcom",
+        "NEC",
+        "Hudson Soft"
+      ],
+      "correct": 0,
+      "explication": "Une cartouche Neo-Geo AES coûtait jusqu'à plus de 200 dollars en 1990.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu de combat de Capcom (1991) a popularisé le genre dans les salles d'arcade ?",
+      "choices": [
+        "Street Fighter II",
+        "Mortal Kombat",
+        "Tekken",
+        "The King of Fighters"
+      ],
+      "correct": 0,
+      "explication": "Mortal Kombat (Midway, 1992) a suscité une polémique sur la violence qui a mené à la classification ESRB.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu de Valve a introduit le personnage de Gordon Freeman en 1998 ?",
+      "choices": [
+        "Half-Life",
+        "Portal",
+        "Counter-Strike",
+        "Team Fortress"
+      ],
+      "correct": 0,
+      "explication": "Gordon Freeman, physicien muet, est armé d'un pied-de-biche emblématique.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du moteur de jeu d'Epic Games utilisé dans de nombreux titres AAA ?",
+      "choices": [
+        "Unreal Engine",
+        "Unity",
+        "Frostbite",
+        "Source"
+      ],
+      "correct": 0,
+      "explication": "Frostbite appartient à Electronic Arts et Source à Valve.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle console a été la première à intégrer un lecteur de DVD ?",
+      "choices": [
+        "La PlayStation 2",
+        "La Xbox",
+        "La Dreamcast",
+        "La GameCube"
+      ],
+      "correct": 0,
+      "explication": "La GameCube utilisait des mini-disques propriétaires, la Dreamcast des GD-ROM.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle franchise française met en scène un lapin crétin ?",
+      "choices": [
+        "Rayman",
+        "Splinter Cell",
+        "Beyond Good & Evil",
+        "Prince of Persia"
+      ],
+      "correct": 0,
+      "explication": "Les Lapins crétins sont apparus en 2006 dans « Rayman contre les lapins crétins ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu de 2017 a remporté le titre de jeu de l'année avec un Link évoluant en monde ouvert ?",
+      "choices": [
+        "The Legend of Zelda: Breath of the Wild",
+        "Horizon Zero Dawn",
+        "Super Mario Odyssey",
+        "Persona 5"
+      ],
+      "correct": 0,
+      "explication": "Il a été primé aux Game Awards 2017 ; sa suite, « Tears of the Kingdom », est sortie en 2023.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel studio polonais a développé The Witcher 3 et Cyberpunk 2077 ?",
+      "choices": [
+        "CD Projekt Red",
+        "Techland",
+        "People Can Fly",
+        "11 bit studios"
+      ],
+      "correct": 0,
+      "explication": "Techland a créé « Dying Light » et 11 bit studios « This War of Mine ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu était fourni avec la Game Boy lors de son lancement en Occident ?",
+      "choices": [
+        "Tetris",
+        "Super Mario Land",
+        "Kirby's Dream Land",
+        "Alleyway"
+      ],
+      "correct": 0,
+      "explication": "Ce choix voulu par Nintendo of America a fait de Tetris le jeu le plus associé à la console.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Comment s'appelait le premier jeu Pokémon sorti au Japon en 1996 ?",
+      "choices": [
+        "Pokémon Rouge et Vert",
+        "Pokémon Rouge et Bleu",
+        "Pokémon Jaune",
+        "Pokémon Or et Argent"
+      ],
+      "correct": 0,
+      "explication": "En Occident, les versions Rouge et Bleue sont sorties en 1998-1999.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la console de Microsoft sortie en 2001 ?",
+      "choices": [
+        "La Xbox",
+        "La Xbox 360",
+        "La Xbox One",
+        "La Kinect"
+      ],
+      "correct": 0,
+      "explication": "Son nom vient de « DirectX Box », l'interface graphique de Windows.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu de 2009 a lancé le genre « Souls » avec sa difficulté exigeante ?",
+      "choices": [
+        "Demon's Souls",
+        "Dark Souls",
+        "Bloodborne",
+        "Sekiro"
+      ],
+      "correct": 0,
+      "explication": "Développé par FromSoftware et Hidetaka Miyazaki ; « Dark Souls » a suivi en 2011.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu de Rockstar Games se déroule dans l'Ouest américain en 1899 ?",
+      "choices": [
+        "Red Dead Redemption 2",
+        "Red Dead Redemption",
+        "GTA San Andreas",
+        "L.A. Noire"
+      ],
+      "correct": 0,
+      "explication": "Le premier Red Dead Redemption se déroule en 1911.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du compositeur de la musique de Super Mario Bros. et de Zelda ?",
+      "choices": [
+        "Kōji Kondō",
+        "Nobuo Uematsu",
+        "Yūzō Koshiro",
+        "Akira Yamaoka"
+      ],
+      "correct": 0,
+      "explication": "Uematsu est le compositeur historique de Final Fantasy.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le jeu vidéo le plus rapide à avoir dépassé 1 milliard de dollars de recettes, en trois jours ?",
+      "choices": [
+        "GTA V",
+        "Call of Duty: Modern Warfare 3",
+        "Minecraft",
+        "Elden Ring"
+      ],
+      "correct": 0,
+      "explication": "GTA V a atteint ce cap en trois jours en septembre 2013.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel genre de jeu Dota 2 et League of Legends représentent-ils ?",
+      "choices": [
+        "Le MOBA",
+        "Le battle royale",
+        "Le MMORPG",
+        "Le RTS"
+      ],
+      "correct": 0,
+      "explication": "MOBA signifie « Multiplayer Online Battle Arena » ; le genre est né d'un mod de Warcraft III.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu de 2017 a popularisé le genre battle royale avec 100 joueurs sur une île ?",
+      "choices": [
+        "PlayerUnknown's Battlegrounds",
+        "Fortnite",
+        "Apex Legends",
+        "H1Z1"
+      ],
+      "correct": 0,
+      "explication": "Fortnite a ajouté son mode Battle Royale quelques mois plus tard, en septembre 2017.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle console Nintendo de 2006 a popularisé la détection de mouvement ?",
+      "choices": [
+        "La Wii",
+        "La DS",
+        "La Wii U",
+        "La GameCube"
+      ],
+      "correct": 0,
+      "explication": "Elle s'est vendue à plus de 100 millions d'exemplaires.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu d'aventure de LucasArts (1990) met en scène Guybrush Threepwood ?",
+      "choices": [
+        "The Secret of Monkey Island",
+        "Day of the Tentacle",
+        "Grim Fandango",
+        "Maniac Mansion"
+      ],
+      "correct": 0,
+      "explication": "Le créateur, Ron Gilbert, a aussi conçu Maniac Mansion.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la princesse que Mario sauve dans la plupart de ses aventures ?",
+      "choices": [
+        "Peach",
+        "Daisy",
+        "Zelda",
+        "Rosalina"
+      ],
+      "correct": 0,
+      "explication": "Dans les premières versions occidentales, elle s'appelait Princesse Toadstool.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel studio japonais a créé la série Resident Evil ?",
+      "choices": [
+        "Capcom",
+        "Konami",
+        "Square Enix",
+        "Namco"
+      ],
+      "correct": 0,
+      "explication": "Konami a créé la série Silent Hill, concurrente dans le genre du survival horror.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu culte de 1998, sur Nintendo 64, est souvent cité comme le meilleur jeu de tous les temps ?",
+      "choices": [
+        "The Legend of Zelda: Ocarina of Time",
+        "Super Mario 64",
+        "GoldenEye 007",
+        "Banjo-Kazooie"
+      ],
+      "correct": 0,
+      "explication": "Il détient l'une des meilleures notes de l'histoire sur le site d'agrégation Metacritic.",
+      "niveau": "difficile"
     }
   ]
 }

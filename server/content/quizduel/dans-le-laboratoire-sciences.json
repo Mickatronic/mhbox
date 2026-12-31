@@ -1166,6 +1166,486 @@
       ],
       "correct": 2,
       "explication": "Les chauves-souris représentent près d'un cinquième des espèces de mammifères ; les écureuils volants ne font que planer."
+    },
+    {
+      "q": "Quelle constante physique vaut exactement 299 792 458 m/s ?",
+      "choices": [
+        "La vitesse de la lumière dans le vide",
+        "La constante de Planck",
+        "La constante gravitationnelle",
+        "Le nombre d'Avogadro"
+      ],
+      "correct": 0,
+      "explication": "Depuis 1983, le mètre est défini à partir de cette valeur fixée.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel chimiste russe a publié en 1869 le tableau périodique des éléments ?",
+      "choices": [
+        "Dmitri Mendeleïev",
+        "Alexandre Boutlerov",
+        "Mikhaïl Lomonossov",
+        "Nikolaï Zinine"
+      ],
+      "correct": 0,
+      "explication": "Il y laissa des cases vides pour des éléments encore inconnus, comme le gallium et le germanium.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est l'élément le plus abondant de la croûte terrestre, en masse ?",
+      "choices": [
+        "L'oxygène",
+        "Le silicium",
+        "L'aluminium",
+        "Le fer"
+      ],
+      "correct": 0,
+      "explication": "L'oxygène représente environ 46 % de la croûte, surtout sous forme de silicates et d'oxydes.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel scientifique a découvert la radioactivité naturelle en 1896 ?",
+      "choices": [
+        "Henri Becquerel",
+        "Marie Curie",
+        "Pierre Curie",
+        "Ernest Rutherford"
+      ],
+      "correct": 0,
+      "explication": "Becquerel a partagé le Nobel de physique 1903 avec Pierre et Marie Curie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la seule personne à avoir reçu deux prix Nobel dans deux disciplines scientifiques différentes ?",
+      "choices": [
+        "Marie Curie",
+        "Linus Pauling",
+        "Frederick Sanger",
+        "John Bardeen"
+      ],
+      "correct": 0,
+      "explication": "Physique en 1903 et chimie en 1911 ; Pauling a eu la chimie et la paix, Sanger et Bardeen deux fois le même prix.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nombre d'Avogadro, arrondi ?",
+      "choices": [
+        "6,022 × 10²³",
+        "3,14 × 10⁸",
+        "6,67 × 10⁻¹¹",
+        "1,6 × 10⁻¹⁹"
+      ],
+      "correct": 0,
+      "explication": "6,67 × 10⁻¹¹ est la constante gravitationnelle et 1,6 × 10⁻¹⁹ la charge élémentaire en coulombs.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel physicien a découvert le noyau atomique en 1911 grâce à une feuille d'or ?",
+      "choices": [
+        "Ernest Rutherford",
+        "Niels Bohr",
+        "Joseph John Thomson",
+        "James Chadwick"
+      ],
+      "correct": 0,
+      "explication": "Thomson a découvert l'électron (1897) et Chadwick le neutron (1932).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle particule a été mise en évidence au CERN en 2012 ?",
+      "choices": [
+        "Le boson de Higgs",
+        "Le quark top",
+        "Le neutrino tau",
+        "Le gluon"
+      ],
+      "correct": 0,
+      "explication": "Peter Higgs et François Englert ont reçu le prix Nobel de physique 2013.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel gaz noble est le plus abondant dans l'atmosphère terrestre ?",
+      "choices": [
+        "L'argon",
+        "Le néon",
+        "L'hélium",
+        "Le krypton"
+      ],
+      "correct": 0,
+      "explication": "L'argon représente près de 1 % de l'air ; c'est le troisième gaz après l'azote et l'oxygène.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la formule chimique de l'ozone ?",
+      "choices": [
+        "O₃",
+        "O₂",
+        "CO₂",
+        "H₂O₂"
+      ],
+      "correct": 0,
+      "explication": "H₂O₂ est le peroxyde d'hydrogène, ou eau oxygénée.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la charge électrique élémentaire, celle d'un proton ?",
+      "choices": [
+        "Environ 1,602 × 10⁻¹⁹ coulomb",
+        "Environ 9,1 × 10⁻³¹ coulomb",
+        "Environ 6,02 × 10²³ coulombs",
+        "Environ 1 coulomb"
+      ],
+      "correct": 0,
+      "explication": "9,1 × 10⁻³¹ kg est la masse de l'électron ; Robert Millikan a mesuré cette charge avec des gouttelettes d'huile en 1909.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel scientifique a énoncé le principe « rien ne se perd, rien ne se crée, tout se transforme » ?",
+      "choices": [
+        "Antoine Lavoisier",
+        "Joseph Priestley",
+        "Robert Boyle",
+        "Claude Louis Berthollet"
+      ],
+      "correct": 0,
+      "explication": "La formule populaire résume sa loi de conservation de la masse ; il fut guillotiné en 1794.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle unité mesure la quantité de matière dans le Système international ?",
+      "choices": [
+        "La mole",
+        "Le kilogramme",
+        "Le candela",
+        "Le kelvin"
+      ],
+      "correct": 0,
+      "explication": "Le candela mesure l'intensité lumineuse et le kelvin la température.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "À quelle température, en degrés Celsius, correspond le zéro absolu ?",
+      "choices": [
+        "-273,15 °C",
+        "-100 °C",
+        "-459,67 °C",
+        "-373,15 °C"
+      ],
+      "correct": 0,
+      "explication": "-459,67 correspond au zéro absolu en degrés Fahrenheit.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel élément chimique a été nommé en hommage à Marie Curie et Pierre Curie ?",
+      "choices": [
+        "Le curium",
+        "Le polonium",
+        "Le radium",
+        "Le francium"
+      ],
+      "correct": 0,
+      "explication": "Le polonium, découvert par les Curie, rend hommage à la Pologne, pays natal de Marie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel physicien a proposé en 1900 que l'énergie est émise par paquets, ou quanta ?",
+      "choices": [
+        "Max Planck",
+        "Albert Einstein",
+        "Louis de Broglie",
+        "Paul Dirac"
+      ],
+      "correct": 0,
+      "explication": "La constante de Planck relie l'énergie d'un photon à sa fréquence.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle loi relie la tension, l'intensité et la résistance d'un circuit ?",
+      "choices": [
+        "La loi d'Ohm",
+        "La loi de Coulomb",
+        "La loi de Faraday",
+        "La loi de Joule"
+      ],
+      "correct": 0,
+      "explication": "U = R × I ; la loi de Coulomb décrit la force entre deux charges électriques.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est l'isotope du carbone utilisé pour dater les restes organiques ?",
+      "choices": [
+        "Le carbone 14",
+        "Le carbone 12",
+        "Le carbone 13",
+        "Le carbone 11"
+      ],
+      "correct": 0,
+      "explication": "Sa demi-vie est d'environ 5 730 ans, ce qui permet de dater jusqu'à environ 50 000 ans.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel scientifique a réalisé en 1953 une expérience simulant l'apparition des molécules du vivant dans une « soupe primitive » ?",
+      "choices": [
+        "Stanley Miller",
+        "Alexandre Oparine",
+        "Louis Pasteur",
+        "Francis Crick"
+      ],
+      "correct": 0,
+      "explication": "Sous la direction de Harold Urey, il a obtenu des acides aminés à partir de gaz et de décharges électriques.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle force fondamentale assure la cohésion des noyaux atomiques ?",
+      "choices": [
+        "L'interaction forte",
+        "L'interaction faible",
+        "L'électromagnétisme",
+        "La gravitation"
+      ],
+      "correct": 0,
+      "explication": "L'interaction faible est responsable de certaines désintégrations radioactives.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le métal le plus abondant dans la croûte terrestre ?",
+      "choices": [
+        "L'aluminium",
+        "Le fer",
+        "Le cuivre",
+        "Le silicium"
+      ],
+      "correct": 0,
+      "explication": "Le silicium est plus abondant mais n'est pas un métal ; le fer domine dans le noyau.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel scientifique a découvert le neutron en 1932 ?",
+      "choices": [
+        "James Chadwick",
+        "Enrico Fermi",
+        "Otto Hahn",
+        "Werner Heisenberg"
+      ],
+      "correct": 0,
+      "explication": "Hahn a découvert la fission nucléaire en 1938 avec Lise Meitner et Fritz Strassmann.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel nom porte la chaleur nécessaire pour faire fondre un solide sans changer sa température ?",
+      "choices": [
+        "La chaleur latente",
+        "La chaleur spécifique",
+        "L'enthalpie libre",
+        "L'entropie"
+      ],
+      "correct": 0,
+      "explication": "La chaleur spécifique est celle qu'il faut pour élever d'un degré la température d'une masse donnée.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle molécule est responsable de la couleur verte des plantes ?",
+      "choices": [
+        "La chlorophylle",
+        "Le carotène",
+        "L'anthocyane",
+        "La xanthophylle"
+      ],
+      "correct": 0,
+      "explication": "Le carotène est orange et les anthocyanes donnent les rouges et violets.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel physicien autrichien a imaginé une expérience de pensée avec un chat à la fois mort et vivant ?",
+      "choices": [
+        "Erwin Schrödinger",
+        "Wolfgang Pauli",
+        "Ludwig Boltzmann",
+        "Lise Meitner"
+      ],
+      "correct": 0,
+      "explication": "Il voulait montrer l'absurdité de l'interprétation de Copenhague appliquée aux objets macroscopiques.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la liaison chimique où deux atomes mettent en commun des électrons ?",
+      "choices": [
+        "La liaison covalente",
+        "La liaison ionique",
+        "La liaison hydrogène",
+        "La liaison métallique"
+      ],
+      "correct": 0,
+      "explication": "Dans la liaison ionique, un atome cède un électron à un autre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel élément est le plus électronégatif du tableau périodique ?",
+      "choices": [
+        "Le fluor",
+        "L'oxygène",
+        "Le chlore",
+        "L'azote"
+      ],
+      "correct": 0,
+      "explication": "Son électronégativité est de 3,98 sur l'échelle de Pauling.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel scientifique a montré, avec ses flacons à col de cygne, que la génération spontanée n'existait pas ?",
+      "choices": [
+        "Louis Pasteur",
+        "Lazzaro Spallanzani",
+        "Félix Pouchet",
+        "Robert Koch"
+      ],
+      "correct": 0,
+      "explication": "Pouchet défendait la génération spontanée ; Pasteur l'a réfutée vers 1860.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la masse approximative d'un proton par rapport à celle d'un électron ?",
+      "choices": [
+        "Environ 1 836 fois plus",
+        "Environ 10 fois plus",
+        "Environ 100 fois plus",
+        "Environ un million de fois plus"
+      ],
+      "correct": 0,
+      "explication": "C'est pourquoi la masse d'un atome est presque entièrement concentrée dans son noyau.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel gaz est principalement responsable des pluies acides ?",
+      "choices": [
+        "Le dioxyde de soufre",
+        "Le dioxyde de carbone",
+        "Le méthane",
+        "L'ozone"
+      ],
+      "correct": 0,
+      "explication": "Avec les oxydes d'azote, il forme des acides sulfurique et nitrique dans l'atmosphère.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel mathématicien et physicien a formulé le principe de la poussée exercée par un fluide ?",
+      "choices": [
+        "Archimède",
+        "Pascal",
+        "Bernoulli",
+        "Torricelli"
+      ],
+      "correct": 0,
+      "explication": "Pascal a étudié la pression, Bernoulli l'écoulement des fluides et Torricelli a inventé le baromètre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel nom porte l'état de la matière obtenu à très haute température, avec des atomes ionisés ?",
+      "choices": [
+        "Le plasma",
+        "Le condensat de Bose-Einstein",
+        "Le gaz parfait",
+        "Le fluide supercritique"
+      ],
+      "correct": 0,
+      "explication": "Le condensat de Bose-Einstein apparaît au contraire près du zéro absolu.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la demi-vie approximative de l'uranium 238 ?",
+      "choices": [
+        "4,5 milliards d'années",
+        "24 000 ans",
+        "700 millions d'années",
+        "5 730 ans"
+      ],
+      "correct": 0,
+      "explication": "700 millions d'années est celle de l'uranium 235 et 24 000 ans celle du plutonium 239.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel scientifique a découvert l'électromagnétisme en observant une boussole déviée par un courant, en 1820 ?",
+      "choices": [
+        "Hans Christian Ørsted",
+        "André-Marie Ampère",
+        "Michael Faraday",
+        "James Clerk Maxwell"
+      ],
+      "correct": 0,
+      "explication": "Maxwell a unifié électricité et magnétisme dans ses équations des années 1860.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du processus par lequel les plantes fabriquent du glucose à partir de lumière, d'eau et de CO₂ ?",
+      "choices": [
+        "La photosynthèse",
+        "La respiration cellulaire",
+        "La fermentation",
+        "La glycolyse"
+      ],
+      "correct": 0,
+      "explication": "Elle libère du dioxygène comme sous-produit.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel scientifique a inventé la pile électrique en 1800 ?",
+      "choices": [
+        "Alessandro Volta",
+        "Luigi Galvani",
+        "Benjamin Franklin",
+        "Georges Leclanché"
+      ],
+      "correct": 0,
+      "explication": "Galvani étudiait l'électricité animale sur des cuisses de grenouille ; Leclanché a inventé la pile saline en 1866.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien d'éléments chimiques sont officiellement reconnus dans le tableau périodique ?",
+      "choices": [
+        "118",
+        "92",
+        "103",
+        "126"
+      ],
+      "correct": 0,
+      "explication": "Les quatre derniers (nihonium, moscovium, tennesse, oganesson) ont été nommés en 2016.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel phénomène explique que le ciel soit bleu ?",
+      "choices": [
+        "La diffusion de Rayleigh",
+        "La réfraction",
+        "L'effet Doppler",
+        "L'effet photoélectrique"
+      ],
+      "correct": 0,
+      "explication": "Les petites molécules de l'air diffusent davantage les courtes longueurs d'onde, donc le bleu.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du savant qui a proposé le modèle de l'atome avec des électrons sur des orbites quantifiées ?",
+      "choices": [
+        "Niels Bohr",
+        "Ernest Rutherford",
+        "Arnold Sommerfeld",
+        "John Dalton"
+      ],
+      "correct": 0,
+      "explication": "Bohr a proposé son modèle en 1913 ; Dalton a formulé la théorie atomique moderne vers 1808.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle découverte a valu à Albert Einstein le prix Nobel de physique 1921 ?",
+      "choices": [
+        "L'explication de l'effet photoélectrique",
+        "La relativité restreinte",
+        "La relativité générale",
+        "E = mc²"
+      ],
+      "correct": 0,
+      "explication": "Le comité jugeait la relativité encore trop controversée pour la récompenser.",
+      "niveau": "difficile"
     }
   ]
 }

@@ -170,6 +170,486 @@
       ],
       "correct": 0,
       "explication": "La voiture électrique n'émet aucun gaz d'échappement en roulant ; sa batterie se recharge sur une borne ou une prise."
+    },
+    {
+      "q": "Quel test, proposé en 1950, évalue la capacité d'une machine à se faire passer pour un humain dans une conversation ?",
+      "choices": [
+        "Le test de Turing",
+        "Le test de Voight-Kampff",
+        "Le test de Lovelace",
+        "Le test de Winograd"
+      ],
+      "correct": 0,
+      "explication": "Le test de Voight-Kampff est fictif, tiré de « Blade Runner ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Lors de quelle conférence de 1956 l'expression « intelligence artificielle » a-t-elle été popularisée ?",
+      "choices": [
+        "La conférence de Dartmouth",
+        "La conférence de Macy",
+        "La conférence d'Asilomar",
+        "La conférence de Solvay"
+      ],
+      "correct": 0,
+      "explication": "John McCarthy, Marvin Minsky, Claude Shannon et Nathaniel Rochester l'ont organisée.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel type de réseau de neurones, présenté par Google en 2017 dans « Attention Is All You Need », est à la base des grands modèles de langage ?",
+      "choices": [
+        "Le Transformer",
+        "Le réseau convolutif",
+        "Le réseau récurrent LSTM",
+        "Le perceptron"
+      ],
+      "correct": 0,
+      "explication": "Le « T » de GPT signifie « Transformer ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que signifie le « GPT » de ChatGPT ?",
+      "choices": [
+        "Generative Pre-trained Transformer",
+        "General Purpose Technology",
+        "Global Processing Tool",
+        "Generative Predictive Text"
+      ],
+      "correct": 0,
+      "explication": "Le modèle est pré-entraîné sur de grandes quantités de texte, puis ajusté.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quels chercheurs ont reçu le prix Turing 2018 pour leurs travaux sur l'apprentissage profond ?",
+      "choices": [
+        "Geoffrey Hinton, Yann LeCun et Yoshua Bengio",
+        "Demis Hassabis, John Jumper et David Silver",
+        "Andrew Ng, Fei-Fei Li et Ian Goodfellow",
+        "Marvin Minsky, John McCarthy et Herbert Simon"
+      ],
+      "correct": 0,
+      "explication": "Hinton a aussi reçu le prix Nobel de physique 2024 avec John Hopfield.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel programme de DeepMind a prédit la structure 3D de la quasi-totalité des protéines connues ?",
+      "choices": [
+        "AlphaFold",
+        "AlphaGo",
+        "AlphaZero",
+        "AlphaStar"
+      ],
+      "correct": 0,
+      "explication": "Demis Hassabis et John Jumper ont reçu le prix Nobel de chimie 2024 pour ces travaux.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel écrivain a énoncé les « trois lois de la robotique » ?",
+      "choices": [
+        "Isaac Asimov",
+        "Arthur C. Clarke",
+        "Philip K. Dick",
+        "Karel Čapek"
+      ],
+      "correct": 0,
+      "explication": "Elles apparaissent en 1942 dans sa nouvelle « Cercle vicieux ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Comment appelle-t-on l'hypothétique moment où l'IA dépasserait l'intelligence humaine et s'améliorerait d'elle-même ?",
+      "choices": [
+        "La singularité technologique",
+        "Le point oméga",
+        "L'hiver de l'IA",
+        "L'effet Eliza"
+      ],
+      "correct": 0,
+      "explication": "L'« hiver de l'IA » désigne les périodes de désintérêt et de baisse des financements.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est l'unité de base de l'information dans un ordinateur quantique ?",
+      "choices": [
+        "Le qubit",
+        "Le quark",
+        "Le photon",
+        "Le trit"
+      ],
+      "correct": 0,
+      "explication": "Un qubit peut être dans une superposition de 0 et de 1 ; le trit est une unité à trois états.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel terme désigne la démonstration qu'un ordinateur quantique résout un problème hors de portée des supercalculateurs classiques ?",
+      "choices": [
+        "La suprématie quantique",
+        "L'intrication quantique",
+        "La décohérence",
+        "Le saut quantique"
+      ],
+      "correct": 0,
+      "explication": "Google l'a revendiquée en 2019 avec son processeur Sycamore.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel phénomène quantique lie deux particules de sorte que l'état de l'une dépend instantanément de l'autre ?",
+      "choices": [
+        "L'intrication",
+        "La superposition",
+        "L'effet tunnel",
+        "La décohérence"
+      ],
+      "correct": 0,
+      "explication": "Alain Aspect a reçu le prix Nobel de physique 2022 pour l'avoir démontré expérimentalement.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel physicien français a reçu le prix Nobel de physique 2022 pour ses expériences sur l'intrication ?",
+      "choices": [
+        "Alain Aspect",
+        "Serge Haroche",
+        "Albert Fert",
+        "Gérard Mourou"
+      ],
+      "correct": 0,
+      "explication": "Serge Haroche l'a reçu en 2012, Albert Fert en 2007 et Gérard Mourou en 2018.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle technologie de registre distribué sert de base au bitcoin ?",
+      "choices": [
+        "La blockchain",
+        "Le cloud",
+        "Le peer-to-peer seul",
+        "Le big data"
+      ],
+      "correct": 0,
+      "explication": "Chaque bloc contient une empreinte du précédent, ce qui rend la chaîne infalsifiable.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel mécanisme de validation consomme énormément d'électricité dans la blockchain bitcoin ?",
+      "choices": [
+        "La preuve de travail",
+        "La preuve d'enjeu",
+        "La preuve d'autorité",
+        "La preuve d'historique"
+      ],
+      "correct": 0,
+      "explication": "Ethereum est passé en 2022 à la preuve d'enjeu, réduisant sa consommation d'environ 99,9 %.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de l'entreprise d'Elon Musk qui développe des implants cérébraux ?",
+      "choices": [
+        "Neuralink",
+        "Synchron",
+        "Blackrock Neurotech",
+        "OpenAI"
+      ],
+      "correct": 0,
+      "explication": "Son premier implant humain a été posé en janvier 2024.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle technique d'impression permet de fabriquer des objets couche par couche ?",
+      "choices": [
+        "La fabrication additive",
+        "La fabrication soustractive",
+        "Le moulage par injection",
+        "L'emboutissage"
+      ],
+      "correct": 0,
+      "explication": "L'usinage est une fabrication soustractive, qui retire de la matière.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du niveau d'autonomie d'une voiture qui ne nécessite aucun conducteur en toutes circonstances ?",
+      "choices": [
+        "Le niveau 5",
+        "Le niveau 3",
+        "Le niveau 4",
+        "Le niveau 10"
+      ],
+      "correct": 0,
+      "explication": "Le niveau 4 est autonome dans des zones ou conditions définies.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle entreprise exploite des robotaxis sans chauffeur dans plusieurs villes américaines, comme Phoenix et San Francisco ?",
+      "choices": [
+        "Waymo",
+        "Uber",
+        "Lyft",
+        "Tesla"
+      ],
+      "correct": 0,
+      "explication": "Waymo est une filiale d'Alphabet, maison mère de Google.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel réacteur de fusion à confinement magnétique a la forme d'un tore, d'après un acronyme russe ?",
+      "choices": [
+        "Le tokamak",
+        "Le stellarator",
+        "Le cyclotron",
+        "Le synchrotron"
+      ],
+      "correct": 0,
+      "explication": "Le stellarator a une forme torsadée plus complexe.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel laboratoire américain a obtenu en 2022 un gain net d'énergie par fusion nucléaire par laser ?",
+      "choices": [
+        "Le Lawrence Livermore National Laboratory",
+        "Le MIT",
+        "Le CERN",
+        "Le Los Alamos National Laboratory"
+      ],
+      "correct": 0,
+      "explication": "La National Ignition Facility a produit plus d'énergie que celle apportée par les lasers.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel matériau pourrait permettre de transporter l'électricité sans perte, à température suffisamment basse ?",
+      "choices": [
+        "Un supraconducteur",
+        "Un semi-conducteur",
+        "Un isolant",
+        "Un piézoélectrique"
+      ],
+      "correct": 0,
+      "explication": "La supraconductivité a été découverte en 1911 par Heike Kamerlingh Onnes dans le mercure.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel matériau annoncé comme supraconducteur à température ambiante a fait le buzz en 2023, avant d'être réfuté ?",
+      "choices": [
+        "Le LK-99",
+        "Le graphène bicouche",
+        "Le YBCO",
+        "Le nitrure de gallium"
+      ],
+      "correct": 0,
+      "explication": "Les tentatives de réplication ont montré que ses propriétés venaient d'impuretés de sulfure de cuivre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle technique d'édition génétique est surnommée « ciseaux moléculaires » ?",
+      "choices": [
+        "CRISPR-Cas9",
+        "La PCR",
+        "L'électrophorèse",
+        "La transgenèse par virus"
+      ],
+      "correct": 0,
+      "explication": "Le premier traitement fondé sur CRISPR, contre la drépanocytose, a été autorisé en 2023.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel chercheur chinois a annoncé en 2018 la naissance des premiers bébés génétiquement modifiés ?",
+      "choices": [
+        "He Jiankui",
+        "Zhang Feng",
+        "Tu Youyou",
+        "Shi Zhengli"
+      ],
+      "correct": 0,
+      "explication": "Il a été condamné à trois ans de prison en Chine.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la station spatiale chinoise, achevée en 2022 ?",
+      "choices": [
+        "Tiangong",
+        "Mir",
+        "Skylab",
+        "Salyut"
+      ],
+      "correct": 0,
+      "explication": "Mir était soviétique puis russe ; Skylab la première station américaine.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du programme de la NASA qui vise à ramener des humains sur la Lune ?",
+      "choices": [
+        "Artemis",
+        "Apollo",
+        "Gemini",
+        "Constellation"
+      ],
+      "correct": 0,
+      "explication": "Artémis est la sœur jumelle d'Apollon dans la mythologie grecque.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle fusée de SpaceX, la plus puissante jamais construite, a vu son premier étage rattrapé par la tour en 2024 ?",
+      "choices": [
+        "Starship (Super Heavy)",
+        "Falcon Heavy",
+        "Falcon 9",
+        "New Glenn"
+      ],
+      "correct": 0,
+      "explication": "Les bras de la tour, surnommés « chopsticks », ont saisi le booster le 13 octobre 2024.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle constellation de satellites de SpaceX fournit Internet depuis l'orbite basse ?",
+      "choices": [
+        "Starlink",
+        "OneWeb",
+        "Kuiper",
+        "Iridium"
+      ],
+      "correct": 0,
+      "explication": "Kuiper est le projet concurrent d'Amazon ; Iridium est une constellation pour téléphones satellites.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel nom porte le réseau mobile de 5e génération, déployé en France à partir de 2020 ?",
+      "choices": [
+        "La 5G",
+        "La LTE",
+        "Le Wi-Fi 6",
+        "La 4G+"
+      ],
+      "correct": 0,
+      "explication": "La LTE correspond à la 4G.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle technologie permet de superposer des images virtuelles au monde réel, à travers des lunettes ou un écran ?",
+      "choices": [
+        "La réalité augmentée",
+        "La réalité virtuelle",
+        "La holographie",
+        "La téléprésence"
+      ],
+      "correct": 0,
+      "explication": "« Pokémon Go » (2016) l'a popularisée auprès du grand public.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel casque de réalité mixte Apple a-t-il lancé en 2024 ?",
+      "choices": [
+        "Vision Pro",
+        "Quest Pro",
+        "HoloLens",
+        "Glass"
+      ],
+      "correct": 0,
+      "explication": "Le Quest Pro est de Meta, l'HoloLens de Microsoft et Glass de Google.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est l'expression désignant le monde virtuel persistant promu par Mark Zuckerberg en 2021 ?",
+      "choices": [
+        "Le métavers",
+        "Le cyberespace",
+        "La matrice",
+        "Le multivers"
+      ],
+      "correct": 0,
+      "explication": "Le mot « metaverse » vient du roman « Snow Crash » de Neal Stephenson (1992).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel auteur a forgé le mot « cyberespace » dans « Neuromancien » (1984) ?",
+      "choices": [
+        "William Gibson",
+        "Neal Stephenson",
+        "Bruce Sterling",
+        "Philip K. Dick"
+      ],
+      "correct": 0,
+      "explication": "Le roman a fondé le genre cyberpunk.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de l'intelligence artificielle de « 2001, l'Odyssée de l'espace » ?",
+      "choices": [
+        "HAL 9000",
+        "Skynet",
+        "Mère",
+        "Ultron"
+      ],
+      "correct": 0,
+      "explication": "Skynet est l'IA de « Terminator ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle technologie de batterie domine aujourd'hui les voitures électriques ?",
+      "choices": [
+        "Le lithium-ion",
+        "Le plomb-acide",
+        "Le nickel-cadmium",
+        "Le sodium-soufre"
+      ],
+      "correct": 0,
+      "explication": "John Goodenough, Stanley Whittingham et Akira Yoshino ont reçu le prix Nobel de chimie 2019 pour son invention.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel type de batterie est présenté comme le successeur du lithium-ion, sans électrolyte liquide ?",
+      "choices": [
+        "La batterie à électrolyte solide",
+        "La batterie à flux",
+        "La batterie au plomb",
+        "La pile à combustible"
+      ],
+      "correct": 0,
+      "explication": "Elle promet plus d'autonomie et moins de risques d'incendie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Comment appelle-t-on les vidéos truquées par IA qui imitent le visage ou la voix d'une personne ?",
+      "choices": [
+        "Les deepfakes",
+        "Les mèmes",
+        "Les captchas",
+        "Les avatars"
+      ],
+      "correct": 0,
+      "explication": "Le mot combine « deep learning » et « fake ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel règlement européen, adopté en 2024, encadre l'intelligence artificielle selon les niveaux de risque ?",
+      "choices": [
+        "L'AI Act",
+        "Le RGPD",
+        "Le DSA",
+        "Le DMA"
+      ],
+      "correct": 0,
+      "explication": "Le RGPD protège les données, le DSA régule les contenus et le DMA les grandes plateformes.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel entrepreneur sud-africain a cofondé PayPal avant de créer SpaceX et diriger Tesla ?",
+      "choices": [
+        "Elon Musk",
+        "Peter Thiel",
+        "Reid Hoffman",
+        "Max Levchin"
+      ],
+      "correct": 0,
+      "explication": "Peter Thiel et Max Levchin sont aussi cofondateurs de PayPal.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel nom porte la puce graphique qui a fait de Nvidia un acteur central de l'IA ?",
+      "choices": [
+        "Le GPU",
+        "Le CPU",
+        "Le FPGA",
+        "Le TPU"
+      ],
+      "correct": 0,
+      "explication": "Le TPU est la puce spécialisée conçue par Google.",
+      "niveau": "difficile"
     }
   ]
 }

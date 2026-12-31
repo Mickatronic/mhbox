@@ -1168,6 +1168,486 @@
       ],
       "correct": 0,
       "explication": "Le stade Santiago-Bernabéu porte le nom d'un ancien président du Real Madrid."
+    },
+    {
+      "q": "Quel athlète a remporté neuf médailles d'or olympiques en sprint et relais, dont une retirée en 2017 ?",
+      "choices": [
+        "Usain Bolt",
+        "Carl Lewis",
+        "Michael Johnson",
+        "Yohan Blake"
+      ],
+      "correct": 0,
+      "explication": "Il a perdu l'or du relais 4 × 100 m de Pékin 2008 après le contrôle positif de Nesta Carter.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le record du monde du 100 m masculin, établi par Usain Bolt en 2009 ?",
+      "choices": [
+        "9 s 58",
+        "9 s 63",
+        "9 s 69",
+        "9 s 72"
+      ],
+      "correct": 0,
+      "explication": "Il l'a établi aux championnats du monde de Berlin ; 9 s 69 était son record de Pékin 2008.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel nageur détient le record de médailles d'or olympiques, avec 23 titres ?",
+      "choices": [
+        "Michael Phelps",
+        "Mark Spitz",
+        "Ian Thorpe",
+        "Léon Marchand"
+      ],
+      "correct": 0,
+      "explication": "Mark Spitz avait remporté 7 titres à Munich en 1972, record battu par Phelps en 2008.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de médailles d'or Léon Marchand a-t-il remportées aux Jeux de Paris 2024 ?",
+      "choices": [
+        "4",
+        "3",
+        "5",
+        "2"
+      ],
+      "correct": 0,
+      "explication": "200 m papillon, 200 m brasse, 200 m et 400 m quatre nages.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le seul joueur de tennis à avoir réalisé deux fois le Grand Chelem sur une même année civile ?",
+      "choices": [
+        "Rod Laver",
+        "Roger Federer",
+        "Rafael Nadal",
+        "Novak Djokovic"
+      ],
+      "correct": 0,
+      "explication": "Il l'a réussi en 1962 et en 1969.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de fois Rafael Nadal a-t-il remporté Roland-Garros ?",
+      "choices": [
+        "14",
+        "12",
+        "10",
+        "15"
+      ],
+      "correct": 0,
+      "explication": "Un record absolu pour un tournoi du Grand Chelem.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel joueur a remporté le plus de titres du Grand Chelem en simple messieurs ?",
+      "choices": [
+        "Novak Djokovic",
+        "Rafael Nadal",
+        "Roger Federer",
+        "Pete Sampras"
+      ],
+      "correct": 0,
+      "explication": "Il a dépassé 24 titres en 2023.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle joueuse a remporté le plus de titres du Grand Chelem en simple, toutes époques confondues ?",
+      "choices": [
+        "Margaret Court",
+        "Serena Williams",
+        "Steffi Graf",
+        "Martina Navrátilová"
+      ],
+      "correct": 0,
+      "explication": "Court en compte 24, dont une partie avant l'ère open ; Serena Williams en a 23.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel coureur a remporté le Tour de France cinq fois consécutivement de 1991 à 1995 ?",
+      "choices": [
+        "Miguel Indurain",
+        "Bernard Hinault",
+        "Eddy Merckx",
+        "Jacques Anquetil"
+      ],
+      "correct": 0,
+      "explication": "Lance Armstrong a été déchu de ses sept titres en 2012.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel coureur français est le dernier à avoir remporté le Tour de France, en 1985 ?",
+      "choices": [
+        "Bernard Hinault",
+        "Laurent Fignon",
+        "Jacques Anquetil",
+        "Richard Virenque"
+      ],
+      "correct": 0,
+      "explication": "Fignon a perdu le Tour 1989 pour 8 secondes face à Greg LeMond.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel écart a séparé Greg LeMond de Laurent Fignon au Tour de France 1989 ?",
+      "choices": [
+        "8 secondes",
+        "38 secondes",
+        "1 seconde",
+        "2 minutes"
+      ],
+      "correct": 0,
+      "explication": "C'est le plus petit écart de l'histoire du Tour.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel pays a remporté le plus de Coupes du monde de football masculin ?",
+      "choices": [
+        "Le Brésil",
+        "L'Allemagne",
+        "L'Italie",
+        "L'Argentine"
+      ],
+      "correct": 0,
+      "explication": "Le Brésil compte cinq titres (1958, 1962, 1970, 1994, 2002).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel joueur a marqué un triplé en finale de la Coupe du monde 2022 ?",
+      "choices": [
+        "Kylian Mbappé",
+        "Lionel Messi",
+        "Olivier Giroud",
+        "Ángel Di María"
+      ],
+      "correct": 0,
+      "explication": "Seul Geoff Hurst l'avait fait auparavant, en 1966.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le seul joueur à avoir remporté trois Coupes du monde de football ?",
+      "choices": [
+        "Pelé",
+        "Diego Maradona",
+        "Franz Beckenbauer",
+        "Ronaldo"
+      ],
+      "correct": 0,
+      "explication": "Il les a remportées en 1958, 1962 et 1970.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel joueur a remporté le plus de Ballons d'or ?",
+      "choices": [
+        "Lionel Messi",
+        "Cristiano Ronaldo",
+        "Michel Platini",
+        "Johan Cruyff"
+      ],
+      "correct": 0,
+      "explication": "Il en compte huit ; Platini en a remporté trois consécutifs (1983-1985).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel club a remporté le plus de Ligues des champions de l'UEFA ?",
+      "choices": [
+        "Le Real Madrid",
+        "L'AC Milan",
+        "Le FC Barcelone",
+        "Le Bayern Munich"
+      ],
+      "correct": 0,
+      "explication": "Il en compte quinze ; l'AC Milan en a sept.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel club français a remporté la Ligue des champions en 1993 ?",
+      "choices": [
+        "L'Olympique de Marseille",
+        "Le Paris Saint-Germain",
+        "L'AS Monaco",
+        "Les Girondins de Bordeaux"
+      ],
+      "correct": 0,
+      "explication": "Le PSG l'a remportée en 2025, devenant le deuxième club français vainqueur.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de points vaut un essai transformé au rugby à XV ?",
+      "choices": [
+        "7",
+        "5",
+        "6",
+        "8"
+      ],
+      "correct": 0,
+      "explication": "5 points pour l'essai et 2 pour la transformation.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel pays a remporté le plus de Coupes du monde de rugby ?",
+      "choices": [
+        "L'Afrique du Sud",
+        "La Nouvelle-Zélande",
+        "L'Australie",
+        "L'Angleterre"
+      ],
+      "correct": 0,
+      "explication": "Elle a quatre titres, dont 2019 et 2023 ; la Nouvelle-Zélande en a trois.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la danse traditionnelle maorie exécutée par les All Blacks avant les matchs ?",
+      "choices": [
+        "Le haka",
+        "Le siva tau",
+        "Le cibi",
+        "Le sipi tau"
+      ],
+      "correct": 0,
+      "explication": "Le siva tau est samoan, le cibi fidjien et le sipi tau tongien.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel basketteur a remporté six titres NBA avec les Chicago Bulls ?",
+      "choices": [
+        "Michael Jordan",
+        "Scottie Pippen",
+        "Kobe Bryant",
+        "Magic Johnson"
+      ],
+      "correct": 0,
+      "explication": "Pippen en a aussi gagné six, avec lui ; Jordan a été élu MVP des six finales.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel joueur détient le record de points marqués en un seul match NBA, avec 100 points ?",
+      "choices": [
+        "Wilt Chamberlain",
+        "Kobe Bryant",
+        "Michael Jordan",
+        "LeBron James"
+      ],
+      "correct": 0,
+      "explication": "Il l'a réalisé le 2 mars 1962 ; Kobe Bryant a marqué 81 points en 2006.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel basketteur français a été le premier choix de la draft NBA en 2023 ?",
+      "choices": [
+        "Victor Wembanyama",
+        "Rudy Gobert",
+        "Tony Parker",
+        "Zaccharie Risacher"
+      ],
+      "correct": 0,
+      "explication": "Zaccharie Risacher a été choisi en premier en 2024, autre premier choix français.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel pilote a remporté sept titres de champion du monde de Formule 1, comme Michael Schumacher ?",
+      "choices": [
+        "Lewis Hamilton",
+        "Sebastian Vettel",
+        "Ayrton Senna",
+        "Alain Prost"
+      ],
+      "correct": 0,
+      "explication": "Prost en a quatre et Senna trois.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel pilote français a été quatre fois champion du monde de Formule 1 ?",
+      "choices": [
+        "Alain Prost",
+        "Jean Alesi",
+        "René Arnoux",
+        "Didier Pironi"
+      ],
+      "correct": 0,
+      "explication": "Il est le seul Français à avoir été sacré champion du monde de F1.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Sur quel circuit se déroulent les 24 Heures du Mans ?",
+      "choices": [
+        "Le circuit de la Sarthe",
+        "Le circuit Paul-Ricard",
+        "Le circuit de Magny-Cours",
+        "Le circuit Bugatti"
+      ],
+      "correct": 0,
+      "explication": "Le circuit de la Sarthe emprunte en partie des routes ouvertes à la circulation le reste de l'année.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans quelle ville se sont déroulés les premiers Jeux olympiques modernes en 1896 ?",
+      "choices": [
+        "Athènes",
+        "Paris",
+        "Londres",
+        "Olympie"
+      ],
+      "correct": 0,
+      "explication": "Paris a accueilli la deuxième édition en 1900.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du fondateur des Jeux olympiques modernes ?",
+      "choices": [
+        "Pierre de Coubertin",
+        "Jules Rimet",
+        "Avery Brundage",
+        "Juan Antonio Samaranch"
+      ],
+      "correct": 0,
+      "explication": "Jules Rimet a lancé la Coupe du monde de football en 1930.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel athlète américain a remporté quatre médailles d'or aux Jeux de Berlin en 1936 ?",
+      "choices": [
+        "Jesse Owens",
+        "Carl Lewis",
+        "Ralph Metcalfe",
+        "Jim Thorpe"
+      ],
+      "correct": 0,
+      "explication": "Carl Lewis a égalé l'exploit à Los Angeles en 1984.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle gymnaste roumaine a obtenu le premier 10 parfait aux Jeux olympiques, en 1976 ?",
+      "choices": [
+        "Nadia Comăneci",
+        "Olga Korbut",
+        "Simone Biles",
+        "Larissa Latynina"
+      ],
+      "correct": 0,
+      "explication": "Le tableau d'affichage, incapable d'afficher 10, montra « 1.00 ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le record du monde du saut à la perche masculin le plus récent, détenu par Armand Duplantis ?",
+      "choices": [
+        "Plus de 6,20 m",
+        "6,14 m",
+        "6,05 m",
+        "5,90 m"
+      ],
+      "correct": 0,
+      "explication": "Il bat régulièrement son propre record d'un centimètre ; Sergueï Bubka avait atteint 6,14 m en 1994.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel judoka français a remporté trois titres olympiques individuels en +100 kg ?",
+      "choices": [
+        "Teddy Riner",
+        "David Douillet",
+        "Djamel Bouras",
+        "Thierry Rey"
+      ],
+      "correct": 0,
+      "explication": "Il a gagné en 2012, 2016 et 2024, plus un titre par équipes en 2021 et 2024.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel marathonien a couru le premier marathon en moins de deux heures, en 2019, hors compétition officielle ?",
+      "choices": [
+        "Eliud Kipchoge",
+        "Kelvin Kiptum",
+        "Haile Gebreselassie",
+        "Kenenisa Bekele"
+      ],
+      "correct": 0,
+      "explication": "Kelvin Kiptum a établi le record officiel en 2 h 00 min 35 s en 2023.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du trophée remis au vainqueur du Tournoi des Six Nations ?",
+      "choices": [
+        "Le trophée des Six Nations",
+        "La Calcutta Cup",
+        "La Bledisloe Cup",
+        "Le Webb Ellis"
+      ],
+      "correct": 0,
+      "explication": "La Calcutta Cup est disputée entre l'Angleterre et l'Écosse ; Webb Ellis est le trophée de la Coupe du monde.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel golfeur détient le record de victoires en tournois majeurs, avec 18 titres ?",
+      "choices": [
+        "Jack Nicklaus",
+        "Tiger Woods",
+        "Arnold Palmer",
+        "Gary Player"
+      ],
+      "correct": 0,
+      "explication": "Tiger Woods en compte 15.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel boxeur s'appelait Cassius Clay avant de changer de nom en 1964 ?",
+      "choices": [
+        "Mohamed Ali",
+        "Joe Frazier",
+        "George Foreman",
+        "Sonny Liston"
+      ],
+      "correct": 0,
+      "explication": "Il a battu Sonny Liston en 1964 pour son premier titre mondial.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel combat de boxe de 1974 au Zaïre a opposé Mohamed Ali à George Foreman ?",
+      "choices": [
+        "The Rumble in the Jungle",
+        "The Thrilla in Manila",
+        "The Fight of the Century",
+        "The Long Count"
+      ],
+      "correct": 0,
+      "explication": "« The Thrilla in Manila » l'opposa à Joe Frazier en 1975.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle skieuse américaine détient le record de victoires en Coupe du monde de ski alpin ?",
+      "choices": [
+        "Mikaela Shiffrin",
+        "Lindsey Vonn",
+        "Annemarie Moser-Pröll",
+        "Marcel Hirscher"
+      ],
+      "correct": 0,
+      "explication": "Elle a dépassé 100 victoires en 2025 ; Marcel Hirscher est un skieur autrichien.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel biathlète français a remporté cinq titres olympiques ?",
+      "choices": [
+        "Martin Fourcade",
+        "Quentin Fillon Maillet",
+        "Raphaël Poirée",
+        "Simon Desthieux"
+      ],
+      "correct": 0,
+      "explication": "Fillon Maillet a remporté deux titres à Pékin en 2022.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel club de football a remporté cinq Ligues des champions consécutives, de 1956 à 1960 ?",
+      "choices": [
+        "Le Real Madrid",
+        "Benfica",
+        "L'Ajax Amsterdam",
+        "Le Bayern Munich"
+      ],
+      "correct": 0,
+      "explication": "Alfredo Di Stéfano était la vedette de cette équipe ; le Stade de Reims a perdu deux de ces finales.",
+      "niveau": "difficile"
     }
   ]
 }

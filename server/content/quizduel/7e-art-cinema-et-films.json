@@ -1164,6 +1164,486 @@
       ],
       "correct": 3,
       "explication": "Les Chocogrenouilles sont des grenouilles en chocolat qui bondissent, avec une carte de sorcier célèbre."
+    },
+    {
+      "q": "Quel réalisateur a signé « Le Cuirassé Potemkine » (1925), célèbre pour sa scène de l'escalier d'Odessa ?",
+      "choices": [
+        "Sergueï Eisenstein",
+        "Dziga Vertov",
+        "Andreï Tarkovski",
+        "Vsevolod Poudovkine"
+      ],
+      "correct": 0,
+      "explication": "Eisenstein y théorise le « montage des attractions » ; la scène de l'escalier a été citée par De Palma dans « Les Incorruptibles ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film de Jean Renoir, sorti en 1939, fut un échec à sa sortie avant d'être considéré comme un chef-d'œuvre ?",
+      "choices": [
+        "La Règle du jeu",
+        "La Grande Illusion",
+        "Le Crime de monsieur Lange",
+        "Toni"
+      ],
+      "correct": 0,
+      "explication": "Sifflé à sa sortie puis interdit, « La Règle du jeu » figure aujourd'hui parmi les plus grands films de l'histoire.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui a réalisé « Rashōmon » (1950), Lion d'or à Venise, qui raconte un même crime selon plusieurs points de vue ?",
+      "choices": [
+        "Akira Kurosawa",
+        "Yasujirō Ozu",
+        "Kenji Mizoguchi",
+        "Masaki Kobayashi"
+      ],
+      "correct": 0,
+      "explication": "Le film a donné son nom à « l'effet Rashōmon », quand des témoins livrent des versions contradictoires d'un même fait.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le premier film en langue non anglaise à avoir remporté l'Oscar du meilleur film, en 2020 ?",
+      "choices": [
+        "Parasite",
+        "Roma",
+        "Amour",
+        "Drive My Car"
+      ],
+      "correct": 0,
+      "explication": "Le film de Bong Joon-ho avait aussi obtenu la Palme d'or à Cannes en 2019.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel cinéaste a réalisé « Les Quatre Cents Coups » (1959), film fondateur de la Nouvelle Vague ?",
+      "choices": [
+        "François Truffaut",
+        "Jean-Luc Godard",
+        "Claude Chabrol",
+        "Éric Rohmer"
+      ],
+      "correct": 0,
+      "explication": "Truffaut y met en scène Antoine Doinel, joué par Jean-Pierre Léaud, qu'il retrouvera dans quatre autres films.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « 2001, l'Odyssée de l'espace », comment s'appelle l'ordinateur de bord ?",
+      "choices": [
+        "HAL 9000",
+        "MU-TH-UR 6000",
+        "Skynet",
+        "WOPR"
+      ],
+      "correct": 0,
+      "explication": "On a souvent vu dans HAL un décalage d'une lettre d'IBM, ce que Kubrick et Clarke ont toujours démenti.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film de Federico Fellini a pour héros un réalisateur en panne d'inspiration joué par Marcello Mastroianni ?",
+      "choices": [
+        "Huit et demi",
+        "La dolce vita",
+        "Amarcord",
+        "La strada"
+      ],
+      "correct": 0,
+      "explication": "Le titre renvoie au nombre de films que Fellini avait réalisés jusque-là, ses coréalisations comptant pour moitié.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel réalisateur a remporté deux Palmes d'or, pour « Le Ruban blanc » et « Amour » ?",
+      "choices": [
+        "Michael Haneke",
+        "Ken Loach",
+        "Emir Kusturica",
+        "Bille August"
+      ],
+      "correct": 0,
+      "explication": "Haneke fait partie du petit club des doubles palmés, avec notamment Coppola, Kusturica, Loach et les Dardenne.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel chef opérateur a remporté trois Oscars consécutifs (2014, 2015, 2016) ?",
+      "choices": [
+        "Emmanuel Lubezki",
+        "Roger Deakins",
+        "Janusz Kamiński",
+        "Vittorio Storaro"
+      ],
+      "correct": 0,
+      "explication": "Lubezki a été récompensé pour « Gravity », « Birdman » et « The Revenant ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film muet de Fritz Lang (1927) met en scène une ville futuriste et un robot à l'apparence humaine ?",
+      "choices": [
+        "Metropolis",
+        "M le maudit",
+        "Nosferatu",
+        "Le Cabinet du docteur Caligari"
+      ],
+      "correct": 0,
+      "explication": "« Metropolis » est le premier film inscrit au registre Mémoire du monde de l'UNESCO.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui a composé la musique des films « Il était une fois dans l'Ouest » et « Le Bon, la Brute et le Truand » ?",
+      "choices": [
+        "Ennio Morricone",
+        "Nino Rota",
+        "John Barry",
+        "Maurice Jarre"
+      ],
+      "correct": 0,
+      "explication": "Morricone a reçu un Oscar d'honneur en 2007, puis l'Oscar de la meilleure musique en 2016 pour « Les Huit Salopards ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film d'Alfred Hitchcock repose sur un voyeurisme pratiqué depuis la fenêtre d'un appartement ?",
+      "choices": [
+        "Fenêtre sur cour",
+        "Sueurs froides",
+        "La Corde",
+        "Le crime était presque parfait"
+      ],
+      "correct": 0,
+      "explication": "James Stewart y joue un photographe immobilisé par une jambe cassée.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel acteur détient le record de trois Oscars du meilleur acteur dans un premier rôle ?",
+      "choices": [
+        "Daniel Day-Lewis",
+        "Jack Nicholson",
+        "Marlon Brando",
+        "Tom Hanks"
+      ],
+      "correct": 0,
+      "explication": "Il les a reçus pour « My Left Foot », « There Will Be Blood » et « Lincoln » ; Katharine Hepburn détient le record féminin avec quatre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel réalisateur a tourné « Le Mépris » (1963) avec Brigitte Bardot et Michel Piccoli ?",
+      "choices": [
+        "Jean-Luc Godard",
+        "Louis Malle",
+        "Roger Vadim",
+        "Jacques Rivette"
+      ],
+      "correct": 0,
+      "explication": "Le film, adapté d'Alberto Moravia, se déroule en partie à la villa Malaparte, à Capri.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le titre du premier long métrage parlant de l'histoire, sorti en 1927 ?",
+      "choices": [
+        "Le Chanteur de jazz",
+        "Lights of New York",
+        "Don Juan",
+        "Chantons sous la pluie"
+      ],
+      "correct": 0,
+      "explication": "Al Jolson y prononce la célèbre réplique « Vous n'avez encore rien entendu ! ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel cinéaste suédois a réalisé « Le Septième Sceau », où un chevalier joue aux échecs avec la Mort ?",
+      "choices": [
+        "Ingmar Bergman",
+        "Lars von Trier",
+        "Carl Theodor Dreyer",
+        "Bo Widerberg"
+      ],
+      "correct": 0,
+      "explication": "Dreyer était danois ; Bergman a aussi réalisé « Les Fraises sauvages » et « Persona ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle actrice a reçu l'Oscar pour « La Môme » (2008), où elle incarne Édith Piaf ?",
+      "choices": [
+        "Marion Cotillard",
+        "Audrey Tautou",
+        "Juliette Binoche",
+        "Isabelle Huppert"
+      ],
+      "correct": 0,
+      "explication": "C'était la première fois depuis Simone Signoret, en 1960, qu'une actrice française recevait l'Oscar de la meilleure actrice.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film de Claude Lanzmann, d'une durée de plus de 9 heures, est consacré à l'extermination des Juifs d'Europe ?",
+      "choices": [
+        "Shoah",
+        "Nuit et Brouillard",
+        "Le Chagrin et la Pitié",
+        "Hôtel Terminus"
+      ],
+      "correct": 0,
+      "explication": "Lanzmann n'y utilise aucune image d'archive : uniquement des témoignages et des lieux filmés au présent.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel studio a produit « Le Voyage de Chihiro », Oscar du meilleur film d'animation en 2003 ?",
+      "choices": [
+        "Studio Ghibli",
+        "Toei Animation",
+        "Madhouse",
+        "Production I.G"
+      ],
+      "correct": 0,
+      "explication": "Réalisé par Hayao Miyazaki, le film a aussi remporté l'Ours d'or à Berlin en 2002, une première pour un film d'animation.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « Citizen Kane », quel mot énigmatique Charles Foster Kane prononce-t-il en mourant ?",
+      "choices": [
+        "Rosebud",
+        "Xanadu",
+        "Charlie",
+        "Mother"
+      ],
+      "correct": 0,
+      "explication": "Rosebud est le nom de la luge de son enfance, révélé au spectateur dans le dernier plan.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel réalisateur a remporté la Palme d'or en 2024 avec « Anora » ?",
+      "choices": [
+        "Sean Baker",
+        "Justine Triet",
+        "Ruben Östlund",
+        "Jacques Audiard"
+      ],
+      "correct": 0,
+      "explication": "Justine Triet l'avait obtenue l'année précédente pour « Anatomie d'une chute ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film a remporté le tout premier Oscar du meilleur film, lors de la cérémonie de 1929 ?",
+      "choices": [
+        "Les Ailes",
+        "L'Aurore",
+        "Le Chanteur de jazz",
+        "Ben-Hur"
+      ],
+      "correct": 0,
+      "explication": "« Les Ailes » (Wings), de William Wellman, est un film muet de guerre aérienne.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui a réalisé « Le Charme discret de la bourgeoisie », Oscar du meilleur film étranger en 1973 ?",
+      "choices": [
+        "Luis Buñuel",
+        "Jean-Pierre Melville",
+        "Costa-Gavras",
+        "Marcel Carné"
+      ],
+      "correct": 0,
+      "explication": "Buñuel, Espagnol installé en France puis au Mexique, est l'un des maîtres du cinéma surréaliste.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel acteur japonais a tourné seize films avec Akira Kurosawa, dont « Les Sept Samouraïs » ?",
+      "choices": [
+        "Toshirō Mifune",
+        "Takashi Shimura",
+        "Tatsuya Nakadai",
+        "Ken Watanabe"
+      ],
+      "correct": 0,
+      "explication": "Mifune et Kurosawa ont cessé de travailler ensemble après « Barberousse » (1965).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans quel film de Jacques Demy tous les dialogues sont-ils chantés ?",
+      "choices": [
+        "Les Parapluies de Cherbourg",
+        "Les Demoiselles de Rochefort",
+        "Peau d'âne",
+        "Lola"
+      ],
+      "correct": 0,
+      "explication": "Sur une musique de Michel Legrand, le film a obtenu la Palme d'or en 1964.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel festival décerne le Lion d'or ?",
+      "choices": [
+        "La Mostra de Venise",
+        "La Berlinale",
+        "Le festival de Locarno",
+        "Le festival de San Sebastián"
+      ],
+      "correct": 0,
+      "explication": "La Berlinale remet l'Ours d'or, Locarno le Léopard d'or et San Sebastián la Coquille d'or.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel réalisateur hongkongais a tourné « In the Mood for Love » (2000) ?",
+      "choices": [
+        "Wong Kar-wai",
+        "John Woo",
+        "Johnnie To",
+        "Tsui Hark"
+      ],
+      "correct": 0,
+      "explication": "Tony Leung y a reçu le prix d'interprétation masculine à Cannes.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film d'Orson Welles s'ouvre sur un célèbre plan-séquence de plus de trois minutes autour d'une voiture piégée ?",
+      "choices": [
+        "La Soif du mal",
+        "Citizen Kane",
+        "La Dame de Shanghai",
+        "Le Procès"
+      ],
+      "correct": 0,
+      "explication": "Ce plan d'ouverture de « La Soif du mal » (1958) suit la voiture jusqu'à son explosion.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film turc, Palme d'or 2014, dépasse 3 heures 15 ?",
+      "choices": [
+        "Winter Sleep",
+        "Il était une fois en Anatolie",
+        "Mustang",
+        "Les Climats"
+      ],
+      "correct": 0,
+      "explication": "« Winter Sleep » de Nuri Bilge Ceylan dure 3 h 16 ; « Mustang » est un film franco-turc de Deniz Gamze Ergüven.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel acteur prête sa voix à l'ordinateur HAL dans « 2001, l'Odyssée de l'espace » ?",
+      "choices": [
+        "Douglas Rain",
+        "Martin Balsam",
+        "Keir Dullea",
+        "Peter Sellers"
+      ],
+      "correct": 0,
+      "explication": "L'acteur canadien Douglas Rain a enregistré toutes les répliques de HAL en une journée et demie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel courant du cinéma italien a pour film pionnier « Rome, ville ouverte » de Roberto Rossellini (1945) ?",
+      "choices": [
+        "Le néoréalisme",
+        "Le giallo",
+        "Le western spaghetti",
+        "La comédie à l'italienne"
+      ],
+      "correct": 0,
+      "explication": "Tourné dans les ruines de l'après-guerre, souvent avec des acteurs non professionnels.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel cinéaste iranien a obtenu la Palme d'or en 1997 pour « Le Goût de la cerise » ?",
+      "choices": [
+        "Abbas Kiarostami",
+        "Asghar Farhadi",
+        "Jafar Panahi",
+        "Mohsen Makhmalbaf"
+      ],
+      "correct": 0,
+      "explication": "Il l'a partagée cette année-là avec « L'Anguille » du Japonais Shōhei Imamura.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de films compte la série officielle des James Bond produite par Eon jusqu'à « Mourir peut attendre » (2021) ?",
+      "choices": [
+        "25",
+        "21",
+        "23",
+        "27"
+      ],
+      "correct": 0,
+      "explication": "« Mourir peut attendre » est le 25e film Eon et le dernier de Daniel Craig dans le rôle.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle réalisatrice est la première femme à avoir remporté l'Oscar de la meilleure réalisation, en 2010 ?",
+      "choices": [
+        "Kathryn Bigelow",
+        "Jane Campion",
+        "Sofia Coppola",
+        "Chloé Zhao"
+      ],
+      "correct": 0,
+      "explication": "Elle l'a obtenu pour « Démineurs », face à son ex-mari James Cameron.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film de Michelangelo Antonioni (1960) déroute le public car la disparue de l'intrigue n'est jamais retrouvée ?",
+      "choices": [
+        "L'Avventura",
+        "Blow-Up",
+        "Le Désert rouge",
+        "La Notte"
+      ],
+      "correct": 0,
+      "explication": "Sifflé à Cannes, le film y reçut pourtant un prix du jury et lança Monica Vitti.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de naissance de l'actrice Marilyn Monroe ?",
+      "choices": [
+        "Norma Jeane Mortenson",
+        "Frances Ethel Gumm",
+        "Lucille LeSueur",
+        "Ruth Elizabeth Davis"
+      ],
+      "correct": 0,
+      "explication": "Frances Gumm est Judy Garland, Lucille LeSueur Joan Crawford et Ruth Elizabeth Davis Bette Davis.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film de Jean Cocteau (1946) met en scène Jean Marais dans un conte célèbre ?",
+      "choices": [
+        "La Belle et la Bête",
+        "Les Enfants du paradis",
+        "Orphée",
+        "Le Sang d'un poète"
+      ],
+      "correct": 0,
+      "explication": "Le maquillage de la Bête demandait cinq heures de préparation à Jean Marais.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle ville est le cœur de l'industrie cinématographique surnommée Bollywood ?",
+      "choices": [
+        "Bombay (Mumbai)",
+        "New Delhi",
+        "Calcutta",
+        "Madras (Chennai)"
+      ],
+      "correct": 0,
+      "explication": "Le mot mêle Bombay et Hollywood ; Chennai abrite le cinéma tamoul, surnommé Kollywood.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel procédé couleur en trois bandes a été popularisé par « Le Magicien d'Oz » et « Autant en emporte le vent » ?",
+      "choices": [
+        "Le Technicolor",
+        "L'Eastmancolor",
+        "L'Agfacolor",
+        "Le Kodachrome"
+      ],
+      "correct": 0,
+      "explication": "Le Technicolor trichrome exposait trois négatifs à la fois grâce à un prisme.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel réalisateur a tourné « Stalker » (1979) et « Solaris » (1972) ?",
+      "choices": [
+        "Andreï Tarkovski",
+        "Sergueï Paradjanov",
+        "Andreï Kontchalovski",
+        "Elem Klimov"
+      ],
+      "correct": 0,
+      "explication": "Tarkovski a terminé sa carrière en exil, avec « Nostalghia » et « Le Sacrifice ».",
+      "niveau": "difficile"
     }
   ]
 }

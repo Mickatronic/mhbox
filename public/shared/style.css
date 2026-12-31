@@ -493,6 +493,8 @@ body.hv-ingame .hv-nav { display: none; }
 .seg { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 6px 0 4px; }
 .seg label { border: 1px solid var(--line-soft); border-radius: 12px; padding: 12px 14px; cursor: pointer; transition: border-color .15s, background .15s; }
 .seg label.on { border-color: var(--gold); background: rgba(232, 184, 74, .1); }
+.seg.seg-3 { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 640px) { .seg.seg-3 { grid-template-columns: 1fr; } }
 .seg label input { display: none; }
 .seg label b { display: block; margin-bottom: 2px; }
 .seg label small { color: var(--muted); }
@@ -567,3 +569,14 @@ input.tv-code-input[type=text] { font-family: var(--font-display, serif); font-s
 .tv-big-code { font-size: clamp(4rem, 12vw, 9rem); padding: 18px 40px; display: inline-block; letter-spacing: .25em; }
 .tv-link { margin-top: 16px; padding: 12px 14px; border: 1px dashed rgba(232, 184, 74, .45); border-radius: 14px; font-size: .9rem; line-height: 1.45; text-align: left; }
 .tv-link a { color: var(--gold-2); font-weight: 700; }
+
+/* ===== Quiz Duel : propositions en grille régulière (2 × 2 pour 4 choix) ===== */
+.qz-choices { display: grid; grid-template-columns: repeat(var(--cols, 2), minmax(0, 1fr)); gap: 14px; max-width: 980px; margin: 18px auto 8px; }
+.qz-choices .answer-card { width: auto; margin: 0; display: flex; align-items: center; gap: 14px; text-align: left; min-height: 74px; padding: 14px 18px; flex-wrap: wrap; }
+.qz-choices .qz-letter { flex: 0 0 auto; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; font-weight: 800;
+  background: rgba(232, 184, 74, .16); color: var(--gold-2); border: 1px solid rgba(232, 184, 74, .45); }
+.qz-choices .qz-txt { flex: 1 1 0; min-width: 0; font-size: 1.15rem; font-weight: 700; }
+.qz-choices .ac-who { flex-basis: 100%; margin: 2px 0 0 52px; }
+.qz-choices .answer-card.is-right .qz-letter { background: rgba(4, 38, 26, .18); color: #04261A; border-color: rgba(4, 38, 26, .35); }
+.qz-choices .answer-card.is-wrong .qz-letter { background: rgba(255, 255, 255, .18); color: #fff; border-color: rgba(255, 255, 255, .4); }
+@media (max-width: 640px) { .qz-choices { grid-template-columns: 1fr; } }

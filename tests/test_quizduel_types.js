@@ -114,7 +114,7 @@ async function setupParty(config, names) {
 async function noSpeedParty() {
   console.log('▶ Partie sans rapidité (tous les types de questions)');
   const { host, code, players, ids, firstActivate } = await setupParty(
-    { packNames: [PACK_NAME], themesPerPlayer: 0, questionSeconds: 15, pickSeconds: 8, rounds: 4, speedScoring: false },
+    { packNames: [PACK_NAME], themesPerPlayer: 0, questionSeconds: 15, pickSeconds: 8, rounds: 4, speedScoring: false, level: 'facile' },
     ['Alice', 'Bob', 'Chloé'],
   );
   const [alice, bob, chloe] = players;
@@ -271,6 +271,48 @@ async function autoParty() {
   [host, ...players].forEach((sk) => sk.close());
 }
 
+// Nombre de questions par manche choisi par l'hôte (3 par défaut, de 1 à 10).
+async function questionsPerRoundParty() {
+  console.log('▶ Nombre de questions par manche');
+  for (const [asked, expected] of [[5, 5], [42, 10], [undefined, 3]]) {
+    const { host, players } = await setupParty(
+      { packNames: [PACK_NAME], themesPerPlayer: 0, questionSeconds: 15, pickSeconds: 5, rounds: 1, ...(asked === undefined ? {} : { questionsPerRound: asked }) },
+      ['Alice', 'Bob'],
+    );
+    const q = await nextEvent(host, 'game:activate', (d) => d.phase === 'question', 9000);
+    check(q.totalQuestions === expected, `${asked === undefined ? 'par défaut' : `demandé ${asked}`} : ${expected} questions dans la manche (reçu ${q.totalQuestions})`);
+    [host, ...players].forEach((sk) => sk.close());
+  }
+}
+
+// Niveau choisi au lancement : difficile = questions 🔥 seulement, facile = aucune, mixte = mélange.
+async function levelParty() {
+  console.log('▶ Niveau des questions');
+  for (const level of ['difficile', 'facile']) {
+    const { host, code, players } = await setupParty(
+      { packNames: [PACK_NAME], themesPerPlayer: 0, questionSeconds: 15, pickSeconds: 5, rounds: 1, questionsPerRound: 6, level },
+      ['Alice', 'Bob'],
+    );
+    const flags = [];
+    let next = nextEvent(host, 'game:activate', (d) => d.phase === 'question', 9000);
+    for (let i = 0; i < 6; i++) {
+      const act = await next;
+      const q = pack.questions.find((x) => x.q === act.question);
+      flags.push(Boolean(act.hard) === (Boolean(q) && q.niveau === 'difficile') ? Boolean(act.hard) : 'incohérent');
+      if (i < 5) {
+        const r = nextEvent(host, 'game:reveal', (d) => d.type === 'quizduel', 20000);
+        host.emit('host:action', { code, action: 'skipPhase' });
+        await r;
+        next = nextEvent(host, 'game:activate', (d) => d.phase === 'question', 20000);
+        host.emit('host:action', { code, action: 'skipPhase' });
+      }
+    }
+    const expected = level === 'difficile';
+    check(flags.every((f) => f === expected), `niveau ${level} : ${expected ? 'que des questions difficiles 🔥' : 'aucune question difficile'}`);
+    [host, ...players].forEach((sk) => sk.close());
+  }
+}
+
 // Mode manuel : rien ne s'enchaîne sans l'hôte.
 async function manualParty() {
   console.log('▶ Partie en mode manuel');
@@ -381,6 +423,8 @@ async function main() {
   await votesParty();
   await autoParty();
   await manualParty();
+  await questionsPerRoundParty();
+  await levelParty();
   if (failures) { console.log(`\n❌ ${failures} vérification(s) en échec`); process.exit(1); }
   console.log('\n✅ Quiz Duel multi-types : tout est OK');
   process.exit(0);

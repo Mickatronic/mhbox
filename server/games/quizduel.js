@@ -74,6 +74,11 @@ function start(room, io, config = {}) {
     themesPerPlayer,
     pickerMethod: ['random', 'roundrobin', 'weakest', 'strongest'].includes(config.pickerMethod) ? config.pickerMethod : 'random',
     questionSeconds: Math.max(5, config.questionSeconds || 20),
+    // Questions par manche (thème choisi) : 3 par défaut, de 1 à 10.
+    questionsPerRound: Math.min(10, Math.max(1, parseInt(config.questionsPerRound, 10) || 3)),
+    // Niveau des questions : facile (questions normales), difficile (questions pointues, par
+    // défaut) ou mixte. S'il manque des questions du niveau voulu, on complète avec les autres.
+    level: ['facile', 'mixte', 'difficile'].includes(config.level) ? config.level : 'difficile',
     // Points selon la rapidité (par défaut, comme avant) ; désactivé : points fixes, égalités possibles.
     speedScoring: config.speedScoring !== false,
     // Vote 👍/👎 des joueurs sur chaque question, pendant la correction (option de l'hôte).
@@ -301,9 +306,18 @@ function chooseTheme(room, io, themeName) {
   gs.usedThemes.add(themeName);
   const theme = gs.themes.find(t => t.name === themeName);
   const used = gs.usedQuestions.get(themeName) || new Set();
-  let pool = theme.questions.map((q, i) => i).filter(i => !used.has(i));
-  if (pool.length < 3) { used.clear(); pool = theme.questions.map((q, i) => i); }
-  const chosenIdx = shuffle(pool).slice(0, Math.min(3, pool.length));
+  const N = gs.questionsPerRound;
+  const all = theme.questions.map((q, i) => i);
+  const fits = (i) => gs.level === 'mixte' || (gs.level === 'difficile') === (theme.questions[i].niveau === 'difficile');
+  let pool = all.filter(i => fits(i) && !used.has(i));
+  if (pool.length < N) { all.filter(fits).forEach(i => used.delete(i)); pool = all.filter(i => fits(i) && !used.has(i)); }
+  let chosenIdx = shuffle(pool).slice(0, N);
+  if (chosenIdx.length < N) {
+    // Pas assez de questions de ce niveau dans le thème : on complète avec les autres.
+    const rest = all.filter(i => !chosenIdx.includes(i));
+    const fresh = rest.filter(i => !used.has(i));
+    chosenIdx = chosenIdx.concat(shuffle(fresh.length >= N - chosenIdx.length ? fresh : rest).slice(0, N - chosenIdx.length));
+  }
   chosenIdx.forEach(i => used.add(i));
   gs.usedQuestions.set(themeName, used);
   gs.currentQuestions = chosenIdx.map(i => arrangeChoices(theme.questions[i]));
@@ -312,7 +326,7 @@ function chooseTheme(room, io, themeName) {
   startQuestion(room, io);
 }
 
-// --- Tour 3 : 3 questions du thème choisi, tout le monde répond ---
+// --- Tour 3 : les questions du thème choisi (3 par défaut), tout le monde répond ---
 function startQuestion(room, io) {
   const gs = room.gameState;
   gs.phase = 'question';
@@ -331,7 +345,8 @@ function startQuestion(room, io) {
     questionIndex: gs.questionIndex, totalQuestions: gs.currentQuestions.length,
     round: gs.round, totalRounds: gs.totalRounds, speedScoring: gs.speedScoring, autoMode: gs.autoMode,
     // question/choices : champs historiques (QCM) ; view : la question complète selon son type
-    question: view.question, choices: view.choices || null, view, deadline: gs.deadline
+    question: view.question, choices: view.choices || null, view, deadline: gs.deadline,
+    hard: q.niveau === 'difficile'
   });
   scheduleTimer(gs, gs.questionSeconds * 1000, () => revealQuestion(room, io));
 }

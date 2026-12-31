@@ -1109,6 +1109,486 @@
       ],
       "correct": 1,
       "explication": "Le héros des contes doit souvent réussir une épreuve, ou donner un baiser d'amour sincère, pour rompre le sort."
+    },
+    {
+      "q": "D'où viendrait la superstition du vendredi 13 en lien avec les Templiers ?",
+      "choices": [
+        "De leur arrestation massive le vendredi 13 octobre 1307",
+        "De la date de leur fondation",
+        "D'un naufrage de leur flotte",
+        "D'une bulle papale"
+      ],
+      "correct": 0,
+      "explication": "L'ordre de Philippe le Bel visait à saisir leurs biens ; le lien avec la superstition est toutefois débattu par les historiens.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Comment appelle-t-on la peur du nombre 13 ?",
+      "choices": [
+        "La triskaïdékaphobie",
+        "La paraskevidékatriaphobie",
+        "La tétraphobie",
+        "L'hexakosioihexekontahexaphobie"
+      ],
+      "correct": 0,
+      "explication": "La paraskevidékatriaphobie est la peur du vendredi 13 et la tétraphobie celle du chiffre 4.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans plusieurs pays d'Asie de l'Est, quel chiffre porte malheur car il se prononce comme le mot « mort » ?",
+      "choices": [
+        "Le 4",
+        "Le 9",
+        "Le 7",
+        "Le 13"
+      ],
+      "correct": 0,
+      "explication": "Certains immeubles n'ont pas de 4e étage ; le 8, au contraire, est très favorable en Chine.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle pratique divinatoire consiste à lire l'avenir dans les lignes de la main ?",
+      "choices": [
+        "La chiromancie",
+        "La cartomancie",
+        "L'oniromancie",
+        "La géomancie"
+      ],
+      "correct": 0,
+      "explication": "L'oniromancie interprète les rêves ; la géomancie utilise des figures tracées sur le sol.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Comment s'appelle la divination par l'observation du vol des oiseaux, pratiquée à Rome ?",
+      "choices": [
+        "L'auspice (augure)",
+        "L'haruspicine",
+        "La nécromancie",
+        "La rhabdomancie"
+      ],
+      "correct": 0,
+      "explication": "L'haruspicine examinait les entrailles des animaux sacrifiés ; la rhabdomancie utilise une baguette de sourcier.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel nombre est la « marque de la Bête » dans l'Apocalypse de Jean ?",
+      "choices": [
+        "666",
+        "616",
+        "777",
+        "999"
+      ],
+      "correct": 0,
+      "explication": "Certains manuscrits anciens donnent 616 ; beaucoup y voient une allusion codée à l'empereur Néron.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel ouvrage de 1486 servait de manuel aux chasseurs de sorcières ?",
+      "choices": [
+        "Le Marteau des sorcières",
+        "Le Grand Albert",
+        "Le Petit Albert",
+        "La Clavicule de Salomon"
+      ],
+      "correct": 0,
+      "explication": "Le « Malleus Maleficarum » a été écrit par les dominicains Heinrich Kramer et Jacques Sprenger.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans quelle ville du Massachusetts a eu lieu le célèbre procès des sorcières de 1692 ?",
+      "choices": [
+        "Salem",
+        "Boston",
+        "Plymouth",
+        "Concord"
+      ],
+      "correct": 0,
+      "explication": "Vingt personnes y furent exécutées ; Arthur Miller s'en inspira pour sa pièce « Les Sorcières de Salem ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle pierre précieuse était censée protéger de l'ivresse dans l'Antiquité grecque ?",
+      "choices": [
+        "L'améthyste",
+        "Le saphir",
+        "L'émeraude",
+        "Le rubis"
+      ],
+      "correct": 0,
+      "explication": "Son nom vient du grec « amethystos », « qui n'est pas ivre ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de l'objet porte-bonheur en forme de main ouverte, répandu au Maghreb et au Moyen-Orient ?",
+      "choices": [
+        "La main de Fatma (khamsa)",
+        "L'œil d'Horus",
+        "Le nazar",
+        "La patte de lapin"
+      ],
+      "correct": 0,
+      "explication": "Le nazar est l'amulette bleue en forme d'œil répandue en Turquie contre le mauvais œil.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel symbole égyptien représentait la vie ?",
+      "choices": [
+        "L'ânkh",
+        "L'œil oudjat",
+        "Le scarabée",
+        "Le djed"
+      ],
+      "correct": 0,
+      "explication": "L'œil oudjat est l'œil d'Horus, protecteur ; le pilier djed symbolise la stabilité.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Pourquoi dit-on traditionnellement « merde » plutôt que « bonne chance » au théâtre ?",
+      "choices": [
+        "Le crottin des calèches devant le théâtre signalait une salle pleine",
+        "C'est une déformation d'un mot latin",
+        "Molière l'aurait crié avant de mourir",
+        "C'est une formule de magie"
+      ],
+      "correct": 0,
+      "explication": "L'explication la plus courante renvoie aux spectateurs venus en calèche ; souhaiter « bonne chance » porterait malheur.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle couleur de vêtement est réputée porter malheur sur scène en France ?",
+      "choices": [
+        "Le vert",
+        "Le rouge",
+        "Le noir",
+        "Le jaune"
+      ],
+      "correct": 0,
+      "explication": "La légende, liée à la mort de Molière, est contestée ; certains l'expliquent par des teintures vertes toxiques à l'arsenic.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel animal, croisé de nuit, était associé aux sorcières au Moyen Âge en Europe ?",
+      "choices": [
+        "Le chat noir",
+        "Le corbeau blanc",
+        "La chouette effraie",
+        "Le crapaud doré"
+      ],
+      "correct": 0,
+      "explication": "Au Royaume-Uni et au Japon, un chat noir qui croise votre chemin porte pourtant chance.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel rituel du Nouvel An en Espagne consiste à manger un aliment à chaque coup de minuit ?",
+      "choices": [
+        "Douze grains de raisin",
+        "Douze olives",
+        "Douze amandes",
+        "Douze lentilles"
+      ],
+      "correct": 0,
+      "explication": "Les « uvas de la suerte » garantiraient chance pour chacun des douze mois de l'année.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle superstition maritime interdisait de prononcer un mot à bord des bateaux bretons ?",
+      "choices": [
+        "« Lapin »",
+        "« Corde »",
+        "« Tempête »",
+        "« Requin »"
+      ],
+      "correct": 0,
+      "explication": "Les lapins rongeaient les cordages et le bois des navires ; on dit « bête aux longues oreilles ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du mouvement pseudo-scientifique qui prétendait déduire le caractère de la forme du crâne ?",
+      "choices": [
+        "La phrénologie",
+        "La physiognomonie",
+        "La graphologie",
+        "La morphopsychologie"
+      ],
+      "correct": 0,
+      "explication": "Franz Joseph Gall l'a développée vers 1800 ; la physiognomonie lit le caractère dans les traits du visage.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle méthode prétend trouver de l'eau ou des métaux avec une baguette ou un pendule ?",
+      "choices": [
+        "La radiesthésie",
+        "La télékinésie",
+        "La géobiologie",
+        "La lithothérapie"
+      ],
+      "correct": 0,
+      "explication": "Les tests en double aveugle n'ont jamais montré d'effet supérieur au hasard.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de l'effet qui pousse à se reconnaître dans des descriptions de personnalité vagues, comme les horoscopes ?",
+      "choices": [
+        "L'effet Barnum (ou Forer)",
+        "L'effet placebo",
+        "L'effet Pygmalion",
+        "L'effet Streisand"
+      ],
+      "correct": 0,
+      "explication": "Bertram Forer l'a démontré en 1949 avec un même texte distribué à tous ses étudiants.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de signes compte le zodiaque chinois ?",
+      "choices": [
+        "12",
+        "10",
+        "9",
+        "28"
+      ],
+      "correct": 0,
+      "explication": "Chaque animal revient tous les 12 ans ; il se combine avec 5 éléments pour un cycle de 60 ans.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel animal du zodiaque chinois ouvre le cycle ?",
+      "choices": [
+        "Le rat",
+        "Le bœuf",
+        "Le dragon",
+        "Le singe"
+      ],
+      "correct": 0,
+      "explication": "Selon la légende, le rat est arrivé premier à la course organisée par l'Empereur de jade en montant sur le dos du bœuf.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu de cartes de 78 lames est utilisé en cartomancie ?",
+      "choices": [
+        "Le tarot",
+        "La belote",
+        "Le jeu de Marseille de 52 cartes",
+        "Le jeu des 7 familles"
+      ],
+      "correct": 0,
+      "explication": "Le tarot de Marseille compte 22 arcanes majeurs et 56 arcanes mineurs.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans la tradition, combien d'années de malheur promet un miroir brisé ?",
+      "choices": [
+        "Sept ans",
+        "Trois ans",
+        "Treize ans",
+        "Un an"
+      ],
+      "correct": 0,
+      "explication": "Les Romains pensaient que l'âme se renouvelait tous les sept ans ; le miroir reflétait l'âme.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle croyance médiévale prétendait que le contact d'un roi pouvait guérir une maladie de peau ?",
+      "choices": [
+        "Le toucher des écrouelles",
+        "L'onction de Reims",
+        "La main de justice",
+        "Le saint chrême"
+      ],
+      "correct": 0,
+      "explication": "Les rois de France touchaient les malades atteints de scrofule après leur sacre, jusqu'à Charles X en 1825.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle pratique consiste à étudier l'influence supposée des astres sur les destinées humaines ?",
+      "choices": [
+        "L'astrologie",
+        "L'astronomie",
+        "La cosmologie",
+        "L'astrométrie"
+      ],
+      "correct": 0,
+      "explication": "L'astronomie est la science des astres ; Kepler établissait encore des horoscopes pour vivre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui a forgé le mot « serendipity » (sérendipité) en 1754 ?",
+      "choices": [
+        "Horace Walpole",
+        "Isaac Newton",
+        "Voltaire",
+        "Louis Pasteur"
+      ],
+      "correct": 0,
+      "explication": "Walpole l'a tiré d'un conte persan, « Les Trois Princes de Serendip », dont les héros découvrent tout par hasard.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans quel pays la « Toussaint » est-elle remplacée par une grande fête des morts colorée, le Día de Muertos ?",
+      "choices": [
+        "Le Mexique",
+        "L'Espagne",
+        "Le Pérou",
+        "Cuba"
+      ],
+      "correct": 0,
+      "explication": "Inscrite au patrimoine immatériel de l'UNESCO, elle mêle traditions aztèques et catholiques.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel objet, suspendu au-dessus d'un lit, est censé filtrer les mauvais rêves selon une tradition amérindienne ?",
+      "choices": [
+        "Le capteur de rêves",
+        "Le totem",
+        "Le calumet",
+        "Le tipi"
+      ],
+      "correct": 0,
+      "explication": "Il est originaire des Ojibwés ; sa diffusion massive date des années 1960-1970.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle était la fonction de la Pythie à Delphes ?",
+      "choices": [
+        "Rendre les oracles d'Apollon",
+        "Garder le feu sacré de Vesta",
+        "Diriger les Jeux olympiques",
+        "Interpréter les rêves de Zeus"
+      ],
+      "correct": 0,
+      "explication": "Les vestales romaines gardaient le feu de Vesta ; la Pythie siégeait dans le temple d'Apollon.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel savant du XVIe siècle a publié des prophéties en quatrains, les « Centuries » ?",
+      "choices": [
+        "Nostradamus",
+        "Paracelse",
+        "Cornelius Agrippa",
+        "John Dee"
+      ],
+      "correct": 0,
+      "explication": "Ses quatrains volontairement obscurs sont réinterprétés à chaque grand événement.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle superstition interdit d'ouvrir un parapluie à un endroit précis ?",
+      "choices": [
+        "À l'intérieur d'une maison",
+        "Sous un arbre",
+        "Devant une église",
+        "Près d'un cimetière"
+      ],
+      "correct": 0,
+      "explication": "Elle viendrait de l'Angleterre victorienne, où les parapluies à baleines métalliques étaient dangereux.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la créature du folklore breton qui annonce la mort, conduisant une charrette ?",
+      "choices": [
+        "L'Ankou",
+        "La Dame blanche",
+        "Le Korrigan",
+        "La Groac'h"
+      ],
+      "correct": 0,
+      "explication": "Les korrigans sont des lutins ; la groac'h est une fée des eaux.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle tradition populaire veut qu'on touche du bois pour conjurer le sort ?",
+      "choices": [
+        "Elle vient de croyances aux esprits des arbres",
+        "Elle vient des marins anglais",
+        "Elle vient des forgerons romains",
+        "Elle vient du jeu d'échecs"
+      ],
+      "correct": 0,
+      "explication": "L'origine exacte est discutée ; on évoque aussi la croix du Christ dans la tradition chrétienne.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la pratique consistant à jeter une pièce dans une fontaine à Rome pour être sûr d'y revenir ?",
+      "choices": [
+        "La tradition de la fontaine de Trevi",
+        "La bocca della verità",
+        "Le serment du Capitole",
+        "Le rite de Janus"
+      ],
+      "correct": 0,
+      "explication": "Près de 1,5 million d'euros y seraient jetés chaque année, reversés à une association caritative.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle croyance des marins voulait qu'une femme à bord porte malheur ?",
+      "choices": [
+        "Elle provoquerait la colère de la mer",
+        "Elle attirerait les pirates",
+        "Elle ferait tourner le lait",
+        "Elle effraierait les poissons"
+      ],
+      "correct": 0,
+      "explication": "Paradoxalement, les figures de proue représentaient souvent des femmes, censées apaiser la mer.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du talisman en fer accroché au-dessus des portes, pointes vers le haut, pour retenir la chance ?",
+      "choices": [
+        "Le fer à cheval",
+        "La clé de Salomon",
+        "Le trèfle de fer",
+        "L'étoile de David"
+      ],
+      "correct": 0,
+      "explication": "Dans certaines régions, on l'accroche pointes vers le bas pour que la chance se déverse sur la maison.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de feuilles doit avoir un trèfle pour porter chance ?",
+      "choices": [
+        "Quatre",
+        "Trois",
+        "Cinq",
+        "Sept"
+      ],
+      "correct": 0,
+      "explication": "On estime qu'environ un trèfle sur 5 000 à 10 000 possède quatre feuilles.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle fête celtique, célébrée le 1er novembre, est à l'origine d'Halloween ?",
+      "choices": [
+        "Samain",
+        "Beltaine",
+        "Imbolc",
+        "Lugnasad"
+      ],
+      "correct": 0,
+      "explication": "Beltaine marquait le début de l'été (1er mai) ; Samain ouvrait la saison sombre de l'année.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel grimoire de magie, diffusé à partir du XVIIe siècle, était faussement attribué à un pape ?",
+      "choices": [
+        "Le Grimoire du pape Honorius",
+        "Le Livre d'Abramelin",
+        "Le Necronomicon",
+        "L'Heptaméron"
+      ],
+      "correct": 0,
+      "explication": "Le Necronomicon est une invention de l'écrivain H. P. Lovecraft.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel était le rôle d'un « bouc émissaire » dans le rite hébraïque de Yom Kippour ?",
+      "choices": [
+        "Il était chassé dans le désert chargé des péchés du peuple",
+        "Il était offert au grand prêtre",
+        "Il annonçait la nouvelle année",
+        "Il gardait le temple"
+      ],
+      "correct": 0,
+      "explication": "Le Lévitique décrit ce rite ; l'expression désigne aujourd'hui une personne accusée à tort.",
+      "niveau": "difficile"
     }
   ]
 }

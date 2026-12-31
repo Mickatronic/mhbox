@@ -141,6 +141,421 @@
         }
       ],
       "explication": "Les Misérables paraît en 1862 ; Molière joue Le Malade imaginaire en 1673, juste avant sa mort ; L'Étranger sort en 1942."
+    },
+    {
+      "q": "Quel est le seul nombre premier pair ?",
+      "choices": [
+        "2",
+        "0",
+        "1",
+        "4"
+      ],
+      "correct": 0,
+      "explication": "1 n'est pas considéré comme premier, car il n'a qu'un seul diviseur.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien d'os compte le squelette d'un adulte humain ?",
+      "choices": [
+        "206",
+        "186",
+        "226",
+        "300"
+      ],
+      "correct": 0,
+      "explication": "Un nouveau-né en compte environ 300, dont beaucoup fusionnent en grandissant.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le mont Blanc est le plus haut sommet de l'Union européenne.",
+      "correct": true,
+      "explication": "Il culmine à environ 4 805 m ; l'Elbrouz, plus haut, se trouve en Russie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel pays a la plus grande population de musulmans au monde ?",
+      "choices": [
+        "L'Indonésie",
+        "Le Pakistan",
+        "L'Inde",
+        "L'Arabie saoudite"
+      ],
+      "correct": 0,
+      "explication": "L'Indonésie compte environ 240 millions de musulmans.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le Portugal est le pays le plus à l'ouest de l'Europe continentale.",
+      "correct": true,
+      "explication": "Le cap da Roca en est le point le plus occidental.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel écrivain a créé le détective Hercule Poirot ?",
+      "choices": [
+        "Agatha Christie",
+        "Arthur Conan Doyle",
+        "Georges Simenon",
+        "Dorothy L. Sayers"
+      ],
+      "correct": 0,
+      "explication": "Poirot est belge ; Simenon, lui-même belge, a créé Maigret.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel savant a découvert la pénicilline en 1928 ?",
+      "choices": [
+        "Alexander Fleming",
+        "Louis Pasteur",
+        "Robert Koch",
+        "Edward Jenner"
+      ],
+      "correct": 0,
+      "explication": "Jenner a mis au point le vaccin contre la variole en 1796.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le français est une langue officielle au Canada au niveau fédéral.",
+      "correct": true,
+      "explication": "L'anglais et le français sont les deux langues officielles depuis 1969.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel peintre a réalisé le plafond de la chapelle Sixtine ?",
+      "choices": [
+        "Michel-Ange",
+        "Raphaël",
+        "Léonard de Vinci",
+        "Le Pérugin"
+      ],
+      "correct": 0,
+      "explication": "Il y a travaillé de 1508 à 1512, puis a peint « Le Jugement dernier » de 1536 à 1541.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le plus grand désert du monde, si l'on compte les déserts froids ?",
+      "choices": [
+        "L'Antarctique",
+        "Le Sahara",
+        "L'Arctique",
+        "Le désert de Gobi"
+      ],
+      "correct": 0,
+      "explication": "Un désert se définit par ses faibles précipitations ; le Sahara est le plus grand désert chaud.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Il y a plus de cent milliards de neurones dans le cerveau humain.",
+      "correct": false,
+      "explication": "Les estimations récentes donnent environ 86 milliards de neurones.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel compositeur a écrit l'opéra « Carmen » (1875) ?",
+      "choices": [
+        "Georges Bizet",
+        "Charles Gounod",
+        "Jules Massenet",
+        "Giuseppe Verdi"
+      ],
+      "correct": 0,
+      "explication": "Bizet est mort trois mois après la première, sans connaître le succès de l'œuvre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est l'organe le plus grand du corps humain ?",
+      "choices": [
+        "La peau",
+        "Le foie",
+        "Les poumons",
+        "L'intestin grêle"
+      ],
+      "correct": 0,
+      "explication": "La peau pèse environ 4 kg chez l'adulte ; le foie est le plus gros organe interne.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le mot « vasistas » vient de l'allemand.",
+      "correct": true,
+      "explication": "Il viendrait de la question « Was ist das ? » (« Qu'est-ce que c'est ? »).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle ville est la capitale constitutionnelle de la Bolivie ?",
+      "choices": [
+        "Sucre",
+        "La Paz",
+        "Santa Cruz",
+        "Cochabamba"
+      ],
+      "correct": 0,
+      "explication": "La Paz est le siège du gouvernement ; Santa Cruz est la ville la plus peuplée.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du point le plus bas des terres émergées ?",
+      "choices": [
+        "Les rives de la mer Morte",
+        "La vallée de la Mort",
+        "La dépression de Qattara",
+        "Le lac Assal"
+      ],
+      "correct": 0,
+      "explication": "Elles se trouvent à environ 430 m sous le niveau de la mer ; le lac Assal est le point le plus bas d'Afrique.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "La Statue de la Liberté a été conçue par Gustave Eiffel.",
+      "correct": false,
+      "explication": "Elle a été sculptée par Auguste Bartholdi ; Eiffel en a conçu la structure métallique interne.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel philosophe a écrit « Ainsi parlait Zarathoustra » ?",
+      "choices": [
+        "Friedrich Nietzsche",
+        "Arthur Schopenhauer",
+        "Georg Hegel",
+        "Søren Kierkegaard"
+      ],
+      "correct": 0,
+      "explication": "Il a été publié en quatre parties entre 1883 et 1885.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du célèbre théorème qui relie les côtés d'un triangle rectangle ?",
+      "choices": [
+        "Le théorème de Pythagore",
+        "Le théorème de Thalès",
+        "Le théorème de Fermat",
+        "Le théorème d'Euclide"
+      ],
+      "correct": 0,
+      "explication": "Il était connu des Babyloniens plus de mille ans avant Pythagore.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Les chiffres que nous utilisons sont appelés « chiffres arabes » mais viennent d'Inde.",
+      "correct": true,
+      "explication": "Ils ont été transmis à l'Europe par les mathématiciens arabes, notamment via Fibonacci.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle reine d'Égypte était la dernière de la dynastie des Ptolémées ?",
+      "choices": [
+        "Cléopâtre VII",
+        "Néfertiti",
+        "Hatchepsout",
+        "Bérénice II"
+      ],
+      "correct": 0,
+      "explication": "Néfertiti et Hatchepsout appartiennent au Nouvel Empire, bien plus ancien.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel artiste a joué « The Star-Spangled Banner » à la guitare électrique en clôture de Woodstock en 1969 ?",
+      "choices": [
+        "Jimi Hendrix",
+        "Carlos Santana",
+        "Jimmy Page",
+        "Eric Clapton"
+      ],
+      "correct": 0,
+      "explication": "Il jouait à 9 heures du matin, devant une foule déjà en grande partie repartie.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "La Belgique a passé plus de 500 jours sans gouvernement entre 2010 et 2011.",
+      "correct": true,
+      "explication": "541 jours de négociations, longtemps record mondial, battu par la Belgique elle-même en 2020 (652 jours).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel pays d'Europe a pour capitale La Valette ?",
+      "choices": [
+        "Malte",
+        "Chypre",
+        "Saint-Marin",
+        "Monaco"
+      ],
+      "correct": 0,
+      "explication": "C'est la plus petite capitale de l'Union européenne.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le plus long fleuve d'Asie ?",
+      "choices": [
+        "Le Yangtsé",
+        "Le Mékong",
+        "Le Gange",
+        "L'Indus"
+      ],
+      "correct": 0,
+      "explication": "Le Yangtsé mesure environ 6 300 km.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le cerveau humain représente environ 2 % de la masse du corps mais consomme environ 20 % de son énergie.",
+      "correct": true,
+      "explication": "Il fonctionne en permanence, même pendant le sommeil.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel écrivain a créé le personnage d'Arsène Lupin ?",
+      "choices": [
+        "Maurice Leblanc",
+        "Gaston Leroux",
+        "Eugène Sue",
+        "Pierre Souvestre"
+      ],
+      "correct": 0,
+      "explication": "Gaston Leroux a créé Rouletabille et Souvestre Fantômas, avec Marcel Allain.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel peuple a construit le Machu Picchu ?",
+      "choices": [
+        "Les Incas",
+        "Les Mayas",
+        "Les Aztèques",
+        "Les Olmèques"
+      ],
+      "correct": 0,
+      "explication": "Il a été construit au XVe siècle, probablement pour l'empereur Pachacutec.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le Japon compte plus de 6 000 îles.",
+      "correct": true,
+      "explication": "Le pays en compte environ 14 000 selon un recensement de 2023, dont quelques centaines habitées.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel scientifique a donné son nom à l'échelle de mesure des séismes créée en 1935 ?",
+      "choices": [
+        "Charles Richter",
+        "Giuseppe Mercalli",
+        "Beno Gutenberg",
+        "Alfred Wegener"
+      ],
+      "correct": 0,
+      "explication": "Gutenberg y a collaboré ; Wegener a formulé la dérive des continents.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel gaz est utilisé dans les enseignes lumineuses rouge-orangé inventées par Georges Claude en 1910 ?",
+      "choices": [
+        "Le néon",
+        "L'argon",
+        "Le krypton",
+        "Le xénon"
+      ],
+      "correct": 0,
+      "explication": "Les autres couleurs s'obtiennent avec d'autres gaz ou des tubes enduits de poudres fluorescentes.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "La pomme de terre a été introduite en France par Antoine Parmentier.",
+      "correct": false,
+      "explication": "Elle était connue en France avant lui ; il l'a surtout promue comme aliment à la fin du XVIIIe siècle.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du plus haut volcan du système solaire ?",
+      "choices": [
+        "Olympus Mons",
+        "Le Mauna Kea",
+        "Le Kilimandjaro",
+        "Maxwell Montes"
+      ],
+      "correct": 0,
+      "explication": "Situé sur Mars, il culmine à environ 22 km au-dessus des plaines environnantes.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel compositeur a écrit « Les Quatre Saisons » ?",
+      "choices": [
+        "Antonio Vivaldi",
+        "Jean-Sébastien Bach",
+        "Georg Friedrich Haendel",
+        "Arcangelo Corelli"
+      ],
+      "correct": 0,
+      "explication": "Ces quatre concertos pour violon datent de 1725.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Un an-lumière est une unité de temps.",
+      "correct": false,
+      "explication": "C'est une distance : celle que parcourt la lumière en un an, environ 9 460 milliards de km.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel sport a été inventé par James Naismith en 1891 ?",
+      "choices": [
+        "Le basket-ball",
+        "Le volley-ball",
+        "Le handball",
+        "Le baseball"
+      ],
+      "correct": 0,
+      "explication": "Le volley-ball a été inventé en 1895 par William Morgan, lui aussi dans une YMCA du Massachusetts.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel pays est le premier producteur mondial de café ?",
+      "choices": [
+        "Le Brésil",
+        "La Colombie",
+        "Le Vietnam",
+        "L'Éthiopie"
+      ],
+      "correct": 0,
+      "explication": "Le Vietnam est deuxième ; l'Éthiopie est le berceau du caféier arabica.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le drapeau du Danemark est le plus ancien drapeau national encore utilisé.",
+      "correct": true,
+      "explication": "Le Dannebrog serait utilisé depuis le XIIIe ou le XIVe siècle, selon la tradition depuis 1219.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle ville a été la capitale du Japon avant Tokyo ?",
+      "choices": [
+        "Kyoto",
+        "Osaka",
+        "Nara",
+        "Kamakura"
+      ],
+      "correct": 0,
+      "explication": "Kyoto l'a été de 794 à 1868 ; Nara l'avait été auparavant.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel mathématicien a donné son nom à la suite 1, 1, 2, 3, 5, 8, 13… ?",
+      "choices": [
+        "Fibonacci",
+        "Pascal",
+        "Euler",
+        "Gauss"
+      ],
+      "correct": 0,
+      "explication": "Leonardo Fibonacci l'a présentée en 1202 dans son « Liber abaci ».",
+      "niveau": "difficile"
     }
   ]
 }

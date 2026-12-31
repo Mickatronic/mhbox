@@ -1165,6 +1165,486 @@
       ],
       "correct": 2,
       "explication": "Le diaphragme se contracte et s'abaisse à l'inspiration, ce qui fait entrer l'air dans les poumons."
+    },
+    {
+      "q": "Quel est le plus petit os du corps humain ?",
+      "choices": [
+        "L'étrier",
+        "L'enclume",
+        "Le marteau",
+        "Le pisiforme"
+      ],
+      "correct": 0,
+      "explication": "L'étrier, dans l'oreille moyenne, mesure environ 3 mm ; le pisiforme est un petit os du poignet.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel groupe sanguin est dit « donneur universel » pour les globules rouges ?",
+      "choices": [
+        "O négatif",
+        "AB positif",
+        "A négatif",
+        "B positif"
+      ],
+      "correct": 0,
+      "explication": "AB positif est le receveur universel ; pour le plasma, c'est l'inverse : AB est donneur universel.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de paires de chromosomes possède une cellule humaine ?",
+      "choices": [
+        "23",
+        "46",
+        "22",
+        "24"
+      ],
+      "correct": 0,
+      "explication": "Soit 46 chromosomes au total, dont une paire de chromosomes sexuels.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle vitamine la peau produit-elle sous l'effet des rayons ultraviolets ?",
+      "choices": [
+        "La vitamine D",
+        "La vitamine C",
+        "La vitamine A",
+        "La vitamine K"
+      ],
+      "correct": 0,
+      "explication": "La vitamine D est indispensable à la fixation du calcium sur les os.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle maladie est due à une carence en vitamine C ?",
+      "choices": [
+        "Le scorbut",
+        "Le rachitisme",
+        "Le béribéri",
+        "La pellagre"
+      ],
+      "correct": 0,
+      "explication": "Le rachitisme est lié à la vitamine D, le béribéri à la B1 et la pellagre à la B3.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel scientifique a mis au point le premier vaccin contre la rage, en 1885 ?",
+      "choices": [
+        "Louis Pasteur",
+        "Edward Jenner",
+        "Robert Koch",
+        "Albert Calmette"
+      ],
+      "correct": 0,
+      "explication": "Jenner a mis au point la vaccination contre la variole en 1796 ; Calmette a codéveloppé le BCG.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la molécule qui transporte l'oxygène dans les globules rouges ?",
+      "choices": [
+        "L'hémoglobine",
+        "La myoglobine",
+        "L'albumine",
+        "La ferritine"
+      ],
+      "correct": 0,
+      "explication": "La myoglobine stocke l'oxygène dans les muscles ; la ferritine stocke le fer.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle hormone est surnommée « hormone du stress » ?",
+      "choices": [
+        "Le cortisol",
+        "La mélatonine",
+        "L'ocytocine",
+        "La thyroxine"
+      ],
+      "correct": 0,
+      "explication": "Il est produit par les glandes surrénales ; l'ocytocine est associée à l'attachement.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel scientifique a découvert les groupes sanguins A, B et O en 1901 ?",
+      "choices": [
+        "Karl Landsteiner",
+        "William Harvey",
+        "Rudolf Virchow",
+        "Paul Ehrlich"
+      ],
+      "correct": 0,
+      "explication": "Landsteiner a reçu le prix Nobel en 1930 ; Harvey a décrit la circulation sanguine en 1628.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le muscle le plus puissant du corps par rapport à sa taille ?",
+      "choices": [
+        "Le masséter",
+        "Le grand fessier",
+        "Le quadriceps",
+        "Le biceps"
+      ],
+      "correct": 0,
+      "explication": "Le masséter, muscle de la mâchoire, peut exercer une force considérable ; le grand fessier est le plus volumineux.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle partie de l'œil permet de faire la mise au point ?",
+      "choices": [
+        "Le cristallin",
+        "La rétine",
+        "L'iris",
+        "La cornée"
+      ],
+      "correct": 0,
+      "explication": "L'iris règle la quantité de lumière ; la rétine convertit la lumière en signal nerveux.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la structure en double hélice découverte par Watson et Crick en 1953 ?",
+      "choices": [
+        "L'ADN",
+        "L'ARN",
+        "Une protéine",
+        "Le ribosome"
+      ],
+      "correct": 0,
+      "explication": "Les clichés de diffraction de Rosalind Franklin ont été décisifs pour cette découverte.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de l'enzyme de la salive qui commence la digestion de l'amidon ?",
+      "choices": [
+        "L'amylase",
+        "La pepsine",
+        "La lipase",
+        "La trypsine"
+      ],
+      "correct": 0,
+      "explication": "La pepsine agit dans l'estomac sur les protéines ; la lipase dégrade les graisses.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du médecin grec considéré comme le père de la médecine ?",
+      "choices": [
+        "Hippocrate",
+        "Galien",
+        "Asclépios",
+        "Avicenne"
+      ],
+      "correct": 0,
+      "explication": "Galien était un médecin romain d'origine grecque ; Avicenne un savant perse du XIe siècle.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle maladie auto-immune détruit la gaine de myéline des neurones ?",
+      "choices": [
+        "La sclérose en plaques",
+        "La maladie de Charcot",
+        "La myopathie",
+        "La polyarthrite"
+      ],
+      "correct": 0,
+      "explication": "La maladie de Charcot (SLA) touche les neurones moteurs, sans cause auto-immune établie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la membrane qui sépare le thorax de l'abdomen ?",
+      "choices": [
+        "Le diaphragme",
+        "La plèvre",
+        "Le péritoine",
+        "Le péricarde"
+      ],
+      "correct": 0,
+      "explication": "La plèvre enveloppe les poumons, le péricarde le cœur et le péritoine les organes abdominaux.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel virus est responsable du sida ?",
+      "choices": [
+        "Le VIH",
+        "Le VHB",
+        "Le HPV",
+        "Le virus d'Epstein-Barr"
+      ],
+      "correct": 0,
+      "explication": "Le VIH a été identifié en 1983 à l'Institut Pasteur par Françoise Barré-Sinoussi et Luc Montagnier.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle partie du cerveau régule la faim, la soif et la température corporelle ?",
+      "choices": [
+        "L'hypothalamus",
+        "Le cervelet",
+        "Le bulbe rachidien",
+        "Le cortex préfrontal"
+      ],
+      "correct": 0,
+      "explication": "L'hypothalamus pèse à peine 4 grammes.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle cellule du sang participe à la coagulation ?",
+      "choices": [
+        "Les plaquettes",
+        "Les globules rouges",
+        "Les lymphocytes",
+        "Les macrophages"
+      ],
+      "correct": 0,
+      "explication": "Les plaquettes, ou thrombocytes, forment un bouchon au niveau d'une blessure.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la technique d'édition du génome récompensée par le prix Nobel de chimie 2020 ?",
+      "choices": [
+        "CRISPR-Cas9",
+        "La PCR",
+        "Le séquençage Sanger",
+        "L'ARN messager"
+      ],
+      "correct": 0,
+      "explication": "Emmanuelle Charpentier et Jennifer Doudna ont été récompensées ; la PCR a valu le Nobel à Kary Mullis en 1993.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le seul muscle qui ne se fatigue jamais en conditions normales ?",
+      "choices": [
+        "Le muscle cardiaque",
+        "Le diaphragme",
+        "Les muscles oculaires",
+        "La langue"
+      ],
+      "correct": 0,
+      "explication": "Le myocarde se contracte environ 100 000 fois par jour sans fatigue.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel scientifique a découvert la circulation sanguine en 1628 ?",
+      "choices": [
+        "William Harvey",
+        "Andreas Vésale",
+        "Ambroise Paré",
+        "Michel Servet"
+      ],
+      "correct": 0,
+      "explication": "Servet avait décrit la petite circulation (pulmonaire) dès 1553 ; Vésale a révolutionné l'anatomie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de temps vit environ un globule rouge ?",
+      "choices": [
+        "120 jours",
+        "7 jours",
+        "1 an",
+        "24 heures"
+      ],
+      "correct": 0,
+      "explication": "Il est ensuite détruit, principalement par la rate et le foie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de l'hormone qui régule le cycle veille-sommeil ?",
+      "choices": [
+        "La mélatonine",
+        "La sérotonine",
+        "L'adrénaline",
+        "La prolactine"
+      ],
+      "correct": 0,
+      "explication": "Sa production augmente dans l'obscurité ; la lumière bleue des écrans la freine.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle partie de l'oreille interne assure l'équilibre ?",
+      "choices": [
+        "Le vestibule",
+        "La cochlée",
+        "Le tympan",
+        "La trompe d'Eustache"
+      ],
+      "correct": 0,
+      "explication": "La cochlée est l'organe de l'audition ; la trompe d'Eustache relie l'oreille moyenne au pharynx.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans quel organe se trouvent les îlots de Langerhans ?",
+      "choices": [
+        "Le pancréas",
+        "Le foie",
+        "La thyroïde",
+        "Les surrénales"
+      ],
+      "correct": 0,
+      "explication": "Leurs cellules bêta sécrètent l'insuline et leurs cellules alpha le glucagon.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel os du crâne, en forme de papillon, forme la base du crâne et abrite la selle turcique ?",
+      "choices": [
+        "Le sphénoïde",
+        "L'ethmoïde",
+        "L'occipital",
+        "Le temporal"
+      ],
+      "correct": 0,
+      "explication": "La selle turcique accueille l'hypophyse.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel scientifique a découvert les rayons X en 1895, ouvrant la voie à la radiologie ?",
+      "choices": [
+        "Wilhelm Röntgen",
+        "Marie Curie",
+        "Henri Becquerel",
+        "Antoine Béclère"
+      ],
+      "correct": 0,
+      "explication": "Röntgen a reçu le tout premier prix Nobel de physique, en 1901.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom des cellules de la rétine qui permettent de voir les couleurs ?",
+      "choices": [
+        "Les cônes",
+        "Les bâtonnets",
+        "Les cellules ganglionnaires",
+        "Les cellules de Müller"
+      ],
+      "correct": 0,
+      "explication": "Les bâtonnets, bien plus nombreux, servent à la vision en faible lumière.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle valve sépare l'oreillette gauche du ventricule gauche ?",
+      "choices": [
+        "La valve mitrale",
+        "La valve tricuspide",
+        "La valve aortique",
+        "La valve pulmonaire"
+      ],
+      "correct": 0,
+      "explication": "Son nom vient de sa ressemblance avec la mitre d'un évêque ; la tricuspide est du côté droit.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du nerf le plus long du corps humain ?",
+      "choices": [
+        "Le nerf sciatique",
+        "Le nerf vague",
+        "Le nerf fémoral",
+        "Le nerf ulnaire"
+      ],
+      "correct": 0,
+      "explication": "Il part du bas du dos et descend jusqu'au pied ; le nerf vague est le plus long des nerfs crâniens.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle maladie génétique est due à une trisomie du chromosome 21 ?",
+      "choices": [
+        "Le syndrome de Down",
+        "Le syndrome de Turner",
+        "Le syndrome de Klinefelter",
+        "La mucoviscidose"
+      ],
+      "correct": 0,
+      "explication": "Jérôme Lejeune, Marthe Gautier et Raymond Turpin ont identifié la cause en 1959.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel organite de la cellule est surnommé sa « centrale énergétique » ?",
+      "choices": [
+        "La mitochondrie",
+        "Le noyau",
+        "L'appareil de Golgi",
+        "Le réticulum endoplasmique"
+      ],
+      "correct": 0,
+      "explication": "Les mitochondries possèdent leur propre ADN, transmis par la mère.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel médecin hongrois a montré dès 1847 que le lavage des mains réduisait la fièvre puerpérale ?",
+      "choices": [
+        "Ignace Semmelweis",
+        "Joseph Lister",
+        "Robert Koch",
+        "Claude Bernard"
+      ],
+      "correct": 0,
+      "explication": "Moqué par ses confrères, il mourut interné ; Lister a ensuite imposé l'antisepsie en chirurgie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la protéine la plus abondante du corps humain ?",
+      "choices": [
+        "Le collagène",
+        "La kératine",
+        "L'actine",
+        "L'hémoglobine"
+      ],
+      "correct": 0,
+      "explication": "Il représente environ un quart à un tiers des protéines du corps et structure peau, tendons et os.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle glande endocrine produit la thyroxine ?",
+      "choices": [
+        "La thyroïde",
+        "L'hypophyse",
+        "Les parathyroïdes",
+        "Le thymus"
+      ],
+      "correct": 0,
+      "explication": "Les parathyroïdes régulent le calcium ; le thymus participe à la maturation des lymphocytes T.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel physiologiste français a forgé la notion de « milieu intérieur » au XIXe siècle ?",
+      "choices": [
+        "Claude Bernard",
+        "François Magendie",
+        "Xavier Bichat",
+        "Paul Bert"
+      ],
+      "correct": 0,
+      "explication": "Cette idée a préfiguré le concept d'homéostasie, nommé ensuite par Walter Cannon.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du tissu adipeux spécialisé dans la production de chaleur, abondant chez le nourrisson ?",
+      "choices": [
+        "La graisse brune",
+        "La graisse blanche",
+        "Le tissu conjonctif lâche",
+        "Le mésentère"
+      ],
+      "correct": 0,
+      "explication": "Ses nombreuses mitochondries brûlent les graisses pour produire de la chaleur.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la durée de vie moyenne d'un globule blanc de type neutrophile dans le sang ?",
+      "choices": [
+        "Quelques heures à quelques jours",
+        "Environ 120 jours",
+        "Plusieurs années",
+        "Environ un mois"
+      ],
+      "correct": 0,
+      "explication": "Ils sont produits en très grand nombre par la moelle osseuse, environ 100 milliards par jour.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle partie du rein contient les glomérules, où le sang est filtré ?",
+      "choices": [
+        "Le cortex",
+        "La médullaire",
+        "Le bassinet",
+        "L'uretère"
+      ],
+      "correct": 0,
+      "explication": "Chaque rein compte environ un million de néphrons, unités de filtration.",
+      "niveau": "difficile"
     }
   ]
 }

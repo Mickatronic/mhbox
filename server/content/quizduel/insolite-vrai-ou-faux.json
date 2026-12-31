@@ -709,6 +709,286 @@
       ],
       "correct": 0,
       "explication": "L'adulte n'a même pas de bouche fonctionnelle : il vit juste le temps de se reproduire, après des mois ou des années à l'état de larve."
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le cœur d'une baleine bleue est assez gros pour qu'un humain puisse nager dans son aorte.",
+      "correct": false,
+      "explication": "Son cœur pèse environ 180 kg, mais l'aorte ne mesure qu'environ 23 cm de diamètre.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le Pentagone possède environ deux fois plus de toilettes que nécessaire.",
+      "correct": true,
+      "explication": "Construit en Virginie dans les années 1940, il devait respecter la ségrégation, qui imposait des toilettes séparées.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Les bananes sont légèrement radioactives.",
+      "correct": true,
+      "explication": "Elles contiennent du potassium 40 ; il en faudrait des millions d'un coup pour un effet dangereux.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Une méduse est biologiquement capable de rajeunir et de recommencer son cycle de vie.",
+      "correct": true,
+      "explication": "Turritopsis dohrnii peut redevenir polype, d'où son surnom de « méduse immortelle ».",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "En apesanteur, les larmes coulent sur les joues comme sur Terre.",
+      "correct": false,
+      "explication": "Elles forment une boule d'eau qui reste collée à l'œil, ce qui pique beaucoup selon les astronautes.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Il pleuvrait des diamants dans les profondeurs de Neptune et d'Uranus.",
+      "correct": true,
+      "explication": "La pression extrême transformerait le carbone du méthane en diamants qui tombent vers le cœur de ces planètes.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "« Psychose » d'Hitchcock est souvent cité comme le premier film américain grand public à montrer une chasse d'eau.",
+      "correct": true,
+      "explication": "La scène, en 1960, choqua une partie de la censure de l'époque.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "L'eau chaude gèle toujours plus vite que l'eau froide.",
+      "correct": false,
+      "explication": "C'est parfois observé (effet Mpemba), mais pas systématique, et le phénomène reste discuté.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Certains escargots peuvent rester inactifs pendant près de trois ans.",
+      "correct": true,
+      "explication": "En période de sécheresse, ils s'enferment dans leur coquille et entrent en estivation.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le cercueil de Marie Curie au Panthéon est doublé de plomb.",
+      "correct": true,
+      "explication": "Ses restes sont restés radioactifs ; ses carnets de laboratoire le sont toujours.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Un Américain a eu le hoquet pendant 68 ans.",
+      "correct": true,
+      "explication": "Charles Osborne a hoqueté de 1922 à 1990, selon le Guinness des records.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Les fourmis ne dorment jamais.",
+      "correct": false,
+      "explication": "Elles font des centaines de micro-siestes d'une minute environ chaque jour.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le français a été la langue de la cour et de l'administration d'Angleterre pendant environ trois siècles.",
+      "correct": true,
+      "explication": "Après la conquête normande de 1066, l'anglo-normand domina jusqu'au XIVe siècle.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "La devise « Honi soit qui mal y pense » figure en français sur les armoiries royales britanniques.",
+      "correct": true,
+      "explication": "C'est la devise de l'ordre de la Jarretière, accompagnée de « Dieu et mon droit ».",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le drapeau du Mozambique comporte un fusil d'assaut AK-47.",
+      "correct": true,
+      "explication": "Il est croisé avec une houe, sur un livre ouvert, symbolisant la défense, l'agriculture et l'éducation.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Les Romains utilisaient de l'urine pour blanchir leurs dents.",
+      "correct": true,
+      "explication": "L'ammoniaque qu'elle contient avait un effet blanchissant ; l'urine servait aussi aux foulons pour laver le linge.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "L'empereur Vespasien a instauré une taxe sur la collecte de l'urine.",
+      "correct": true,
+      "explication": "D'où l'expression « L'argent n'a pas d'odeur » et le nom de « vespasiennes » donné aux urinoirs publics.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "La Lune s'éloigne de la Terre d'environ 3,8 cm par an.",
+      "correct": true,
+      "explication": "Les miroirs déposés par les missions Apollo permettent de le mesurer au laser.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le mot « salaire » vient du sel versé aux soldats romains.",
+      "correct": false,
+      "explication": "C'est une étymologie populaire : « salarium » est lié au sel, mais aucune source antique n'atteste un paiement en sel.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le château de Versailles comptait de nombreuses toilettes fixes dès sa construction.",
+      "correct": false,
+      "explication": "On utilisait surtout des chaises percées, et beaucoup de visiteurs se soulageaient dans les couloirs.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le premier vol des frères Wright, en 1903, a parcouru moins de distance que l'envergure d'un Airbus A380.",
+      "correct": true,
+      "explication": "Il a couvert environ 37 m en 12 secondes, alors que l'A380 mesure près de 80 m d'envergure.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Les hippopotames sont responsables de plus de morts humaines en Afrique que les lions.",
+      "correct": true,
+      "explication": "On leur attribue plusieurs centaines de décès par an ; ils sont très territoriaux et agressifs.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le requin du Groenland peut vivre plus de 250 ans.",
+      "correct": true,
+      "explication": "Des datations au carbone 14 de son cristallin ont estimé certains individus à près de 400 ans.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "L'Écosse a pour animal national la licorne.",
+      "correct": true,
+      "explication": "La licorne figure sur les armoiries royales écossaises, face au lion anglais sur celles du Royaume-Uni.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le Nutella a été créé à partir d'une recette de guerre pour économiser le cacao.",
+      "correct": true,
+      "explication": "Pietro Ferrero a mis au point en 1946 une pâte aux noisettes, le cacao étant rare et cher ; elle devint le Nutella en 1964.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le mot « OK » vient d'une abréviation humoristique américaine des années 1830.",
+      "correct": true,
+      "explication": "« Oll korrect », orthographe fantaisiste de « all correct », popularisée par la campagne de Martin Van Buren.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Il existe un pays dont l'hymne national n'a pas de paroles officielles : l'Espagne.",
+      "correct": true,
+      "explication": "La « Marcha Real » n'a jamais eu de texte officiel ; plusieurs tentatives ont échoué.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Une personne sur deux possède un nombre impair de côtes.",
+      "correct": false,
+      "explication": "La grande majorité des gens ont 12 paires de côtes ; une côte cervicale supplémentaire est rare.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Les pandas géants passent jusqu'à 14 heures par jour à manger.",
+      "correct": true,
+      "explication": "Le bambou étant très peu nutritif, ils en mangent 12 à 38 kg par jour.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le cri du coq a été mesuré à plus de 130 décibels.",
+      "correct": true,
+      "explication": "Une étude belge de 2017 a mesuré des cris dépassant 130 dB ; le coq protège ses oreilles en ouvrant le bec.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le plus vieux restaurant du monde encore en activité se trouve en France.",
+      "correct": false,
+      "explication": "Selon le Guinness, c'est Sobrino de Botín, à Madrid, ouvert en 1725.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Il est interdit de mourir dans la commune du Lavandou, par arrêté municipal.",
+      "correct": true,
+      "explication": "Le maire prit cet arrêté symbolique en 2000 pour protester contre le refus d'un nouveau cimetière.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le Big Mac Index est publié par la revue The Economist pour comparer les monnaies.",
+      "correct": true,
+      "explication": "Créé en 1986, il compare le prix d'un Big Mac pour évaluer la parité de pouvoir d'achat.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le zéro a été inventé par les Romains.",
+      "correct": false,
+      "explication": "Les chiffres romains n'ont pas de zéro ; le zéro comme nombre a été développé en Inde, notamment par Brahmagupta au VIIe siècle.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Les ours polaires ont une peau noire.",
+      "correct": true,
+      "explication": "Leur peau noire absorbe la chaleur ; leurs poils sont en réalité transparents et creux.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Une colonie de fourmis d'Argentine s'étend sur plus de 6 000 km le long des côtes européennes.",
+      "correct": true,
+      "explication": "Cette « supercolonie » va de l'Italie au Portugal ; ses ouvrières ne s'attaquent pas entre elles.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le Kit Kat doit son nom à un club littéraire londonien du XVIIIe siècle.",
+      "correct": true,
+      "explication": "Le Kit-Cat Club se réunissait chez le pâtissier Christopher Catt ; Rowntree a déposé le nom en 1911.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le Titanic transportait un exemplaire de la Joconde.",
+      "correct": false,
+      "explication": "Le tableau était au Louvre ; il fut en revanche volé en 1911, un an avant le naufrage.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le martinet noir peut rester en vol pendant dix mois d'affilée.",
+      "correct": true,
+      "explication": "Une étude suédoise de 2016 a montré qu'il mange, dort et s'accouple en vol, ne se posant presque jamais hors de la nidification.",
+      "niveau": "difficile"
+    },
+    {
+      "type": "vrai_faux",
+      "q": "Le volcan Ojos del Salado, à la frontière chilo-argentine, est le plus haut volcan actif du monde.",
+      "correct": true,
+      "explication": "Il culmine à 6 893 m ; sa dernière éruption remonterait à environ 1 300 ans.",
+      "niveau": "difficile"
     }
   ]
 }

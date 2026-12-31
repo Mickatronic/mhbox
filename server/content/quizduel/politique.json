@@ -1211,6 +1211,486 @@
       ],
       "correct": 0,
       "explication": "L'espace Schengen comprend 29 pays, dont certains hors de l'Union européenne, comme la Suisse et la Norvège."
+    },
+    {
+      "q": "Qui a assuré l'intérim de la présidence de la République après la démission du général de Gaulle en 1969 ?",
+      "choices": [
+        "Alain Poher",
+        "Georges Pompidou",
+        "Jacques Chaban-Delmas",
+        "Gaston Monnerville"
+      ],
+      "correct": 0,
+      "explication": "Président du Sénat, il assura aussi l'intérim en 1974 après la mort de Pompidou.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel président de la Ve République est mort en cours de mandat ?",
+      "choices": [
+        "Georges Pompidou",
+        "Charles de Gaulle",
+        "François Mitterrand",
+        "Valéry Giscard d'Estaing"
+      ],
+      "correct": 0,
+      "explication": "Il est décédé le 2 avril 1974 ; de Gaulle est mort en 1970, après sa démission.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel Premier ministre a eu le plus long mandat continu sous la Ve République ?",
+      "choices": [
+        "Georges Pompidou",
+        "Lionel Jospin",
+        "François Fillon",
+        "Michel Debré"
+      ],
+      "correct": 0,
+      "explication": "Il a été Premier ministre de 1962 à 1968, plus de six ans.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle femme a été la première Première ministre en France, en 1991 ?",
+      "choices": [
+        "Édith Cresson",
+        "Élisabeth Borne",
+        "Simone Veil",
+        "Ségolène Royal"
+      ],
+      "correct": 0,
+      "explication": "Élisabeth Borne a été la deuxième, de 2022 à 2024.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "En quelle année les femmes ont-elles voté pour la première fois en France ?",
+      "choices": [
+        "1945",
+        "1944",
+        "1936",
+        "1958"
+      ],
+      "correct": 0,
+      "explication": "L'ordonnance d'avril 1944 leur a donné le droit de vote ; elles ont voté aux municipales d'avril 1945.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle première cohabitation a opposé François Mitterrand à un Premier ministre de droite à partir de 1986 ?",
+      "choices": [
+        "Jacques Chirac",
+        "Édouard Balladur",
+        "Raymond Barre",
+        "Michel Rocard"
+      ],
+      "correct": 0,
+      "explication": "Balladur a été Premier ministre lors de la deuxième cohabitation, de 1993 à 1995.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel Premier ministre a dirigé la troisième cohabitation, sous Jacques Chirac, de 1997 à 2002 ?",
+      "choices": [
+        "Lionel Jospin",
+        "Alain Juppé",
+        "Pierre Bérégovoy",
+        "Michel Rocard"
+      ],
+      "correct": 0,
+      "explication": "Elle suivit la dissolution de l'Assemblée décidée par Chirac en 1997.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel article de la Constitution permet au président de dissoudre l'Assemblée nationale ?",
+      "choices": [
+        "L'article 12",
+        "L'article 49",
+        "L'article 16",
+        "L'article 89"
+      ],
+      "correct": 0,
+      "explication": "Une nouvelle dissolution ne peut intervenir dans l'année qui suit les élections.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de députés compte l'Assemblée nationale française ?",
+      "choices": [
+        "577",
+        "348",
+        "500",
+        "650"
+      ],
+      "correct": 0,
+      "explication": "Le Sénat compte 348 sénateurs ; la Chambre des communes britannique compte 650 sièges.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Pour combien d'années les sénateurs français sont-ils élus ?",
+      "choices": [
+        "6 ans",
+        "5 ans",
+        "9 ans",
+        "4 ans"
+      ],
+      "correct": 0,
+      "explication": "Le Sénat est renouvelé par moitié tous les trois ans, au suffrage universel indirect.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel référendum de 2005 a vu les Français rejeter un texte européen ?",
+      "choices": [
+        "Le traité établissant une Constitution pour l'Europe",
+        "Le traité de Maastricht",
+        "Le traité de Lisbonne",
+        "Le traité de Nice"
+      ],
+      "correct": 0,
+      "explication": "Le « non » l'a emporté avec 54,7 % ; Maastricht avait été approuvé de justesse en 1992.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel traité a été signé en 2007 pour reprendre l'essentiel du projet de Constitution européenne ?",
+      "choices": [
+        "Le traité de Lisbonne",
+        "Le traité d'Amsterdam",
+        "Le traité de Nice",
+        "Le traité de Rome"
+      ],
+      "correct": 0,
+      "explication": "Il est entré en vigueur en 2009.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel traité a fondé la Communauté économique européenne en 1957 ?",
+      "choices": [
+        "Le traité de Rome",
+        "Le traité de Paris",
+        "Le traité de Maastricht",
+        "Le traité de Bruxelles"
+      ],
+      "correct": 0,
+      "explication": "Le traité de Paris (1951) avait fondé la CECA.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de pays fondateurs comptait la Communauté européenne du charbon et de l'acier en 1951 ?",
+      "choices": [
+        "6",
+        "9",
+        "12",
+        "4"
+      ],
+      "correct": 0,
+      "explication": "France, Allemagne de l'Ouest, Italie, Belgique, Pays-Bas et Luxembourg.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel homme politique français est considéré comme l'initiateur de la CECA par sa déclaration du 9 mai 1950 ?",
+      "choices": [
+        "Robert Schuman",
+        "Jean Monnet",
+        "Konrad Adenauer",
+        "Paul-Henri Spaak"
+      ],
+      "correct": 0,
+      "explication": "Jean Monnet en a été l'inspirateur et le premier président de la Haute Autorité.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la chambre basse du Parlement allemand ?",
+      "choices": [
+        "Le Bundestag",
+        "Le Bundesrat",
+        "Le Reichstag",
+        "La Landtag"
+      ],
+      "correct": 0,
+      "explication": "Le Bundesrat représente les Länder ; le Reichstag est le bâtiment qui abrite le Bundestag.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle chancelière allemande a gouverné de 2005 à 2021 ?",
+      "choices": [
+        "Angela Merkel",
+        "Ursula von der Leyen",
+        "Annegret Kramp-Karrenbauer",
+        "Gerhard Schröder"
+      ],
+      "correct": 0,
+      "explication": "Ursula von der Leyen préside la Commission européenne depuis 2019.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel président américain a démissionné en 1974 à la suite du Watergate ?",
+      "choices": [
+        "Richard Nixon",
+        "Gerald Ford",
+        "Lyndon Johnson",
+        "Jimmy Carter"
+      ],
+      "correct": 0,
+      "explication": "Gerald Ford lui a succédé, seul président à n'avoir été élu ni président ni vice-président.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de grands électeurs faut-il obtenir au minimum pour être élu président des États-Unis ?",
+      "choices": [
+        "270",
+        "218",
+        "300",
+        "538"
+      ],
+      "correct": 0,
+      "explication": "Le collège électoral compte 538 grands électeurs au total.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du parlement israélien ?",
+      "choices": [
+        "La Knesset",
+        "La Douma",
+        "Le Majlis",
+        "La Diète"
+      ],
+      "correct": 0,
+      "explication": "La Douma est la chambre basse russe ; la Diète est le parlement japonais.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel pays possède le plus ancien Parlement encore en activité, l'Althing, fondé en 930 ?",
+      "choices": [
+        "L'Islande",
+        "Le Royaume-Uni",
+        "La Norvège",
+        "Les îles Féroé"
+      ],
+      "correct": 0,
+      "explication": "Le Løgting des îles Féroé revendique une ancienneté comparable.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel homme politique sud-africain a été libéré en 1990 après 27 ans de prison ?",
+      "choices": [
+        "Nelson Mandela",
+        "Desmond Tutu",
+        "Steve Biko",
+        "Frederik de Klerk"
+      ],
+      "correct": 0,
+      "explication": "Il a été élu président en 1994 et a partagé le Nobel de la paix 1993 avec de Klerk.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel régime politique est fondé sur le pouvoir d'un petit groupe de personnes ?",
+      "choices": [
+        "L'oligarchie",
+        "La ploutocratie",
+        "La théocratie",
+        "La monarchie"
+      ],
+      "correct": 0,
+      "explication": "La ploutocratie est le pouvoir des plus riches ; la théocratie celui du religieux.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel philosophe a écrit « Du contrat social » en 1762 ?",
+      "choices": [
+        "Jean-Jacques Rousseau",
+        "Montesquieu",
+        "Voltaire",
+        "Thomas Hobbes"
+      ],
+      "correct": 0,
+      "explication": "Hobbes a écrit le « Léviathan » en 1651.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel philosophe anglais a théorisé l'État tout-puissant dans « Léviathan » ?",
+      "choices": [
+        "Thomas Hobbes",
+        "John Locke",
+        "Jeremy Bentham",
+        "John Stuart Mill"
+      ],
+      "correct": 0,
+      "explication": "Locke a défendu au contraire des droits naturels qui limitent le pouvoir.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel penseur a écrit « De la démocratie en Amérique » (1835-1840) ?",
+      "choices": [
+        "Alexis de Tocqueville",
+        "Benjamin Constant",
+        "François Guizot",
+        "Raymond Aron"
+      ],
+      "correct": 0,
+      "explication": "Il y analyse les risques de la « tyrannie de la majorité ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du mode de scrutin où les sièges sont répartis selon le pourcentage des voix ?",
+      "choices": [
+        "La proportionnelle",
+        "Le scrutin majoritaire",
+        "Le scrutin uninominal",
+        "Le vote préférentiel"
+      ],
+      "correct": 0,
+      "explication": "Les élections européennes en France se font à la proportionnelle.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Lors de quelles élections législatives la France a-t-elle utilisé la proportionnelle intégrale par département ?",
+      "choices": [
+        "En 1986",
+        "En 1981",
+        "En 1997",
+        "En 2002"
+      ],
+      "correct": 0,
+      "explication": "Le scrutin majoritaire a été rétabli dès 1988.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel président a fait inscrire le quinquennat par référendum en 2000 ?",
+      "choices": [
+        "Jacques Chirac",
+        "Lionel Jospin",
+        "François Mitterrand",
+        "Nicolas Sarkozy"
+      ],
+      "correct": 0,
+      "explication": "L'abstention a atteint près de 70 %, un record pour un référendum.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel président a été élu en 1974 avec seulement 50,81 % des voix au second tour ?",
+      "choices": [
+        "Valéry Giscard d'Estaing",
+        "François Mitterrand",
+        "Georges Pompidou",
+        "Jacques Chirac"
+      ],
+      "correct": 0,
+      "explication": "Il a battu François Mitterrand d'environ 425 000 voix.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel parti politique français a été fondé en 1905 sous le nom de SFIO ?",
+      "choices": [
+        "Le Parti socialiste",
+        "Le Parti communiste",
+        "Le Parti radical",
+        "La CGT"
+      ],
+      "correct": 0,
+      "explication": "Le Parti communiste est né de la scission du congrès de Tours en 1920.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Lors de quel congrès de 1920 la SFIO s'est-elle scindée, donnant naissance au Parti communiste ?",
+      "choices": [
+        "Le congrès de Tours",
+        "Le congrès d'Épinay",
+        "Le congrès de Rennes",
+        "Le congrès du Mans"
+      ],
+      "correct": 0,
+      "explication": "Le congrès d'Épinay (1971) a refondé le Parti socialiste autour de Mitterrand.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel président français a lancé la décentralisation par les lois Defferre de 1982 ?",
+      "choices": [
+        "François Mitterrand",
+        "Valéry Giscard d'Estaing",
+        "Jacques Chirac",
+        "Georges Pompidou"
+      ],
+      "correct": 0,
+      "explication": "Gaston Defferre était ministre de l'Intérieur et maire de Marseille.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Combien de régions compte la France métropolitaine depuis la réforme de 2016 ?",
+      "choices": [
+        "13",
+        "22",
+        "18",
+        "12"
+      ],
+      "correct": 0,
+      "explication": "Avec les cinq régions d'outre-mer, la France compte 18 régions.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le surnom de la Chambre des communes britannique, considérée comme modèle des parlements ?",
+      "choices": [
+        "La « mère des parlements »",
+        "La « chambre haute »",
+        "La « maison du peuple »",
+        "Le « grand conseil »"
+      ],
+      "correct": 0,
+      "explication": "L'expression vient de John Bright en 1865, qui parlait en fait de l'Angleterre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel homme politique a été le premier président de la Commission européenne, de 1958 à 1967 ?",
+      "choices": [
+        "Walter Hallstein",
+        "Jacques Delors",
+        "Jean Monnet",
+        "Roy Jenkins"
+      ],
+      "correct": 0,
+      "explication": "Jacques Delors a présidé la Commission de 1985 à 1995.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel président de la Commission européenne a porté l'Acte unique et le marché unique ?",
+      "choices": [
+        "Jacques Delors",
+        "José Manuel Barroso",
+        "Romano Prodi",
+        "Jean-Claude Juncker"
+      ],
+      "correct": 0,
+      "explication": "L'Acte unique a été signé en 1986.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle organisation militaire a été fondée en 1949 à Washington ?",
+      "choices": [
+        "L'OTAN",
+        "Le pacte de Varsovie",
+        "L'ONU",
+        "L'UEO"
+      ],
+      "correct": 0,
+      "explication": "Le pacte de Varsovie a été créé en 1955 en réponse.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "En quelle année la France a-t-elle quitté le commandement intégré de l'OTAN, sous de Gaulle ?",
+      "choices": [
+        "1966",
+        "1958",
+        "1962",
+        "1969"
+      ],
+      "correct": 0,
+      "explication": "Elle l'a réintégré en 2009 sous Nicolas Sarkozy.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du droit permettant à un membre permanent de bloquer une résolution du Conseil de sécurité ?",
+      "choices": [
+        "Le droit de veto",
+        "Le droit d'ingérence",
+        "Le droit de réserve",
+        "La clause de sauvegarde"
+      ],
+      "correct": 0,
+      "explication": "L'URSS puis la Russie et les États-Unis en sont les principaux utilisateurs.",
+      "niveau": "difficile"
     }
   ]
 }

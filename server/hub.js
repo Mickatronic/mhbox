@@ -80,4 +80,12 @@ function endPartyNow(room, io) {
   io.to(room.code).emit('party:end', payload);
 }
 
-module.exports = { endMiniGame, startNextGame, endPartyNow, cancelAutoNextGame };
+function resetRoom(room, io) {
+  stopGameTimer(room);
+  cancelAutoNextGame(room);
+  room.resetForNewParty();
+  io.to(room.code).emit('room:reset', { code: room.code });
+  io.to(room.code).emit('room:players', room.playerList());
+}
+
+module.exports = { endMiniGame, startNextGame, endPartyNow, cancelAutoNextGame, resetRoom };

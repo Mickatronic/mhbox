@@ -46,6 +46,8 @@ function normalizeQuestion(raw, opts) {
   const out = normalizeCore(raw, opts);
   const explication = str(raw.explication).slice(0, 500);
   if (explication) out.explication = explication;
+  // Niveau : absent = question « normale » ; « difficile » pour les questions pointues.
+  if (raw.niveau === 'difficile') out.niveau = 'difficile';
   return out;
 }
 
@@ -108,6 +110,7 @@ function toStoredQuestion(q) {
   if (q.type === 'qcm') {
     const out = q.correct.length === 1 ? { q: q.q, choices: q.choices, correct: q.correct[0] } : { type: 'qcm', q: q.q, choices: q.choices, correct: q.correct };
     if (q.explication) out.explication = q.explication;
+    if (q.niveau) out.niveau = q.niveau;
     return out;
   }
   return { ...q };

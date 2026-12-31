@@ -1164,6 +1164,486 @@
       ],
       "correct": 2,
       "explication": "Marie Tussaud, née à Strasbourg, a fondé son musée de cire à Londres ; le musée Grévin parisien est indépendant."
+    },
+    {
+      "q": "Quel architecte a conçu le musée Guggenheim de New York, en forme de spirale ?",
+      "choices": [
+        "Frank Lloyd Wright",
+        "Frank Gehry",
+        "Le Corbusier",
+        "Ludwig Mies van der Rohe"
+      ],
+      "correct": 0,
+      "explication": "Inauguré en 1959, six mois après la mort de Wright ; Gehry a conçu le Guggenheim de Bilbao.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle œuvre de Marcel Duchamp, un urinoir signé « R. Mutt », a été soumise à une exposition en 1917 ?",
+      "choices": [
+        "Fontaine",
+        "Roue de bicyclette",
+        "Porte-bouteilles",
+        "Le Grand Verre"
+      ],
+      "correct": 0,
+      "explication": "Ce ready-made refusé est devenu l'une des œuvres les plus influentes du XXe siècle.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel compositeur a écrit l'opéra « Wozzeck », pièce majeure de l'atonalité ?",
+      "choices": [
+        "Alban Berg",
+        "Arnold Schönberg",
+        "Anton Webern",
+        "Gustav Mahler"
+      ],
+      "correct": 0,
+      "explication": "Berg, élève de Schönberg, faisait partie de la seconde école de Vienne avec Webern.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel mouvement artistique est né en 1916 au Cabaret Voltaire de Zurich ?",
+      "choices": [
+        "Le dadaïsme",
+        "Le surréalisme",
+        "Le futurisme",
+        "Le constructivisme"
+      ],
+      "correct": 0,
+      "explication": "Tristan Tzara et Hugo Ball y prônaient l'absurde en réaction à la Première Guerre mondiale.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui a écrit la pièce « En attendant Godot » ?",
+      "choices": [
+        "Samuel Beckett",
+        "Eugène Ionesco",
+        "Jean Genet",
+        "Arthur Adamov"
+      ],
+      "correct": 0,
+      "explication": "Écrite en français et créée en 1953 à Paris ; Beckett a reçu le prix Nobel de littérature en 1969.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel impresario a fondé la compagnie des Ballets russes en 1909 ?",
+      "choices": [
+        "Serge Diaghilev",
+        "Vaslav Nijinski",
+        "Rudolf Noureev",
+        "Marius Petipa"
+      ],
+      "correct": 0,
+      "explication": "Diaghilev a fait travailler Nijinski, Stravinsky, Picasso et Coco Chanel.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel ballet de Stravinsky a provoqué un scandale lors de sa création en 1913 au théâtre des Champs-Élysées ?",
+      "choices": [
+        "Le Sacre du printemps",
+        "L'Oiseau de feu",
+        "Petrouchka",
+        "Les Noces"
+      ],
+      "correct": 0,
+      "explication": "La chorégraphie de Nijinski et la musique dissonante déclenchèrent un chahut dans la salle.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel peintre a réalisé « La Ronde de nuit », conservée au Rijksmuseum ?",
+      "choices": [
+        "Rembrandt",
+        "Vermeer",
+        "Frans Hals",
+        "Jan Steen"
+      ],
+      "correct": 0,
+      "explication": "Le tableau s'intitule en réalité « La Compagnie du capitaine Frans Banning Cocq ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui a volé « La Joconde » au Louvre en 1911 ?",
+      "choices": [
+        "Vincenzo Peruggia",
+        "Guillaume Apollinaire",
+        "Arsène Lupin",
+        "Pablo Picasso"
+      ],
+      "correct": 0,
+      "explication": "Apollinaire et Picasso furent un temps soupçonnés ; le tableau fut retrouvé à Florence en 1913.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel architecte a dessiné la pyramide du Louvre, inaugurée en 1989 ?",
+      "choices": [
+        "Ieoh Ming Pei",
+        "Jean Nouvel",
+        "Renzo Piano",
+        "Norman Foster"
+      ],
+      "correct": 0,
+      "explication": "Renzo Piano a conçu le Centre Pompidou avec Richard Rogers.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Pour quelle danseuse Maurice Ravel a-t-il composé « Le Boléro » en 1928 ?",
+      "choices": [
+        "Ida Rubinstein",
+        "Isadora Duncan",
+        "Anna Pavlova",
+        "Mata Hari"
+      ],
+      "correct": 0,
+      "explication": "Ravel le décrivait lui-même comme « un tissu orchestral sans musique ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel peintre a inventé le cubisme avec Pablo Picasso ?",
+      "choices": [
+        "Georges Braque",
+        "Henri Matisse",
+        "Fernand Léger",
+        "Juan Gris"
+      ],
+      "correct": 0,
+      "explication": "Leurs toiles de 1909 à 1912 sont parfois difficiles à distinguer l'une de l'autre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel artiste lituano-américain a fondé le mouvement Fluxus au début des années 1960 ?",
+      "choices": [
+        "George Maciunas",
+        "Andy Warhol",
+        "Joseph Beuys",
+        "Nam June Paik"
+      ],
+      "correct": 0,
+      "explication": "Beuys, Nam June Paik et Yoko Ono ont participé à Fluxus.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle école d'art et de design a été fondée par Walter Gropius à Weimar en 1919 ?",
+      "choices": [
+        "Le Bauhaus",
+        "Le Deutscher Werkbund",
+        "La Sécession viennoise",
+        "De Stijl"
+      ],
+      "correct": 0,
+      "explication": "Le Bauhaus a été fermé par les nazis en 1933 ; De Stijl est un mouvement néerlandais.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel artiste a peint « Le Cri », dont il existe plusieurs versions ?",
+      "choices": [
+        "Edvard Munch",
+        "Egon Schiele",
+        "James Ensor",
+        "Gustav Klimt"
+      ],
+      "correct": 0,
+      "explication": "Munch en a réalisé quatre versions principales entre 1893 et 1910, peintures et pastels.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle comédie de Molière a été interdite pendant cinq ans après sa première version en 1664 ?",
+      "choices": [
+        "Tartuffe",
+        "Dom Juan",
+        "Le Misanthrope",
+        "Les Femmes savantes"
+      ],
+      "correct": 0,
+      "explication": "Les dévots y voyaient une attaque contre la religion ; la version définitive est jouée en 1669.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui a fondé le festival d'Avignon en 1947 ?",
+      "choices": [
+        "Jean Vilar",
+        "Jean-Louis Barrault",
+        "Louis Jouvet",
+        "Ariane Mnouchkine"
+      ],
+      "correct": 0,
+      "explication": "La cour d'honneur du palais des Papes en est la scène emblématique.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« Le Penseur » de Rodin faisait à l'origine partie de quelle œuvre monumentale ?",
+      "choices": [
+        "La Porte de l'Enfer",
+        "Les Bourgeois de Calais",
+        "Le Monument à Balzac",
+        "L'Âge d'airain"
+      ],
+      "correct": 0,
+      "explication": "La Porte de l'Enfer s'inspire de « La Divine Comédie » ; le penseur y représente Dante.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel artiste britannique a présenté en 1991 un requin dans du formol ?",
+      "choices": [
+        "Damien Hirst",
+        "Banksy",
+        "Tracey Emin",
+        "Anish Kapoor"
+      ],
+      "correct": 0,
+      "explication": "L'œuvre s'intitule « L'Impossibilité physique de la mort dans l'esprit d'un vivant ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui a peint « Le Radeau de la Méduse » (1819) ?",
+      "choices": [
+        "Théodore Géricault",
+        "Eugène Delacroix",
+        "Jacques-Louis David",
+        "Jean-Auguste-Dominique Ingres"
+      ],
+      "correct": 0,
+      "explication": "Le tableau s'inspire du naufrage réel de la frégate Méduse en 1816 au large de la Mauritanie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel mouvement, lancé par Marinetti en 1909, célébrait la vitesse et la machine ?",
+      "choices": [
+        "Le futurisme",
+        "Le vérisme",
+        "L'arte povera",
+        "La peinture métaphysique"
+      ],
+      "correct": 0,
+      "explication": "Le manifeste du futurisme a été publié en français, en une du Figaro.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel architecte a conçu la Philharmonie de Paris, inaugurée en 2015 ?",
+      "choices": [
+        "Jean Nouvel",
+        "Christian de Portzamparc",
+        "Shigeru Ban",
+        "Rem Koolhaas"
+      ],
+      "correct": 0,
+      "explication": "Portzamparc a dessiné la Cité de la musique voisine ; Shigeru Ban la Seine musicale à Boulogne.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel compositeur a écrit les ballets « Roméo et Juliette » (1935) et « Cendrillon » ?",
+      "choices": [
+        "Sergueï Prokofiev",
+        "Piotr Ilitch Tchaïkovski",
+        "Igor Stravinsky",
+        "Dmitri Chostakovitch"
+      ],
+      "correct": 0,
+      "explication": "Tchaïkovski est l'auteur du « Lac des cygnes », de « La Belle au bois dormant » et de « Casse-Noisette ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "À quel courant américain des années 1940-1950 appartiennent Jackson Pollock et Mark Rothko ?",
+      "choices": [
+        "L'expressionnisme abstrait",
+        "Le pop art",
+        "L'hyperréalisme",
+        "Le minimalisme"
+      ],
+      "correct": 0,
+      "explication": "Pollock pratiquait le « dripping » ; Rothko peignait de grands champs de couleur.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "De quelle année à quelle année Michel-Ange a-t-il peint le plafond de la chapelle Sixtine ?",
+      "choices": [
+        "1508 à 1512",
+        "1475 à 1480",
+        "1534 à 1541",
+        "1550 à 1555"
+      ],
+      "correct": 0,
+      "explication": "De 1536 à 1541, il y revint pour peindre « Le Jugement dernier » sur le mur de l'autel.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel dramaturge norvégien a écrit « Une maison de poupée » (1879) ?",
+      "choices": [
+        "Henrik Ibsen",
+        "August Strindberg",
+        "Anton Tchekhov",
+        "Bjørnstjerne Bjørnson"
+      ],
+      "correct": 0,
+      "explication": "Strindberg était suédois ; la fin où Nora quitte son mari fit scandale.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel théâtre d'opéra de Naples est le plus ancien encore en activité en Europe ?",
+      "choices": [
+        "Le San Carlo",
+        "La Scala",
+        "La Fenice",
+        "Le Teatro Regio"
+      ],
+      "correct": 0,
+      "explication": "Inauguré en 1737, il précède la Scala de Milan (1778) et la Fenice de Venise (1792).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui a photographié « Le Baiser de l'Hôtel de Ville » (1950) ?",
+      "choices": [
+        "Robert Doisneau",
+        "Henri Cartier-Bresson",
+        "Willy Ronis",
+        "Brassaï"
+      ],
+      "correct": 0,
+      "explication": "La scène était posée avec deux jeunes comédiens, ce que révéla un procès en 1993.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans quel musée parisien sont exposés les grands panneaux des « Nymphéas » offerts par Monet à l'État ?",
+      "choices": [
+        "Le musée de l'Orangerie",
+        "Le musée d'Orsay",
+        "Le musée Marmottan Monet",
+        "Le Petit Palais"
+      ],
+      "correct": 0,
+      "explication": "Monet en a fait don au lendemain de l'armistice de 1918 ; ils y sont installés depuis 1927.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle ville bavaroise accueille chaque été le festival consacré aux opéras de Richard Wagner ?",
+      "choices": [
+        "Bayreuth",
+        "Salzbourg",
+        "Munich",
+        "Nuremberg"
+      ],
+      "correct": 0,
+      "explication": "Wagner y fit construire le Festspielhaus, inauguré en 1876 avec « L'Anneau du Nibelung ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Comment s'intitule la gigantesque araignée en bronze de Louise Bourgeois ?",
+      "choices": [
+        "Maman",
+        "Arachné",
+        "Mère",
+        "La Tisseuse"
+      ],
+      "correct": 0,
+      "explication": "Plusieurs exemplaires de « Maman » (1999) existent, dont un devant le Guggenheim de Bilbao.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "En quelle année André Breton a-t-il publié le premier « Manifeste du surréalisme » ?",
+      "choices": [
+        "1924",
+        "1916",
+        "1930",
+        "1938"
+      ],
+      "correct": 0,
+      "explication": "Breton y définit le surréalisme comme un « automatisme psychique pur ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « La Flûte enchantée » de Mozart, quel personnage chante l'air « Der Hölle Rache », célèbre pour ses contre-fa ?",
+      "choices": [
+        "La Reine de la Nuit",
+        "Pamina",
+        "Papagena",
+        "Sarastro"
+      ],
+      "correct": 0,
+      "explication": "C'est l'un des airs les plus redoutés du répertoire des sopranos colorature.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle impératrice a fondé le musée de l'Ermitage en 1764 ?",
+      "choices": [
+        "Catherine II",
+        "Élisabeth Ire",
+        "Anne Ire",
+        "Marie-Thérèse"
+      ],
+      "correct": 0,
+      "explication": "Le musée occupe notamment le palais d'Hiver de Saint-Pétersbourg.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel peintre espagnol a peint « Les Ménines » (1656) ?",
+      "choices": [
+        "Diego Velázquez",
+        "Francisco de Goya",
+        "Le Greco",
+        "Bartolomé Esteban Murillo"
+      ],
+      "correct": 0,
+      "explication": "Picasso en a réalisé une série de 58 variations en 1957.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel monument parisien Christo et Jeanne-Claude ont-ils emballé en 1985 ?",
+      "choices": [
+        "Le Pont-Neuf",
+        "L'Arc de Triomphe",
+        "La tour Saint-Jacques",
+        "L'Obélisque"
+      ],
+      "correct": 0,
+      "explication": "L'Arc de Triomphe a été emballé en 2021, de façon posthume, Christo étant mort en 2020.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans quel pays Dvořák a-t-il composé sa Symphonie n° 9, « du Nouveau Monde » ?",
+      "choices": [
+        "Les États-Unis",
+        "Le Canada",
+        "Le Brésil",
+        "La Bohême"
+      ],
+      "correct": 0,
+      "explication": "Il dirigeait alors le Conservatoire national de New York (1892-1895).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel architecte suisse a conçu la Villa Savoye à Poissy ?",
+      "choices": [
+        "Le Corbusier",
+        "Mario Botta",
+        "Peter Zumthor",
+        "Bernard Tschumi"
+      ],
+      "correct": 0,
+      "explication": "Achevée en 1931, elle illustre ses « cinq points de l'architecture moderne ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel peintre a créé les « Combine paintings », mêlant peinture et objets, dans les années 1950 ?",
+      "choices": [
+        "Robert Rauschenberg",
+        "Jasper Johns",
+        "Roy Lichtenstein",
+        "Claes Oldenburg"
+      ],
+      "correct": 0,
+      "explication": "Son œuvre « Monogram » associe une chèvre empaillée et un pneu.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel compositeur français a écrit « Prélude à l'après-midi d'un faune » (1894) ?",
+      "choices": [
+        "Claude Debussy",
+        "Maurice Ravel",
+        "Gabriel Fauré",
+        "Paul Dukas"
+      ],
+      "correct": 0,
+      "explication": "L'œuvre s'inspire d'un poème de Mallarmé ; Nijinski en fit un ballet sulfureux en 1912.",
+      "niveau": "difficile"
     }
   ]
 }

@@ -1109,6 +1109,486 @@
       ],
       "correct": 0,
       "explication": "Le requin du Groenland vivrait au moins 270 ans, peut-être jusqu'à 400 ans."
+    },
+    {
+      "q": "Quel est le seul océan qui porte le nom d'un pays ?",
+      "choices": [
+        "L'océan Indien",
+        "L'océan Atlantique",
+        "L'océan Pacifique",
+        "L'océan Austral"
+      ],
+      "correct": 0,
+      "explication": "L'Atlantique doit son nom au titan Atlas ; Magellan a nommé le Pacifique pour son calme.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel navigateur a baptisé l'océan Pacifique en 1520 ?",
+      "choices": [
+        "Fernand de Magellan",
+        "Christophe Colomb",
+        "Vasco Núñez de Balboa",
+        "James Cook"
+      ],
+      "correct": 0,
+      "explication": "Balboa avait été le premier Européen à le voir en 1513, depuis l'isthme de Panama.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la seule mer sans côtes, délimitée uniquement par des courants océaniques ?",
+      "choices": [
+        "La mer des Sargasses",
+        "La mer de Corail",
+        "La mer de Weddell",
+        "La mer de Ross"
+      ],
+      "correct": 0,
+      "explication": "Les anguilles européennes et américaines y naissent.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel poisson migre de l'Europe jusqu'à la mer des Sargasses pour se reproduire ?",
+      "choices": [
+        "L'anguille",
+        "Le saumon",
+        "L'esturgeon",
+        "La truite de mer"
+      ],
+      "correct": 0,
+      "explication": "Le saumon fait l'inverse : il naît en rivière et grandit en mer.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de l'expédition océanographique britannique (1872-1876) qui fonda l'océanographie moderne ?",
+      "choices": [
+        "L'expédition du Challenger",
+        "L'expédition du Beagle",
+        "L'expédition du Endeavour",
+        "L'expédition du Bounty"
+      ],
+      "correct": 0,
+      "explication": "Elle découvrit plus de 4 000 espèces nouvelles.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui a atteint pour la première fois le fond de la fosse des Mariannes, en 1960 ?",
+      "choices": [
+        "Jacques Piccard et Don Walsh",
+        "Jacques-Yves Cousteau",
+        "James Cameron",
+        "Victor Vescovo"
+      ],
+      "correct": 0,
+      "explication": "James Cameron y est descendu seul en 2012 et Victor Vescovo en 2019.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel inventeur a mis au point, avec Émile Gagnan, le scaphandre autonome moderne en 1943 ?",
+      "choices": [
+        "Jacques-Yves Cousteau",
+        "Auguste Piccard",
+        "Yves Le Prieur",
+        "Hans Hass"
+      ],
+      "correct": 0,
+      "explication": "Leur détendeur, l'« Aqualung », a rendu la plongée sous-marine accessible à tous.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du navire de Jacques-Yves Cousteau ?",
+      "choices": [
+        "La Calypso",
+        "Le Pourquoi-Pas ?",
+        "L'Astrolabe",
+        "Le Nautilus"
+      ],
+      "correct": 0,
+      "explication": "Le « Pourquoi-Pas ? » était le navire polaire de Jean-Baptiste Charcot.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le phénomène par lequel les eaux profondes et froides remontent vers la surface, riches en nutriments ?",
+      "choices": [
+        "L'upwelling",
+        "La thermocline",
+        "La houle",
+        "Le mascaret"
+      ],
+      "correct": 0,
+      "explication": "Il rend très poissonneuses les côtes du Pérou et de la Mauritanie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Comment appelle-t-on la couche d'eau où la température baisse rapidement avec la profondeur ?",
+      "choices": [
+        "La thermocline",
+        "La halocline",
+        "La pycnocline",
+        "La zone photique"
+      ],
+      "correct": 0,
+      "explication": "La halocline correspond à un changement rapide de salinité.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la salinité moyenne de l'eau de mer ?",
+      "choices": [
+        "Environ 35 g/L",
+        "Environ 3,5 g/L",
+        "Environ 100 g/L",
+        "Environ 10 g/L"
+      ],
+      "correct": 0,
+      "explication": "La mer Morte dépasse 270 g/L.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle mer est la plus salée parmi les mers ouvertes sur l'océan ?",
+      "choices": [
+        "La mer Rouge",
+        "La mer Méditerranée",
+        "La mer Baltique",
+        "La mer du Nord"
+      ],
+      "correct": 0,
+      "explication": "La forte évaporation et le faible apport d'eau douce la rendent très salée ; la Baltique est presque saumâtre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Où se trouvent les plus grandes marées du monde ?",
+      "choices": [
+        "Dans la baie de Fundy, au Canada",
+        "Dans la baie du Mont-Saint-Michel",
+        "Dans l'estuaire de la Severn",
+        "Dans le golfe de Khambhat"
+      ],
+      "correct": 0,
+      "explication": "Le marnage peut dépasser 16 m ; il atteint environ 15 m au Mont-Saint-Michel.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Comment appelle-t-on la vague qui remonte certains fleuves à marée montante ?",
+      "choices": [
+        "Le mascaret",
+        "La barre",
+        "Le ressac",
+        "La déferlante"
+      ],
+      "correct": 0,
+      "explication": "Il est célèbre sur la Dordogne et la Garonne, et sur l'Amazone sous le nom de « pororoca ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la plus grande zone économique exclusive maritime au monde ?",
+      "choices": [
+        "Celle de la France",
+        "Celle des États-Unis",
+        "Celle de l'Australie",
+        "Celle de la Russie"
+      ],
+      "correct": 0,
+      "explication": "Grâce à ses outre-mer, elle couvre environ 10,2 millions de km².",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Jusqu'à quelle distance des côtes s'étend une zone économique exclusive ?",
+      "choices": [
+        "200 milles marins",
+        "12 milles marins",
+        "24 milles marins",
+        "350 milles marins"
+      ],
+      "correct": 0,
+      "explication": "Les eaux territoriales s'arrêtent à 12 milles ; le plateau continental peut aller jusqu'à 350 milles.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle convention de 1982 définit le droit international de la mer ?",
+      "choices": [
+        "La convention de Montego Bay",
+        "La convention de Genève",
+        "La convention de Ramsar",
+        "Le traité de Tordesillas"
+      ],
+      "correct": 0,
+      "explication": "Le traité de Tordesillas (1494) partageait le monde entre Espagne et Portugal.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel détroit est le plus fréquenté au monde, entre l'Indonésie et la Malaisie ?",
+      "choices": [
+        "Le détroit de Malacca",
+        "Le détroit d'Ormuz",
+        "Le pas de Calais",
+        "Le détroit de Gibraltar"
+      ],
+      "correct": 0,
+      "explication": "Le pas de Calais est le plus fréquenté d'Europe ; Ormuz est stratégique pour le pétrole.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel canal relie la Méditerranée à la mer Rouge depuis 1869 ?",
+      "choices": [
+        "Le canal de Suez",
+        "Le canal de Panama",
+        "Le canal de Corinthe",
+        "Le canal de Kiel"
+      ],
+      "correct": 0,
+      "explication": "Il a été réalisé par Ferdinand de Lesseps, qui échoua ensuite à Panama.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel navire géant a bloqué le canal de Suez pendant six jours en mars 2021 ?",
+      "choices": [
+        "L'Ever Given",
+        "Le Maersk Alabama",
+        "L'Exxon Valdez",
+        "Le Costa Concordia"
+      ],
+      "correct": 0,
+      "explication": "Le blocage a immobilisé plus de 400 navires.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel pétrolier a provoqué une marée noire en Bretagne en 1978 ?",
+      "choices": [
+        "L'Amoco Cadiz",
+        "L'Erika",
+        "Le Torrey Canyon",
+        "Le Prestige"
+      ],
+      "correct": 0,
+      "explication": "L'Erika a sombré en 1999 et le Torrey Canyon en 1967 au large de la Cornouailles.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel animal marin est le plus grand invertébré du monde ?",
+      "choices": [
+        "Le calmar colossal",
+        "La pieuvre géante du Pacifique",
+        "La méduse à crinière de lion",
+        "Le crabe-araignée géant"
+      ],
+      "correct": 0,
+      "explication": "Il peut peser environ 500 kg ; ses yeux sont les plus grands du règne animal.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le requin le plus grand du monde ?",
+      "choices": [
+        "Le requin-baleine",
+        "Le requin pèlerin",
+        "Le grand requin blanc",
+        "Le requin-tigre"
+      ],
+      "correct": 0,
+      "explication": "Il peut dépasser 12 m et se nourrit de plancton.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle est la zone où la lumière du soleil ne pénètre plus, au-delà d'environ 1 000 m ?",
+      "choices": [
+        "La zone aphotique",
+        "La zone euphotique",
+        "La zone littorale",
+        "La zone néritique"
+      ],
+      "correct": 0,
+      "explication": "La zone euphotique, éclairée, ne dépasse guère 200 m.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel phénomène permet à certains animaux des abysses de produire de la lumière ?",
+      "choices": [
+        "La bioluminescence",
+        "La fluorescence",
+        "La phosphorescence",
+        "L'irisation"
+      ],
+      "correct": 0,
+      "explication": "La baudroie abyssale utilise un leurre lumineux pour attirer ses proies.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quels écosystèmes des grands fonds vivent sans lumière autour de sources chaudes, découverts en 1977 ?",
+      "choices": [
+        "Les sources hydrothermales",
+        "Les récifs coralliens",
+        "Les herbiers de posidonies",
+        "Les mangroves"
+      ],
+      "correct": 0,
+      "explication": "La vie y repose sur la chimiosynthèse, à partir de composés soufrés.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle plante marine, endémique de la Méditerranée, forme de vastes herbiers protégés ?",
+      "choices": [
+        "La posidonie",
+        "La zostère",
+        "Le varech",
+        "La caulerpe"
+      ],
+      "correct": 0,
+      "explication": "Ce n'est pas une algue mais une plante à fleurs ; ses feuilles mortes s'échouent en banquettes.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le plus grand mammifère marin carnivore à dents ?",
+      "choices": [
+        "Le cachalot",
+        "L'orque",
+        "Le léopard de mer",
+        "Le morse"
+      ],
+      "correct": 0,
+      "explication": "Son cerveau est le plus lourd du règne animal, environ 8 kg.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est l'océan le plus petit et le moins profond ?",
+      "choices": [
+        "L'océan Arctique",
+        "L'océan Indien",
+        "L'océan Austral",
+        "L'océan Atlantique"
+      ],
+      "correct": 0,
+      "explication": "Une grande partie est couverte de banquise.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle mer sépare l'Italie des Balkans ?",
+      "choices": [
+        "La mer Adriatique",
+        "La mer Ionienne",
+        "La mer Égée",
+        "La mer Tyrrhénienne"
+      ],
+      "correct": 0,
+      "explication": "La mer Égée sépare la Grèce de la Turquie et la Tyrrhénienne borde l'ouest de l'Italie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel navigateur a remporté le Golden Globe 1968-1969, premier tour du monde en solitaire et sans escale ?",
+      "choices": [
+        "Robin Knox-Johnston",
+        "Bernard Moitessier",
+        "Éric Tabarly",
+        "Francis Chichester"
+      ],
+      "correct": 0,
+      "explication": "Moitessier, en tête, abandonna volontairement pour continuer jusqu'à Tahiti ; Chichester avait fait le tour avec une escale.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle course autour du monde en solitaire, sans escale et sans assistance, part des Sables-d'Olonne ?",
+      "choices": [
+        "Le Vendée Globe",
+        "La Route du Rhum",
+        "La Transat Jacques Vabre",
+        "La Solitaire du Figaro"
+      ],
+      "correct": 0,
+      "explication": "La Route du Rhum relie Saint-Malo à la Guadeloupe.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel navigateur détient le record du Vendée Globe en 2024-2025 ?",
+      "choices": [
+        "Charlie Dalin",
+        "Armel Le Cléac'h",
+        "François Gabart",
+        "Yannick Bestaven"
+      ],
+      "correct": 0,
+      "explication": "Il a bouclé le tour en environ 64 jours et 19 heures.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du courant froid qui longe la côte ouest de l'Amérique du Sud ?",
+      "choices": [
+        "Le courant de Humboldt",
+        "Le courant de Benguela",
+        "Le courant de Californie",
+        "Le courant des Falkland"
+      ],
+      "correct": 0,
+      "explication": "Le courant de Benguela longe la côte ouest de l'Afrique australe.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le volcan sous-marin des Tonga qui a provoqué une éruption majeure en janvier 2022 ?",
+      "choices": [
+        "Hunga Tonga-Hunga Ha'apai",
+        "Krakatoa",
+        "Kick'em Jenny",
+        "Axial Seamount"
+      ],
+      "correct": 0,
+      "explication": "Son panache est monté à environ 57 km d'altitude, un record.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel territoire insulaire français est le plus éloigné de la métropole ?",
+      "choices": [
+        "La Polynésie française",
+        "La Nouvelle-Calédonie",
+        "Les Kerguelen",
+        "Wallis-et-Futuna"
+      ],
+      "correct": 0,
+      "explication": "Tahiti se trouve à environ 15 700 km de Paris.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom du petit poisson qui vit en symbiose dans les anémones de mer ?",
+      "choices": [
+        "Le poisson-clown",
+        "Le poisson-chirurgien",
+        "Le labre nettoyeur",
+        "Le poisson-ange"
+      ],
+      "correct": 0,
+      "explication": "Un mucus le protège des cellules urticantes de l'anémone.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel mollusque marin produit la perle la plus recherchée ?",
+      "choices": [
+        "L'huître perlière",
+        "La moule",
+        "Le bénitier",
+        "L'ormeau"
+      ],
+      "correct": 0,
+      "explication": "Le bénitier géant peut aussi produire des perles, mais elles ne sont pas nacrées.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel est le nom de la fosse la plus profonde de l'océan Atlantique ?",
+      "choices": [
+        "La fosse de Porto Rico",
+        "La fosse des Sandwich du Sud",
+        "La fosse romanche",
+        "La fosse des Caïmans"
+      ],
+      "correct": 0,
+      "explication": "Elle atteint environ 8 400 m ; la fosse des Caïmans est la plus profonde de la mer des Caraïbes.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle île de l'océan Indien abrite environ 100 000 tortues géantes, dans un atoll classé à l'UNESCO ?",
+      "choices": [
+        "Aldabra",
+        "Rangiroa",
+        "Europa",
+        "Mayotte"
+      ],
+      "correct": 0,
+      "explication": "L'atoll d'Aldabra, aux Seychelles, est l'un des plus grands atolls coralliens surélevés du monde.",
+      "niveau": "difficile"
     }
   ]
 }
