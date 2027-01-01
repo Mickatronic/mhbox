@@ -1,0 +1,219 @@
+{
+  "name": "Shopping & services",
+  "icon": "🛍️",
+  "tags": [
+    "shopping",
+    "ambiance"
+  ],
+  "items": [
+    {
+      "fr": "Je regarde seulement, merci.",
+      "en": "I'm just looking, thanks.",
+      "traps": [
+        "I only watch, thanks.",
+        "I'm just watching, thanks.",
+        "I look only, thanks."
+      ],
+      "note": "« Just looking » (ou « just browsing ») : la phrase magique face au vendeur.",
+      "level": 1
+    },
+    {
+      "fr": "Vous l'avez en taille M ?",
+      "en": "Do you have this in a medium?",
+      "traps": [
+        "Do you have it in size M?",
+        "Have you it in M size?",
+        "Do you have this in middle?"
+      ],
+      "note": "On dit « in a small / medium / large ».",
+      "level": 2
+    },
+    {
+      "fr": "C'est trop petit.",
+      "en": "It's too small.",
+      "traps": [
+        "It's too much small.",
+        "It's very too small.",
+        "It's too little much."
+      ],
+      "note": "« Too + adjectif », sans « much ».",
+      "level": 1
+    },
+    {
+      "fr": "Où sont les cabines d'essayage ?",
+      "en": "Where are the fitting rooms?",
+      "traps": [
+        "Where are the trying cabins?",
+        "Where are the essay cabins?",
+        "Where are the changing cabins?"
+      ],
+      "note": "Cabine d'essayage = fitting room (UK) / dressing room (US).",
+      "level": 2
+    },
+    {
+      "fr": "Je peux me faire rembourser ?",
+      "en": "Can I get a refund?",
+      "traps": [
+        "Can I get reimbursed of it?",
+        "Can I make me refund?",
+        "Can I have a reimbursement back?"
+      ],
+      "note": "Un remboursement en magasin = a refund.",
+      "level": 2
+    },
+    {
+      "fr": "C'est en solde ?",
+      "en": "Is it on sale?",
+      "traps": [
+        "Is it in sold?",
+        "Is it in the sales?",
+        "Is it soldes?"
+      ],
+      "note": "« On sale » = en promotion / en solde.",
+      "level": 2
+    },
+    {
+      "fr": "Vous acceptez les cartes ?",
+      "en": "Do you take cards?",
+      "traps": [
+        "Do you accept the cards?",
+        "Do you take the cards bank?",
+        "Are you accepting cards?"
+      ],
+      "note": "« Do you take cards? » : la question courante en caisse.",
+      "level": 1
+    },
+    {
+      "fr": "Je voudrais faire un paquet-cadeau.",
+      "en": "Could you gift-wrap it?",
+      "traps": [
+        "I'd like to make a gift packet.",
+        "Could you pack it in gift?",
+        "I'd like a present package."
+      ],
+      "note": "Paquet-cadeau = gift-wrapping ; « Could you gift-wrap it? ».",
+      "level": 2
+    },
+    {
+      "fr": "La caisse, c'est où ?",
+      "en": "Where's the checkout?",
+      "traps": [
+        "Where's the box?",
+        "Where is the cash?",
+        "Where is the case?"
+      ],
+      "note": "La caisse = the checkout (ou « the till » au Royaume-Uni).",
+      "level": 2
+    },
+    {
+      "fr": "Vous avez un sac ?",
+      "en": "Could I have a bag?",
+      "traps": [
+        "Have you a sack?",
+        "Do you have a purse?",
+        "Do you got a bag?"
+      ],
+      "note": "« Purse » = porte-monnaie (UK) ou sac à main (US).",
+      "level": 1
+    },
+    {
+      "fr": "Ça me va bien ?",
+      "en": "Does it suit me?",
+      "traps": [
+        "Does it go me well?",
+        "Does it fit me good?",
+        "Is it going well to me?"
+      ],
+      "note": "« Suit » = aller bien (style) ; « fit » = être à la bonne taille.",
+      "level": 3
+    },
+    {
+      "fr": "Vous faites une réduction ?",
+      "en": "Can you give me a discount?",
+      "traps": [
+        "Do you make a reduction?",
+        "Can you do me a reducing?",
+        "Do you make a discount?"
+      ],
+      "note": "« Give (someone) a discount ».",
+      "level": 2
+    },
+    {
+      "fr": "C'est une bonne affaire !",
+      "en": "It's a bargain!",
+      "traps": [
+        "It's a good affair!",
+        "It's a good business!",
+        "It's a nice deal of affair!"
+      ],
+      "note": "« An affair » = une liaison… « A bargain / a good deal » = une bonne affaire.",
+      "level": 2
+    },
+    {
+      "fr": "Je cherche une pharmacie.",
+      "en": "I'm looking for a pharmacy.",
+      "traps": [
+        "I search a pharmacy.",
+        "I'm looking a drugstore.",
+        "I'm searching for a farmacy."
+      ],
+      "note": "« Look for » = chercher ; « search » s'emploie pour fouiller un lieu.",
+      "level": 1
+    },
+    {
+      "fr": "Je voudrais retirer de l'argent.",
+      "en": "I'd like to withdraw some money.",
+      "traps": [
+        "I'd like to retire some money.",
+        "I'd like to remove money.",
+        "I'd like to pull money."
+      ],
+      "note": "« Retire » = prendre sa retraite. Retirer de l'argent = withdraw.",
+      "level": 2
+    },
+    {
+      "fr": "Le magasin ouvre à quelle heure ?",
+      "en": "What time does the shop open?",
+      "traps": [
+        "At what hour opens the shop?",
+        "What time the shop opens?",
+        "What hour does the shop open?"
+      ],
+      "note": "« What time does … ? » : l'auxiliaire est obligatoire dans la question.",
+      "level": 1
+    },
+    {
+      "fr": "C'est fait à la main.",
+      "en": "It's handmade.",
+      "traps": [
+        "It's made at the hand.",
+        "It's done by hand made.",
+        "It's hand-done."
+      ],
+      "note": "« Handmade » = fait main.",
+      "level": 1
+    },
+    {
+      "fr": "Il est en rupture de stock.",
+      "en": "It's out of stock.",
+      "traps": [
+        "It's in stock rupture.",
+        "It's broken of stock.",
+        "It's off stock."
+      ],
+      "note": "« Out of stock » = épuisé.",
+      "level": 2
+    },
+    {
+      "fr": "J'ai perdu mon ticket de caisse.",
+      "en": "I've lost my receipt.",
+      "traps": [
+        "I've lost my cash ticket.",
+        "I lost my ticket of box.",
+        "I've lost my recipe."
+      ],
+      "note": "Ticket de caisse = receipt ; « recipe » = une recette de cuisine.",
+      "level": 2
+    }
+  ]
+}

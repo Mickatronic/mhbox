@@ -1,0 +1,312 @@
+{
+ "name": "Grandes villes du monde",
+ "icon": "🏙️",
+ "tags": [
+  "villes",
+  "monde"
+ ],
+ "view": [
+  -170,
+  -56,
+  190,
+  78
+ ],
+ "scale": 700,
+ "ask": "la ville",
+ "hintAt": "question",
+ "items": [
+  {
+   "name": "New York",
+   "lat": 40.7519,
+   "lon": -73.982,
+   "level": "facile",
+   "hint": "États-Unis"
+  },
+  {
+   "name": "Los Angeles",
+   "lat": 33.9919,
+   "lon": -118.1819,
+   "level": "facile",
+   "hint": "États-Unis"
+  },
+  {
+   "name": "Chicago",
+   "lat": 41.8319,
+   "lon": -87.752,
+   "level": "moyen",
+   "hint": "États-Unis"
+  },
+  {
+   "name": "San Francisco",
+   "lat": 37.7692,
+   "lon": -122.4172,
+   "level": "moyen",
+   "hint": "États-Unis"
+  },
+  {
+   "name": "Miami",
+   "lat": 25.7896,
+   "lon": -80.2261,
+   "level": "moyen",
+   "hint": "États-Unis"
+  },
+  {
+   "name": "Las Vegas",
+   "lat": 36.2119,
+   "lon": -115.222,
+   "level": "moyen",
+   "hint": "États-Unis"
+  },
+  {
+   "name": "La Nouvelle-Orléans",
+   "lat": 29.9969,
+   "lon": -90.0419,
+   "level": "difficile",
+   "hint": "États-Unis"
+  },
+  {
+   "name": "Seattle",
+   "lat": 47.5719,
+   "lon": -122.3419,
+   "level": "difficile",
+   "hint": "États-Unis"
+  },
+  {
+   "name": "Honolulu",
+   "lat": 21.3088,
+   "lon": -157.8599,
+   "level": "difficile",
+   "hint": "Hawaï (États-Unis)"
+  },
+  {
+   "name": "Montréal",
+   "lat": 45.5019,
+   "lon": -73.5852,
+   "level": "facile",
+   "hint": "Canada"
+  },
+  {
+   "name": "Toronto",
+   "lat": 43.7019,
+   "lon": -79.422,
+   "level": "moyen",
+   "hint": "Canada"
+  },
+  {
+   "name": "Vancouver",
+   "lat": 49.2754,
+   "lon": -123.1236,
+   "level": "moyen",
+   "hint": "Canada"
+  },
+  {
+   "name": "Québec",
+   "lat": 46.84,
+   "lon": -71.2456,
+   "level": "moyen",
+   "hint": "Canada"
+  },
+  {
+   "name": "Rio de Janeiro",
+   "lat": -22.9231,
+   "lon": -43.227,
+   "level": "facile",
+   "hint": "Brésil"
+  },
+  {
+   "name": "São Paulo",
+   "lat": -23.5567,
+   "lon": -46.627,
+   "level": "moyen",
+   "hint": "Brésil"
+  },
+  {
+   "name": "Barcelone",
+   "lat": 41.3852,
+   "lon": 2.1814,
+   "level": "facile",
+   "hint": "Espagne"
+  },
+  {
+   "name": "Milan",
+   "lat": 45.4719,
+   "lon": 9.2031,
+   "level": "moyen",
+   "hint": "Italie"
+  },
+  {
+   "name": "Venise",
+   "lat": 45.4387,
+   "lon": 12.335,
+   "level": "moyen",
+   "hint": "Italie"
+  },
+  {
+   "name": "Munich",
+   "lat": 48.1319,
+   "lon": 11.573,
+   "level": "moyen",
+   "hint": "Allemagne"
+  },
+  {
+   "name": "Saint-Pétersbourg",
+   "lat": 59.941,
+   "lon": 30.3141,
+   "level": "moyen",
+   "hint": "Russie"
+  },
+  {
+   "name": "Istanbul",
+   "lat": 41.1069,
+   "lon": 29.0081,
+   "level": "facile",
+   "hint": "Turquie"
+  },
+  {
+   "name": "Genève",
+   "lat": 46.21,
+   "lon": 6.14,
+   "level": "moyen",
+   "hint": "Suisse"
+  },
+  {
+   "name": "Marrakech",
+   "lat": 31.6319,
+   "lon": -8.0019,
+   "level": "moyen",
+   "hint": "Maroc"
+  },
+  {
+   "name": "Casablanca",
+   "lat": 33.6019,
+   "lon": -7.6183,
+   "level": "moyen",
+   "hint": "Maroc"
+  },
+  {
+   "name": "Le Cap",
+   "lat": -33.9181,
+   "lon": 18.433,
+   "level": "moyen",
+   "hint": "Afrique du Sud"
+  },
+  {
+   "name": "Lagos",
+   "lat": 6.4452,
+   "lon": 3.3896,
+   "level": "difficile",
+   "hint": "Nigeria"
+  },
+  {
+   "name": "Alexandrie",
+   "lat": 31.202,
+   "lon": 29.948,
+   "level": "difficile",
+   "hint": "Égypte"
+  },
+  {
+   "name": "Dubaï",
+   "lat": 25.2319,
+   "lon": 55.278,
+   "level": "facile",
+   "hint": "Émirats arabes unis"
+  },
+  {
+   "name": "Jérusalem",
+   "lat": 31.7784,
+   "lon": 35.2066,
+   "level": "moyen"
+  },
+  {
+   "name": "Bombay",
+   "lat": 19.0189,
+   "lon": 72.855,
+   "level": "moyen",
+   "hint": "Inde"
+  },
+  {
+   "name": "Calcutta",
+   "lat": 22.4969,
+   "lon": 88.3227,
+   "level": "difficile",
+   "hint": "Inde"
+  },
+  {
+   "name": "Shanghai",
+   "lat": 31.2184,
+   "lon": 121.4346,
+   "level": "moyen",
+   "hint": "Chine"
+  },
+  {
+   "name": "Hong Kong",
+   "lat": 22.3069,
+   "lon": 114.1831,
+   "level": "moyen",
+   "hint": "Chine"
+  },
+  {
+   "name": "Osaka",
+   "lat": 34.752,
+   "lon": 135.4582,
+   "level": "difficile",
+   "hint": "Japon"
+  },
+  {
+   "name": "Kyoto",
+   "lat": 35.0319,
+   "lon": 135.7481,
+   "level": "difficile",
+   "hint": "Japon"
+  },
+  {
+   "name": "Sydney",
+   "lat": -33.9181,
+   "lon": 151.1832,
+   "level": "facile",
+   "hint": "Australie"
+  },
+  {
+   "name": "Melbourne",
+   "lat": -37.8181,
+   "lon": 144.9731,
+   "level": "moyen",
+   "hint": "Australie"
+  },
+  {
+   "name": "Perth",
+   "lat": -31.9531,
+   "lon": 115.8381,
+   "level": "difficile",
+   "hint": "Australie"
+  },
+  {
+   "name": "Auckland",
+   "lat": -36.8481,
+   "lon": 174.763,
+   "level": "difficile",
+   "hint": "Nouvelle-Zélande"
+  },
+  {
+   "name": "Ho Chi Minh-Ville",
+   "lat": 10.782,
+   "lon": 106.6931,
+   "level": "difficile",
+   "hint": "Viêt Nam"
+  },
+  {
+   "name": "Bali (Denpasar)",
+   "lat": -8.65,
+   "lon": 115.22,
+   "level": "difficile",
+   "hint": "Indonésie"
+  },
+  {
+   "name": "Anchorage",
+   "lat": 61.22,
+   "lon": -149.9002,
+   "level": "difficile",
+   "hint": "Alaska (États-Unis)"
+  }
+ ]
+}

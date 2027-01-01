@@ -1,0 +1,231 @@
+{
+  "name": "Santé & imprévus",
+  "icon": "🏥",
+  "tags": [
+    "santé",
+    "voyage",
+    "ambiance"
+  ],
+  "items": [
+    {
+      "fr": "J'ai besoin d'un médecin.",
+      "en": "I need a doctor.",
+      "traps": [
+        "I need of a doctor.",
+        "I have need a medicine.",
+        "I need a medic of."
+      ],
+      "note": "« Need » est transitif direct ; « medicine » = un médicament ou la médecine.",
+      "level": 1
+    },
+    {
+      "fr": "Appelez une ambulance !",
+      "en": "Call an ambulance!",
+      "traps": [
+        "Call a ambulance!",
+        "Phone at an ambulance!",
+        "Call to an ambulance!"
+      ],
+      "note": "« An » devant un son voyelle ; « call » sans préposition.",
+      "level": 1
+    },
+    {
+      "fr": "J'ai mal au ventre.",
+      "en": "I have a stomach ache.",
+      "traps": [
+        "I have bad at the belly.",
+        "I have pain of belly.",
+        "My belly makes me bad."
+      ],
+      "note": "« Stomach ache » (ou « tummy ache » pour les enfants).",
+      "level": 1
+    },
+    {
+      "fr": "J'ai de la fièvre.",
+      "en": "I have a temperature.",
+      "traps": [
+        "I have some fever of it.",
+        "I have a fiver.",
+        "I make fever."
+      ],
+      "note": "« Have a temperature » (UK) ou « have a fever ». « A fiver » = un billet de 5 £.",
+      "level": 2
+    },
+    {
+      "fr": "Je suis tombé et je me suis tordu la cheville.",
+      "en": "I fell and sprained my ankle.",
+      "traps": [
+        "I felt and twisted my ankle.",
+        "I fell and tortured my ankle.",
+        "I fell down and I twisted me the ankle."
+      ],
+      "note": "« Fell » (tomber) ≠ « felt » (sentir). Se fouler = sprain.",
+      "level": 2
+    },
+    {
+      "fr": "Vous avez quelque chose contre le mal de tête ?",
+      "en": "Do you have anything for a headache?",
+      "traps": [
+        "Do you have something against the head pain?",
+        "Have you something against headache?",
+        "Do you have anything to the head bad?"
+      ],
+      "note": "En anglais, un remède est « for » une douleur (pas « against »).",
+      "level": 2
+    },
+    {
+      "fr": "Je suis enceinte.",
+      "en": "I'm pregnant.",
+      "traps": [
+        "I'm enceinte.",
+        "I'm pregnated.",
+        "I'm expecting of a baby."
+      ],
+      "note": "« Pregnant » ; « I'm expecting » est aussi possible, mais sans « of ».",
+      "level": 1
+    },
+    {
+      "fr": "Je suis diabétique.",
+      "en": "I'm diabetic.",
+      "traps": [
+        "I'm diabetes.",
+        "I'm a diabetical.",
+        "I have diabetic."
+      ],
+      "note": "« I'm diabetic » ou « I have diabetes ».",
+      "level": 2
+    },
+    {
+      "fr": "J'ai perdu mon passeport.",
+      "en": "I've lost my passport.",
+      "traps": [
+        "I've lost my pass.",
+        "I have perdu my passport.",
+        "I lost me my passport."
+      ],
+      "note": "Present perfect : la perte a une conséquence maintenant.",
+      "level": 1
+    },
+    {
+      "fr": "On m'a volé mon portefeuille.",
+      "en": "My wallet has been stolen.",
+      "traps": [
+        "Someone has robbed my wallet.",
+        "My wallet has been robbed.",
+        "I have been stolen my wallet."
+      ],
+      "note": "On « steal » un objet ; on « rob » une personne ou un lieu.",
+      "level": 3
+    },
+    {
+      "fr": "Où est le commissariat le plus proche ?",
+      "en": "Where's the nearest police station?",
+      "traps": [
+        "Where's the closest commissariat?",
+        "Where is the most near police office?",
+        "Where's the nearer police station?"
+      ],
+      "note": "Superlatif : « the nearest ». Commissariat = police station.",
+      "level": 2
+    },
+    {
+      "fr": "C'est une urgence.",
+      "en": "It's an emergency.",
+      "traps": [
+        "It's an urgency.",
+        "It's an urgence.",
+        "It's a emergency."
+      ],
+      "note": "Une urgence = an emergency (« urgency » = le caractère urgent).",
+      "level": 2
+    },
+    {
+      "fr": "Je me sens mal.",
+      "en": "I don't feel well.",
+      "traps": [
+        "I feel me bad.",
+        "I sense myself bad.",
+        "I'm feeling evil."
+      ],
+      "note": "« I don't feel well » ou « I feel sick » (nausée).",
+      "level": 1
+    },
+    {
+      "fr": "Il s'est évanoui.",
+      "en": "He passed out.",
+      "traps": [
+        "He vanished.",
+        "He evanesced.",
+        "He passed away."
+      ],
+      "note": "« Pass out » = s'évanouir. « Pass away » = mourir ! « Vanish » = disparaître.",
+      "level": 3
+    },
+    {
+      "fr": "J'ai une ordonnance.",
+      "en": "I have a prescription.",
+      "traps": [
+        "I have an ordinance.",
+        "I have an order of doctor.",
+        "I have a subscription."
+      ],
+      "note": "Ordonnance médicale = prescription ; « ordinance » = un arrêté.",
+      "level": 2
+    },
+    {
+      "fr": "Ma valise n'est pas arrivée.",
+      "en": "My suitcase didn't arrive.",
+      "traps": [
+        "My valise is not arrived.",
+        "My luggages didn't come.",
+        "My suitcase is not arrived."
+      ],
+      "note": "« Arrive » se conjugue avec « did » au prétérit ; « luggage » est indénombrable.",
+      "level": 2
+    },
+    {
+      "fr": "La batterie de mon téléphone est à plat.",
+      "en": "My phone's dead.",
+      "traps": [
+        "My phone's battery is flat of.",
+        "My telephone is at flat.",
+        "My phone is empty of battery."
+      ],
+      "note": "« My phone's dead » ou « my battery's dead / flat ».",
+      "level": 2
+    },
+    {
+      "fr": "Je suis en panne.",
+      "en": "My car's broken down.",
+      "traps": [
+        "I'm in breakdown.",
+        "I'm broken.",
+        "I'm in panne."
+      ],
+      "note": "« I'm broken down » ferait penser à une dépression ; on parle de la voiture.",
+      "level": 3
+    },
+    {
+      "fr": "J'ai raté ma correspondance.",
+      "en": "I missed my connection.",
+      "traps": [
+        "I missed my correspondence.",
+        "I failed my connection.",
+        "I lost my correspondence."
+      ],
+      "note": "Correspondance (transport) = connection ; « correspondence » = du courrier.",
+      "level": 2
+    },
+    {
+      "fr": "Pouvez-vous m'aider, s'il vous plaît ?",
+      "en": "Could you help me, please?",
+      "traps": [
+        "Can you help to me, please?",
+        "Could you aid me, please?",
+        "Can you helping me, please?"
+      ],
+      "note": "« Help someone » sans préposition.",
+      "level": 1
+    }
+  ]
+}

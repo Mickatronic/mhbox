@@ -1,0 +1,231 @@
+{
+  "name": "Au bar & en soirée",
+  "icon": "🍻",
+  "tags": [
+    "bar",
+    "soirée",
+    "ambiance"
+  ],
+  "items": [
+    {
+      "fr": "Je t'offre un verre ?",
+      "en": "Can I buy you a drink?",
+      "traps": [
+        "Can I offer you a glass?",
+        "I offer you a drink?",
+        "Can I pay you a glass?"
+      ],
+      "note": "« Buy someone a drink » = offrir un verre. « A glass » désigne le récipient.",
+      "level": 1
+    },
+    {
+      "fr": "C'est ma tournée !",
+      "en": "This round's on me!",
+      "traps": [
+        "It's my tour!",
+        "It's my turn to pay the tour!",
+        "This tour is for me!"
+      ],
+      "note": "Une tournée = a round. « It's on me » = c'est pour moi.",
+      "level": 2
+    },
+    {
+      "fr": "Une pinte de blonde, s'il vous plaît.",
+      "en": "A pint of lager, please.",
+      "traps": [
+        "A pint of blonde, please.",
+        "A pint of blond beer, please.",
+        "One pinte of lager, please."
+      ],
+      "note": "Au Royaume-Uni, la bière blonde = lager.",
+      "level": 2
+    },
+    {
+      "fr": "On se fait une soirée ?",
+      "en": "Shall we go out tonight?",
+      "traps": [
+        "Do we make us an evening?",
+        "Shall we do a soirée?",
+        "Are we making a night?"
+      ],
+      "note": "« Go out » = sortir. Et « soirée » en anglais évoque une réception chic.",
+      "level": 2
+    },
+    {
+      "fr": "Il a un peu trop bu.",
+      "en": "He's had a bit too much to drink.",
+      "traps": [
+        "He drank a little too much of it.",
+        "He has drunk a few too much.",
+        "He is a little too drunk of drinks."
+      ],
+      "note": "« He's had too much (to drink) » est l'expression courante.",
+      "level": 2
+    },
+    {
+      "fr": "J'ai la gueule de bois.",
+      "en": "I'm hungover.",
+      "traps": [
+        "I have a wooden face.",
+        "I have the wood mouth.",
+        "I'm hangovered."
+      ],
+      "note": "La gueule de bois = a hangover ; être dans cet état = to be hungover.",
+      "level": 2
+    },
+    {
+      "fr": "Cul sec !",
+      "en": "Down in one!",
+      "traps": [
+        "Dry bottom!",
+        "Dry ass!",
+        "Empty glass fast!"
+      ],
+      "note": "« Down in one! » = d'un trait. « Bottoms up! » s'emploie plutôt pour trinquer.",
+      "level": 3
+    },
+    {
+      "fr": "Qu'est-ce que tu bois ?",
+      "en": "What are you drinking?",
+      "traps": [
+        "What do you drink?",
+        "What is it you drinking?",
+        "What you are drinking?"
+      ],
+      "note": "Présent en -ing pour ce qu'on boit maintenant ; « What do you drink? » = tes habitudes.",
+      "level": 2
+    },
+    {
+      "fr": "La même chose, s'il vous plaît.",
+      "en": "Same again, please.",
+      "traps": [
+        "The same thing again, please you.",
+        "Same of him, please.",
+        "Idem, please."
+      ],
+      "note": "« Same again » = la même chose (encore une).",
+      "level": 2
+    },
+    {
+      "fr": "On ferme, dernière commande !",
+      "en": "Last orders!",
+      "traps": [
+        "Last commands!",
+        "We close, last command!",
+        "Final order, closing!"
+      ],
+      "note": "Au pub britannique : « Last orders (please)! »",
+      "level": 2
+    },
+    {
+      "fr": "Je passe te prendre à 20 h.",
+      "en": "I'll pick you up at 8.",
+      "traps": [
+        "I'll pass to take you at 8.",
+        "I'll take you at 8 pm passing.",
+        "I pass you at 8."
+      ],
+      "note": "« Pick someone up » = passer prendre quelqu'un.",
+      "level": 2
+    },
+    {
+      "fr": "Ça te dit de venir ?",
+      "en": "Do you fancy coming?",
+      "traps": [
+        "Does it tell you to come?",
+        "Does it say you to come?",
+        "It says you to come?"
+      ],
+      "note": "« Do you fancy + -ing ? » (UK) ou « Do you feel like coming? ».",
+      "level": 2
+    },
+    {
+      "fr": "On s'éclate !",
+      "en": "We're having a blast!",
+      "traps": [
+        "We're exploding!",
+        "We're bursting ourselves!",
+        "We're making a big bang!"
+      ],
+      "note": "« Have a blast » = s'amuser comme des fous.",
+      "level": 3
+    },
+    {
+      "fr": "C'est l'anniversaire de Léa, on lui fait une surprise.",
+      "en": "It's Léa's birthday, we're throwing her a surprise party.",
+      "traps": [
+        "It's Léa's anniversary, we make her a surprise.",
+        "It's the birthday of Léa, we do her a surprise.",
+        "It's Léa's anniversary, we're doing a surprise."
+      ],
+      "note": "Anniversaire de naissance = birthday ; « anniversary » = anniversaire d'un événement (mariage…).",
+      "level": 2
+    },
+    {
+      "fr": "Je suis crevé, je rentre.",
+      "en": "I'm knackered, I'm heading home.",
+      "traps": [
+        "I'm punctured, I return.",
+        "I'm burst, I go back in.",
+        "I'm dead tired, I enter."
+      ],
+      "note": "« Knackered » (UK familier) = crevé ; « head home » = rentrer.",
+      "level": 3
+    },
+    {
+      "fr": "Tu danses ?",
+      "en": "Do you want to dance?",
+      "traps": [
+        "You dance?",
+        "Are you dancing me?",
+        "Do you dancing?"
+      ],
+      "note": "La question se pose avec « do » : « Do you want to dance? » (ou « Fancy a dance? »).",
+      "level": 1
+    },
+    {
+      "fr": "À la tienne !",
+      "en": "Cheers!",
+      "traps": [
+        "To yours!",
+        "At yours!",
+        "To your health of you!"
+      ],
+      "note": "« Cheers! » : santé, à la tienne… et aussi « merci » en anglais britannique.",
+      "level": 1
+    },
+    {
+      "fr": "On partage un taxi ?",
+      "en": "Shall we share a cab?",
+      "traps": [
+        "Do we divide a taxi?",
+        "We split a taxi ourselves?",
+        "Shall we part a cab?"
+      ],
+      "note": "« Share a cab / a taxi » ; « Shall we… ? » pour proposer.",
+      "level": 1
+    },
+    {
+      "fr": "Il y a une super ambiance ici.",
+      "en": "There's a great vibe here.",
+      "traps": [
+        "There's a super ambiance here.",
+        "It has a great atmosphere here.",
+        "There's a super mood here."
+      ],
+      "note": "« Vibe » ou « atmosphere ». « Super » comme adjectif sonne très français.",
+      "level": 2
+    },
+    {
+      "fr": "C'est un pote de la fac.",
+      "en": "He's a mate from uni.",
+      "traps": [
+        "He's a pote from the fac.",
+        "He's a buddy of the faculty.",
+        "He's a mate from the faculty."
+      ],
+      "note": "« Mate » (UK) = pote ; « uni » = la fac. « Faculty » = le corps enseignant.",
+      "level": 3
+    }
+  ]
+}

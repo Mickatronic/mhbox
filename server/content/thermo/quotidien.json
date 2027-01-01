@@ -1,0 +1,99 @@
+{
+  "name": "Petits plaisirs du quotidien",
+  "icon": "☀️",
+  "tags": [
+    "quotidien"
+  ],
+  "questions": [
+    {
+      "q": "Éclater du papier bulle ?",
+      "low": "Aucun intérêt",
+      "high": "Bonheur absolu"
+    },
+    {
+      "q": "L'odeur de l'essence ?",
+      "low": "Horrible",
+      "high": "J'adore"
+    },
+    {
+      "q": "Se glisser dans des draps propres ?",
+      "low": "Bof",
+      "high": "Meilleur moment de la semaine"
+    },
+    {
+      "q": "La pluie qui tape sur le toit ?",
+      "low": "Déprimant",
+      "high": "Apaisant"
+    },
+    {
+      "q": "Faire les soldes ?",
+      "low": "Cauchemar",
+      "high": "Sport favori"
+    },
+    {
+      "q": "Le bruit de la craie sur un tableau ?",
+      "low": "Insupportable",
+      "high": "Aucun problème"
+    },
+    {
+      "q": "Les longues siestes le dimanche ?",
+      "low": "Perte de temps",
+      "high": "Sacré"
+    },
+    {
+      "q": "Faire la queue ?",
+      "low": "Torture",
+      "high": "Ça ne me dérange pas"
+    },
+    {
+      "q": "Les jeux de mots nuls ?",
+      "low": "Par pitié",
+      "high": "Mon humour préféré"
+    },
+    {
+      "q": "Prendre le métro à l'heure de pointe ?",
+      "low": "L'enfer",
+      "high": "Ça passe"
+    },
+    {
+      "q": "Décrocher quand un numéro inconnu appelle ?",
+      "low": "Jamais",
+      "high": "Toujours"
+    },
+    {
+      "q": "Le silence total ?",
+      "low": "Angoissant",
+      "high": "Le paradis"
+    },
+    {
+      "q": "Les parcs d'attractions ?",
+      "low": "Vomi assuré",
+      "high": "Sensations fortes !"
+    },
+    {
+      "q": "Le lundi matin ?",
+      "low": "Le pire",
+      "high": "Plein d'énergie"
+    },
+    {
+      "q": "Regarder la même série pour la 5e fois ?",
+      "low": "Ennuyeux",
+      "high": "Réconfortant"
+    },
+    {
+      "q": "Recevoir un appel plutôt qu'un message ?",
+      "low": "Stress",
+      "high": "Bien plus sympa"
+    },
+    {
+      "q": "Les animaux déguisés ?",
+      "low": "Pauvres bêtes",
+      "high": "Trop mignon"
+    },
+    {
+      "q": "Une journée entière sans écran ?",
+      "low": "Impossible",
+      "high": "Avec plaisir"
+    }
+  ]
+}

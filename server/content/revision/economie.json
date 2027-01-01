@@ -1,0 +1,215 @@
+{
+  "name": "Théories économiques",
+  "icon": "📈",
+  "tags": [
+    "économie",
+    "révisions"
+  ],
+  "cards": [
+    {
+      "concept": "La main invisible",
+      "idea": "En recherchant son intérêt personnel, chacun contribue sans le vouloir à l'intérêt général, par le jeu du marché.",
+      "level": 1,
+      "author": "Adam Smith",
+      "year": "1776"
+    },
+    {
+      "concept": "La division du travail",
+      "idea": "La spécialisation des tâches augmente fortement la productivité.",
+      "level": 1,
+      "author": "Adam Smith",
+      "year": "1776",
+      "example": "La manufacture d'épingles, où chaque ouvrier ne fait qu'une étape."
+    },
+    {
+      "concept": "L'avantage absolu",
+      "idea": "Chaque pays doit se spécialiser dans les productions où il est le plus efficace que les autres.",
+      "level": 2,
+      "author": "Adam Smith",
+      "year": "1776"
+    },
+    {
+      "concept": "Les avantages comparatifs",
+      "idea": "Un pays a intérêt à se spécialiser là où il est relativement le plus efficace, même s'il n'a aucun avantage absolu.",
+      "level": 2,
+      "author": "David Ricardo",
+      "year": "1817",
+      "example": "L'exemple du vin portugais et du drap anglais."
+    },
+    {
+      "concept": "La loi des débouchés",
+      "idea": "L'offre crée sa propre demande : les produits s'échangent contre des produits, donc pas de surproduction générale durable.",
+      "level": 2,
+      "author": "Jean-Baptiste Say",
+      "year": "1803"
+    },
+    {
+      "concept": "Le principe de population",
+      "idea": "La population croît plus vite (géométriquement) que les ressources (arithmétiquement), d'où le risque de famine.",
+      "level": 2,
+      "author": "Thomas Malthus",
+      "year": "1798"
+    },
+    {
+      "concept": "La plus-value et l'exploitation",
+      "idea": "Le profit du capitaliste provient du surtravail non payé des ouvriers.",
+      "level": 2,
+      "author": "Karl Marx",
+      "year": "1867"
+    },
+    {
+      "concept": "La destruction créatrice",
+      "idea": "Les innovations portées par l'entrepreneur détruisent les activités anciennes et en créent de nouvelles : c'est le moteur du capitalisme.",
+      "level": 1,
+      "author": "Joseph Schumpeter",
+      "year": "1942",
+      "example": "Le smartphone qui fait disparaître l'appareil photo compact."
+    },
+    {
+      "concept": "La demande effective et la relance",
+      "idea": "Le niveau d'emploi dépend de la demande anticipée ; en cas de chômage involontaire, l'État doit relancer l'activité.",
+      "level": 1,
+      "author": "John Maynard Keynes",
+      "year": "1936"
+    },
+    {
+      "concept": "Le multiplicateur d'investissement",
+      "idea": "Une dépense initiale (par exemple un investissement public) fait augmenter le revenu national plus que proportionnellement.",
+      "level": 3,
+      "author": "John Maynard Keynes",
+      "year": "1936"
+    },
+    {
+      "concept": "Le monétarisme",
+      "idea": "« L'inflation est toujours et partout un phénomène monétaire » : la masse monétaire doit croître à un rythme stable.",
+      "level": 2,
+      "author": "Milton Friedman",
+      "year": "1968"
+    },
+    {
+      "concept": "Le taux de chômage naturel",
+      "idea": "À long terme, il n'y a pas d'arbitrage entre inflation et chômage : relancer ne fait que créer de l'inflation.",
+      "level": 3,
+      "author": "Milton Friedman",
+      "year": "1968"
+    },
+    {
+      "concept": "La courbe de Phillips",
+      "idea": "Relation inverse observée entre le taux de chômage et la hausse des salaires (puis de l'inflation).",
+      "level": 2,
+      "author": "Alban W. Phillips",
+      "year": "1958"
+    },
+    {
+      "concept": "La courbe de Laffer",
+      "idea": "Au-delà d'un certain taux, l'impôt décourage l'activité et rapporte moins : « trop d'impôt tue l'impôt ».",
+      "level": 1,
+      "author": "Arthur Laffer",
+      "year": "1974"
+    },
+    {
+      "concept": "La nature de la firme et les coûts de transaction",
+      "idea": "L'entreprise existe parce que recourir au marché a un coût ; on internalise une activité quand c'est moins cher que de l'acheter.",
+      "level": 2,
+      "author": "Ronald Coase",
+      "year": "1937"
+    },
+    {
+      "concept": "Le choix entre marché et hiérarchie",
+      "idea": "Faire ou faire faire dépend de la spécificité des actifs, de l'incertitude et de la fréquence des transactions (avec rationalité limitée et opportunisme).",
+      "level": 3,
+      "author": "Oliver Williamson",
+      "year": "1975"
+    },
+    {
+      "concept": "L'asymétrie d'information (le marché des « tacots »)",
+      "idea": "Quand le vendeur en sait plus que l'acheteur, les mauvais produits chassent les bons : c'est la sélection adverse.",
+      "level": 2,
+      "author": "George Akerlof",
+      "year": "1970",
+      "example": "Le marché des voitures d'occasion."
+    },
+    {
+      "concept": "La théorie de l'agence",
+      "idea": "Le mandant (actionnaire) délègue au mandataire (dirigeant) dont les intérêts diffèrent, ce qui crée des coûts d'agence (contrôle, incitations).",
+      "level": 2,
+      "author": "Michael Jensen et William Meckling",
+      "year": "1976",
+      "example": "Les stock-options pour aligner dirigeants et actionnaires."
+    },
+    {
+      "concept": "La théorie des jeux",
+      "idea": "Étude mathématique des décisions stratégiques quand le résultat dépend aussi des choix des autres.",
+      "level": 2,
+      "author": "John von Neumann et Oskar Morgenstern",
+      "year": "1944"
+    },
+    {
+      "concept": "L'équilibre de Nash",
+      "idea": "Situation où aucun joueur n'a intérêt à changer seul de stratégie.",
+      "level": 2,
+      "author": "John Nash",
+      "year": "1950",
+      "example": "Le dilemme du prisonnier : les deux avouent."
+    },
+    {
+      "concept": "La tragédie des biens communs",
+      "idea": "Une ressource commune en libre accès finit surexploitée, car chacun a intérêt à en prendre davantage.",
+      "level": 2,
+      "author": "Garrett Hardin",
+      "year": "1968",
+      "example": "La surpêche dans les eaux internationales."
+    },
+    {
+      "concept": "La consommation ostentatoire",
+      "idea": "On consomme aussi pour afficher son statut social ; la demande d'un bien de luxe peut augmenter avec son prix.",
+      "level": 2,
+      "author": "Thorstein Veblen",
+      "year": "1899",
+      "example": "Une montre de luxe achetée pour être vue."
+    },
+    {
+      "concept": "Les cycles longs",
+      "idea": "L'économie connaît des cycles longs d'environ 50 ans, liés aux grandes vagues d'innovation.",
+      "level": 3,
+      "author": "Nikolaï Kondratiev",
+      "year": "1926"
+    },
+    {
+      "concept": "La loi de Gresham",
+      "idea": "« La mauvaise monnaie chasse la bonne » : on garde les pièces de bonne qualité et on dépense les autres.",
+      "level": 3,
+      "author": "Thomas Gresham",
+      "year": "XVIe siècle"
+    },
+    {
+      "concept": "Le modèle de croissance de Solow",
+      "idea": "À long terme, la croissance vient du progrès technique (exogène), car l'accumulation du capital a des rendements décroissants.",
+      "level": 3,
+      "author": "Robert Solow",
+      "year": "1956"
+    },
+    {
+      "concept": "La croissance endogène",
+      "idea": "La croissance s'auto-entretient grâce à l'innovation, au capital humain et aux connaissances, qui profitent à tous.",
+      "level": 3,
+      "author": "Paul Romer",
+      "year": "1990"
+    },
+    {
+      "concept": "L'ordre spontané et la critique de la planification",
+      "idea": "Les prix transmettent une information qu'aucun planificateur ne peut centraliser ; la planification menace les libertés.",
+      "level": 3,
+      "author": "Friedrich Hayek",
+      "year": "1944"
+    },
+    {
+      "concept": "La loi de Pareto (80/20)",
+      "idea": "Une minorité des causes produit la majorité des effets (environ 20 % / 80 %).",
+      "level": 1,
+      "author": "Vilfredo Pareto",
+      "year": "1896",
+      "example": "20 % des clients font 80 % du chiffre d'affaires."
+    }
+  ]
+}

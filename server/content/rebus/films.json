@@ -1,0 +1,290 @@
+{
+  "name": "Films",
+  "icon": "🎬",
+  "hint": "Un film",
+  "items": [
+    {
+      "emoji": "🦁👑",
+      "answer": "Le Roi lion",
+      "level": 1
+    },
+    {
+      "emoji": "🚢🧊💔",
+      "answer": "Titanic",
+      "level": 1
+    },
+    {
+      "emoji": "🦈🏖️😱",
+      "answer": "Les Dents de la mer",
+      "level": 2,
+      "alts": [
+        "Jaws"
+      ]
+    },
+    {
+      "emoji": "👽📞🏠",
+      "answer": "E.T. l'extra-terrestre",
+      "level": 1,
+      "alts": [
+        "E.T.",
+        "ET"
+      ]
+    },
+    {
+      "emoji": "🦖🏝️🚙",
+      "answer": "Jurassic Park",
+      "level": 1
+    },
+    {
+      "emoji": "🕷️🧑",
+      "answer": "Spider-Man",
+      "level": 1,
+      "alts": [
+        "Spiderman"
+      ]
+    },
+    {
+      "emoji": "🧙💍🌋",
+      "answer": "Le Seigneur des anneaux",
+      "level": 1
+    },
+    {
+      "emoji": "⚡👓🧙",
+      "answer": "Harry Potter",
+      "level": 1
+    },
+    {
+      "emoji": "🐀👨‍🍳🍲",
+      "answer": "Ratatouille",
+      "level": 1
+    },
+    {
+      "emoji": "🐠🔍🌊",
+      "answer": "Le Monde de Nemo",
+      "level": 1,
+      "alts": [
+        "Nemo"
+      ]
+    },
+    {
+      "emoji": "🎈🏠👴",
+      "answer": "Là-haut",
+      "level": 2,
+      "alts": [
+        "La haut",
+        "Up"
+      ]
+    },
+    {
+      "emoji": "❄️👸⛄",
+      "answer": "La Reine des neiges",
+      "level": 1,
+      "alts": [
+        "Frozen"
+      ]
+    },
+    {
+      "emoji": "👻🚫🔫",
+      "answer": "SOS Fantômes",
+      "level": 2,
+      "alts": [
+        "Ghostbusters"
+      ]
+    },
+    {
+      "emoji": "🍫🏭🎫",
+      "answer": "Charlie et la Chocolaterie",
+      "level": 1
+    },
+    {
+      "emoji": "🦍🏙️✈️",
+      "answer": "King Kong",
+      "level": 1
+    },
+    {
+      "emoji": "⏰🚗⚡",
+      "answer": "Retour vers le futur",
+      "level": 2,
+      "alts": [
+        "Back to the Future"
+      ]
+    },
+    {
+      "emoji": "🤖❤️🌱",
+      "answer": "WALL-E",
+      "level": 2,
+      "alts": [
+        "Wall E",
+        "Walle"
+      ]
+    },
+    {
+      "emoji": "🧸🤠🚀",
+      "answer": "Toy Story",
+      "level": 1
+    },
+    {
+      "emoji": "🐼🥋",
+      "answer": "Kung Fu Panda",
+      "level": 1
+    },
+    {
+      "emoji": "🌌⚔️🤖",
+      "answer": "Star Wars",
+      "level": 1,
+      "alts": [
+        "La Guerre des étoiles"
+      ]
+    },
+    {
+      "emoji": "🏴‍☠️🌊💀",
+      "answer": "Pirates des Caraïbes",
+      "level": 1
+    },
+    {
+      "emoji": "🎩🐇🃏",
+      "answer": "Alice au pays des merveilles",
+      "level": 2,
+      "alts": [
+        "Alice"
+      ]
+    },
+    {
+      "emoji": "🍝🐶❤️",
+      "answer": "La Belle et le Clochard",
+      "level": 2
+    },
+    {
+      "emoji": "🐘👂✈️",
+      "answer": "Dumbo",
+      "level": 2
+    },
+    {
+      "emoji": "🚀🌽🕳️",
+      "answer": "Interstellar",
+      "level": 3
+    },
+    {
+      "emoji": "💊🐇🕶️",
+      "answer": "Matrix",
+      "level": 3,
+      "alts": [
+        "The Matrix"
+      ]
+    },
+    {
+      "emoji": "🧠😀😢😡",
+      "answer": "Vice-Versa",
+      "level": 2,
+      "alts": [
+        "Vice Versa",
+        "Inside Out"
+      ]
+    },
+    {
+      "emoji": "🦇🃏🌃",
+      "answer": "Batman",
+      "level": 2,
+      "alts": [
+        "The Dark Knight"
+      ]
+    },
+    {
+      "emoji": "👠🕛🎃",
+      "answer": "Cendrillon",
+      "level": 1
+    },
+    {
+      "emoji": "🍎💤👸",
+      "answer": "Blanche-Neige",
+      "level": 1,
+      "alts": [
+        "Blanche Neige"
+      ]
+    },
+    {
+      "emoji": "🧞🪔🐒",
+      "answer": "Aladdin",
+      "level": 1
+    },
+    {
+      "emoji": "🐻🍯🎈",
+      "answer": "Winnie l'ourson",
+      "level": 1
+    },
+    {
+      "emoji": "🏹👧🔥",
+      "answer": "Hunger Games",
+      "level": 3
+    },
+    {
+      "emoji": "🏃🍫🪶",
+      "answer": "Forrest Gump",
+      "level": 3
+    },
+    {
+      "emoji": "🦸🔨🛡️",
+      "answer": "Avengers",
+      "level": 2,
+      "alts": [
+        "The Avengers"
+      ]
+    },
+    {
+      "emoji": "🌪️👠🦁",
+      "answer": "Le Magicien d'Oz",
+      "level": 3
+    },
+    {
+      "emoji": "🛡️🐗💪",
+      "answer": "Astérix et Obélix",
+      "level": 2,
+      "alts": [
+        "Astérix",
+        "Asterix"
+      ]
+    },
+    {
+      "emoji": "🏰⏳🚗",
+      "answer": "Les Visiteurs",
+      "level": 3
+    },
+    {
+      "emoji": "👨‍🦽🤝🕺",
+      "answer": "Intouchables",
+      "level": 3
+    },
+    {
+      "emoji": "🚕💨🏎️",
+      "answer": "Taxi",
+      "level": 2
+    },
+    {
+      "emoji": "🐟🐟👨‍👦🐢",
+      "answer": "Le Monde de Dory",
+      "level": 3,
+      "alts": [
+        "Dory"
+      ]
+    },
+    {
+      "emoji": "🦕🐒🧊",
+      "answer": "L'Âge de glace",
+      "level": 2,
+      "alts": [
+        "L'age de glace",
+        "Ice Age"
+      ]
+    },
+    {
+      "emoji": "👹💚🫏",
+      "answer": "Shrek",
+      "level": 1
+    },
+    {
+      "emoji": "🚗⚡🏁",
+      "answer": "Cars",
+      "level": 1
+    }
+  ]
+}

@@ -1,0 +1,835 @@
+{
+  "name": "Théories du management",
+  "icon": "🏢",
+  "tags": [
+    "management",
+    "révisions"
+  ],
+  "questions": [
+    {
+      "q": "Quelle notion correspond à cette idée : « Décomposer le travail en tâches simples et chronométrées, séparer conception et exécution, trouver la « one best way », payer au rendement. »",
+      "choices": [
+        "La loi de Parkinson",
+        "L'organisation apprenante",
+        "L'organisation scientifique du travail (OST)",
+        "La théorie des parties prenantes"
+      ],
+      "correct": 2,
+      "explication": "L'organisation scientifique du travail (OST) (Frederick W. Taylor, 1911) : décomposer le travail en tâches simples et chronométrées, séparer conception et exécution, trouver la « one best way », payer au rendement."
+    },
+    {
+      "q": "Qui est associé à « L'organisation scientifique du travail (OST) » ?",
+      "choices": [
+        "Frederick W. Taylor",
+        "Abraham Maslow",
+        "Michael Porter",
+        "Victor Vroom"
+      ],
+      "correct": 0,
+      "explication": "L'organisation scientifique du travail (OST) (Frederick W. Taylor, 1911) : décomposer le travail en tâches simples et chronométrées, séparer conception et exécution, trouver la « one best way », payer au rendement.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Travail à la chaîne, standardisation et production de masse, avec des salaires plus élevés pour que les ouvriers consomment. »",
+      "choices": [
+        "Le fordisme",
+        "Les relations humaines (expériences Hawthorne)",
+        "Les cinq forces concurrentielles",
+        "La stratégie Océan bleu"
+      ],
+      "correct": 0,
+      "explication": "Le fordisme (Henry Ford, 1913) : travail à la chaîne, standardisation et production de masse, avec des salaires plus élevés pour que les ouvriers consomment."
+    },
+    {
+      "q": "Qui est associé à « Le fordisme » ?",
+      "choices": [
+        "Kurt Lewin",
+        "Henry Mintzberg",
+        "Henry Ford",
+        "Michael Porter"
+      ],
+      "correct": 2,
+      "explication": "Le fordisme (Henry Ford, 1913) : travail à la chaîne, standardisation et production de masse, avec des salaires plus élevés pour que les ouvriers consomment.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« La Ford T et le « five dollars day ». » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "Le modèle LCAG (SWOT)",
+        "La courbe d'expérience",
+        "Le principe de Peter",
+        "Le fordisme"
+      ],
+      "correct": 3,
+      "explication": "Le fordisme (Henry Ford, 1913) : travail à la chaîne, standardisation et production de masse, avec des salaires plus élevés pour que les ouvriers consomment."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Administrer, c'est prévoir, organiser, commander, coordonner et contrôler ; 14 principes d'administration (unité de commandement…). »",
+      "choices": [
+        "La théorie de l'équité",
+        "L'administration et le POCCC",
+        "La stratégie Océan bleu",
+        "L'organisation apprenante"
+      ],
+      "correct": 1,
+      "explication": "L'administration et le POCCC (Henri Fayol, 1916) : administrer, c'est prévoir, organiser, commander, coordonner et contrôler ; 14 principes d'administration (unité de commandement…)."
+    },
+    {
+      "q": "Qui est associé à « L'administration et le POCCC » ?",
+      "choices": [
+        "Henri Fayol",
+        "Peter Senge",
+        "Igor Ansoff",
+        "Kurt Lewin"
+      ],
+      "correct": 0,
+      "explication": "L'administration et le POCCC (Henri Fayol, 1916) : administrer, c'est prévoir, organiser, commander, coordonner et contrôler ; 14 principes d'administration (unité de commandement…).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « L'organisation efficace repose sur des règles impersonnelles, une hiérarchie claire et le recrutement par la compétence. »",
+      "choices": [
+        "L'analyse stratégique des organisations",
+        "L'organisation apprenante",
+        "La bureaucratie (autorité rationnelle-légale)",
+        "Le leadership situationnel"
+      ],
+      "correct": 2,
+      "explication": "La bureaucratie (autorité rationnelle-légale) (Max Weber, 1922) : l'organisation efficace repose sur des règles impersonnelles, une hiérarchie claire et le recrutement par la compétence."
+    },
+    {
+      "q": "Qui est associé à « La bureaucratie (autorité rationnelle-légale) » ?",
+      "choices": [
+        "Victor Vroom",
+        "Max Weber",
+        "Herbert Simon",
+        "Laurence J. Peter"
+      ],
+      "correct": 1,
+      "explication": "La bureaucratie (autorité rationnelle-légale) (Max Weber, 1922) : l'organisation efficace repose sur des règles impersonnelles, une hiérarchie claire et le recrutement par la compétence.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « La productivité dépend aussi de l'attention portée aux salariés et des relations au sein des groupes de travail. »",
+      "choices": [
+        "Les rôles du manager",
+        "L'administration et le POCCC",
+        "Les relations humaines (expériences Hawthorne)",
+        "La pyramide des besoins"
+      ],
+      "correct": 2,
+      "explication": "Les relations humaines (expériences Hawthorne) (Elton Mayo, 1932) : la productivité dépend aussi de l'attention portée aux salariés et des relations au sein des groupes de travail."
+    },
+    {
+      "q": "Qui est associé à « Les relations humaines (expériences Hawthorne) » ?",
+      "choices": [
+        "Paul Lawrence et Jay Lorsch",
+        "Robert Blake et Jane Mouton",
+        "Paul Hersey et Ken Blanchard",
+        "Elton Mayo"
+      ],
+      "correct": 3,
+      "explication": "Les relations humaines (expériences Hawthorne) (Elton Mayo, 1932) : la productivité dépend aussi de l'attention portée aux salariés et des relations au sein des groupes de travail.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Les besoins sont hiérarchisés : physiologiques, sécurité, appartenance, estime, accomplissement de soi. »",
+      "choices": [
+        "La stratégie Océan bleu",
+        "Les styles de leadership",
+        "La pyramide des besoins",
+        "Les cinq forces concurrentielles"
+      ],
+      "correct": 2,
+      "explication": "La pyramide des besoins (Abraham Maslow, 1943) : les besoins sont hiérarchisés : physiologiques, sécurité, appartenance, estime, accomplissement de soi."
+    },
+    {
+      "q": "Qui est associé à « La pyramide des besoins » ?",
+      "choices": [
+        "Cyril N. Parkinson",
+        "Max Weber",
+        "Paul Hersey et Ken Blanchard",
+        "Abraham Maslow"
+      ],
+      "correct": 3,
+      "explication": "La pyramide des besoins (Abraham Maslow, 1943) : les besoins sont hiérarchisés : physiologiques, sécurité, appartenance, estime, accomplissement de soi.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Les facteurs d'hygiène (salaire, conditions) évitent l'insatisfaction ; seuls les facteurs moteurs (reconnaissance, responsabilité) motivent. »",
+      "choices": [
+        "La bureaucratie (autorité rationnelle-légale)",
+        "Les relations humaines (expériences Hawthorne)",
+        "La matrice BCG",
+        "La théorie bifactorielle (hygiène / motivation)"
+      ],
+      "correct": 3,
+      "explication": "La théorie bifactorielle (hygiène / motivation) (Frederick Herzberg, 1959) : les facteurs d'hygiène (salaire, conditions) évitent l'insatisfaction ; seuls les facteurs moteurs (reconnaissance, responsabilité) motivent."
+    },
+    {
+      "q": "Qui est associé à « La théorie bifactorielle (hygiène / motivation) » ?",
+      "choices": [
+        "Frederick Herzberg",
+        "Henry Mintzberg",
+        "Igor Ansoff",
+        "Jay Barney"
+      ],
+      "correct": 0,
+      "explication": "La théorie bifactorielle (hygiène / motivation) (Frederick Herzberg, 1959) : les facteurs d'hygiène (salaire, conditions) évitent l'insatisfaction ; seuls les facteurs moteurs (reconnaissance, responsabilité) motivent.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « X : l'homme n'aime pas travailler et doit être contrôlé. Y : il peut s'impliquer et rechercher des responsabilités. »",
+      "choices": [
+        "Les configurations structurelles (dont l'adhocratie)",
+        "Les théories X et Y",
+        "Les cinq forces concurrentielles",
+        "Les stratégies génériques"
+      ],
+      "correct": 1,
+      "explication": "Les théories X et Y (Douglas McGregor, 1960) : x : l'homme n'aime pas travailler et doit être contrôlé. Y : il peut s'impliquer et rechercher des responsabilités."
+    },
+    {
+      "q": "Qui est associé à « Les théories X et Y » ?",
+      "choices": [
+        "W. Chan Kim et Renée Mauborgne",
+        "R. Edward Freeman",
+        "Douglas McGregor",
+        "Max Weber"
+      ],
+      "correct": 2,
+      "explication": "Les théories X et Y (Douglas McGregor, 1960) : x : l'homme n'aime pas travailler et doit être contrôlé. Y : il peut s'impliquer et rechercher des responsabilités.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « La motivation dépend de l'expectation (je peux réussir), de l'instrumentalité (je serai récompensé) et de la valence (la récompense m'intéresse). »",
+      "choices": [
+        "L'organisation apprenante",
+        "Les théories X et Y",
+        "Le leadership situationnel",
+        "La théorie des attentes (VIE)"
+      ],
+      "correct": 3,
+      "explication": "La théorie des attentes (VIE) (Victor Vroom, 1964) : la motivation dépend de l'expectation (je peux réussir), de l'instrumentalité (je serai récompensé) et de la valence (la récompense m'intéresse).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui est associé à « La théorie des attentes (VIE) » ?",
+      "choices": [
+        "Paul Lawrence et Jay Lorsch",
+        "J. Stacy Adams",
+        "Victor Vroom",
+        "Paul Hersey et Ken Blanchard"
+      ],
+      "correct": 2,
+      "explication": "La théorie des attentes (VIE) (Victor Vroom, 1964) : la motivation dépend de l'expectation (je peux réussir), de l'instrumentalité (je serai récompensé) et de la valence (la récompense m'intéresse).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Chacun compare le rapport entre ses contributions et ses rétributions à celui des autres ; un déséquilibre démotive. »",
+      "choices": [
+        "La théorie de l'équité",
+        "La théorie bifactorielle (hygiène / motivation)",
+        "L'organisation scientifique du travail (OST)",
+        "Les relations humaines (expériences Hawthorne)"
+      ],
+      "correct": 0,
+      "explication": "La théorie de l'équité (J. Stacy Adams, 1963) : chacun compare le rapport entre ses contributions et ses rétributions à celui des autres ; un déséquilibre démotive.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui est associé à « La théorie de l'équité » ?",
+      "choices": [
+        "J. Stacy Adams",
+        "Learned, Christensen, Andrews et Guth (Harvard)",
+        "Herbert Simon",
+        "Boston Consulting Group"
+      ],
+      "correct": 0,
+      "explication": "La théorie de l'équité (J. Stacy Adams, 1963) : chacun compare le rapport entre ses contributions et ses rétributions à celui des autres ; un déséquilibre démotive.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Trois styles observés : autoritaire, démocratique et laisser-faire. »",
+      "choices": [
+        "L'administration et le POCCC",
+        "Les relations humaines (expériences Hawthorne)",
+        "La rationalité limitée",
+        "Les styles de leadership"
+      ],
+      "correct": 3,
+      "explication": "Les styles de leadership (Kurt Lewin, 1939) : trois styles observés : autoritaire, démocratique et laisser-faire."
+    },
+    {
+      "q": "Qui est associé à « Les styles de leadership » ?",
+      "choices": [
+        "Michael Porter",
+        "Elton Mayo",
+        "Learned, Christensen, Andrews et Guth (Harvard)",
+        "Kurt Lewin"
+      ],
+      "correct": 3,
+      "explication": "Les styles de leadership (Kurt Lewin, 1939) : trois styles observés : autoritaire, démocratique et laisser-faire.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Le style de management croise l'intérêt pour la production et l'intérêt pour les personnes. »",
+      "choices": [
+        "La grille managériale",
+        "La rationalité limitée",
+        "Les compétences clés",
+        "La courbe d'expérience"
+      ],
+      "correct": 0,
+      "explication": "La grille managériale (Robert Blake et Jane Mouton, 1964) : le style de management croise l'intérêt pour la production et l'intérêt pour les personnes."
+    },
+    {
+      "q": "Qui est associé à « La grille managériale » ?",
+      "choices": [
+        "Elton Mayo",
+        "Robert Blake et Jane Mouton",
+        "J. Stacy Adams",
+        "Kurt Lewin"
+      ],
+      "correct": 1,
+      "explication": "La grille managériale (Robert Blake et Jane Mouton, 1964) : le style de management croise l'intérêt pour la production et l'intérêt pour les personnes.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Le manager adapte son style (diriger, persuader, participer, déléguer) à la maturité du collaborateur. »",
+      "choices": [
+        "Les stratégies génériques",
+        "Le leadership situationnel",
+        "Le modèle LCAG (SWOT)",
+        "La théorie de la contingence"
+      ],
+      "correct": 1,
+      "explication": "Le leadership situationnel (Paul Hersey et Ken Blanchard, 1969) : le manager adapte son style (diriger, persuader, participer, déléguer) à la maturité du collaborateur."
+    },
+    {
+      "q": "Qui est associé à « Le leadership situationnel » ?",
+      "choices": [
+        "Paul Hersey et Ken Blanchard",
+        "Learned, Christensen, Andrews et Guth (Harvard)",
+        "Gary Hamel et C. K. Prahalad",
+        "Peter Senge"
+      ],
+      "correct": 0,
+      "explication": "Le leadership situationnel (Paul Hersey et Ken Blanchard, 1969) : le manager adapte son style (diriger, persuader, participer, déléguer) à la maturité du collaborateur.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Fixer avec chaque collaborateur des objectifs clairs et mesurables, et évaluer sur les résultats. »",
+      "choices": [
+        "La matrice BCG",
+        "La direction par objectifs (DPO)",
+        "La théorie de l'équité",
+        "La loi de Parkinson"
+      ],
+      "correct": 1,
+      "explication": "La direction par objectifs (DPO) (Peter Drucker, 1954) : fixer avec chaque collaborateur des objectifs clairs et mesurables, et évaluer sur les résultats."
+    },
+    {
+      "q": "Qui est associé à « La direction par objectifs (DPO) » ?",
+      "choices": [
+        "Jay Barney",
+        "Michael Porter",
+        "Kurt Lewin",
+        "Peter Drucker"
+      ],
+      "correct": 3,
+      "explication": "La direction par objectifs (DPO) (Peter Drucker, 1954) : fixer avec chaque collaborateur des objectifs clairs et mesurables, et évaluer sur les résultats.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Le dirigeant tient 10 rôles, regroupés en rôles interpersonnels, informationnels et décisionnels. »",
+      "choices": [
+        "La matrice d'Ansoff",
+        "Les rôles du manager",
+        "Les stratégies génériques",
+        "Le principe de Peter"
+      ],
+      "correct": 1,
+      "explication": "Les rôles du manager (Henry Mintzberg, 1973) : le dirigeant tient 10 rôles, regroupés en rôles interpersonnels, informationnels et décisionnels."
+    },
+    {
+      "q": "Qui est associé à « Les rôles du manager » ?",
+      "choices": [
+        "Victor Vroom",
+        "W. Edwards Deming",
+        "Henry Mintzberg",
+        "Paul Lawrence et Jay Lorsch"
+      ],
+      "correct": 2,
+      "explication": "Les rôles du manager (Henry Mintzberg, 1973) : le dirigeant tient 10 rôles, regroupés en rôles interpersonnels, informationnels et décisionnels.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Cinq configurations : structure simple, bureaucratie mécaniste, bureaucratie professionnelle, forme divisionnalisée, adhocratie. »",
+      "choices": [
+        "Les théories X et Y",
+        "La loi de Parkinson",
+        "Les configurations structurelles (dont l'adhocratie)",
+        "La roue de Deming (PDCA)"
+      ],
+      "correct": 2,
+      "explication": "Les configurations structurelles (dont l'adhocratie) (Henry Mintzberg, 1979) : cinq configurations : structure simple, bureaucratie mécaniste, bureaucratie professionnelle, forme divisionnalisée, adhocratie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui est associé à « Les configurations structurelles (dont l'adhocratie) » ?",
+      "choices": [
+        "Max Weber",
+        "Boston Consulting Group",
+        "Henry Mintzberg",
+        "Herbert Simon"
+      ],
+      "correct": 2,
+      "explication": "Les configurations structurelles (dont l'adhocratie) (Henry Mintzberg, 1979) : cinq configurations : structure simple, bureaucratie mécaniste, bureaucratie professionnelle, forme divisionnalisée, adhocratie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Le pouvoir d'un acteur vient de sa maîtrise des zones d'incertitude de l'organisation. »",
+      "choices": [
+        "La rationalité limitée",
+        "Le modèle LCAG (SWOT)",
+        "La loi de Parkinson",
+        "L'analyse stratégique des organisations"
+      ],
+      "correct": 3,
+      "explication": "L'analyse stratégique des organisations (Michel Crozier et Erhard Friedberg, 1977) : le pouvoir d'un acteur vient de sa maîtrise des zones d'incertitude de l'organisation."
+    },
+    {
+      "q": "Qui est associé à « L'analyse stratégique des organisations » ?",
+      "choices": [
+        "Kurt Lewin",
+        "Michel Crozier et Erhard Friedberg",
+        "Douglas McGregor",
+        "Henry Ford"
+      ],
+      "correct": 1,
+      "explication": "L'analyse stratégique des organisations (Michel Crozier et Erhard Friedberg, 1977) : le pouvoir d'un acteur vient de sa maîtrise des zones d'incertitude de l'organisation.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« Le technicien de maintenance, seul à savoir réparer les machines. » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "L'analyse stratégique des organisations",
+        "Le principe de Peter",
+        "Les compétences clés",
+        "L'organisation scientifique du travail (OST)"
+      ],
+      "correct": 0,
+      "explication": "L'analyse stratégique des organisations (Michel Crozier et Erhard Friedberg, 1977) : le pouvoir d'un acteur vient de sa maîtrise des zones d'incertitude de l'organisation.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Faute d'information et de capacités suffisantes, le décideur retient une solution satisfaisante plutôt qu'optimale. »",
+      "choices": [
+        "La pyramide des besoins",
+        "La direction par objectifs (DPO)",
+        "La théorie bifactorielle (hygiène / motivation)",
+        "La rationalité limitée"
+      ],
+      "correct": 3,
+      "explication": "La rationalité limitée (Herbert Simon, 1947) : faute d'information et de capacités suffisantes, le décideur retient une solution satisfaisante plutôt qu'optimale."
+    },
+    {
+      "q": "Qui est associé à « La rationalité limitée » ?",
+      "choices": [
+        "Frederick W. Taylor",
+        "Boston Consulting Group",
+        "Elton Mayo",
+        "Herbert Simon"
+      ],
+      "correct": 3,
+      "explication": "La rationalité limitée (Herbert Simon, 1947) : faute d'information et de capacités suffisantes, le décideur retient une solution satisfaisante plutôt qu'optimale.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Il n'y a pas de structure idéale : elle dépend de l'environnement (différenciation et intégration). »",
+      "choices": [
+        "La théorie de la contingence",
+        "La direction par objectifs (DPO)",
+        "La théorie de l'équité",
+        "La loi de Parkinson"
+      ],
+      "correct": 0,
+      "explication": "La théorie de la contingence (Paul Lawrence et Jay Lorsch, 1967) : il n'y a pas de structure idéale : elle dépend de l'environnement (différenciation et intégration).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui est associé à « La théorie de la contingence » ?",
+      "choices": [
+        "Laurence J. Peter",
+        "Michel Crozier et Erhard Friedberg",
+        "Kurt Lewin",
+        "Paul Lawrence et Jay Lorsch"
+      ],
+      "correct": 3,
+      "explication": "La théorie de la contingence (Paul Lawrence et Jay Lorsch, 1967) : il n'y a pas de structure idéale : elle dépend de l'environnement (différenciation et intégration).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « L'intensité concurrentielle d'un secteur dépend des concurrents, des entrants potentiels, des substituts, des clients et des fournisseurs. »",
+      "choices": [
+        "La matrice d'Ansoff",
+        "Les cinq forces concurrentielles",
+        "L'organisation apprenante",
+        "La courbe d'expérience"
+      ],
+      "correct": 1,
+      "explication": "Les cinq forces concurrentielles (Michael Porter, 1979) : l'intensité concurrentielle d'un secteur dépend des concurrents, des entrants potentiels, des substituts, des clients et des fournisseurs."
+    },
+    {
+      "q": "Qui est associé à « Les cinq forces concurrentielles » ?",
+      "choices": [
+        "Frederick W. Taylor",
+        "Michael Porter",
+        "W. Chan Kim et Renée Mauborgne",
+        "Boston Consulting Group"
+      ],
+      "correct": 1,
+      "explication": "Les cinq forces concurrentielles (Michael Porter, 1979) : l'intensité concurrentielle d'un secteur dépend des concurrents, des entrants potentiels, des substituts, des clients et des fournisseurs.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Trois voies pour un avantage concurrentiel : domination par les coûts, différenciation, focalisation. »",
+      "choices": [
+        "La pyramide des besoins",
+        "La rationalité limitée",
+        "Les stratégies génériques",
+        "La théorie de l'équité"
+      ],
+      "correct": 2,
+      "explication": "Les stratégies génériques (Michael Porter, 1980) : trois voies pour un avantage concurrentiel : domination par les coûts, différenciation, focalisation."
+    },
+    {
+      "q": "Qui est associé à « Les stratégies génériques » ?",
+      "choices": [
+        "Victor Vroom",
+        "J. Stacy Adams",
+        "Michael Porter",
+        "Frederick Herzberg"
+      ],
+      "correct": 2,
+      "explication": "Les stratégies génériques (Michael Porter, 1980) : trois voies pour un avantage concurrentiel : domination par les coûts, différenciation, focalisation.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « L'entreprise est un ensemble d'activités principales et de soutien qui créent chacune de la valeur. »",
+      "choices": [
+        "La chaîne de valeur",
+        "Le modèle LCAG (SWOT)",
+        "Les compétences clés",
+        "Les configurations structurelles (dont l'adhocratie)"
+      ],
+      "correct": 0,
+      "explication": "La chaîne de valeur (Michael Porter, 1985) : l'entreprise est un ensemble d'activités principales et de soutien qui créent chacune de la valeur."
+    },
+    {
+      "q": "Qui est associé à « La chaîne de valeur » ?",
+      "choices": [
+        "Michael Porter",
+        "Igor Ansoff",
+        "W. Edwards Deming",
+        "Henry Ford"
+      ],
+      "correct": 0,
+      "explication": "La chaîne de valeur (Michael Porter, 1985) : l'entreprise est un ensemble d'activités principales et de soutien qui créent chacune de la valeur.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Classer les activités selon la croissance du marché et la part de marché relative : vedettes, vaches à lait, dilemmes, poids morts. »",
+      "choices": [
+        "Le leadership situationnel",
+        "La loi de Parkinson",
+        "Les stratégies génériques",
+        "La matrice BCG"
+      ],
+      "correct": 3,
+      "explication": "La matrice BCG (Boston Consulting Group, 1970) : classer les activités selon la croissance du marché et la part de marché relative : vedettes, vaches à lait, dilemmes, poids morts."
+    },
+    {
+      "q": "Qui est associé à « La matrice BCG » ?",
+      "choices": [
+        "Boston Consulting Group",
+        "J. Stacy Adams",
+        "W. Edwards Deming",
+        "Paul Hersey et Ken Blanchard"
+      ],
+      "correct": 0,
+      "explication": "La matrice BCG (Boston Consulting Group, 1970) : classer les activités selon la croissance du marché et la part de marché relative : vedettes, vaches à lait, dilemmes, poids morts.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Le coût unitaire baisse d'environ 20 à 30 % à chaque doublement de la production cumulée. »",
+      "choices": [
+        "La chaîne de valeur",
+        "Les cinq forces concurrentielles",
+        "La théorie bifactorielle (hygiène / motivation)",
+        "La courbe d'expérience"
+      ],
+      "correct": 3,
+      "explication": "La courbe d'expérience (Boston Consulting Group, 1968) : le coût unitaire baisse d'environ 20 à 30 % à chaque doublement de la production cumulée.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui est associé à « La courbe d'expérience » ?",
+      "choices": [
+        "Elton Mayo",
+        "Michael Porter",
+        "Boston Consulting Group",
+        "Henry Mintzberg"
+      ],
+      "correct": 2,
+      "explication": "La courbe d'expérience (Boston Consulting Group, 1968) : le coût unitaire baisse d'environ 20 à 30 % à chaque doublement de la production cumulée.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Quatre options de croissance : pénétration, développement de marché, développement de produit, diversification. »",
+      "choices": [
+        "La matrice d'Ansoff",
+        "Les rôles du manager",
+        "Les compétences clés",
+        "Les styles de leadership"
+      ],
+      "correct": 0,
+      "explication": "La matrice d'Ansoff (Igor Ansoff, 1957) : quatre options de croissance : pénétration, développement de marché, développement de produit, diversification."
+    },
+    {
+      "q": "Qui est associé à « La matrice d'Ansoff » ?",
+      "choices": [
+        "Henry Mintzberg",
+        "Michael Porter",
+        "Igor Ansoff",
+        "Frederick Herzberg"
+      ],
+      "correct": 2,
+      "explication": "La matrice d'Ansoff (Igor Ansoff, 1957) : quatre options de croissance : pénétration, développement de marché, développement de produit, diversification.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Croiser forces et faiblesses internes avec opportunités et menaces externes pour choisir une stratégie. »",
+      "choices": [
+        "La courbe d'expérience",
+        "La grille managériale",
+        "La matrice d'Ansoff",
+        "Le modèle LCAG (SWOT)"
+      ],
+      "correct": 3,
+      "explication": "Le modèle LCAG (SWOT) (Learned, Christensen, Andrews et Guth (Harvard), 1965) : croiser forces et faiblesses internes avec opportunités et menaces externes pour choisir une stratégie."
+    },
+    {
+      "q": "Qui est associé à « Le modèle LCAG (SWOT) » ?",
+      "choices": [
+        "Paul Hersey et Ken Blanchard",
+        "Peter Drucker",
+        "Kurt Lewin",
+        "Learned, Christensen, Andrews et Guth (Harvard)"
+      ],
+      "correct": 3,
+      "explication": "Le modèle LCAG (SWOT) (Learned, Christensen, Andrews et Guth (Harvard), 1965) : croiser forces et faiblesses internes avec opportunités et menaces externes pour choisir une stratégie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « L'entreprise doit tenir compte de tous ceux qui sont affectés par ses décisions, pas seulement des actionnaires. »",
+      "choices": [
+        "La théorie des parties prenantes",
+        "La matrice d'Ansoff",
+        "Les stratégies génériques",
+        "L'analyse stratégique des organisations"
+      ],
+      "correct": 0,
+      "explication": "La théorie des parties prenantes (R. Edward Freeman, 1984) : l'entreprise doit tenir compte de tous ceux qui sont affectés par ses décisions, pas seulement des actionnaires."
+    },
+    {
+      "q": "Qui est associé à « La théorie des parties prenantes » ?",
+      "choices": [
+        "Michael Porter",
+        "R. Edward Freeman",
+        "Laurence J. Peter",
+        "Herbert Simon"
+      ],
+      "correct": 1,
+      "explication": "La théorie des parties prenantes (R. Edward Freeman, 1984) : l'entreprise doit tenir compte de tous ceux qui sont affectés par ses décisions, pas seulement des actionnaires.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « L'avantage concurrentiel durable vient de ressources de valeur, rares, inimitables et non substituables. »",
+      "choices": [
+        "L'approche par les ressources (VRIN)",
+        "La rationalité limitée",
+        "La stratégie Océan bleu",
+        "La courbe d'expérience"
+      ],
+      "correct": 0,
+      "explication": "L'approche par les ressources (VRIN) (Jay Barney, 1991) : l'avantage concurrentiel durable vient de ressources de valeur, rares, inimitables et non substituables.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui est associé à « L'approche par les ressources (VRIN) » ?",
+      "choices": [
+        "Frederick W. Taylor",
+        "Henry Ford",
+        "Cyril N. Parkinson",
+        "Jay Barney"
+      ],
+      "correct": 3,
+      "explication": "L'approche par les ressources (VRIN) (Jay Barney, 1991) : l'avantage concurrentiel durable vient de ressources de valeur, rares, inimitables et non substituables.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Construire la stratégie sur quelques compétences uniques, difficiles à imiter et applicables à plusieurs marchés. »",
+      "choices": [
+        "L'analyse stratégique des organisations",
+        "Les compétences clés",
+        "La rationalité limitée",
+        "Les stratégies génériques"
+      ],
+      "correct": 1,
+      "explication": "Les compétences clés (Gary Hamel et C. K. Prahalad, 1990) : construire la stratégie sur quelques compétences uniques, difficiles à imiter et applicables à plusieurs marchés.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui est associé à « Les compétences clés » ?",
+      "choices": [
+        "Peter Senge",
+        "Gary Hamel et C. K. Prahalad",
+        "Frederick Herzberg",
+        "Paul Lawrence et Jay Lorsch"
+      ],
+      "correct": 1,
+      "explication": "Les compétences clés (Gary Hamel et C. K. Prahalad, 1990) : construire la stratégie sur quelques compétences uniques, difficiles à imiter et applicables à plusieurs marchés.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Plutôt que d'affronter les concurrents (océan rouge), créer un nouvel espace de marché sans concurrence. »",
+      "choices": [
+        "La stratégie Océan bleu",
+        "La matrice d'Ansoff",
+        "Les cinq forces concurrentielles",
+        "La théorie des parties prenantes"
+      ],
+      "correct": 0,
+      "explication": "La stratégie Océan bleu (W. Chan Kim et Renée Mauborgne, 2005) : plutôt que d'affronter les concurrents (océan rouge), créer un nouvel espace de marché sans concurrence."
+    },
+    {
+      "q": "Qui est associé à « La stratégie Océan bleu » ?",
+      "choices": [
+        "W. Chan Kim et Renée Mauborgne",
+        "Jay Barney",
+        "Peter Senge",
+        "Learned, Christensen, Andrews et Guth (Harvard)"
+      ],
+      "correct": 0,
+      "explication": "La stratégie Océan bleu (W. Chan Kim et Renée Mauborgne, 2005) : plutôt que d'affronter les concurrents (océan rouge), créer un nouvel espace de marché sans concurrence.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« Le Cirque du Soleil, entre cirque et théâtre. » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "Le leadership situationnel",
+        "La stratégie Océan bleu",
+        "La matrice BCG",
+        "Les styles de leadership"
+      ],
+      "correct": 1,
+      "explication": "La stratégie Océan bleu (W. Chan Kim et Renée Mauborgne, 2005) : plutôt que d'affronter les concurrents (océan rouge), créer un nouvel espace de marché sans concurrence.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « L'organisation progresse si elle développe l'apprentissage collectif (vision partagée, pensée systémique…). »",
+      "choices": [
+        "La théorie de l'équité",
+        "La théorie bifactorielle (hygiène / motivation)",
+        "L'organisation apprenante",
+        "L'analyse stratégique des organisations"
+      ],
+      "correct": 2,
+      "explication": "L'organisation apprenante (Peter Senge, 1990) : l'organisation progresse si elle développe l'apprentissage collectif (vision partagée, pensée systémique…).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui est associé à « L'organisation apprenante » ?",
+      "choices": [
+        "Peter Drucker",
+        "Michael Porter",
+        "Douglas McGregor",
+        "Peter Senge"
+      ],
+      "correct": 3,
+      "explication": "L'organisation apprenante (Peter Senge, 1990) : l'organisation progresse si elle développe l'apprentissage collectif (vision partagée, pensée systémique…).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Amélioration continue en quatre temps : Plan, Do, Check, Act. »",
+      "choices": [
+        "La chaîne de valeur",
+        "La roue de Deming (PDCA)",
+        "Les styles de leadership",
+        "La matrice BCG"
+      ],
+      "correct": 1,
+      "explication": "La roue de Deming (PDCA) (W. Edwards Deming, années 1950) : amélioration continue en quatre temps : Plan, Do, Check, Act."
+    },
+    {
+      "q": "Qui est associé à « La roue de Deming (PDCA) » ?",
+      "choices": [
+        "Victor Vroom",
+        "Peter Senge",
+        "W. Edwards Deming",
+        "Max Weber"
+      ],
+      "correct": 2,
+      "explication": "La roue de Deming (PDCA) (W. Edwards Deming, années 1950) : amélioration continue en quatre temps : Plan, Do, Check, Act.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Le travail s'étend de façon à occuper tout le temps disponible pour le réaliser. »",
+      "choices": [
+        "La loi de Parkinson",
+        "Les stratégies génériques",
+        "La roue de Deming (PDCA)",
+        "Les configurations structurelles (dont l'adhocratie)"
+      ],
+      "correct": 0,
+      "explication": "La loi de Parkinson (Cyril N. Parkinson, 1955) : le travail s'étend de façon à occuper tout le temps disponible pour le réaliser."
+    },
+    {
+      "q": "Qui est associé à « La loi de Parkinson » ?",
+      "choices": [
+        "Max Weber",
+        "Cyril N. Parkinson",
+        "W. Chan Kim et Renée Mauborgne",
+        "Henry Mintzberg"
+      ],
+      "correct": 1,
+      "explication": "La loi de Parkinson (Cyril N. Parkinson, 1955) : le travail s'étend de façon à occuper tout le temps disponible pour le réaliser.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Dans une hiérarchie, chacun tend à s'élever jusqu'à son niveau d'incompétence. »",
+      "choices": [
+        "Le principe de Peter",
+        "Le leadership situationnel",
+        "Les théories X et Y",
+        "Le modèle LCAG (SWOT)"
+      ],
+      "correct": 0,
+      "explication": "Le principe de Peter (Laurence J. Peter, 1969) : dans une hiérarchie, chacun tend à s'élever jusqu'à son niveau d'incompétence."
+    },
+    {
+      "q": "Qui est associé à « Le principe de Peter » ?",
+      "choices": [
+        "Laurence J. Peter",
+        "Cyril N. Parkinson",
+        "R. Edward Freeman",
+        "Igor Ansoff"
+      ],
+      "correct": 0,
+      "explication": "Le principe de Peter (Laurence J. Peter, 1969) : dans une hiérarchie, chacun tend à s'élever jusqu'à son niveau d'incompétence.",
+      "niveau": "difficile"
+    }
+  ]
+}

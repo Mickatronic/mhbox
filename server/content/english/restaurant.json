@@ -1,0 +1,230 @@
+{
+  "name": "Au restaurant",
+  "icon": "🍽️",
+  "tags": [
+    "restaurant",
+    "ambiance"
+  ],
+  "items": [
+    {
+      "fr": "Une table pour quatre, s'il vous plaît.",
+      "en": "A table for four, please.",
+      "traps": [
+        "One table of four, please.",
+        "A table to four, please.",
+        "A four table, please."
+      ],
+      "note": "« A table for + nombre » : la formule standard en arrivant.",
+      "level": 1
+    },
+    {
+      "fr": "Qu'est-ce que vous me conseillez ?",
+      "en": "What would you recommend?",
+      "traps": [
+        "What do you advise me?",
+        "What are you counselling?",
+        "What you recommend me?"
+      ],
+      "note": "« Recommend » est le verbe naturel au restaurant ; « advise me » sonne formel et étrange ici.",
+      "level": 2
+    },
+    {
+      "fr": "Je vais prendre le saumon.",
+      "en": "I'll have the salmon.",
+      "traps": [
+        "I'm going to take the salmon.",
+        "I will take me the salmon.",
+        "I go take the salmon."
+      ],
+      "note": "Pour commander, on dit « I'll have… » (ou « I'd like… »), pas « take ».",
+      "level": 1
+    },
+    {
+      "fr": "La cuisson ? À point, s'il vous plaît.",
+      "en": "Medium, please.",
+      "traps": [
+        "At point, please.",
+        "Middle-cooked, please.",
+        "Half-cooked, please."
+      ],
+      "note": "Saignant = rare, à point = medium, bien cuit = well done.",
+      "level": 2
+    },
+    {
+      "fr": "Bien cuit, s'il vous plaît.",
+      "en": "Well done, please.",
+      "traps": [
+        "Good cooked, please.",
+        "Well cooked, please.",
+        "Very done, please."
+      ],
+      "note": "« Well done » : bien cuit… et aussi « bravo » !",
+      "level": 1
+    },
+    {
+      "fr": "Une carafe d'eau, s'il vous plaît.",
+      "en": "Could we have some tap water, please?",
+      "traps": [
+        "A carafe of water from the tap, please?",
+        "Could we have some faucet wine, please?",
+        "Could we have some free water, please?"
+      ],
+      "note": "En Grande-Bretagne, on demande « tap water » (l'eau du robinet).",
+      "level": 2
+    },
+    {
+      "fr": "Je suis végétarien.",
+      "en": "I'm vegetarian.",
+      "traps": [
+        "I'm a vegetable.",
+        "I'm vegetal.",
+        "I eat vegetarian."
+      ],
+      "note": "« I'm a vegetable » voudrait dire… « je suis un légume ».",
+      "level": 1
+    },
+    {
+      "fr": "C'était délicieux, merci !",
+      "en": "That was delicious, thank you!",
+      "traps": [
+        "It was delicious, thank!",
+        "That was delightful food, thanks you!",
+        "That has been delicious, thank you!"
+      ],
+      "note": "Prétérit « was » pour un repas terminé ; « thank you » ou « thanks », jamais « thanks you ».",
+      "level": 1
+    },
+    {
+      "fr": "On peut partager l'addition ?",
+      "en": "Can we split the bill?",
+      "traps": [
+        "Can we share the addition?",
+        "Can we cut the note?",
+        "Can we divide the addition?"
+      ],
+      "note": "« Split the bill » = partager l'addition. « Addition » est un faux ami (= une somme, un ajout).",
+      "level": 2
+    },
+    {
+      "fr": "Le service est compris ?",
+      "en": "Is service included?",
+      "traps": [
+        "Is the service understood?",
+        "Is service comprised?",
+        "Is the service compressed?"
+      ],
+      "note": "« Included » = compris (inclus). « Understood » = compris… au sens de saisi.",
+      "level": 2
+    },
+    {
+      "fr": "Je n'ai plus faim, merci.",
+      "en": "I'm full, thank you.",
+      "traps": [
+        "I'm not hungry anymore, thank.",
+        "I have no more hunger, thanks.",
+        "I'm fully, thank you."
+      ],
+      "note": "« I'm full » est la formule naturelle (« I'm stuffed » en plus familier).",
+      "level": 2
+    },
+    {
+      "fr": "Pourrions-nous avoir la carte des desserts ?",
+      "en": "Could we see the dessert menu?",
+      "traps": [
+        "Could we have the dessert card?",
+        "Could we watch the desserts map?",
+        "Could we have the card of desserts?"
+      ],
+      "note": "La carte = the menu. « Card » désigne une carte à jouer, de vœux ou bancaire.",
+      "level": 2
+    },
+    {
+      "fr": "Une entrée, un plat et un dessert.",
+      "en": "A starter, a main course and a dessert.",
+      "traps": [
+        "An entry, a plate and a dessert.",
+        "An entrance, a dish and a dessert.",
+        "A starter, a main plate and a desert."
+      ],
+      "note": "Piège : en anglais américain, « entrée » désigne… le plat principal ! Et « desert » = le désert.",
+      "level": 3
+    },
+    {
+      "fr": "C'est pour ici ou à emporter ?",
+      "en": "For here or to go?",
+      "traps": [
+        "For here or to carry?",
+        "To eat here or to bring?",
+        "For here or for away?"
+      ],
+      "note": "« To go » (US) ou « to take away » (UK).",
+      "level": 2
+    },
+    {
+      "fr": "Je pourrais avoir un doggy bag ?",
+      "en": "Could I get a box for the leftovers?",
+      "traps": [
+        "Could I have a dog bag?",
+        "Could I get a bag for my dog?",
+        "Could I have a doggy for the rest?"
+      ],
+      "note": "Aux États-Unis, on demande souvent « a box » (ou « a to-go box ») pour emporter ses restes.",
+      "level": 3
+    },
+    {
+      "fr": "Ce n'est pas ce que j'ai commandé.",
+      "en": "This isn't what I ordered.",
+      "traps": [
+        "This isn't what I commanded.",
+        "It's not that I ordered.",
+        "This is not what I have ordered it."
+      ],
+      "note": "Commander au restaurant = to order. « Command » = commander une armée.",
+      "level": 2
+    },
+    {
+      "fr": "Le plat du jour, c'est quoi ?",
+      "en": "What's today's special?",
+      "traps": [
+        "What's the plate of the day?",
+        "What's the day dish?",
+        "What is the special of today's?"
+      ],
+      "note": "« The special » ou « today's special » = le plat du jour.",
+      "level": 2
+    },
+    {
+      "fr": "L'eau pétillante ou plate ?",
+      "en": "Sparkling or still?",
+      "traps": [
+        "Sparkling or flat?",
+        "Bubbling or calm?",
+        "Gas or no gas, please?"
+      ],
+      "note": "L'eau plate = still water. « Flat » se dit d'une boisson gazeuse… éventée.",
+      "level": 3
+    },
+    {
+      "fr": "On a réservé au nom de Martin.",
+      "en": "We have a reservation under Martin.",
+      "traps": [
+        "We reserved at the name of Martin.",
+        "We have a booking on the name Martin.",
+        "We are reserved in Martin's name."
+      ],
+      "note": "« A reservation (ou booking) under + nom ».",
+      "level": 2
+    },
+    {
+      "fr": "Il manque une fourchette.",
+      "en": "We're missing a fork.",
+      "traps": [
+        "It misses a fork.",
+        "A fork is lacking us.",
+        "There miss one fork."
+      ],
+      "note": "« We're missing… » ; la tournure impersonnelle française ne se traduit pas mot à mot.",
+      "level": 2
+    }
+  ]
+}

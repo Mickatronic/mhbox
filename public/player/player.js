@@ -147,7 +147,7 @@ socket.on('game:activate', (data) => {
   document.body.classList.add('hv-ingame');
   ({ quiplash: pQuiplashActivate, undercover: pUndercoverActivate, quizduel: pQuizduelActivate,
      headsup: pHeadsupActivate, drawchain: pDrawchainActivate, dixit: pDixitActivate,
-     timesup: pTimesupActivate, blancmanger: pBlancmangerActivate, cagnotte: pCagnotteActivate, bluff: pBluffActivate, pousselettres: pPousseActivate, frise: pFriseActivate, quiadit: pQuiaditActivate, sondage: pSondageActivate, eclair: pEclairActivate, english: pEnglishActivate, estimation: pEstimationActivate, quatre: pQuatreActivate }[data.type] || (() => {}))(data);
+     timesup: pTimesupActivate, blancmanger: pBlancmangerActivate, cagnotte: pCagnotteActivate, bluff: pBluffActivate, pousselettres: pPousseActivate, frise: pFriseActivate, quiadit: pQuiaditActivate, sondage: pSondageActivate, eclair: pEclairActivate, english: pEnglishActivate, revision: pRevisionActivate, rebus: pRebusActivate, buzzer: pBuzzerActivate, verites: pVeritesActivate, thermo: pThermoActivate, pari: pPariActivate, anagram: pAnagramActivate, geo: pGeoActivate, estimation: pEstimationActivate, quatre: pQuatreActivate }[data.type] || (() => {}))(data);
   pLastActivate = data;
   pDecorate();
 });
@@ -233,12 +233,12 @@ socket.on('room:reset', () => { pTimerHide(); pLastActivate = null; });
 socket.on('game:privateData', (data) => {
   ({ quiplash: pQuiplashPrivate, undercover: pUndercoverPrivate, headsup: pHeadsupPrivate,
      drawchain: pDrawchainPrivate, dixit: pDixitPrivate, timesup: pTimesupPrivate,
-     blancmanger: pBlancmangerPrivate, bluff: pBluffPrivate, pousselettres: pPoussePrivate, frise: pFrisePrivate, quiadit: pQuiaditPrivate, sondage: pSondagePrivate, eclair: pEclairPrivate, english: pEnglishPrivate, estimation: pEstimationPrivate, quatre: pQuatrePrivate }[data.type] || (() => {}))(data);
+     blancmanger: pBlancmangerPrivate, bluff: pBluffPrivate, pousselettres: pPoussePrivate, frise: pFrisePrivate, quiadit: pQuiaditPrivate, sondage: pSondagePrivate, eclair: pEclairPrivate, english: pEnglishPrivate, revision: pRevisionPrivate, rebus: pRebusPrivate, verites: pVeritesPrivate, thermo: pThermoPrivate, pari: pPariPrivate, anagram: pAnagramPrivate, geo: pGeoPrivate, estimation: pEstimationPrivate, quatre: pQuatrePrivate }[data.type] || (() => {}))(data);
   pDecorate();
   pTimerSync(data, true);
 });
 socket.on('game:update', (data) => {
-  ({ headsup: pHeadsupUpdate, timesup: pTimesupUpdate }[data.type] || (() => {}))(data);
+  ({ rebus: pRebusUpdate, anagram: pAnagramUpdate, headsup: pHeadsupUpdate, timesup: pTimesupUpdate }[data.type] || (() => {}))(data);
   if (pLastActivate && ['currentPlayerId', 'activeId', 'captainId', 'describerId', 'estimatorId', 'storytellerId'].some(k => data[k])) {
     pLastActivate = { ...pLastActivate, ...Object.fromEntries(Object.entries(data).filter(([k]) => /(Id|Name)$/.test(k))) };
     app.querySelectorAll('.hv-turn').forEach(el => el.remove());
@@ -247,7 +247,7 @@ socket.on('game:update', (data) => {
 });
 socket.on('game:reveal', (data) => {
   ({ quiplash: pQuiplashReveal, undercover: pUndercoverReveal, quizduel: pQuizduelReveal,
-     dixit: pDixitReveal, blancmanger: pBlancmangerReveal, cagnotte: pCagnotteReveal, bluff: pBluffReveal, pousselettres: pPousseReveal, frise: pFriseReveal, quiadit: pQuiaditReveal, sondage: pSondageReveal, eclair: pEclairReveal, english: pEnglishReveal, estimation: pEstimationReveal, quatre: pQuatreReveal }[data.type] || (() => {}))(data);
+     dixit: pDixitReveal, blancmanger: pBlancmangerReveal, cagnotte: pCagnotteReveal, bluff: pBluffReveal, pousselettres: pPousseReveal, frise: pFriseReveal, quiadit: pQuiaditReveal, sondage: pSondageReveal, eclair: pEclairReveal, english: pEnglishReveal, revision: pRevisionReveal, rebus: pRebusReveal, buzzer: pBuzzerReveal, verites: pVeritesReveal, thermo: pThermoReveal, pari: pPariReveal, anagram: pAnagramReveal, geo: pGeoReveal, estimation: pEstimationReveal, quatre: pQuatreReveal }[data.type] || (() => {}))(data);
 });
 
 // ============================================================
@@ -876,6 +876,494 @@ function pEstimationReveal(data) {
   const idx = data.ranking.findIndex(r => r.id === myId);
   const r = data.ranking[idx];
   renderWaiting(r ? `À Vue de Nez terminé !<br><small>${idx + 1}e · 🥇 ${r.best} fois le plus proche · ${r.points} pts</small>` : 'À Vue de Nez terminé !', idx === 0 ? '🏆' : '📏');
+}
+
+// ============================================================
+// OÙ EST-CE ? — sur le téléphone : la carte à zoomer, toucher pour poser l'épingle, puis valider
+// ============================================================
+let pgeData = null;
+let pgeSent = null; // { index, lat, lon }
+let pgeMap = null;
+let pgePin = null;
+function pGeoKm(km) { return km === 0 ? 'dans le mille !' : `${km.toLocaleString('fr-FR')} km`; }
+function pGeoRender() {
+  const d = pgeData;
+  if (!d) return;
+  if (pgeMap) { pgeMap.destroy(); pgeMap = null; }
+  const head = `<p class="hint ge-phead">🌍 ${d.index} / ${d.total} · Où se trouve ${escAttr(d.ask)} :</p>`;
+  if (d.phase === 'answer') {
+    const sent = pgeSent && pgeSent.index === d.index ? pgeSent : null;
+    if (sent) {
+      app.innerHTML = `${P_LOGO}${head}<div class="card en-phone"><p class="ge-pname">${escAttr(d.name)}</p><p style="font-size:1.3rem;font-weight:800">📍 Épingle posée !</p><p class="hint">En attente des autres…</p></div>`;
+      return;
+    }
+    pgePin = null;
+    app.innerHTML = `<div class="ge-phone">
+      <div class="ec-time"><i data-hv-bar="${d.deadline}" data-hv-total="${d.answerMs}"></i></div>
+      ${head}<p class="ge-pname">${escAttr(d.name)}${d.hint ? ` <small>${escAttr(d.hint)}</small>` : ''}</p>
+      <div class="ge-pmap" id="geMapP"></div>
+      <p class="hint" id="geTip">Pince pour zoomer, glisse pour te déplacer, <b>touche</b> pour poser ton épingle.</p>
+      <button class="yellow" id="geSend" style="width:100%" disabled>📍 Valider mon épingle</button></div>`;
+    const btn = document.getElementById('geSend');
+    pgeMap = new HVMap(document.getElementById('geMapP'), {
+      ...d.map, view: d.view, hideCities: d.hideCities, hideLabels: d.hideLabels, interactive: true, pad: 6, balanced: true,
+      onPick: (lon, lat) => {
+        pgePin = { lon, lat };
+        pgeMap.setMarkers([{ lon, lat, color: '#E8B84A' }]);
+        btn.disabled = false;
+        document.getElementById('geTip').textContent = 'Tu peux déplacer l\'épingle en touchant ailleurs.';
+      },
+    });
+    btn.onclick = () => {
+      if (!pgePin) return;
+      pgeSent = { index: d.index, ...pgePin };
+      playerAction('answer', { lat: pgePin.lat, lon: pgePin.lon });
+      pGeoRender();
+    };
+  } else if (d.phase === 'reveal') {
+    const r = d.results.find(x => x.id === myId);
+    app.innerHTML = `${P_LOGO}<div class="card en-phone">
+      <p class="hint">${escAttr(d.icon || '🌍')} ${escAttr(d.name)}${d.hint ? ` · ${escAttr(d.hint)}` : ''}</p>
+      <div class="ge-pmap sm" id="geMapP"></div>
+      <p style="font-size:1.4rem;font-weight:800">${r && r.answered ? `${r.inside ? '✅ En plein dedans !' : `📏 ${pGeoKm(r.km)}`} → +${r.points}` : '⏱️ Pas d\'épingle'}</p></div>`;
+    const t = d.target;
+    pgeMap = new HVMap(document.getElementById('geMapP'), { ...d.map, view: d.view, highlight: t.country || null, pad: 6 });
+    const mk = [{ lon: t.lon, lat: t.lat, kind: 'target' }];
+    if (r && r.answered) { mk.unshift({ lon: r.lon, lat: r.lat, color: '#E8B84A' }); if (!r.inside) pgeMap.setLines([[[r.lon, r.lat], [t.lon, t.lat], '#E8B84A']]); }
+    pgeMap.setMarkers(mk);
+    pgeMap.fitPoints(mk.map(m => [m.lon, m.lat]), t.country ? 12 : 3);
+  }
+}
+function pGeoActivate(data) {
+  const same = pgeData && pgeData.index === data.index && pgeData.phase === data.phase;
+  pgeData = data;
+  if (!same) pGeoRender();
+}
+function pGeoPrivate(data) {
+  const had = pgeSent && pgeSent.index === data.index;
+  if (data.sent) pgeSent = { index: data.index, ...data.sent };
+  if (!had && data.sent && pgeData && pgeData.index === data.index && pgeData.phase === 'answer') pGeoRender();
+}
+function pGeoReveal(data) {
+  if (data.phase !== 'end') return;
+  if (pgeMap) { pgeMap.destroy(); pgeMap = null; }
+  const idx = data.ranking.findIndex(r => r.id === myId);
+  const r = data.ranking[idx];
+  renderWaiting(r ? `Où est-ce ? terminé<br><small>${idx + 1}e · ${r.points} pts</small>` : 'Partie terminée !', idx === 0 ? '🏆' : '🌍');
+}
+
+// ============================================================
+// ANAGRAMMES EXPRESS — sur le téléphone : les lettres et un champ de réponse
+// ============================================================
+let panData = null;
+let panPriv = {};
+let panHint = null;
+function pAnagramRender() {
+  const d = panData;
+  if (!d) return;
+  const head = `${P_LOGO}<p class="hint" style="margin:0 0 4px">🔀 ${d.index} / ${d.total} · ${escAttr(d.theme)}</p>`;
+  const me = panPriv.index === d.index ? panPriv : {};
+  if (d.phase === 'answer') {
+    const tiles = `<div class="an-tiles ph">${d.mixed.split('').map(ch => `<span>${escAttr(ch)}</span>`).join('')}</div>`;
+    const hint = panHint && panHint.index === d.index ? `<p class="rb-hint">💡 ${escAttr(panHint.mask)}</p>` : '';
+    if (me.found) { app.innerHTML = `${head}<div class="card en-phone">${tiles}<p style="font-size:1.6rem;font-weight:800">✅ Trouvé ! ${['🥇', '🥈', '🥉'][me.rank - 1] || ''}</p><p class="hint">« ${escAttr(me.last)} »</p></div>`; return; }
+    app.innerHTML = `${head}<div class="card en-phone">
+      <div class="ec-time"><i data-hv-bar="${d.deadline}" data-hv-total="${d.answerMs}"></i></div>
+      ${tiles}${hint}
+      <form id="anForm" class="rb-form"><input id="anIn" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="30" placeholder="Le mot…"><button class="yellow" type="submit">OK</button></form>
+      ${me.last ? `<p class="rb-wrong">❌ « ${escAttr(me.last)} » : non</p>` : '<p class="hint">Essais illimités · le premier qui trouve marque le plus</p>'}</div>`;
+    const inp = document.getElementById('anIn');
+    document.getElementById('anForm').onsubmit = (e) => { e.preventDefault(); const v = inp.value.trim(); if (v) playerAction('answer', { text: v }); inp.value = ''; };
+    setTimeout(() => inp.focus(), 50);
+  } else if (d.phase === 'reveal') {
+    const f = d.found.find(x => x.id === myId);
+    app.innerHTML = `${head}<div class="card en-phone"><p class="en-pfr sm">${escAttr(d.word)}</p><p style="font-size:1.5rem;font-weight:800">${f ? `✅ +${f.points}` : '❌ Pas trouvé'}</p></div>`;
+  }
+}
+function pAnagramActivate(data) {
+  const same = panData && panData.index === data.index && panData.phase === data.phase;
+  panData = data;
+  if (!same) pAnagramRender();
+}
+function pAnagramPrivate(data) {
+  panPriv = data;
+  if (panData && panData.index === data.index && panData.phase === 'answer') pAnagramRender();
+}
+function pAnagramUpdate(data) {
+  if (data.kind !== 'hint') return;
+  panHint = { index: data.index, mask: data.mask };
+  const old = document.querySelector('.en-phone .rb-hint');
+  if (old) old.textContent = `💡 ${data.mask}`;
+  else { const f = document.getElementById('anForm'); if (f) f.insertAdjacentHTML('beforebegin', `<p class="rb-hint">💡 ${escAttr(data.mask)}</p>`); }
+}
+function pAnagramReveal(data) {
+  if (data.phase !== 'end') return;
+  const idx = data.ranking.findIndex(r => r.id === myId);
+  const r = data.ranking[idx];
+  renderWaiting(r ? `Anagrammes terminées<br><small>${idx + 1}e · ${r.found}/${data.total} mots · ${r.points} pts</small>` : 'Partie terminée !', idx === 0 ? '🏆' : '🔀');
+}
+
+// ============================================================
+// PARI TENU — sur le téléphone : parier, relever le défi, juger
+// ============================================================
+let ppaData = null;
+let ppaPriv = {};
+let ppaBid = 5;
+function pPariRender() {
+  const d = ppaData;
+  if (!d) return;
+  const head = `${P_LOGO}<p class="hint" style="margin:0 0 4px">🎯 ${d.index} / ${d.total}</p>`;
+  const me = ppaPriv.index === d.index ? ppaPriv : {};
+  if (d.phase === 'bid') {
+    if (me.bid) { app.innerHTML = `${head}<div class="card en-phone"><p class="en-pfr">Citer ${escAttr(d.cat)}</p><p style="font-size:1.4rem;font-weight:800">🤫 Ton pari : ${me.bid}</p><p class="hint">En attente des autres…</p></div>`; return; }
+    app.innerHTML = `${head}<div class="card en-phone">
+      <div class="ec-time"><i data-hv-bar="${d.deadline}" data-hv-total="${d.bidMs}"></i></div>
+      <p class="en-pfr">Combien peux-tu citer ${escAttr(d.cat)} ?</p>
+      <div class="pa-stepper"><button data-d="-1">−</button><span id="paVal">${ppaBid}</span><button data-d="1">+</button></div>
+      <button class="yellow" id="paSend" style="width:100%">Parier ${ppaBid}</button>
+      <p class="hint">Si tu as le plus gros pari, tu devras les citer à voix haute !</p></div>`;
+    const upd = () => { document.getElementById('paVal').textContent = ppaBid; document.getElementById('paSend').textContent = `Parier ${ppaBid}`; };
+    app.querySelectorAll('[data-d]').forEach(b => b.onclick = () => { ppaBid = Math.min(d.maxBid || 30, Math.max(1, ppaBid + Number(b.dataset.d))); upd(); });
+    document.getElementById('paSend').onclick = () => { ppaPriv = { index: d.index, bid: ppaBid }; playerAction('bid', { bid: ppaBid }); pPariRender(); };
+  } else if (d.phase === 'challenge') {
+    if (d.activeId === myId) {
+      app.innerHTML = `${head}<div class="card en-phone"><h2>🗣️ À toi !</h2><p class="en-pfr">Cite ${d.target} ${escAttr(d.cat.replace(/^des /, ''))} à voix haute</p>
+        <button class="yellow" id="paDone" style="width:100%;margin-top:10px">✋ J'ai fini !</button></div>`;
+      document.getElementById('paDone').onclick = () => playerAction('done');
+    } else app.innerHTML = `${head}<div class="card en-phone"><p class="en-pfr">${escAttr(d.bidderName)} doit citer ${d.target} ${escAttr(d.cat.replace(/^des /, ''))}</p><p>👂 Écoute bien et compte !</p></div>`;
+  } else if (d.phase === 'judge') {
+    if (d.bidderId === myId) { app.innerHTML = `${head}<div class="card en-phone"><h2>⚖️ Verdict des autres…</h2><p>Croise les doigts !</p></div>`; return; }
+    const v = me.vote;
+    app.innerHTML = `${head}<div class="card en-phone">
+      <div class="ec-time"><i data-hv-bar="${d.deadline}" data-hv-total="${d.judgeMs}"></i></div>
+      <p class="en-pfr">${escAttr(d.bidderName)} a-t-il cité ses ${d.target} réponses ?</p>
+      <div class="ec-btns"><button class="ec-btn v ${v === true ? 'sel' : ''}" data-ok="1" ${v !== undefined && v !== null ? 'disabled' : ''}>✅ TENU</button><button class="ec-btn f ${v === false ? 'sel' : ''}" data-ok="0" ${v !== undefined && v !== null ? 'disabled' : ''}>❌ RATÉ</button></div></div>`;
+    app.querySelectorAll('[data-ok]').forEach(b => b.onclick = () => { ppaPriv = { index: d.index, vote: b.dataset.ok === '1' }; playerAction('judge', { ok: b.dataset.ok === '1' }); pPariRender(); });
+  } else if (d.phase === 'reveal') {
+    const g = (d.gains || []).find(x => x.name === myName);
+    app.innerHTML = `${head}<div class="card en-phone">${d.skipped ? '<p>😶 Personne n\'a parié.</p>' : `<div class="pa-result sm ${d.held ? 'ok' : 'ko'}">${d.held ? '✅ Tenu' : '❌ Raté'}</div><p style="font-size:1.4rem;font-weight:800">${g ? `+${g.points}` : '·'}</p>`}</div>`;
+  }
+}
+function pPariActivate(data) {
+  const same = ppaData && ppaData.index === data.index && ppaData.phase === data.phase;
+  ppaData = data;
+  if (!same) pPariRender();
+}
+function pPariPrivate(data) {
+  ppaPriv = { ...(ppaPriv.index === data.index ? ppaPriv : {}), ...data };
+  if (ppaPriv.bid === null) delete ppaPriv.bid;
+  if (ppaPriv.vote === null) delete ppaPriv.vote;
+  if (ppaData && ppaData.index === data.index) pPariRender();
+}
+function pPariReveal(data) {
+  if (data.phase !== 'end') return;
+  const idx = data.ranking.findIndex(r => r.id === myId);
+  const r = data.ranking[idx];
+  renderWaiting(r ? `Pari tenu terminé<br><small>${idx + 1}e · ${r.won} pari${r.won > 1 ? 's' : ''} tenu${r.won > 1 ? 's' : ''} · ${r.points} pts</small>` : 'Partie terminée !', idx === 0 ? '🏆' : '🎯');
+}
+
+// ============================================================
+// THERMOMÈTRE — sur le téléphone : deux curseurs (mon avis, la moyenne du groupe)
+// ============================================================
+let pthData = null;
+let pthSent = null; // { index, opinion, guess }
+function pThermoRender() {
+  const d = pthData;
+  if (!d) return;
+  const head = `${P_LOGO}<p class="hint" style="margin:0 0 4px">🌡️ ${d.index} / ${d.total}</p>`;
+  const fmt = (v) => String(v).replace('.', ',');
+  if (d.phase === 'answer') {
+    const sent = pthSent && pthSent.index === d.index ? pthSent : null;
+    if (sent) { app.innerHTML = `${head}<div class="card en-phone"><p class="en-pfr">${escAttr(d.q)}</p><p style="font-size:1.3rem;font-weight:800">✅ Avis ${sent.opinion} · pari ${fmt(sent.guess)}</p><p class="hint">En attente des autres…</p></div>`; return; }
+    app.innerHTML = `${head}<div class="card en-phone th-phone">
+      <div class="ec-time"><i data-hv-bar="${d.deadline}" data-hv-total="${d.answerMs}"></i></div>
+      <p class="en-pfr">${escAttr(d.q)}</p>
+      <label class="th-sl"><span>🙋 Ton avis : <b id="thO">5</b></span><input type="range" id="thOpinion" min="0" max="10" step="1" value="5"><small><i>${escAttr(d.low)}</i><i>${escAttr(d.high)}</i></small></label>
+      <label class="th-sl"><span>👥 Moyenne du groupe, selon toi : <b id="thG">5</b></span><input type="range" id="thGuess" min="0" max="10" step="0.5" value="5"><small><i>0</i><i>10</i></small></label>
+      <button class="yellow" id="thSend" style="width:100%">Valider</button></div>`;
+    const o = document.getElementById('thOpinion'), g = document.getElementById('thGuess');
+    o.oninput = () => { document.getElementById('thO').textContent = o.value; };
+    g.oninput = () => { document.getElementById('thG').textContent = fmt(g.value); };
+    document.getElementById('thSend').onclick = () => {
+      pthSent = { index: d.index, opinion: Number(o.value), guess: Number(g.value) };
+      playerAction('answer', { opinion: pthSent.opinion, guess: pthSent.guess });
+      pThermoRender();
+    };
+  } else if (d.phase === 'reveal') {
+    const r = d.results.find(x => x.id === myId);
+    app.innerHTML = `${head}<div class="card en-phone">
+      <p class="hint">Moyenne du groupe</p><div class="th-big">${d.avg === null ? '—' : fmt(d.avg)}</div>
+      <p style="font-size:1.4rem;font-weight:800">${r && r.answered ? `Ton pari : ${fmt(r.guess)} → +${r.points}` : '⏱️ Pas de réponse'}</p></div>`;
+  }
+}
+function pThermoActivate(data) {
+  const same = pthData && pthData.index === data.index && pthData.phase === data.phase;
+  pthData = data;
+  if (!same) pThermoRender();
+}
+function pThermoPrivate(data) {
+  if (data.sent) pthSent = { index: data.index, ...data.sent };
+  if (pthData && pthData.index === data.index && pthData.phase === 'answer') pThermoRender();
+}
+function pThermoReveal(data) {
+  if (data.phase !== 'end') return;
+  const idx = data.ranking.findIndex(r => r.id === myId);
+  const r = data.ranking[idx];
+  renderWaiting(r ? `Thermomètre terminé<br><small>${idx + 1}e · ${r.points} pts</small>` : 'Partie terminée !', idx === 0 ? '🏆' : '🌡️');
+}
+
+// ============================================================
+// DEUX VÉRITÉS, UN MENSONGE — sur le téléphone : écrire, puis voter
+// ============================================================
+let pvmData = null;
+let pvmPriv = {};
+let pvmDraft = { items: ['', '', ''], lie: null };
+function pVeritesRender() {
+  const d = pvmData;
+  if (!d) return;
+  if (d.phase === 'write') {
+    if (pvmPriv.phase === 'write' && pvmPriv.submitted) {
+      app.innerHTML = `${P_LOGO}<div class="card en-phone"><h2>✅ C'est envoyé !</h2>
+        <div class="vm-items sm">${pvmPriv.items.map((t, i) => `<div class="vm-item ${i === pvmPriv.lie ? 'lie' : ''}"><b>${i === pvmPriv.lie ? '🤥' : '✓'}</b><span>${escAttr(t)}</span></div>`).join('')}</div>
+        <p class="hint">En attente des autres joueurs…</p></div>`;
+      return;
+    }
+    app.innerHTML = `${P_LOGO}<div class="card en-phone vm-form">
+      <h2>3 affirmations sur toi</h2><p class="hint" style="margin-top:0">Deux vraies, une fausse. Touche 🤥 pour choisir le mensonge.</p>
+      ${[0, 1, 2].map(i => `<div class="vm-row"><textarea data-i="${i}" maxlength="140" rows="2" placeholder="Affirmation ${i + 1}">${escAttr(pvmDraft.items[i])}</textarea>
+        <button class="vm-lie ${pvmDraft.lie === i ? 'on' : ''}" data-lie="${i}" title="C'est le mensonge">🤥</button></div>`).join('')}
+      ${pvmPriv.error ? `<p class="rb-wrong">${escAttr(pvmPriv.error)}</p>` : ''}
+      <button class="yellow" id="vmSend" style="width:100%;margin-top:6px">Envoyer</button></div>`;
+    app.querySelectorAll('textarea').forEach(t => t.oninput = () => { pvmDraft.items[Number(t.dataset.i)] = t.value; });
+    app.querySelectorAll('[data-lie]').forEach(b => b.onclick = () => { pvmDraft.lie = Number(b.dataset.lie); app.querySelectorAll('[data-lie]').forEach(x => x.classList.toggle('on', x === b)); });
+    document.getElementById('vmSend').onclick = () => {
+      const items = pvmDraft.items.map(s => s.trim());
+      if (items.some(s => s.length < 3)) { pvmPriv = { ...pvmPriv, error: 'Remplis les trois affirmations.' }; return pVeritesRender(); }
+      if (pvmDraft.lie === null) { pvmPriv = { ...pvmPriv, error: 'Choisis laquelle est le mensonge (🤥).' }; return pVeritesRender(); }
+      playerAction('submit', { items, lie: pvmDraft.lie });
+    };
+  } else if (d.phase === 'vote') {
+    if (d.authorId === myId) { app.innerHTML = `${P_LOGO}<div class="card en-phone"><h2>😈 C'est ton tour !</h2><p>Les autres cherchent ton mensonge… Garde ton sérieux !</p></div>`; return; }
+    const mine = pvmPriv.phase === 'vote' && pvmPriv.turn === d.turn ? pvmPriv.vote : null;
+    app.innerHTML = `${P_LOGO}<div class="card en-phone">
+      <div class="ec-time"><i data-hv-bar="${d.deadline}" data-hv-total="${d.voteMs}"></i></div>
+      <p class="en-pfr">Le mensonge de ${escAttr(d.authorName)} ?</p>
+      <div class="en-btns">${d.items.map((t, i) => `<button class="en-btn ${mine === i ? 'sel' : ''}" data-v="${i}" ${mine !== null && mine !== undefined ? 'disabled' : ''}><b>${i + 1}</b>${escAttr(t)}</button>`).join('')}</div>
+      ${mine !== null && mine !== undefined ? '<p class="hint">Vote envoyé</p>' : ''}</div>`;
+    app.querySelectorAll('[data-v]').forEach(b => b.onclick = () => { playerAction('vote', { choice: Number(b.dataset.v) }); app.querySelectorAll('[data-v]').forEach(x => x.disabled = true); b.classList.add('sel'); });
+  } else if (d.phase === 'reveal') {
+    const lie = d.items.find(t => t.lie);
+    const me = d.items.find(t => t.voters.includes(myName));
+    app.innerHTML = `${P_LOGO}<div class="card en-phone">
+      <p class="hint">Le mensonge de ${escAttr(d.authorName)} :</p><p class="en-pfr">🤥 ${escAttr(lie.text)}</p>
+      <p style="font-size:1.5rem;font-weight:800">${d.authorId === myId ? (d.fooledCount ? `😈 +${d.authorPoints}` : '🕵️ Démasqué !') : me ? (me.lie ? '✅ +100' : '❌ Berné !') : '⏱️ Pas de vote'}</p></div>`;
+  }
+}
+function pVeritesActivate(data) {
+  const key = (x) => x ? `${x.phase}|${x.turn || 0}` : '';
+  const same = key(pvmData) === key(data);
+  if (data.phase === 'write' && (!pvmData || pvmData.phase !== 'write')) { pvmDraft = { items: ['', '', ''], lie: null }; pvmPriv = {}; }
+  pvmData = data;
+  if (!same) pVeritesRender();
+}
+function pVeritesPrivate(data) {
+  pvmPriv = data;
+  if (pvmData && pvmData.phase === data.phase) pVeritesRender();
+}
+function pVeritesReveal(data) {
+  if (data.phase !== 'end') return;
+  const idx = data.ranking.findIndex(r => r.id === myId);
+  const r = data.ranking[idx];
+  renderWaiting(r ? `Partie terminée<br><small>${idx + 1}e · ${r.found} mensonge${r.found > 1 ? 's' : ''} trouvé${r.found > 1 ? 's' : ''} · ${r.fooled} berné${r.fooled > 1 ? 's' : ''} · ${r.points} pts</small>` : 'Partie terminée !', idx === 0 ? '🏆' : '🤥');
+}
+
+// ============================================================
+// BUZZER — sur le téléphone : un gros bouton, puis les propositions pour celui qui a buzzé
+// ============================================================
+let pbzData = null;
+let pbzSent = null; // clé de la phase où j'ai déjà agi
+function pBuzzerRender() {
+  const d = pbzData;
+  if (!d) return;
+  const L = ['A', 'B', 'C', 'D', 'E', 'F'];
+  const head = `${P_LOGO}<p class="hint" style="margin:0 0 4px">🔔 ${d.index} / ${d.total}</p>`;
+  const key = `${d.phase}|${d.index}|${(d.locked || []).length}`;
+  const iAmLocked = (d.locked || []).some(l => l.id === myId);
+  if (d.phase === 'buzz') {
+    if (iAmLocked) { app.innerHTML = `${head}<div class="card en-phone"><p class="en-pfr">${escAttr(d.q)}</p><div class="bz-pbtn off">🔒</div><p class="hint">Tu es bloqué pour cette question.</p></div>`; return; }
+    const sent = pbzSent === key;
+    app.innerHTML = `${head}<div class="card en-phone"><p class="en-pfr">${escAttr(d.q)}</p>
+      <button class="bz-pbtn ${sent ? 'sent' : ''}" id="bzBtn" ${sent ? 'disabled' : ''}>${sent ? '…' : 'BUZZ !'}</button>
+      <p class="hint">${d.reopened ? 'Raté pour l\'autre : à toi de tenter ta chance !' : 'Le premier qui buzze répond.'}</p></div>`;
+    const b = document.getElementById('bzBtn');
+    const go = (e) => { e.preventDefault(); if (pbzSent === key) return; pbzSent = key; playerAction('buzz'); if (navigator.vibrate) navigator.vibrate(60); b.classList.add('sent'); b.textContent = '…'; b.disabled = true; };
+    b.addEventListener('pointerdown', go);
+  } else if (d.phase === 'answer') {
+    if (d.activeId !== myId) { app.innerHTML = `${head}<div class="card en-phone"><p class="en-pfr">${escAttr(d.q)}</p><p style="font-size:1.3rem;font-weight:800">🔔 ${escAttr(d.buzzerName)} répond…</p></div>`; return; }
+    const sent = pbzSent === key;
+    app.innerHTML = `${head}<div class="card en-phone">
+      <div class="ec-time"><i data-hv-bar="${d.answerDeadline}" data-hv-total="${d.answerMs}"></i></div>
+      <p class="en-pfr">${escAttr(d.q)}</p>
+      <div class="en-btns">${d.choices.map((c, i) => `<button class="en-btn" data-c="${i}" ${sent ? 'disabled' : ''}><b>${L[i]}</b>${escAttr(c)}</button>`).join('')}</div></div>`;
+    app.querySelectorAll('[data-c]').forEach(b => b.onclick = () => {
+      if (pbzSent === key) return;
+      pbzSent = key;
+      b.classList.add('sel');
+      app.querySelectorAll('[data-c]').forEach(x => x.disabled = true);
+      playerAction('answer', { choice: Number(b.dataset.c) });
+    });
+  } else if (d.phase === 'reveal') {
+    const mine = (d.tries || []).filter(t => t.id === myId);
+    const won = d.winner && d.winner.id === myId;
+    app.innerHTML = `${head}<div class="card en-phone">
+      <p class="en-pfr sm">✓ ${escAttr(d.choices[d.correct])}</p>
+      <p style="font-size:1.5rem;font-weight:800">${won ? '✅ +100' : mine.length ? `❌ ${d.penalty ? '−' + d.penalty : 'Raté'}` : d.winner ? `🏆 ${escAttr(d.winner.name)}` : '😶 Personne'}</p></div>`;
+  }
+}
+function pBuzzerActivate(data) {
+  const key = (x) => x ? `${x.phase}|${x.index}|${(x.locked || []).length}|${x.activeId || ''}` : '';
+  const same = key(pbzData) === key(data);
+  pbzData = data;
+  if (!same) pBuzzerRender();
+}
+function pBuzzerReveal(data) {
+  if (data.phase !== 'end') return;
+  const idx = data.ranking.findIndex(r => r.id === myId);
+  const r = data.ranking[idx];
+  renderWaiting(r ? `Buzzer terminé<br><small>${idx + 1}e · ${r.good} juste${r.good > 1 ? 's' : ''} · ${r.points} pts</small>` : 'Partie terminée !', idx === 0 ? '🏆' : '🔔');
+}
+
+// ============================================================
+// RÉBUS EMOJI — sur le téléphone : 4 choix ou une réponse à taper
+// ============================================================
+let prbData = null;
+let prbPriv = null; // { index, choice, found, tries, left, last, done }
+let prbHint = null;
+function pRebusRender() {
+  const d = prbData;
+  if (!d) return;
+  const L = ['A', 'B', 'C', 'D'];
+  const head = `${P_LOGO}<p class="hint" style="margin:0 0 4px">🧩 ${d.index} / ${d.total}</p>`;
+  const me = prbPriv && prbPriv.index === d.index ? prbPriv : {};
+  if (d.phase === 'answer') {
+    const top = `<div class="ec-time"><i data-hv-bar="${d.deadline}" data-hv-total="${d.answerMs || ''}"></i></div>
+      ${HVUi.levelChip(d.level)}<div class="rb-pemoji">${escAttr(d.emoji)}</div><p class="hint" style="margin:0">${escAttr(d.hint || '')}</p>`;
+    if (d.mode === 'choix') {
+      const mine = me.choice !== undefined && me.choice !== null ? me.choice : null;
+      app.innerHTML = `${head}<div class="card en-phone">${top}
+        <div class="en-btns">${d.choices.map((c, i) => `<button class="en-btn ${mine === i ? 'sel' : ''}" data-c="${i}" ${mine !== null ? 'disabled' : ''}><b>${L[i]}</b>${escAttr(c)}</button>`).join('')}</div>
+        ${mine !== null ? '<p class="hint">Réponse envoyée</p>' : ''}</div>`;
+      app.querySelectorAll('[data-c]').forEach(b => b.onclick = () => {
+        if (prbPriv && prbPriv.index === d.index && prbPriv.choice !== null && prbPriv.choice !== undefined) return;
+        prbPriv = { index: d.index, choice: Number(b.dataset.c) };
+        playerAction('answer', { choice: prbPriv.choice });
+        pRebusRender();
+      });
+    } else {
+      const hint = prbHint && prbHint.index === d.index ? `<p class="rb-hint">💡 ${escAttr(prbHint.mask)}</p>` : '';
+      if (me.found) app.innerHTML = `${head}<div class="card en-phone">${top}<p style="font-size:1.6rem;font-weight:800">✅ Trouvé !</p><p class="hint">« ${escAttr(me.last)} »</p></div>`;
+      else if (me.done) app.innerHTML = `${head}<div class="card en-phone">${top}<p style="font-size:1.3rem;font-weight:800">❌ Plus d'essai</p><p class="hint">Réponse à la révélation…</p></div>`;
+      else {
+        app.innerHTML = `${head}<div class="card en-phone">${top}${hint}
+          <form id="rbForm" class="rb-form"><input id="rbIn" type="text" autocomplete="off" autocapitalize="sentences" maxlength="80" placeholder="Ta réponse…"><button class="yellow" type="submit">Valider</button></form>
+          ${me.last ? `<p class="rb-wrong">❌ « ${escAttr(me.last)} » : ce n'est pas ça (${me.left} essai${me.left > 1 ? 's' : ''} restant${me.left > 1 ? 's' : ''})</p>` : '<p class="hint">3 essais · les accents et petites fautes sont tolérés</p>'}</div>`;
+        const inp = document.getElementById('rbIn');
+        document.getElementById('rbForm').onsubmit = (e) => { e.preventDefault(); const v = inp.value.trim(); if (v) playerAction('answer', { text: v }); inp.value = ''; };
+        setTimeout(() => inp.focus(), 50);
+      }
+    }
+  } else if (d.phase === 'reveal') {
+    const r = d.results.find(x => x.id === myId);
+    app.innerHTML = `${head}<div class="card en-phone">
+      <div class="rb-pemoji">${escAttr(d.emoji)}</div>
+      <p class="en-pfr sm">${escAttr(d.answer)}</p>
+      <p style="font-size:1.5rem;font-weight:800">${!r || !r.answered ? '⏱️ Pas trouvé' : r.ok ? `✅ +${r.points}` : '❌ Raté'}</p>
+      ${r && r.streak >= 3 ? `<p>🔥 Série de ${r.streak} !</p>` : ''}</div>`;
+  }
+}
+function pRebusActivate(data) {
+  const same = prbData && prbData.index === data.index && prbData.phase === data.phase;
+  prbData = data;
+  if (!same) pRebusRender();
+}
+function pRebusPrivate(data) {
+  prbPriv = { ...(prbPriv && prbPriv.index === data.index ? prbPriv : {}), ...data };
+  if (prbData && prbData.index === data.index && prbData.phase === 'answer') pRebusRender();
+}
+function pRebusUpdate(data) {
+  if (data.kind !== 'hint') return;
+  prbHint = { index: data.index, mask: data.mask };
+  const f = document.getElementById('rbForm');
+  if (f && !document.querySelector('.rb-hint')) f.insertAdjacentHTML('beforebegin', `<p class="rb-hint">💡 ${escAttr(data.mask)}</p>`);
+}
+function pRebusReveal(data) {
+  if (data.phase !== 'end') return;
+  const idx = data.ranking.findIndex(r => r.id === myId);
+  const r = data.ranking[idx];
+  renderWaiting(r ? `Rébus Emoji terminé<br><small>${idx + 1}e · ${r.good}/${data.total} trouvés · ${r.points} pts</small>` : 'Partie terminée !', idx === 0 ? '🏆' : '🧩');
+}
+
+// ============================================================
+// RÉVISIONS FLASH — sur le téléphone : 4 réponses, puis la fiche à retenir
+// ============================================================
+let prvData = null;
+let prvAns = null; // { index, choice }
+function pRevisionRender() {
+  const d = prvData;
+  if (!d) return;
+  const L = ['A', 'B', 'C', 'D'];
+  const head = `${P_LOGO}<p class="hint" style="margin:0 0 4px">🎓 ${d.index} / ${d.total}</p>`;
+  if (d.phase === 'answer') {
+    const mine = prvAns && prvAns.index === d.index ? prvAns.choice : null;
+    const quoted = d.mode === 'idea' || d.mode === 'example';
+    app.innerHTML = `${head}<div class="card en-phone">
+      <div class="ec-time"><i data-hv-bar="${d.deadline}" data-hv-total="${d.answerMs || ''}"></i></div>
+      ${HVUi.levelChip(d.level)}${d.recall ? ' <span class="hv-lv rv-recall">🔁 Rappel</span>' : ''}
+      <p class="hint" style="margin:6px 0 0">${escAttr(d.ask)}</p>
+      <p class="en-pfr rv-pprompt">${quoted ? '« ' : ''}${escAttr(d.prompt)}${quoted ? ' »' : ' ?'}</p>
+      <div class="en-btns${d.mode === 'concept' ? ' long' : ''}">${d.choices.map((c, i) => `<button class="en-btn ${mine === i ? 'sel' : ''}" data-c="${i}" ${mine !== null ? 'disabled' : ''}><b>${L[i]}</b>${escAttr(c)}</button>`).join('')}</div>
+      ${mine !== null ? '<p class="hint">Réponse envoyée</p>' : ''}</div>`;
+    app.querySelectorAll('[data-c]').forEach(b => b.onclick = () => {
+      if (prvAns && prvAns.index === d.index) return;
+      prvAns = { index: d.index, choice: Number(b.dataset.c) };
+      playerAction('answer', { choice: prvAns.choice });
+      pRevisionRender();
+    });
+  } else if (d.phase === 'reveal') {
+    const me = d.results.find(r => r.id === myId);
+    const f = d.fiche;
+    app.innerHTML = `${head}<div class="card en-phone">
+      <p style="font-size:1.5rem;font-weight:800;margin:0 0 8px">${!me || !me.answered ? '⏱️ Trop tard' : me.ok ? `✅ +${me.points}` : '❌ Raté'}</p>
+      <div class="rv-fiche sm">
+        <h3 class="rv-fconcept">${escAttr(f.concept)}</h3>
+        ${f.author || f.year ? `<p class="rv-fauthor">${escAttr(f.author || '')}${f.author && f.year ? ' · ' : ''}${escAttr(f.year || '')}</p>` : ''}
+        <p class="rv-fidea">${escAttr(f.idea)}</p>
+        ${f.example ? `<p class="rv-fex">💡 ${escAttr(f.example)}</p>` : ''}
+      </div>
+      ${d.willReturn ? '<p class="hint">🔁 Cette fiche reviendra plus tard.</p>' : ''}
+      ${me && me.streak >= 3 ? `<p>🔥 Série de ${me.streak} !</p>` : ''}</div>`;
+  }
+}
+function pRevisionActivate(data) {
+  const same = prvData && prvData.index === data.index && prvData.phase === data.phase;
+  prvData = data;
+  if (!same) pRevisionRender();
+}
+function pRevisionPrivate(data) {
+  if (data.choice !== null && data.choice !== undefined) prvAns = { index: data.index, choice: data.choice };
+  if (prvData && prvData.index === data.index && prvData.phase === 'answer') pRevisionRender();
+}
+function pRevisionReveal(data) {
+  if (data.phase !== 'end') return;
+  const idx = data.ranking.findIndex(r => r.id === myId);
+  const r = data.ranking[idx];
+  if (!r) return renderWaiting('Partie terminée !', '🎓');
+  app.innerHTML = `${P_LOGO}<div class="card en-phone">
+    <div style="font-size:3rem">${idx === 0 ? '🏆' : '🎓'}</div>
+    <h2>Révisions terminées</h2>
+    <p>${idx + 1}e · ${r.good}/${data.total} justes · ${r.points} pts</p>
+    ${r.missed.length ? `<div class="rv-review sm"><h4>📌 Tes fiches à revoir</h4>${r.missed.map(m => `<div><b>${escAttr(m)}</b></div>`).join('')}</div>` : '<p>🏅 Aucune erreur, bravo !</p>'}
+  </div>`;
 }
 
 // ============================================================

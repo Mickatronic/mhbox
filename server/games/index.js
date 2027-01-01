@@ -10,6 +10,14 @@ const cagnotte = require('./cagnotte');
 const bluff = require('./bluff');
 const pousselettres = require('./pousselettres');
 const estimation = require('./estimation');
+const geo = require('./geo');
+const anagram = require('./anagram');
+const pari = require('./pari');
+const thermo = require('./thermo');
+const verites = require('./verites');
+const buzzer = require('./buzzer');
+const rebus = require('./rebus');
+const revision = require('./revision');
 const english = require('./english');
 const eclair = require('./eclair');
 const sondage = require('./sondage');
@@ -56,6 +64,22 @@ const registry = {
     desc: 'Des affirmations à la chaîne, quelques secondes pour trancher : VRAI ou FAUX ? Plus tu es rapide, plus tu marques… mais une erreur coûte des points.' },
   english:     { label: '🎩 So British !', kind: '🧠 Quiz', duration: '5 min', minPlayers: 1, mod: english,
     desc: 'Une phrase en français, quatre versions en anglais : une seule est juste, les autres sont des pièges (faux amis, mot-à-mot, fautes classiques). Trouve la bonne, et vite !' },
+  revision:    { label: '🎓 Révisions Flash', kind: '📚 Révisions', duration: '5-10 min', minPlayers: 1, mod: revision,
+    desc: 'Des fiches à mémoriser (théories économiques, management, SI, rhétorique, manipulation) : idée, auteur, exemple… Quatre réponses, une seule juste, puis la fiche complète. Les fiches ratées reviennent plus tard.' },
+  rebus:       { label: '🧩 Rébus Emoji', kind: '🧠 Quiz', duration: '5 min', minPlayers: 1, mod: rebus,
+    desc: 'Une suite d\'emojis s\'affiche : quel film, quelle série, quelle expression ou quel pays se cache derrière ? Quatre propositions, ou la réponse à taper pour les plus forts.' },
+  buzzer:      { label: '🔔 Buzzer', kind: '🧠 Quiz', duration: '5-10 min', minPlayers: 2, mod: buzzer,
+    desc: 'Comme sur un plateau télé : la question s\'affiche, le premier qui buzze sur son téléphone voit les réponses et doit trouver. Une erreur et il est bloqué : aux autres de tenter leur chance !' },
+  verites:     { label: '🤥 Deux vérités, un mensonge', kind: '🎭 Ambiance', duration: '10 min', minPlayers: 3, mod: verites,
+    desc: 'Chacun écrit trois affirmations sur lui, dont une fausse. À tour de rôle, les autres doivent démasquer le mensonge. On marque en trouvant… et en bernant les autres !' },
+  thermo:      { label: '🌡️ Thermomètre', kind: '🎭 Ambiance', duration: '5-10 min', minPlayers: 3, mod: thermo,
+    desc: 'De 0 à 10, la pizza à l\'ananas, c\'est acceptable ? Donne ton avis… puis devine la moyenne du groupe. Celui qui connaît le mieux ses amis gagne !' },
+  pari:        { label: '🎯 Pari tenu', kind: '🗣️ Oral', duration: '10 min', minPlayers: 3, mod: pari,
+    desc: 'Une catégorie, des paris secrets : combien pouvez-vous en citer ? Le plus gros pari doit tenir parole à voix haute avant la fin du chrono… et ce sont les autres qui jugent !' },
+  anagram:     { label: '🔀 Anagrammes Express', kind: '🔤 Lettres', duration: '5 min', minPlayers: 1, mod: anagram,
+    desc: 'Les lettres d\'un mot sont mélangées, le thème est donné : le premier qui retrouve le mot marque le plus. Une lettre se dévoile régulièrement pour aider.' },
+  geo:         { label: '🌍 Où est-ce ?', kind: '🧠 Quiz', duration: '5-10 min', minPlayers: 1, mod: geo,
+    desc: 'Une ville, un monument, un pays : pose ton épingle sur la carte du monde de ton téléphone (zoom, frontières, villes en option). Le plus proche gagne !' },
 };
 
 module.exports = { registry };

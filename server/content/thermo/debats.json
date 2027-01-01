@@ -1,0 +1,120 @@
+{
+  "name": "Débats de soirée",
+  "icon": "🔥",
+  "tags": [
+    "débat",
+    "soirée"
+  ],
+  "questions": [
+    {
+      "q": "Regarder la fin d'un film en premier ?",
+      "low": "Sacrilège",
+      "high": "Aucun problème"
+    },
+    {
+      "q": "Les chaussettes dans des sandales ?",
+      "low": "Crime de mode",
+      "high": "Confort absolu"
+    },
+    {
+      "q": "Répondre à un message vocal par écrit ?",
+      "low": "Malpoli",
+      "high": "Tout à fait normal"
+    },
+    {
+      "q": "Mettre Noël en musique dès novembre ?",
+      "low": "Beaucoup trop tôt",
+      "high": "Dès octobre !"
+    },
+    {
+      "q": "Les séries en version originale sous-titrée ?",
+      "low": "Fatigant",
+      "high": "Seule option possible"
+    },
+    {
+      "q": "Partir en vacances sans aucun programme ?",
+      "low": "Angoissant",
+      "high": "Le rêve"
+    },
+    {
+      "q": "Faire la bise aux inconnus ?",
+      "low": "Non merci",
+      "high": "Naturel"
+    },
+    {
+      "q": "Laisser les enfants avoir un téléphone à 10 ans ?",
+      "low": "Beaucoup trop tôt",
+      "high": "Normal aujourd'hui"
+    },
+    {
+      "q": "Dormir avec son animal dans le lit ?",
+      "low": "Jamais",
+      "high": "Indispensable"
+    },
+    {
+      "q": "Les films d'horreur ?",
+      "low": "Je ne dors plus",
+      "high": "J'adore avoir peur"
+    },
+    {
+      "q": "Arriver 15 minutes en retard à une soirée ?",
+      "low": "Impoli",
+      "high": "C'est la politesse"
+    },
+    {
+      "q": "Les réseaux sociaux ont-ils rendu le monde meilleur ?",
+      "low": "Pire",
+      "high": "Bien meilleur"
+    },
+    {
+      "q": "Chanter sous la douche ?",
+      "low": "Jamais",
+      "high": "Concert quotidien"
+    },
+    {
+      "q": "Se lever à 5 h pour être productif ?",
+      "low": "Torture",
+      "high": "Le secret du bonheur"
+    },
+    {
+      "q": "Les lunettes de soleil à l'intérieur ?",
+      "low": "Ridicule",
+      "high": "Stylé"
+    },
+    {
+      "q": "Offrir de l'argent comme cadeau ?",
+      "low": "Impersonnel",
+      "high": "Le cadeau parfait"
+    },
+    {
+      "q": "La musique à fond dans les transports ?",
+      "low": "Insupportable",
+      "high": "Chacun son ambiance"
+    },
+    {
+      "q": "Faire son lit chaque matin ?",
+      "low": "Inutile",
+      "high": "Indispensable"
+    },
+    {
+      "q": "Les vacances en camping ?",
+      "low": "L'enfer",
+      "high": "Le paradis"
+    },
+    {
+      "q": "L'astrologie, c'est sérieux ?",
+      "low": "Pas du tout",
+      "high": "Totalement"
+    },
+    {
+      "q": "Donner un spoiler d'une série déjà sortie depuis un an ?",
+      "low": "Impardonnable",
+      "high": "Prescription !"
+    },
+    {
+      "q": "Travailler en musique ?",
+      "low": "Impossible",
+      "high": "Indispensable"
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "name": "Séries & émissions",
+  "icon": "📺",
+  "hint": "Une série ou une émission",
+  "items": [
+    {
+      "emoji": "🐉👑⚔️",
+      "answer": "Game of Thrones",
+      "level": 1,
+      "alts": [
+        "Le Trône de fer"
+      ]
+    },
+    {
+      "emoji": "🧪💰🚐",
+      "answer": "Breaking Bad",
+      "level": 2
+    },
+    {
+      "emoji": "🧟🔫🏚️",
+      "answer": "The Walking Dead",
+      "level": 1,
+      "alts": [
+        "Walking Dead"
+      ]
+    },
+    {
+      "emoji": "🔴🎭💰",
+      "answer": "La Casa de Papel",
+      "level": 1,
+      "alts": [
+        "Casa de Papel"
+      ]
+    },
+    {
+      "emoji": "👦🚲🔦👾",
+      "answer": "Stranger Things",
+      "level": 1
+    },
+    {
+      "emoji": "☕🛋️👫",
+      "answer": "Friends",
+      "level": 1
+    },
+    {
+      "emoji": "🏥❤️🩺",
+      "answer": "Grey's Anatomy",
+      "level": 2
+    },
+    {
+      "emoji": "👑💂🇬🇧",
+      "answer": "The Crown",
+      "level": 2
+    },
+    {
+      "emoji": "🦑💰🎮",
+      "answer": "Squid Game",
+      "level": 1
+    },
+    {
+      "emoji": "🍩👨‍👩‍👧‍👦💛",
+      "answer": "Les Simpson",
+      "level": 1,
+      "alts": [
+        "The Simpsons",
+        "Simpson"
+      ]
+    },
+    {
+      "emoji": "🕵️🔍🎻",
+      "answer": "Sherlock",
+      "level": 2
+    },
+    {
+      "emoji": "🏝️✈️🔢",
+      "answer": "Lost",
+      "level": 2
+    },
+    {
+      "emoji": "🧽⭐🍍",
+      "answer": "Bob l'éponge",
+      "level": 1,
+      "alts": [
+        "Spongebob"
+      ]
+    },
+    {
+      "emoji": "🪓🛶⚔️",
+      "answer": "Vikings",
+      "level": 2
+    },
+    {
+      "emoji": "🖤🏫✋",
+      "answer": "Mercredi",
+      "level": 2,
+      "alts": [
+        "Wednesday"
+      ]
+    },
+    {
+      "emoji": "🔪🩸🕵️",
+      "answer": "Dexter",
+      "level": 3
+    },
+    {
+      "emoji": "🔪👨‍🍳🏆",
+      "answer": "Top Chef",
+      "level": 2
+    },
+    {
+      "emoji": "🚀🖖",
+      "answer": "Star Trek",
+      "level": 2
+    },
+    {
+      "emoji": "🤓🔬🛋️",
+      "answer": "The Big Bang Theory",
+      "level": 2,
+      "alts": [
+        "Big Bang Theory"
+      ]
+    },
+    {
+      "emoji": "🏰⚔️🍗",
+      "answer": "Kaamelott",
+      "level": 3
+    },
+    {
+      "emoji": "🗼👠💼",
+      "answer": "Emily in Paris",
+      "level": 1
+    },
+    {
+      "emoji": "🏠👩‍🦰💄🔪",
+      "answer": "Desperate Housewives",
+      "level": 3
+    },
+    {
+      "emoji": "🎤⭐🗳️",
+      "answer": "The Voice",
+      "level": 2
+    },
+    {
+      "emoji": "👑🏰🐉🔥",
+      "answer": "House of the Dragon",
+      "level": 3
+    },
+    {
+      "emoji": "🏫🎤🎶",
+      "answer": "Glee",
+      "level": 3
+    },
+    {
+      "emoji": "♟️👩",
+      "answer": "Le Jeu de la dame",
+      "level": 3,
+      "alts": [
+        "The Queen's Gambit"
+      ]
+    },
+    {
+      "emoji": "🧑‍🚀🌍🤣",
+      "answer": "Rick et Morty",
+      "level": 3,
+      "alts": [
+        "Rick and Morty"
+      ]
+    },
+    {
+      "emoji": "💰❓🎙️",
+      "answer": "Qui veut gagner des millions ?",
+      "level": 2,
+      "alts": [
+        "Qui veut gagner des millions"
+      ]
+    },
+    {
+      "emoji": "🏝️🔥🧭",
+      "answer": "Koh-Lanta",
+      "level": 2,
+      "alts": [
+        "Koh Lanta"
+      ]
+    }
+  ]
+}

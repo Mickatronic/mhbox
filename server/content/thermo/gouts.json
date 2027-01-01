@@ -1,0 +1,109 @@
+{
+  "name": "Goûts & dégoûts",
+  "icon": "🍕",
+  "tags": [
+    "nourriture"
+  ],
+  "questions": [
+    {
+      "q": "La pizza à l'ananas, c'est acceptable ?",
+      "low": "Crime culinaire",
+      "high": "Chef-d'œuvre"
+    },
+    {
+      "q": "À quel point aimes-tu la coriandre ?",
+      "low": "Goût de savon",
+      "high": "J'en mets partout"
+    },
+    {
+      "q": "Le fromage qui pue, c'est bon ?",
+      "low": "Fuyez !",
+      "high": "Plus ça sent, mieux c'est"
+    },
+    {
+      "q": "Les chips au vinaigre ?",
+      "low": "Jamais",
+      "high": "Mon péché mignon"
+    },
+    {
+      "q": "Manger des escargots ?",
+      "low": "Impensable",
+      "high": "Avec plaisir"
+    },
+    {
+      "q": "Le chocolat noir à 90 % ?",
+      "low": "Trop amer",
+      "high": "Le seul vrai chocolat"
+    },
+    {
+      "q": "Les épinards ?",
+      "low": "Cauchemar de cantine",
+      "high": "Délicieux"
+    },
+    {
+      "q": "Le café sans sucre ?",
+      "low": "Imbuvable",
+      "high": "Évidemment"
+    },
+    {
+      "q": "La mayonnaise avec les frites ?",
+      "low": "Hérésie",
+      "high": "Indispensable"
+    },
+    {
+      "q": "Les plats très épicés ?",
+      "low": "Je pleure",
+      "high": "Jamais assez fort"
+    },
+    {
+      "q": "Le foie gras ?",
+      "low": "Non merci",
+      "high": "Le meilleur du réveillon"
+    },
+    {
+      "q": "Manger des insectes grillés ?",
+      "low": "Plutôt mourir",
+      "high": "Pourquoi pas !"
+    },
+    {
+      "q": "Les huîtres ?",
+      "low": "Beurk",
+      "high": "Un régal"
+    },
+    {
+      "q": "Le brocoli ?",
+      "low": "Petits arbres tristes",
+      "high": "J'adore"
+    },
+    {
+      "q": "Les céréales mises avant le lait ?",
+      "low": "N'importe quoi",
+      "high": "Évidemment, dans cet ordre"
+    },
+    {
+      "q": "La pâte à tartiner à la cuillère, directement dans le pot ?",
+      "low": "Jamais de la vie",
+      "high": "Tous les jours"
+    },
+    {
+      "q": "Le thé ?",
+      "low": "De l'eau chaude triste",
+      "high": "Ma boisson préférée"
+    },
+    {
+      "q": "Les sushis ?",
+      "low": "Poisson cru, non",
+      "high": "Je pourrais en manger tous les jours"
+    },
+    {
+      "q": "Le pain de mie ?",
+      "low": "Du coton",
+      "high": "Moelleux parfait"
+    },
+    {
+      "q": "Une raclette en plein été ?",
+      "low": "Jamais",
+      "high": "Toute l'année !"
+    }
+  ]
+}

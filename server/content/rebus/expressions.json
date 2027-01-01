@@ -1,0 +1,183 @@
+{
+  "name": "Expressions françaises",
+  "icon": "💬",
+  "hint": "Une expression",
+  "items": [
+    {
+      "emoji": "🐰➡️🙋",
+      "answer": "Poser un lapin",
+      "level": 1
+    },
+    {
+      "emoji": "🐓➡️🫏",
+      "answer": "Passer du coq à l'âne",
+      "level": 2
+    },
+    {
+      "emoji": "👀💸",
+      "answer": "Coûter les yeux de la tête",
+      "level": 1
+    },
+    {
+      "emoji": "🍎😵",
+      "answer": "Tomber dans les pommes",
+      "level": 1
+    },
+    {
+      "emoji": "🌙😶",
+      "answer": "Être dans la lune",
+      "level": 1,
+      "alts": [
+        "Etre dans la lune"
+      ]
+    },
+    {
+      "emoji": "🔙🐑🐑",
+      "answer": "Revenir à nos moutons",
+      "level": 2,
+      "alts": [
+        "Revenons à nos moutons"
+      ]
+    },
+    {
+      "emoji": "🪨🐦🐦",
+      "answer": "Faire d'une pierre deux coups",
+      "level": 2
+    },
+    {
+      "emoji": "💧🏺🌊",
+      "answer": "La goutte d'eau qui fait déborder le vase",
+      "level": 2,
+      "alts": [
+        "La goutte d'eau"
+      ]
+    },
+    {
+      "emoji": "🐱🐱✊",
+      "answer": "Avoir d'autres chats à fouetter",
+      "level": 2
+    },
+    {
+      "emoji": "🦆🥶",
+      "answer": "Un froid de canard",
+      "level": 1,
+      "alts": [
+        "Froid de canard"
+      ]
+    },
+    {
+      "emoji": "✋🦱😴",
+      "answer": "Avoir un poil dans la main",
+      "level": 1
+    },
+    {
+      "emoji": "🐔🦷",
+      "answer": "Quand les poules auront des dents",
+      "level": 1
+    },
+    {
+      "emoji": "🐛👃",
+      "answer": "Tirer les vers du nez",
+      "level": 2
+    },
+    {
+      "emoji": "🐺🍽️",
+      "answer": "Avoir une faim de loup",
+      "level": 1,
+      "alts": [
+        "Une faim de loup"
+      ]
+    },
+    {
+      "emoji": "🥕🥕🔥",
+      "answer": "Les carottes sont cuites",
+      "level": 1
+    },
+    {
+      "emoji": "🐟💧😀",
+      "answer": "Heureux comme un poisson dans l'eau",
+      "level": 1,
+      "alts": [
+        "Comme un poisson dans l'eau"
+      ]
+    },
+    {
+      "emoji": "🍐🧀",
+      "answer": "Entre la poire et le fromage",
+      "level": 3
+    },
+    {
+      "emoji": "🐄🇪🇸🗣️",
+      "answer": "Parler français comme une vache espagnole",
+      "level": 3
+    },
+    {
+      "emoji": "🔥🏞️❌",
+      "answer": "Il n'y a pas le feu au lac",
+      "level": 2
+    },
+    {
+      "emoji": "👅🐱",
+      "answer": "Donner sa langue au chat",
+      "level": 1
+    },
+    {
+      "emoji": "🧈💰",
+      "answer": "Vouloir le beurre et l'argent du beurre",
+      "level": 2,
+      "alts": [
+        "Le beurre et l'argent du beurre"
+      ]
+    },
+    {
+      "emoji": "🐻💰🔫",
+      "answer": "Vendre la peau de l'ours avant de l'avoir tué",
+      "level": 3,
+      "alts": [
+        "Vendre la peau de l'ours"
+      ]
+    },
+    {
+      "emoji": "🦶🔨",
+      "answer": "Casser les pieds",
+      "level": 2
+    },
+    {
+      "emoji": "🐘🏺",
+      "answer": "Comme un éléphant dans un magasin de porcelaine",
+      "level": 3,
+      "alts": [
+        "Un éléphant dans un magasin de porcelaine"
+      ]
+    },
+    {
+      "emoji": "☁️7️⃣",
+      "answer": "Être au septième ciel",
+      "level": 2,
+      "alts": [
+        "Etre au septième ciel",
+        "Au septième ciel"
+      ]
+    },
+    {
+      "emoji": "🐜🐜💃",
+      "answer": "Avoir des fourmis dans les jambes",
+      "level": 2
+    },
+    {
+      "emoji": "🦋🤢",
+      "answer": "Avoir des papillons dans le ventre",
+      "level": 3
+    },
+    {
+      "emoji": "🍋🍋🗜️",
+      "answer": "Presser comme un citron",
+      "level": 3
+    },
+    {
+      "emoji": "🐌🐌⏳",
+      "answer": "Avancer comme un escargot",
+      "level": 3
+    }
+  ]
+}

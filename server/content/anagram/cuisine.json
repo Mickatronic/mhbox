@@ -1,0 +1,43 @@
+{
+  "name": "Cuisine",
+  "icon": "🍳",
+  "tags": [
+    "lettres"
+  ],
+  "words": [
+    "fromage",
+    "baguette",
+    "croissant",
+    "chocolat",
+    "confiture",
+    "omelette",
+    "raclette",
+    "fondue",
+    "crêpe",
+    "gaufre",
+    "spaghetti",
+    "lasagne",
+    "tomate",
+    "carotte",
+    "poireau",
+    "courgette",
+    "aubergine",
+    "pomme",
+    "banane",
+    "cerise",
+    "fraise",
+    "framboise",
+    "abricot",
+    "citron",
+    "orange",
+    "ananas",
+    "vanille",
+    "cannelle",
+    "moutarde",
+    "vinaigre",
+    "salade",
+    "soupe",
+    "yaourt",
+    "beurre"
+  ]
+}

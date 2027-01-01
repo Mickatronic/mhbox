@@ -1,0 +1,243 @@
+{
+ "name": "Merveilles de la nature",
+ "icon": "🏔️",
+ "tags": [
+  "nature",
+  "monde"
+ ],
+ "view": [
+  -170,
+  -56,
+  190,
+  78
+ ],
+ "scale": 800,
+ "ask": "le site",
+ "hintAt": "reveal",
+ "items": [
+  {
+   "name": "L'Everest",
+   "lat": 27.9881,
+   "lon": 86.925,
+   "level": "facile",
+   "hint": "Himalaya"
+  },
+  {
+   "name": "Le Kilimandjaro",
+   "lat": -3.0674,
+   "lon": 37.3556,
+   "level": "moyen",
+   "hint": "Tanzanie"
+  },
+  {
+   "name": "Le mont Fuji",
+   "lat": 35.3606,
+   "lon": 138.7274,
+   "level": "moyen",
+   "hint": "Japon"
+  },
+  {
+   "name": "Les chutes du Niagara",
+   "lat": 43.0962,
+   "lon": -79.0377,
+   "level": "moyen",
+   "hint": "Canada / États-Unis"
+  },
+  {
+   "name": "Le Grand Canyon",
+   "lat": 36.1069,
+   "lon": -112.1129,
+   "level": "moyen",
+   "hint": "Arizona"
+  },
+  {
+   "name": "Uluru",
+   "lat": -25.3444,
+   "lon": 131.0369,
+   "level": "moyen",
+   "hint": "Australie"
+  },
+  {
+   "name": "Les chutes d'Iguazú",
+   "lat": -25.6953,
+   "lon": -54.4367,
+   "level": "difficile",
+   "hint": "Argentine / Brésil"
+  },
+  {
+   "name": "Les chutes Victoria",
+   "lat": -17.9243,
+   "lon": 25.8572,
+   "level": "difficile",
+   "hint": "Zambie / Zimbabwe"
+  },
+  {
+   "name": "Le mont Blanc",
+   "lat": 45.8326,
+   "lon": 6.8652,
+   "level": "facile",
+   "hint": "Alpes"
+  },
+  {
+   "name": "La baie d'Along",
+   "lat": 20.9101,
+   "lon": 107.1839,
+   "level": "difficile",
+   "hint": "Viêt Nam"
+  },
+  {
+   "name": "Bora-Bora",
+   "lat": -16.5004,
+   "lon": -151.7415,
+   "level": "difficile",
+   "hint": "Polynésie française"
+  },
+  {
+   "name": "La mer Morte",
+   "lat": 31.559,
+   "lon": 35.4732,
+   "level": "moyen",
+   "hint": "Israël / Jordanie"
+  },
+  {
+   "name": "Le lac Titicaca",
+   "lat": -15.9254,
+   "lon": -69.3354,
+   "level": "difficile",
+   "hint": "Pérou / Bolivie"
+  },
+  {
+   "name": "La montagne de la Table",
+   "lat": -33.9628,
+   "lon": 18.4098,
+   "level": "difficile",
+   "hint": "Le Cap"
+  },
+  {
+   "name": "La Grande Barrière de corail (Cairns)",
+   "lat": -16.9186,
+   "lon": 145.7781,
+   "level": "moyen",
+   "hint": "Australie"
+  },
+  {
+   "name": "Les îles Galápagos",
+   "lat": -0.9538,
+   "lon": -90.9656,
+   "level": "difficile",
+   "hint": "Équateur"
+  },
+  {
+   "name": "Le Salar d'Uyuni",
+   "lat": -20.1338,
+   "lon": -67.4891,
+   "level": "difficile",
+   "hint": "Bolivie"
+  },
+  {
+   "name": "Le volcan Etna",
+   "lat": 37.751,
+   "lon": 14.9934,
+   "level": "moyen",
+   "hint": "Sicile"
+  },
+  {
+   "name": "Le Vésuve",
+   "lat": 40.8224,
+   "lon": 14.4289,
+   "level": "moyen",
+   "hint": "Naples"
+  },
+  {
+   "name": "Le Cervin",
+   "lat": 45.9763,
+   "lon": 7.6586,
+   "level": "difficile",
+   "hint": "Suisse / Italie"
+  },
+  {
+   "name": "La dune du Pilat",
+   "lat": 44.5892,
+   "lon": -1.213,
+   "level": "moyen",
+   "hint": "Gironde"
+  },
+  {
+   "name": "Les gorges du Verdon",
+   "lat": 43.7497,
+   "lon": 6.3281,
+   "level": "moyen",
+   "hint": "Provence"
+  },
+  {
+   "name": "Le cirque de Gavarnie",
+   "lat": 42.696,
+   "lon": -0.0093,
+   "level": "difficile",
+   "hint": "Pyrénées"
+  },
+  {
+   "name": "Le Piton de la Fournaise",
+   "lat": -21.2444,
+   "lon": 55.7089,
+   "level": "difficile",
+   "hint": "La Réunion"
+  },
+  {
+   "name": "Le Sahara (Tamanrasset)",
+   "lat": 22.785,
+   "lon": 5.5228,
+   "level": "moyen",
+   "hint": "Algérie"
+  },
+  {
+   "name": "Le fleuve Amazone (Manaus)",
+   "lat": -3.119,
+   "lon": -60.0217,
+   "level": "moyen",
+   "hint": "Brésil"
+  },
+  {
+   "name": "Le Yellowstone (Old Faithful)",
+   "lat": 44.4605,
+   "lon": -110.8281,
+   "level": "difficile",
+   "hint": "Wyoming"
+  },
+  {
+   "name": "Le Serengeti",
+   "lat": -2.3333,
+   "lon": 34.8333,
+   "level": "difficile",
+   "hint": "Tanzanie"
+  },
+  {
+   "name": "Le mont Sinaï",
+   "lat": 28.5392,
+   "lon": 33.975,
+   "level": "difficile",
+   "hint": "Égypte"
+  },
+  {
+   "name": "Le cap Horn",
+   "lat": -55.9833,
+   "lon": -67.2667,
+   "level": "difficile",
+   "hint": "Chili"
+  },
+  {
+   "name": "Le cap Nord",
+   "lat": 71.1725,
+   "lon": 25.7831,
+   "level": "difficile",
+   "hint": "Norvège"
+  },
+  {
+   "name": "Le fjord de Geiranger",
+   "lat": 62.1008,
+   "lon": 7.2059,
+   "level": "difficile",
+   "hint": "Norvège"
+  }
+ ]
+}

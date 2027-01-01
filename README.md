@@ -9,10 +9,10 @@ Plateforme de soirée jeux façon **Jackbox Party Pack**, auto-hébergeable : un
 (TV/vidéoprojecteur) + les joueurs qui répondent/votent/dessinent depuis leur téléphone.
 L'hôte compose une **playlist de mini-jeux** au lancement, le score est cumulé sur toute la soirée.
 
-## Les 18 mini-jeux
+## Les 26 mini-jeux
 
 À l'étape « Jeux » de l'assistant, chaque tuile affiche le **genre** du jeu (🧠 Quiz, 😂 Rire,
-🎭 Bluff, 🔤 Lettres, 🎯 Estimation, 🗣️ Oral, 🎨 Dessin, 🕵️ Déduction), une **description** (ce que c'est, comment on joue),
+🎭 Bluff, 🔤 Lettres, 🎯 Estimation, 🗣️ Oral, 🎨 Dessin, 🕵️ Déduction, 🎭 Ambiance, 📚 Révisions), une **description** (ce que c'est, comment on joue),
 le nombre de joueurs minimum et une **durée indicative** (champs `kind`, `desc`, `duration` de
 `server/games/index.js`).
 
@@ -84,11 +84,15 @@ le nombre de joueurs minimum et une **durée indicative** (champs `kind`, `desc`
   fonctionnent tels quels. Exemple de chaque type : paquet *Méli-mélo (tous les types)*. La bonne
   réponse n'est jamais envoyée aux téléphones avant la révélation.
 
-  **Thèmes fournis** : 41 paquets (≈ 5 000 questions) : 37 grands thèmes (**au moins 100
+  **Thèmes fournis** : 46 paquets (≈ 5 300 questions) : 37 grands thèmes (**au moins 100
   questions** dont 40 🔥 difficiles), dont *🏰 Disney & Pixar* (153 questions, avec des
   personnages secondaires, des répliques et des scènes précises) et un pour rire : *🤪 Insolite :
   vrai ou faux ?*, plus 4 thèmes **par décennie** (*📼 Années 80*, *💿 Années 90*, *📱 Années
-  2000*, *🤳 Années 2010* : 24 questions chacun, moitié difficiles). La difficulté de chaque
+  2000*, *🤳 Années 2010* : 24 questions chacun, moitié difficiles), et 5 thèmes **de révision**
+  tirés des fiches de 🎓 Révisions Flash (*📈 Théories économiques*, *🏢 Théories du management*,
+  *💻 Management des SI*, *🎤 Rhétorique & éloquence*, *🧠 Influence & manipulation* : 324
+  questions, « quelle notion correspond à cette idée ? », « qui est associé à… ? », « quel
+  procédé illustre cet exemple ? »). La difficulté de chaque
   question s'affiche (🟢 classique / 🔴 difficile) sur la TV et les téléphones. Les nouvelles questions restent en QCM / vrai-faux mais varient les angles :
   anecdotes, coulisses, dates et chiffres (histoire d'un groupe, d'un livre, d'un tournage…)
   plutôt que « quel est le titre / qui est l'auteur ».
@@ -105,7 +109,7 @@ le nombre de joueurs minimum et une **durée indicative** (champs `kind`, `desc`
   et le podium affichent les ex aequo.
 
   Chronos configurables séparément pour le choix des thèmes préférés, la désignation du thème,
-  et chaque question. 41 thèmes fournis (cinéma, histoire, sport, sciences, mythologie, jeux
+  et chaque question. 46 thèmes fournis (cinéma, histoire, sport, sciences, mythologie, jeux
   vidéo, etc.), à compléter ou enrichir via `/admin` — le format
   est inchangé, une IA peut générer un lot de questions à coller directement dans le paquet
   JSON du thème.
@@ -249,9 +253,69 @@ le nombre de joueurs minimum et une **durée indicative** (champs `kind`, `desc`
   (*I have 20 years*), fautes de grammaire typiques. Chacun choisit sur son téléphone ; la TV
   révèle la bonne version, qui a voté quoi et une explication. 100 pts + jusqu'à 50 de bonus de
   rapidité, pas de pénalité. Réglages : nombre de phrases, temps, difficulté (comme À Vue de Nez).
-  Contenu : `server/content/english/` (145 phrases en 5 paquets : les bases, faux amis, expressions
-  imagées, en voyage, grammaire piège), éditable dans `/admin` (phrase, bonne version, 3 pièges,
-  explication, niveau).
+  Contenu : `server/content/english/` (284 phrases en 12 paquets, à tous les niveaux : les bases,
+  faux amis, expressions imagées, grammaire piège, et des **ambiances** : ✈️ en voyage,
+  🍽️ au restaurant, 🍻 au bar & en soirée, 💼 au travail, 🛍️ shopping & services, 🏥 santé &
+  imprévus, 💬 small talk & rencontres, 🤙 anglais familier), éditable dans `/admin` (phrase,
+  bonne version, 3 pièges, explication, niveau).
+- **🎓 Révisions Flash** — pour **mémoriser des fiches** (1 joueur minimum, idéal aussi en solo).
+  Chaque question interroge une fiche sous un angle tiré au sort : l'idée → la notion, la notion →
+  l'auteur, l'exemple → la notion, la notion → l'idée (ou un seul angle, au choix). Quatre
+  réponses, une seule juste ; la révélation affiche **la fiche complète** (notion, auteur, année,
+  idée clé, exemple) sur la TV et sur chaque téléphone. Une fiche ratée par au moins la moitié des
+  joueurs **revient trois questions plus tard sous un autre angle** (« 🔁 Rappel », désactivable) :
+  la répétition aide à retenir. En fin de partie : les **fiches à revoir** (sur la TV) et la liste
+  personnelle de chacun (sur son téléphone). 100 pts + jusqu'à 50 de rapidité. Réglages : nombre de
+  questions, temps de réponse et de lecture, angle, difficulté. Contenu :
+  `server/content/revision/` (150 fiches : 📈 théories économiques, 🏢 théories du management,
+  💻 management des systèmes d'information, 🎤 rhétorique, 🧠 influence & manipulation — biais
+  cognitifs, techniques d'influence, sophismes), éditable dans `/admin`. Ces fiches alimentent
+  aussi 5 thèmes du Quiz Duel (donc de La Cagnotte et du Buzzer).
+- **🧩 Rébus Emoji** — une suite d'emojis s'affiche en grand sur la TV (🦁👑 → *Le Roi lion*) :
+  quel film, quelle série, quelle expression ou quel pays ? Deux façons de répondre : **4
+  propositions** (100 pts + jusqu'à 50 de rapidité) ou **réponse tapée** (150 pts + rapidité ;
+  accents, majuscules, article et petites fautes de frappe tolérés ; 3 essais ; l'indice des
+  premières lettres apparaît à mi-temps). Contenu : `server/content/rebus/` (132 rébus : 🎬 films,
+  📺 séries & émissions, 💬 expressions françaises, 🌍 pays & villes), éditable dans `/admin`.
+- **🔔 Buzzer** — l'ambiance plateau télé (2 joueurs minimum). La question s'affiche **sans les
+  réponses** ; le premier qui appuie sur le gros bouton rouge de son téléphone voit les
+  propositions et a quelques secondes pour répondre. Juste : +100. Faux ou trop lent : −50
+  (désactivable) et il est **bloqué** pour la question ; les buzzers se rouvrent pour les autres
+  sur le temps restant. Questions : les thèmes du Quiz Duel (QCM, niveau mixte / classique /
+  difficile).
+- **🤥 Deux vérités, un mensonge** — aucun contenu à préparer (3 joueurs minimum). Chacun écrit
+  sur son téléphone trois affirmations sur lui, dont une fausse. Puis, joueur par joueur, la TV
+  les affiche et les autres votent pour le mensonge. Mensonge trouvé : +100 ; le menteur gagne
+  +50 par joueur berné. Distinctions de fin : 😈 meilleur menteur et 🕵️ détecteur de mensonges.
+- **🌡️ Thermomètre** — « De 0 à 10, la pizza à l'ananas, c'est acceptable ? » (3 joueurs
+  minimum). Chacun donne son avis avec un curseur, puis **parie sur la moyenne du groupe**. La TV
+  révèle la répartition des avis (histogramme) et la moyenne. Pari exact : 100 pts, −25 par point
+  d'écart. Contenu : `server/content/thermo/` (80 questions : goûts & dégoûts, débats de soirée,
+  « et toi ? », petits plaisirs du quotidien ; chaque question a les libellés de ses extrémités),
+  éditable dans `/admin`.
+- **🎯 Pari tenu** — une catégorie (« des marques de voiture »), des **paris secrets** : combien
+  pouvez-vous en citer ? Le plus gros pari (à égalité : le premier arrivé) doit les citer **à voix
+  haute** avant la fin du chrono (il peut dire « j'ai fini » plus tôt) ; les autres jugent ensuite
+  sur leur téléphone. Tenu (ou égalité des votes) : +50 + 25 par réponse annoncée ; raté : +50
+  pour chacun des autres. Contenu : `server/content/pari/` (90 catégories en 4 paquets, du
+  classique à l'expert).
+- **🔀 Anagrammes Express** — les lettres d'un mot sont mélangées, le thème est donné : le premier
+  qui tape le bon mot marque le plus (150, 120, 90, puis 60). Une lettre de plus se dévoile à sa
+  place à chaque quart du temps ; essais illimités, accents ignorés. Difficulté selon la longueur
+  du mot. Contenu : `server/content/anagram/` (202 mots : animaux, pays, métiers, cuisine, objets,
+  sports).
+- **🌍 Où est-ce ?** — une ville, un monument, un site naturel ou un pays s'affiche : chacun pose
+  son **épingle sur la carte du monde de son téléphone** (pincer pour zoomer, glisser pour se
+  déplacer, toucher pour placer). La TV révèle la bonne position, toutes les épingles et les
+  distances. Points : 150 × e^(−distance / échelle du paquet), 150 dans le mille ou si l'on touche
+  le bon pays. Réglages : **tracé des frontières** (sans = on ne voit que les côtes), **noms des
+  pays** (selon le zoom ; masqués quand il faut trouver un pays), **grandes villes en repère**
+  (plus nombreuses en zoomant ; celles qui donneraient la réponse sont masquées), difficulté.
+  Chaque paquet démarre sur sa zone (monde, Europe, France). Contenu : `server/content/geo/`
+  (318 lieux en 7 paquets : capitales d'Europe et du monde, villes de France, grandes villes,
+  monuments, merveilles de la nature, pays). Carte : données **Natural Earth** (domaine public),
+  préparées dans `public/shared/geo/` (vue monde 0,24 Mo, détail fin 1,5 Mo chargé seulement au
+  zoom, 7 100 villes) et dessinées par `public/shared/geomap.js` (canvas, projection de Miller).
 
 Podium animé + confettis à la fin de soirée. 2 à 10 joueurs selon les jeux choisis.
 
@@ -636,6 +700,12 @@ fichiers à la main (ou scripter un import en masse), chaque jeu lit tous les fi
 | Quiplash | `server/content/quiplash/` | `{ "name": "...", "prompts": ["...", ...] }` |
 | Undercover | `server/content/undercover/` | `{ "name": "...", "pairs": [["MotCivil","MotImposteur"], ...] }` |
 | À Vue de Nez | `server/content/estimation/` | `{ "name": "...", "icon": "📏", "questions": [{ "q": "...", "answer": 1665, "unit": "marches", "note": "...", "level": 2 }] }` (niveau 1 facile, 2 moyen, 3 difficile) |
+| Révisions Flash | `server/content/revision/` | `{ "name": "...", "icon": "📈", "cards": [{ "concept": "La main invisible", "author": "Adam Smith", "year": "1776", "idea": "...", "example": "...", "level": 1 }] }` (auteur, année et exemple facultatifs) |
+| Rébus Emoji | `server/content/rebus/` | `{ "name": "...", "icon": "🎬", "hint": "Un film", "items": [{ "emoji": "🦁👑", "answer": "Le Roi lion", "alts": ["..."], "level": 1 }] }` |
+| Thermomètre | `server/content/thermo/` | `{ "name": "...", "icon": "🍕", "questions": [{ "q": "La pizza à l'ananas, c'est acceptable ?", "low": "Crime culinaire", "high": "Chef-d'œuvre" }] }` |
+| Pari tenu | `server/content/pari/` | `{ "name": "...", "icon": "🎯", "categories": ["des marques de voiture", ...] }` |
+| Anagrammes Express | `server/content/anagram/` | `{ "name": "...", "icon": "🐾", "words": ["girafe", ...] }` (4 à 14 lettres) |
+| Où est-ce ? | `server/content/geo/` | `{ "name": "...", "icon": "🏛️", "view": [-25, 34, 45, 71], "scale": 350, "ask": "la capitale", "hintAt": "question", "items": [{ "name": "Lisbonne", "lat": 38.72, "lon": -9.14, "level": "facile", "hint": "Portugal" }, { "name": "la France", "country": "FRA", "level": "facile" }] }` (`view` = zone de départ [lonMin, latMin, lonMax, latMax] ; `scale` en km ; `country` = code ISO à 3 lettres de Natural Earth ; `hintAt` : `question` ou `reveal`) |
 | So British ! | `server/content/english/` | `{ "name": "...", "icon": "🎩", "items": [{ "fr": "J'ai 20 ans.", "en": "I am 20 years old.", "traps": ["I have 20 years.", "...", "..."], "note": "...", "level": 1 }] }` |
 | Quatre à Quatre | `server/content/quatre/` | `{ "name": "...", "icon": "🔗", "puzzles": [{ "groups": [["Lien du groupe", "mot1", "mot2", "mot3", "mot4"], ... 4 groupes] }] }` (16 mots différents) |
 | Frise Express | `server/content/frise/` | `{ "name": "...", "icon": "📅", "events": [{ "label": "Prise de la Bastille", "year": 1789 }] }` (année négative avant J.-C. ; pas de date dans l'intitulé) |
@@ -645,7 +715,7 @@ fichiers à la main (ou scripter un import en masse), chaque jeu lit tous les fi
 | Vrai ou Faux Éclair | `server/content/eclair/` | `{ "name": "...", "icon": "🚦", "statements": [{ "q": "...", "correct": true, "explication": "..." }] }` |
 | Pousse-Lettres | `server/content/pousselettres/` | `{ "name": "...", "icon": "🔤", "categories": ["Un fruit", "Un métier"] }` |
 | Faux-Semblant | `server/content/bluff/` | `{ "name": "...", "icon": "📖", "words": [["Mot", "Vraie définition", "Fausse 1", "Fausse 2", "Fausse 3"]] }` |
-| Quiz Duel (et La Cagnotte) | `server/content/quizduel/` | `{ "name": "...", "icon": "🎬", "questions": [{ "q": "...", "choices": ["a","b","c","d"], "correct": 0, "explication": "..." }] }` (aussi `{ "type": "vrai_faux", "q": "...", "correct": true }`) — **chaque fichier = un thème jouable**, 41 fournis ; `tests/test_quizduel_contenu.js` vérifie qu'ils sont bien formés |
+| Quiz Duel (et La Cagnotte, le Buzzer) | `server/content/quizduel/` | `{ "name": "...", "icon": "🎬", "questions": [{ "q": "...", "choices": ["a","b","c","d"], "correct": 0, "explication": "..." }] }` (aussi `{ "type": "vrai_faux", "q": "...", "correct": true }`) — **chaque fichier = un thème jouable**, 46 fournis ; `tests/test_quizduel_contenu.js` vérifie qu'ils sont bien formés |
 | Tête en l'air | `server/content/headsup/` | `{ "name": "...", "names": ["...", ...] }` (3 paquets : célébrités, 📼 années 80-90, 📱 années 2000-2010 ; aussi jouables dans Time's Up) |
 | Time's Up | `server/content/timesup/` (+ les paquets `headsup/`) | `{ "name": "...", "cards": [{ "word": "Climatisation", "forbidden": ["refroidir", "ventiler"] }, ...] }` |
 | Dessine & Passe | `server/content/drawchain/` | `{ "name": "...", "words": ["...", ...] }` |

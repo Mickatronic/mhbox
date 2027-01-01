@@ -1,0 +1,551 @@
+{
+  "name": "Rhétorique & éloquence",
+  "icon": "🎤",
+  "tags": [
+    "rhétorique",
+    "langue"
+  ],
+  "questions": [
+    {
+      "q": "Quelle notion correspond à cette idée : « Persuader par la crédibilité et le caractère de l'orateur. »",
+      "choices": [
+        "La concession",
+        "L'ethos",
+        "L'oxymore",
+        "La prétérition"
+      ],
+      "correct": 1,
+      "explication": "L'ethos (Aristote, IVe siècle av. J.-C.) : persuader par la crédibilité et le caractère de l'orateur.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« Un médecin qui rappelle ses trente ans d'expérience. » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "L'ethos",
+        "L'hyperbole",
+        "L'oxymore",
+        "La prétérition"
+      ],
+      "correct": 0,
+      "explication": "L'ethos (Aristote, IVe siècle av. J.-C.) : persuader par la crédibilité et le caractère de l'orateur."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Persuader en suscitant les émotions de l'auditoire. »",
+      "choices": [
+        "Les cinq parties de la rhétorique",
+        "Le pathos",
+        "L'oxymore",
+        "La métonymie"
+      ],
+      "correct": 1,
+      "explication": "Le pathos (Aristote, IVe siècle av. J.-C.) : persuader en suscitant les émotions de l'auditoire.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« Une publicité humanitaire montrant un enfant en détresse. » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "Le pathos",
+        "La métonymie",
+        "Les trois genres oratoires",
+        "La gradation"
+      ],
+      "correct": 0,
+      "explication": "Le pathos (Aristote, IVe siècle av. J.-C.) : persuader en suscitant les émotions de l'auditoire."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Persuader par le raisonnement, les faits et les arguments. »",
+      "choices": [
+        "Le logos",
+        "Le storytelling",
+        "L'hyperbole",
+        "La comparaison"
+      ],
+      "correct": 0,
+      "explication": "Le logos (Aristote, IVe siècle av. J.-C.) : persuader par le raisonnement, les faits et les arguments.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« Une démonstration chiffrée, étape par étape. » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "L'accumulation",
+        "La concession",
+        "La maïeutique",
+        "Le logos"
+      ],
+      "correct": 3,
+      "explication": "Le logos (Aristote, IVe siècle av. J.-C.) : persuader par le raisonnement, les faits et les arguments."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Saisir le moment opportun pour parler ou agir. »",
+      "choices": [
+        "L'accumulation",
+        "Les trois genres oratoires",
+        "L'antiphrase",
+        "Le kairos"
+      ],
+      "correct": 3,
+      "explication": "Le kairos : saisir le moment opportun pour parler ou agir.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« Annoncer une bonne nouvelle juste avant de demander une augmentation. » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "L'accumulation",
+        "La comparaison",
+        "Les cinq parties de la rhétorique",
+        "Le kairos"
+      ],
+      "correct": 3,
+      "explication": "Le kairos : saisir le moment opportun pour parler ou agir.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Judiciaire (juger le passé), délibératif (décider de l'avenir), épidictique (louer ou blâmer au présent). »",
+      "choices": [
+        "L'ethos",
+        "La métaphore",
+        "La prétérition",
+        "Les trois genres oratoires"
+      ],
+      "correct": 3,
+      "explication": "Les trois genres oratoires (Aristote, IVe siècle av. J.-C.) : judiciaire (juger le passé), délibératif (décider de l'avenir), épidictique (louer ou blâmer au présent).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Inventio (trouver), dispositio (ordonner), elocutio (formuler), memoria (mémoriser), actio (prononcer). »",
+      "choices": [
+        "La comparaison",
+        "Les cinq parties de la rhétorique",
+        "La maïeutique",
+        "La litote"
+      ],
+      "correct": 1,
+      "explication": "Les cinq parties de la rhétorique (Cicéron et Quintilien, Ier siècle av. / apr. J.-C.) : inventio (trouver), dispositio (ordonner), elocutio (formuler), memoria (mémoriser), actio (prononcer).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Faire « accoucher » l'interlocuteur de ses propres idées par une suite de questions. »",
+      "choices": [
+        "La règle de trois",
+        "La maïeutique",
+        "L'anaphore",
+        "L'antiphrase"
+      ],
+      "correct": 1,
+      "explication": "La maïeutique (Socrate, Ve siècle av. J.-C.) : faire « accoucher » l'interlocuteur de ses propres idées par une suite de questions.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Répéter un même mot ou groupe de mots en début de phrases successives. »",
+      "choices": [
+        "La métonymie",
+        "L'oxymore",
+        "La comparaison",
+        "L'anaphore"
+      ],
+      "correct": 3,
+      "explication": "L'anaphore : répéter un même mot ou groupe de mots en début de phrases successives.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« « Moi président de la République, je… » répété en début de phrases. » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "L'ethos",
+        "La métonymie",
+        "L'anaphore",
+        "L'accumulation"
+      ],
+      "correct": 2,
+      "explication": "L'anaphore : répéter un même mot ou groupe de mots en début de phrases successives."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Construction croisée de type A-B-B-A. »",
+      "choices": [
+        "Le chiasme",
+        "Le pathos",
+        "La comparaison",
+        "L'ethos"
+      ],
+      "correct": 0,
+      "explication": "Le chiasme : construction croisée de type A-B-B-A.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« « Il faut manger pour vivre et non pas vivre pour manger. » (Molière) » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "Les trois genres oratoires",
+        "La gradation",
+        "Le chiasme",
+        "L'antithèse"
+      ],
+      "correct": 2,
+      "explication": "Le chiasme : construction croisée de type A-B-B-A.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Opposer deux idées ou deux mots dans une même phrase. »",
+      "choices": [
+        "La question rhétorique",
+        "L'antithèse",
+        "L'ethos",
+        "L'hyperbole"
+      ],
+      "correct": 1,
+      "explication": "L'antithèse : opposer deux idées ou deux mots dans une même phrase.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« « Je vis, je meurs ; je me brûle et me noie. » (Louise Labé) » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "La gradation",
+        "L'antithèse",
+        "L'accumulation",
+        "La comparaison"
+      ],
+      "correct": 1,
+      "explication": "L'antithèse : opposer deux idées ou deux mots dans une même phrase."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Accoler deux termes de sens contraire. »",
+      "choices": [
+        "Le pathos",
+        "L'oxymore",
+        "La métonymie",
+        "La gradation"
+      ],
+      "correct": 1,
+      "explication": "L'oxymore : accoler deux termes de sens contraire.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« « Cette obscure clarté qui tombe des étoiles » (Corneille) » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "Le chiasme",
+        "L'anaphore",
+        "L'oxymore",
+        "La concession"
+      ],
+      "correct": 2,
+      "explication": "L'oxymore : accoler deux termes de sens contraire."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Dire moins pour faire entendre plus. »",
+      "choices": [
+        "La litote",
+        "L'euphémisme",
+        "Les cinq parties de la rhétorique",
+        "La prétérition"
+      ],
+      "correct": 0,
+      "explication": "La litote : dire moins pour faire entendre plus.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« « Va, je ne te hais point. » (Corneille, Le Cid) » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "La litote",
+        "Le storytelling",
+        "Le kairos",
+        "Le chiasme"
+      ],
+      "correct": 0,
+      "explication": "La litote : dire moins pour faire entendre plus."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Atténuer l'expression d'une réalité désagréable. »",
+      "choices": [
+        "L'euphémisme",
+        "Le pathos",
+        "Le chiasme",
+        "La maïeutique"
+      ],
+      "correct": 0,
+      "explication": "L'euphémisme : atténuer l'expression d'une réalité désagréable.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« « Il nous a quittés » pour dire « il est mort ». » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "Le logos",
+        "Les cinq parties de la rhétorique",
+        "Le chiasme",
+        "L'euphémisme"
+      ],
+      "correct": 3,
+      "explication": "L'euphémisme : atténuer l'expression d'une réalité désagréable."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Exagérer pour frapper les esprits. »",
+      "choices": [
+        "Le pathos",
+        "L'hyperbole",
+        "Le kairos",
+        "Le logos"
+      ],
+      "correct": 1,
+      "explication": "L'hyperbole : exagérer pour frapper les esprits.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« « Je meurs de faim. » » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "L'hyperbole",
+        "L'anaphore",
+        "L'ethos",
+        "La comparaison"
+      ],
+      "correct": 0,
+      "explication": "L'hyperbole : exagérer pour frapper les esprits."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Prétendre ne pas parler d'une chose… tout en en parlant. »",
+      "choices": [
+        "L'accumulation",
+        "La concession",
+        "Le kairos",
+        "La prétérition"
+      ],
+      "correct": 3,
+      "explication": "La prétérition : prétendre ne pas parler d'une chose… tout en en parlant.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« « Je ne reviendrai pas sur ses nombreuses erreurs… » » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "Le pathos",
+        "L'oxymore",
+        "La prétérition",
+        "La règle de trois"
+      ],
+      "correct": 2,
+      "explication": "La prétérition : prétendre ne pas parler d'une chose… tout en en parlant.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Dire le contraire de ce que l'on pense, souvent par ironie. »",
+      "choices": [
+        "Les cinq parties de la rhétorique",
+        "L'antiphrase",
+        "La métonymie",
+        "La question rhétorique"
+      ],
+      "correct": 1,
+      "explication": "L'antiphrase : dire le contraire de ce que l'on pense, souvent par ironie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« « Bravo, quelle réussite ! » après un échec. » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "L'antiphrase",
+        "Les trois genres oratoires",
+        "Le kairos",
+        "Le chiasme"
+      ],
+      "correct": 0,
+      "explication": "L'antiphrase : dire le contraire de ce que l'on pense, souvent par ironie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Rapprocher deux réalités sans outil de comparaison. »",
+      "choices": [
+        "La concession",
+        "La maïeutique",
+        "Les trois genres oratoires",
+        "La métaphore"
+      ],
+      "correct": 3,
+      "explication": "La métaphore : rapprocher deux réalités sans outil de comparaison.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« « Cet homme est un lion. » » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "La métaphore",
+        "La comparaison",
+        "La question rhétorique",
+        "La litote"
+      ],
+      "correct": 0,
+      "explication": "La métaphore : rapprocher deux réalités sans outil de comparaison."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Rapprocher deux réalités avec un outil de comparaison (comme, tel…). »",
+      "choices": [
+        "Le kairos",
+        "Le pathos",
+        "Le storytelling",
+        "La comparaison"
+      ],
+      "correct": 3,
+      "explication": "La comparaison : rapprocher deux réalités avec un outil de comparaison (comme, tel…)."
+    },
+    {
+      "q": "« « Il est fort comme un lion. » » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "La maïeutique",
+        "L'anaphore",
+        "L'euphémisme",
+        "La comparaison"
+      ],
+      "correct": 3,
+      "explication": "La comparaison : rapprocher deux réalités avec un outil de comparaison (comme, tel…)."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Désigner une chose par une autre qui lui est liée (contenant, lieu, auteur…). »",
+      "choices": [
+        "Le kairos",
+        "Le chiasme",
+        "La métonymie",
+        "Les trois genres oratoires"
+      ],
+      "correct": 2,
+      "explication": "La métonymie : désigner une chose par une autre qui lui est liée (contenant, lieu, auteur…)."
+    },
+    {
+      "q": "« « Boire un verre. » » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "Le storytelling",
+        "La règle de trois",
+        "L'anaphore",
+        "La métonymie"
+      ],
+      "correct": 3,
+      "explication": "La métonymie : désigner une chose par une autre qui lui est liée (contenant, lieu, auteur…).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Poser une question dont la réponse est évidente, pour convaincre. »",
+      "choices": [
+        "La litote",
+        "Les trois genres oratoires",
+        "La maïeutique",
+        "La question rhétorique"
+      ],
+      "correct": 3,
+      "explication": "La question rhétorique : poser une question dont la réponse est évidente, pour convaincre."
+    },
+    {
+      "q": "« « Qui peut sérieusement vouloir la guerre ? » » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "La métaphore",
+        "L'antithèse",
+        "Le pathos",
+        "La question rhétorique"
+      ],
+      "correct": 3,
+      "explication": "La question rhétorique : poser une question dont la réponse est évidente, pour convaincre."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Énumérer de nombreux éléments pour produire un effet d'abondance. »",
+      "choices": [
+        "L'accumulation",
+        "L'anaphore",
+        "Les trois genres oratoires",
+        "L'oxymore"
+      ],
+      "correct": 0,
+      "explication": "L'accumulation : énumérer de nombreux éléments pour produire un effet d'abondance."
+    },
+    {
+      "q": "« « Adieu veau, vache, cochon, couvée. » (La Fontaine) » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "L'accumulation",
+        "La concession",
+        "La gradation",
+        "Le logos"
+      ],
+      "correct": 0,
+      "explication": "L'accumulation : énumérer de nombreux éléments pour produire un effet d'abondance."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Enchaîner des termes d'intensité croissante (ou décroissante). »",
+      "choices": [
+        "La gradation",
+        "La règle de trois",
+        "L'accumulation",
+        "La prétérition"
+      ],
+      "correct": 0,
+      "explication": "La gradation : enchaîner des termes d'intensité croissante (ou décroissante)."
+    },
+    {
+      "q": "« « Va, cours, vole, et nous venge. » (Corneille) » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "Les trois genres oratoires",
+        "Le pathos",
+        "La gradation",
+        "L'antithèse"
+      ],
+      "correct": 2,
+      "explication": "La gradation : enchaîner des termes d'intensité croissante (ou décroissante).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Admettre un point de l'adversaire pour mieux le réfuter ensuite. »",
+      "choices": [
+        "La gradation",
+        "La concession",
+        "La litote",
+        "L'oxymore"
+      ],
+      "correct": 1,
+      "explication": "La concession : admettre un point de l'adversaire pour mieux le réfuter ensuite."
+    },
+    {
+      "q": "« « Certes, c'est coûteux, mais c'est rentable à long terme. » » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "La prétérition",
+        "La métonymie",
+        "La règle de trois",
+        "La concession"
+      ],
+      "correct": 3,
+      "explication": "La concession : admettre un point de l'adversaire pour mieux le réfuter ensuite.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Regrouper les idées ou les mots par trois, un rythme qui marque les esprits. »",
+      "choices": [
+        "Le storytelling",
+        "La gradation",
+        "Le logos",
+        "La règle de trois"
+      ],
+      "correct": 3,
+      "explication": "La règle de trois : regrouper les idées ou les mots par trois, un rythme qui marque les esprits."
+    },
+    {
+      "q": "« « Liberté, égalité, fraternité. » » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "La prétérition",
+        "L'antithèse",
+        "La règle de trois",
+        "L'hyperbole"
+      ],
+      "correct": 2,
+      "explication": "La règle de trois : regrouper les idées ou les mots par trois, un rythme qui marque les esprits."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Raconter une histoire pour captiver et faire adhérer à un message. »",
+      "choices": [
+        "La comparaison",
+        "L'antithèse",
+        "L'antiphrase",
+        "Le storytelling"
+      ],
+      "correct": 3,
+      "explication": "Le storytelling : raconter une histoire pour captiver et faire adhérer à un message."
+    },
+    {
+      "q": "« Le fondateur qui raconte ses débuts dans un garage. » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "L'antiphrase",
+        "La question rhétorique",
+        "Le storytelling",
+        "Le logos"
+      ],
+      "correct": 2,
+      "explication": "Le storytelling : raconter une histoire pour captiver et faire adhérer à un message."
+    }
+  ]
+}

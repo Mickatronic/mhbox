@@ -1,0 +1,39 @@
+{
+  "name": "Sports",
+  "icon": "⚽",
+  "tags": [
+    "lettres"
+  ],
+  "words": [
+    "football",
+    "basket",
+    "tennis",
+    "natation",
+    "escrime",
+    "judo",
+    "karaté",
+    "boxe",
+    "rugby",
+    "handball",
+    "volley",
+    "cyclisme",
+    "athlétisme",
+    "marathon",
+    "aviron",
+    "canoë",
+    "escalade",
+    "surf",
+    "voile",
+    "golf",
+    "hockey",
+    "patinage",
+    "équitation",
+    "gymnastique",
+    "badminton",
+    "plongée",
+    "snowboard",
+    "triathlon",
+    "pétanque",
+    "bowling"
+  ]
+}

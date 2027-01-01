@@ -1,0 +1,1034 @@
+{
+  "name": "Influence & manipulation",
+  "icon": "🧠",
+  "tags": [
+    "psychologie",
+    "manipulation"
+  ],
+  "questions": [
+    {
+      "q": "Quelle notion correspond à cette idée : « On se sent obligé de rendre ce que l'on a reçu. »",
+      "choices": [
+        "La réciprocité",
+        "Le conformisme",
+        "Le biais d'ancrage",
+        "L'attaque ad hominem"
+      ],
+      "correct": 0,
+      "explication": "La réciprocité (Robert Cialdini, 1984) : on se sent obligé de rendre ce que l'on a reçu.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui est associé à « La réciprocité » ?",
+      "choices": [
+        "Daniel Howard",
+        "Jonathan Freedman et Scott Fraser",
+        "Gregory Bateson",
+        "Robert Cialdini"
+      ],
+      "correct": 3,
+      "explication": "La réciprocité (Robert Cialdini, 1984) : on se sent obligé de rendre ce que l'on a reçu.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« L'échantillon gratuit qui pousse à acheter. » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "Le leurre",
+        "L'aversion à la perte",
+        "La réciprocité",
+        "Le gaslighting"
+      ],
+      "correct": 2,
+      "explication": "La réciprocité (Robert Cialdini, 1984) : on se sent obligé de rendre ce que l'on a reçu."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « On cherche à rester cohérent avec ce que l'on a déjà dit ou fait. »",
+      "choices": [
+        "L'engagement et la cohérence",
+        "La soumission à l'autorité",
+        "Le leurre",
+        "Le biais d'ancrage"
+      ],
+      "correct": 0,
+      "explication": "L'engagement et la cohérence (Robert Cialdini, 1984) : on cherche à rester cohérent avec ce que l'on a déjà dit ou fait.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui est associé à « L'engagement et la cohérence » ?",
+      "choices": [
+        "Gregory Bateson",
+        "Daniel Howard",
+        "Robert Cialdini",
+        "Leon Festinger"
+      ],
+      "correct": 2,
+      "explication": "L'engagement et la cohérence (Robert Cialdini, 1984) : on cherche à rester cohérent avec ce que l'on a déjà dit ou fait.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« Après avoir signé une pétition, on accepte plus facilement de donner. » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "L'engagement et la cohérence",
+        "La généralisation hâtive",
+        "Le pied dans la porte",
+        "L'homme de paille"
+      ],
+      "correct": 0,
+      "explication": "L'engagement et la cohérence (Robert Cialdini, 1984) : on cherche à rester cohérent avec ce que l'on a déjà dit ou fait.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « On fait ce que font les autres, surtout en situation d'incertitude. »",
+      "choices": [
+        "La preuve sociale",
+        "La confusion corrélation / causalité",
+        "La généralisation hâtive",
+        "Le biais d'ancrage"
+      ],
+      "correct": 0,
+      "explication": "La preuve sociale (Robert Cialdini, 1984) : on fait ce que font les autres, surtout en situation d'incertitude."
+    },
+    {
+      "q": "Qui est associé à « La preuve sociale » ?",
+      "choices": [
+        "Robert Cialdini",
+        "David Dunning et Justin Kruger",
+        "Alberto Brandolini",
+        "Gregory Bateson"
+      ],
+      "correct": 0,
+      "explication": "La preuve sociale (Robert Cialdini, 1984) : on fait ce que font les autres, surtout en situation d'incertitude.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« « Déjà 10 000 clients satisfaits ! » » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "La soumission à l'autorité",
+        "L'effet de cadrage",
+        "La dissonance cognitive",
+        "La preuve sociale"
+      ],
+      "correct": 3,
+      "explication": "La preuve sociale (Robert Cialdini, 1984) : on fait ce que font les autres, surtout en situation d'incertitude."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « On obéit plus facilement à une figure d'autorité ou d'expertise. »",
+      "choices": [
+        "Le biais de confirmation",
+        "L'engagement et la cohérence",
+        "L'autorité",
+        "La preuve sociale"
+      ],
+      "correct": 2,
+      "explication": "L'autorité (Robert Cialdini, 1984) : on obéit plus facilement à une figure d'autorité ou d'expertise."
+    },
+    {
+      "q": "Qui est associé à « L'autorité » ?",
+      "choices": [
+        "Robert Cialdini",
+        "Gregory Bateson",
+        "Edward Thorndike",
+        "Amos Tversky et Daniel Kahneman"
+      ],
+      "correct": 0,
+      "explication": "L'autorité (Robert Cialdini, 1984) : on obéit plus facilement à une figure d'autorité ou d'expertise.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« Un acteur en blouse blanche pour vanter un dentifrice. » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "La technique du « vous êtes libre de… »",
+        "L'autorité",
+        "La loi de Brandolini",
+        "L'engagement et la cohérence"
+      ],
+      "correct": 1,
+      "explication": "L'autorité (Robert Cialdini, 1984) : on obéit plus facilement à une figure d'autorité ou d'expertise."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « On dit plus facilement oui aux personnes que l'on apprécie ou qui nous ressemblent. »",
+      "choices": [
+        "La porte au nez",
+        "La fenêtre d'Overton",
+        "L'homme de paille",
+        "La sympathie"
+      ],
+      "correct": 3,
+      "explication": "La sympathie (Robert Cialdini, 1984) : on dit plus facilement oui aux personnes que l'on apprécie ou qui nous ressemblent."
+    },
+    {
+      "q": "Qui est associé à « La sympathie » ?",
+      "choices": [
+        "Solomon Asch",
+        "Amos Tversky et Daniel Kahneman",
+        "Joseph Overton",
+        "Robert Cialdini"
+      ],
+      "correct": 3,
+      "explication": "La sympathie (Robert Cialdini, 1984) : on dit plus facilement oui aux personnes que l'on apprécie ou qui nous ressemblent.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« Le vendeur qui se découvre les mêmes goûts que vous. » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "Le biais de confirmation",
+        "La porte au nez",
+        "La pente glissante",
+        "La sympathie"
+      ],
+      "correct": 3,
+      "explication": "La sympathie (Robert Cialdini, 1984) : on dit plus facilement oui aux personnes que l'on apprécie ou qui nous ressemblent.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Ce qui est rare ou limité dans le temps paraît plus désirable. »",
+      "choices": [
+        "Le pied dans la bouche",
+        "Le faux dilemme",
+        "La rareté",
+        "La double contrainte"
+      ],
+      "correct": 2,
+      "explication": "La rareté (Robert Cialdini, 1984) : ce qui est rare ou limité dans le temps paraît plus désirable."
+    },
+    {
+      "q": "Qui est associé à « La rareté » ?",
+      "choices": [
+        "Daniel Kahneman et Amos Tversky",
+        "Edward Thorndike",
+        "Peter Wason",
+        "Robert Cialdini"
+      ],
+      "correct": 3,
+      "explication": "La rareté (Robert Cialdini, 1984) : ce qui est rare ou limité dans le temps paraît plus désirable.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« « Plus que 2 chambres à ce prix ! » » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "L'effet de halo",
+        "La rareté",
+        "L'étiquetage",
+        "L'appel à la popularité"
+      ],
+      "correct": 1,
+      "explication": "La rareté (Robert Cialdini, 1984) : ce qui est rare ou limité dans le temps paraît plus désirable."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Faire accepter une petite demande pour obtenir ensuite plus facilement une demande plus importante. »",
+      "choices": [
+        "L'attaque ad hominem",
+        "L'effet de cadrage",
+        "Le pied dans la porte",
+        "L'étiquetage"
+      ],
+      "correct": 2,
+      "explication": "Le pied dans la porte (Jonathan Freedman et Scott Fraser, 1966) : faire accepter une petite demande pour obtenir ensuite plus facilement une demande plus importante."
+    },
+    {
+      "q": "Qui est associé à « Le pied dans la porte » ?",
+      "choices": [
+        "Jonathan Freedman et Scott Fraser",
+        "Stanley Milgram",
+        "Edward Thorndike",
+        "Robert Cialdini"
+      ],
+      "correct": 0,
+      "explication": "Le pied dans la porte (Jonathan Freedman et Scott Fraser, 1966) : faire accepter une petite demande pour obtenir ensuite plus facilement une demande plus importante.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« « Vous avez l'heure ? … Et une petite pièce ? » » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "La pente glissante",
+        "L'effet de cadrage",
+        "Le pied dans la porte",
+        "L'effet de halo"
+      ],
+      "correct": 2,
+      "explication": "Le pied dans la porte (Jonathan Freedman et Scott Fraser, 1966) : faire accepter une petite demande pour obtenir ensuite plus facilement une demande plus importante."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Faire une demande exagérée (refusée), puis la demande raisonnable qui était visée. »",
+      "choices": [
+        "La double contrainte",
+        "La rareté",
+        "La porte au nez",
+        "La soumission à l'autorité"
+      ],
+      "correct": 2,
+      "explication": "La porte au nez (Robert Cialdini et al., 1975) : faire une demande exagérée (refusée), puis la demande raisonnable qui était visée."
+    },
+    {
+      "q": "Qui est associé à « La porte au nez » ?",
+      "choices": [
+        "Robert Cialdini et al.",
+        "Amos Tversky et Daniel Kahneman",
+        "Alberto Brandolini",
+        "Daniel Kahneman et Amos Tversky"
+      ],
+      "correct": 0,
+      "explication": "La porte au nez (Robert Cialdini et al., 1975) : faire une demande exagérée (refusée), puis la demande raisonnable qui était visée.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« « Vous pouvez me prêter 100 € ? Non ? Bon, 10 € alors ? » » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "La généralisation hâtive",
+        "Le leurre",
+        "L'aversion à la perte",
+        "La porte au nez"
+      ],
+      "correct": 3,
+      "explication": "La porte au nez (Robert Cialdini et al., 1975) : faire une demande exagérée (refusée), puis la demande raisonnable qui était visée."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Faire accepter une offre avantageuse, puis révéler ses vrais coûts une fois la décision prise. »",
+      "choices": [
+        "L'appel à la popularité",
+        "L'amorçage (low-ball)",
+        "Le leurre",
+        "Le gaslighting"
+      ],
+      "correct": 1,
+      "explication": "L'amorçage (low-ball) (Robert Cialdini et al., 1978) : faire accepter une offre avantageuse, puis révéler ses vrais coûts une fois la décision prise."
+    },
+    {
+      "q": "Qui est associé à « L'amorçage (low-ball) » ?",
+      "choices": [
+        "Gregory Bateson",
+        "Stanley Milgram",
+        "Robert Cialdini et al.",
+        "Robert-Vincent Joule et Jean-Léon Beauvois"
+      ],
+      "correct": 2,
+      "explication": "L'amorçage (low-ball) (Robert Cialdini et al., 1978) : faire accepter une offre avantageuse, puis révéler ses vrais coûts une fois la décision prise.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« Le prix de la voiture qui grimpe avec les options « obligatoires ». » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "L'appel à la popularité",
+        "L'amorçage (low-ball)",
+        "Le pied dans la bouche",
+        "L'appel à l'autorité (sophisme)"
+      ],
+      "correct": 1,
+      "explication": "L'amorçage (low-ball) (Robert Cialdini et al., 1978) : faire accepter une offre avantageuse, puis révéler ses vrais coûts une fois la décision prise.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Faire prendre une décision pour une offre qui n'est plus disponible, puis la reporter sur une autre. »",
+      "choices": [
+        "L'appel à l'autorité (sophisme)",
+        "L'engagement et la cohérence",
+        "La pente glissante",
+        "Le leurre"
+      ],
+      "correct": 3,
+      "explication": "Le leurre (Robert-Vincent Joule et Jean-Léon Beauvois, 1987) : faire prendre une décision pour une offre qui n'est plus disponible, puis la reporter sur une autre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui est associé à « Le leurre » ?",
+      "choices": [
+        "Amos Tversky et Daniel Kahneman",
+        "Robert-Vincent Joule et Jean-Léon Beauvois",
+        "Robert Cialdini",
+        "Peter Wason"
+      ],
+      "correct": 1,
+      "explication": "Le leurre (Robert-Vincent Joule et Jean-Léon Beauvois, 1987) : faire prendre une décision pour une offre qui n'est plus disponible, puis la reporter sur une autre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« « Ce modèle en promo est épuisé, mais celui-ci est très bien… » » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "Le leurre",
+        "L'appel à l'autorité (sophisme)",
+        "L'effet de cadrage",
+        "La rareté"
+      ],
+      "correct": 0,
+      "explication": "Le leurre (Robert-Vincent Joule et Jean-Léon Beauvois, 1987) : faire prendre une décision pour une offre qui n'est plus disponible, puis la reporter sur une autre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Demander « comment allez-vous ? » avant une requête augmente les chances d'acceptation. »",
+      "choices": [
+        "Le pied dans la bouche",
+        "Le biais d'ancrage",
+        "Le leurre",
+        "La preuve sociale"
+      ],
+      "correct": 0,
+      "explication": "Le pied dans la bouche (Daniel Howard, 1990) : demander « comment allez-vous ? » avant une requête augmente les chances d'acceptation.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui est associé à « Le pied dans la bouche » ?",
+      "choices": [
+        "Joseph Overton",
+        "Robert Cialdini",
+        "Daniel Howard",
+        "David Dunning et Justin Kruger"
+      ],
+      "correct": 2,
+      "explication": "Le pied dans la bouche (Daniel Howard, 1990) : demander « comment allez-vous ? » avant une requête augmente les chances d'acceptation.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Rappeler à la personne qu'elle est libre de refuser augmente… son acceptation. »",
+      "choices": [
+        "L'homme de paille",
+        "La technique du « vous êtes libre de… »",
+        "La preuve sociale",
+        "L'autorité"
+      ],
+      "correct": 1,
+      "explication": "La technique du « vous êtes libre de… » (Nicolas Guéguen et Alexandre Pascual, 2000) : rappeler à la personne qu'elle est libre de refuser augmente… son acceptation.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui est associé à « La technique du « vous êtes libre de… » » ?",
+      "choices": [
+        "David Dunning et Justin Kruger",
+        "Nicolas Guéguen et Alexandre Pascual",
+        "Robert Cialdini",
+        "Leon Festinger"
+      ],
+      "correct": 1,
+      "explication": "La technique du « vous êtes libre de… » (Nicolas Guéguen et Alexandre Pascual, 2000) : rappeler à la personne qu'elle est libre de refuser augmente… son acceptation.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« « Mais vous êtes libre d'accepter ou de refuser. » » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "L'effet Dunning-Kruger",
+        "L'appel à la popularité",
+        "La technique du « vous êtes libre de… »",
+        "La fenêtre d'Overton"
+      ],
+      "correct": 2,
+      "explication": "La technique du « vous êtes libre de… » (Nicolas Guéguen et Alexandre Pascual, 2000) : rappeler à la personne qu'elle est libre de refuser augmente… son acceptation.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Attribuer une qualité à quelqu'un pour qu'il agisse en conformité avec elle. »",
+      "choices": [
+        "La loi de Brandolini",
+        "L'homme de paille",
+        "Le whataboutisme",
+        "L'étiquetage"
+      ],
+      "correct": 3,
+      "explication": "L'étiquetage : attribuer une qualité à quelqu'un pour qu'il agisse en conformité avec elle."
+    },
+    {
+      "q": "« « Vous qui êtes si généreux… » » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "L'étiquetage",
+        "Le leurre",
+        "La preuve sociale",
+        "Le whataboutisme"
+      ],
+      "correct": 0,
+      "explication": "L'étiquetage : attribuer une qualité à quelqu'un pour qu'il agisse en conformité avec elle.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Deux injonctions contradictoires, sans possibilité d'y échapper. »",
+      "choices": [
+        "L'amorçage (low-ball)",
+        "La confusion corrélation / causalité",
+        "La loi de Brandolini",
+        "La double contrainte"
+      ],
+      "correct": 3,
+      "explication": "La double contrainte (Gregory Bateson, 1956) : deux injonctions contradictoires, sans possibilité d'y échapper."
+    },
+    {
+      "q": "Qui est associé à « La double contrainte » ?",
+      "choices": [
+        "Robert Cialdini",
+        "Amos Tversky et Daniel Kahneman",
+        "David Dunning et Justin Kruger",
+        "Gregory Bateson"
+      ],
+      "correct": 3,
+      "explication": "La double contrainte (Gregory Bateson, 1956) : deux injonctions contradictoires, sans possibilité d'y échapper.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« « Sois spontané ! » » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "La technique du « vous êtes libre de… »",
+        "L'effet de cadrage",
+        "La double contrainte",
+        "Le leurre"
+      ],
+      "correct": 2,
+      "explication": "La double contrainte (Gregory Bateson, 1956) : deux injonctions contradictoires, sans possibilité d'y échapper.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Faire douter quelqu'un de sa mémoire, de sa perception ou de sa santé mentale. »",
+      "choices": [
+        "La sympathie",
+        "L'attaque ad hominem",
+        "L'appel à la popularité",
+        "Le gaslighting"
+      ],
+      "correct": 3,
+      "explication": "Le gaslighting : faire douter quelqu'un de sa mémoire, de sa perception ou de sa santé mentale."
+    },
+    {
+      "q": "« « Tu inventes, ça ne s'est jamais passé. » » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "La réciprocité",
+        "Le gaslighting",
+        "Le pied dans la bouche",
+        "L'autorité"
+      ],
+      "correct": 1,
+      "explication": "Le gaslighting : faire douter quelqu'un de sa mémoire, de sa perception ou de sa santé mentale.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Ce qui est jugé acceptable dans le débat public peut être déplacé progressivement. »",
+      "choices": [
+        "Le biais de confirmation",
+        "L'effet Dunning-Kruger",
+        "La fenêtre d'Overton",
+        "La double contrainte"
+      ],
+      "correct": 2,
+      "explication": "La fenêtre d'Overton (Joseph Overton, années 1990) : ce qui est jugé acceptable dans le débat public peut être déplacé progressivement."
+    },
+    {
+      "q": "Qui est associé à « La fenêtre d'Overton » ?",
+      "choices": [
+        "Alberto Brandolini",
+        "Joseph Overton",
+        "Solomon Asch",
+        "Robert Cialdini et al."
+      ],
+      "correct": 1,
+      "explication": "La fenêtre d'Overton (Joseph Overton, années 1990) : ce qui est jugé acceptable dans le débat public peut être déplacé progressivement.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Une qualité perçue (beauté, prestige) influence tout le jugement sur une personne. »",
+      "choices": [
+        "L'amorçage (low-ball)",
+        "La loi de Brandolini",
+        "L'effet de halo",
+        "La sympathie"
+      ],
+      "correct": 2,
+      "explication": "L'effet de halo (Edward Thorndike, 1920) : une qualité perçue (beauté, prestige) influence tout le jugement sur une personne."
+    },
+    {
+      "q": "Qui est associé à « L'effet de halo » ?",
+      "choices": [
+        "Robert Cialdini",
+        "Edward Thorndike",
+        "Jonathan Freedman et Scott Fraser",
+        "Peter Wason"
+      ],
+      "correct": 1,
+      "explication": "L'effet de halo (Edward Thorndike, 1920) : une qualité perçue (beauté, prestige) influence tout le jugement sur une personne.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« On juge plus compétent un candidat élégant. » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "La fenêtre d'Overton",
+        "L'effet Dunning-Kruger",
+        "Le whataboutisme",
+        "L'effet de halo"
+      ],
+      "correct": 3,
+      "explication": "L'effet de halo (Edward Thorndike, 1920) : une qualité perçue (beauté, prestige) influence tout le jugement sur une personne.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Le premier chiffre entendu influence fortement les estimations suivantes. »",
+      "choices": [
+        "Le gaslighting",
+        "La réciprocité",
+        "L'appel à la popularité",
+        "Le biais d'ancrage"
+      ],
+      "correct": 3,
+      "explication": "Le biais d'ancrage (Amos Tversky et Daniel Kahneman, 1974) : le premier chiffre entendu influence fortement les estimations suivantes."
+    },
+    {
+      "q": "Qui est associé à « Le biais d'ancrage » ?",
+      "choices": [
+        "Amos Tversky et Daniel Kahneman",
+        "Daniel Kahneman et Amos Tversky",
+        "Stanley Milgram",
+        "Robert-Vincent Joule et Jean-Léon Beauvois"
+      ],
+      "correct": 0,
+      "explication": "Le biais d'ancrage (Amos Tversky et Daniel Kahneman, 1974) : le premier chiffre entendu influence fortement les estimations suivantes.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« Le prix barré à 199 € à côté du prix soldé. » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "L'attaque ad hominem",
+        "Le biais d'ancrage",
+        "L'effet Dunning-Kruger",
+        "L'aversion à la perte"
+      ],
+      "correct": 1,
+      "explication": "Le biais d'ancrage (Amos Tversky et Daniel Kahneman, 1974) : le premier chiffre entendu influence fortement les estimations suivantes."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « La façon de présenter une information change la décision, à contenu égal. »",
+      "choices": [
+        "Le conformisme",
+        "La preuve sociale",
+        "L'engagement et la cohérence",
+        "L'effet de cadrage"
+      ],
+      "correct": 3,
+      "explication": "L'effet de cadrage (Amos Tversky et Daniel Kahneman, 1981) : la façon de présenter une information change la décision, à contenu égal."
+    },
+    {
+      "q": "Qui est associé à « L'effet de cadrage » ?",
+      "choices": [
+        "Amos Tversky et Daniel Kahneman",
+        "Robert Cialdini et al.",
+        "Leon Festinger",
+        "Stanley Milgram"
+      ],
+      "correct": 0,
+      "explication": "L'effet de cadrage (Amos Tversky et Daniel Kahneman, 1981) : la façon de présenter une information change la décision, à contenu égal.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« « 90 % de survie » rassure plus que « 10 % de mortalité ». » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "Le conformisme",
+        "L'effet de cadrage",
+        "Le biais de confirmation",
+        "La technique du « vous êtes libre de… »"
+      ],
+      "correct": 1,
+      "explication": "L'effet de cadrage (Amos Tversky et Daniel Kahneman, 1981) : la façon de présenter une information change la décision, à contenu égal.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Une perte pèse psychologiquement plus lourd qu'un gain de même montant. »",
+      "choices": [
+        "L'effet Dunning-Kruger",
+        "L'appel à la popularité",
+        "L'aversion à la perte",
+        "La confusion corrélation / causalité"
+      ],
+      "correct": 2,
+      "explication": "L'aversion à la perte (Daniel Kahneman et Amos Tversky, 1979) : une perte pèse psychologiquement plus lourd qu'un gain de même montant."
+    },
+    {
+      "q": "Qui est associé à « L'aversion à la perte » ?",
+      "choices": [
+        "Amos Tversky et Daniel Kahneman",
+        "Stanley Milgram",
+        "Edward Thorndike",
+        "Daniel Kahneman et Amos Tversky"
+      ],
+      "correct": 3,
+      "explication": "L'aversion à la perte (Daniel Kahneman et Amos Tversky, 1979) : une perte pèse psychologiquement plus lourd qu'un gain de même montant.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« « Ne perdez pas vos 20 € de réduction ! » » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "L'attaque ad hominem",
+        "L'aversion à la perte",
+        "La double contrainte",
+        "La pente glissante"
+      ],
+      "correct": 1,
+      "explication": "L'aversion à la perte (Daniel Kahneman et Amos Tversky, 1979) : une perte pèse psychologiquement plus lourd qu'un gain de même montant.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « On privilégie les informations qui confirment ce que l'on croit déjà. »",
+      "choices": [
+        "La loi de Brandolini",
+        "La dissonance cognitive",
+        "Le biais de confirmation",
+        "L'étiquetage"
+      ],
+      "correct": 2,
+      "explication": "Le biais de confirmation (Peter Wason, 1960) : on privilégie les informations qui confirment ce que l'on croit déjà."
+    },
+    {
+      "q": "Qui est associé à « Le biais de confirmation » ?",
+      "choices": [
+        "Robert-Vincent Joule et Jean-Léon Beauvois",
+        "Jonathan Freedman et Scott Fraser",
+        "Robert Cialdini et al.",
+        "Peter Wason"
+      ],
+      "correct": 3,
+      "explication": "Le biais de confirmation (Peter Wason, 1960) : on privilégie les informations qui confirment ce que l'on croit déjà.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Les moins compétents dans un domaine ont tendance à surestimer leur niveau. »",
+      "choices": [
+        "L'aversion à la perte",
+        "L'effet Dunning-Kruger",
+        "La soumission à l'autorité",
+        "L'homme de paille"
+      ],
+      "correct": 1,
+      "explication": "L'effet Dunning-Kruger (David Dunning et Justin Kruger, 1999) : les moins compétents dans un domaine ont tendance à surestimer leur niveau."
+    },
+    {
+      "q": "Qui est associé à « L'effet Dunning-Kruger » ?",
+      "choices": [
+        "Gregory Bateson",
+        "David Dunning et Justin Kruger",
+        "Edward Thorndike",
+        "Robert Cialdini"
+      ],
+      "correct": 1,
+      "explication": "L'effet Dunning-Kruger (David Dunning et Justin Kruger, 1999) : les moins compétents dans un domaine ont tendance à surestimer leur niveau.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Des personnes ordinaires peuvent infliger des souffrances à autrui sur ordre d'une autorité. »",
+      "choices": [
+        "Le pied dans la bouche",
+        "L'engagement et la cohérence",
+        "La soumission à l'autorité",
+        "Le pied dans la porte"
+      ],
+      "correct": 2,
+      "explication": "La soumission à l'autorité (Stanley Milgram, 1963) : des personnes ordinaires peuvent infliger des souffrances à autrui sur ordre d'une autorité."
+    },
+    {
+      "q": "Qui est associé à « La soumission à l'autorité » ?",
+      "choices": [
+        "Joseph Overton",
+        "Robert Cialdini",
+        "Stanley Milgram",
+        "Solomon Asch"
+      ],
+      "correct": 2,
+      "explication": "La soumission à l'autorité (Stanley Milgram, 1963) : des personnes ordinaires peuvent infliger des souffrances à autrui sur ordre d'une autorité.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« Les « chocs électriques » (simulés) de l'expérience. » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "La réciprocité",
+        "Le biais de confirmation",
+        "La soumission à l'autorité",
+        "La dissonance cognitive"
+      ],
+      "correct": 2,
+      "explication": "La soumission à l'autorité (Stanley Milgram, 1963) : des personnes ordinaires peuvent infliger des souffrances à autrui sur ordre d'une autorité."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « On se range à l'avis du groupe, même quand il contredit l'évidence. »",
+      "choices": [
+        "La dissonance cognitive",
+        "L'engagement et la cohérence",
+        "Le faux dilemme",
+        "Le conformisme"
+      ],
+      "correct": 3,
+      "explication": "Le conformisme (Solomon Asch, 1951) : on se range à l'avis du groupe, même quand il contredit l'évidence."
+    },
+    {
+      "q": "Qui est associé à « Le conformisme » ?",
+      "choices": [
+        "David Dunning et Justin Kruger",
+        "Robert Cialdini",
+        "Amos Tversky et Daniel Kahneman",
+        "Solomon Asch"
+      ],
+      "correct": 3,
+      "explication": "Le conformisme (Solomon Asch, 1951) : on se range à l'avis du groupe, même quand il contredit l'évidence.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« L'expérience des lignes de longueurs différentes. » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "L'étiquetage",
+        "Le conformisme",
+        "Le pied dans la bouche",
+        "L'aversion à la perte"
+      ],
+      "correct": 1,
+      "explication": "Le conformisme (Solomon Asch, 1951) : on se range à l'avis du groupe, même quand il contredit l'évidence."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « L'inconfort ressenti quand nos actes contredisent nos croyances pousse à modifier nos croyances. »",
+      "choices": [
+        "L'appel à la popularité",
+        "L'aversion à la perte",
+        "La dissonance cognitive",
+        "L'effet de halo"
+      ],
+      "correct": 2,
+      "explication": "La dissonance cognitive (Leon Festinger, 1957) : l'inconfort ressenti quand nos actes contredisent nos croyances pousse à modifier nos croyances."
+    },
+    {
+      "q": "Qui est associé à « La dissonance cognitive » ?",
+      "choices": [
+        "Stanley Milgram",
+        "Edward Thorndike",
+        "Leon Festinger",
+        "Peter Wason"
+      ],
+      "correct": 2,
+      "explication": "La dissonance cognitive (Leon Festinger, 1957) : l'inconfort ressenti quand nos actes contredisent nos croyances pousse à modifier nos croyances.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« Le fumeur qui se dit que « son grand-père a fumé jusqu'à 90 ans ». » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "L'aversion à la perte",
+        "La confusion corrélation / causalité",
+        "La dissonance cognitive",
+        "L'effet de halo"
+      ],
+      "correct": 2,
+      "explication": "La dissonance cognitive (Leon Festinger, 1957) : l'inconfort ressenti quand nos actes contredisent nos croyances pousse à modifier nos croyances.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Déformer l'argument adverse pour le réfuter plus facilement. »",
+      "choices": [
+        "La technique du « vous êtes libre de… »",
+        "La confusion corrélation / causalité",
+        "La porte au nez",
+        "L'homme de paille"
+      ],
+      "correct": 3,
+      "explication": "L'homme de paille : déformer l'argument adverse pour le réfuter plus facilement."
+    },
+    {
+      "q": "« « Tu veux moins de voitures en ville ? Donc tu veux interdire les voitures ! » » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "L'homme de paille",
+        "La dissonance cognitive",
+        "Le whataboutisme",
+        "La réciprocité"
+      ],
+      "correct": 0,
+      "explication": "L'homme de paille : déformer l'argument adverse pour le réfuter plus facilement."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Attaquer la personne plutôt que son argument. »",
+      "choices": [
+        "L'attaque ad hominem",
+        "La confusion corrélation / causalité",
+        "La réciprocité",
+        "L'étiquetage"
+      ],
+      "correct": 0,
+      "explication": "L'attaque ad hominem : attaquer la personne plutôt que son argument."
+    },
+    {
+      "q": "« « Tu n'as pas de diplôme, donc tu as tort. » » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "La porte au nez",
+        "Le pied dans la bouche",
+        "Le faux dilemme",
+        "L'attaque ad hominem"
+      ],
+      "correct": 3,
+      "explication": "L'attaque ad hominem : attaquer la personne plutôt que son argument."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Affirmer qu'une mesure mènera forcément, par enchaînement, à une catastrophe. »",
+      "choices": [
+        "La loi de Brandolini",
+        "Le gaslighting",
+        "La dissonance cognitive",
+        "La pente glissante"
+      ],
+      "correct": 3,
+      "explication": "La pente glissante : affirmer qu'une mesure mènera forcément, par enchaînement, à une catastrophe."
+    },
+    {
+      "q": "« « Si on autorise ça, bientôt tout sera permis. » » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "L'appel à la popularité",
+        "La loi de Brandolini",
+        "Le biais de confirmation",
+        "La pente glissante"
+      ],
+      "correct": 3,
+      "explication": "La pente glissante : affirmer qu'une mesure mènera forcément, par enchaînement, à une catastrophe."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Ne présenter que deux options alors qu'il en existe d'autres. »",
+      "choices": [
+        "Le pied dans la bouche",
+        "Le faux dilemme",
+        "L'aversion à la perte",
+        "L'homme de paille"
+      ],
+      "correct": 1,
+      "explication": "Le faux dilemme : ne présenter que deux options alors qu'il en existe d'autres."
+    },
+    {
+      "q": "« « Soit tu es avec nous, soit tu es contre nous. » » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "Le faux dilemme",
+        "La réciprocité",
+        "Le conformisme",
+        "Le pied dans la porte"
+      ],
+      "correct": 0,
+      "explication": "Le faux dilemme : ne présenter que deux options alors qu'il en existe d'autres."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Considérer qu'une idée est vraie parce que beaucoup de gens y croient. »",
+      "choices": [
+        "Le biais d'ancrage",
+        "Le faux dilemme",
+        "L'appel à la popularité",
+        "Le conformisme"
+      ],
+      "correct": 2,
+      "explication": "L'appel à la popularité : considérer qu'une idée est vraie parce que beaucoup de gens y croient."
+    },
+    {
+      "q": "« « Tout le monde le dit, donc c'est vrai. » » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "L'appel à la popularité",
+        "La technique du « vous êtes libre de… »",
+        "La porte au nez",
+        "La double contrainte"
+      ],
+      "correct": 0,
+      "explication": "L'appel à la popularité : considérer qu'une idée est vraie parce que beaucoup de gens y croient.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Tenir une idée pour vraie parce qu'une personne célèbre, parfois hors de son domaine, l'affirme. »",
+      "choices": [
+        "Le biais de confirmation",
+        "L'appel à l'autorité (sophisme)",
+        "Le whataboutisme",
+        "La soumission à l'autorité"
+      ],
+      "correct": 1,
+      "explication": "L'appel à l'autorité (sophisme) : tenir une idée pour vraie parce qu'une personne célèbre, parfois hors de son domaine, l'affirme."
+    },
+    {
+      "q": "« « Un acteur célèbre dit que ce remède marche. » » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "La sympathie",
+        "L'appel à l'autorité (sophisme)",
+        "La loi de Brandolini",
+        "La double contrainte"
+      ],
+      "correct": 1,
+      "explication": "L'appel à l'autorité (sophisme) : tenir une idée pour vraie parce qu'une personne célèbre, parfois hors de son domaine, l'affirme.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Tirer une conclusion générale à partir de quelques cas. »",
+      "choices": [
+        "Le gaslighting",
+        "La réciprocité",
+        "Le biais d'ancrage",
+        "La généralisation hâtive"
+      ],
+      "correct": 3,
+      "explication": "La généralisation hâtive : tirer une conclusion générale à partir de quelques cas."
+    },
+    {
+      "q": "« « J'ai croisé deux Lyonnais désagréables : les Lyonnais sont désagréables. » » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "La dissonance cognitive",
+        "Le leurre",
+        "La généralisation hâtive",
+        "L'amorçage (low-ball)"
+      ],
+      "correct": 2,
+      "explication": "La généralisation hâtive : tirer une conclusion générale à partir de quelques cas."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Conclure que si deux phénomènes vont ensemble, l'un cause l'autre. »",
+      "choices": [
+        "L'effet de cadrage",
+        "La rareté",
+        "La confusion corrélation / causalité",
+        "L'autorité"
+      ],
+      "correct": 2,
+      "explication": "La confusion corrélation / causalité : conclure que si deux phénomènes vont ensemble, l'un cause l'autre."
+    },
+    {
+      "q": "« « Les ventes de glaces et les noyades augmentent ensemble : les glaces font se noyer. » » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "La soumission à l'autorité",
+        "Le conformisme",
+        "La confusion corrélation / causalité",
+        "L'amorçage (low-ball)"
+      ],
+      "correct": 2,
+      "explication": "La confusion corrélation / causalité : conclure que si deux phénomènes vont ensemble, l'un cause l'autre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Répondre à une critique par une autre accusation, sans y répondre. »",
+      "choices": [
+        "La soumission à l'autorité",
+        "L'aversion à la perte",
+        "L'effet Dunning-Kruger",
+        "Le whataboutisme"
+      ],
+      "correct": 3,
+      "explication": "Le whataboutisme : répondre à une critique par une autre accusation, sans y répondre."
+    },
+    {
+      "q": "« « Et toi, tu crois que tu fais mieux ? » » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "Le pied dans la bouche",
+        "L'amorçage (low-ball)",
+        "La soumission à l'autorité",
+        "Le whataboutisme"
+      ],
+      "correct": 3,
+      "explication": "Le whataboutisme : répondre à une critique par une autre accusation, sans y répondre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Réfuter une bêtise demande beaucoup plus d'énergie que de la produire. »",
+      "choices": [
+        "L'amorçage (low-ball)",
+        "La loi de Brandolini",
+        "Le leurre",
+        "La soumission à l'autorité"
+      ],
+      "correct": 1,
+      "explication": "La loi de Brandolini (Alberto Brandolini, 2013) : réfuter une bêtise demande beaucoup plus d'énergie que de la produire."
+    },
+    {
+      "q": "Qui est associé à « La loi de Brandolini » ?",
+      "choices": [
+        "Robert Cialdini et al.",
+        "Robert-Vincent Joule et Jean-Léon Beauvois",
+        "Nicolas Guéguen et Alexandre Pascual",
+        "Alberto Brandolini"
+      ],
+      "correct": 3,
+      "explication": "La loi de Brandolini (Alberto Brandolini, 2013) : réfuter une bêtise demande beaucoup plus d'énergie que de la produire.",
+      "niveau": "difficile"
+    }
+  ]
+}

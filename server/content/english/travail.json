@@ -1,0 +1,230 @@
+{
+  "name": "Au travail",
+  "icon": "💼",
+  "tags": [
+    "travail",
+    "ambiance"
+  ],
+  "items": [
+    {
+      "fr": "Je travaille dans le marketing.",
+      "en": "I work in marketing.",
+      "traps": [
+        "I work in the marketing.",
+        "I'm working on the marketing since.",
+        "I work at marketing."
+      ],
+      "note": "Pas d'article devant un secteur d'activité : « I work in marketing / finance ».",
+      "level": 1
+    },
+    {
+      "fr": "On fait le point demain matin ?",
+      "en": "Shall we catch up tomorrow morning?",
+      "traps": [
+        "Do we make the point tomorrow morning?",
+        "Shall we do the point tomorrow?",
+        "We point tomorrow morning?"
+      ],
+      "note": "« Catch up » = faire le point. « Make the point » = appuyer un argument.",
+      "level": 2
+    },
+    {
+      "fr": "Je vous envoie le dossier par mail.",
+      "en": "I'll email you the file.",
+      "traps": [
+        "I send you the folder by mail.",
+        "I'll send you the dossier in mail.",
+        "I email to you the file."
+      ],
+      "note": "« Email someone something ». « Mail » seul évoque plutôt le courrier postal.",
+      "level": 2
+    },
+    {
+      "fr": "J'ai une réunion à 14 h.",
+      "en": "I have a meeting at 2 pm.",
+      "traps": [
+        "I have a reunion at 14 hours.",
+        "I have a meeting at 14 o'clock.",
+        "I have a réunion at 2 pm."
+      ],
+      "note": "« Reunion » = des retrouvailles. Et on donne l'heure en « 2 pm ».",
+      "level": 1
+    },
+    {
+      "fr": "Il est en arrêt maladie.",
+      "en": "He's on sick leave.",
+      "traps": [
+        "He's in sick stop.",
+        "He's stopped for illness.",
+        "He is in illness arrest."
+      ],
+      "note": "« Be on sick leave » = être en arrêt maladie.",
+      "level": 2
+    },
+    {
+      "fr": "Je suis débordé en ce moment.",
+      "en": "I'm swamped at the moment.",
+      "traps": [
+        "I'm overflowed at this moment.",
+        "I'm overpassed actually.",
+        "I'm overflooded in this moment."
+      ],
+      "note": "« Swamped » (submergé) ou « snowed under ».",
+      "level": 2
+    },
+    {
+      "fr": "Peux-tu relire ce document ?",
+      "en": "Could you proofread this document?",
+      "traps": [
+        "Can you reread this document for me the errors?",
+        "Could you read again this document?",
+        "Could you relecture this document?"
+      ],
+      "note": "« Proofread » = relire pour corriger.",
+      "level": 2
+    },
+    {
+      "fr": "Je vais postuler à ce poste.",
+      "en": "I'm going to apply for this job.",
+      "traps": [
+        "I'm going to postulate to this post.",
+        "I'm going to candidate for this job.",
+        "I will apply to this post."
+      ],
+      "note": "Postuler = apply for ; « postulate » = poser comme principe ; « candidate » est un nom.",
+      "level": 2
+    },
+    {
+      "fr": "Il a été licencié.",
+      "en": "He was laid off.",
+      "traps": [
+        "He was licensed.",
+        "He was licenced off.",
+        "He got licenced."
+      ],
+      "note": "« Licensed » = titulaire d'une licence. Licencié (économique) = laid off ; (faute) = fired.",
+      "level": 3
+    },
+    {
+      "fr": "Elle a démissionné.",
+      "en": "She resigned.",
+      "traps": [
+        "She demissioned.",
+        "She dismissed.",
+        "She was resigned of her job."
+      ],
+      "note": "« Dismiss » = renvoyer quelqu'un : le contraire !",
+      "level": 3
+    },
+    {
+      "fr": "On peut décaler la réunion ?",
+      "en": "Can we reschedule the meeting?",
+      "traps": [
+        "Can we shift off the meeting?",
+        "Can we decal the meeting?",
+        "Can we displace the meeting?"
+      ],
+      "note": "« Reschedule » (ou « move », « push back » pour retarder).",
+      "level": 2
+    },
+    {
+      "fr": "C'est une bonne opportunité.",
+      "en": "It's a good opportunity.",
+      "traps": [
+        "It's a good opportunism.",
+        "It's a good occasion for.",
+        "It's a good opportune."
+      ],
+      "note": "« Opportunity » = occasion ; « occasion » désigne plutôt un événement.",
+      "level": 1
+    },
+    {
+      "fr": "Mon chef est très exigeant.",
+      "en": "My boss is very demanding.",
+      "traps": [
+        "My chief is very exigent.",
+        "My boss is very requiring.",
+        "My chef is very demanding."
+      ],
+      "note": "« Chef » = cuisinier ; « demanding » = exigeant.",
+      "level": 2
+    },
+    {
+      "fr": "Je suis en télétravail aujourd'hui.",
+      "en": "I'm working from home today.",
+      "traps": [
+        "I'm in teleworking today.",
+        "I'm in home office today.",
+        "I make telework today."
+      ],
+      "note": "« Work from home » (WFH) est l'expression courante.",
+      "level": 1
+    },
+    {
+      "fr": "On se tutoie ?",
+      "en": "Shall we drop the formalities?",
+      "traps": [
+        "Shall we say tu?",
+        "Do we thou each other?",
+        "Shall we tutoy?"
+      ],
+      "note": "L'anglais n'a qu'un « you » : on dit plutôt « Call me Tom » ou « drop the formalities ».",
+      "level": 3
+    },
+    {
+      "fr": "Je te tiens au courant.",
+      "en": "I'll keep you posted.",
+      "traps": [
+        "I hold you in the current.",
+        "I'll keep you in the current.",
+        "I keep you courant."
+      ],
+      "note": "« Keep someone posted / updated ».",
+      "level": 2
+    },
+    {
+      "fr": "La date limite, c'est vendredi.",
+      "en": "The deadline is Friday.",
+      "traps": [
+        "The limit date is Friday.",
+        "The dead date is on Friday.",
+        "The date limit is Friday."
+      ],
+      "note": "Date limite = deadline.",
+      "level": 1
+    },
+    {
+      "fr": "Il faut qu'on en discute.",
+      "en": "We need to talk about it.",
+      "traps": [
+        "It's necessary that we discuss of it.",
+        "We must discuss about it.",
+        "We have to discuss of it."
+      ],
+      "note": "« Discuss » est transitif : on ne dit jamais « discuss about ».",
+      "level": 2
+    },
+    {
+      "fr": "J'ai pris un jour de congé.",
+      "en": "I took a day off.",
+      "traps": [
+        "I took a congé day.",
+        "I took a day of leave off.",
+        "I took a holiday day off from."
+      ],
+      "note": "« A day off » = un jour de congé.",
+      "level": 1
+    },
+    {
+      "fr": "Elle a été promue.",
+      "en": "She got promoted.",
+      "traps": [
+        "She got promoved.",
+        "She was promotioned.",
+        "She has been promote."
+      ],
+      "note": "« Get promoted / be promoted ».",
+      "level": 1
+    }
+  ]
+}

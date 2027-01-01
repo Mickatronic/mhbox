@@ -1,0 +1,251 @@
+{
+  "name": "Théories du management",
+  "icon": "🏢",
+  "tags": [
+    "management",
+    "révisions"
+  ],
+  "cards": [
+    {
+      "concept": "L'organisation scientifique du travail (OST)",
+      "idea": "Décomposer le travail en tâches simples et chronométrées, séparer conception et exécution, trouver la « one best way », payer au rendement.",
+      "level": 1,
+      "author": "Frederick W. Taylor",
+      "year": "1911"
+    },
+    {
+      "concept": "Le fordisme",
+      "idea": "Travail à la chaîne, standardisation et production de masse, avec des salaires plus élevés pour que les ouvriers consomment.",
+      "level": 1,
+      "author": "Henry Ford",
+      "year": "1913",
+      "example": "La Ford T et le « five dollars day »."
+    },
+    {
+      "concept": "L'administration et le POCCC",
+      "idea": "Administrer, c'est prévoir, organiser, commander, coordonner et contrôler ; 14 principes d'administration (unité de commandement…).",
+      "level": 1,
+      "author": "Henri Fayol",
+      "year": "1916"
+    },
+    {
+      "concept": "La bureaucratie (autorité rationnelle-légale)",
+      "idea": "L'organisation efficace repose sur des règles impersonnelles, une hiérarchie claire et le recrutement par la compétence.",
+      "level": 2,
+      "author": "Max Weber",
+      "year": "1922"
+    },
+    {
+      "concept": "Les relations humaines (expériences Hawthorne)",
+      "idea": "La productivité dépend aussi de l'attention portée aux salariés et des relations au sein des groupes de travail.",
+      "level": 1,
+      "author": "Elton Mayo",
+      "year": "1932"
+    },
+    {
+      "concept": "La pyramide des besoins",
+      "idea": "Les besoins sont hiérarchisés : physiologiques, sécurité, appartenance, estime, accomplissement de soi.",
+      "level": 1,
+      "author": "Abraham Maslow",
+      "year": "1943"
+    },
+    {
+      "concept": "La théorie bifactorielle (hygiène / motivation)",
+      "idea": "Les facteurs d'hygiène (salaire, conditions) évitent l'insatisfaction ; seuls les facteurs moteurs (reconnaissance, responsabilité) motivent.",
+      "level": 2,
+      "author": "Frederick Herzberg",
+      "year": "1959"
+    },
+    {
+      "concept": "Les théories X et Y",
+      "idea": "X : l'homme n'aime pas travailler et doit être contrôlé. Y : il peut s'impliquer et rechercher des responsabilités.",
+      "level": 1,
+      "author": "Douglas McGregor",
+      "year": "1960"
+    },
+    {
+      "concept": "La théorie des attentes (VIE)",
+      "idea": "La motivation dépend de l'expectation (je peux réussir), de l'instrumentalité (je serai récompensé) et de la valence (la récompense m'intéresse).",
+      "level": 3,
+      "author": "Victor Vroom",
+      "year": "1964"
+    },
+    {
+      "concept": "La théorie de l'équité",
+      "idea": "Chacun compare le rapport entre ses contributions et ses rétributions à celui des autres ; un déséquilibre démotive.",
+      "level": 3,
+      "author": "J. Stacy Adams",
+      "year": "1963"
+    },
+    {
+      "concept": "Les styles de leadership",
+      "idea": "Trois styles observés : autoritaire, démocratique et laisser-faire.",
+      "level": 2,
+      "author": "Kurt Lewin",
+      "year": "1939"
+    },
+    {
+      "concept": "La grille managériale",
+      "idea": "Le style de management croise l'intérêt pour la production et l'intérêt pour les personnes.",
+      "level": 2,
+      "author": "Robert Blake et Jane Mouton",
+      "year": "1964"
+    },
+    {
+      "concept": "Le leadership situationnel",
+      "idea": "Le manager adapte son style (diriger, persuader, participer, déléguer) à la maturité du collaborateur.",
+      "level": 2,
+      "author": "Paul Hersey et Ken Blanchard",
+      "year": "1969"
+    },
+    {
+      "concept": "La direction par objectifs (DPO)",
+      "idea": "Fixer avec chaque collaborateur des objectifs clairs et mesurables, et évaluer sur les résultats.",
+      "level": 2,
+      "author": "Peter Drucker",
+      "year": "1954"
+    },
+    {
+      "concept": "Les rôles du manager",
+      "idea": "Le dirigeant tient 10 rôles, regroupés en rôles interpersonnels, informationnels et décisionnels.",
+      "level": 2,
+      "author": "Henry Mintzberg",
+      "year": "1973"
+    },
+    {
+      "concept": "Les configurations structurelles (dont l'adhocratie)",
+      "idea": "Cinq configurations : structure simple, bureaucratie mécaniste, bureaucratie professionnelle, forme divisionnalisée, adhocratie.",
+      "level": 3,
+      "author": "Henry Mintzberg",
+      "year": "1979"
+    },
+    {
+      "concept": "L'analyse stratégique des organisations",
+      "idea": "Le pouvoir d'un acteur vient de sa maîtrise des zones d'incertitude de l'organisation.",
+      "level": 2,
+      "author": "Michel Crozier et Erhard Friedberg",
+      "year": "1977",
+      "example": "Le technicien de maintenance, seul à savoir réparer les machines."
+    },
+    {
+      "concept": "La rationalité limitée",
+      "idea": "Faute d'information et de capacités suffisantes, le décideur retient une solution satisfaisante plutôt qu'optimale.",
+      "level": 2,
+      "author": "Herbert Simon",
+      "year": "1947"
+    },
+    {
+      "concept": "La théorie de la contingence",
+      "idea": "Il n'y a pas de structure idéale : elle dépend de l'environnement (différenciation et intégration).",
+      "level": 3,
+      "author": "Paul Lawrence et Jay Lorsch",
+      "year": "1967"
+    },
+    {
+      "concept": "Les cinq forces concurrentielles",
+      "idea": "L'intensité concurrentielle d'un secteur dépend des concurrents, des entrants potentiels, des substituts, des clients et des fournisseurs.",
+      "level": 1,
+      "author": "Michael Porter",
+      "year": "1979"
+    },
+    {
+      "concept": "Les stratégies génériques",
+      "idea": "Trois voies pour un avantage concurrentiel : domination par les coûts, différenciation, focalisation.",
+      "level": 2,
+      "author": "Michael Porter",
+      "year": "1980"
+    },
+    {
+      "concept": "La chaîne de valeur",
+      "idea": "L'entreprise est un ensemble d'activités principales et de soutien qui créent chacune de la valeur.",
+      "level": 2,
+      "author": "Michael Porter",
+      "year": "1985"
+    },
+    {
+      "concept": "La matrice BCG",
+      "idea": "Classer les activités selon la croissance du marché et la part de marché relative : vedettes, vaches à lait, dilemmes, poids morts.",
+      "level": 1,
+      "author": "Boston Consulting Group",
+      "year": "1970"
+    },
+    {
+      "concept": "La courbe d'expérience",
+      "idea": "Le coût unitaire baisse d'environ 20 à 30 % à chaque doublement de la production cumulée.",
+      "level": 3,
+      "author": "Boston Consulting Group",
+      "year": "1968"
+    },
+    {
+      "concept": "La matrice d'Ansoff",
+      "idea": "Quatre options de croissance : pénétration, développement de marché, développement de produit, diversification.",
+      "level": 2,
+      "author": "Igor Ansoff",
+      "year": "1957"
+    },
+    {
+      "concept": "Le modèle LCAG (SWOT)",
+      "idea": "Croiser forces et faiblesses internes avec opportunités et menaces externes pour choisir une stratégie.",
+      "level": 1,
+      "author": "Learned, Christensen, Andrews et Guth (Harvard)",
+      "year": "1965"
+    },
+    {
+      "concept": "La théorie des parties prenantes",
+      "idea": "L'entreprise doit tenir compte de tous ceux qui sont affectés par ses décisions, pas seulement des actionnaires.",
+      "level": 2,
+      "author": "R. Edward Freeman",
+      "year": "1984"
+    },
+    {
+      "concept": "L'approche par les ressources (VRIN)",
+      "idea": "L'avantage concurrentiel durable vient de ressources de valeur, rares, inimitables et non substituables.",
+      "level": 3,
+      "author": "Jay Barney",
+      "year": "1991"
+    },
+    {
+      "concept": "Les compétences clés",
+      "idea": "Construire la stratégie sur quelques compétences uniques, difficiles à imiter et applicables à plusieurs marchés.",
+      "level": 3,
+      "author": "Gary Hamel et C. K. Prahalad",
+      "year": "1990"
+    },
+    {
+      "concept": "La stratégie Océan bleu",
+      "idea": "Plutôt que d'affronter les concurrents (océan rouge), créer un nouvel espace de marché sans concurrence.",
+      "level": 2,
+      "author": "W. Chan Kim et Renée Mauborgne",
+      "year": "2005",
+      "example": "Le Cirque du Soleil, entre cirque et théâtre."
+    },
+    {
+      "concept": "L'organisation apprenante",
+      "idea": "L'organisation progresse si elle développe l'apprentissage collectif (vision partagée, pensée systémique…).",
+      "level": 3,
+      "author": "Peter Senge",
+      "year": "1990"
+    },
+    {
+      "concept": "La roue de Deming (PDCA)",
+      "idea": "Amélioration continue en quatre temps : Plan, Do, Check, Act.",
+      "level": 1,
+      "author": "W. Edwards Deming",
+      "year": "années 1950"
+    },
+    {
+      "concept": "La loi de Parkinson",
+      "idea": "Le travail s'étend de façon à occuper tout le temps disponible pour le réaliser.",
+      "level": 2,
+      "author": "Cyril N. Parkinson",
+      "year": "1955"
+    },
+    {
+      "concept": "Le principe de Peter",
+      "idea": "Dans une hiérarchie, chacun tend à s'élever jusqu'à son niveau d'incompétence.",
+      "level": 1,
+      "author": "Laurence J. Peter",
+      "year": "1969"
+    }
+  ]
+}

@@ -70,7 +70,7 @@ function ratingsSection() {
     <p class="hint">Les questions les plus contestées en premier (${n} question${n > 1 ? 's' : ''} notée${n > 1 ? 's' : ''}). « Corriger » ouvre le paquet de la question.</p>${rows}</div>`;
 }
 
-const ITEM_WORD = { quiz: 'question', text: 'élément', pair: 'paire', taboo: 'carte', blancmanger: 'carte', bluff: 'mot', estimation: 'question', frise: 'événement', eclair: 'affirmation', citation: 'citation', english: 'phrase' };
+const ITEM_WORD = { quiz: 'question', text: 'élément', pair: 'paire', taboo: 'carte', blancmanger: 'carte', bluff: 'mot', estimation: 'question', frise: 'événement', eclair: 'affirmation', citation: 'citation', english: 'phrase', revision: 'fiche', thermo: 'question', rebus: 'rébus' };
 
 function renderDashboard() {
   if (!adminTab || (adminTab !== 'ratings' && !overview.some(s => s.gameType === adminTab))) adminTab = (overview.find(s => s.gameType === 'quizduel') || overview[0] || {}).gameType;
@@ -274,6 +274,52 @@ function renderEditor(gameType, file, itemType, name, tags, items, icon) {
     wrap.appendChild(row);
   }
 
+  // Révisions Flash : une fiche (notion, idée clé, auteur, année, exemple, niveau).
+  function addRevisionRow(it) {
+    it = it || {};
+    const row = document.createElement('div');
+    row.className = 'item-row';
+    row.style.flexWrap = 'wrap';
+    row.innerHTML = `<input type="text" class="rv-c" placeholder="Notion (ex. La main invisible)" value="${escapeAttr(it.concept || '')}" style="flex:2 1 260px">
+      <input type="text" class="rv-a" placeholder="Auteur (facultatif)" value="${escapeAttr(it.author || '')}" style="flex:1 1 180px">
+      <input type="text" class="rv-y" placeholder="Année" value="${escapeAttr(it.year || '')}" style="flex:0 1 110px">
+      <select class="rv-l" title="Difficulté">${[[1, '🟢 Facile'], [2, '🟡 Moyen'], [3, '🔴 Difficile']].map(([v, l]) => `<option value="${v}" ${Number(it.level || 2) === v ? 'selected' : ''}>${l}</option>`).join('')}</select>
+      <input type="text" class="rv-i" placeholder="Idée clé, en une ou deux phrases" value="${escapeAttr(it.idea || '')}" style="flex:1 1 100%">
+      <input type="text" class="rv-e" placeholder="Exemple concret (facultatif)" value="${escapeAttr(it.example || '')}" style="flex:1 1 100%">
+      <button class="del">✕</button>`;
+    row.querySelector('.del').onclick = () => row.remove();
+    wrap.appendChild(row);
+  }
+
+  // Rébus.
+  function addRebusRow(it) {
+    it = it || {};
+    const row = document.createElement('div');
+    row.className = 'item-row';
+    row.style.flexWrap = 'wrap';
+    row.innerHTML = `<input type="text" class="rb-e" placeholder="Emojis (ex. 🦁👑)" value="${escapeAttr(it.emoji || '')}" style="flex:1 1 140px">
+      <input type="text" class="rb-a" placeholder="Réponse (ex. Le Roi lion)" value="${escapeAttr(it.answer || '')}" style="flex:2 1 240px">
+      <select class="rb-l" title="Difficulté">${[[1, '🟢 Facile'], [2, '🟡 Moyen'], [3, '🔴 Difficile']].map(([v, l]) => `<option value="${v}" ${Number(it.level || 2) === v ? 'selected' : ''}>${l}</option>`).join('')}</select>
+      <input type="text" class="rb-alt" placeholder="Autres réponses acceptées, séparées par des virgules (facultatif)" value="${escapeAttr((it.alts || []).join(', '))}" style="flex:1 1 100%">
+      <button class="del">✕</button>`;
+    row.querySelector('.del').onclick = () => row.remove();
+    wrap.appendChild(row);
+  }
+
+  // Question.
+  function addThermoRow(it) {
+    it = it || {};
+    const row = document.createElement('div');
+    row.className = 'item-row';
+    row.style.flexWrap = 'wrap';
+    row.innerHTML = `<input type="text" class="th-aq" placeholder="Question (ex. La pizza à l'ananas, c'est acceptable ?)" value="${escapeAttr(it.q || '')}" style="flex:1 1 100%">
+      <input type="text" class="th-alo" placeholder="Libellé du 0 (ex. Crime culinaire)" value="${escapeAttr(it.low || '')}" style="flex:1 1 200px">
+      <input type="text" class="th-ahi" placeholder="Libellé du 10 (ex. Chef-d'œuvre)" value="${escapeAttr(it.high || '')}" style="flex:1 1 200px">
+      <button class="del">✕</button>`;
+    row.querySelector('.del').onclick = () => row.remove();
+    wrap.appendChild(row);
+  }
+
   // Vrai ou Faux Éclair : une affirmation, vraie ou fausse, et une explication courte.
   function addEclairRow(it) {
     it = it || {};
@@ -445,6 +491,18 @@ function renderEditor(gameType, file, itemType, name, tags, items, icon) {
     items.forEach(it => addEnglishRow(it));
     if (!items.length) addEnglishRow();
     document.getElementById('addItemBtn').onclick = () => addEnglishRow();
+  } else if (itemType === 'revision') {
+    items.forEach(it => addRevisionRow(it));
+    if (!items.length) addRevisionRow();
+    document.getElementById('addItemBtn').onclick = () => addRevisionRow();
+  } else if (itemType === 'rebus') {
+    items.forEach(it => addRebusRow(it));
+    if (!items.length) addRebusRow();
+    document.getElementById('addItemBtn').onclick = () => addRebusRow();
+  } else if (itemType === 'thermo') {
+    items.forEach(it => addThermoRow(it));
+    if (!items.length) addThermoRow();
+    document.getElementById('addItemBtn').onclick = () => addThermoRow();
   } else if (itemType === 'eclair') {
     items.forEach(it => addEclairRow(it));
     if (!items.length) addEclairRow();
@@ -491,6 +549,12 @@ function renderEditor(gameType, file, itemType, name, tags, items, icon) {
       newItems = [...wrap.children].map(r => ({ q: r.querySelector('.cit-q').value.trim(), author: r.querySelector('.cit-a').value.trim(), others: r.querySelector('.cit-o').value.split(',').map(x => x.trim()).filter(Boolean), source: r.querySelector('.cit-s').value.trim() })).filter(it => it.q);
     } else if (itemType === 'english') {
       newItems = [...wrap.children].map(r => ({ fr: r.querySelector('.en-f').value.trim(), en: r.querySelector('.en-e').value.trim(), traps: [...r.querySelectorAll('.en-t')].map(x => x.value.trim()).filter(Boolean), note: r.querySelector('.en-n').value.trim(), level: Number(r.querySelector('.en-l').value) })).filter(it => it.fr);
+    } else if (itemType === 'revision') {
+      newItems = [...wrap.children].map(r => ({ concept: r.querySelector('.rv-c').value.trim(), idea: r.querySelector('.rv-i').value.trim(), author: r.querySelector('.rv-a').value.trim(), year: r.querySelector('.rv-y').value.trim(), example: r.querySelector('.rv-e').value.trim(), level: Number(r.querySelector('.rv-l').value) })).filter(it => it.concept || it.idea);
+    } else if (itemType === 'rebus') {
+      newItems = [...wrap.children].map(r => ({ emoji: r.querySelector('.rb-e').value.trim(), answer: r.querySelector('.rb-a').value.trim(), level: Number(r.querySelector('.rb-l').value), alts: r.querySelector('.rb-alt').value.split(',').map(x => x.trim()).filter(Boolean) })).filter(it => it.emoji || it.answer);
+    } else if (itemType === 'thermo') {
+      newItems = [...wrap.children].map(r => ({ q: r.querySelector('.th-aq').value.trim(), low: r.querySelector('.th-alo').value.trim(), high: r.querySelector('.th-ahi').value.trim() })).filter(it => it.q);
     } else if (itemType === 'eclair') {
       newItems = [...wrap.children].map(r => ({ q: r.querySelector('.eca-q').value.trim(), correct: r.querySelector('.eca-c').value === 'true', explication: r.querySelector('.eca-e').value.trim() })).filter(it => it.q);
     } else if (itemType === 'frise') {

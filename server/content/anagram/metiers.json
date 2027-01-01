@@ -1,0 +1,42 @@
+{
+  "name": "Métiers",
+  "icon": "🧑‍🔧",
+  "tags": [
+    "lettres"
+  ],
+  "words": [
+    "boulanger",
+    "plombier",
+    "pompier",
+    "médecin",
+    "infirmier",
+    "dentiste",
+    "avocat",
+    "pilote",
+    "facteur",
+    "jardinier",
+    "menuisier",
+    "électricien",
+    "coiffeur",
+    "cuisinier",
+    "serveur",
+    "vendeur",
+    "policier",
+    "architecte",
+    "journaliste",
+    "professeur",
+    "chanteur",
+    "danseur",
+    "peintre",
+    "sculpteur",
+    "vétérinaire",
+    "pharmacien",
+    "banquier",
+    "comptable",
+    "libraire",
+    "fleuriste",
+    "boucher",
+    "maçon",
+    "couvreur"
+  ]
+}

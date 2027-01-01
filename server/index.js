@@ -76,8 +76,8 @@ function mountRoutes({ sessionMiddleware, sessionForHandshake }) {
       return res.json(require('./games/timesup').allPacks().map(p => ({ name: p.name, tags: p.tags, count: p.cards.length })));
     }
     if (!/^[a-z]+$/.test(req.params.gameType)) return res.json([]);
-    // La Cagnotte pioche ses questions dans les thèmes de Quiz Duel.
-    const contentType = req.params.gameType === 'cagnotte' ? 'quizduel' : req.params.gameType;
+    // La Cagnotte et le Buzzer piochent leurs questions dans les thèmes de Quiz Duel.
+    const contentType = ['cagnotte', 'buzzer'].includes(req.params.gameType) ? 'quizduel' : req.params.gameType;
     // Qui a dit ça ? : ses questions perso + les paquets de citations (variante célébrités).
     if (contentType === 'quiadit') {
       const list = (type) => loadPacks(type).map(p => ({ name: p.name, tags: p.data.tags || [], icon: p.data.icon || (type === 'citations' ? '⭐' : '🗣️'),
@@ -96,6 +96,12 @@ function mountRoutes({ sessionMiddleware, sessionForHandshake }) {
       ...(contentType === 'sondage' ? { icon: p.data.icon || '🔥', count: (p.data.questions || []).length } : {}),
       ...(contentType === 'eclair' ? { icon: p.data.icon || '🚦', count: (p.data.statements || []).length } : {}),
       ...(contentType === 'english' ? { icon: p.data.icon || '🎩', count: (p.data.items || []).length } : {}),
+      ...(contentType === 'revision' ? { icon: p.data.icon || '🎓', count: (p.data.cards || []).length } : {}),
+      ...(contentType === 'rebus' ? { icon: p.data.icon || '🧩', count: (p.data.items || []).length } : {}),
+      ...(contentType === 'thermo' ? { icon: p.data.icon || '🌡️', count: (p.data.questions || []).length } : {}),
+      ...(contentType === 'pari' ? { icon: p.data.icon || '🎯', count: (p.data.categories || []).length } : {}),
+      ...(contentType === 'anagram' ? { icon: p.data.icon || '🔀', count: (p.data.words || []).length } : {}),
+      ...(contentType === 'geo' ? { icon: p.data.icon || '🌍', count: (p.data.items || []).length } : {}),
       ...(contentType === 'estimation' ? { icon: p.data.icon || '📏', count: (p.data.questions || []).length } : {}),
       ...(contentType === 'pousselettres' ? { icon: p.data.icon || '🔤', count: (p.data.categories || []).length } : {}),
     })));

@@ -1,0 +1,612 @@
+{
+  "name": "Management des SI",
+  "icon": "💻",
+  "tags": [
+    "informatique",
+    "révisions"
+  ],
+  "questions": [
+    {
+      "q": "Quelle notion correspond à cette idée : « Ensemble organisé de ressources (matériel, logiciels, personnel, données, procédures) permettant d'acquérir, traiter, stocker et communiquer des informations. »",
+      "choices": [
+        "Le manifeste agile",
+        "Le modèle OSI",
+        "ITIL",
+        "La définition du système d'information"
+      ],
+      "correct": 3,
+      "explication": "La définition du système d'information (Robert Reix) : ensemble organisé de ressources (matériel, logiciels, personnel, données, procédures) permettant d'acquérir, traiter, stocker et communiquer des informations."
+    },
+    {
+      "q": "Qui est associé à « La définition du système d'information » ?",
+      "choices": [
+        "Fred Davis",
+        "Robert Reix",
+        "17 développeurs (Snowbird)",
+        "ISACA"
+      ],
+      "correct": 1,
+      "explication": "La définition du système d'information (Robert Reix) : ensemble organisé de ressources (matériel, logiciels, personnel, données, procédures) permettant d'acquérir, traiter, stocker et communiquer des informations.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Aligner stratégie d'entreprise, stratégie SI, infrastructure organisationnelle et infrastructure informatique. »",
+      "choices": [
+        "Le processus de décision IMC",
+        "Le triptyque DIC de la sécurité",
+        "Le cycle en V",
+        "Le modèle d'alignement stratégique"
+      ],
+      "correct": 3,
+      "explication": "Le modèle d'alignement stratégique (John Henderson et N. Venkatraman, 1993) : aligner stratégie d'entreprise, stratégie SI, infrastructure organisationnelle et infrastructure informatique."
+    },
+    {
+      "q": "Qui est associé à « Le modèle d'alignement stratégique » ?",
+      "choices": [
+        "CCTA (Royaume-Uni)",
+        "Ward Cunningham",
+        "Jacques Sassoon",
+        "John Henderson et N. Venkatraman"
+      ],
+      "correct": 3,
+      "explication": "Le modèle d'alignement stratégique (John Henderson et N. Venkatraman, 1993) : aligner stratégie d'entreprise, stratégie SI, infrastructure organisationnelle et infrastructure informatique.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Le SI passe par six stades : initiation, contagion, contrôle, intégration, administration des données, maturité. »",
+      "choices": [
+        "La gouvernance des SI (qui décide quoi)",
+        "Les stades de croissance du SI",
+        "La pyramide d'Anthony",
+        "La loi de Metcalfe"
+      ],
+      "correct": 1,
+      "explication": "Les stades de croissance du SI (Richard Nolan, 1979) : le SI passe par six stades : initiation, contagion, contrôle, intégration, administration des données, maturité."
+    },
+    {
+      "q": "Qui est associé à « Les stades de croissance du SI » ?",
+      "choices": [
+        "Richard Nolan",
+        "17 développeurs (Snowbird)",
+        "Peter Weill et Jeanne Ross",
+        "Herbert Simon"
+      ],
+      "correct": 0,
+      "explication": "Les stades de croissance du SI (Richard Nolan, 1979) : le SI passe par six stades : initiation, contagion, contrôle, intégration, administration des données, maturité.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « L'adoption d'un outil dépend de l'utilité perçue et de la facilité d'utilisation perçue. »",
+      "choices": [
+        "La loi de Brooks",
+        "Le modèle d'acceptation de la technologie (TAM)",
+        "La gouvernance des SI (qui décide quoi)",
+        "La loi de Metcalfe"
+      ],
+      "correct": 1,
+      "explication": "Le modèle d'acceptation de la technologie (TAM) (Fred Davis, 1989) : l'adoption d'un outil dépend de l'utilité perçue et de la facilité d'utilisation perçue."
+    },
+    {
+      "q": "Qui est associé à « Le modèle d'acceptation de la technologie (TAM) » ?",
+      "choices": [
+        "Fred Brooks",
+        "Jacques Sassoon",
+        "Fred Davis",
+        "William DeLone et Ephraim McLean"
+      ],
+      "correct": 2,
+      "explication": "Le modèle d'acceptation de la technologie (TAM) (Fred Davis, 1989) : l'adoption d'un outil dépend de l'utilité perçue et de la facilité d'utilisation perçue.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Qualité du système, de l'information (et du service) → usage et satisfaction → bénéfices nets. »",
+      "choices": [
+        "Le modèle de succès des SI",
+        "Le losange de Leavitt",
+        "Le processus de décision IMC",
+        "Le modèle d'acceptation de la technologie (TAM)"
+      ],
+      "correct": 0,
+      "explication": "Le modèle de succès des SI (William DeLone et Ephraim McLean, 1992) : qualité du système, de l'information (et du service) → usage et satisfaction → bénéfices nets.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui est associé à « Le modèle de succès des SI » ?",
+      "choices": [
+        "17 développeurs (Snowbird)",
+        "William DeLone et Ephraim McLean",
+        "Nicholas Carr",
+        "ISACA"
+      ],
+      "correct": 1,
+      "explication": "Le modèle de succès des SI (William DeLone et Ephraim McLean, 1992) : qualité du système, de l'information (et du service) → usage et satisfaction → bénéfices nets.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Structure, tâches, acteurs et technologie sont interdépendants : changer l'un affecte les autres. »",
+      "choices": [
+        "Les stades de croissance du SI",
+        "La gouvernance des SI (qui décide quoi)",
+        "Le losange de Leavitt",
+        "COBIT"
+      ],
+      "correct": 2,
+      "explication": "Le losange de Leavitt (Harold Leavitt, 1965) : structure, tâches, acteurs et technologie sont interdépendants : changer l'un affecte les autres.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui est associé à « Le losange de Leavitt » ?",
+      "choices": [
+        "Richard Nolan",
+        "ISO",
+        "Harold Leavitt",
+        "Doug Laney"
+      ],
+      "correct": 2,
+      "explication": "Le losange de Leavitt (Harold Leavitt, 1965) : structure, tâches, acteurs et technologie sont interdépendants : changer l'un affecte les autres.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Décider, c'est enchaîner intelligence (identifier le problème), modélisation (concevoir des solutions) et choix, puis évaluation. »",
+      "choices": [
+        "Le processus de décision IMC",
+        "La loi de Moore",
+        "Les 3 V du big data",
+        "La matrice RACI"
+      ],
+      "correct": 0,
+      "explication": "Le processus de décision IMC (Herbert Simon, 1960) : décider, c'est enchaîner intelligence (identifier le problème), modélisation (concevoir des solutions) et choix, puis évaluation."
+    },
+    {
+      "q": "Qui est associé à « Le processus de décision IMC » ?",
+      "choices": [
+        "ISACA",
+        "Robert Reix",
+        "Herbert Simon",
+        "Doug Laney"
+      ],
+      "correct": 2,
+      "explication": "Le processus de décision IMC (Herbert Simon, 1960) : décider, c'est enchaîner intelligence (identifier le problème), modélisation (concevoir des solutions) et choix, puis évaluation.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Trois niveaux de décision : stratégique, tactique (pilotage) et opérationnel. »",
+      "choices": [
+        "Le modèle d'alignement stratégique",
+        "La pyramide d'Anthony",
+        "Le modèle de succès des SI",
+        "ITIL"
+      ],
+      "correct": 1,
+      "explication": "La pyramide d'Anthony (Robert Anthony, 1965) : trois niveaux de décision : stratégique, tactique (pilotage) et opérationnel."
+    },
+    {
+      "q": "Qui est associé à « La pyramide d'Anthony » ?",
+      "choices": [
+        "Harold Leavitt",
+        "CCTA (Royaume-Uni)",
+        "ISACA",
+        "Robert Anthony"
+      ],
+      "correct": 3,
+      "explication": "La pyramide d'Anthony (Robert Anthony, 1965) : trois niveaux de décision : stratégique, tactique (pilotage) et opérationnel.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Croiser les niveaux de décision d'Anthony avec le degré de structuration des décisions de Simon pour choisir le bon outil. »",
+      "choices": [
+        "Le manifeste agile",
+        "COBIT",
+        "La matrice de Gorry et Scott Morton",
+        "Le modèle de succès des SI"
+      ],
+      "correct": 2,
+      "explication": "La matrice de Gorry et Scott Morton (Anthony Gorry et Michael Scott Morton, 1971) : croiser les niveaux de décision d'Anthony avec le degré de structuration des décisions de Simon pour choisir le bon outil.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui est associé à « La matrice de Gorry et Scott Morton » ?",
+      "choices": [
+        "Anthony Gorry et Michael Scott Morton",
+        "Robert Reix",
+        "CCTA (Royaume-Uni)",
+        "Ken Schwaber et Jeff Sutherland"
+      ],
+      "correct": 0,
+      "explication": "La matrice de Gorry et Scott Morton (Anthony Gorry et Michael Scott Morton, 1971) : croiser les niveaux de décision d'Anthony avec le degré de structuration des décisions de Simon pour choisir le bon outil.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « « On voit des ordinateurs partout, sauf dans les statistiques de productivité. » »",
+      "choices": [
+        "La loi de Moore",
+        "Le losange de Leavitt",
+        "L'urbanisation du SI",
+        "Le paradoxe de la productivité"
+      ],
+      "correct": 3,
+      "explication": "Le paradoxe de la productivité (Robert Solow, 1987) : « On voit des ordinateurs partout, sauf dans les statistiques de productivité. »"
+    },
+    {
+      "q": "Qui est associé à « Le paradoxe de la productivité » ?",
+      "choices": [
+        "Richard Nolan",
+        "Robert Solow",
+        "Melvin Conway",
+        "ISACA"
+      ],
+      "correct": 1,
+      "explication": "Le paradoxe de la productivité (Robert Solow, 1987) : « On voit des ordinateurs partout, sauf dans les statistiques de productivité. »",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Devenue banale et accessible à tous, l'informatique n'apporte plus d'avantage concurrentiel durable. »",
+      "choices": [
+        "La gouvernance des SI (qui décide quoi)",
+        "La loi de Moore",
+        "« IT Doesn't Matter »",
+        "La pyramide d'Anthony"
+      ],
+      "correct": 2,
+      "explication": "« IT Doesn't Matter » (Nicholas Carr, 2003) : devenue banale et accessible à tous, l'informatique n'apporte plus d'avantage concurrentiel durable."
+    },
+    {
+      "q": "Qui est associé à « « IT Doesn't Matter » » ?",
+      "choices": [
+        "Nicholas Carr",
+        "Jacques Sassoon",
+        "Doug Laney",
+        "Fred Davis"
+      ],
+      "correct": 0,
+      "explication": "« IT Doesn't Matter » (Nicholas Carr, 2003) : devenue banale et accessible à tous, l'informatique n'apporte plus d'avantage concurrentiel durable.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Le nombre de transistors sur une puce double à peu près tous les deux ans. »",
+      "choices": [
+        "L'urbanisation du SI",
+        "La définition du système d'information",
+        "La loi de Moore",
+        "Les 3 V du big data"
+      ],
+      "correct": 2,
+      "explication": "La loi de Moore (Gordon Moore, 1965) : le nombre de transistors sur une puce double à peu près tous les deux ans."
+    },
+    {
+      "q": "Qui est associé à « La loi de Moore » ?",
+      "choices": [
+        "Fred Davis",
+        "Gordon Moore",
+        "William DeLone et Ephraim McLean",
+        "Richard Nolan"
+      ],
+      "correct": 1,
+      "explication": "La loi de Moore (Gordon Moore, 1965) : le nombre de transistors sur une puce double à peu près tous les deux ans.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Ajouter des personnes à un projet informatique en retard le retarde encore davantage. »",
+      "choices": [
+        "La loi de Brooks",
+        "La loi de Moore",
+        "Le manifeste agile",
+        "Les 3 V du big data"
+      ],
+      "correct": 0,
+      "explication": "La loi de Brooks (Fred Brooks, 1975) : ajouter des personnes à un projet informatique en retard le retarde encore davantage."
+    },
+    {
+      "q": "Qui est associé à « La loi de Brooks » ?",
+      "choices": [
+        "Melvin Conway",
+        "Herbert Simon",
+        "Fred Brooks",
+        "Ken Schwaber et Jeff Sutherland"
+      ],
+      "correct": 2,
+      "explication": "La loi de Brooks (Fred Brooks, 1975) : ajouter des personnes à un projet informatique en retard le retarde encore davantage.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Un système reflète la structure de communication de l'organisation qui l'a conçu. »",
+      "choices": [
+        "La dette technique",
+        "Le paradoxe de la productivité",
+        "La matrice RACI",
+        "La loi de Conway"
+      ],
+      "correct": 3,
+      "explication": "La loi de Conway (Melvin Conway, 1968) : un système reflète la structure de communication de l'organisation qui l'a conçu.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui est associé à « La loi de Conway » ?",
+      "choices": [
+        "Peter Weill et Jeanne Ross",
+        "CCTA (Royaume-Uni)",
+        "Melvin Conway",
+        "ISO"
+      ],
+      "correct": 2,
+      "explication": "La loi de Conway (Melvin Conway, 1968) : un système reflète la structure de communication de l'organisation qui l'a conçu.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « La valeur d'un réseau croît comme le carré du nombre de ses utilisateurs. »",
+      "choices": [
+        "La gouvernance des SI (qui décide quoi)",
+        "« IT Doesn't Matter »",
+        "Le paradoxe de la productivité",
+        "La loi de Metcalfe"
+      ],
+      "correct": 3,
+      "explication": "La loi de Metcalfe (Robert Metcalfe, années 1980) : la valeur d'un réseau croît comme le carré du nombre de ses utilisateurs."
+    },
+    {
+      "q": "Qui est associé à « La loi de Metcalfe » ?",
+      "choices": [
+        "Fred Davis",
+        "Robert Metcalfe",
+        "Richard Nolan",
+        "Doug Laney"
+      ],
+      "correct": 1,
+      "explication": "La loi de Metcalfe (Robert Metcalfe, années 1980) : la valeur d'un réseau croît comme le carré du nombre de ses utilisateurs.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Les raccourcis de conception font gagner du temps aujourd'hui mais coûtent des « intérêts » plus tard. »",
+      "choices": [
+        "La loi de Metcalfe",
+        "La dette technique",
+        "ITIL",
+        "COBIT"
+      ],
+      "correct": 1,
+      "explication": "La dette technique (Ward Cunningham, 1992) : les raccourcis de conception font gagner du temps aujourd'hui mais coûtent des « intérêts » plus tard."
+    },
+    {
+      "q": "Qui est associé à « La dette technique » ?",
+      "choices": [
+        "Ward Cunningham",
+        "Ken Schwaber et Jeff Sutherland",
+        "Robert Reix",
+        "Robert Solow"
+      ],
+      "correct": 0,
+      "explication": "La dette technique (Ward Cunningham, 1992) : les raccourcis de conception font gagner du temps aujourd'hui mais coûtent des « intérêts » plus tard.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Les données massives se caractérisent par leur volume, leur vélocité et leur variété. »",
+      "choices": [
+        "La loi de Conway",
+        "Le processus de décision IMC",
+        "Les stades de croissance du SI",
+        "Les 3 V du big data"
+      ],
+      "correct": 3,
+      "explication": "Les 3 V du big data (Doug Laney, 2001) : les données massives se caractérisent par leur volume, leur vélocité et leur variété."
+    },
+    {
+      "q": "Qui est associé à « Les 3 V du big data » ?",
+      "choices": [
+        "Ward Cunningham",
+        "Herbert Simon",
+        "Doug Laney",
+        "Nicholas Carr"
+      ],
+      "correct": 2,
+      "explication": "Les 3 V du big data (Doug Laney, 2001) : les données massives se caractérisent par leur volume, leur vélocité et leur variété.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Découper le SI comme une ville (zones, quartiers, îlots) pour le faire évoluer sans tout reconstruire. »",
+      "choices": [
+        "La loi de Metcalfe",
+        "Le processus de décision IMC",
+        "Le cycle en V",
+        "L'urbanisation du SI"
+      ],
+      "correct": 3,
+      "explication": "L'urbanisation du SI (Jacques Sassoon, 1998) : découper le SI comme une ville (zones, quartiers, îlots) pour le faire évoluer sans tout reconstruire.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui est associé à « L'urbanisation du SI » ?",
+      "choices": [
+        "Jacques Sassoon",
+        "Nicholas Carr",
+        "Harold Leavitt",
+        "Robert Reix"
+      ],
+      "correct": 0,
+      "explication": "L'urbanisation du SI (Jacques Sassoon, 1998) : découper le SI comme une ville (zones, quartiers, îlots) pour le faire évoluer sans tout reconstruire.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Référentiel de bonnes pratiques pour la gestion des services informatiques (incidents, changements…). »",
+      "choices": [
+        "ITIL",
+        "La loi de Metcalfe",
+        "Le cycle en V",
+        "La matrice RACI"
+      ],
+      "correct": 0,
+      "explication": "ITIL (CCTA (Royaume-Uni), fin des années 1980) : référentiel de bonnes pratiques pour la gestion des services informatiques (incidents, changements…)."
+    },
+    {
+      "q": "Qui est associé à « ITIL » ?",
+      "choices": [
+        "Anthony Gorry et Michael Scott Morton",
+        "Jacques Sassoon",
+        "Gordon Moore",
+        "CCTA (Royaume-Uni)"
+      ],
+      "correct": 3,
+      "explication": "ITIL (CCTA (Royaume-Uni), fin des années 1980) : référentiel de bonnes pratiques pour la gestion des services informatiques (incidents, changements…).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Référentiel de gouvernance et de contrôle des systèmes d'information. »",
+      "choices": [
+        "Le modèle d'alignement stratégique",
+        "COBIT",
+        "Le PGI (ERP)",
+        "Le modèle de succès des SI"
+      ],
+      "correct": 1,
+      "explication": "COBIT (ISACA, 1996) : référentiel de gouvernance et de contrôle des systèmes d'information."
+    },
+    {
+      "q": "Qui est associé à « COBIT » ?",
+      "choices": [
+        "Melvin Conway",
+        "Gordon Moore",
+        "Jacques Sassoon",
+        "ISACA"
+      ],
+      "correct": 3,
+      "explication": "COBIT (ISACA, 1996) : référentiel de gouvernance et de contrôle des systèmes d'information.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « La gouvernance définit qui a les droits de décision et les responsabilités sur les choix informatiques. »",
+      "choices": [
+        "La gouvernance des SI (qui décide quoi)",
+        "Le manifeste agile",
+        "La loi de Metcalfe",
+        "Scrum"
+      ],
+      "correct": 0,
+      "explication": "La gouvernance des SI (qui décide quoi) (Peter Weill et Jeanne Ross, 2004) : la gouvernance définit qui a les droits de décision et les responsabilités sur les choix informatiques.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui est associé à « La gouvernance des SI (qui décide quoi) » ?",
+      "choices": [
+        "Gordon Moore",
+        "Peter Weill et Jeanne Ross",
+        "Fred Brooks",
+        "Robert Metcalfe"
+      ],
+      "correct": 1,
+      "explication": "La gouvernance des SI (qui décide quoi) (Peter Weill et Jeanne Ross, 2004) : la gouvernance définit qui a les droits de décision et les responsabilités sur les choix informatiques.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Privilégier les individus, le logiciel opérationnel, la collaboration avec le client et l'adaptation au changement. »",
+      "choices": [
+        "La matrice de Gorry et Scott Morton",
+        "Le manifeste agile",
+        "La pyramide d'Anthony",
+        "La matrice RACI"
+      ],
+      "correct": 1,
+      "explication": "Le manifeste agile (17 développeurs (Snowbird), 2001) : privilégier les individus, le logiciel opérationnel, la collaboration avec le client et l'adaptation au changement."
+    },
+    {
+      "q": "Qui est associé à « Le manifeste agile » ?",
+      "choices": [
+        "17 développeurs (Snowbird)",
+        "Robert Anthony",
+        "ISO",
+        "Peter Weill et Jeanne Ross"
+      ],
+      "correct": 0,
+      "explication": "Le manifeste agile (17 développeurs (Snowbird), 2001) : privilégier les individus, le logiciel opérationnel, la collaboration avec le client et l'adaptation au changement.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Cadre agile en sprints courts, avec un Product Owner, un Scrum Master, une équipe et un backlog. »",
+      "choices": [
+        "« IT Doesn't Matter »",
+        "Le modèle OSI",
+        "Le modèle de succès des SI",
+        "Scrum"
+      ],
+      "correct": 3,
+      "explication": "Scrum (Ken Schwaber et Jeff Sutherland, 1995) : cadre agile en sprints courts, avec un Product Owner, un Scrum Master, une équipe et un backlog."
+    },
+    {
+      "q": "Qui est associé à « Scrum » ?",
+      "choices": [
+        "Nicholas Carr",
+        "17 développeurs (Snowbird)",
+        "CCTA (Royaume-Uni)",
+        "Ken Schwaber et Jeff Sutherland"
+      ],
+      "correct": 3,
+      "explication": "Scrum (Ken Schwaber et Jeff Sutherland, 1995) : cadre agile en sprints courts, avec un Product Owner, un Scrum Master, une équipe et un backlog.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Chaque phase de conception (descente) correspond à une phase de test (remontée) qui la vérifie. »",
+      "choices": [
+        "COBIT",
+        "Le modèle de succès des SI",
+        "Le cycle en V",
+        "La pyramide d'Anthony"
+      ],
+      "correct": 2,
+      "explication": "Le cycle en V : chaque phase de conception (descente) correspond à une phase de test (remontée) qui la vérifie."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Trois critères de sécurité de l'information : disponibilité, intégrité, confidentialité (souvent complétés par la traçabilité). »",
+      "choices": [
+        "Le triptyque DIC de la sécurité",
+        "Scrum",
+        "La matrice RACI",
+        "Le processus de décision IMC"
+      ],
+      "correct": 0,
+      "explication": "Le triptyque DIC de la sécurité : trois critères de sécurité de l'information : disponibilité, intégrité, confidentialité (souvent complétés par la traçabilité)."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Pour chaque tâche : qui réalise (R), qui approuve (A), qui est consulté (C), qui est informé (I). »",
+      "choices": [
+        "La matrice RACI",
+        "Scrum",
+        "La définition du système d'information",
+        "L'urbanisation du SI"
+      ],
+      "correct": 0,
+      "explication": "La matrice RACI : pour chaque tâche : qui réalise (R), qui approuve (A), qui est consulté (C), qui est informé (I)."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Progiciel de gestion intégré : des modules (finance, RH, ventes…) partageant une base de données unique. »",
+      "choices": [
+        "Les stades de croissance du SI",
+        "Le PGI (ERP)",
+        "Le modèle de succès des SI",
+        "Le manifeste agile"
+      ],
+      "correct": 1,
+      "explication": "Le PGI (ERP) : progiciel de gestion intégré : des modules (finance, RH, ventes…) partageant une base de données unique."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Modèle de référence qui décrit les communications réseau en 7 couches, de la couche physique à la couche application. »",
+      "choices": [
+        "L'urbanisation du SI",
+        "Le modèle OSI",
+        "Les stades de croissance du SI",
+        "« IT Doesn't Matter »"
+      ],
+      "correct": 1,
+      "explication": "Le modèle OSI (ISO, 1984) : modèle de référence qui décrit les communications réseau en 7 couches, de la couche physique à la couche application."
+    },
+    {
+      "q": "Qui est associé à « Le modèle OSI » ?",
+      "choices": [
+        "ISO",
+        "Gordon Moore",
+        "Richard Nolan",
+        "Ken Schwaber et Jeff Sutherland"
+      ],
+      "correct": 0,
+      "explication": "Le modèle OSI (ISO, 1984) : modèle de référence qui décrit les communications réseau en 7 couches, de la couche physique à la couche application.",
+      "niveau": "difficile"
+    }
+  ]
+}

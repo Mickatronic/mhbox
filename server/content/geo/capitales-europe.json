@@ -1,0 +1,313 @@
+{
+ "name": "Capitales d'Europe",
+ "icon": "🏛️",
+ "tags": [
+  "capitales",
+  "europe"
+ ],
+ "view": [
+  -25,
+  34,
+  45,
+  71
+ ],
+ "scale": 350,
+ "ask": "la capitale",
+ "hintAt": "question",
+ "items": [
+  {
+   "name": "Paris",
+   "lat": 48.8686,
+   "lon": 2.3314,
+   "level": "facile",
+   "hint": "France"
+  },
+  {
+   "name": "Londres",
+   "lat": 51.5019,
+   "lon": -0.1187,
+   "level": "facile",
+   "hint": "Royaume-Uni"
+  },
+  {
+   "name": "Berlin",
+   "lat": 52.5238,
+   "lon": 13.3996,
+   "level": "facile",
+   "hint": "Allemagne"
+  },
+  {
+   "name": "Madrid",
+   "lat": 40.402,
+   "lon": -3.6853,
+   "level": "facile",
+   "hint": "Espagne"
+  },
+  {
+   "name": "Rome",
+   "lat": 41.8979,
+   "lon": 12.4813,
+   "level": "facile",
+   "hint": "Italie"
+  },
+  {
+   "name": "Lisbonne",
+   "lat": 38.7247,
+   "lon": -9.1468,
+   "level": "facile",
+   "hint": "Portugal"
+  },
+  {
+   "name": "Bruxelles",
+   "lat": 50.8353,
+   "lon": 4.3314,
+   "level": "facile",
+   "hint": "Belgique"
+  },
+  {
+   "name": "Amsterdam",
+   "lat": 52.3519,
+   "lon": 4.9147,
+   "level": "facile",
+   "hint": "Pays-Bas"
+  },
+  {
+   "name": "Berne",
+   "lat": 46.9167,
+   "lon": 7.467,
+   "level": "moyen",
+   "hint": "Suisse"
+  },
+  {
+   "name": "Vienne",
+   "lat": 48.202,
+   "lon": 16.3647,
+   "level": "facile",
+   "hint": "Autriche"
+  },
+  {
+   "name": "Athènes",
+   "lat": 37.9853,
+   "lon": 23.7314,
+   "level": "facile",
+   "hint": "Grèce"
+  },
+  {
+   "name": "Dublin",
+   "lat": 53.335,
+   "lon": -6.2509,
+   "level": "facile",
+   "hint": "Irlande"
+  },
+  {
+   "name": "Copenhague",
+   "lat": 55.6805,
+   "lon": 12.5615,
+   "level": "moyen",
+   "hint": "Danemark"
+  },
+  {
+   "name": "Oslo",
+   "lat": 59.9186,
+   "lon": 10.748,
+   "level": "moyen",
+   "hint": "Norvège"
+  },
+  {
+   "name": "Stockholm",
+   "lat": 59.3527,
+   "lon": 18.0954,
+   "level": "moyen",
+   "hint": "Suède"
+  },
+  {
+   "name": "Helsinki",
+   "lat": 60.1775,
+   "lon": 24.9322,
+   "level": "moyen",
+   "hint": "Finlande"
+  },
+  {
+   "name": "Reykjavik",
+   "lat": 64.15,
+   "lon": -21.95,
+   "level": "moyen",
+   "hint": "Islande"
+  },
+  {
+   "name": "Varsovie",
+   "lat": 52.2519,
+   "lon": 20.9981,
+   "level": "moyen",
+   "hint": "Pologne"
+  },
+  {
+   "name": "Prague",
+   "lat": 50.0853,
+   "lon": 14.464,
+   "level": "moyen",
+   "hint": "Tchéquie"
+  },
+  {
+   "name": "Budapest",
+   "lat": 47.502,
+   "lon": 19.0814,
+   "level": "moyen",
+   "hint": "Hongrie"
+  },
+  {
+   "name": "Bratislava",
+   "lat": 48.15,
+   "lon": 17.117,
+   "level": "difficile",
+   "hint": "Slovaquie"
+  },
+  {
+   "name": "Ljubljana",
+   "lat": 46.0553,
+   "lon": 14.515,
+   "level": "difficile",
+   "hint": "Slovénie"
+  },
+  {
+   "name": "Zagreb",
+   "lat": 45.8,
+   "lon": 16.0,
+   "level": "difficile",
+   "hint": "Croatie"
+  },
+  {
+   "name": "Sarajevo",
+   "lat": 43.85,
+   "lon": 18.383,
+   "level": "difficile",
+   "hint": "Bosnie-Herzégovine"
+  },
+  {
+   "name": "Belgrade",
+   "lat": 44.8206,
+   "lon": 20.466,
+   "level": "moyen",
+   "hint": "Serbie"
+  },
+  {
+   "name": "Podgorica",
+   "lat": 42.466,
+   "lon": 19.2663,
+   "level": "difficile",
+   "hint": "Monténégro"
+  },
+  {
+   "name": "Tirana",
+   "lat": 41.3275,
+   "lon": 19.8189,
+   "level": "difficile",
+   "hint": "Albanie"
+  },
+  {
+   "name": "Skopje",
+   "lat": 42.0,
+   "lon": 21.4335,
+   "level": "difficile",
+   "hint": "Macédoine du Nord"
+  },
+  {
+   "name": "Sofia",
+   "lat": 42.6853,
+   "lon": 23.3147,
+   "level": "moyen",
+   "hint": "Bulgarie"
+  },
+  {
+   "name": "Bucarest",
+   "lat": 44.4353,
+   "lon": 26.098,
+   "level": "moyen",
+   "hint": "Roumanie"
+  },
+  {
+   "name": "Chisinau",
+   "lat": 47.005,
+   "lon": 28.8577,
+   "level": "difficile",
+   "hint": "Moldavie"
+  },
+  {
+   "name": "Kiev",
+   "lat": 50.4353,
+   "lon": 30.5147,
+   "level": "moyen",
+   "hint": "Ukraine"
+  },
+  {
+   "name": "Minsk",
+   "lat": 53.9019,
+   "lon": 27.5647,
+   "level": "difficile",
+   "hint": "Biélorussie"
+  },
+  {
+   "name": "Vilnius",
+   "lat": 54.6834,
+   "lon": 25.3166,
+   "level": "difficile",
+   "hint": "Lituanie"
+  },
+  {
+   "name": "Riga",
+   "lat": 56.95,
+   "lon": 24.1,
+   "level": "difficile",
+   "hint": "Lettonie"
+  },
+  {
+   "name": "Tallinn",
+   "lat": 59.4339,
+   "lon": 24.728,
+   "level": "difficile",
+   "hint": "Estonie"
+  },
+  {
+   "name": "Moscou",
+   "lat": 55.7541,
+   "lon": 37.6136,
+   "level": "facile",
+   "hint": "Russie"
+  },
+  {
+   "name": "Luxembourg",
+   "lat": 49.6117,
+   "lon": 6.13,
+   "level": "moyen",
+   "hint": "Luxembourg"
+  },
+  {
+   "name": "La Valette",
+   "lat": 35.8997,
+   "lon": 14.5147,
+   "level": "difficile",
+   "hint": "Malte"
+  },
+  {
+   "name": "Nicosie",
+   "lat": 35.1667,
+   "lon": 33.3666,
+   "level": "difficile",
+   "hint": "Chypre"
+  },
+  {
+   "name": "Édimbourg",
+   "lat": 55.9483,
+   "lon": -3.2191,
+   "level": "moyen",
+   "hint": "Écosse (Royaume-Uni)"
+  },
+  {
+   "name": "Andorre-la-Vieille",
+   "lat": 42.5,
+   "lon": 1.5165,
+   "level": "difficile",
+   "hint": "Andorre"
+  }
+ ]
+}

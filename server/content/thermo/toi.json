@@ -1,0 +1,109 @@
+{
+  "name": "Et toi ?",
+  "icon": "🙋",
+  "tags": [
+    "personnalité"
+  ],
+  "questions": [
+    {
+      "q": "À quel point es-tu du matin ?",
+      "low": "Zombie jusqu'à midi",
+      "high": "Debout avec le soleil"
+    },
+    {
+      "q": "À quel point es-tu mauvais perdant ?",
+      "low": "Beau joueur",
+      "high": "Je renverse le plateau"
+    },
+    {
+      "q": "À quel point es-tu ordonné ?",
+      "low": "Chaos total",
+      "high": "Tout est rangé au millimètre"
+    },
+    {
+      "q": "À quel point as-tu peur des araignées ?",
+      "low": "Je les prends en main",
+      "high": "Je déménage"
+    },
+    {
+      "q": "À quel point es-tu gourmand ?",
+      "low": "Je mange pour vivre",
+      "high": "Je vis pour manger"
+    },
+    {
+      "q": "À quel point es-tu frileux ?",
+      "low": "En t-shirt l'hiver",
+      "high": "Pull en plein été"
+    },
+    {
+      "q": "À quel point es-tu bavard ?",
+      "low": "Taiseux",
+      "high": "Intarissable"
+    },
+    {
+      "q": "À quel point es-tu sportif ?",
+      "low": "Canapé",
+      "high": "Marathonien"
+    },
+    {
+      "q": "À quel point es-tu ponctuel ?",
+      "low": "Toujours en retard",
+      "high": "Toujours en avance"
+    },
+    {
+      "q": "À quel point es-tu accro à ton téléphone ?",
+      "low": "Je l'oublie partout",
+      "high": "Greffé à la main"
+    },
+    {
+      "q": "À quel point es-tu dépensier ?",
+      "low": "Fourmi",
+      "high": "Cigale"
+    },
+    {
+      "q": "À quel point es-tu fan de karaoké ?",
+      "low": "Jamais de la vie",
+      "high": "Donnez-moi le micro"
+    },
+    {
+      "q": "À quel point es-tu aventureux ?",
+      "low": "Pantouflard",
+      "high": "Baroudeur"
+    },
+    {
+      "q": "À quel point es-tu têtu ?",
+      "low": "Je change d'avis facilement",
+      "high": "Jamais je ne cède"
+    },
+    {
+      "q": "À quel point es-tu romantique ?",
+      "low": "Pas du tout",
+      "high": "Fleur bleue"
+    },
+    {
+      "q": "À quel point es-tu doué en cuisine ?",
+      "low": "Je brûle les pâtes",
+      "high": "Chef étoilé"
+    },
+    {
+      "q": "À quel point es-tu superstitieux ?",
+      "low": "Pas du tout",
+      "high": "Je touche du bois"
+    },
+    {
+      "q": "À quel point es-tu fan de jeux de société ?",
+      "low": "Ennui mortel",
+      "high": "Passion"
+    },
+    {
+      "q": "À quel point es-tu maladroit ?",
+      "low": "Agile comme un chat",
+      "high": "Catastrophe ambulante"
+    },
+    {
+      "q": "À quel point es-tu curieux ?",
+      "low": "Peu m'importe",
+      "high": "Je veux tout savoir"
+    }
+  ]
+}

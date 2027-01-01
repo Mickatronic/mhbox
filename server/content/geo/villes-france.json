@@ -1,0 +1,307 @@
+{
+ "name": "Villes de France",
+ "icon": "🐓",
+ "tags": [
+  "villes",
+  "france"
+ ],
+ "view": [
+  -5.5,
+  41.2,
+  10,
+  51.3
+ ],
+ "scale": 90,
+ "ask": "la ville",
+ "hintAt": "question",
+ "items": [
+  {
+   "name": "Paris",
+   "lat": 48.8686,
+   "lon": 2.3314,
+   "level": "facile"
+  },
+  {
+   "name": "Marseille",
+   "lat": 43.2919,
+   "lon": 5.3731,
+   "level": "facile"
+  },
+  {
+   "name": "Lyon",
+   "lat": 45.772,
+   "lon": 4.8281,
+   "level": "facile"
+  },
+  {
+   "name": "Toulouse",
+   "lat": 43.6219,
+   "lon": 1.448,
+   "level": "facile"
+  },
+  {
+   "name": "Nice",
+   "lat": 43.717,
+   "lon": 7.2631,
+   "level": "facile"
+  },
+  {
+   "name": "Nantes",
+   "lat": 47.2104,
+   "lon": -1.59,
+   "level": "facile"
+  },
+  {
+   "name": "Strasbourg",
+   "lat": 48.58,
+   "lon": 7.75,
+   "level": "facile"
+  },
+  {
+   "name": "Montpellier",
+   "lat": 43.6104,
+   "lon": 3.87,
+   "level": "facile"
+  },
+  {
+   "name": "Bordeaux",
+   "lat": 44.852,
+   "lon": -0.597,
+   "level": "facile"
+  },
+  {
+   "name": "Lille",
+   "lat": 50.6519,
+   "lon": 3.0781,
+   "level": "facile"
+  },
+  {
+   "name": "Rennes",
+   "lat": 48.1,
+   "lon": -1.67,
+   "level": "facile"
+  },
+  {
+   "name": "Reims",
+   "lat": 49.2504,
+   "lon": 4.03,
+   "level": "moyen"
+  },
+  {
+   "name": "Le Havre",
+   "lat": 49.505,
+   "lon": 0.105,
+   "level": "moyen"
+  },
+  {
+   "name": "Toulon",
+   "lat": 43.1342,
+   "lon": 5.9188,
+   "level": "moyen"
+  },
+  {
+   "name": "Grenoble",
+   "lat": 45.1804,
+   "lon": 5.72,
+   "level": "moyen"
+  },
+  {
+   "name": "Dijon",
+   "lat": 47.3304,
+   "lon": 5.03,
+   "level": "moyen"
+  },
+  {
+   "name": "Angers",
+   "lat": 47.48,
+   "lon": -0.53,
+   "level": "moyen"
+  },
+  {
+   "name": "Nîmes",
+   "lat": 43.8304,
+   "lon": 4.35,
+   "level": "moyen"
+  },
+  {
+   "name": "Clermont-Ferrand",
+   "lat": 45.78,
+   "lon": 3.08,
+   "level": "moyen"
+  },
+  {
+   "name": "Le Mans",
+   "lat": 48.0004,
+   "lon": 0.1,
+   "level": "moyen"
+  },
+  {
+   "name": "Brest",
+   "lat": 48.3904,
+   "lon": -4.495,
+   "level": "facile"
+  },
+  {
+   "name": "Tours",
+   "lat": 47.3804,
+   "lon": 0.6999,
+   "level": "moyen"
+  },
+  {
+   "name": "Amiens",
+   "lat": 49.9004,
+   "lon": 2.3,
+   "level": "moyen"
+  },
+  {
+   "name": "Limoges",
+   "lat": 45.83,
+   "lon": 1.25,
+   "level": "moyen"
+  },
+  {
+   "name": "Perpignan",
+   "lat": 42.7,
+   "lon": 2.9,
+   "level": "moyen"
+  },
+  {
+   "name": "Metz",
+   "lat": 49.1203,
+   "lon": 6.18,
+   "level": "moyen"
+  },
+  {
+   "name": "Besançon",
+   "lat": 47.23,
+   "lon": 6.03,
+   "level": "difficile"
+  },
+  {
+   "name": "Orléans",
+   "lat": 47.9004,
+   "lon": 1.9,
+   "level": "moyen"
+  },
+  {
+   "name": "Rouen",
+   "lat": 49.4304,
+   "lon": 1.08,
+   "level": "moyen"
+  },
+  {
+   "name": "Caen",
+   "lat": 49.1838,
+   "lon": -0.35,
+   "level": "moyen"
+  },
+  {
+   "name": "Nancy",
+   "lat": 48.6837,
+   "lon": 6.2,
+   "level": "moyen"
+  },
+  {
+   "name": "Avignon",
+   "lat": 43.9493,
+   "lon": 4.8055,
+   "level": "moyen"
+  },
+  {
+   "name": "Poitiers",
+   "lat": 46.5833,
+   "lon": 0.3333,
+   "level": "difficile"
+  },
+  {
+   "name": "La Rochelle",
+   "lat": 46.1667,
+   "lon": -1.15,
+   "level": "moyen"
+  },
+  {
+   "name": "Pau",
+   "lat": 43.2951,
+   "lon": -0.3708,
+   "level": "difficile"
+  },
+  {
+   "name": "Bayonne",
+   "lat": 43.4929,
+   "lon": -1.4748,
+   "level": "difficile"
+  },
+  {
+   "name": "Calais",
+   "lat": 50.9504,
+   "lon": 1.8333,
+   "level": "moyen"
+  },
+  {
+   "name": "Ajaccio",
+   "lat": 41.9271,
+   "lon": 8.7283,
+   "level": "moyen"
+  },
+  {
+   "name": "Bastia",
+   "lat": 42.7032,
+   "lon": 9.45,
+   "level": "difficile"
+  },
+  {
+   "name": "Annecy",
+   "lat": 45.9,
+   "lon": 6.1167,
+   "level": "difficile"
+  },
+  {
+   "name": "Chambéry",
+   "lat": 45.5646,
+   "lon": 5.9178,
+   "level": "difficile"
+  },
+  {
+   "name": "Troyes",
+   "lat": 48.3404,
+   "lon": 4.0834,
+   "level": "difficile"
+  },
+  {
+   "name": "Mulhouse",
+   "lat": 47.7504,
+   "lon": 7.35,
+   "level": "difficile"
+  },
+  {
+   "name": "Lorient",
+   "lat": 47.7504,
+   "lon": -3.3666,
+   "level": "difficile"
+  },
+  {
+   "name": "Quimper",
+   "lat": 47.996,
+   "lon": -4.1024,
+   "level": "difficile"
+  },
+  {
+   "name": "Saint-Étienne",
+   "lat": 45.4304,
+   "lon": 4.38,
+   "level": "moyen"
+  },
+  {
+   "name": "Cherbourg",
+   "lat": 49.6504,
+   "lon": -1.65,
+   "level": "difficile"
+  },
+  {
+   "name": "Biarritz",
+   "lat": 43.4733,
+   "lon": -1.5616,
+   "level": "difficile"
+  }
+ ]
+}

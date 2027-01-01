@@ -20,6 +20,11 @@ const SCHEMAS = {
   bluff:       { field: 'words',     itemType: 'bluff' },
   pousselettres: { field: 'categories', itemType: 'text' },
   estimation:  { field: 'questions', itemType: 'estimation' },
+  anagram: { field: 'words', itemType: 'text' },
+  pari: { field: 'categories', itemType: 'text' },
+  thermo: { field: 'questions', itemType: 'thermo' },
+  rebus: { field: 'items', itemType: 'rebus' },
+  revision: { field: 'cards', itemType: 'revision' },
   english: { field: 'items', itemType: 'english' },
   eclair: { field: 'statements', itemType: 'eclair' },
   sondage: { field: 'questions', itemType: 'text' },
@@ -227,6 +232,49 @@ router.put('/content/:gameType/:file', (req, res) => {
       return { fr, en, traps: traps.slice(0, 3), note: String((it && it.note) || '').trim(), level: [1, 2, 3].includes(level) ? level : 2 };
     }).filter(Boolean);
     if (errors.length) return res.status(400).json({ error: errors.join(' · ') });
+  } else if (schema.itemType === 'revision') {
+    // Révisions Flash : { concept, idea, author, year, example, level 1-3 } ; notion et idée obligatoires.
+    const errors = [];
+    items = items.map((it, i) => {
+      const concept = String((it && it.concept) || '').trim();
+      const idea = String((it && it.idea) || '').trim();
+      if (!concept && !idea) return null;
+      if (!concept || !idea) { errors.push(`Fiche ${i + 1} : il faut la notion et son idée clé`); return null; }
+      const out = { concept, idea, level: [1, 2, 3].includes(Number(it.level)) ? Number(it.level) : 2 };
+      for (const k of ['author', 'year', 'example']) { const v = String((it && it[k]) || '').trim(); if (v) out[k] = v; }
+      return out;
+    }).filter(Boolean);
+    if (errors.length) return res.status(400).json({ error: errors.join(' · ') });
+  } else if (schema.itemType === 'rebus') {
+    // Rébus : champs emoji, answer, level, alts.
+    const errors = [];
+    items = items.map((it, i) => {
+      const emoji = String((it && it.emoji) || '').trim();
+      const answer = String((it && it.answer) || '').trim();
+      const level = [1, 2, 3].includes(Number(it && it.level)) ? Number(it.level) : 2;
+      const alts = [...new Set((Array.isArray(it && it.alts) ? it.alts : String((it && it.alts) || '').split(',')).map(x => String(x || '').trim()).filter(Boolean))];
+      if (!emoji && !answer) return null;
+      if (!emoji || !answer) { errors.push(`Rébus ${i + 1} : champ obligatoire manquant (emoji, answer)`); return null; }
+      const out = { emoji, answer, level };
+      if (alts.length) out.alts = alts;
+      return out;
+    }).filter(Boolean);
+    if (errors.length) return res.status(400).json({ error: errors.join(' · ') });
+  } else if (schema.itemType === 'thermo') {
+    // Question : champs q, low, high.
+    const errors = [];
+    items = items.map((it, i) => {
+      const q = String((it && it.q) || '').trim();
+      const low = String((it && it.low) || '').trim();
+      const high = String((it && it.high) || '').trim();
+      if (!q) return null;
+      if (!q) { errors.push(`Question ${i + 1} : champ obligatoire manquant (q)`); return null; }
+      const out = { q };
+      if (low) out.low = low;
+      if (high) out.high = high;
+      return out;
+    }).filter(Boolean);
+    if (errors.length) return res.status(400).json({ error: errors.join(' · ') });
   } else if (schema.itemType === 'eclair') {
     // Vrai ou Faux Éclair : { q, correct: bool, explication }.
     items = items.map(it => ({
@@ -288,7 +336,10 @@ router.put('/content/:gameType/:file', (req, res) => {
   }
 
   const icon = String(req.body.icon || '').trim().slice(0, 8);
-  const data = { name, ...(icon ? { icon } : {}), tags, [schema.field]: items };
+  // Les réglages propres au paquet (ex. l'indice « hint » du Rébus Emoji) sont conservés.
+  let keep = {};
+  try { if (fs.existsSync(full)) { const { name: _n, icon: _i, tags: _t, ...rest } = JSON.parse(fs.readFileSync(full, 'utf-8')); keep = rest; } } catch { keep = {}; }
+  const data = { ...keep, name, ...(icon ? { icon } : {}), tags, [schema.field]: items };
   fs.writeFileSync(full, JSON.stringify(data, null, 2), 'utf-8');
   res.json({ file: req.params.file, name, tags, items });
 });

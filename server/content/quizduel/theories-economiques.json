@@ -1,0 +1,767 @@
+{
+  "name": "Théories économiques",
+  "icon": "📈",
+  "tags": [
+    "économie",
+    "révisions"
+  ],
+  "questions": [
+    {
+      "q": "Quelle notion correspond à cette idée : « En recherchant son intérêt personnel, chacun contribue sans le vouloir à l'intérêt général, par le jeu du marché. »",
+      "choices": [
+        "Les avantages comparatifs",
+        "La tragédie des biens communs",
+        "La loi de Gresham",
+        "La main invisible"
+      ],
+      "correct": 3,
+      "explication": "La main invisible (Adam Smith, 1776) : en recherchant son intérêt personnel, chacun contribue sans le vouloir à l'intérêt général, par le jeu du marché."
+    },
+    {
+      "q": "Qui est associé à « La main invisible » ?",
+      "choices": [
+        "Milton Friedman",
+        "Jean-Baptiste Say",
+        "John Maynard Keynes",
+        "Adam Smith"
+      ],
+      "correct": 3,
+      "explication": "La main invisible (Adam Smith, 1776) : en recherchant son intérêt personnel, chacun contribue sans le vouloir à l'intérêt général, par le jeu du marché.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « La spécialisation des tâches augmente fortement la productivité. »",
+      "choices": [
+        "Le modèle de croissance de Solow",
+        "Le multiplicateur d'investissement",
+        "L'avantage absolu",
+        "La division du travail"
+      ],
+      "correct": 3,
+      "explication": "La division du travail (Adam Smith, 1776) : la spécialisation des tâches augmente fortement la productivité."
+    },
+    {
+      "q": "Qui est associé à « La division du travail » ?",
+      "choices": [
+        "Paul Romer",
+        "Milton Friedman",
+        "Alban W. Phillips",
+        "Adam Smith"
+      ],
+      "correct": 3,
+      "explication": "La division du travail (Adam Smith, 1776) : la spécialisation des tâches augmente fortement la productivité.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« La manufacture d'épingles, où chaque ouvrier ne fait qu'une étape. » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "La croissance endogène",
+        "La tragédie des biens communs",
+        "Le principe de population",
+        "La division du travail"
+      ],
+      "correct": 3,
+      "explication": "La division du travail (Adam Smith, 1776) : la spécialisation des tâches augmente fortement la productivité."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Chaque pays doit se spécialiser dans les productions où il est le plus efficace que les autres. »",
+      "choices": [
+        "L'ordre spontané et la critique de la planification",
+        "L'avantage absolu",
+        "La tragédie des biens communs",
+        "L'asymétrie d'information (le marché des « tacots »)"
+      ],
+      "correct": 1,
+      "explication": "L'avantage absolu (Adam Smith, 1776) : chaque pays doit se spécialiser dans les productions où il est le plus efficace que les autres."
+    },
+    {
+      "q": "Qui est associé à « L'avantage absolu » ?",
+      "choices": [
+        "George Akerlof",
+        "John Maynard Keynes",
+        "John Nash",
+        "Adam Smith"
+      ],
+      "correct": 3,
+      "explication": "L'avantage absolu (Adam Smith, 1776) : chaque pays doit se spécialiser dans les productions où il est le plus efficace que les autres.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Un pays a intérêt à se spécialiser là où il est relativement le plus efficace, même s'il n'a aucun avantage absolu. »",
+      "choices": [
+        "L'avantage absolu",
+        "L'asymétrie d'information (le marché des « tacots »)",
+        "La destruction créatrice",
+        "Les avantages comparatifs"
+      ],
+      "correct": 3,
+      "explication": "Les avantages comparatifs (David Ricardo, 1817) : un pays a intérêt à se spécialiser là où il est relativement le plus efficace, même s'il n'a aucun avantage absolu."
+    },
+    {
+      "q": "Qui est associé à « Les avantages comparatifs » ?",
+      "choices": [
+        "David Ricardo",
+        "Michael Jensen et William Meckling",
+        "Karl Marx",
+        "Ronald Coase"
+      ],
+      "correct": 0,
+      "explication": "Les avantages comparatifs (David Ricardo, 1817) : un pays a intérêt à se spécialiser là où il est relativement le plus efficace, même s'il n'a aucun avantage absolu.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« L'exemple du vin portugais et du drap anglais. » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "Le multiplicateur d'investissement",
+        "La courbe de Laffer",
+        "Les avantages comparatifs",
+        "Les cycles longs"
+      ],
+      "correct": 2,
+      "explication": "Les avantages comparatifs (David Ricardo, 1817) : un pays a intérêt à se spécialiser là où il est relativement le plus efficace, même s'il n'a aucun avantage absolu.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « L'offre crée sa propre demande : les produits s'échangent contre des produits, donc pas de surproduction générale durable. »",
+      "choices": [
+        "La loi des débouchés",
+        "La division du travail",
+        "L'équilibre de Nash",
+        "La théorie des jeux"
+      ],
+      "correct": 0,
+      "explication": "La loi des débouchés (Jean-Baptiste Say, 1803) : l'offre crée sa propre demande : les produits s'échangent contre des produits, donc pas de surproduction générale durable."
+    },
+    {
+      "q": "Qui est associé à « La loi des débouchés » ?",
+      "choices": [
+        "Jean-Baptiste Say",
+        "Milton Friedman",
+        "Joseph Schumpeter",
+        "Adam Smith"
+      ],
+      "correct": 0,
+      "explication": "La loi des débouchés (Jean-Baptiste Say, 1803) : l'offre crée sa propre demande : les produits s'échangent contre des produits, donc pas de surproduction générale durable.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « La population croît plus vite (géométriquement) que les ressources (arithmétiquement), d'où le risque de famine. »",
+      "choices": [
+        "L'avantage absolu",
+        "Le principe de population",
+        "La demande effective et la relance",
+        "La division du travail"
+      ],
+      "correct": 1,
+      "explication": "Le principe de population (Thomas Malthus, 1798) : la population croît plus vite (géométriquement) que les ressources (arithmétiquement), d'où le risque de famine."
+    },
+    {
+      "q": "Qui est associé à « Le principe de population » ?",
+      "choices": [
+        "Thomas Malthus",
+        "Karl Marx",
+        "Thorstein Veblen",
+        "Milton Friedman"
+      ],
+      "correct": 0,
+      "explication": "Le principe de population (Thomas Malthus, 1798) : la population croît plus vite (géométriquement) que les ressources (arithmétiquement), d'où le risque de famine.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Le profit du capitaliste provient du surtravail non payé des ouvriers. »",
+      "choices": [
+        "La plus-value et l'exploitation",
+        "Le multiplicateur d'investissement",
+        "La croissance endogène",
+        "L'ordre spontané et la critique de la planification"
+      ],
+      "correct": 0,
+      "explication": "La plus-value et l'exploitation (Karl Marx, 1867) : le profit du capitaliste provient du surtravail non payé des ouvriers."
+    },
+    {
+      "q": "Qui est associé à « La plus-value et l'exploitation » ?",
+      "choices": [
+        "Karl Marx",
+        "Arthur Laffer",
+        "John Nash",
+        "George Akerlof"
+      ],
+      "correct": 0,
+      "explication": "La plus-value et l'exploitation (Karl Marx, 1867) : le profit du capitaliste provient du surtravail non payé des ouvriers.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Les innovations portées par l'entrepreneur détruisent les activités anciennes et en créent de nouvelles : c'est le moteur du capitalisme. »",
+      "choices": [
+        "La destruction créatrice",
+        "La théorie de l'agence",
+        "La plus-value et l'exploitation",
+        "La loi des débouchés"
+      ],
+      "correct": 0,
+      "explication": "La destruction créatrice (Joseph Schumpeter, 1942) : les innovations portées par l'entrepreneur détruisent les activités anciennes et en créent de nouvelles : c'est le moteur du capitalisme."
+    },
+    {
+      "q": "Qui est associé à « La destruction créatrice » ?",
+      "choices": [
+        "Adam Smith",
+        "Friedrich Hayek",
+        "Joseph Schumpeter",
+        "Robert Solow"
+      ],
+      "correct": 2,
+      "explication": "La destruction créatrice (Joseph Schumpeter, 1942) : les innovations portées par l'entrepreneur détruisent les activités anciennes et en créent de nouvelles : c'est le moteur du capitalisme.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« Le smartphone qui fait disparaître l'appareil photo compact. » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "La croissance endogène",
+        "La destruction créatrice",
+        "Les cycles longs",
+        "L'asymétrie d'information (le marché des « tacots »)"
+      ],
+      "correct": 1,
+      "explication": "La destruction créatrice (Joseph Schumpeter, 1942) : les innovations portées par l'entrepreneur détruisent les activités anciennes et en créent de nouvelles : c'est le moteur du capitalisme."
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Le niveau d'emploi dépend de la demande anticipée ; en cas de chômage involontaire, l'État doit relancer l'activité. »",
+      "choices": [
+        "La nature de la firme et les coûts de transaction",
+        "La demande effective et la relance",
+        "L'avantage absolu",
+        "Les cycles longs"
+      ],
+      "correct": 1,
+      "explication": "La demande effective et la relance (John Maynard Keynes, 1936) : le niveau d'emploi dépend de la demande anticipée ; en cas de chômage involontaire, l'État doit relancer l'activité."
+    },
+    {
+      "q": "Qui est associé à « La demande effective et la relance » ?",
+      "choices": [
+        "Robert Solow",
+        "Vilfredo Pareto",
+        "John von Neumann et Oskar Morgenstern",
+        "John Maynard Keynes"
+      ],
+      "correct": 3,
+      "explication": "La demande effective et la relance (John Maynard Keynes, 1936) : le niveau d'emploi dépend de la demande anticipée ; en cas de chômage involontaire, l'État doit relancer l'activité.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Une dépense initiale (par exemple un investissement public) fait augmenter le revenu national plus que proportionnellement. »",
+      "choices": [
+        "La loi des débouchés",
+        "Le principe de population",
+        "La nature de la firme et les coûts de transaction",
+        "Le multiplicateur d'investissement"
+      ],
+      "correct": 3,
+      "explication": "Le multiplicateur d'investissement (John Maynard Keynes, 1936) : une dépense initiale (par exemple un investissement public) fait augmenter le revenu national plus que proportionnellement.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui est associé à « Le multiplicateur d'investissement » ?",
+      "choices": [
+        "Oliver Williamson",
+        "Jean-Baptiste Say",
+        "Joseph Schumpeter",
+        "John Maynard Keynes"
+      ],
+      "correct": 3,
+      "explication": "Le multiplicateur d'investissement (John Maynard Keynes, 1936) : une dépense initiale (par exemple un investissement public) fait augmenter le revenu national plus que proportionnellement.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « « L'inflation est toujours et partout un phénomène monétaire » : la masse monétaire doit croître à un rythme stable. »",
+      "choices": [
+        "L'avantage absolu",
+        "Le monétarisme",
+        "La consommation ostentatoire",
+        "Le taux de chômage naturel"
+      ],
+      "correct": 1,
+      "explication": "Le monétarisme (Milton Friedman, 1968) : « L'inflation est toujours et partout un phénomène monétaire » : la masse monétaire doit croître à un rythme stable."
+    },
+    {
+      "q": "Qui est associé à « Le monétarisme » ?",
+      "choices": [
+        "Milton Friedman",
+        "John von Neumann et Oskar Morgenstern",
+        "Ronald Coase",
+        "Robert Solow"
+      ],
+      "correct": 0,
+      "explication": "Le monétarisme (Milton Friedman, 1968) : « L'inflation est toujours et partout un phénomène monétaire » : la masse monétaire doit croître à un rythme stable.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « À long terme, il n'y a pas d'arbitrage entre inflation et chômage : relancer ne fait que créer de l'inflation. »",
+      "choices": [
+        "La tragédie des biens communs",
+        "Le choix entre marché et hiérarchie",
+        "Les cycles longs",
+        "Le taux de chômage naturel"
+      ],
+      "correct": 3,
+      "explication": "Le taux de chômage naturel (Milton Friedman, 1968) : à long terme, il n'y a pas d'arbitrage entre inflation et chômage : relancer ne fait que créer de l'inflation.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui est associé à « Le taux de chômage naturel » ?",
+      "choices": [
+        "Thomas Gresham",
+        "Karl Marx",
+        "Vilfredo Pareto",
+        "Milton Friedman"
+      ],
+      "correct": 3,
+      "explication": "Le taux de chômage naturel (Milton Friedman, 1968) : à long terme, il n'y a pas d'arbitrage entre inflation et chômage : relancer ne fait que créer de l'inflation.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Relation inverse observée entre le taux de chômage et la hausse des salaires (puis de l'inflation). »",
+      "choices": [
+        "La courbe de Phillips",
+        "La loi de Pareto (80/20)",
+        "Le choix entre marché et hiérarchie",
+        "La nature de la firme et les coûts de transaction"
+      ],
+      "correct": 0,
+      "explication": "La courbe de Phillips (Alban W. Phillips, 1958) : relation inverse observée entre le taux de chômage et la hausse des salaires (puis de l'inflation)."
+    },
+    {
+      "q": "Qui est associé à « La courbe de Phillips » ?",
+      "choices": [
+        "Alban W. Phillips",
+        "Vilfredo Pareto",
+        "Arthur Laffer",
+        "John von Neumann et Oskar Morgenstern"
+      ],
+      "correct": 0,
+      "explication": "La courbe de Phillips (Alban W. Phillips, 1958) : relation inverse observée entre le taux de chômage et la hausse des salaires (puis de l'inflation).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Au-delà d'un certain taux, l'impôt décourage l'activité et rapporte moins : « trop d'impôt tue l'impôt ». »",
+      "choices": [
+        "La nature de la firme et les coûts de transaction",
+        "La courbe de Laffer",
+        "Les cycles longs",
+        "L'avantage absolu"
+      ],
+      "correct": 1,
+      "explication": "La courbe de Laffer (Arthur Laffer, 1974) : au-delà d'un certain taux, l'impôt décourage l'activité et rapporte moins : « trop d'impôt tue l'impôt »."
+    },
+    {
+      "q": "Qui est associé à « La courbe de Laffer » ?",
+      "choices": [
+        "Thomas Gresham",
+        "Arthur Laffer",
+        "John Nash",
+        "Adam Smith"
+      ],
+      "correct": 1,
+      "explication": "La courbe de Laffer (Arthur Laffer, 1974) : au-delà d'un certain taux, l'impôt décourage l'activité et rapporte moins : « trop d'impôt tue l'impôt ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « L'entreprise existe parce que recourir au marché a un coût ; on internalise une activité quand c'est moins cher que de l'acheter. »",
+      "choices": [
+        "Le principe de population",
+        "La loi de Pareto (80/20)",
+        "Le monétarisme",
+        "La nature de la firme et les coûts de transaction"
+      ],
+      "correct": 3,
+      "explication": "La nature de la firme et les coûts de transaction (Ronald Coase, 1937) : l'entreprise existe parce que recourir au marché a un coût ; on internalise une activité quand c'est moins cher que de l'acheter."
+    },
+    {
+      "q": "Qui est associé à « La nature de la firme et les coûts de transaction » ?",
+      "choices": [
+        "Jean-Baptiste Say",
+        "Ronald Coase",
+        "John Maynard Keynes",
+        "Michael Jensen et William Meckling"
+      ],
+      "correct": 1,
+      "explication": "La nature de la firme et les coûts de transaction (Ronald Coase, 1937) : l'entreprise existe parce que recourir au marché a un coût ; on internalise une activité quand c'est moins cher que de l'acheter.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Faire ou faire faire dépend de la spécificité des actifs, de l'incertitude et de la fréquence des transactions (avec rationalité limitée et opportunisme). »",
+      "choices": [
+        "La courbe de Phillips",
+        "L'équilibre de Nash",
+        "Le choix entre marché et hiérarchie",
+        "La plus-value et l'exploitation"
+      ],
+      "correct": 2,
+      "explication": "Le choix entre marché et hiérarchie (Oliver Williamson, 1975) : faire ou faire faire dépend de la spécificité des actifs, de l'incertitude et de la fréquence des transactions (avec rationalité limitée et opportunisme).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui est associé à « Le choix entre marché et hiérarchie » ?",
+      "choices": [
+        "Oliver Williamson",
+        "Alban W. Phillips",
+        "John von Neumann et Oskar Morgenstern",
+        "Joseph Schumpeter"
+      ],
+      "correct": 0,
+      "explication": "Le choix entre marché et hiérarchie (Oliver Williamson, 1975) : faire ou faire faire dépend de la spécificité des actifs, de l'incertitude et de la fréquence des transactions (avec rationalité limitée et opportunisme).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Quand le vendeur en sait plus que l'acheteur, les mauvais produits chassent les bons : c'est la sélection adverse. »",
+      "choices": [
+        "Les cycles longs",
+        "La courbe de Phillips",
+        "L'équilibre de Nash",
+        "L'asymétrie d'information (le marché des « tacots »)"
+      ],
+      "correct": 3,
+      "explication": "L'asymétrie d'information (le marché des « tacots ») (George Akerlof, 1970) : quand le vendeur en sait plus que l'acheteur, les mauvais produits chassent les bons : c'est la sélection adverse."
+    },
+    {
+      "q": "Qui est associé à « L'asymétrie d'information (le marché des « tacots ») » ?",
+      "choices": [
+        "John Maynard Keynes",
+        "George Akerlof",
+        "Friedrich Hayek",
+        "Milton Friedman"
+      ],
+      "correct": 1,
+      "explication": "L'asymétrie d'information (le marché des « tacots ») (George Akerlof, 1970) : quand le vendeur en sait plus que l'acheteur, les mauvais produits chassent les bons : c'est la sélection adverse.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« Le marché des voitures d'occasion. » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "Le taux de chômage naturel",
+        "L'avantage absolu",
+        "L'asymétrie d'information (le marché des « tacots »)",
+        "La nature de la firme et les coûts de transaction"
+      ],
+      "correct": 2,
+      "explication": "L'asymétrie d'information (le marché des « tacots ») (George Akerlof, 1970) : quand le vendeur en sait plus que l'acheteur, les mauvais produits chassent les bons : c'est la sélection adverse.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Le mandant (actionnaire) délègue au mandataire (dirigeant) dont les intérêts diffèrent, ce qui crée des coûts d'agence (contrôle, incitations). »",
+      "choices": [
+        "La théorie de l'agence",
+        "La plus-value et l'exploitation",
+        "La destruction créatrice",
+        "La tragédie des biens communs"
+      ],
+      "correct": 0,
+      "explication": "La théorie de l'agence (Michael Jensen et William Meckling, 1976) : le mandant (actionnaire) délègue au mandataire (dirigeant) dont les intérêts diffèrent, ce qui crée des coûts d'agence (contrôle, incitations)."
+    },
+    {
+      "q": "Qui est associé à « La théorie de l'agence » ?",
+      "choices": [
+        "Paul Romer",
+        "Thomas Gresham",
+        "Milton Friedman",
+        "Michael Jensen et William Meckling"
+      ],
+      "correct": 3,
+      "explication": "La théorie de l'agence (Michael Jensen et William Meckling, 1976) : le mandant (actionnaire) délègue au mandataire (dirigeant) dont les intérêts diffèrent, ce qui crée des coûts d'agence (contrôle, incitations).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« Les stock-options pour aligner dirigeants et actionnaires. » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "La tragédie des biens communs",
+        "La destruction créatrice",
+        "L'équilibre de Nash",
+        "La théorie de l'agence"
+      ],
+      "correct": 3,
+      "explication": "La théorie de l'agence (Michael Jensen et William Meckling, 1976) : le mandant (actionnaire) délègue au mandataire (dirigeant) dont les intérêts diffèrent, ce qui crée des coûts d'agence (contrôle, incitations).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Étude mathématique des décisions stratégiques quand le résultat dépend aussi des choix des autres. »",
+      "choices": [
+        "Les cycles longs",
+        "La théorie des jeux",
+        "La division du travail",
+        "La demande effective et la relance"
+      ],
+      "correct": 1,
+      "explication": "La théorie des jeux (John von Neumann et Oskar Morgenstern, 1944) : étude mathématique des décisions stratégiques quand le résultat dépend aussi des choix des autres."
+    },
+    {
+      "q": "Qui est associé à « La théorie des jeux » ?",
+      "choices": [
+        "Milton Friedman",
+        "Joseph Schumpeter",
+        "Friedrich Hayek",
+        "John von Neumann et Oskar Morgenstern"
+      ],
+      "correct": 3,
+      "explication": "La théorie des jeux (John von Neumann et Oskar Morgenstern, 1944) : étude mathématique des décisions stratégiques quand le résultat dépend aussi des choix des autres.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Situation où aucun joueur n'a intérêt à changer seul de stratégie. »",
+      "choices": [
+        "L'équilibre de Nash",
+        "Le taux de chômage naturel",
+        "L'asymétrie d'information (le marché des « tacots »)",
+        "Le modèle de croissance de Solow"
+      ],
+      "correct": 0,
+      "explication": "L'équilibre de Nash (John Nash, 1950) : situation où aucun joueur n'a intérêt à changer seul de stratégie."
+    },
+    {
+      "q": "Qui est associé à « L'équilibre de Nash » ?",
+      "choices": [
+        "Alban W. Phillips",
+        "George Akerlof",
+        "John Maynard Keynes",
+        "John Nash"
+      ],
+      "correct": 3,
+      "explication": "L'équilibre de Nash (John Nash, 1950) : situation où aucun joueur n'a intérêt à changer seul de stratégie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« Le dilemme du prisonnier : les deux avouent. » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "Les avantages comparatifs",
+        "La courbe de Laffer",
+        "L'avantage absolu",
+        "L'équilibre de Nash"
+      ],
+      "correct": 3,
+      "explication": "L'équilibre de Nash (John Nash, 1950) : situation où aucun joueur n'a intérêt à changer seul de stratégie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Une ressource commune en libre accès finit surexploitée, car chacun a intérêt à en prendre davantage. »",
+      "choices": [
+        "Les avantages comparatifs",
+        "La demande effective et la relance",
+        "Le modèle de croissance de Solow",
+        "La tragédie des biens communs"
+      ],
+      "correct": 3,
+      "explication": "La tragédie des biens communs (Garrett Hardin, 1968) : une ressource commune en libre accès finit surexploitée, car chacun a intérêt à en prendre davantage."
+    },
+    {
+      "q": "Qui est associé à « La tragédie des biens communs » ?",
+      "choices": [
+        "Ronald Coase",
+        "Garrett Hardin",
+        "Alban W. Phillips",
+        "Arthur Laffer"
+      ],
+      "correct": 1,
+      "explication": "La tragédie des biens communs (Garrett Hardin, 1968) : une ressource commune en libre accès finit surexploitée, car chacun a intérêt à en prendre davantage.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« La surpêche dans les eaux internationales. » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "L'ordre spontané et la critique de la planification",
+        "Le multiplicateur d'investissement",
+        "La tragédie des biens communs",
+        "La consommation ostentatoire"
+      ],
+      "correct": 2,
+      "explication": "La tragédie des biens communs (Garrett Hardin, 1968) : une ressource commune en libre accès finit surexploitée, car chacun a intérêt à en prendre davantage.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « On consomme aussi pour afficher son statut social ; la demande d'un bien de luxe peut augmenter avec son prix. »",
+      "choices": [
+        "La consommation ostentatoire",
+        "La loi de Gresham",
+        "La loi de Pareto (80/20)",
+        "La division du travail"
+      ],
+      "correct": 0,
+      "explication": "La consommation ostentatoire (Thorstein Veblen, 1899) : on consomme aussi pour afficher son statut social ; la demande d'un bien de luxe peut augmenter avec son prix."
+    },
+    {
+      "q": "Qui est associé à « La consommation ostentatoire » ?",
+      "choices": [
+        "Thorstein Veblen",
+        "Milton Friedman",
+        "Joseph Schumpeter",
+        "Robert Solow"
+      ],
+      "correct": 0,
+      "explication": "La consommation ostentatoire (Thorstein Veblen, 1899) : on consomme aussi pour afficher son statut social ; la demande d'un bien de luxe peut augmenter avec son prix.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« Une montre de luxe achetée pour être vue. » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "La théorie des jeux",
+        "La croissance endogène",
+        "La tragédie des biens communs",
+        "La consommation ostentatoire"
+      ],
+      "correct": 3,
+      "explication": "La consommation ostentatoire (Thorstein Veblen, 1899) : on consomme aussi pour afficher son statut social ; la demande d'un bien de luxe peut augmenter avec son prix.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « L'économie connaît des cycles longs d'environ 50 ans, liés aux grandes vagues d'innovation. »",
+      "choices": [
+        "Les cycles longs",
+        "L'asymétrie d'information (le marché des « tacots »)",
+        "L'équilibre de Nash",
+        "La loi de Pareto (80/20)"
+      ],
+      "correct": 0,
+      "explication": "Les cycles longs (Nikolaï Kondratiev, 1926) : l'économie connaît des cycles longs d'environ 50 ans, liés aux grandes vagues d'innovation.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui est associé à « Les cycles longs » ?",
+      "choices": [
+        "Milton Friedman",
+        "Robert Solow",
+        "Arthur Laffer",
+        "Nikolaï Kondratiev"
+      ],
+      "correct": 3,
+      "explication": "Les cycles longs (Nikolaï Kondratiev, 1926) : l'économie connaît des cycles longs d'environ 50 ans, liés aux grandes vagues d'innovation.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « « La mauvaise monnaie chasse la bonne » : on garde les pièces de bonne qualité et on dépense les autres. »",
+      "choices": [
+        "La loi de Gresham",
+        "Le monétarisme",
+        "La croissance endogène",
+        "La tragédie des biens communs"
+      ],
+      "correct": 0,
+      "explication": "La loi de Gresham (Thomas Gresham, XVIe siècle) : « La mauvaise monnaie chasse la bonne » : on garde les pièces de bonne qualité et on dépense les autres.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui est associé à « La loi de Gresham » ?",
+      "choices": [
+        "Thomas Gresham",
+        "Friedrich Hayek",
+        "Jean-Baptiste Say",
+        "Thomas Malthus"
+      ],
+      "correct": 0,
+      "explication": "La loi de Gresham (Thomas Gresham, XVIe siècle) : « La mauvaise monnaie chasse la bonne » : on garde les pièces de bonne qualité et on dépense les autres.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « À long terme, la croissance vient du progrès technique (exogène), car l'accumulation du capital a des rendements décroissants. »",
+      "choices": [
+        "L'ordre spontané et la critique de la planification",
+        "Le principe de population",
+        "Le modèle de croissance de Solow",
+        "La plus-value et l'exploitation"
+      ],
+      "correct": 2,
+      "explication": "Le modèle de croissance de Solow (Robert Solow, 1956) : à long terme, la croissance vient du progrès technique (exogène), car l'accumulation du capital a des rendements décroissants.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui est associé à « Le modèle de croissance de Solow » ?",
+      "choices": [
+        "Joseph Schumpeter",
+        "George Akerlof",
+        "Robert Solow",
+        "Milton Friedman"
+      ],
+      "correct": 2,
+      "explication": "Le modèle de croissance de Solow (Robert Solow, 1956) : à long terme, la croissance vient du progrès technique (exogène), car l'accumulation du capital a des rendements décroissants.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « La croissance s'auto-entretient grâce à l'innovation, au capital humain et aux connaissances, qui profitent à tous. »",
+      "choices": [
+        "La destruction créatrice",
+        "La division du travail",
+        "Les avantages comparatifs",
+        "La croissance endogène"
+      ],
+      "correct": 3,
+      "explication": "La croissance endogène (Paul Romer, 1990) : la croissance s'auto-entretient grâce à l'innovation, au capital humain et aux connaissances, qui profitent à tous.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui est associé à « La croissance endogène » ?",
+      "choices": [
+        "Adam Smith",
+        "Alban W. Phillips",
+        "Paul Romer",
+        "Garrett Hardin"
+      ],
+      "correct": 2,
+      "explication": "La croissance endogène (Paul Romer, 1990) : la croissance s'auto-entretient grâce à l'innovation, au capital humain et aux connaissances, qui profitent à tous.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Les prix transmettent une information qu'aucun planificateur ne peut centraliser ; la planification menace les libertés. »",
+      "choices": [
+        "La division du travail",
+        "La croissance endogène",
+        "L'ordre spontané et la critique de la planification",
+        "La plus-value et l'exploitation"
+      ],
+      "correct": 2,
+      "explication": "L'ordre spontané et la critique de la planification (Friedrich Hayek, 1944) : les prix transmettent une information qu'aucun planificateur ne peut centraliser ; la planification menace les libertés.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui est associé à « L'ordre spontané et la critique de la planification » ?",
+      "choices": [
+        "Oliver Williamson",
+        "Friedrich Hayek",
+        "Nikolaï Kondratiev",
+        "Milton Friedman"
+      ],
+      "correct": 1,
+      "explication": "L'ordre spontané et la critique de la planification (Friedrich Hayek, 1944) : les prix transmettent une information qu'aucun planificateur ne peut centraliser ; la planification menace les libertés.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle notion correspond à cette idée : « Une minorité des causes produit la majorité des effets (environ 20 % / 80 %). »",
+      "choices": [
+        "La loi de Pareto (80/20)",
+        "La tragédie des biens communs",
+        "La consommation ostentatoire",
+        "L'avantage absolu"
+      ],
+      "correct": 0,
+      "explication": "La loi de Pareto (80/20) (Vilfredo Pareto, 1896) : une minorité des causes produit la majorité des effets (environ 20 % / 80 %)."
+    },
+    {
+      "q": "Qui est associé à « La loi de Pareto (80/20) » ?",
+      "choices": [
+        "Garrett Hardin",
+        "Alban W. Phillips",
+        "Milton Friedman",
+        "Vilfredo Pareto"
+      ],
+      "correct": 3,
+      "explication": "La loi de Pareto (80/20) (Vilfredo Pareto, 1896) : une minorité des causes produit la majorité des effets (environ 20 % / 80 %).",
+      "niveau": "difficile"
+    },
+    {
+      "q": "« 20 % des clients font 80 % du chiffre d'affaires. » : quelle notion cet exemple illustre-t-il ?",
+      "choices": [
+        "Les cycles longs",
+        "Le taux de chômage naturel",
+        "La consommation ostentatoire",
+        "La loi de Pareto (80/20)"
+      ],
+      "correct": 3,
+      "explication": "La loi de Pareto (80/20) (Vilfredo Pareto, 1896) : une minorité des causes produit la majorité des effets (environ 20 % / 80 %)."
+    }
+  ]
+}

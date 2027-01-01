@@ -1,0 +1,199 @@
+{
+  "name": "Management des SI",
+  "icon": "💻",
+  "tags": [
+    "MSI",
+    "informatique",
+    "révisions"
+  ],
+  "cards": [
+    {
+      "concept": "La définition du système d'information",
+      "idea": "Ensemble organisé de ressources (matériel, logiciels, personnel, données, procédures) permettant d'acquérir, traiter, stocker et communiquer des informations.",
+      "level": 1,
+      "author": "Robert Reix"
+    },
+    {
+      "concept": "Le modèle d'alignement stratégique",
+      "idea": "Aligner stratégie d'entreprise, stratégie SI, infrastructure organisationnelle et infrastructure informatique.",
+      "level": 2,
+      "author": "John Henderson et N. Venkatraman",
+      "year": "1993"
+    },
+    {
+      "concept": "Les stades de croissance du SI",
+      "idea": "Le SI passe par six stades : initiation, contagion, contrôle, intégration, administration des données, maturité.",
+      "level": 2,
+      "author": "Richard Nolan",
+      "year": "1979"
+    },
+    {
+      "concept": "Le modèle d'acceptation de la technologie (TAM)",
+      "idea": "L'adoption d'un outil dépend de l'utilité perçue et de la facilité d'utilisation perçue.",
+      "level": 2,
+      "author": "Fred Davis",
+      "year": "1989"
+    },
+    {
+      "concept": "Le modèle de succès des SI",
+      "idea": "Qualité du système, de l'information (et du service) → usage et satisfaction → bénéfices nets.",
+      "level": 3,
+      "author": "William DeLone et Ephraim McLean",
+      "year": "1992"
+    },
+    {
+      "concept": "Le losange de Leavitt",
+      "idea": "Structure, tâches, acteurs et technologie sont interdépendants : changer l'un affecte les autres.",
+      "level": 3,
+      "author": "Harold Leavitt",
+      "year": "1965"
+    },
+    {
+      "concept": "Le processus de décision IMC",
+      "idea": "Décider, c'est enchaîner intelligence (identifier le problème), modélisation (concevoir des solutions) et choix, puis évaluation.",
+      "level": 2,
+      "author": "Herbert Simon",
+      "year": "1960"
+    },
+    {
+      "concept": "La pyramide d'Anthony",
+      "idea": "Trois niveaux de décision : stratégique, tactique (pilotage) et opérationnel.",
+      "level": 2,
+      "author": "Robert Anthony",
+      "year": "1965"
+    },
+    {
+      "concept": "La matrice de Gorry et Scott Morton",
+      "idea": "Croiser les niveaux de décision d'Anthony avec le degré de structuration des décisions de Simon pour choisir le bon outil.",
+      "level": 3,
+      "author": "Anthony Gorry et Michael Scott Morton",
+      "year": "1971"
+    },
+    {
+      "concept": "Le paradoxe de la productivité",
+      "idea": "« On voit des ordinateurs partout, sauf dans les statistiques de productivité. »",
+      "level": 2,
+      "author": "Robert Solow",
+      "year": "1987"
+    },
+    {
+      "concept": "« IT Doesn't Matter »",
+      "idea": "Devenue banale et accessible à tous, l'informatique n'apporte plus d'avantage concurrentiel durable.",
+      "level": 2,
+      "author": "Nicholas Carr",
+      "year": "2003"
+    },
+    {
+      "concept": "La loi de Moore",
+      "idea": "Le nombre de transistors sur une puce double à peu près tous les deux ans.",
+      "level": 1,
+      "author": "Gordon Moore",
+      "year": "1965"
+    },
+    {
+      "concept": "La loi de Brooks",
+      "idea": "Ajouter des personnes à un projet informatique en retard le retarde encore davantage.",
+      "level": 2,
+      "author": "Fred Brooks",
+      "year": "1975"
+    },
+    {
+      "concept": "La loi de Conway",
+      "idea": "Un système reflète la structure de communication de l'organisation qui l'a conçu.",
+      "level": 3,
+      "author": "Melvin Conway",
+      "year": "1968"
+    },
+    {
+      "concept": "La loi de Metcalfe",
+      "idea": "La valeur d'un réseau croît comme le carré du nombre de ses utilisateurs.",
+      "level": 2,
+      "author": "Robert Metcalfe",
+      "year": "années 1980"
+    },
+    {
+      "concept": "La dette technique",
+      "idea": "Les raccourcis de conception font gagner du temps aujourd'hui mais coûtent des « intérêts » plus tard.",
+      "level": 2,
+      "author": "Ward Cunningham",
+      "year": "1992"
+    },
+    {
+      "concept": "Les 3 V du big data",
+      "idea": "Les données massives se caractérisent par leur volume, leur vélocité et leur variété.",
+      "level": 2,
+      "author": "Doug Laney",
+      "year": "2001"
+    },
+    {
+      "concept": "L'urbanisation du SI",
+      "idea": "Découper le SI comme une ville (zones, quartiers, îlots) pour le faire évoluer sans tout reconstruire.",
+      "level": 3,
+      "author": "Jacques Sassoon",
+      "year": "1998"
+    },
+    {
+      "concept": "ITIL",
+      "idea": "Référentiel de bonnes pratiques pour la gestion des services informatiques (incidents, changements…).",
+      "level": 1,
+      "author": "CCTA (Royaume-Uni)",
+      "year": "fin des années 1980"
+    },
+    {
+      "concept": "COBIT",
+      "idea": "Référentiel de gouvernance et de contrôle des systèmes d'information.",
+      "level": 2,
+      "author": "ISACA",
+      "year": "1996"
+    },
+    {
+      "concept": "La gouvernance des SI (qui décide quoi)",
+      "idea": "La gouvernance définit qui a les droits de décision et les responsabilités sur les choix informatiques.",
+      "level": 3,
+      "author": "Peter Weill et Jeanne Ross",
+      "year": "2004"
+    },
+    {
+      "concept": "Le manifeste agile",
+      "idea": "Privilégier les individus, le logiciel opérationnel, la collaboration avec le client et l'adaptation au changement.",
+      "level": 1,
+      "author": "17 développeurs (Snowbird)",
+      "year": "2001"
+    },
+    {
+      "concept": "Scrum",
+      "idea": "Cadre agile en sprints courts, avec un Product Owner, un Scrum Master, une équipe et un backlog.",
+      "level": 1,
+      "author": "Ken Schwaber et Jeff Sutherland",
+      "year": "1995"
+    },
+    {
+      "concept": "Le cycle en V",
+      "idea": "Chaque phase de conception (descente) correspond à une phase de test (remontée) qui la vérifie.",
+      "level": 1,
+      "year": "années 1980"
+    },
+    {
+      "concept": "Le triptyque DIC de la sécurité",
+      "idea": "Trois critères de sécurité de l'information : disponibilité, intégrité, confidentialité (souvent complétés par la traçabilité).",
+      "level": 1
+    },
+    {
+      "concept": "La matrice RACI",
+      "idea": "Pour chaque tâche : qui réalise (R), qui approuve (A), qui est consulté (C), qui est informé (I).",
+      "level": 1
+    },
+    {
+      "concept": "Le PGI (ERP)",
+      "idea": "Progiciel de gestion intégré : des modules (finance, RH, ventes…) partageant une base de données unique.",
+      "level": 1
+    },
+    {
+      "concept": "Le modèle OSI",
+      "idea": "Modèle de référence qui décrit les communications réseau en 7 couches, de la couche physique à la couche application.",
+      "level": 1,
+      "author": "ISO",
+      "year": "1984"
+    }
+  ]
+}

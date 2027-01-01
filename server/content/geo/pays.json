@@ -1,0 +1,371 @@
+{
+ "name": "Pays du monde",
+ "icon": "🗺️",
+ "tags": [
+  "pays",
+  "monde"
+ ],
+ "view": [
+  -170,
+  -56,
+  190,
+  78
+ ],
+ "scale": 600,
+ "ask": "le pays",
+ "hintAt": "question",
+ "items": [
+  {
+   "name": "la France",
+   "country": "FRA",
+   "level": "facile"
+  },
+  {
+   "name": "l'Espagne",
+   "country": "ESP",
+   "level": "facile"
+  },
+  {
+   "name": "l'Italie",
+   "country": "ITA",
+   "level": "facile"
+  },
+  {
+   "name": "l'Allemagne",
+   "country": "DEU",
+   "level": "facile"
+  },
+  {
+   "name": "le Royaume-Uni",
+   "country": "GBR",
+   "level": "facile"
+  },
+  {
+   "name": "le Portugal",
+   "country": "PRT",
+   "level": "facile"
+  },
+  {
+   "name": "la Norvège",
+   "country": "NOR",
+   "level": "facile"
+  },
+  {
+   "name": "la Suède",
+   "country": "SWE",
+   "level": "facile"
+  },
+  {
+   "name": "la Finlande",
+   "country": "FIN",
+   "level": "moyen"
+  },
+  {
+   "name": "la Pologne",
+   "country": "POL",
+   "level": "moyen"
+  },
+  {
+   "name": "l'Ukraine",
+   "country": "UKR",
+   "level": "moyen"
+  },
+  {
+   "name": "la Grèce",
+   "country": "GRC",
+   "level": "facile"
+  },
+  {
+   "name": "la Roumanie",
+   "country": "ROU",
+   "level": "moyen"
+  },
+  {
+   "name": "la Hongrie",
+   "country": "HUN",
+   "level": "difficile"
+  },
+  {
+   "name": "la Tchéquie",
+   "country": "CZE",
+   "level": "difficile"
+  },
+  {
+   "name": "l'Autriche",
+   "country": "AUT",
+   "level": "moyen"
+  },
+  {
+   "name": "la Suisse",
+   "country": "CHE",
+   "level": "moyen"
+  },
+  {
+   "name": "la Belgique",
+   "country": "BEL",
+   "level": "moyen"
+  },
+  {
+   "name": "les Pays-Bas",
+   "country": "NLD",
+   "level": "moyen"
+  },
+  {
+   "name": "l'Irlande",
+   "country": "IRL",
+   "level": "moyen"
+  },
+  {
+   "name": "l'Islande",
+   "country": "ISL",
+   "level": "moyen"
+  },
+  {
+   "name": "la Turquie",
+   "country": "TUR",
+   "level": "facile"
+  },
+  {
+   "name": "la Russie",
+   "country": "RUS",
+   "level": "facile"
+  },
+  {
+   "name": "le Maroc",
+   "country": "MAR",
+   "level": "facile"
+  },
+  {
+   "name": "l'Algérie",
+   "country": "DZA",
+   "level": "moyen"
+  },
+  {
+   "name": "l'Égypte",
+   "country": "EGY",
+   "level": "facile"
+  },
+  {
+   "name": "le Nigeria",
+   "country": "NGA",
+   "level": "moyen"
+  },
+  {
+   "name": "l'Éthiopie",
+   "country": "ETH",
+   "level": "moyen"
+  },
+  {
+   "name": "le Kenya",
+   "country": "KEN",
+   "level": "moyen"
+  },
+  {
+   "name": "l'Afrique du Sud",
+   "country": "ZAF",
+   "level": "facile"
+  },
+  {
+   "name": "Madagascar",
+   "country": "MDG",
+   "level": "facile"
+  },
+  {
+   "name": "le Mali",
+   "country": "MLI",
+   "level": "difficile"
+  },
+  {
+   "name": "le Tchad",
+   "country": "TCD",
+   "level": "difficile"
+  },
+  {
+   "name": "la RD Congo",
+   "country": "COD",
+   "level": "moyen"
+  },
+  {
+   "name": "l'Angola",
+   "country": "AGO",
+   "level": "difficile"
+  },
+  {
+   "name": "la Tanzanie",
+   "country": "TZA",
+   "level": "difficile"
+  },
+  {
+   "name": "le Canada",
+   "country": "CAN",
+   "level": "facile"
+  },
+  {
+   "name": "les États-Unis",
+   "country": "USA",
+   "level": "facile"
+  },
+  {
+   "name": "le Mexique",
+   "country": "MEX",
+   "level": "facile"
+  },
+  {
+   "name": "Cuba",
+   "country": "CUB",
+   "level": "moyen"
+  },
+  {
+   "name": "le Brésil",
+   "country": "BRA",
+   "level": "facile"
+  },
+  {
+   "name": "l'Argentine",
+   "country": "ARG",
+   "level": "facile"
+  },
+  {
+   "name": "le Chili",
+   "country": "CHL",
+   "level": "moyen"
+  },
+  {
+   "name": "le Pérou",
+   "country": "PER",
+   "level": "moyen"
+  },
+  {
+   "name": "la Colombie",
+   "country": "COL",
+   "level": "moyen"
+  },
+  {
+   "name": "le Venezuela",
+   "country": "VEN",
+   "level": "moyen"
+  },
+  {
+   "name": "la Bolivie",
+   "country": "BOL",
+   "level": "difficile"
+  },
+  {
+   "name": "l'Équateur",
+   "country": "ECU",
+   "level": "difficile"
+  },
+  {
+   "name": "l'Inde",
+   "country": "IND",
+   "level": "facile"
+  },
+  {
+   "name": "la Chine",
+   "country": "CHN",
+   "level": "facile"
+  },
+  {
+   "name": "le Japon",
+   "country": "JPN",
+   "level": "facile"
+  },
+  {
+   "name": "la Corée du Sud",
+   "country": "KOR",
+   "level": "moyen"
+  },
+  {
+   "name": "la Mongolie",
+   "country": "MNG",
+   "level": "moyen"
+  },
+  {
+   "name": "l'Iran",
+   "country": "IRN",
+   "level": "moyen"
+  },
+  {
+   "name": "l'Arabie saoudite",
+   "country": "SAU",
+   "level": "moyen"
+  },
+  {
+   "name": "l'Irak",
+   "country": "IRQ",
+   "level": "difficile"
+  },
+  {
+   "name": "l'Afghanistan",
+   "country": "AFG",
+   "level": "difficile"
+  },
+  {
+   "name": "le Pakistan",
+   "country": "PAK",
+   "level": "moyen"
+  },
+  {
+   "name": "le Kazakhstan",
+   "country": "KAZ",
+   "level": "difficile"
+  },
+  {
+   "name": "la Thaïlande",
+   "country": "THA",
+   "level": "moyen"
+  },
+  {
+   "name": "le Viêt Nam",
+   "country": "VNM",
+   "level": "moyen"
+  },
+  {
+   "name": "l'Indonésie",
+   "country": "IDN",
+   "level": "moyen"
+  },
+  {
+   "name": "les Philippines",
+   "country": "PHL",
+   "level": "moyen"
+  },
+  {
+   "name": "l'Australie",
+   "country": "AUS",
+   "level": "facile"
+  },
+  {
+   "name": "la Nouvelle-Zélande",
+   "country": "NZL",
+   "level": "moyen",
+   "lat": -39.5,
+   "lon": 175.9
+  },
+  {
+   "name": "le Népal",
+   "country": "NPL",
+   "level": "difficile"
+  },
+  {
+   "name": "la Papouasie-Nouvelle-Guinée",
+   "country": "PNG",
+   "level": "difficile"
+  },
+  {
+   "name": "le Sri Lanka",
+   "country": "LKA",
+   "level": "difficile"
+  },
+  {
+   "name": "le Groenland",
+   "country": "GRL",
+   "level": "moyen"
+  },
+  {
+   "name": "la Birmanie",
+   "country": "MMR",
+   "level": "difficile"
+  }
+ ]
+}

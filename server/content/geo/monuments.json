@@ -1,0 +1,271 @@
+{
+ "name": "Monuments et sites célèbres",
+ "icon": "🗿",
+ "tags": [
+  "monuments",
+  "monde"
+ ],
+ "view": [
+  -170,
+  -56,
+  190,
+  78
+ ],
+ "scale": 700,
+ "ask": "le lieu",
+ "hintAt": "reveal",
+ "items": [
+  {
+   "name": "La tour Eiffel",
+   "lat": 48.8584,
+   "lon": 2.2945,
+   "level": "facile",
+   "hint": "Paris"
+  },
+  {
+   "name": "La statue de la Liberté",
+   "lat": 40.6892,
+   "lon": -74.0445,
+   "level": "facile",
+   "hint": "New York"
+  },
+  {
+   "name": "Le Colisée",
+   "lat": 41.8902,
+   "lon": 12.4922,
+   "level": "facile",
+   "hint": "Rome"
+  },
+  {
+   "name": "Le Machu Picchu",
+   "lat": -13.1631,
+   "lon": -72.545,
+   "level": "moyen",
+   "hint": "Pérou"
+  },
+  {
+   "name": "Le Taj Mahal",
+   "lat": 27.1751,
+   "lon": 78.0421,
+   "level": "moyen",
+   "hint": "Agra, Inde"
+  },
+  {
+   "name": "La pyramide de Khéops",
+   "lat": 29.9792,
+   "lon": 31.1342,
+   "level": "facile",
+   "hint": "Gizeh, Égypte"
+  },
+  {
+   "name": "L'Opéra de Sydney",
+   "lat": -33.8568,
+   "lon": 151.2153,
+   "level": "facile",
+   "hint": "Australie"
+  },
+  {
+   "name": "Le Christ Rédempteur",
+   "lat": -22.9519,
+   "lon": -43.2105,
+   "level": "facile",
+   "hint": "Rio de Janeiro"
+  },
+  {
+   "name": "Pétra",
+   "lat": 30.3285,
+   "lon": 35.4444,
+   "level": "moyen",
+   "hint": "Jordanie"
+  },
+  {
+   "name": "Angkor Vat",
+   "lat": 13.4125,
+   "lon": 103.867,
+   "level": "moyen",
+   "hint": "Cambodge"
+  },
+  {
+   "name": "Chichén Itzá",
+   "lat": 20.6843,
+   "lon": -88.5678,
+   "level": "difficile",
+   "hint": "Yucatán, Mexique"
+  },
+  {
+   "name": "Le Mont-Saint-Michel",
+   "lat": 48.6361,
+   "lon": -1.5115,
+   "level": "facile",
+   "hint": "Normandie"
+  },
+  {
+   "name": "Stonehenge",
+   "lat": 51.1789,
+   "lon": -1.8262,
+   "level": "moyen",
+   "hint": "Angleterre"
+  },
+  {
+   "name": "La Sagrada Família",
+   "lat": 41.4036,
+   "lon": 2.1744,
+   "level": "facile",
+   "hint": "Barcelone"
+  },
+  {
+   "name": "L'Acropole",
+   "lat": 37.9715,
+   "lon": 23.7257,
+   "level": "facile",
+   "hint": "Athènes"
+  },
+  {
+   "name": "Le Kremlin",
+   "lat": 55.752,
+   "lon": 37.6175,
+   "level": "moyen",
+   "hint": "Moscou"
+  },
+  {
+   "name": "Burj Khalifa",
+   "lat": 25.1972,
+   "lon": 55.2744,
+   "level": "moyen",
+   "hint": "Dubaï"
+  },
+  {
+   "name": "Le Golden Gate Bridge",
+   "lat": 37.8199,
+   "lon": -122.4783,
+   "level": "moyen",
+   "hint": "San Francisco"
+  },
+  {
+   "name": "La tour de Pise",
+   "lat": 43.723,
+   "lon": 10.3966,
+   "level": "facile",
+   "hint": "Italie"
+  },
+  {
+   "name": "Le château de Neuschwanstein",
+   "lat": 47.5576,
+   "lon": 10.7498,
+   "level": "difficile",
+   "hint": "Bavière"
+  },
+  {
+   "name": "L'Alhambra",
+   "lat": 37.1761,
+   "lon": -3.5881,
+   "level": "difficile",
+   "hint": "Grenade, Espagne"
+  },
+  {
+   "name": "Les moaï de l'île de Pâques",
+   "lat": -27.1127,
+   "lon": -109.3497,
+   "level": "difficile",
+   "hint": "Chili"
+  },
+  {
+   "name": "La Cité interdite",
+   "lat": 39.9163,
+   "lon": 116.3972,
+   "level": "moyen",
+   "hint": "Pékin"
+  },
+  {
+   "name": "La Grande Muraille (Badaling)",
+   "lat": 40.3588,
+   "lon": 116.02,
+   "level": "moyen",
+   "hint": "Chine"
+  },
+  {
+   "name": "La porte de Brandebourg",
+   "lat": 52.5163,
+   "lon": 13.3777,
+   "level": "moyen",
+   "hint": "Berlin"
+  },
+  {
+   "name": "Le château de Versailles",
+   "lat": 48.8049,
+   "lon": 2.1204,
+   "level": "facile",
+   "hint": "Île-de-France"
+  },
+  {
+   "name": "La place Saint-Marc",
+   "lat": 45.434,
+   "lon": 12.3388,
+   "level": "moyen",
+   "hint": "Venise"
+  },
+  {
+   "name": "Le panneau Hollywood",
+   "lat": 34.1341,
+   "lon": -118.3215,
+   "level": "moyen",
+   "hint": "Los Angeles"
+  },
+  {
+   "name": "Le mont Rushmore",
+   "lat": 43.8791,
+   "lon": -103.4591,
+   "level": "difficile",
+   "hint": "Dakota du Sud"
+  },
+  {
+   "name": "Big Ben",
+   "lat": 51.5007,
+   "lon": -0.1246,
+   "level": "facile",
+   "hint": "Londres"
+  },
+  {
+   "name": "Le Pont du Gard",
+   "lat": 43.9475,
+   "lon": 4.5353,
+   "level": "moyen",
+   "hint": "Gard"
+  },
+  {
+   "name": "La Petite Sirène",
+   "lat": 55.6929,
+   "lon": 12.5993,
+   "level": "difficile",
+   "hint": "Copenhague"
+  },
+  {
+   "name": "La basilique Saint-Pierre",
+   "lat": 41.9022,
+   "lon": 12.4539,
+   "level": "moyen",
+   "hint": "Vatican"
+  },
+  {
+   "name": "Le temple de Borobudur",
+   "lat": -7.6079,
+   "lon": 110.2038,
+   "level": "difficile",
+   "hint": "Java, Indonésie"
+  },
+  {
+   "name": "Le Grand Bouddha de Kamakura",
+   "lat": 35.3167,
+   "lon": 139.5358,
+   "level": "difficile",
+   "hint": "Japon"
+  },
+  {
+   "name": "Teotihuacán",
+   "lat": 19.6925,
+   "lon": -98.8438,
+   "level": "difficile",
+   "hint": "Mexique"
+  }
+ ]
+}

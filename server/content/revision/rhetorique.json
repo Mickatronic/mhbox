@@ -1,0 +1,170 @@
+{
+  "name": "Rhétorique",
+  "icon": "🎤",
+  "tags": [
+    "rhétorique",
+    "révisions"
+  ],
+  "cards": [
+    {
+      "concept": "L'ethos",
+      "idea": "Persuader par la crédibilité et le caractère de l'orateur.",
+      "level": 1,
+      "author": "Aristote",
+      "year": "IVe siècle av. J.-C.",
+      "example": "Un médecin qui rappelle ses trente ans d'expérience."
+    },
+    {
+      "concept": "Le pathos",
+      "idea": "Persuader en suscitant les émotions de l'auditoire.",
+      "level": 1,
+      "author": "Aristote",
+      "year": "IVe siècle av. J.-C.",
+      "example": "Une publicité humanitaire montrant un enfant en détresse."
+    },
+    {
+      "concept": "Le logos",
+      "idea": "Persuader par le raisonnement, les faits et les arguments.",
+      "level": 1,
+      "author": "Aristote",
+      "year": "IVe siècle av. J.-C.",
+      "example": "Une démonstration chiffrée, étape par étape."
+    },
+    {
+      "concept": "Le kairos",
+      "idea": "Saisir le moment opportun pour parler ou agir.",
+      "level": 2,
+      "year": "Grèce antique",
+      "example": "Annoncer une bonne nouvelle juste avant de demander une augmentation."
+    },
+    {
+      "concept": "Les trois genres oratoires",
+      "idea": "Judiciaire (juger le passé), délibératif (décider de l'avenir), épidictique (louer ou blâmer au présent).",
+      "level": 2,
+      "author": "Aristote",
+      "year": "IVe siècle av. J.-C."
+    },
+    {
+      "concept": "Les cinq parties de la rhétorique",
+      "idea": "Inventio (trouver), dispositio (ordonner), elocutio (formuler), memoria (mémoriser), actio (prononcer).",
+      "level": 3,
+      "author": "Cicéron et Quintilien",
+      "year": "Ier siècle av. / apr. J.-C."
+    },
+    {
+      "concept": "La maïeutique",
+      "idea": "Faire « accoucher » l'interlocuteur de ses propres idées par une suite de questions.",
+      "level": 2,
+      "author": "Socrate",
+      "year": "Ve siècle av. J.-C."
+    },
+    {
+      "concept": "L'anaphore",
+      "idea": "Répéter un même mot ou groupe de mots en début de phrases successives.",
+      "level": 1,
+      "example": "« Moi président de la République, je… » répété en début de phrases."
+    },
+    {
+      "concept": "Le chiasme",
+      "idea": "Construction croisée de type A-B-B-A.",
+      "level": 2,
+      "example": "« Il faut manger pour vivre et non pas vivre pour manger. » (Molière)"
+    },
+    {
+      "concept": "L'antithèse",
+      "idea": "Opposer deux idées ou deux mots dans une même phrase.",
+      "level": 1,
+      "example": "« Je vis, je meurs ; je me brûle et me noie. » (Louise Labé)"
+    },
+    {
+      "concept": "L'oxymore",
+      "idea": "Accoler deux termes de sens contraire.",
+      "level": 1,
+      "example": "« Cette obscure clarté qui tombe des étoiles » (Corneille)"
+    },
+    {
+      "concept": "La litote",
+      "idea": "Dire moins pour faire entendre plus.",
+      "level": 1,
+      "example": "« Va, je ne te hais point. » (Corneille, Le Cid)"
+    },
+    {
+      "concept": "L'euphémisme",
+      "idea": "Atténuer l'expression d'une réalité désagréable.",
+      "level": 1,
+      "example": "« Il nous a quittés » pour dire « il est mort »."
+    },
+    {
+      "concept": "L'hyperbole",
+      "idea": "Exagérer pour frapper les esprits.",
+      "level": 1,
+      "example": "« Je meurs de faim. »"
+    },
+    {
+      "concept": "La prétérition",
+      "idea": "Prétendre ne pas parler d'une chose… tout en en parlant.",
+      "level": 2,
+      "example": "« Je ne reviendrai pas sur ses nombreuses erreurs… »"
+    },
+    {
+      "concept": "L'antiphrase",
+      "idea": "Dire le contraire de ce que l'on pense, souvent par ironie.",
+      "level": 2,
+      "example": "« Bravo, quelle réussite ! » après un échec."
+    },
+    {
+      "concept": "La métaphore",
+      "idea": "Rapprocher deux réalités sans outil de comparaison.",
+      "level": 1,
+      "example": "« Cet homme est un lion. »"
+    },
+    {
+      "concept": "La comparaison",
+      "idea": "Rapprocher deux réalités avec un outil de comparaison (comme, tel…).",
+      "level": 1,
+      "example": "« Il est fort comme un lion. »"
+    },
+    {
+      "concept": "La métonymie",
+      "idea": "Désigner une chose par une autre qui lui est liée (contenant, lieu, auteur…).",
+      "level": 2,
+      "example": "« Boire un verre. »"
+    },
+    {
+      "concept": "La question rhétorique",
+      "idea": "Poser une question dont la réponse est évidente, pour convaincre.",
+      "level": 1,
+      "example": "« Qui peut sérieusement vouloir la guerre ? »"
+    },
+    {
+      "concept": "L'accumulation",
+      "idea": "Énumérer de nombreux éléments pour produire un effet d'abondance.",
+      "level": 1,
+      "example": "« Adieu veau, vache, cochon, couvée. » (La Fontaine)"
+    },
+    {
+      "concept": "La gradation",
+      "idea": "Enchaîner des termes d'intensité croissante (ou décroissante).",
+      "level": 2,
+      "example": "« Va, cours, vole, et nous venge. » (Corneille)"
+    },
+    {
+      "concept": "La concession",
+      "idea": "Admettre un point de l'adversaire pour mieux le réfuter ensuite.",
+      "level": 2,
+      "example": "« Certes, c'est coûteux, mais c'est rentable à long terme. »"
+    },
+    {
+      "concept": "La règle de trois",
+      "idea": "Regrouper les idées ou les mots par trois, un rythme qui marque les esprits.",
+      "level": 1,
+      "example": "« Liberté, égalité, fraternité. »"
+    },
+    {
+      "concept": "Le storytelling",
+      "idea": "Raconter une histoire pour captiver et faire adhérer à un message.",
+      "level": 1,
+      "example": "Le fondateur qui raconte ses débuts dans un garage."
+    }
+  ]
+}

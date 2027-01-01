@@ -1,0 +1,230 @@
+{
+  "name": "Small talk & rencontres",
+  "icon": "💬",
+  "tags": [
+    "conversation",
+    "ambiance"
+  ],
+  "items": [
+    {
+      "fr": "Enchanté !",
+      "en": "Nice to meet you!",
+      "traps": [
+        "Enchanted!",
+        "Charmed to meet!",
+        "Nice to know you!"
+      ],
+      "note": "« Enchanted » existe mais sonne très vieillot ou ironique.",
+      "level": 1
+    },
+    {
+      "fr": "Tu fais quoi dans la vie ?",
+      "en": "What do you do?",
+      "traps": [
+        "What do you make in life?",
+        "What are you doing in the life?",
+        "What is your doing?"
+      ],
+      "note": "« What do you do (for a living)? » = quel est ton métier.",
+      "level": 1
+    },
+    {
+      "fr": "D'où viens-tu ?",
+      "en": "Where are you from?",
+      "traps": [
+        "From where you come?",
+        "Where do you come of?",
+        "Where you are from?"
+      ],
+      "note": "« Where are you from? » ; la préposition est rejetée en fin de phrase.",
+      "level": 1
+    },
+    {
+      "fr": "Ça fait longtemps !",
+      "en": "Long time no see!",
+      "traps": [
+        "It makes a long time!",
+        "It does long time!",
+        "Since long!"
+      ],
+      "note": "« Long time no see! » : expression figée et familière.",
+      "level": 2
+    },
+    {
+      "fr": "Quel temps de chien !",
+      "en": "What awful weather!",
+      "traps": [
+        "What a dog weather!",
+        "What dog's time!",
+        "Such weather of dog!"
+      ],
+      "note": "L'adjectif fait le travail : « awful / terrible weather ».",
+      "level": 2
+    },
+    {
+      "fr": "Tu as des frères et sœurs ?",
+      "en": "Do you have any siblings?",
+      "traps": [
+        "Do you have brothers and sisters of?",
+        "Have you got any brothers-sisters?",
+        "Do you have any sisterhood?"
+      ],
+      "note": "« Siblings » = frères et sœurs, terme neutre.",
+      "level": 2
+    },
+    {
+      "fr": "Je suis célibataire.",
+      "en": "I'm single.",
+      "traps": [
+        "I'm celibate.",
+        "I'm alone.",
+        "I'm a bachelor girl."
+      ],
+      "note": "« Celibate » = chaste (par choix, souvent religieux).",
+      "level": 2
+    },
+    {
+      "fr": "Qu'est-ce que tu fais ce week-end ?",
+      "en": "What are you up to this weekend?",
+      "traps": [
+        "What are you making this weekend?",
+        "What do you do this weekend?",
+        "What is your doing this weekend?"
+      ],
+      "note": "« What are you up to? » = qu'est-ce que tu fais / prévois.",
+      "level": 2
+    },
+    {
+      "fr": "On garde contact !",
+      "en": "Let's keep in touch!",
+      "traps": [
+        "Let's keep contact!",
+        "We keep the contact!",
+        "Let's guard contact!"
+      ],
+      "note": "« Keep in touch » = rester en contact.",
+      "level": 1
+    },
+    {
+      "fr": "Je suis ravi de l'apprendre.",
+      "en": "I'm glad to hear that.",
+      "traps": [
+        "I'm ravished to learn it.",
+        "I'm delighted to learn that.",
+        "I'm happy to learn it."
+      ],
+      "note": "Apprendre une nouvelle = hear ; « learn » = étudier, acquérir une compétence.",
+      "level": 2
+    },
+    {
+      "fr": "Tu as l'air en forme !",
+      "en": "You look great!",
+      "traps": [
+        "You have the air in form!",
+        "You seem in shape!",
+        "You look in form!"
+      ],
+      "note": "« You look great / well ».",
+      "level": 1
+    },
+    {
+      "fr": "Désolé, je ne me souviens plus de ton prénom.",
+      "en": "Sorry, I've forgotten your name.",
+      "traps": [
+        "Sorry, I don't remember me your first name.",
+        "Sorry, I don't souvenir your name.",
+        "Sorry, I forget your pre-name."
+      ],
+      "note": "« I've forgotten » (ou « I can't remember ») ; « name » suffit à l'oral.",
+      "level": 2
+    },
+    {
+      "fr": "Ça te dérange si je m'assois ?",
+      "en": "Do you mind if I sit here?",
+      "traps": [
+        "Does it derange you if I sit?",
+        "It disturbs you if I sit me?",
+        "Do you mind if I seat?"
+      ],
+      "note": "« Do you mind if… ? » ; « seat » est un nom (ou « faire asseoir »).",
+      "level": 2
+    },
+    {
+      "fr": "Je ne suis pas d'ici.",
+      "en": "I'm not from around here.",
+      "traps": [
+        "I'm not from here of.",
+        "I'm not of here.",
+        "I'm not around."
+      ],
+      "note": "« I'm not from around here » : formule naturelle.",
+      "level": 2
+    },
+    {
+      "fr": "Ça me fait plaisir !",
+      "en": "My pleasure!",
+      "traps": [
+        "It makes me pleasure!",
+        "It does me pleasure!",
+        "It pleases to me!"
+      ],
+      "note": "En réponse à un merci : « My pleasure! » ou « You're welcome! ».",
+      "level": 1
+    },
+    {
+      "fr": "Comme tu veux.",
+      "en": "It's up to you.",
+      "traps": [
+        "Like you want.",
+        "As you wish it.",
+        "It's on you."
+      ],
+      "note": "« It's up to you » = c'est toi qui décides. « It's on you » = c'est toi qui paies !",
+      "level": 3
+    },
+    {
+      "fr": "Tu plaisantes ?",
+      "en": "Are you kidding?",
+      "traps": [
+        "Are you pleasanting?",
+        "Are you making jokes of me?",
+        "Do you kid?"
+      ],
+      "note": "« Are you kidding (me)? » ou « Are you joking? ».",
+      "level": 1
+    },
+    {
+      "fr": "Je suis nul en langues.",
+      "en": "I'm hopeless at languages.",
+      "traps": [
+        "I'm null in languages.",
+        "I'm zero at languages.",
+        "I'm nothing in languages."
+      ],
+      "note": "« Hopeless / terrible at » + domaine.",
+      "level": 2
+    },
+    {
+      "fr": "Je t'en prie, vas-y.",
+      "en": "After you.",
+      "traps": [
+        "I pray you, go.",
+        "Go, I pray.",
+        "Please you, go there."
+      ],
+      "note": "« After you » : pour laisser passer quelqu'un.",
+      "level": 2
+    },
+    {
+      "fr": "Ça marche !",
+      "en": "Sounds good!",
+      "traps": [
+        "It walks!",
+        "That marches!",
+        "It's walking!"
+      ],
+      "note": "Pour accepter une proposition : « Sounds good! », « Deal! », « OK! ».",
+      "level": 2
+    }
+  ]
+}

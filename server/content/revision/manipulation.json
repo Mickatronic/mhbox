@@ -1,0 +1,264 @@
+{
+  "name": "Influence & manipulation",
+  "icon": "🧠",
+  "tags": [
+    "manipulation",
+    "biais",
+    "révisions"
+  ],
+  "cards": [
+    {
+      "concept": "La réciprocité",
+      "idea": "On se sent obligé de rendre ce que l'on a reçu.",
+      "level": 1,
+      "author": "Robert Cialdini",
+      "year": "1984",
+      "example": "L'échantillon gratuit qui pousse à acheter."
+    },
+    {
+      "concept": "L'engagement et la cohérence",
+      "idea": "On cherche à rester cohérent avec ce que l'on a déjà dit ou fait.",
+      "level": 2,
+      "author": "Robert Cialdini",
+      "year": "1984",
+      "example": "Après avoir signé une pétition, on accepte plus facilement de donner."
+    },
+    {
+      "concept": "La preuve sociale",
+      "idea": "On fait ce que font les autres, surtout en situation d'incertitude.",
+      "level": 1,
+      "author": "Robert Cialdini",
+      "year": "1984",
+      "example": "« Déjà 10 000 clients satisfaits ! »"
+    },
+    {
+      "concept": "L'autorité",
+      "idea": "On obéit plus facilement à une figure d'autorité ou d'expertise.",
+      "level": 1,
+      "author": "Robert Cialdini",
+      "year": "1984",
+      "example": "Un acteur en blouse blanche pour vanter un dentifrice."
+    },
+    {
+      "concept": "La sympathie",
+      "idea": "On dit plus facilement oui aux personnes que l'on apprécie ou qui nous ressemblent.",
+      "level": 2,
+      "author": "Robert Cialdini",
+      "year": "1984",
+      "example": "Le vendeur qui se découvre les mêmes goûts que vous."
+    },
+    {
+      "concept": "La rareté",
+      "idea": "Ce qui est rare ou limité dans le temps paraît plus désirable.",
+      "level": 1,
+      "author": "Robert Cialdini",
+      "year": "1984",
+      "example": "« Plus que 2 chambres à ce prix ! »"
+    },
+    {
+      "concept": "Le pied dans la porte",
+      "idea": "Faire accepter une petite demande pour obtenir ensuite plus facilement une demande plus importante.",
+      "level": 1,
+      "author": "Jonathan Freedman et Scott Fraser",
+      "year": "1966",
+      "example": "« Vous avez l'heure ? … Et une petite pièce ? »"
+    },
+    {
+      "concept": "La porte au nez",
+      "idea": "Faire une demande exagérée (refusée), puis la demande raisonnable qui était visée.",
+      "level": 1,
+      "author": "Robert Cialdini et al.",
+      "year": "1975",
+      "example": "« Vous pouvez me prêter 100 € ? Non ? Bon, 10 € alors ? »"
+    },
+    {
+      "concept": "L'amorçage (low-ball)",
+      "idea": "Faire accepter une offre avantageuse, puis révéler ses vrais coûts une fois la décision prise.",
+      "level": 2,
+      "author": "Robert Cialdini et al.",
+      "year": "1978",
+      "example": "Le prix de la voiture qui grimpe avec les options « obligatoires »."
+    },
+    {
+      "concept": "Le leurre",
+      "idea": "Faire prendre une décision pour une offre qui n'est plus disponible, puis la reporter sur une autre.",
+      "level": 3,
+      "author": "Robert-Vincent Joule et Jean-Léon Beauvois",
+      "year": "1987",
+      "example": "« Ce modèle en promo est épuisé, mais celui-ci est très bien… »"
+    },
+    {
+      "concept": "Le pied dans la bouche",
+      "idea": "Demander « comment allez-vous ? » avant une requête augmente les chances d'acceptation.",
+      "level": 3,
+      "author": "Daniel Howard",
+      "year": "1990"
+    },
+    {
+      "concept": "La technique du « vous êtes libre de… »",
+      "idea": "Rappeler à la personne qu'elle est libre de refuser augmente… son acceptation.",
+      "level": 3,
+      "author": "Nicolas Guéguen et Alexandre Pascual",
+      "year": "2000",
+      "example": "« Mais vous êtes libre d'accepter ou de refuser. »"
+    },
+    {
+      "concept": "L'étiquetage",
+      "idea": "Attribuer une qualité à quelqu'un pour qu'il agisse en conformité avec elle.",
+      "level": 2,
+      "example": "« Vous qui êtes si généreux… »"
+    },
+    {
+      "concept": "La double contrainte",
+      "idea": "Deux injonctions contradictoires, sans possibilité d'y échapper.",
+      "level": 2,
+      "author": "Gregory Bateson",
+      "year": "1956",
+      "example": "« Sois spontané ! »"
+    },
+    {
+      "concept": "Le gaslighting",
+      "idea": "Faire douter quelqu'un de sa mémoire, de sa perception ou de sa santé mentale.",
+      "level": 2,
+      "example": "« Tu inventes, ça ne s'est jamais passé. »"
+    },
+    {
+      "concept": "La fenêtre d'Overton",
+      "idea": "Ce qui est jugé acceptable dans le débat public peut être déplacé progressivement.",
+      "level": 2,
+      "author": "Joseph Overton",
+      "year": "années 1990"
+    },
+    {
+      "concept": "L'effet de halo",
+      "idea": "Une qualité perçue (beauté, prestige) influence tout le jugement sur une personne.",
+      "level": 2,
+      "author": "Edward Thorndike",
+      "year": "1920",
+      "example": "On juge plus compétent un candidat élégant."
+    },
+    {
+      "concept": "Le biais d'ancrage",
+      "idea": "Le premier chiffre entendu influence fortement les estimations suivantes.",
+      "level": 1,
+      "author": "Amos Tversky et Daniel Kahneman",
+      "year": "1974",
+      "example": "Le prix barré à 199 € à côté du prix soldé."
+    },
+    {
+      "concept": "L'effet de cadrage",
+      "idea": "La façon de présenter une information change la décision, à contenu égal.",
+      "level": 2,
+      "author": "Amos Tversky et Daniel Kahneman",
+      "year": "1981",
+      "example": "« 90 % de survie » rassure plus que « 10 % de mortalité »."
+    },
+    {
+      "concept": "L'aversion à la perte",
+      "idea": "Une perte pèse psychologiquement plus lourd qu'un gain de même montant.",
+      "level": 2,
+      "author": "Daniel Kahneman et Amos Tversky",
+      "year": "1979",
+      "example": "« Ne perdez pas vos 20 € de réduction ! »"
+    },
+    {
+      "concept": "Le biais de confirmation",
+      "idea": "On privilégie les informations qui confirment ce que l'on croit déjà.",
+      "level": 1,
+      "author": "Peter Wason",
+      "year": "1960"
+    },
+    {
+      "concept": "L'effet Dunning-Kruger",
+      "idea": "Les moins compétents dans un domaine ont tendance à surestimer leur niveau.",
+      "level": 1,
+      "author": "David Dunning et Justin Kruger",
+      "year": "1999"
+    },
+    {
+      "concept": "La soumission à l'autorité",
+      "idea": "Des personnes ordinaires peuvent infliger des souffrances à autrui sur ordre d'une autorité.",
+      "level": 1,
+      "author": "Stanley Milgram",
+      "year": "1963",
+      "example": "Les « chocs électriques » (simulés) de l'expérience."
+    },
+    {
+      "concept": "Le conformisme",
+      "idea": "On se range à l'avis du groupe, même quand il contredit l'évidence.",
+      "level": 1,
+      "author": "Solomon Asch",
+      "year": "1951",
+      "example": "L'expérience des lignes de longueurs différentes."
+    },
+    {
+      "concept": "La dissonance cognitive",
+      "idea": "L'inconfort ressenti quand nos actes contredisent nos croyances pousse à modifier nos croyances.",
+      "level": 2,
+      "author": "Leon Festinger",
+      "year": "1957",
+      "example": "Le fumeur qui se dit que « son grand-père a fumé jusqu'à 90 ans »."
+    },
+    {
+      "concept": "L'homme de paille",
+      "idea": "Déformer l'argument adverse pour le réfuter plus facilement.",
+      "level": 1,
+      "example": "« Tu veux moins de voitures en ville ? Donc tu veux interdire les voitures ! »"
+    },
+    {
+      "concept": "L'attaque ad hominem",
+      "idea": "Attaquer la personne plutôt que son argument.",
+      "level": 1,
+      "example": "« Tu n'as pas de diplôme, donc tu as tort. »"
+    },
+    {
+      "concept": "La pente glissante",
+      "idea": "Affirmer qu'une mesure mènera forcément, par enchaînement, à une catastrophe.",
+      "level": 1,
+      "example": "« Si on autorise ça, bientôt tout sera permis. »"
+    },
+    {
+      "concept": "Le faux dilemme",
+      "idea": "Ne présenter que deux options alors qu'il en existe d'autres.",
+      "level": 1,
+      "example": "« Soit tu es avec nous, soit tu es contre nous. »"
+    },
+    {
+      "concept": "L'appel à la popularité",
+      "idea": "Considérer qu'une idée est vraie parce que beaucoup de gens y croient.",
+      "level": 2,
+      "example": "« Tout le monde le dit, donc c'est vrai. »"
+    },
+    {
+      "concept": "L'appel à l'autorité (sophisme)",
+      "idea": "Tenir une idée pour vraie parce qu'une personne célèbre, parfois hors de son domaine, l'affirme.",
+      "level": 2,
+      "example": "« Un acteur célèbre dit que ce remède marche. »"
+    },
+    {
+      "concept": "La généralisation hâtive",
+      "idea": "Tirer une conclusion générale à partir de quelques cas.",
+      "level": 1,
+      "example": "« J'ai croisé deux Lyonnais désagréables : les Lyonnais sont désagréables. »"
+    },
+    {
+      "concept": "La confusion corrélation / causalité",
+      "idea": "Conclure que si deux phénomènes vont ensemble, l'un cause l'autre.",
+      "level": 2,
+      "example": "« Les ventes de glaces et les noyades augmentent ensemble : les glaces font se noyer. »"
+    },
+    {
+      "concept": "Le whataboutisme",
+      "idea": "Répondre à une critique par une autre accusation, sans y répondre.",
+      "level": 2,
+      "example": "« Et toi, tu crois que tu fais mieux ? »"
+    },
+    {
+      "concept": "La loi de Brandolini",
+      "idea": "Réfuter une bêtise demande beaucoup plus d'énergie que de la produire.",
+      "level": 2,
+      "author": "Alberto Brandolini",
+      "year": "2013"
+    }
+  ]
+}

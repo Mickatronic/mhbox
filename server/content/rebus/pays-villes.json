@@ -1,0 +1,179 @@
+{
+  "name": "Pays & villes",
+  "icon": "🌍",
+  "hint": "Un pays ou une ville",
+  "items": [
+    {
+      "emoji": "🗼🥐",
+      "answer": "Paris",
+      "level": 1
+    },
+    {
+      "emoji": "🍕🛵🏛️",
+      "answer": "Rome",
+      "level": 1
+    },
+    {
+      "emoji": "🗽🍎",
+      "answer": "New York",
+      "level": 1
+    },
+    {
+      "emoji": "🦘🐨",
+      "answer": "Australie",
+      "level": 1
+    },
+    {
+      "emoji": "🍁🏒",
+      "answer": "Canada",
+      "level": 1
+    },
+    {
+      "emoji": "🌷🚲🧀",
+      "answer": "Pays-Bas",
+      "level": 1,
+      "alts": [
+        "Hollande",
+        "Pays Bas"
+      ]
+    },
+    {
+      "emoji": "🍣🗻",
+      "answer": "Japon",
+      "level": 1
+    },
+    {
+      "emoji": "🐼🏯",
+      "answer": "Chine",
+      "level": 1
+    },
+    {
+      "emoji": "🌮🌵",
+      "answer": "Mexique",
+      "level": 1
+    },
+    {
+      "emoji": "🐫🔺",
+      "answer": "Égypte",
+      "level": 1,
+      "alts": [
+        "Egypte"
+      ]
+    },
+    {
+      "emoji": "☕⚽🏖️",
+      "answer": "Brésil",
+      "level": 2,
+      "alts": [
+        "Bresil"
+      ]
+    },
+    {
+      "emoji": "🍫⌚🏔️",
+      "answer": "Suisse",
+      "level": 1
+    },
+    {
+      "emoji": "🫖💂",
+      "answer": "Londres",
+      "level": 1
+    },
+    {
+      "emoji": "🍺🥨",
+      "answer": "Allemagne",
+      "level": 2
+    },
+    {
+      "emoji": "🐘🍛🕌",
+      "answer": "Inde",
+      "level": 2
+    },
+    {
+      "emoji": "🎰🌵",
+      "answer": "Las Vegas",
+      "level": 2
+    },
+    {
+      "emoji": "🌉🚋🌫️",
+      "answer": "San Francisco",
+      "level": 2
+    },
+    {
+      "emoji": "🎭🚤",
+      "answer": "Venise",
+      "level": 2
+    },
+    {
+      "emoji": "🐂💃🥘",
+      "answer": "Espagne",
+      "level": 1
+    },
+    {
+      "emoji": "🥝🐑🏉",
+      "answer": "Nouvelle-Zélande",
+      "level": 2,
+      "alts": [
+        "Nouvelle Zelande"
+      ]
+    },
+    {
+      "emoji": "🪆❄️",
+      "answer": "Russie",
+      "level": 2
+    },
+    {
+      "emoji": "☘️🍺",
+      "answer": "Irlande",
+      "level": 1
+    },
+    {
+      "emoji": "🏜️🏙️🛢️",
+      "answer": "Dubaï",
+      "level": 2,
+      "alts": [
+        "Dubai"
+      ]
+    },
+    {
+      "emoji": "🍜🛵🌾",
+      "answer": "Vietnam",
+      "level": 3,
+      "alts": [
+        "Viêt Nam"
+      ]
+    },
+    {
+      "emoji": "🐧🧊🏔️",
+      "answer": "Antarctique",
+      "level": 2
+    },
+    {
+      "emoji": "🗿🏝️",
+      "answer": "Île de Pâques",
+      "level": 3,
+      "alts": [
+        "Ile de Paques"
+      ]
+    },
+    {
+      "emoji": "🍲⛵⚽",
+      "answer": "Marseille",
+      "level": 3
+    },
+    {
+      "emoji": "🌋🧊♨️",
+      "answer": "Islande",
+      "level": 3
+    },
+    {
+      "emoji": "🏰🍺🥨🎡",
+      "answer": "Munich",
+      "level": 3
+    },
+    {
+      "emoji": "🕌🐪🏜️",
+      "answer": "Maroc",
+      "level": 2
+    }
+  ]
+}

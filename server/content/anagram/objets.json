@@ -1,0 +1,43 @@
+{
+  "name": "Objets de la maison",
+  "icon": "🏠",
+  "tags": [
+    "lettres"
+  ],
+  "words": [
+    "chaise",
+    "fauteuil",
+    "canapé",
+    "armoire",
+    "tiroir",
+    "lampe",
+    "miroir",
+    "rideau",
+    "tapis",
+    "oreiller",
+    "couverture",
+    "parapluie",
+    "ciseaux",
+    "marteau",
+    "tournevis",
+    "bouteille",
+    "casserole",
+    "fourchette",
+    "cuillère",
+    "couteau",
+    "assiette",
+    "théière",
+    "bougie",
+    "horloge",
+    "réveil",
+    "télévision",
+    "ordinateur",
+    "téléphone",
+    "clavier",
+    "cartable",
+    "trousse",
+    "crayon",
+    "gomme",
+    "valise"
+  ]
+}

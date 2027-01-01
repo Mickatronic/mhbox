@@ -1,0 +1,231 @@
+{
+  "name": "Anglais familier",
+  "icon": "🤙",
+  "tags": [
+    "argot",
+    "familier",
+    "ambiance"
+  ],
+  "items": [
+    {
+      "fr": "C'est trop bien !",
+      "en": "It's awesome!",
+      "traps": [
+        "It's too good!",
+        "It's too well!",
+        "It's very too good!"
+      ],
+      "note": "« Too good » voudrait dire « trop bon pour être vrai ».",
+      "level": 1
+    },
+    {
+      "fr": "Laisse tomber.",
+      "en": "Forget it.",
+      "traps": [
+        "Let it fall.",
+        "Leave fall.",
+        "Drop down."
+      ],
+      "note": "« Forget it » ou « never mind ».",
+      "level": 1
+    },
+    {
+      "fr": "Je m'en fiche.",
+      "en": "I don't care.",
+      "traps": [
+        "I fish myself of it.",
+        "I don't file it.",
+        "I care not of it."
+      ],
+      "note": "« I don't care » (plus fort : « I couldn't care less »).",
+      "level": 1
+    },
+    {
+      "fr": "T'inquiète !",
+      "en": "No worries!",
+      "traps": [
+        "Don't worry you!",
+        "Not worry!",
+        "You worry!"
+      ],
+      "note": "« No worries! » (très australien et britannique) ou « Don't worry! ».",
+      "level": 1
+    },
+    {
+      "fr": "C'est la galère.",
+      "en": "It's a nightmare.",
+      "traps": [
+        "It's the galley.",
+        "It's a galere.",
+        "It's a boat of trouble."
+      ],
+      "note": "« Nightmare », « a pain », « a hassle ».",
+      "level": 2
+    },
+    {
+      "fr": "Il m'a posé un lapin… encore !",
+      "en": "He stood me up… again!",
+      "traps": [
+        "He put me a rabbit again!",
+        "He stood me down again!",
+        "He rabbited me again!"
+      ],
+      "note": "« Stand someone up » = poser un lapin.",
+      "level": 3
+    },
+    {
+      "fr": "J'en ai ras le bol.",
+      "en": "I'm fed up.",
+      "traps": [
+        "I have a full bowl.",
+        "I'm bowl full.",
+        "I'm fed down."
+      ],
+      "note": "« Be fed up (with) » = en avoir marre.",
+      "level": 2
+    },
+    {
+      "fr": "Ça me saoule.",
+      "en": "It's doing my head in.",
+      "traps": [
+        "It makes me drunk.",
+        "It drinks my head.",
+        "It's saouling me."
+      ],
+      "note": "« It's doing my head in » (UK familier) ou « It's so annoying ».",
+      "level": 3
+    },
+    {
+      "fr": "On se capte plus tard.",
+      "en": "Catch you later.",
+      "traps": [
+        "We capture later.",
+        "We catch us after.",
+        "Capture you later."
+      ],
+      "note": "« Catch you later » (ou « see ya ») = à plus.",
+      "level": 2
+    },
+    {
+      "fr": "C'est pas mes oignons.",
+      "en": "It's none of my business.",
+      "traps": [
+        "It's not my onions.",
+        "These are not my onions.",
+        "It's none of my onions."
+      ],
+      "note": "« None of my business » : ça ne me regarde pas.",
+      "level": 2
+    },
+    {
+      "fr": "Il se la pète.",
+      "en": "He's a show-off.",
+      "traps": [
+        "He farts himself.",
+        "He's showing up.",
+        "He breaks himself."
+      ],
+      "note": "« Show off » = frimer ; « show up » = se pointer.",
+      "level": 3
+    },
+    {
+      "fr": "Grave !",
+      "en": "Totally!",
+      "traps": [
+        "Gravely!",
+        "Serious grave!",
+        "Heavily!"
+      ],
+      "note": "Pour approuver : « Totally! », « Definitely! », « For sure! ».",
+      "level": 2
+    },
+    {
+      "fr": "J'ai la flemme.",
+      "en": "I can't be bothered.",
+      "traps": [
+        "I have the phlegm.",
+        "I have the flame.",
+        "I'm flemming."
+      ],
+      "note": "« I can't be bothered » : pas envie de faire l'effort.",
+      "level": 3
+    },
+    {
+      "fr": "C'est mort.",
+      "en": "No way.",
+      "traps": [
+        "It's dead.",
+        "It is died.",
+        "It's the death."
+      ],
+      "note": "Pour refuser : « No way! », « Not happening! ».",
+      "level": 2
+    },
+    {
+      "fr": "Il est canon.",
+      "en": "He's gorgeous.",
+      "traps": [
+        "He's a cannon.",
+        "He's canon.",
+        "He's a gun."
+      ],
+      "note": "« Gorgeous », « hot » (très familier).",
+      "level": 2
+    },
+    {
+      "fr": "Faut pas pousser !",
+      "en": "Don't push it!",
+      "traps": [
+        "You must not push!",
+        "It's not needed to push!",
+        "No pushing of it!"
+      ],
+      "note": "« Don't push it / your luck » = n'abuse pas.",
+      "level": 2
+    },
+    {
+      "fr": "Ça roule ?",
+      "en": "How's it going?",
+      "traps": [
+        "Does it roll?",
+        "Is it rolling?",
+        "Roll it?"
+      ],
+      "note": "« How's it going? », « What's up? ».",
+      "level": 1
+    },
+    {
+      "fr": "On s'est bien marrés.",
+      "en": "We had a right laugh.",
+      "traps": [
+        "We married well.",
+        "We were well married.",
+        "We had a good marry."
+      ],
+      "note": "« Have a (right / good) laugh » (UK) = bien rigoler. « Marry » = épouser !",
+      "level": 3
+    },
+    {
+      "fr": "Bof.",
+      "en": "Meh.",
+      "traps": [
+        "Bof.",
+        "Bah of.",
+        "Beef."
+      ],
+      "note": "« Meh » exprime le même manque d'enthousiasme.",
+      "level": 1
+    },
+    {
+      "fr": "Il a pété un câble.",
+      "en": "He lost it.",
+      "traps": [
+        "He farted a cable.",
+        "He broke a wire.",
+        "He popped a cable."
+      ],
+      "note": "« Lose it », « flip out », « go mental » (UK).",
+      "level": 3
+    }
+  ]
+}

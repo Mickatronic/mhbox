@@ -1,0 +1,355 @@
+{
+ "name": "Capitales du monde",
+ "icon": "🌍",
+ "tags": [
+  "capitales",
+  "monde"
+ ],
+ "view": [
+  -170,
+  -56,
+  190,
+  78
+ ],
+ "scale": 900,
+ "ask": "la capitale",
+ "hintAt": "question",
+ "items": [
+  {
+   "name": "Washington",
+   "lat": 38.9015,
+   "lon": -77.0114,
+   "level": "facile",
+   "hint": "États-Unis"
+  },
+  {
+   "name": "Ottawa",
+   "lat": 45.4186,
+   "lon": -75.702,
+   "level": "moyen",
+   "hint": "Canada"
+  },
+  {
+   "name": "Mexico",
+   "lat": 19.4444,
+   "lon": -99.1329,
+   "level": "facile",
+   "hint": "Mexique"
+  },
+  {
+   "name": "La Havane",
+   "lat": 23.1339,
+   "lon": -82.3661,
+   "level": "moyen",
+   "hint": "Cuba"
+  },
+  {
+   "name": "Bogota",
+   "lat": 4.5984,
+   "lon": -74.0853,
+   "level": "moyen",
+   "hint": "Colombie"
+  },
+  {
+   "name": "Caracas",
+   "lat": 10.5029,
+   "lon": -66.919,
+   "level": "moyen",
+   "hint": "Venezuela"
+  },
+  {
+   "name": "Lima",
+   "lat": -12.0461,
+   "lon": -77.052,
+   "level": "moyen",
+   "hint": "Pérou"
+  },
+  {
+   "name": "Quito",
+   "lat": -0.213,
+   "lon": -78.502,
+   "level": "difficile",
+   "hint": "Équateur"
+  },
+  {
+   "name": "La Paz",
+   "lat": -16.496,
+   "lon": -68.1519,
+   "level": "difficile",
+   "hint": "Bolivie"
+  },
+  {
+   "name": "Santiago",
+   "lat": -33.4481,
+   "lon": -70.669,
+   "level": "moyen",
+   "hint": "Chili"
+  },
+  {
+   "name": "Buenos Aires",
+   "lat": -34.6006,
+   "lon": -58.3995,
+   "level": "facile",
+   "hint": "Argentine"
+  },
+  {
+   "name": "Montevideo",
+   "lat": -34.8561,
+   "lon": -56.173,
+   "level": "difficile",
+   "hint": "Uruguay"
+  },
+  {
+   "name": "Brasilia",
+   "lat": -15.7814,
+   "lon": -47.918,
+   "level": "moyen",
+   "hint": "Brésil"
+  },
+  {
+   "name": "Asuncion",
+   "lat": -25.2945,
+   "lon": -57.6435,
+   "level": "difficile",
+   "hint": "Paraguay"
+  },
+  {
+   "name": "Rabat",
+   "lat": 34.0253,
+   "lon": -6.8364,
+   "level": "moyen",
+   "hint": "Maroc"
+  },
+  {
+   "name": "Alger",
+   "lat": 36.765,
+   "lon": 3.0486,
+   "level": "moyen",
+   "hint": "Algérie"
+  },
+  {
+   "name": "Tunis",
+   "lat": 36.8028,
+   "lon": 10.1797,
+   "level": "moyen",
+   "hint": "Tunisie"
+  },
+  {
+   "name": "Le Caire",
+   "lat": 30.0519,
+   "lon": 31.248,
+   "level": "facile",
+   "hint": "Égypte"
+  },
+  {
+   "name": "Dakar",
+   "lat": 14.7178,
+   "lon": -17.4751,
+   "level": "moyen",
+   "hint": "Sénégal"
+  },
+  {
+   "name": "Abuja",
+   "lat": 9.0853,
+   "lon": 7.5314,
+   "level": "difficile",
+   "hint": "Nigeria"
+  },
+  {
+   "name": "Kinshasa",
+   "lat": -4.3278,
+   "lon": 15.313,
+   "level": "moyen",
+   "hint": "RD Congo"
+  },
+  {
+   "name": "Nairobi",
+   "lat": -1.2814,
+   "lon": 36.8147,
+   "level": "moyen",
+   "hint": "Kenya"
+  },
+  {
+   "name": "Addis-Abeba",
+   "lat": 9.0353,
+   "lon": 38.6981,
+   "level": "moyen",
+   "hint": "Éthiopie"
+  },
+  {
+   "name": "Pretoria",
+   "lat": -25.705,
+   "lon": 28.2275,
+   "level": "difficile",
+   "hint": "Afrique du Sud"
+  },
+  {
+   "name": "Antananarivo",
+   "lat": -18.9147,
+   "lon": 47.5147,
+   "level": "difficile",
+   "hint": "Madagascar"
+  },
+  {
+   "name": "Ankara",
+   "lat": 39.9292,
+   "lon": 32.8624,
+   "level": "moyen",
+   "hint": "Turquie"
+  },
+  {
+   "name": "Téhéran",
+   "lat": 35.6739,
+   "lon": 51.4224,
+   "level": "moyen",
+   "hint": "Iran"
+  },
+  {
+   "name": "Riyad",
+   "lat": 24.6428,
+   "lon": 46.7708,
+   "level": "moyen",
+   "hint": "Arabie saoudite"
+  },
+  {
+   "name": "Bagdad",
+   "lat": 33.3406,
+   "lon": 44.3919,
+   "level": "moyen",
+   "hint": "Irak"
+  },
+  {
+   "name": "New Delhi",
+   "lat": 28.6,
+   "lon": 77.2,
+   "level": "facile",
+   "hint": "Inde"
+  },
+  {
+   "name": "Pékin",
+   "lat": 39.9308,
+   "lon": 116.3863,
+   "level": "facile",
+   "hint": "Chine"
+  },
+  {
+   "name": "Tokyo",
+   "lat": 35.687,
+   "lon": 139.7495,
+   "level": "facile",
+   "hint": "Japon"
+  },
+  {
+   "name": "Séoul",
+   "lat": 37.5683,
+   "lon": 126.9978,
+   "level": "facile",
+   "hint": "Corée du Sud"
+  },
+  {
+   "name": "Bangkok",
+   "lat": 13.7519,
+   "lon": 100.5147,
+   "level": "facile",
+   "hint": "Thaïlande"
+  },
+  {
+   "name": "Hanoï",
+   "lat": 21.0353,
+   "lon": 105.8481,
+   "level": "moyen",
+   "hint": "Viêt Nam"
+  },
+  {
+   "name": "Jakarta",
+   "lat": -6.1725,
+   "lon": 106.8275,
+   "level": "moyen",
+   "hint": "Indonésie"
+  },
+  {
+   "name": "Manille",
+   "lat": 14.6061,
+   "lon": 120.9803,
+   "level": "moyen",
+   "hint": "Philippines"
+  },
+  {
+   "name": "Canberra",
+   "lat": -35.283,
+   "lon": 149.129,
+   "level": "moyen",
+   "hint": "Australie"
+  },
+  {
+   "name": "Wellington",
+   "lat": -41.3,
+   "lon": 174.7833,
+   "level": "moyen",
+   "hint": "Nouvelle-Zélande"
+  },
+  {
+   "name": "Oulan-Bator",
+   "lat": 47.9186,
+   "lon": 106.9147,
+   "level": "difficile",
+   "hint": "Mongolie"
+  },
+  {
+   "name": "Katmandou",
+   "lat": 27.7186,
+   "lon": 85.3147,
+   "level": "difficile",
+   "hint": "Népal"
+  },
+  {
+   "name": "Kaboul",
+   "lat": 34.5186,
+   "lon": 69.1813,
+   "level": "difficile",
+   "hint": "Afghanistan"
+  },
+  {
+   "name": "Astana",
+   "lat": 51.1811,
+   "lon": 71.4278,
+   "level": "difficile",
+   "hint": "Kazakhstan"
+  },
+  {
+   "name": "Islamabad",
+   "lat": 33.7019,
+   "lon": 73.1647,
+   "level": "difficile",
+   "hint": "Pakistan"
+  },
+  {
+   "name": "Dacca",
+   "lat": 23.725,
+   "lon": 90.4066,
+   "level": "difficile",
+   "hint": "Bangladesh"
+  },
+  {
+   "name": "Kuala Lumpur",
+   "lat": 3.1686,
+   "lon": 101.698,
+   "level": "moyen",
+   "hint": "Malaisie"
+  },
+  {
+   "name": "Singapour",
+   "lat": 1.295,
+   "lon": 103.8539,
+   "level": "facile",
+   "hint": "Singapour"
+  },
+  {
+   "name": "Moscou",
+   "lat": 55.7541,
+   "lon": 37.6136,
+   "level": "facile",
+   "hint": "Russie"
+  }
+ ]
+}
