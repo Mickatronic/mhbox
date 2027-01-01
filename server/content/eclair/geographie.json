@@ -1,0 +1,219 @@
+{
+  "name": "Géographie",
+  "icon": "🌍",
+  "tags": [
+    "tout public"
+  ],
+  "statements": [
+    {
+      "q": "Le Nil et l'Amazone se disputent le titre de plus long fleuve du monde.",
+      "correct": true,
+      "explication": "Selon la façon de mesurer, l'un ou l'autre dépasse les 6 500 km."
+    },
+    {
+      "q": "Le Canada est le plus grand pays du monde.",
+      "correct": false,
+      "explication": "C'est la Russie ; le Canada est deuxième."
+    },
+    {
+      "q": "Sydney est la capitale de l'Australie.",
+      "correct": false,
+      "explication": "La capitale est Canberra."
+    },
+    {
+      "q": "Brasília est la capitale du Brésil.",
+      "correct": true,
+      "explication": "Elle a remplacé Rio de Janeiro en 1960."
+    },
+    {
+      "q": "La Turquie s'étend sur deux continents.",
+      "correct": true,
+      "explication": "Une petite partie est en Europe, le reste en Asie."
+    },
+    {
+      "q": "Le lac Baïkal, en Russie, est le lac le plus profond du monde.",
+      "correct": true,
+      "explication": "Il dépasse 1 600 m de profondeur."
+    },
+    {
+      "q": "Le point le plus bas des terres émergées est au bord de la mer Morte.",
+      "correct": true,
+      "explication": "À plus de 400 m sous le niveau de la mer."
+    },
+    {
+      "q": "L'Islande est recouverte de glace à plus de 80 %.",
+      "correct": false,
+      "explication": "Les glaciers en couvrent environ 11 % ; c'est le Groenland qui est presque entièrement gelé."
+    },
+    {
+      "q": "Le Groenland fait partie du royaume du Danemark.",
+      "correct": true,
+      "explication": "C'est un territoire autonome."
+    },
+    {
+      "q": "Le Vatican est le plus petit État du monde.",
+      "correct": true,
+      "explication": "Moins d'un demi-kilomètre carré."
+    },
+    {
+      "q": "Monaco a une frontière avec l'Italie.",
+      "correct": false,
+      "explication": "Monaco n'est entouré que par la France et la mer."
+    },
+    {
+      "q": "Le sommet de l'Everest est à la frontière entre le Népal et la Chine.",
+      "correct": true,
+      "explication": "Entre le Népal et le Tibet, région chinoise."
+    },
+    {
+      "q": "Tous les drapeaux nationaux sont rectangulaires.",
+      "correct": false,
+      "explication": "Celui du Népal est formé de deux triangles."
+    },
+    {
+      "q": "La Corse est la plus grande île de la Méditerranée.",
+      "correct": false,
+      "explication": "C'est la Sicile, puis la Sardaigne, Chypre et la Corse."
+    },
+    {
+      "q": "La Seine se jette dans la Manche.",
+      "correct": true,
+      "explication": "Entre Le Havre et Honfleur."
+    },
+    {
+      "q": "Le Rhône prend sa source en Suisse.",
+      "correct": true,
+      "explication": "Au glacier du Rhône, dans le Valais."
+    },
+    {
+      "q": "La Loire est le plus long fleuve de France.",
+      "correct": true,
+      "explication": "Environ 1 000 km."
+    },
+    {
+      "q": "La Guyane est un département français situé en Amérique du Sud.",
+      "correct": true,
+      "explication": "Elle a une frontière avec le Brésil et le Suriname."
+    },
+    {
+      "q": "La Russie s'étend sur 11 fuseaux horaires.",
+      "correct": true,
+      "explication": "De Kaliningrad au Kamtchatka."
+    },
+    {
+      "q": "L'Afrique compte plus de 50 pays.",
+      "correct": true,
+      "explication": "54 pays sont reconnus par l'ONU."
+    },
+    {
+      "q": "New York est la capitale des États-Unis.",
+      "correct": false,
+      "explication": "La capitale est Washington."
+    },
+    {
+      "q": "La Suisse a quatre langues nationales.",
+      "correct": true,
+      "explication": "Allemand, français, italien et romanche."
+    },
+    {
+      "q": "La Belgique a trois langues officielles.",
+      "correct": true,
+      "explication": "Le néerlandais, le français et l'allemand."
+    },
+    {
+      "q": "Le Danube traverse plus de pays que tout autre fleuve.",
+      "correct": true,
+      "explication": "Il traverse ou longe 10 pays."
+    },
+    {
+      "q": "Une partie des Pays-Bas se trouve sous le niveau de la mer.",
+      "correct": true,
+      "explication": "Environ un quart du pays, protégé par des digues."
+    },
+    {
+      "q": "L'Antarctique appartient à un seul pays.",
+      "correct": false,
+      "explication": "Le traité sur l'Antarctique gèle les revendications : il n'appartient à aucun pays."
+    },
+    {
+      "q": "Le Kilimandjaro est le plus haut sommet d'Afrique.",
+      "correct": true,
+      "explication": "Environ 5 895 m, en Tanzanie."
+    },
+    {
+      "q": "La Nouvelle-Zélande compte plus de moutons que d'habitants.",
+      "correct": true,
+      "explication": "Environ 25 millions de moutons pour 5 millions d'habitants."
+    },
+    {
+      "q": "La Mongolie n'a aucun accès à la mer.",
+      "correct": true,
+      "explication": "Elle est coincée entre la Russie et la Chine."
+    },
+    {
+      "q": "Istanbul est la capitale de la Turquie.",
+      "correct": false,
+      "explication": "La capitale est Ankara."
+    },
+    {
+      "q": "Le canal de Panama relie l'océan Atlantique et l'océan Pacifique.",
+      "correct": true,
+      "explication": "Il a été inauguré en 1914."
+    },
+    {
+      "q": "La forêt amazonienne s'étend sur un seul pays.",
+      "correct": false,
+      "explication": "Elle couvre neuf pays, dont la France avec la Guyane."
+    },
+    {
+      "q": "Madagascar est la plus grande île du monde.",
+      "correct": false,
+      "explication": "C'est le Groenland ; Madagascar est quatrième."
+    },
+    {
+      "q": "L'océan Arctique est le plus petit des océans.",
+      "correct": true,
+      "explication": "Il est aussi le moins profond."
+    },
+    {
+      "q": "La France est le pays qui compte le plus de fuseaux horaires.",
+      "correct": true,
+      "explication": "Grâce à ses territoires d'outre-mer, elle en compte 12 (13 avec l'Antarctique)."
+    },
+    {
+      "q": "Le Mont-Saint-Michel se trouve en Bretagne.",
+      "correct": false,
+      "explication": "Il est en Normandie, tout près de la frontière bretonne."
+    },
+    {
+      "q": "Marseille est plus ancienne que Paris.",
+      "correct": true,
+      "explication": "Elle a été fondée vers 600 av. J.-C. par des Grecs de Phocée."
+    },
+    {
+      "q": "Le Portugal est le pays le plus à l'ouest de l'Europe continentale.",
+      "correct": true,
+      "explication": "Le cap da Roca en est le point extrême."
+    },
+    {
+      "q": "Le désert d'Atacama, au Chili, est l'un des endroits les plus secs du monde.",
+      "correct": true,
+      "explication": "Certaines zones n'ont presque jamais reçu de pluie mesurable."
+    },
+    {
+      "q": "L'Égypte se trouve en Asie.",
+      "correct": false,
+      "explication": "Elle est en Afrique, seule la péninsule du Sinaï est en Asie."
+    },
+    {
+      "q": "Le Mississippi coule au Canada.",
+      "correct": false,
+      "explication": "Il coule entièrement aux États-Unis."
+    },
+    {
+      "q": "La Norvège fait partie de l'Union européenne.",
+      "correct": false,
+      "explication": "Elle a refusé l'adhésion par référendum en 1972 et 1994."
+    }
+  ]
+}

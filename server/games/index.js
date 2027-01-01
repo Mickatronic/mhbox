@@ -10,6 +10,7 @@ const cagnotte = require('./cagnotte');
 const bluff = require('./bluff');
 const pousselettres = require('./pousselettres');
 const estimation = require('./estimation');
+const english = require('./english');
 const eclair = require('./eclair');
 const sondage = require('./sondage');
 const quiadit = require('./quiadit');
@@ -48,11 +49,13 @@ const registry = {
   frise:       { label: '📅 Frise Express', kind: '🧠 Quiz', duration: '10-15 min', minPlayers: 1, mod: frise,
     desc: 'Des événements, inventions et films arrivent en vrac : remets-les dans l\'ordre chronologique sur ton téléphone. La TV révèle la frise, date par date.' },
   quiadit:     { label: '🗣️ Qui a dit ça ?', kind: '😂 Rire', duration: '10-20 min', minPlayers: 3, mod: quiadit,
-    desc: 'Chacun répond en secret à des questions sur lui-même. Les réponses s\'affichent sans nom à la TV : à toi de deviner qui a écrit quoi… et de brouiller les pistes.' },
+    desc: 'Chacun répond en secret à des questions sur lui-même. Les réponses s\'affichent sans nom à la TV : à toi de deviner qui a écrit quoi… Variante ⭐ Célébrités : retrouve qui a dit une citation ou une réplique culte parmi 6 noms.' },
   sondage:     { label: '🔥 Sondage Maison', kind: '😂 Rire', duration: '5-10 min', minPlayers: 3, mod: sondage,
     desc: '« Qui serait le premier à… ? » Chacun vote en secret pour un joueur, la TV dévoile les barres. Vote comme la majorité pour marquer des points !' },
   eclair:      { label: '🚦 Vrai ou Faux Éclair', kind: '🧠 Quiz', duration: '5 min', minPlayers: 1, mod: eclair,
     desc: 'Des affirmations à la chaîne, quelques secondes pour trancher : VRAI ou FAUX ? Plus tu es rapide, plus tu marques… mais une erreur coûte des points.' },
+  english:     { label: '🎩 So British !', kind: '🧠 Quiz', duration: '5 min', minPlayers: 1, mod: english,
+    desc: 'Une phrase en français, quatre versions en anglais : une seule est juste, les autres sont des pièges (faux amis, mot-à-mot, fautes classiques). Trouve la bonne, et vite !' },
 };
 
 module.exports = { registry };

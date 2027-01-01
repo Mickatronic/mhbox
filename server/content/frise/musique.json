@@ -1,0 +1,133 @@
+{
+  "name": "Musique",
+  "icon": "🎵",
+  "tags": [
+    "musique"
+  ],
+  "events": [
+    {
+      "label": "Naissance de Mozart",
+      "year": 1756
+    },
+    {
+      "label": "Création de La Flûte enchantée de Mozart",
+      "year": 1791
+    },
+    {
+      "label": "Composition de La Marseillaise",
+      "year": 1792
+    },
+    {
+      "label": "Création de la 9e symphonie de Beethoven",
+      "year": 1824
+    },
+    {
+      "label": "Brevet du saxophone par Adolphe Sax",
+      "year": 1846
+    },
+    {
+      "label": "Création de l'opéra Carmen de Bizet",
+      "year": 1875
+    },
+    {
+      "label": "Invention du phonographe par Edison",
+      "year": 1877
+    },
+    {
+      "label": "Création du ballet Le Lac des cygnes de Tchaïkovski",
+      "year": 1877
+    },
+    {
+      "label": "Création du Boléro de Ravel",
+      "year": 1928
+    },
+    {
+      "label": "Lancement de la guitare Fender Stratocaster",
+      "year": 1954
+    },
+    {
+      "label": "Sortie de « Heartbreak Hotel » d'Elvis Presley",
+      "year": 1956
+    },
+    {
+      "label": "Premier disque de Johnny Hallyday",
+      "year": 1960
+    },
+    {
+      "label": "France Gall gagne l'Eurovision pour le Luxembourg",
+      "year": 1965
+    },
+    {
+      "label": "Séparation des Beatles",
+      "year": 1970
+    },
+    {
+      "label": "ABBA gagne l'Eurovision avec « Waterloo »",
+      "year": 1974
+    },
+    {
+      "label": "Sortie de « Bohemian Rhapsody » de Queen",
+      "year": 1975
+    },
+    {
+      "label": "Mort d'Elvis Presley",
+      "year": 1977
+    },
+    {
+      "label": "Mort de Claude François",
+      "year": 1978
+    },
+    {
+      "label": "Lancement de la chaîne MTV",
+      "year": 1981
+    },
+    {
+      "label": "Première Fête de la musique en France",
+      "year": 1982
+    },
+    {
+      "label": "Concerts géants Live Aid",
+      "year": 1985
+    },
+    {
+      "label": "Céline Dion gagne l'Eurovision pour la Suisse",
+      "year": 1988
+    },
+    {
+      "label": "Sortie de « Smells Like Teen Spirit » de Nirvana",
+      "year": 1991
+    },
+    {
+      "label": "Sortie de l'album Homework de Daft Punk",
+      "year": 1997
+    },
+    {
+      "label": "Lancement de l'iPod",
+      "year": 2001
+    },
+    {
+      "label": "Lancement de Deezer",
+      "year": 2007
+    },
+    {
+      "label": "Lancement de Spotify",
+      "year": 2008
+    },
+    {
+      "label": "Mort de Michael Jackson",
+      "year": 2009
+    },
+    {
+      "label": "Stromae sort « Alors on danse »",
+      "year": 2009
+    },
+    {
+      "label": "« Despacito » devient la vidéo la plus vue sur YouTube",
+      "year": 2017
+    },
+    {
+      "label": "Mort de Johnny Hallyday",
+      "year": 2017
+    }
+  ]
+}

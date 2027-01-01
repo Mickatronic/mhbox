@@ -1,0 +1,339 @@
+{
+  "name": "Grammaire piège",
+  "icon": "🧩",
+  "tags": [
+    "grammaire"
+  ],
+  "items": [
+    {
+      "fr": "Je fais du sport.",
+      "en": "I play sports.",
+      "traps": [
+        "I make sport.",
+        "I do sports of.",
+        "I make sports."
+      ],
+      "note": "« Faire » se traduit rarement par make : play sports, do exercise.",
+      "level": 2
+    },
+    {
+      "fr": "Je fais la vaisselle.",
+      "en": "I do the dishes.",
+      "traps": [
+        "I make the dishes.",
+        "I make the washing.",
+        "I do the plates washing."
+      ],
+      "note": "Les tâches ménagères se disent avec do.",
+      "level": 2
+    },
+    {
+      "fr": "J'ai fait une erreur.",
+      "en": "I made a mistake.",
+      "traps": [
+        "I did a mistake.",
+        "I did an error.",
+        "I have done a mistake."
+      ],
+      "note": "On fait une erreur avec make.",
+      "level": 2
+    },
+    {
+      "fr": "Je fais mes devoirs.",
+      "en": "I'm doing my homework.",
+      "traps": [
+        "I'm making my homeworks.",
+        "I'm doing my homeworks.",
+        "I'm making my duties."
+      ],
+      "note": "Do homework, et homework n'a pas de pluriel.",
+      "level": 2
+    },
+    {
+      "fr": "Fais un vœu !",
+      "en": "Make a wish!",
+      "traps": [
+        "Do a wish!",
+        "Make a vow!",
+        "Do a vow!"
+      ],
+      "note": "A vow = un serment.",
+      "level": 2
+    },
+    {
+      "fr": "Il fait nuit.",
+      "en": "It's dark.",
+      "traps": [
+        "It makes night.",
+        "It does night.",
+        "It's night making."
+      ],
+      "note": "Pas de make ni de do pour la météo.",
+      "level": 1
+    },
+    {
+      "fr": "Ça fait deux heures que j'attends.",
+      "en": "I've been waiting for two hours.",
+      "traps": [
+        "It makes two hours I wait.",
+        "It does two hours that I wait.",
+        "I wait since two hours."
+      ],
+      "note": "Present perfect continu pour une action qui dure encore.",
+      "level": 3
+    },
+    {
+      "fr": "Je ne sais pas nager.",
+      "en": "I can't swim.",
+      "traps": [
+        "I don't know to swim.",
+        "I don't know swim.",
+        "I can't to swim."
+      ],
+      "note": "Savoir faire quelque chose = can.",
+      "level": 2
+    },
+    {
+      "fr": "Il est en vacances.",
+      "en": "He's on holiday.",
+      "traps": [
+        "He's in holidays.",
+        "He's in vacations.",
+        "He's at holiday."
+      ],
+      "note": "On holiday (UK) ou on vacation (US).",
+      "level": 2
+    },
+    {
+      "fr": "Je suis à la maison.",
+      "en": "I'm at home.",
+      "traps": [
+        "I'm at the home.",
+        "I'm in the house of me.",
+        "I'm to home."
+      ],
+      "note": "At home, sans article.",
+      "level": 1
+    },
+    {
+      "fr": "Je rentre à la maison.",
+      "en": "I'm going home.",
+      "traps": [
+        "I'm going to home.",
+        "I'm going at home.",
+        "I'm entering the house."
+      ],
+      "note": "Après go, home s'emploie sans to.",
+      "level": 2
+    },
+    {
+      "fr": "Le lundi, je vais au sport.",
+      "en": "On Mondays, I go to the gym.",
+      "traps": [
+        "The Monday, I go to sport.",
+        "In Monday, I go to the gym.",
+        "At Mondays, I go at the gym."
+      ],
+      "note": "On + jour ; au pluriel pour une habitude.",
+      "level": 2
+    },
+    {
+      "fr": "Il est venu avec sa femme.",
+      "en": "He came with his wife.",
+      "traps": [
+        "He came with her wife.",
+        "He came with its wife.",
+        "He came with he's wife."
+      ],
+      "note": "Le possessif s'accorde avec le possesseur : he → his.",
+      "level": 1
+    },
+    {
+      "fr": "Elle est venue avec son mari.",
+      "en": "She came with her husband.",
+      "traps": [
+        "She came with his husband.",
+        "She came with she's husband.",
+        "She came with its husband."
+      ],
+      "note": "Le possessif s'accorde avec le possesseur : she → her.",
+      "level": 1
+    },
+    {
+      "fr": "Tout le monde est là.",
+      "en": "Everybody is here.",
+      "traps": [
+        "All the world is here.",
+        "Everybody are here.",
+        "All people is here."
+      ],
+      "note": "Everybody s'accorde au singulier.",
+      "level": 2
+    },
+    {
+      "fr": "Personne n'est venu.",
+      "en": "Nobody came.",
+      "traps": [
+        "Nobody didn't come.",
+        "Person came.",
+        "No person didn't come."
+      ],
+      "note": "Pas de double négation en anglais.",
+      "level": 2
+    },
+    {
+      "fr": "Je n'ai jamais vu ça.",
+      "en": "I've never seen that.",
+      "traps": [
+        "I haven't never seen that.",
+        "I've never saw that.",
+        "I never have see that."
+      ],
+      "note": "Pas de double négation ; participe passé de see = seen.",
+      "level": 2
+    },
+    {
+      "fr": "J'ai mal à la tête.",
+      "en": "I have a headache.",
+      "traps": [
+        "I have bad at the head.",
+        "I have head pain of.",
+        "I have evil in the head."
+      ],
+      "note": "Mal à la tête = headache, mal au ventre = stomachache.",
+      "level": 1
+    },
+    {
+      "fr": "Il est dix heures et quart.",
+      "en": "It's a quarter past ten.",
+      "traps": [
+        "It's ten hours and quarter.",
+        "It's a quarter of ten.",
+        "It's ten and quarter hours."
+      ],
+      "note": "Past pour « et », to pour « moins ».",
+      "level": 2
+    },
+    {
+      "fr": "Il est huit heures moins le quart.",
+      "en": "It's a quarter to eight.",
+      "traps": [
+        "It's eight less the quarter.",
+        "It's a quarter past eight.",
+        "It's eight minus quarter."
+      ],
+      "note": "To = moins.",
+      "level": 2
+    },
+    {
+      "fr": "Je préfère le thé au café.",
+      "en": "I prefer tea to coffee.",
+      "traps": [
+        "I prefer the tea to the coffee.",
+        "I prefer tea than coffee.",
+        "I prefer tea at coffee."
+      ],
+      "note": "Prefer A to B, sans article pour une généralité.",
+      "level": 3
+    },
+    {
+      "fr": "Les enfants aiment les bonbons.",
+      "en": "Children like sweets.",
+      "traps": [
+        "The children like the sweets.",
+        "Childs like sweets.",
+        "The childrens like candies."
+      ],
+      "note": "Pas d'article pour une généralité ; child → children.",
+      "level": 2
+    },
+    {
+      "fr": "J'ai trois souris.",
+      "en": "I have three mice.",
+      "traps": [
+        "I have three mouses.",
+        "I have three mices.",
+        "I have three mousse."
+      ],
+      "note": "Pluriel irrégulier : mouse → mice.",
+      "level": 2
+    },
+    {
+      "fr": "J'ai mal aux pieds.",
+      "en": "My feet hurt.",
+      "traps": [
+        "My foots hurt.",
+        "I have bad to the feet.",
+        "My feets hurt."
+      ],
+      "note": "Pluriel irrégulier : foot → feet.",
+      "level": 2
+    },
+    {
+      "fr": "Elle a acheté trois moutons.",
+      "en": "She bought three sheep.",
+      "traps": [
+        "She bought three sheeps.",
+        "She buyed three sheep.",
+        "She bought three sheepes."
+      ],
+      "note": "Sheep ne change pas au pluriel, et buy → bought.",
+      "level": 3
+    },
+    {
+      "fr": "Hier, j'ai mangé une pizza.",
+      "en": "Yesterday, I ate a pizza.",
+      "traps": [
+        "Yesterday, I eated a pizza.",
+        "Yesterday, I have eaten a pizza.",
+        "Yesterday, I eat a pizza."
+      ],
+      "note": "Eat → ate → eaten, au prétérit avec « hier ».",
+      "level": 2
+    },
+    {
+      "fr": "Il a pensé à toi.",
+      "en": "He thought about you.",
+      "traps": [
+        "He thinked about you.",
+        "He thought at you.",
+        "He has thinked to you."
+      ],
+      "note": "Think → thought ; penser à = think about (ou of).",
+      "level": 2
+    },
+    {
+      "fr": "Je me suis levé tôt.",
+      "en": "I got up early.",
+      "traps": [
+        "I raised me early.",
+        "I got up soon.",
+        "I lifted myself early."
+      ],
+      "note": "Soon = bientôt ; early = tôt.",
+      "level": 2
+    },
+    {
+      "fr": "J'ai lu ce livre deux fois.",
+      "en": "I've read this book twice.",
+      "traps": [
+        "I've readed this book two times.",
+        "I've red this book twice.",
+        "I read this book two time."
+      ],
+      "note": "Read → read → read (même orthographe) ; deux fois = twice.",
+      "level": 3
+    },
+    {
+      "fr": "On m'a volé mon vélo.",
+      "en": "My bike was stolen.",
+      "traps": [
+        "One stole me my bike.",
+        "They stole me my bike.",
+        "My bike was stealed."
+      ],
+      "note": "Le passif évite le « on » ; steal → stole → stolen.",
+      "level": 3
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "name": "Animaux",
+  "icon": "🐾",
+  "tags": [
+    "tout public"
+  ],
+  "statements": [
+    {
+      "q": "Le cœur d'une baleine bleue pèse plus de 100 kg.",
+      "correct": true,
+      "explication": "Un cœur étudié au Canada pesait environ 180 kg."
+    },
+    {
+      "q": "Le dauphin est un poisson.",
+      "correct": false,
+      "explication": "C'est un mammifère : il respire de l'air et allaite ses petits."
+    },
+    {
+      "q": "Les serpents n'ont pas d'oreille interne.",
+      "correct": false,
+      "explication": "Ils n'ont pas d'oreille externe, mais une oreille interne qui capte les vibrations et certains sons graves."
+    },
+    {
+      "q": "Le pingouin et le manchot sont le même animal.",
+      "correct": false,
+      "explication": "Le pingouin vit dans l'hémisphère Nord et vole ; le manchot vit dans l'hémisphère Sud et ne vole pas."
+    },
+    {
+      "q": "Le guépard est l'animal terrestre le plus rapide.",
+      "correct": true,
+      "explication": "Il atteint environ 100 km/h en pointe, sur de courtes distances."
+    },
+    {
+      "q": "Les chiens transpirent surtout par la langue.",
+      "correct": false,
+      "explication": "Ils se rafraîchissent en haletant ; leurs glandes sudoripares sont surtout sous les coussinets."
+    },
+    {
+      "q": "L'ornithorynque est un mammifère qui pond des œufs.",
+      "correct": true,
+      "explication": "Comme l'échidné, c'est un monotrème."
+    },
+    {
+      "q": "La chouette peut faire un tour complet de 360° avec sa tête.",
+      "correct": false,
+      "explication": "Elle peut tourner la tête d'environ 270°."
+    },
+    {
+      "q": "L'étoile de mer n'a pas de cerveau.",
+      "correct": true,
+      "explication": "Elle possède un réseau de nerfs répartis dans tout le corps."
+    },
+    {
+      "q": "La méduse est composée à plus de 90 % d'eau.",
+      "correct": true,
+      "explication": "Environ 95 % de son corps est de l'eau."
+    },
+    {
+      "q": "L'abeille domestique meurt généralement après avoir piqué un humain.",
+      "correct": true,
+      "explication": "Son dard barbelé reste dans la peau et s'arrache de son abdomen."
+    },
+    {
+      "q": "Une guêpe meurt après avoir piqué.",
+      "correct": false,
+      "explication": "Son dard est lisse : elle peut piquer plusieurs fois."
+    },
+    {
+      "q": "Le lion vit principalement dans la jungle.",
+      "correct": false,
+      "explication": "Il vit surtout dans la savane africaine (et une petite population en Inde)."
+    },
+    {
+      "q": "Le colibri peut voler en marche arrière.",
+      "correct": true,
+      "explication": "C'est même le seul groupe d'oiseaux capable de le faire de façon soutenue."
+    },
+    {
+      "q": "La girafe dort plus de 10 heures par jour.",
+      "correct": false,
+      "explication": "En milieu naturel, elle dort à peine quelques heures, souvent par courtes siestes."
+    },
+    {
+      "q": "Le rhinocéros blanc a la peau blanche.",
+      "correct": false,
+      "explication": "Il est gris, comme le rhinocéros noir."
+    },
+    {
+      "q": "Les escargots ont des milliers de dents minuscules.",
+      "correct": true,
+      "explication": "Elles sont alignées sur une sorte de langue râpeuse, la radula."
+    },
+    {
+      "q": "Le panda géant se nourrit presque exclusivement de bambou.",
+      "correct": true,
+      "explication": "Le bambou représente plus de 99 % de son alimentation."
+    },
+    {
+      "q": "Le chat a plus de vertèbres que l'humain.",
+      "correct": true,
+      "explication": "Grâce à sa queue, un chat en compte une cinquantaine, contre 33 chez l'humain."
+    },
+    {
+      "q": "Le cygne noir n'existe pas dans la nature.",
+      "correct": false,
+      "explication": "Il vit à l'état sauvage en Australie."
+    },
+    {
+      "q": "Une tortue peut sortir de sa carapace.",
+      "correct": false,
+      "explication": "La carapace fait partie de son squelette : elle est soudée à sa colonne vertébrale."
+    },
+    {
+      "q": "Le paresseux peut retenir sa respiration plus longtemps qu'un dauphin.",
+      "correct": true,
+      "explication": "Jusqu'à une quarantaine de minutes, contre une dizaine pour un dauphin."
+    },
+    {
+      "q": "Le chameau stocke de l'eau dans sa bosse.",
+      "correct": false,
+      "explication": "Sa bosse contient surtout de la graisse, une réserve d'énergie."
+    },
+    {
+      "q": "L'autruche pond les plus gros œufs de tous les oiseaux vivants.",
+      "correct": true,
+      "explication": "Un œuf peut peser environ 1,5 kg."
+    },
+    {
+      "q": "Les grenouilles absorbent l'eau par la peau.",
+      "correct": true,
+      "explication": "Elles ne boivent pas par la bouche."
+    },
+    {
+      "q": "Un poulet a déjà survécu 18 mois sans tête.",
+      "correct": true,
+      "explication": "Mike, un poulet américain, a vécu ainsi de 1945 à 1947 : le tronc cérébral était resté intact."
+    },
+    {
+      "q": "Le chien descend du loup.",
+      "correct": true,
+      "explication": "Il a été domestiqué à partir d'une population de loups il y a plusieurs dizaines de milliers d'années."
+    },
+    {
+      "q": "Chez le manchot empereur, c'est le mâle qui couve l'œuf, posé sur ses pattes.",
+      "correct": true,
+      "explication": "Il le garde au chaud pendant environ deux mois, sans manger."
+    },
+    {
+      "q": "Les crocodiles vivent seulement une dizaine d'années.",
+      "correct": false,
+      "explication": "Certains crocodiles vivent plus de 60 ans."
+    },
+    {
+      "q": "Les vers de terre ont plusieurs « cœurs ».",
+      "correct": true,
+      "explication": "Ils possèdent cinq paires d'arcs qui pompent le sang."
+    },
+    {
+      "q": "La baleine bleue se nourrit surtout de krill.",
+      "correct": true,
+      "explication": "De minuscules crustacés qu'elle avale par tonnes chaque jour."
+    },
+    {
+      "q": "Le koala est un ours.",
+      "correct": false,
+      "explication": "C'est un marsupial : la femelle porte son petit dans une poche."
+    },
+    {
+      "q": "L'hippopotame est un animal herbivore.",
+      "correct": true,
+      "explication": "Il broute principalement de l'herbe, la nuit."
+    },
+    {
+      "q": "Les vaches ne peuvent pas descendre les escaliers.",
+      "correct": false,
+      "explication": "C'est difficile pour elles, mais pas impossible."
+    },
+    {
+      "q": "Une fourmi peut porter plusieurs fois son propre poids.",
+      "correct": true,
+      "explication": "Certaines espèces portent des charges de 10 à 50 fois leur poids."
+    },
+    {
+      "q": "Les papillons goûtent avec leurs pattes.",
+      "correct": true,
+      "explication": "Des récepteurs sur leurs pattes leur permettent de « goûter » les plantes."
+    },
+    {
+      "q": "Le lynx vit encore à l'état sauvage en France.",
+      "correct": true,
+      "explication": "On en trouve notamment dans le Jura et les Vosges."
+    },
+    {
+      "q": "La chauve-souris est aveugle.",
+      "correct": false,
+      "explication": "Elle voit, et la plupart s'orientent aussi par écholocation."
+    },
+    {
+      "q": "L'éléphant est le seul mammifère à avoir une trompe.",
+      "correct": false,
+      "explication": "Le tapir a lui aussi une petite trompe."
+    }
+  ]
+}

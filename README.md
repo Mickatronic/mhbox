@@ -9,7 +9,7 @@ Plateforme de soirée jeux façon **Jackbox Party Pack**, auto-hébergeable : un
 (TV/vidéoprojecteur) + les joueurs qui répondent/votent/dessinent depuis leur téléphone.
 L'hôte compose une **playlist de mini-jeux** au lancement, le score est cumulé sur toute la soirée.
 
-## Les 17 mini-jeux
+## Les 18 mini-jeux
 
 À l'étape « Jeux » de l'assistant, chaque tuile affiche le **genre** du jeu (🧠 Quiz, 😂 Rire,
 🎭 Bluff, 🔤 Lettres, 🎯 Estimation, 🗣️ Oral, 🎨 Dessin, 🕵️ Déduction), une **description** (ce que c'est, comment on joue),
@@ -84,9 +84,12 @@ le nombre de joueurs minimum et une **durée indicative** (champs `kind`, `desc`
   fonctionnent tels quels. Exemple de chaque type : paquet *Méli-mélo (tous les types)*. La bonne
   réponse n'est jamais envoyée aux téléphones avant la révélation.
 
-  **Thèmes fournis** : 37 paquets (≈ 4 850 questions, **au moins 100 par thème** dont 40 🔥
-  difficiles), dont *🏰 Disney & Pixar*, *🍿 Films cultes* et un pour rire : *🤪 Insolite : vrai
-  ou faux ?*. Les nouvelles questions restent en QCM / vrai-faux mais varient les angles :
+  **Thèmes fournis** : 41 paquets (≈ 5 000 questions) : 37 grands thèmes (**au moins 100
+  questions** dont 40 🔥 difficiles), dont *🏰 Disney & Pixar* (153 questions, avec des
+  personnages secondaires, des répliques et des scènes précises) et un pour rire : *🤪 Insolite :
+  vrai ou faux ?*, plus 4 thèmes **par décennie** (*📼 Années 80*, *💿 Années 90*, *📱 Années
+  2000*, *🤳 Années 2010* : 24 questions chacun, moitié difficiles). La difficulté de chaque
+  question s'affiche (🟢 classique / 🔴 difficile) sur la TV et les téléphones. Les nouvelles questions restent en QCM / vrai-faux mais varient les angles :
   anecdotes, coulisses, dates et chiffres (histoire d'un groupe, d'un livre, d'un tournage…)
   plutôt que « quel est le titre / qui est l'auteur ».
   **Avis sur les questions** (option de l'hôte au lancement, désactivée par défaut) : pendant la
@@ -102,7 +105,7 @@ le nombre de joueurs minimum et une **durée indicative** (champs `kind`, `desc`
   et le podium affichent les ex aequo.
 
   Chronos configurables séparément pour le choix des thèmes préférés, la désignation du thème,
-  et chaque question. 37 thèmes fournis (cinéma, histoire, sport, sciences, mythologie, jeux
+  et chaque question. 41 thèmes fournis (cinéma, histoire, sport, sciences, mythologie, jeux
   vidéo, etc.), à compléter ou enrichir via `/admin` — le format
   est inchangé, une IA peut générer un lot de questions à coller directement dans le paquet
   JSON du thème.
@@ -168,7 +171,9 @@ le nombre de joueurs minimum et une **durée indicative** (champs `kind`, `desc`
   **100 pts** pour la vraie définition trouvée, **50 pts par joueur piégé** par la sienne. La TV
   révèle qui a écrit quoi et qui s'est fait avoir ; fin de partie avec le « roi du bluff ».
   Mode **🔎 Devinette seule** : pas d'écriture, on cherche la vraie parmi les définitions du jeu.
-  Contenu : `server/content/bluff/` (178 mots, chacun avec sa vraie définition et 3 fausses),
+  Contenu : `server/content/bluff/` (293 mots en 5 paquets : mots rares, mots savants, et trois
+  paquets plus accessibles — 💬 expressions françaises, 📲 anglicismes & mots d'Internet,
+  😄 mots rigolos —, chacun avec sa vraie définition et 3 fausses),
   éditable dans `/admin` (mot, vraie définition, fausses définitions).
 - **🔤 Pousse-Lettres** — jeu de lettres en équipes (2 joueurs minimum). Deux équipes formées au
   hasard, une piste de 17 lettres (B C D F G H I L M N O P R S T U V) au milieu de l'écran. À chaque
@@ -195,9 +200,13 @@ le nombre de joueurs minimum et une **durée indicative** (champs `kind`, `desc`
   - ⬆️⬇️ **Plus ou moins** : un joueur (chacun son tour) estime, les autres parient « plus » ou
     « moins » : +100 par pari juste, et l'estimateur gagne 100 pts par parieur trompé (300 si pile) ;
   - 🔀 **Mélange** : les quatre variantes tournent d'une question à l'autre.
-  Réglages : variante, nombre de questions, temps de réponse, durée de la révélation. Contenu :
-  `server/content/estimation/` (174 questions en 6 paquets : histoire, sciences, géographie, sport
-  et jeux, pop culture, vie quotidienne), éditable dans `/admin` (question, réponse, unité, note).
+  Réglages : variante, nombre de questions, temps de réponse, durée de la révélation, et
+  **difficulté globale** (🎲 tout, 🟢 facile, 🟡 moyen = facile + intermédiaire, 🔴 difficile =
+  intermédiaire + difficile, 🧠 expert) : chaque question a un niveau de 1 à 3. Contenu :
+  `server/content/estimation/` (262 questions en 7 paquets : histoire, sciences, géographie, sport
+  et jeux, pop culture, vie quotidienne, et 🏠 « Tout le monde sait (à peu près) », des questions
+  faciles et accessibles pour jouer en famille), éditable dans `/admin` (question, réponse, unité,
+  note, niveau).
 - **🔗 Quatre à Quatre** — jeu de réflexion (1 joueur minimum). 16 mots affichés à la TV, qui forment
   4 groupes cachés de 4 (« des fromages », « ___ de terre »…). Chacun cherche **sur son téléphone, à
   son rythme** : il sélectionne 4 mots et valide. Groupe juste = rangé (et le 4e se range tout seul
@@ -209,13 +218,19 @@ le nombre de joueurs minimum et une **durée indicative** (champs `kind`, `desc`
   inventions, films, exploits sportifs) arrivent en vrac : chacun les touche dans l'ordre, du plus
   ancien au plus récent. La TV révèle ensuite la frise, date par date. Points : 40 par carte bien
   placée, +100 si la frise est parfaite, +50 à la première frise parfaite. Réglages : manches,
-  cartes par manche (3 à 7), temps. Contenu : `server/content/frise/` (137 événements en 4 paquets :
-  histoire, inventions & sciences, pop culture, sport), éditable dans `/admin` (événement, année).
+  cartes par manche (3 à 7), temps. Contenu : `server/content/frise/` (279 événements en 6 paquets :
+  histoire, inventions & sciences, pop culture, sport, 🎥 cinéma & séries, 🎵 musique), éditable
+  dans `/admin` (événement, année).
 - **🗣️ Qui a dit ça ?** — jeu d'ambiance (3 joueurs minimum). Chacun répond en secret à 1 à 4
   questions sur lui-même (« ton surnom quand tu étais petit »). Les réponses s'affichent ensuite une
   à une, **sans nom**, et tout le monde vote pour l'auteur (l'auteur ne vote pas, on ne vote pas pour
   soi). +100 par auteur bien deviné, l'auteur gagne +50 par joueur qui se trompe. Contenu :
   `server/content/quiadit/` (70 questions, dont un paquet « En famille »).
+  Variante **⭐ Célébrités** (dans les réglages, dès 1 joueur) : une citation ou une réplique culte
+  s'affiche avec **6 noms** (ou 4, au choix) ; chacun répond sur son téléphone, puis la TV révèle
+  l'auteur, la source et qui a répondu quoi. +100 si on trouve, + jusqu'à 50 de bonus de rapidité.
+  Contenu : `server/content/citations/` (115 citations : 71 « Citations célèbres » — littérature,
+  histoire, sciences, sport — et 44 « Répliques cultes » — cinéma, BD, séries), éditable dans `/admin`.
 - **🔥 Sondage Maison** — jeu d'ambiance (3 joueurs minimum). « Qui serait le premier à paniquer dans
   un film d'horreur ? » : chacun vote en secret pour un joueur (soi-même compris), puis les barres de
   votes montent à la TV. +100 à ceux qui ont voté comme la majorité (égalités : toutes les
@@ -224,8 +239,19 @@ le nombre de joueurs minimum et une **durée indicative** (champs `kind`, `desc`
 - **🚦 Vrai ou Faux Éclair** — quiz express (1 joueur minimum). Des affirmations à la chaîne, ~6 s
   pour répondre VRAI ou FAUX sur deux gros boutons, puis la réponse et une courte explication. Bonne
   réponse : 50 pts + jusqu'à 50 de bonus de rapidité ; erreur : −20 (jamais sous 0 sur ce jeu) ; les
-  séries de bonnes réponses s'affichent. Contenu : `server/content/eclair/` (54 affirmations) + en
-  option les ~190 « vrai ou faux » des packs du Quiz Duel (activé par défaut).
+  séries de bonnes réponses s'affichent. Contenu : `server/content/eclair/` (352 affirmations en
+  10 paquets : animaux, corps humain, géographie, histoire, sciences & espace, cuisine & quotidien,
+  sport & jeux, arts & culture, insolite, tout et n'importe quoi) + en option les ~190 « vrai ou
+  faux » des packs du Quiz Duel (activé par défaut), soit plus de 540 affirmations.
+- **🎩 So British !** — quiz d'anglais (1 joueur minimum). Une phrase en français s'affiche
+  (« J'ai 20 ans », « Il pleut des cordes »…) avec **quatre versions en anglais** : une seule est
+  juste, les autres sont des pièges classiques — faux amis (*actually*, *library*…), mot-à-mot
+  (*I have 20 years*), fautes de grammaire typiques. Chacun choisit sur son téléphone ; la TV
+  révèle la bonne version, qui a voté quoi et une explication. 100 pts + jusqu'à 50 de bonus de
+  rapidité, pas de pénalité. Réglages : nombre de phrases, temps, difficulté (comme À Vue de Nez).
+  Contenu : `server/content/english/` (145 phrases en 5 paquets : les bases, faux amis, expressions
+  imagées, en voyage, grammaire piège), éditable dans `/admin` (phrase, bonne version, 3 pièges,
+  explication, niveau).
 
 Podium animé + confettis à la fin de soirée. 2 à 10 joueurs selon les jeux choisis.
 
@@ -443,7 +469,30 @@ doit pouvoir créer des bases). `KEEP_TEST_DB=1` conserve la base après les tes
    manches et tous les autres réglages (auto/manuel, chronos, vote 👍/👎, mode équipe,
    thèmes par joueur, méthode de désignation) sont regroupés en blocs repliables, avec une
    recherche de paquets.
-4. **Étape 3 — Récapitulatif** : résumé de la soirée, puis le gros bouton de lancement.
+4. **Étape 3 — Récapitulatif** : résumé de la soirée, durée de la **🎬 présentation avant
+   chaque jeu** (aucune, 5, 8 — par défaut — ou 12 s), puis le gros bouton de lancement.
+5. **Avant chaque jeu**, la TV et les téléphones affichent le nom du jeu, son genre, sa règle
+   en une phrase et un compte à rebours (l'hôte peut le passer). Côté serveur : phase `INTRO`,
+   événement `game:intro`, rejoué aux joueurs qui se reconnectent ; `HV_INTRO_SECONDS` change la
+   durée par défaut (les tests la mettent à 0).
+
+### ⏱️ Minuteurs, tours de jeu et écrans de fin
+
+- **Minuteurs synchronisés** (`public/shared/hvtime.js`) : chaque écran se cale sur l'heure du
+  serveur (`GET /api/time`) ; les barres de temps se vident en continu (animation `transform`,
+  fluide même sur une box TV) et les chronos ronds dessinent un anneau qui se vide. Ils ne
+  repartent plus de zéro quand l'écran est redessiné (vote reçu, reconnexion…).
+- **Sur les téléphones**, tout jeu avec une échéance affiche une barre en haut de l'écran et les
+  secondes restantes (sauf si le jeu a déjà son propre chrono).
+- **À qui de jouer ?** Quand un seul joueur agit (capitaine de Pousse-Lettres, conteur, juge,
+  devineur, estimateur, joueur qui répond à La Cagnotte, tour de parole d'Undercover…), la TV
+  affiche un bandeau « 🎯 À *Prénom* de jouer » et le téléphone concerné « C'est à toi ! » (avec
+  une vibration), les autres « À *Prénom* de jouer ».
+- **Écrans de fin harmonisés** : même podium (ex aequo partagés) à la fin de chaque jeu, entre
+  deux jeux (« Classement général ») et en fin de soirée, suivi du même tableau de statistiques.
+- **Animations** : un écran réaffiché à l'identique ne rejoue plus ses animations d'entrée ; les
+  apparitions n'utilisent plus de flou animé (coûteux sur les TV) ; pas de flou d'arrière-plan en
+  mode `/tv`.
 
 ### 🎛️ Ambiance : bruitages et animations
 
@@ -586,16 +635,18 @@ fichiers à la main (ou scripter un import en masse), chaque jeu lit tous les fi
 |---|---|---|
 | Quiplash | `server/content/quiplash/` | `{ "name": "...", "prompts": ["...", ...] }` |
 | Undercover | `server/content/undercover/` | `{ "name": "...", "pairs": [["MotCivil","MotImposteur"], ...] }` |
-| À Vue de Nez | `server/content/estimation/` | `{ "name": "...", "icon": "📏", "questions": [{ "q": "...", "answer": 1665, "unit": "marches", "note": "..." }] }` |
+| À Vue de Nez | `server/content/estimation/` | `{ "name": "...", "icon": "📏", "questions": [{ "q": "...", "answer": 1665, "unit": "marches", "note": "...", "level": 2 }] }` (niveau 1 facile, 2 moyen, 3 difficile) |
+| So British ! | `server/content/english/` | `{ "name": "...", "icon": "🎩", "items": [{ "fr": "J'ai 20 ans.", "en": "I am 20 years old.", "traps": ["I have 20 years.", "...", "..."], "note": "...", "level": 1 }] }` |
 | Quatre à Quatre | `server/content/quatre/` | `{ "name": "...", "icon": "🔗", "puzzles": [{ "groups": [["Lien du groupe", "mot1", "mot2", "mot3", "mot4"], ... 4 groupes] }] }` (16 mots différents) |
 | Frise Express | `server/content/frise/` | `{ "name": "...", "icon": "📅", "events": [{ "label": "Prise de la Bastille", "year": 1789 }] }` (année négative avant J.-C. ; pas de date dans l'intitulé) |
 | Qui a dit ça ? | `server/content/quiadit/` | `{ "name": "...", "icon": "🗣️", "prompts": ["Ton surnom quand tu étais petit(e)", ...] }` |
+| Qui a dit ça ? · célébrités | `server/content/citations/` | `{ "name": "...", "icon": "⭐", "quotes": [{ "q": "Je pense, donc je suis.", "author": "René Descartes", "others": ["5 faux auteurs", "..."], "source": "Discours de la méthode (1637)." }] }` |
 | Sondage Maison | `server/content/sondage/` | `{ "name": "...", "icon": "🔥", "questions": ["Qui serait le meilleur espion ?", ...] }` |
 | Vrai ou Faux Éclair | `server/content/eclair/` | `{ "name": "...", "icon": "🚦", "statements": [{ "q": "...", "correct": true, "explication": "..." }] }` |
 | Pousse-Lettres | `server/content/pousselettres/` | `{ "name": "...", "icon": "🔤", "categories": ["Un fruit", "Un métier"] }` |
 | Faux-Semblant | `server/content/bluff/` | `{ "name": "...", "icon": "📖", "words": [["Mot", "Vraie définition", "Fausse 1", "Fausse 2", "Fausse 3"]] }` |
-| Quiz Duel (et La Cagnotte) | `server/content/quizduel/` | `{ "name": "...", "icon": "🎬", "questions": [{ "q": "...", "choices": ["a","b","c","d"], "correct": 0, "explication": "..." }] }` (aussi `{ "type": "vrai_faux", "q": "...", "correct": true }`) — **chaque fichier = un thème jouable**, 37 fournis ; `tests/test_quizduel_contenu.js` vérifie qu'ils sont bien formés |
-| Tête en l'air | `server/content/headsup/` | `{ "name": "...", "names": ["...", ...] }` |
+| Quiz Duel (et La Cagnotte) | `server/content/quizduel/` | `{ "name": "...", "icon": "🎬", "questions": [{ "q": "...", "choices": ["a","b","c","d"], "correct": 0, "explication": "..." }] }` (aussi `{ "type": "vrai_faux", "q": "...", "correct": true }`) — **chaque fichier = un thème jouable**, 41 fournis ; `tests/test_quizduel_contenu.js` vérifie qu'ils sont bien formés |
+| Tête en l'air | `server/content/headsup/` | `{ "name": "...", "names": ["...", ...] }` (3 paquets : célébrités, 📼 années 80-90, 📱 années 2000-2010 ; aussi jouables dans Time's Up) |
 | Time's Up | `server/content/timesup/` (+ les paquets `headsup/`) | `{ "name": "...", "cards": [{ "word": "Climatisation", "forbidden": ["refroidir", "ventiler"] }, ...] }` |
 | Dessine & Passe | `server/content/drawchain/` | `{ "name": "...", "words": ["...", ...] }` |
 | Conteur | *(aucun fichier requis — cartes procédurales)* | — |

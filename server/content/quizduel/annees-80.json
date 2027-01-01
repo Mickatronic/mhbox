@@ -1,0 +1,286 @@
+{
+  "name": "Années 80",
+  "icon": "📼",
+  "tags": [
+    "décennie",
+    "rétro"
+  ],
+  "questions": [
+    {
+      "q": "Quel casse-tête coloré, inventé par le Hongrois Ernő Rubik, a été le phénomène du début des années 80 ?",
+      "choices": [
+        "Le Rubik's Cube",
+        "Le Tamagotchi",
+        "Le Simon",
+        "Le yo-yo"
+      ],
+      "correct": 0,
+      "explication": "Inventé en 1974, il conquiert le monde à partir de 1980."
+    },
+    {
+      "q": "En quelle année François Mitterrand a-t-il été élu président de la République ?",
+      "choices": [
+        "1981",
+        "1974",
+        "1984",
+        "1988"
+      ],
+      "correct": 0,
+      "explication": "Élu le 10 mai 1981, réélu en 1988."
+    },
+    {
+      "q": "Quel album de Michael Jackson, sorti en 1982, est l'album le plus vendu de l'histoire ?",
+      "choices": [
+        "Thriller",
+        "Bad",
+        "Off the Wall",
+        "Dangerous"
+      ],
+      "correct": 0,
+      "explication": "Bad est sorti en 1987, Dangerous en 1991."
+    },
+    {
+      "q": "Quel film de Steven Spielberg (1982) raconte l'amitié d'un garçon et d'un extraterrestre ?",
+      "choices": [
+        "E.T. l'extra-terrestre",
+        "Les Goonies",
+        "Gremlins",
+        "Rencontres du troisième type"
+      ],
+      "correct": 0,
+      "explication": "Le doigt lumineux et le vélo devant la Lune sont devenus cultes."
+    },
+    {
+      "q": "Quel jeu d'arcade de 1980 met en scène une boule jaune qui avale des pac-gommes ?",
+      "choices": [
+        "Pac-Man",
+        "Space Invaders",
+        "Donkey Kong",
+        "Tetris"
+      ],
+      "correct": 0,
+      "explication": "Créé par Namco au Japon."
+    },
+    {
+      "q": "Quelle catastrophe nucléaire a eu lieu en avril 1986 en Ukraine, alors soviétique ?",
+      "choices": [
+        "Tchernobyl",
+        "Fukushima",
+        "Three Mile Island",
+        "Windscale"
+      ],
+      "correct": 0,
+      "explication": "Le réacteur n° 4 a explosé le 26 avril 1986."
+    },
+    {
+      "q": "Quel service français, consulté sur un petit terminal relié au téléphone, a connu son âge d'or dans les années 80 ?",
+      "choices": [
+        "Le Minitel",
+        "Le Bi-Bop",
+        "Internet",
+        "Le Tatoo"
+      ],
+      "correct": 0,
+      "explication": "Lancé au début des années 80, il a fermé en 2012."
+    },
+    {
+      "q": "Quel film de 1985 envoie Marty McFly dans le passé à bord d'une DeLorean ?",
+      "choices": [
+        "Retour vers le futur",
+        "Top Gun",
+        "SOS Fantômes",
+        "Les Goonies"
+      ],
+      "correct": 0,
+      "explication": "Il voyage de 1985 à 1955."
+    },
+    {
+      "q": "Quelle chanteuse, surnommée la « reine de la pop », a sorti l'album « Like a Virgin » en 1984 ?",
+      "choices": [
+        "Madonna",
+        "Cyndi Lauper",
+        "Whitney Houston",
+        "Kylie Minogue"
+      ],
+      "correct": 0,
+      "explication": "Un des albums les plus vendus de la décennie."
+    },
+    {
+      "q": "Quel jeu vidéo de blocs qui tombent, créé en URSS en 1984, a fait le succès de la Game Boy ?",
+      "choices": [
+        "Tetris",
+        "Arkanoid",
+        "Lemmings",
+        "Pac-Man"
+      ],
+      "correct": 0,
+      "explication": "Créé par Alexeï Pajitnov."
+    },
+    {
+      "q": "Quelle coupe de cheveux, courte devant et longue derrière, était très à la mode dans les années 80 ?",
+      "choices": [
+        "La coupe mulet",
+        "La coupe au bol",
+        "La crête iroquoise",
+        "La coupe afro"
+      ],
+      "correct": 0,
+      "explication": "Elle revient régulièrement à la mode… ou pas."
+    },
+    {
+      "q": "Quel film de 1986 avec Tom Cruise suit des pilotes de chasse de l'US Navy ?",
+      "choices": [
+        "Top Gun",
+        "Jours de tonnerre",
+        "Cocktail",
+        "Risky Business"
+      ],
+      "correct": 0,
+      "explication": "Une suite est sortie en 2022."
+    },
+    {
+      "q": "Quelle série américaine (1982-1986) met en scène Michael Knight et sa voiture parlante, KITT ?",
+      "choices": [
+        "K 2000",
+        "Supercopter",
+        "L'Agence tous risques",
+        "MacGyver"
+      ],
+      "correct": 0,
+      "explication": "David Hasselhoff y tient le rôle principal.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle chaîne de télévision française, lancée en 1984, a été la première chaîne privée payante ?",
+      "choices": [
+        "Canal+",
+        "La Cinq",
+        "M6",
+        "TF1"
+      ],
+      "correct": 0,
+      "explication": "La Cinq est née en 1986, M6 en 1987 ; TF1 est privatisée en 1987.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle navette spatiale américaine a explosé peu après son décollage en janvier 1986 ?",
+      "choices": [
+        "Challenger",
+        "Columbia",
+        "Discovery",
+        "Atlantis"
+      ],
+      "correct": 0,
+      "explication": "Columbia s'est désintégrée plus tard, en 2003.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle émission pour enfants, présentée par Dorothée, a été lancée sur TF1 en 1987 ?",
+      "choices": [
+        "Le Club Dorothée",
+        "Récré A2",
+        "L'Île aux enfants",
+        "Les Minikeums"
+      ],
+      "correct": 0,
+      "explication": "Avant cela, Dorothée animait Récré A2 sur Antenne 2.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel grand concert caritatif a eu lieu le même jour à Londres et à Philadelphie, en juillet 1985 ?",
+      "choices": [
+        "Live Aid",
+        "Woodstock",
+        "Band Aid",
+        "Farm Aid"
+      ],
+      "correct": 0,
+      "explication": "Band Aid est le nom du disque enregistré fin 1984 pour la même cause.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel ordinateur d'Apple, lancé en 1984 avec une célèbre publicité, a popularisé la souris et les icônes ?",
+      "choices": [
+        "Le Macintosh",
+        "L'Apple II",
+        "L'iMac",
+        "Le Newton"
+      ],
+      "correct": 0,
+      "explication": "L'iMac n'arrive qu'en 1998.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel joueur français a remporté Roland-Garros en 1983 ?",
+      "choices": [
+        "Yannick Noah",
+        "Henri Leconte",
+        "Guy Forget",
+        "Cédric Pioline"
+      ],
+      "correct": 0,
+      "explication": "Il bat le Suédois Mats Wilander en finale.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelles créatures ne doivent ni être mouillées, ni être nourries après minuit, dans un film de 1984 ?",
+      "choices": [
+        "Les Gremlins",
+        "Les Critters",
+        "Les Goonies",
+        "Les Ewoks"
+      ],
+      "correct": 0,
+      "explication": "Produit par Steven Spielberg, réalisé par Joe Dante.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle marque japonaise a lancé le Walkman, le baladeur star des années 80 ?",
+      "choices": [
+        "Sony",
+        "Panasonic",
+        "Toshiba",
+        "Philips"
+      ],
+      "correct": 0,
+      "explication": "Le premier modèle est sorti en 1979.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle console de Nintendo s'appelait « Famicom » au Japon, à sa sortie en 1983 ?",
+      "choices": [
+        "La NES",
+        "La Game Boy",
+        "La Super Nintendo",
+        "La Master System"
+      ],
+      "correct": 0,
+      "explication": "La Master System est la console concurrente de Sega.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "En quelle année le bicentenaire de la Révolution française a-t-il été célébré ?",
+      "choices": [
+        "1989",
+        "1988",
+        "1979",
+        "1990"
+      ],
+      "correct": 0,
+      "explication": "Deux cents ans après la prise de la Bastille de 1789.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel groupe de Freddie Mercury a donné une prestation restée légendaire au Live Aid de 1985 ?",
+      "choices": [
+        "Queen",
+        "The Police",
+        "Duran Duran",
+        "U2"
+      ],
+      "correct": 0,
+      "explication": "Une vingtaine de minutes souvent citées parmi les plus grands moments du rock en direct.",
+      "niveau": "difficile"
+    }
+  ]
+}

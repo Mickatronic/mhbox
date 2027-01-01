@@ -1,0 +1,263 @@
+{
+  "name": "En voyage",
+  "icon": "✈️",
+  "tags": [
+    "facile",
+    "voyage"
+  ],
+  "items": [
+    {
+      "fr": "Où sont les toilettes ?",
+      "en": "Where is the restroom?",
+      "traps": [
+        "Where are the toilets of you?",
+        "Where is the WC room?",
+        "Where are the waters?"
+      ],
+      "note": "Restroom (US), toilets ou loo (UK).",
+      "level": 1
+    },
+    {
+      "fr": "L'addition, s'il vous plaît.",
+      "en": "Can I have the bill, please?",
+      "traps": [
+        "The addition, please.",
+        "The note, please.",
+        "Can I have the addition, please?"
+      ],
+      "note": "Bill (UK) ou check (US).",
+      "level": 1
+    },
+    {
+      "fr": "Je voudrais réserver une table pour deux.",
+      "en": "I'd like to book a table for two.",
+      "traps": [
+        "I would reserve a table for two.",
+        "I want to booking a table for two.",
+        "I'd like to reserve a table of two persons."
+      ],
+      "note": "To book (ou reserve) a table for two.",
+      "level": 1
+    },
+    {
+      "fr": "Le petit-déjeuner est compris ?",
+      "en": "Is breakfast included?",
+      "traps": [
+        "Is breakfast understood?",
+        "Is the little lunch included?",
+        "Is breakfast comprised?"
+      ],
+      "note": "Compris (inclus) = included ; understood = compris (intellectuellement).",
+      "level": 1
+    },
+    {
+      "fr": "Je suis perdu.",
+      "en": "I'm lost.",
+      "traps": [
+        "I'm losing.",
+        "I'm loose.",
+        "I have lost."
+      ],
+      "note": "Loose veut dire « lâche, desserré ».",
+      "level": 1
+    },
+    {
+      "fr": "Pouvez-vous parler plus lentement ?",
+      "en": "Could you speak more slowly?",
+      "traps": [
+        "Could you speak more slow?",
+        "Can you talk more slowlier?",
+        "Could you speak slowlier?"
+      ],
+      "note": "Slowly est un adverbe : more slowly.",
+      "level": 1
+    },
+    {
+      "fr": "Un aller-retour pour Londres, s'il vous plaît.",
+      "en": "A return ticket to London, please.",
+      "traps": [
+        "A go-back ticket to London, please.",
+        "A round ticket for London, please.",
+        "A go and return to London, please."
+      ],
+      "note": "Return (UK) ou round-trip (US).",
+      "level": 2
+    },
+    {
+      "fr": "Le train a du retard.",
+      "en": "The train is late.",
+      "traps": [
+        "The train has delay.",
+        "The train has late.",
+        "The train has retard."
+      ],
+      "note": "On peut dire aussi « The train is delayed ».",
+      "level": 1
+    },
+    {
+      "fr": "Je cherche la gare.",
+      "en": "I'm looking for the train station.",
+      "traps": [
+        "I'm searching the gare.",
+        "I'm looking the station.",
+        "I search for the train stop."
+      ],
+      "note": "To look for = chercher.",
+      "level": 1
+    },
+    {
+      "fr": "Est-ce que je peux payer par carte ?",
+      "en": "Can I pay by card?",
+      "traps": [
+        "Can I pay in card?",
+        "Can I pay on card?",
+        "Can I pay at card?"
+      ],
+      "note": "On dit pay by card, pay in cash.",
+      "level": 1
+    },
+    {
+      "fr": "Gardez la monnaie.",
+      "en": "Keep the change.",
+      "traps": [
+        "Keep the money.",
+        "Keep the coins.",
+        "Keep the rest."
+      ],
+      "note": "Change = la monnaie qu'on rend.",
+      "level": 2
+    },
+    {
+      "fr": "C'est à emporter.",
+      "en": "It's to take away.",
+      "traps": [
+        "It's to bring.",
+        "It's to carry out of.",
+        "It's for emport."
+      ],
+      "note": "To take away (UK), to go (US).",
+      "level": 2
+    },
+    {
+      "fr": "Je suis allergique aux arachides.",
+      "en": "I'm allergic to peanuts.",
+      "traps": [
+        "I'm allergic of peanuts.",
+        "I have allergy to arachids.",
+        "I'm allergical to peanuts."
+      ],
+      "note": "Allergic to ; arachide = peanut.",
+      "level": 2
+    },
+    {
+      "fr": "Je voudrais une chambre avec vue sur la mer.",
+      "en": "I'd like a room with a sea view.",
+      "traps": [
+        "I'd like a chamber with sight on the sea.",
+        "I would like a room with view on sea.",
+        "I'd like a bedroom looking the sea."
+      ],
+      "note": "Chamber est vieilli ou institutionnel.",
+      "level": 2
+    },
+    {
+      "fr": "Il y a un distributeur de billets près d'ici ?",
+      "en": "Is there an ATM near here?",
+      "traps": [
+        "Is there a ticket distributor near here?",
+        "Is there a bills distributor near?",
+        "Is there a cash dispenser of tickets?"
+      ],
+      "note": "ATM (US) ou cashpoint (UK).",
+      "level": 2
+    },
+    {
+      "fr": "Mon vol a été annulé.",
+      "en": "My flight has been cancelled.",
+      "traps": [
+        "My flight has been annulled.",
+        "My fly has been cancelled.",
+        "My flight is annuled."
+      ],
+      "note": "Un vol = a flight ; a fly = une mouche.",
+      "level": 2
+    },
+    {
+      "fr": "Je peux essayer cette chemise ?",
+      "en": "Can I try on this shirt?",
+      "traps": [
+        "Can I try this chemise?",
+        "Can I essay this shirt?",
+        "Can I test on this shirt?"
+      ],
+      "note": "To try on = essayer un vêtement.",
+      "level": 2
+    },
+    {
+      "fr": "Faites comme chez vous.",
+      "en": "Make yourself at home.",
+      "traps": [
+        "Do like at your home.",
+        "Make like at you.",
+        "Do as your house."
+      ],
+      "note": "Expression toute faite.",
+      "level": 2
+    },
+    {
+      "fr": "À vos souhaits !",
+      "en": "Bless you!",
+      "traps": [
+        "To your wishes!",
+        "Good wishes!",
+        "Health!"
+      ],
+      "note": "Après un éternuement.",
+      "level": 1
+    },
+    {
+      "fr": "Bon appétit !",
+      "en": "Enjoy your meal!",
+      "traps": [
+        "Good appetite!",
+        "Nice eating!",
+        "Have a good hunger!"
+      ],
+      "note": "Les anglophones disent aussi « bon appétit », emprunté au français.",
+      "level": 1
+    },
+    {
+      "fr": "Santé ! (en trinquant)",
+      "en": "Cheers!",
+      "traps": [
+        "Health!",
+        "Bless!",
+        "Good drink!"
+      ],
+      "note": "Cheers! sert aussi à dire merci en Grande-Bretagne.",
+      "level": 1
+    },
+    {
+      "fr": "Je suis enrhumé.",
+      "en": "I have a cold.",
+      "traps": [
+        "I am cold.",
+        "I'm enrhumed.",
+        "I have the cold."
+      ],
+      "note": "I'm cold = j'ai froid.",
+      "level": 1
+    },
+    {
+      "fr": "Bon week-end !",
+      "en": "Have a nice weekend!",
+      "traps": [
+        "Good weekend!",
+        "Make a good weekend!",
+        "Pass a good weekend!"
+      ],
+      "note": "On ne « passe » pas un week-end en anglais : on l'a (have).",
+      "level": 1
+    }
+  ]
+}

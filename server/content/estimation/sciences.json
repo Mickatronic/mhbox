@@ -9,193 +9,268 @@
     {
       "q": "Combien d'os compte le squelette d'un adulte ?",
       "answer": 206,
-      "unit": "os"
+      "unit": "os",
+      "level": 2
     },
     {
       "q": "Combien de dents a un adulte, dents de sagesse comprises ?",
       "answer": 32,
-      "unit": "dents"
+      "unit": "dents",
+      "level": 1
     },
     {
       "q": "Combien de litres de sang circulent dans le corps d'un adulte ?",
       "answer": 5,
       "unit": "litres",
-      "note": "Environ 5 litres."
+      "note": "Environ 5 litres.",
+      "level": 1
     },
     {
       "q": "Combien de chromosomes possède une cellule humaine ?",
       "answer": 46,
       "unit": "chromosomes",
-      "note": "23 paires."
+      "note": "23 paires.",
+      "level": 2
     },
     {
       "q": "Quelle est la distance moyenne entre la Terre et la Lune ?",
       "answer": 384400,
       "unit": "km",
-      "note": "Environ 384 400 km."
+      "note": "Environ 384 400 km.",
+      "level": 2
     },
     {
       "q": "Quelle est la distance moyenne entre la Terre et le Soleil, en millions de km ?",
       "answer": 150,
       "unit": "millions de km",
-      "note": "Environ 150 millions de km."
+      "note": "Environ 150 millions de km.",
+      "level": 2
     },
     {
       "q": "Quel est le diamètre de la Terre ?",
       "answer": 12742,
       "unit": "km",
-      "note": "Environ 12 742 km."
+      "note": "Environ 12 742 km.",
+      "level": 3
     },
     {
       "q": "Quelle est la circonférence de la Terre à l'équateur ?",
       "answer": 40075,
       "unit": "km",
-      "note": "Environ 40 075 km."
+      "note": "Environ 40 075 km.",
+      "level": 3
     },
     {
       "q": "Quelle est la vitesse de la lumière dans le vide ?",
       "answer": 299792,
       "unit": "km/s",
-      "note": "299 792 km par seconde."
+      "note": "299 792 km par seconde.",
+      "level": 3
     },
     {
       "q": "Quelle est la température à la surface du Soleil ?",
       "answer": 5500,
       "unit": "°C",
-      "note": "Environ 5 500 °C."
+      "note": "Environ 5 500 °C.",
+      "level": 3
     },
     {
       "q": "Combien de jours terrestres dure une année sur Mars ?",
       "answer": 687,
-      "unit": "jours"
+      "unit": "jours",
+      "level": 3
     },
     {
       "q": "Quel est l'âge de l'Univers, en milliards d'années ?",
       "answer": 13.8,
       "unit": "milliards d'années",
-      "note": "Environ 13,8 milliards d'années."
+      "note": "Environ 13,8 milliards d'années.",
+      "level": 3
     },
     {
       "q": "Quel est l'âge de la Terre, en milliards d'années ?",
       "answer": 4.5,
       "unit": "milliards d'années",
-      "note": "Environ 4,5 milliards d'années."
+      "note": "Environ 4,5 milliards d'années.",
+      "level": 2
     },
     {
       "q": "Quelle est la vitesse du son dans l'air (à 20 °C) ?",
       "answer": 343,
       "unit": "m/s",
-      "note": "Environ 343 mètres par seconde."
+      "note": "Environ 343 mètres par seconde.",
+      "level": 3
     },
     {
       "q": "À quelle température se situe le zéro absolu ?",
       "answer": -273.15,
       "unit": "°C",
-      "note": "−273,15 °C, soit 0 kelvin."
+      "note": "−273,15 °C, soit 0 kelvin.",
+      "level": 3
     },
     {
       "q": "Combien d'éléments compte le tableau périodique ?",
       "answer": 118,
-      "unit": "éléments"
+      "unit": "éléments",
+      "level": 3
     },
     {
       "q": "Quel est le numéro atomique de l'or ?",
       "answer": 79,
       "unit": "",
-      "note": "Symbole Au."
+      "note": "Symbole Au.",
+      "level": 3
     },
     {
       "q": "Combien de cœurs possède une pieuvre ?",
       "answer": 3,
-      "unit": "cœurs"
+      "unit": "cœurs",
+      "level": 2
     },
     {
       "q": "Combien de mois dure la gestation d'une éléphante ?",
       "answer": 22,
       "unit": "mois",
-      "note": "Environ 22 mois, record chez les mammifères terrestres."
+      "note": "Environ 22 mois, record chez les mammifères terrestres.",
+      "level": 3
     },
     {
       "q": "Quelle longueur peut atteindre une baleine bleue ?",
       "answer": 30,
       "unit": "mètres",
-      "note": "Jusqu'à environ 30 mètres : le plus grand animal connu."
+      "note": "Jusqu'à environ 30 mètres : le plus grand animal connu.",
+      "level": 2
     },
     {
       "q": "Quelle hauteur peut atteindre une girafe mâle adulte ?",
       "answer": 5.5,
       "unit": "mètres",
-      "note": "Jusqu'à environ 5,5 mètres."
+      "note": "Jusqu'à environ 5,5 mètres.",
+      "level": 3
     },
     {
       "q": "Quelle vitesse de pointe peut atteindre un guépard ?",
       "answer": 110,
       "unit": "km/h",
-      "note": "Environ 110 km/h, sur de courtes distances."
+      "note": "Environ 110 km/h, sur de courtes distances.",
+      "level": 2
     },
     {
       "q": "Combien de pattes a une araignée ?",
       "answer": 8,
-      "unit": "pattes"
+      "unit": "pattes",
+      "level": 1
     },
     {
       "q": "Quelle est la température normale du corps humain ?",
       "answer": 37,
       "unit": "°C",
-      "note": "Environ 37 °C."
+      "note": "Environ 37 °C.",
+      "level": 1
     },
     {
       "q": "Quelle part du corps d'un adulte est constituée d'eau ?",
       "answer": 60,
       "unit": "%",
-      "note": "Environ 60 %."
+      "note": "Environ 60 %.",
+      "level": 2
     },
     {
       "q": "Combien de planètes compte le système solaire ?",
       "answer": 8,
       "unit": "planètes",
-      "note": "Pluton est une planète naine depuis 2006."
+      "note": "Pluton est une planète naine depuis 2006.",
+      "level": 1
     },
     {
       "q": "Combien de lunes (satellites naturels) a Mars ?",
       "answer": 2,
       "unit": "lunes",
-      "note": "Phobos et Déimos."
+      "note": "Phobos et Déimos.",
+      "level": 2
     },
     {
       "q": "Combien de minutes la lumière du Soleil met-elle pour arriver sur Terre ?",
       "answer": 8,
       "unit": "minutes",
-      "note": "Environ 8 minutes et 20 secondes."
+      "note": "Environ 8 minutes et 20 secondes.",
+      "level": 2
     },
     {
       "q": "Quelle est la profondeur de la fosse des Mariannes, point le plus profond des océans ?",
       "answer": 11000,
       "unit": "mètres",
-      "note": "Environ 11 000 mètres."
+      "note": "Environ 11 000 mètres.",
+      "level": 3
     },
     {
       "q": "Combien de temps faut-il à la Lune pour faire le tour de la Terre ?",
       "answer": 27,
       "unit": "jours",
-      "note": "Environ 27,3 jours."
+      "note": "Environ 27,3 jours.",
+      "level": 3
     },
     {
       "q": "Quelle est la vitesse de rotation de la Terre à l'équateur ?",
       "answer": 1670,
       "unit": "km/h",
-      "note": "Environ 1 670 km/h."
+      "note": "Environ 1 670 km/h.",
+      "level": 3
     },
     {
       "q": "Combien de pattes a un insecte ?",
       "answer": 6,
-      "unit": "pattes"
+      "unit": "pattes",
+      "level": 1
     },
     {
       "q": "Combien d'yeux a une abeille ?",
       "answer": 5,
       "unit": "yeux",
-      "note": "Deux gros yeux composés et trois petits yeux simples (ocelles)."
+      "note": "Deux gros yeux composés et trois petits yeux simples (ocelles).",
+      "level": 3
+    },
+    {
+      "q": "Combien pèse un éléphant d'Afrique mâle adulte, environ ?",
+      "answer": 6000,
+      "unit": "kg",
+      "note": "Les plus gros dépassent les 6 tonnes.",
+      "level": 2
+    },
+    {
+      "q": "À quelle vitesse la Terre tourne-t-elle autour du Soleil, environ ?",
+      "answer": 107000,
+      "unit": "km/h",
+      "note": "Environ 30 km par seconde.",
+      "level": 3
+    },
+    {
+      "q": "Combien de neurones contient le cerveau humain, en milliards ?",
+      "answer": 86,
+      "unit": "milliards",
+      "note": "Selon les estimations les plus utilisées aujourd'hui.",
+      "level": 3
+    },
+    {
+      "q": "Combien de pattes a un crabe, pinces comprises ?",
+      "answer": 10,
+      "unit": "pattes",
+      "note": "C'est un décapode : « dix pieds ».",
+      "level": 2
+    },
+    {
+      "q": "Combien de muscles compte le corps humain, environ ?",
+      "answer": 600,
+      "unit": "muscles",
+      "note": "Plus de 600 selon la façon de les compter.",
+      "level": 3
+    },
+    {
+      "q": "Combien de jours vit une abeille ouvrière en été, environ ?",
+      "answer": 40,
+      "unit": "jours",
+      "note": "Environ 5 à 6 semaines ; celles nées en automne vivent plusieurs mois.",
+      "level": 3
     }
   ]
 }

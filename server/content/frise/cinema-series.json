@@ -1,0 +1,186 @@
+{
+  "name": "Cinéma & séries",
+  "icon": "🎥",
+  "tags": [
+    "cinéma",
+    "séries"
+  ],
+  "events": [
+    {
+      "label": "Sortie du Voyage dans la Lune de Georges Méliès",
+      "year": 1902
+    },
+    {
+      "label": "Sortie de Metropolis de Fritz Lang",
+      "year": 1927
+    },
+    {
+      "label": "Autant en emporte le vent au cinéma",
+      "year": 1939
+    },
+    {
+      "label": "Citizen Kane d'Orson Welles au cinéma",
+      "year": 1941
+    },
+    {
+      "label": "Casablanca au cinéma",
+      "year": 1942
+    },
+    {
+      "label": "Première édition du Festival de Cannes",
+      "year": 1946
+    },
+    {
+      "label": "Les Vacances de M. Hulot de Jacques Tati",
+      "year": 1953
+    },
+    {
+      "label": "Brigitte Bardot dans Et Dieu… créa la femme",
+      "year": 1956
+    },
+    {
+      "label": "Psychose d'Alfred Hitchcock au cinéma",
+      "year": 1960
+    },
+    {
+      "label": "Les Tontons flingueurs au cinéma",
+      "year": 1963
+    },
+    {
+      "label": "La Grande Vadrouille au cinéma",
+      "year": 1966
+    },
+    {
+      "label": "L'Odyssée de l'espace de Stanley Kubrick au cinéma",
+      "year": 1968
+    },
+    {
+      "label": "Le Parrain au cinéma",
+      "year": 1972
+    },
+    {
+      "label": "Les Dents de la mer au cinéma",
+      "year": 1975
+    },
+    {
+      "label": "Début de la série Dallas",
+      "year": 1978
+    },
+    {
+      "label": "Les Bronzés font du ski au cinéma",
+      "year": 1979
+    },
+    {
+      "label": "E.T. l'extra-terrestre au cinéma",
+      "year": 1982
+    },
+    {
+      "label": "Retour vers le futur au cinéma",
+      "year": 1985
+    },
+    {
+      "label": "Le Grand Bleu de Luc Besson",
+      "year": 1988
+    },
+    {
+      "label": "Début de la série Twin Peaks",
+      "year": 1990
+    },
+    {
+      "label": "Les Visiteurs au cinéma",
+      "year": 1993
+    },
+    {
+      "label": "Le Roi lion de Disney au cinéma",
+      "year": 1994
+    },
+    {
+      "label": "La Haine de Mathieu Kassovitz",
+      "year": 1995
+    },
+    {
+      "label": "Création de Netflix, alors loueur de DVD par courrier",
+      "year": 1997
+    },
+    {
+      "label": "Le Dîner de cons au cinéma",
+      "year": 1998
+    },
+    {
+      "label": "Matrix au cinéma",
+      "year": 1999
+    },
+    {
+      "label": "Gladiator de Ridley Scott au cinéma",
+      "year": 2000
+    },
+    {
+      "label": "Le Fabuleux Destin d'Amélie Poulain au cinéma",
+      "year": 2001
+    },
+    {
+      "label": "Astérix et Obélix : Mission Cléopâtre au cinéma",
+      "year": 2002
+    },
+    {
+      "label": "Début de la série Lost",
+      "year": 2004
+    },
+    {
+      "label": "Début de la série Kaamelott",
+      "year": 2005
+    },
+    {
+      "label": "Bienvenue chez les Ch'tis au cinéma",
+      "year": 2008
+    },
+    {
+      "label": "Inception de Christopher Nolan au cinéma",
+      "year": 2010
+    },
+    {
+      "label": "Intouchables au cinéma",
+      "year": 2011
+    },
+    {
+      "label": "The Artist remporte l'Oscar du meilleur film",
+      "year": 2012
+    },
+    {
+      "label": "Arrivée de Netflix en France",
+      "year": 2014
+    },
+    {
+      "label": "Début de la série Stranger Things",
+      "year": 2016
+    },
+    {
+      "label": "Début de la série La Casa de papel",
+      "year": 2017
+    },
+    {
+      "label": "Avengers : Endgame au cinéma",
+      "year": 2019
+    },
+    {
+      "label": "Parasite remporte l'Oscar du meilleur film",
+      "year": 2020
+    },
+    {
+      "label": "Barbie et Oppenheimer sortent le même jour",
+      "year": 2023
+    },
+    {
+      "label": "Début de la série Breaking Bad",
+      "year": 2008
+    },
+    {
+      "label": "Début de la série X-Files",
+      "year": 1993
+    },
+    {
+      "label": "Début de la série Les Soprano",
+      "year": 1999
+    }
+  ]
+}

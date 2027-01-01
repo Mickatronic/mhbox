@@ -1,0 +1,159 @@
+{
+  "name": "Sport & jeux",
+  "icon": "🏅",
+  "tags": [
+    "tout public"
+  ],
+  "statements": [
+    {
+      "q": "Tous les terrains de football ont exactement la même taille.",
+      "correct": false,
+      "explication": "Les règles autorisent une fourchette de longueurs et de largeurs."
+    },
+    {
+      "q": "Au tennis, après 30 vient 40.",
+      "correct": true,
+      "explication": "Le décompte est 15, 30, 40, puis jeu."
+    },
+    {
+      "q": "Le Tour de France se termine traditionnellement sur les Champs-Élysées.",
+      "correct": true,
+      "explication": "Depuis 1975, à quelques exceptions près."
+    },
+    {
+      "q": "Au rugby à XV, chaque équipe a 15 joueurs sur le terrain.",
+      "correct": true,
+      "explication": "D'où son nom."
+    },
+    {
+      "q": "Au basket, un panier marqué derrière la ligne lointaine vaut 3 points.",
+      "correct": true,
+      "explication": "La ligne à 3 points."
+    },
+    {
+      "q": "On a déjà joué au golf sur la Lune.",
+      "correct": true,
+      "explication": "L'astronaute Alan Shepard a frappé deux balles en 1971."
+    },
+    {
+      "q": "Les Jeux olympiques d'hiver et d'été ont lieu la même année.",
+      "correct": false,
+      "explication": "Depuis 1994, ils alternent tous les deux ans."
+    },
+    {
+      "q": "Au judo, la ceinture noire est la plus haute possible.",
+      "correct": false,
+      "explication": "Il existe des grades supérieurs, avec des ceintures rouge et blanc puis rouges."
+    },
+    {
+      "q": "Le volley-ball a été inventé avant le basket-ball.",
+      "correct": false,
+      "explication": "Le basket date de 1891, le volley de 1895."
+    },
+    {
+      "q": "Le Monopoly s'inspire d'un jeu créé pour critiquer les propriétaires.",
+      "correct": true,
+      "explication": "The Landlord's Game, inventé par Elizabeth Magie en 1904."
+    },
+    {
+      "q": "Une partie d'échecs peut se terminer après seulement deux coups de chaque joueur.",
+      "correct": true,
+      "explication": "C'est le « mat du sot »."
+    },
+    {
+      "q": "Le Rubik's Cube a été inventé par un Hongrois.",
+      "correct": true,
+      "explication": "Ernő Rubik, en 1974."
+    },
+    {
+      "q": "Au hockey sur glace, on joue avec une balle.",
+      "correct": false,
+      "explication": "On joue avec un palet (ou rondelle)."
+    },
+    {
+      "q": "Sur un dé classique, la somme de deux faces opposées fait toujours 7.",
+      "correct": true,
+      "explication": "1 et 6, 2 et 5, 3 et 4."
+    },
+    {
+      "q": "Un jeu de cartes classique compte 52 cartes, sans les jokers.",
+      "correct": true,
+      "explication": "4 couleurs de 13 cartes."
+    },
+    {
+      "q": "Le nageur Michael Phelps est l'athlète le plus médaillé de l'histoire des Jeux olympiques.",
+      "correct": true,
+      "explication": "28 médailles, dont 23 en or."
+    },
+    {
+      "q": "La Coupe du monde de football a lieu tous les deux ans.",
+      "correct": false,
+      "explication": "Elle a lieu tous les quatre ans."
+    },
+    {
+      "q": "Le Tour de France est déjà parti de l'étranger.",
+      "correct": true,
+      "explication": "Des grands départs ont eu lieu dans de nombreux pays, comme les Pays-Bas ou le Danemark."
+    },
+    {
+      "q": "Roland-Garros se joue sur gazon.",
+      "correct": false,
+      "explication": "Sur terre battue ; c'est Wimbledon qui se joue sur gazon."
+    },
+    {
+      "q": "Mario s'est d'abord appelé Jumpman.",
+      "correct": true,
+      "explication": "Dans le jeu Donkey Kong, en 1981."
+    },
+    {
+      "q": "Pac-Man s'appelait Puck-Man à sa sortie au Japon.",
+      "correct": true,
+      "explication": "Le nom a été changé pour sa sortie aux États-Unis."
+    },
+    {
+      "q": "Tetris a été créé en Union soviétique.",
+      "correct": true,
+      "explication": "Par Alexeï Pajitnov, en 1984."
+    },
+    {
+      "q": "Le Scrabble a été inventé par un architecte américain.",
+      "correct": true,
+      "explication": "Alfred Mosher Butts, dans les années 1930."
+    },
+    {
+      "q": "Au badminton, on joue avec une balle.",
+      "correct": false,
+      "explication": "On joue avec un volant."
+    },
+    {
+      "q": "Le marathon est une épreuve olympique depuis les premiers Jeux modernes.",
+      "correct": true,
+      "explication": "Depuis Athènes 1896."
+    },
+    {
+      "q": "Une équipe de handball compte 11 joueurs sur le terrain.",
+      "correct": false,
+      "explication": "7 joueurs, dont le gardien."
+    },
+    {
+      "q": "Au football, le gardien peut prendre à la main une passe en retrait faite volontairement du pied par un coéquipier.",
+      "correct": false,
+      "explication": "C'est interdit depuis 1992 et sanctionné d'un coup franc indirect."
+    },
+    {
+      "q": "Le surf est devenu un sport olympique en 2021.",
+      "correct": true,
+      "explication": "Aux Jeux de Tokyo."
+    },
+    {
+      "q": "Le cochonnet, à la pétanque, s'appelle aussi le « but ».",
+      "correct": true,
+      "explication": "On dit aussi « le petit »."
+    },
+    {
+      "q": "Le sudoku a été inventé au Japon.",
+      "correct": false,
+      "explication": "Sa forme moderne vient des États-Unis (1979) ; le Japon l'a popularisé et lui a donné son nom."
+    }
+  ]
+}

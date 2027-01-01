@@ -1,0 +1,164 @@
+{
+  "name": "Corps humain",
+  "icon": "🫀",
+  "tags": [
+    "tout public"
+  ],
+  "statements": [
+    {
+      "q": "Le cœur humain bat environ 100 000 fois par jour.",
+      "correct": true,
+      "explication": "Soit environ 70 battements par minute."
+    },
+    {
+      "q": "L'os le plus long du corps humain est le fémur.",
+      "correct": true,
+      "explication": "Il représente environ un quart de la taille d'une personne."
+    },
+    {
+      "q": "Le plus petit os du corps humain se trouve dans l'oreille.",
+      "correct": true,
+      "explication": "C'est l'étrier, qui mesure environ 3 mm."
+    },
+    {
+      "q": "Le foie peut se régénérer en partie.",
+      "correct": true,
+      "explication": "On peut en donner une partie : elle repousse chez le donneur comme chez le receveur."
+    },
+    {
+      "q": "Le corps humain contient assez de fer pour fabriquer un petit clou.",
+      "correct": true,
+      "explication": "Environ 3 à 4 grammes."
+    },
+    {
+      "q": "Les vrais jumeaux ont les mêmes empreintes digitales.",
+      "correct": false,
+      "explication": "Elles se forment aussi selon les conditions dans l'utérus : elles diffèrent."
+    },
+    {
+      "q": "La langue a des zones réservées à chaque saveur : sucré au bout, amer au fond.",
+      "correct": false,
+      "explication": "C'est un mythe : toutes les zones de la langue perçoivent toutes les saveurs."
+    },
+    {
+      "q": "Un adulte a 32 dents, dents de sagesse comprises.",
+      "correct": true,
+      "explication": "Les enfants ont 20 dents de lait."
+    },
+    {
+      "q": "Un adulte a environ 5 litres de sang.",
+      "correct": true,
+      "explication": "Environ 7 % du poids du corps."
+    },
+    {
+      "q": "Les cheveux poussent d'environ 1 cm par mois.",
+      "correct": true,
+      "explication": "Un peu plus vite en été, selon certaines études."
+    },
+    {
+      "q": "Les bébés naissent avec des rotules en os.",
+      "correct": false,
+      "explication": "Leurs rotules sont d'abord en cartilage et s'ossifient vers 3 à 5 ans."
+    },
+    {
+      "q": "L'appendice ne sert absolument à rien.",
+      "correct": false,
+      "explication": "Il jouerait un rôle dans l'immunité et la flore intestinale."
+    },
+    {
+      "q": "Les yeux bleus contiennent un pigment bleu.",
+      "correct": false,
+      "explication": "Ils ont peu de mélanine : le bleu vient de la façon dont la lumière est diffusée."
+    },
+    {
+      "q": "La peau est le plus grand organe du corps.",
+      "correct": true,
+      "explication": "Environ 2 m² chez un adulte."
+    },
+    {
+      "q": "Il est impossible d'éternuer les yeux ouverts.",
+      "correct": false,
+      "explication": "C'est un réflexe très fort de les fermer, mais ce n'est pas impossible."
+    },
+    {
+      "q": "Faire craquer ses doigts provoque de l'arthrose.",
+      "correct": false,
+      "explication": "Les études n'ont pas trouvé de lien ; le bruit vient de bulles de gaz dans l'articulation."
+    },
+    {
+      "q": "Chez l'humain, les globules rouges n'ont pas de noyau.",
+      "correct": true,
+      "explication": "Cela leur laisse plus de place pour transporter l'oxygène."
+    },
+    {
+      "q": "Le cœur est situé tout à gauche de la poitrine.",
+      "correct": false,
+      "explication": "Il est au centre, légèrement décalé vers la gauche."
+    },
+    {
+      "q": "Manger des carottes permet de voir dans le noir.",
+      "correct": false,
+      "explication": "Une rumeur lancée pendant la Seconde Guerre mondiale pour cacher l'usage du radar."
+    },
+    {
+      "q": "Le sang doit sa couleur rouge au fer qu'il contient.",
+      "correct": true,
+      "explication": "Le fer de l'hémoglobine fixe l'oxygène et donne la couleur rouge."
+    },
+    {
+      "q": "On est un peu plus grand le matin que le soir.",
+      "correct": true,
+      "explication": "Les disques entre les vertèbres se tassent pendant la journée."
+    },
+    {
+      "q": "Nos deux poumons ont exactement la même taille.",
+      "correct": false,
+      "explication": "Le gauche est plus petit, pour laisser de la place au cœur."
+    },
+    {
+      "q": "La peau fabrique de la vitamine D grâce au soleil.",
+      "correct": true,
+      "explication": "Les UVB déclenchent sa production."
+    },
+    {
+      "q": "On passe environ un tiers de sa vie à dormir.",
+      "correct": true,
+      "explication": "Soit environ 25 ans pour une vie de 75 ans."
+    },
+    {
+      "q": "Le squelette d'un nouveau-né compte environ 300 os.",
+      "correct": true,
+      "explication": "Certains fusionnent en grandissant pour arriver à 206."
+    },
+    {
+      "q": "L'humain a à peu près autant de follicules pileux par cm² qu'un chimpanzé.",
+      "correct": true,
+      "explication": "Mais nos poils sont beaucoup plus fins et courts."
+    },
+    {
+      "q": "On peut survivre plus longtemps sans manger que sans boire.",
+      "correct": true,
+      "explication": "Quelques jours sans eau, plusieurs semaines sans nourriture."
+    },
+    {
+      "q": "Les cheveux et les ongles sont faits de la même protéine.",
+      "correct": true,
+      "explication": "La kératine."
+    },
+    {
+      "q": "Le muscle le plus gros du corps est le grand fessier.",
+      "correct": true,
+      "explication": "C'est le plus volumineux du corps humain."
+    },
+    {
+      "q": "Le corps humain est composé à environ 60 % d'eau.",
+      "correct": true,
+      "explication": "Un peu plus chez les bébés."
+    },
+    {
+      "q": "On ne peut pas avaler la tête en bas.",
+      "correct": false,
+      "explication": "La déglutition fonctionne grâce aux muscles, même la tête en bas."
+    }
+  ]
+}

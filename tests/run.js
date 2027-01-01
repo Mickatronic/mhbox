@@ -18,7 +18,7 @@ const PORT = 3000; // les tests visent http://localhost:3000 (tests/helpers.js)
 const ALL_TESTS = [
   'test_seance', 'test_quiplash_v3', 'test_quiplash_timer', 'test_end_party', 'test_undercover',
   'test_others', 'test_timesup', 'test_timesup_single', 'test_timesup_forbidden', 'test_timesup_local',
-  'test_blancmanger', 'test_quizduel_v2', 'test_quizduel_teams', 'test_quizduel_types', 'test_quizduel_contenu', 'test_cagnotte', 'test_bluff', 'test_pousselettres', 'test_estimation', 'test_quatre', 'test_frise', 'test_quiadit', 'test_sondage', 'test_eclair', 'test_tv', 'test_quorio', 'test_duel', 'test_progress', 'test_contenu', 'test_epreuve', 'test_reconnect', 'test_resync_midgame',
+  'test_blancmanger', 'test_quizduel_v2', 'test_quizduel_teams', 'test_quizduel_types', 'test_quizduel_contenu', 'test_cagnotte', 'test_bluff', 'test_pousselettres', 'test_estimation', 'test_estimation_niveaux', 'test_quatre', 'test_frise', 'test_quiadit', 'test_quiadit_celebre', 'test_sondage', 'test_eclair', 'test_english', 'test_intro', 'test_tv', 'test_quorio', 'test_duel', 'test_progress', 'test_contenu', 'test_epreuve', 'test_reconnect', 'test_resync_midgame',
 ];
 
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -63,7 +63,7 @@ async function main() {
   console.log(`🗄️  Base de test : ${dbName}`);
 
   // Environnement du serveur : valeurs par défaut attendues par les tests (mots de passe changeme123).
-  const env = { ...process.env, DATABASE_URL: testUrl.toString(), PORT: String(PORT), NODE_ENV: 'test',
+  const env = { ...process.env, DATABASE_URL: testUrl.toString(), PORT: String(PORT), NODE_ENV: 'test', HV_INTRO_SECONDS: '0',
     // Duel Quorio accéléré pour les tests (attente d'adversaire, écran VS, correction, robot).
     DUEL_MATCH_WAIT_MS: '1500', DUEL_INTRO_MS: '150', DUEL_REVEAL_MS: '150', DUEL_BOT_MAX_MS: '200' };
   for (const k of ['HOST_PASSWORD', 'ADMIN_PASSWORD', 'SESSION_SECRET', 'PGPASSWORD']) delete env[k];

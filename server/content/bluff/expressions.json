@@ -1,0 +1,290 @@
+{
+  "name": "Expressions françaises",
+  "icon": "💬",
+  "tags": [
+    "facile",
+    "expressions"
+  ],
+  "words": [
+    [
+      "Sucrer les fraises",
+      "Avoir les mains qui tremblent, souvent à cause de l'âge.",
+      "Flatter quelqu'un pour obtenir une faveur.",
+      "Rendre une mauvaise nouvelle plus douce.",
+      "Dépenser son argent dans des futilités."
+    ],
+    [
+      "Peigner la girafe",
+      "Faire un travail inutile, ou ne rien faire du tout.",
+      "Se donner beaucoup de mal pour paraître élégant.",
+      "Tenter quelque chose d'impossible.",
+      "Dire des compliments exagérés."
+    ],
+    [
+      "Courir sur le haricot",
+      "Agacer, énerver quelqu'un.",
+      "Se dépêcher pour rien.",
+      "Faire des économies sur la nourriture.",
+      "Tenter sa chance sans réfléchir."
+    ],
+    [
+      "Se mettre martel en tête",
+      "Se faire beaucoup de souci.",
+      "Prendre une décision ferme et définitive.",
+      "Avoir une migraine terrible.",
+      "S'obstiner sans écouter personne."
+    ],
+    [
+      "Faire le pied de grue",
+      "Attendre longtemps debout.",
+      "Rester en équilibre sur une jambe pour se faire remarquer.",
+      "Marcher d'un pas très élégant.",
+      "Surveiller quelqu'un en cachette."
+    ],
+    [
+      "Avoir maille à partir",
+      "Avoir un différend, une dispute avec quelqu'un.",
+      "Être sur le point de partir en voyage.",
+      "Avoir des dettes à rembourser.",
+      "Avoir un vêtement déchiré."
+    ],
+    [
+      "Battre la campagne",
+      "Divaguer, dire des choses incohérentes.",
+      "Faire du porte-à-porte pour une élection.",
+      "Partir se reposer à la campagne.",
+      "Chercher quelqu'un partout."
+    ],
+    [
+      "Tirer le diable par la queue",
+      "Avoir très peu d'argent, avoir du mal à vivre.",
+      "Prendre de très gros risques.",
+      "Provoquer une dispute exprès.",
+      "Raconter des histoires qui font peur."
+    ],
+    [
+      "Être chocolat",
+      "Être privé de ce qu'on espérait, se faire avoir.",
+      "Être très gourmand.",
+      "Avoir le teint bronzé après les vacances.",
+      "Être d'une grande gentillesse."
+    ],
+    [
+      "Payer en monnaie de singe",
+      "Ne pas payer, se moquer de la personne au lieu de la payer.",
+      "Payer avec des pièces étrangères.",
+      "Payer beaucoup trop cher.",
+      "Payer en plusieurs fois."
+    ],
+    [
+      "Mener une vie de bâton de chaise",
+      "Avoir une vie agitée et déréglée.",
+      "Mener une vie très ennuyeuse.",
+      "Vivre en servant les autres.",
+      "Avoir une vie solitaire."
+    ],
+    [
+      "Faire chou blanc",
+      "Échouer, ne rien obtenir.",
+      "Préparer un repas sans viande.",
+      "Avoir très peur.",
+      "Gagner sans effort."
+    ],
+    [
+      "Prendre la poudre d'escampette",
+      "S'enfuir rapidement.",
+      "Se maquiller avant de sortir.",
+      "Prendre un médicament contre la fatigue.",
+      "Se fâcher pour un rien."
+    ],
+    [
+      "Tenir la chandelle",
+      "Être le témoin gênant d'un tête-à-tête amoureux.",
+      "Veiller toute la nuit sur un malade.",
+      "Garder un secret très longtemps.",
+      "Être le seul à travailler pendant que les autres se reposent."
+    ],
+    [
+      "Être fleur bleue",
+      "Être très sentimental, romantique.",
+      "Être naïf en affaires.",
+      "Avoir froid tout le temps.",
+      "Être timide en public."
+    ],
+    [
+      "Pédaler dans la semoule",
+      "S'agiter sans obtenir de résultat.",
+      "Faire du sport après un gros repas.",
+      "Avancer très vite sans réfléchir.",
+      "Se tromper de chemin."
+    ],
+    [
+      "Avoir une araignée au plafond",
+      "Être un peu fou, avoir des idées bizarres.",
+      "Avoir une maison mal entretenue.",
+      "Avoir une idée fixe.",
+      "Être très superstitieux."
+    ],
+    [
+      "Tailler une bavette",
+      "Bavarder.",
+      "Manger un bon steak.",
+      "Couper la parole à quelqu'un.",
+      "Se disputer pour des broutilles."
+    ],
+    [
+      "Être soupe au lait",
+      "S'emporter facilement, mais se calmer vite.",
+      "Être d'une grande douceur.",
+      "Être difficile en cuisine.",
+      "Être toujours malade."
+    ],
+    [
+      "Casser du sucre sur le dos de quelqu'un",
+      "Dire du mal de quelqu'un en son absence.",
+      "Faire des compliments exagérés à quelqu'un.",
+      "Faire porter la faute à quelqu'un.",
+      "Faire une farce à quelqu'un."
+    ],
+    [
+      "Sauter du coq à l'âne",
+      "Passer brusquement d'un sujet à un autre.",
+      "Changer souvent de travail.",
+      "Être très indécis.",
+      "Raconter des histoires invraisemblables."
+    ],
+    [
+      "Faire des gorges chaudes",
+      "Se moquer ouvertement de quelque chose.",
+      "Avoir mal à la gorge.",
+      "Chanter très fort.",
+      "Boire une boisson trop chaude."
+    ],
+    [
+      "Être collet monté",
+      "Être très guindé, attaché aux convenances.",
+      "Être toujours en colère.",
+      "Être habillé à la dernière mode.",
+      "Être prétentieux et vantard."
+    ],
+    [
+      "Avoir la moutarde qui monte au nez",
+      "Commencer à s'énerver.",
+      "Avoir envie d'éternuer.",
+      "Sentir qu'on va pleurer.",
+      "Avoir très faim."
+    ],
+    [
+      "Mettre du beurre dans les épinards",
+      "Améliorer ses revenus.",
+      "Rendre une situation plus agréable par des mensonges.",
+      "Exagérer une histoire.",
+      "Cuisiner pour beaucoup de monde."
+    ],
+    [
+      "Faire un tabac",
+      "Avoir un grand succès.",
+      "Provoquer une grosse dispute.",
+      "Faire beaucoup de bruit.",
+      "Gaspiller son argent."
+    ],
+    [
+      "Coiffer sainte Catherine",
+      "Pour une femme, être encore célibataire à 25 ans.",
+      "Se marier très jeune.",
+      "Avoir une coiffure démodée.",
+      "Devenir religieuse."
+    ],
+    [
+      "Faire long feu",
+      "Échouer, ne pas aboutir.",
+      "Durer très longtemps.",
+      "Se mettre très en colère.",
+      "Faire une fête jusqu'au matin."
+    ],
+    [
+      "Avoir les dents du fond qui baignent",
+      "Avoir trop mangé ou trop bu.",
+      "Avoir très soif.",
+      "Baver devant un plat appétissant.",
+      "Avoir mal aux dents."
+    ],
+    [
+      "Être tiré à quatre épingles",
+      "Être habillé avec beaucoup de soin.",
+      "Être très tendu, stressé.",
+      "Être obligé de choisir entre plusieurs choses.",
+      "Être maigre comme un clou."
+    ],
+    [
+      "Avoir le melon",
+      "Être prétentieux, avoir la grosse tête.",
+      "Avoir mal à la tête.",
+      "Être de bonne humeur.",
+      "Avoir les joues rouges."
+    ],
+    [
+      "Rouler sa bosse",
+      "Voyager beaucoup, avoir de l'expérience.",
+      "Se plaindre sans arrêt.",
+      "Faire le dos rond face aux reproches.",
+      "Travailler très dur."
+    ],
+    [
+      "Ménager la chèvre et le chou",
+      "Ménager deux camps opposés pour ne fâcher personne.",
+      "Partager équitablement un repas.",
+      "Élever des animaux à la campagne.",
+      "Faire des économies sur tout."
+    ],
+    [
+      "Brûler la chandelle par les deux bouts",
+      "Gaspiller son argent ou sa santé.",
+      "Travailler de jour comme de nuit pour réussir.",
+      "Être en retard partout.",
+      "Prendre deux décisions contradictoires."
+    ],
+    [
+      "Être au taquet",
+      "Être au maximum de ses capacités, très motivé.",
+      "Être sur le point d'abandonner.",
+      "Être très en retard.",
+      "Être en colère."
+    ],
+    [
+      "Avoir un cœur d'artichaut",
+      "Tomber amoureux très facilement.",
+      "Être très généreux.",
+      "Être insensible.",
+      "Être en mauvaise santé."
+    ],
+    [
+      "Mettre les pieds dans le plat",
+      "Aborder maladroitement un sujet délicat.",
+      "Arriver en retard à un repas.",
+      "Se salir en mangeant.",
+      "S'imposer chez quelqu'un sans être invité."
+    ],
+    [
+      "Avoir un coup de pompe",
+      "Ressentir une fatigue soudaine.",
+      "Recevoir un coup de pied.",
+      "Avoir une idée géniale.",
+      "Se faire gronder."
+    ],
+    [
+      "Se faire rouler dans la farine",
+      "Se faire tromper, duper.",
+      "Se faire gronder devant tout le monde.",
+      "Être couvert de compliments.",
+      "Se faire licencier."
+    ],
+    [
+      "Avoir un œil au beurre noir",
+      "Avoir un bleu autour de l'œil après un coup.",
+      "Avoir mal dormi.",
+      "Être très jaloux.",
+      "Loucher légèrement."
+    ]
+  ]
+}

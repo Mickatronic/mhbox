@@ -6,7 +6,7 @@ const { Server } = require('socket.io');
 const { GameManager } = require('./room');
 const { loadPacks } = require('./content');
 const { registry } = require('./games');
-const { startNextGame, endPartyNow, cancelAutoNextGame, resetRoom } = require('./hub');
+const { startNextGame, launchGame, endPartyNow, cancelAutoNextGame, resetRoom } = require('./hub');
 const adminRouter = require('./admin');
 const hostAuth = require('./hostAuth');
 const db = require('./db');
@@ -67,6 +67,9 @@ function mountRoutes({ sessionMiddleware, sessionForHandshake }) {
     res.json(list);
   });
 
+  // Heure du serveur : les écrans (TV, téléphones) s'y calent pour des comptes à rebours synchrones.
+  app.get('/api/time', (req, res) => { res.set('Cache-Control', 'no-store'); res.json({ now: Date.now() }); });
+
   app.get('/api/packs/:gameType', (req, res) => {
     // Time's Up : ses propres paquets (avec mots interdits) + ceux de Tête en l'air
     if (req.params.gameType === 'timesup') {
@@ -75,6 +78,12 @@ function mountRoutes({ sessionMiddleware, sessionForHandshake }) {
     if (!/^[a-z]+$/.test(req.params.gameType)) return res.json([]);
     // La Cagnotte pioche ses questions dans les thèmes de Quiz Duel.
     const contentType = req.params.gameType === 'cagnotte' ? 'quizduel' : req.params.gameType;
+    // Qui a dit ça ? : ses questions perso + les paquets de citations (variante célébrités).
+    if (contentType === 'quiadit') {
+      const list = (type) => loadPacks(type).map(p => ({ name: p.name, tags: p.data.tags || [], icon: p.data.icon || (type === 'citations' ? '⭐' : '🗣️'),
+        count: ((type === 'citations' ? p.data.quotes : p.data.prompts) || []).length, ...(type === 'citations' ? { quotes: true } : {}) }));
+      return res.json([...list('quiadit'), ...list('citations')]);
+    }
     const icon = contentType === 'quizduel' ? require('./games/quizduel').themeIcon : null;
     res.json(loadPacks(contentType).map(p => ({
       name: p.name, tags: p.data.tags || [],
@@ -83,8 +92,10 @@ function mountRoutes({ sessionMiddleware, sessionForHandshake }) {
       ...(contentType === 'quatre' ? { icon: p.data.icon || '🔗', count: (p.data.puzzles || []).length } : {}),
       ...(contentType === 'frise' ? { icon: p.data.icon || '📅', count: (p.data.events || []).length } : {}),
       ...(contentType === 'quiadit' ? { icon: p.data.icon || '🗣️', count: (p.data.prompts || []).length } : {}),
+      ...(contentType === 'citations' ? { icon: p.data.icon || '⭐', count: (p.data.quotes || []).length, quotes: true } : {}),
       ...(contentType === 'sondage' ? { icon: p.data.icon || '🔥', count: (p.data.questions || []).length } : {}),
       ...(contentType === 'eclair' ? { icon: p.data.icon || '🚦', count: (p.data.statements || []).length } : {}),
+      ...(contentType === 'english' ? { icon: p.data.icon || '🎩', count: (p.data.items || []).length } : {}),
       ...(contentType === 'estimation' ? { icon: p.data.icon || '📏', count: (p.data.questions || []).length } : {}),
       ...(contentType === 'pousselettres' ? { icon: p.data.icon || '🔤', count: (p.data.categories || []).length } : {}),
     })));
@@ -171,6 +182,11 @@ io.on('connection', (socket) => {
       safeRun(() => resetRoom(room, io), 'hub:reset');
       return;
     }
+    if (room.phase === 'INTRO') {
+      // Pendant la présentation du jeu, seule action possible : la passer.
+      if (action === 'hub:skipIntro' || action === 'skipPhase') safeRun(() => launchGame(room, io, room.partyConfig || {}), 'hub:skipIntro');
+      return;
+    }
     if (action === 'hub:cancelAuto') {
       cancelAutoNextGame(room);
       io.to(room.code).emit('hub:autoCancelled');
@@ -248,6 +264,7 @@ io.on('connection', (socket) => {
     const playerId = socket.data.playerId;
     if (!room || !playerId || socket.data.roomCode !== code) return;
     room.touch();
+    if (room.phase === 'INTRO') return;
     const entry = registry[room.activeGameType];
     if (entry) safeRun(() => entry.mod.onPlayerAction(room, io, playerId, action, payload || {}), `${room.activeGameType}.onPlayerAction(${action})`);
   });

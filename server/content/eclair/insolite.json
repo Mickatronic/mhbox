@@ -1,0 +1,99 @@
+{
+  "name": "Insolite",
+  "icon": "🤯",
+  "tags": [
+    "tout public"
+  ],
+  "statements": [
+    {
+      "q": "La pieuvre peut goûter avec ses ventouses.",
+      "correct": true,
+      "explication": "Ses ventouses portent des récepteurs chimiques."
+    },
+    {
+      "q": "Un nuage peut peser plusieurs centaines de tonnes.",
+      "correct": true,
+      "explication": "Un petit cumulus contient environ 500 tonnes d'eau."
+    },
+    {
+      "q": "Le Coca-Cola était vert à l'origine.",
+      "correct": false,
+      "explication": "Il a toujours été brun caramel."
+    },
+    {
+      "q": "Une abeille produit environ un douzième de cuillère à café de miel dans toute sa vie.",
+      "correct": true,
+      "explication": "Il en faut donc des centaines pour un pot."
+    },
+    {
+      "q": "La foudre ne frappe jamais l'eau.",
+      "correct": false,
+      "explication": "Elle frappe aussi la mer et les lacs : il faut sortir de l'eau en cas d'orage."
+    },
+    {
+      "q": "Il y a plus de pyramides au Soudan qu'en Égypte.",
+      "correct": true,
+      "explication": "Plus de 200 pyramides nubiennes, plus petites."
+    },
+    {
+      "q": "Le lait des vaches marron est naturellement chocolaté.",
+      "correct": false,
+      "explication": "Toutes les vaches donnent du lait blanc."
+    },
+    {
+      "q": "Il n'y a pratiquement pas de moustiques en Islande.",
+      "correct": true,
+      "explication": "Le climat ne permet pas à leur cycle de vie de s'établir."
+    },
+    {
+      "q": "Dans le nord de la Suède, le soleil ne se couche pas pendant plusieurs semaines en été.",
+      "correct": true,
+      "explication": "C'est le soleil de minuit, au-delà du cercle polaire."
+    },
+    {
+      "q": "Les Inuits ont des centaines de mots pour dire « neige ».",
+      "correct": false,
+      "explication": "C'est très exagéré : les langues inuites forment des mots composés, comme le français avec « neige fondue »."
+    },
+    {
+      "q": "Le drapeau de la Suisse est carré.",
+      "correct": true,
+      "explication": "Avec celui du Vatican, c'est l'un des deux seuls drapeaux nationaux carrés."
+    },
+    {
+      "q": "Les hippopotames transpirent du sang.",
+      "correct": false,
+      "explication": "Ils sécrètent un liquide rougeâtre qui protège leur peau du soleil, mais ce n'est pas du sang."
+    },
+    {
+      "q": "Le mot « bistrot » vient de soldats russes pressés.",
+      "correct": false,
+      "explication": "C'est une légende populaire ; les linguistes la rejettent pour des raisons de dates."
+    },
+    {
+      "q": "Le jour où l'on change d'heure, on perd une heure de sommeil au printemps.",
+      "correct": true,
+      "explication": "On avance les montres d'une heure fin mars."
+    },
+    {
+      "q": "Les huîtres peuvent changer de sexe.",
+      "correct": true,
+      "explication": "Beaucoup d'huîtres changent de sexe plusieurs fois au cours de leur vie."
+    },
+    {
+      "q": "Les flamants roses peuvent dormir sur une seule patte.",
+      "correct": true,
+      "explication": "Une posture stable qui leur demande très peu d'effort."
+    },
+    {
+      "q": "Une goutte de pluie a la forme d'une larme.",
+      "correct": false,
+      "explication": "Les petites gouttes sont rondes, les grosses s'aplatissent comme un petit pain."
+    },
+    {
+      "q": "La Terre n'est pas parfaitement ronde.",
+      "correct": true,
+      "explication": "Elle est légèrement aplatie aux pôles."
+    }
+  ]
+}

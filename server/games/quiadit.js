@@ -1,6 +1,8 @@
 // 🗣️ Qui a dit ça ? — chacun répond en secret à des questions sur lui-même, puis la TV affiche
 // les réponses une à une, anonymes : tout le monde vote pour deviner qui l'a écrite.
 // Points : +100 par bonne devinette ; l'auteur gagne +50 par joueur qu'il a réussi à dérouter.
+// Variante « ⭐ Célébrités » (config.variant = 'celebre') : une citation ou une réplique culte, et
+// 4 ou 6 noms proposés ; +100 si on trouve l'auteur, + jusqu'à 50 de bonus de rapidité.
 const { loadPacks, shuffle } = require('../content');
 const { scheduleTimer, clearTimer } = require('../timerUtil');
 const { endMiniGame } = require('../hub');
@@ -22,9 +24,29 @@ function loadPrompts(packNames) {
   return out;
 }
 
+// Citations (variante célébrités) : { q, author, others: [5 faux auteurs], source }.
+function loadQuotes(packNames) {
+  const packs = loadPacks('citations');
+  const chosen = packs.filter(p => packNames && packNames.includes(p.name));
+  const out = [];
+  const seen = new Set();
+  for (const p of (chosen.length ? chosen : packs)) {
+    for (const c of (p.data.quotes || [])) {
+      const q = String((c && c.q) || '').trim();
+      const author = String((c && c.author) || '').trim();
+      const others = [...new Set((Array.isArray(c && c.others) ? c.others : []).map(o => String(o || '').trim()).filter(o => o && o !== author))];
+      if (!q || !author || others.length < 3 || seen.has(q.toLowerCase())) continue;
+      seen.add(q.toLowerCase());
+      out.push({ q, author, others, source: String(c.source || '').trim() });
+    }
+  }
+  return out;
+}
+
 const nameOf = (room, id) => { const p = room.players.get(id); return p ? p.name : '?'; };
 
 function start(room, io, config = {}) {
+  if (config.variant === 'celebre') return startCelebre(room, io, config);
   const prompts = shuffle(loadPrompts(config.packNames));
   const playerIds = room.connectedPlayerIds();
   const perPlayer = clampInt(config.questionsPerPlayer, 1, 4, 2);
@@ -151,12 +173,13 @@ function finish(room, io, error) {
   gs.phase = 'end';
   const ranking = Object.entries(gs.totals).map(([id, t]) => ({ id, name: nameOf(room, id), ...t })).sort((a, b) => b.points - a.points);
   const sphinx = ranking.slice().sort((a, b) => b.fooled - a.fooled)[0];
-  room.reveal(io, { type: 'quiadit', phase: 'end', error: error || null, ranking, sphinx: sphinx && sphinx.fooled ? sphinx : null, scores: room.leaderboard() });
+  room.reveal(io, { type: 'quiadit', phase: 'end', variant: gs.variant || 'perso', error: error || null, ranking, sphinx: sphinx && sphinx.fooled ? sphinx : null, scores: room.leaderboard() });
 }
 
 function onPlayerAction(room, io, playerId, action, payload = {}) {
   const gs = room.gameState;
   if (!gs || gs.phase === 'end') return;
+  if (gs.variant === 'celebre') { if (action === 'guess') celebreGuess(room, io, playerId, payload.choice); return; }
   if (action === 'answer') answer(room, io, playerId, payload);
   else if (action === 'vote') vote(room, io, playerId, payload.target);
 }
@@ -164,6 +187,8 @@ function onHostAction(room, io, socket, action) {
   const gs = room.gameState;
   if (!gs) return;
   if (action === 'skipPhase') {
+    if (gs.phase === 'cvote') return celebreResolve(room, io);
+    if (gs.phase === 'creveal') return celebreNext(room, io);
     if (gs.phase === 'write') return startVotes(room, io);
     if (gs.phase === 'vote') return resolveItem(room, io);
     if (gs.phase === 'reveal') return nextItem(room, io);
@@ -171,4 +196,85 @@ function onHostAction(room, io, socket, action) {
   if (action === 'finish') { clearTimer(gs); endMiniGame(room, io); }
 }
 
-module.exports = { start, onPlayerAction, onHostAction, loadPrompts };
+// ---------- Variante ⭐ Célébrités ----------
+function startCelebre(room, io, config) {
+  const quotes = shuffle(loadQuotes(config.packNames));
+  const nChoices = parseInt(config.choices, 10) === 4 ? 4 : 6;
+  const gs = room.gameState = {
+    variant: 'celebre',
+    quotes: quotes.filter(q => q.others.length >= nChoices - 1),
+    nChoices,
+    total: 0,
+    answerMs: clampInt(config.answerSeconds, 8, 40, 20) * 1000,
+    revealSeconds: clampInt(config.revealSeconds, 4, 30, 8),
+    playerIds: room.connectedPlayerIds(),
+    totals: {},
+    index: -1,
+    phase: 'idle',
+    current: null,
+    timer: null,
+  };
+  gs.total = Math.min(gs.quotes.length, clampInt(config.rounds, 3, 30, 10));
+  gs.playerIds.forEach(id => { gs.totals[id] = { points: 0, found: 0, fooled: 0 }; });
+  if (!gs.total) return finish(room, io, 'Aucune citation disponible.');
+  celebreNext(room, io);
+}
+
+function celebreNext(room, io) {
+  const gs = room.gameState;
+  clearTimer(gs);
+  gs.index++;
+  if (gs.index >= gs.total) return finish(room, io);
+  gs.phase = 'cvote';
+  const q = gs.quotes[gs.index];
+  const choices = shuffle([q.author, ...shuffle(q.others.slice()).slice(0, gs.nChoices - 1)]);
+  const startAt = Date.now();
+  gs.current = { ...q, choices, answers: {}, startAt, deadline: startAt + gs.answerMs };
+  room.activate(io, {
+    type: 'quiadit', variant: 'celebre', phase: 'cvote', index: gs.index + 1, total: gs.total, quote: q.q, choices,
+    deadline: gs.current.deadline, received: 0, expected: room.connectedPlayerIds().length,
+  });
+  gs.playerIds.forEach(id => room.sendPrivate(io, id, { type: 'quiadit', phase: 'cvote', index: gs.index + 1, voted: null }));
+  scheduleTimer(gs, gs.answerMs, () => celebreResolve(room, io));
+}
+
+function celebreGuess(room, io, id, choice) {
+  const gs = room.gameState;
+  const c = gs.current;
+  if (gs.phase !== 'cvote' || !gs.totals[id] || c.answers[id] || !c.choices.includes(choice)) return;
+  c.answers[id] = { choice, ms: Math.max(0, Date.now() - c.startAt) };
+  room.sendPrivate(io, id, { type: 'quiadit', phase: 'cvote', index: gs.index + 1, voted: choice });
+  const received = Object.keys(c.answers).length, expected = room.connectedPlayerIds().length;
+  io.to(room.code).emit('game:update', { type: 'quiadit', kind: 'progress', received, expected });
+  if (received >= expected) celebreResolve(room, io);
+}
+
+function celebreResolve(room, io) {
+  const gs = room.gameState;
+  const c = gs.current;
+  if (gs.phase !== 'cvote') return;
+  clearTimer(gs);
+  gs.phase = 'creveal';
+  const gains = [];
+  Object.entries(c.answers).forEach(([id, a]) => {
+    if (a.choice !== c.author) return;
+    const points = 100 + Math.round(50 * Math.max(0, 1 - a.ms / gs.answerMs));
+    gs.totals[id].points += points;
+    gs.totals[id].found++;
+    room.addScore(id, points);
+    gains.push({ id, name: nameOf(room, id), points, ms: a.ms });
+  });
+  gains.sort((a, b) => b.points - a.points);
+  const choices = c.choices.map(name => ({
+    name, correct: name === c.author,
+    voters: Object.entries(c.answers).filter(([, a]) => a.choice === name).map(([id]) => nameOf(room, id)),
+  }));
+  const isLast = gs.index + 1 >= gs.total;
+  room.activate(io, {
+    type: 'quiadit', variant: 'celebre', phase: 'creveal', index: gs.index + 1, total: gs.total, quote: c.q, author: c.author,
+    source: c.source, choices, gains, answered: Object.keys(c.answers).length, isLast, nextAt: Date.now() + gs.revealSeconds * 1000,
+  });
+  scheduleTimer(gs, gs.revealSeconds * 1000, () => celebreNext(room, io));
+}
+
+module.exports = { start, onPlayerAction, onHostAction, loadPrompts, loadQuotes };

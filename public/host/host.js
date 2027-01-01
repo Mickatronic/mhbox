@@ -455,6 +455,7 @@ function tuPlainNames() {
 function requiredPhones() {
   const mins = wizard.selectedGames.map(t => {
     if (t === 'timesup') return 0; // Time's Up se joue aussi sans aucun téléphone (sur l'écran hôte)
+    if (t === 'quiadit' && gp('quiadit').variant === 'celebre') return 1; // Qui a dit ça ? · célébrités : dès 1 joueur
     return (availableGames.find(g => g.type === t) || {}).minPlayers || 2;
   });
   return mins.length ? Math.max(...mins) : 2;
@@ -557,7 +558,19 @@ function renderGameParams(type) {
   if (type === 'quiadit') {
     const num = (key, val, min, label, hint, max) => `<label class="num-row"><span>${label}${hint ? `<small>${hint}</small>` : ''}</span>
       <input type="text" inputmode="numeric" value="${val}" onchange="setParam('quiadit','${key}', this.value, ${min}${max ? ', ' + max : ''}); this.value = gp('quiadit')['${key}']"></label>`;
-    return `<div class="opt-block"><h4>Partie</h4>
+    const cur = p.variant === 'celebre' ? 'celebre' : 'perso';
+    const opts = [['perso', '🗣️ Entre nous', 'Chacun répond en secret sur lui-même, on devine qui a écrit quoi (3 joueurs min.).'],
+      ['celebre', '⭐ Célébrités', 'Citations et répliques cultes : retrouve qui l\'a dit parmi plusieurs noms (dès 1 joueur).']];
+    const seg = `<div class="opt-block"><h4>Variante</h4><div class="seg es-seg">${opts.map(([v, l, h]) => `<label class="${cur === v ? 'on' : ''}"><input type="radio" name="qdaVariant" ${cur === v ? 'checked' : ''} onchange="gp('quiadit').variant = '${v}'; saveDraft(); renderStep2()"><b>${l}</b><small>${h}</small></label>`).join('')}</div></div>`;
+    if (cur === 'celebre') {
+      const nc = p.choices === 4 ? 4 : 6;
+      return `${seg}<div class="opt-block"><h4>Partie</h4>
+        ${num('rounds', p.rounds || 10, 3, 'Nombre de citations', 'de 3 à 30', 30)}
+        ${num('answerSeconds', p.answerSeconds || 20, 8, 'Temps pour répondre', 'secondes', 40)}
+        <div class="num-row"><span>Noms proposés<small>plus il y en a, plus c'est dur</small></span><div class="seg">${[4, 6].map(n => `<label class="${nc === n ? 'on' : ''}"><input type="radio" name="qdaChoices" ${nc === n ? 'checked' : ''} onchange="gp('quiadit').choices = ${n}; saveDraft(); renderStep2()"><b>${n}</b></label>`).join('')}</div></div>
+      </div><p class="hint">Contenu : coche les paquets ⭐ « Citations célèbres » et 🎬 « Répliques cultes » (tous par défaut). Points : +100 si tu trouves l'auteur, + jusqu'à 50 de bonus de rapidité.</p>`;
+    }
+    return `${seg}<div class="opt-block"><h4>Partie</h4>
         ${num('questionsPerPlayer', p.questionsPerPlayer || 2, 1, 'Questions par joueur', 'de 1 à 4 (plus = partie plus longue)', 4)}
         ${num('writeSeconds', p.writeSeconds || 90, 30, 'Temps pour répondre', 'secondes', 240)}
         ${num('voteSeconds', p.voteSeconds || 20, 10, 'Temps de vote par réponse', 'secondes', 60)}
@@ -580,6 +593,18 @@ function renderGameParams(type) {
         <label class="switch-row"><input type="checkbox" ${p.includeQuiz !== false ? 'checked' : ''} onchange="gp('eclair').includeQuiz = this.checked; saveDraft()"><span>🧠 Ajouter les vrai/faux du Quiz Duel<small>Pioche aussi dans les ~190 affirmations « vrai ou faux » des packs du Quiz Duel.</small></span></label>
       </div><p class="hint">Points : 50 par bonne réponse + jusqu'à 50 de bonus de rapidité ; −20 par erreur (jamais sous 0).</p>`;
   }
+  if (type === 'english') {
+    const num = (key, val, min, label, hint, max) => `<label class="num-row"><span>${label}${hint ? `<small>${hint}</small>` : ''}</span>
+      <input type="text" inputmode="numeric" value="${val}" onchange="setParam('english','${key}', this.value, ${min}${max ? ', ' + max : ''}); this.value = gp('english')['${key}']"></label>`;
+    const lv = p.difficulty || 'tous';
+    return `<div class="opt-block"><h4>Partie</h4>
+        ${num('rounds', p.rounds || 10, 3, 'Nombre de phrases', 'de 3 à 30', 30)}
+        ${num('answerSeconds', p.answerSeconds || 15, 6, 'Temps pour répondre', 'secondes', 40)}
+      </div>
+      <div class="opt-block"><h4>Difficulté</h4>
+        <div class="seg es-seg">${[['tous', '🎲 Tout', 'Toutes les phrases des paquets cochés.'], ['facile', '🟢 Facile', 'Les bases et les phrases de voyage.'], ['moyen', '🟡 Moyen', 'Facile + intermédiaire.'], ['difficile', '🔴 Difficile', 'Intermédiaire + difficile.'], ['expert', '🧠 Expert', 'Seulement les plus vicieuses.']].map(([v, l, h]) => `<label class="${lv === v ? 'on' : ''}"><input type="radio" name="enLevel" ${lv === v ? 'checked' : ''} onchange="gp('english').difficulty = '${v}'; saveDraft(); renderStep2()"><b>${l}</b><small>${h}</small></label>`).join('')}</div>
+      </div><p class="hint">Points : 100 par bonne réponse + jusqu'à 50 de bonus de rapidité. Pas de pénalité.</p>`;
+  }
   if (type === 'estimation') {
     const num = (key, val, min, label, hint, max) => `<label class="num-row"><span>${label}${hint ? `<small>${hint}</small>` : ''}</span>
       <input type="text" inputmode="numeric" value="${val}" onchange="setParam('estimation','${key}', this.value, ${min}${max ? ', ' + max : ''}); this.value = gp('estimation')['${key}']"></label>`;
@@ -597,7 +622,10 @@ function renderGameParams(type) {
         ${num('rounds', p.rounds || 8, 1, 'Nombre de questions', 'de 1 à 20', 20)}
         ${num('answerSeconds', p.answerSeconds || 30, 10, 'Temps pour répondre', 'secondes', 90)}
         ${num('revealSeconds', p.revealSeconds || 12, 5, 'Durée de la révélation', 'secondes', 60)}
-      </div>`;
+      </div>
+      <div class="opt-block"><h4>Difficulté</h4>
+        <div class="seg es-seg">${[['tous', '🎲 Tout', 'Toutes les questions des paquets cochés.'], ['facile', '🟢 Facile', 'Des questions du quotidien, pour toute la famille.'], ['moyen', '🟡 Moyen', 'Facile + intermédiaire.'], ['difficile', '🔴 Difficile', 'Intermédiaire + difficile.'], ['expert', '🧠 Expert', 'Uniquement les plus dures.']].map(([v, l, h]) => `<label class="${(p.difficulty || 'tous') === v ? 'on' : ''}"><input type="radio" name="esLevel" ${(p.difficulty || 'tous') === v ? 'checked' : ''} onchange="gp('estimation').difficulty = '${v}'; saveDraft(); renderStep2()"><b>${l}</b><small>${h}</small></label>`).join('')}</div>
+        <p class="hint">Le paquet 🏠 « Tout le monde sait (à peu près) » est fait pour les soirées détendues.</p></div>`;
   }
   if (type === 'pousselettres') {
     const num = (key, val, min, label, hint, max) => `<label class="num-row"><span>${label}${hint ? `<small>${hint}</small>` : ''}</span>
@@ -709,7 +737,7 @@ function renderStep2() {
   const sections = wizard.selectedGames.map((type, idx) => {
     const game = availableGames.find(g => g.type === type);
     const packs = wizard.packsCache[type] || [];
-    const needsPacks = ['quiplash', 'undercover', 'quizduel', 'headsup', 'drawchain', 'timesup', 'blancmanger', 'cagnotte', 'bluff', 'pousselettres', 'estimation', 'eclair', 'sondage', 'quiadit', 'frise', 'quatre'].includes(type);
+    const needsPacks = ['quiplash', 'undercover', 'quizduel', 'headsup', 'drawchain', 'timesup', 'blancmanger', 'cagnotte', 'bluff', 'pousselettres', 'estimation', 'english', 'eclair', 'sondage', 'quiadit', 'frise', 'quatre'].includes(type);
     let packSection = '';
     if (needsPacks) {
       const activeFilters = wizard.tagFilters[type] || [];
@@ -720,7 +748,7 @@ function renderStep2() {
         const checked = (wizard.selectedPacks[type] || []).includes(p.name) ? 'checked' : '';
         return `<label class="pack-tile" data-pack-of="${type}" data-name="${escHtml(p.name.toLowerCase())}">
           <input type="checkbox" ${checked} onchange="togglePack('${type}','${p.name.replace(/\\/g, '\\\\').replace(/'/g, "\\'")}'); this.closest('details').querySelector('.pk-count').textContent = packCount('${type}')">
-          ${p.icon ? `<span class="pt-ico">${p.icon}</span>` : ''}<span class="pt-name">${escHtml(p.name)}${p.count ? `<small>${p.count} ${type === 'bluff' ? 'mots' : type === 'pousselettres' ? 'catégories' : type === 'eclair' ? 'affirmations' : type === 'sondage' ? 'questions' : type === 'quiadit' ? 'questions' : type === 'frise' ? 'événements' : type === 'quatre' ? 'grilles' : 'questions'}</small>` : ''}</span>
+          ${p.icon ? `<span class="pt-ico">${p.icon}</span>` : ''}<span class="pt-name">${escHtml(p.name)}${p.count ? `<small>${p.count} ${type === 'bluff' ? 'mots' : type === 'pousselettres' ? 'catégories' : type === 'english' ? 'phrases' : type === 'eclair' ? 'affirmations' : type === 'sondage' ? 'questions' : type === 'quiadit' ? (p.quotes ? 'citations' : 'questions') : type === 'frise' ? 'événements' : type === 'quatre' ? 'grilles' : 'questions'}</small>` : ''}</span>
         </label>`;
       }).join('') || '<p class="hint">Aucun paquet pour ce filtre.</p>';
       packSection = `<div class="opt-block"><h4>Contenu</h4>
@@ -739,7 +767,7 @@ function renderStep2() {
       <details class="settings-group" ${idx === 0 || wizard.selectedGames.length === 1 ? 'open' : ''}>
         <summary>${gameIcon(game)} ${gameName(game)} <span class="hint pk-count" style="font-weight:600;margin-left:8px">${packCount(type)}</span></summary>
         ${packSection}
-        ${params ? (type === 'quizduel' || type === 'cagnotte' || type === 'bluff' || type === 'pousselettres' || type === 'estimation' || type === 'eclair' || type === 'sondage' || type === 'quiadit' || type === 'frise' || type === 'quatre' ? params : `<div class="opt-block"><h4>Options</h4>${params}</div>`) : ''}
+        ${params ? (type === 'quizduel' || type === 'cagnotte' || type === 'bluff' || type === 'pousselettres' || type === 'estimation' || type === 'english' || type === 'eclair' || type === 'sondage' || type === 'quiadit' || type === 'frise' || type === 'quatre' ? params : `<div class="opt-block"><h4>Options</h4>${params}</div>`) : ''}
       </details>`;
   }).join('');
 
@@ -780,7 +808,8 @@ function gameSummary(type) {
     bits.push(`${p.rounds || 5} manches`, `${p.cards || 5} cartes`);
   }
   if (type === 'quiadit') {
-    bits.push(`${p.questionsPerPlayer || 2} question(s) par joueur`);
+    if (p.variant === 'celebre') bits.push('⭐ célébrités', `${p.rounds || 10} citations`, `${p.choices === 4 ? 4 : 6} noms proposés`);
+    else bits.push(`${p.questionsPerPlayer || 2} question(s) par joueur`);
   }
   if (type === 'sondage') {
     bits.push(`${p.rounds || 8} questions`);
@@ -788,8 +817,13 @@ function gameSummary(type) {
   if (type === 'eclair') {
     bits.push(`${p.count || 20} affirmations`, `${p.answerSeconds || 6} s`);
   }
+  if (type === 'english') {
+    bits.push(`${p.rounds || 10} phrases`, `${p.answerSeconds || 15} s`);
+    if (p.difficulty && p.difficulty !== 'tous') bits.push({ facile: '🟢 facile', moyen: '🟡 moyen', difficile: '🔴 difficile', expert: '🧠 expert' }[p.difficulty]);
+  }
   if (type === 'estimation') {
     bits.push({ proche: '🎯 le plus proche', sansdepasser: '🚫 sans dépasser', fourchette: '↔️ fourchette', plusmoins: '⬆️⬇️ plus ou moins', mixte: '🔀 mélange' }[p.variant || 'proche'], `${p.rounds || 8} questions`);
+    if (p.difficulty && p.difficulty !== 'tous') bits.push({ facile: '🟢 facile', moyen: '🟡 moyen', difficile: '🔴 difficile', expert: '🧠 expert' }[p.difficulty]);
   }
   if (type === 'pousselettres') {
     bits.push(`${p.turnSeconds || 30} s par tour`, `${p.target || 5} lettres à sortir`);
@@ -810,6 +844,11 @@ function renderStep3() {
   wizardShell(`
       <div class="step-head"><h2>Prêts&nbsp;?</h2><p class="hint">Les joueurs rejoignent avec le code affiché à droite. Lance quand tout le monde est là.</p></div>
       <div class="recap">${list}</div>
+      <div class="opt-block" style="text-align:left;margin-top:12px">
+        <h4>🎬 Présentation avant chaque jeu</h4>
+        <div class="seg">${[[0, 'Aucune'], [5, '5 s'], [8, '8 s'], [12, '12 s']].map(([v, l]) => `<label class="${(wizard.introSeconds ?? 8) === v ? 'on' : ''}"><input type="radio" name="hvIntro" ${(wizard.introSeconds ?? 8) === v ? 'checked' : ''} onchange="wizard.introSeconds = ${v}; saveDraft(); renderStep3()"><b>${l}</b></label>`).join('')}</div>
+        <p class="hint">Nom du jeu, règle en une phrase et compte à rebours, sur la TV et les téléphones.</p>
+      </div>
       ${wizard.selectedGames.includes('timesup') ? `
         <div class="opt-block" style="text-align:left;margin-top:12px">
           <h4>📺 Time's Up sans téléphones ?</h4>
@@ -869,7 +908,7 @@ socket.on('room:reset', () => {
 function startParty() {
   const minRequired = requiredPhones();
   if ((players.filter(p => p.connected).length < minRequired && !tuWillBeLocal()) || wizard.selectedGames.length === 0 || !tuLocalOk()) return;
-  const config = {};
+  const config = { introSeconds: wizard.introSeconds ?? 8 };
   wizard.selectedGames.forEach(t => {
     config[t] = {};
     if (wizard.selectedPacks[t]) config[t].packNames = wizard.selectedPacks[t];
@@ -893,7 +932,7 @@ function startParty() {
   ensureEndPartyButton();
 }
 
-socket.on('room:players', (list) => { players = list; renderPlayers(); });
+socket.on('room:players', (list) => { players = list; HVUi.setPlayers(list); renderPlayers(); });
 
 // ============================================================
 // TRANSITIONS : fin de mini-jeu / fin de soirée
@@ -916,6 +955,26 @@ function removeEndPartyButton() {
   if (btn) btn.remove();
 }
 
+// 🏆 Podium commun à tous les écrans de fin (fin d'un jeu, scores entre deux jeux, fin de soirée).
+// list : [{ name, score, rank?, gained? }] ; rangs recalculés (ex aequo partagés) s'ils manquent.
+function hvPodium(list, unit = 'pts') {
+  const sorted = list.slice().sort((a, b) => (b.score || 0) - (a.score || 0));
+  let prev = null, rank = 0;
+  const ranked = sorted.map((x, i) => { if (x.rank) return x; if (x.score !== prev) { rank = i + 1; prev = x.score; } return { ...x, rank }; });
+  const step = (r, cls, medal) => {
+    const g = ranked.filter((x) => x.rank === r);
+    return g.length ? `<div class="podium-step ${cls}"><span class="ps-medal">${medal}</span>
+      <span class="ps-name">${g.map((x) => escHtml(x.name)).join('<br>')}</span>
+      <span class="ps-score">${g[0].score}${unit ? ` <small>${unit}</small>` : ''}</span>${g.length > 1 ? '<small>ex aequo</small>' : ''}
+      ${g.some((x) => x.gained) ? `<small>${g.map((x) => (x.gained ? `+${x.gained}` : '')).filter(Boolean).join(' / ')} cette manche</small>` : ''}</div>` : '';
+  };
+  const rest = ranked.filter((x) => x.rank > 3);
+  return `<div class="podium">${step(2, 'p2', '🥈')}${step(1, 'p1', '🥇')}${step(3, 'p3', '🥉')}</div>
+    ${rest.length ? `<div class="ranking">${rest.map((x) => `<div class="rk"><b>${x.rank}e</b><span>${escHtml(x.name)}</span>${x.score} ${unit}${x.gained ? `<em>+${x.gained}</em>` : ''}</div>`).join('')}</div>` : ''}`;
+}
+// Podium d'un mini-jeu à partir de son classement ({ name, points }).
+const hvGamePodium = (ranking) => hvPodium((ranking || []).map((r) => ({ name: r.name, score: r.points })));
+
 function scorePills(scores) {
   return scores.map(p => `<div class="pill">${p.name}: ${p.score} pts</div>`).join('');
 }
@@ -936,10 +995,12 @@ socket.on('game:finished', (data) => {
     </div>` : '';
   const tuTeams = data.recap && data.recap.teams;
   const teamsHtml = tuTeams && tuTeams.length ? `<div class="player-grid">${tuTeams.map(t => `<div class="pill">${t.name} : ${data.recap.noScore ? `${t.found} mot(s) trouvé(s)` : `${t.score} pts`}</div>`).join('')}</div>` : '';
-  const playerScores = data.scores && data.scores.length && !(data.recap && data.recap.noScore) ? `<div class="player-grid">${scorePills(data.scores)}</div>` : '';
+  const playerScores = data.scores && data.scores.length && !(data.recap && data.recap.noScore) ? hvPodium(data.scores) : '';
+  const progress = data.playlistLength ? `<p class="hint">Après ${data.playlistIndex + 1} jeu${data.playlistIndex ? 'x' : ''} sur ${data.playlistLength}</p>` : '';
   app.innerHTML = `
-    <div class="screen-title">${data.recap && data.recap.noScore ? 'Bravo !' : 'Scores'}</div>
-    <div class="card wide">
+    <div class="screen-title">${data.recap && data.recap.noScore ? 'Bravo !' : '🏆 Classement général'}</div>
+    <div class="card wide hv-end">
+      ${progress}
       ${teamsHtml}
       ${playerScores}
       ${jokesHtml}
@@ -975,21 +1036,10 @@ socket.on('hub:autoCancelled', () => {
 socket.on('party:end', ({ scores }) => {
   confetti(120);
   removeEndPartyButton(); // le salon (et son code) est gardé pour une nouvelle soirée
-  // Ex aequo : tous les joueurs d'un même rang partagent la marche (2 médailles d'or → pas d'argent).
-  const atRank = (r) => scores.filter((p, i) => (p.rank || i + 1) === r);
-  const step = (r, cls, medal) => {
-    const group = atRank(r);
-    return group.length ? `<div class="podium-step ${cls}"><span class="ps-medal">${medal}</span><span class="ps-name">${group.map(p => escHtml(p.name)).join('<br>')}</span><span class="ps-score">${group[0].score}</span>${group.length > 1 ? '<small>ex aequo</small>' : ''}</div>` : '';
-  };
   app.innerHTML = `
     <div class="screen-title">🏆 Résultats de la soirée</div>
-    <div class="card wide">
-      <div class="podium">
-        ${step(2, 'p2', '🥈')}
-        ${step(1, 'p1', '🥇')}
-        ${step(3, 'p3', '🥉')}
-      </div>
-      <div class="player-grid" style="margin-top:24px">${scorePills(scores)}</div>
+    <div class="card wide hv-end">
+      ${hvPodium(scores)}
       ${TV_MODE ? `<p class="hint">Nouvelle soirée ? <a href="#" onclick="localStorage.removeItem(TV_KEY);renderTvCode();return false">Changer de code</a></p>`
         : `<button onclick="hostAction('hub:reset')" class="green">🔁 Nouvelle soirée · même code ${roomCode || ''}</button>
            <p class="hint">Les joueurs et l'écran TV restent connectés : pas besoin de rejoindre à nouveau.</p>`}
@@ -1022,9 +1072,68 @@ window.addEventListener('resize', queueFit);
 // DISPATCH générique
 // ============================================================
 
+// 🎬 Présentation du jeu qui arrive : nom, genre, règle courte, compte à rebours.
+function hvSplitLabel(label) {
+  const m = String(label || '').match(/^(\S+)\s+(.*)$/);
+  return m && !/[a-z0-9]/i.test(m[1]) ? { icon: m[1], name: m[2] } : { icon: '🎲', name: String(label || '') };
+}
+let hvIntroTick = null;
+socket.on('game:intro', (d) => {
+  activeGameType = d.type;
+  hvScreenKey = '';
+  clearInterval(cgTicker); clearInterval(miscTimerInterval); clearInterval(autoNextGameTimer); clearInterval(hvIntroTick);
+  document.body.classList.add('hv-ingame');
+  const { icon, name } = hvSplitLabel(d.label);
+  app.innerHTML = `${QD_LOGO}${roundBadge(`Jeu ${d.index} / ${d.total}`)}
+    <div class="card wide hv-intro">
+      <div class="hv-intro-icon">${icon}</div>
+      <h1 class="hv-intro-title">${escHtml(name)}</h1>
+      <div class="hv-intro-chips">${d.kind ? `<span>${escHtml(d.kind)}</span>` : ''}${d.duration ? `<span>⏱️ ${escHtml(d.duration)}</span>` : ''}<span>👥 ${d.minPlayers}+ joueur${d.minPlayers > 1 ? 's' : ''}</span></div>
+      <p class="hv-intro-desc">${escHtml(d.desc).replace(/ ([!?:;»])/g, '\u00a0$1')}</p>
+      <div class="hv-intro-go"><span>C'est parti dans</span><div class="timer-ring hv-intro-ring" data-hv-low="3" data-hv-deadline="${d.startsAt}" data-hv-format="n" data-hv-total="${d.seconds * 1000}"></div></div>
+    </div>
+    ${TV_MODE ? '' : `<div class="toolbar" style="justify-content:center"><button class="secondary" onclick="hostAction('hub:skipIntro')">⏭️ Passer la présentation</button></div>`}`;
+  HVTime.kick();
+  if (window.HVSfx) HVSfx.play('start');
+  let last = null;
+  hvIntroTick = setInterval(() => {
+    const left = Math.ceil((d.startsAt - HVTime.now()) / 1000);
+    if (!document.querySelector('.hv-intro')) return clearInterval(hvIntroTick);
+    if (left !== last && left > 0 && left <= 3 && window.HVSfx) HVSfx.play('count');
+    last = left;
+    if (left <= 0) clearInterval(hvIntroTick);
+  }, 200);
+});
+
+// Même écran réaffiché (vote reçu, joueur reconnecté…) : même type, même phase, même échéance,
+// même manche → on ne rejoue pas les animations d'entrée (sinon tout « clignote » sur la TV).
+let hvScreenKey = '';
+function hvKeyOf(d) {
+  return [d.type, d.phase, d.deadline, d.roundEndsAt, d.turnDeadline, d.voteDeadline, d.round, d.index, d.pass, d.turn, d.matchupIndex, d.storytellerId, d.kind].join('|');
+}
 socket.on('game:activate', (data) => {
   activeGameType = data.type;
   document.body.classList.add('hv-ingame');
+  const key = hvKeyOf(data);
+  const same = key === hvScreenKey;
+  hvScreenKey = key;
+  hvRenderActivate(data);
+  hvLastActivate = data;
+  hvTurnBanner(data, same);
+  if (same) app.querySelectorAll('.card, .logo, .screen-title, .round-badge').forEach(el => { el.style.animation = 'none'; el.classList.add('hv-still'); });
+  HVTime.kick();
+});
+// Bandeau « À X de jouer » bien visible sur la TV quand un seul joueur agit.
+function hvTurnBanner(data, same) {
+  const who = HVUi.activeOf(data);
+  if (!who) return;
+  const el = document.createElement('div');
+  el.className = `hv-turn${same ? ' hv-still' : ''}`;
+  el.innerHTML = `<span class="hv-turn-ico">🎯</span><span>À <b>${escHtml(who.name)}</b> de jouer</span><small>${escHtml(who.verb)}</small>`;
+  const anchor = app.querySelector('.round-badge') || app.querySelector('.logo');
+  if (anchor) anchor.after(el); else app.prepend(el);
+}
+function hvRenderActivate(data) {
   ({
     quiplash: renderQuiplash,
     undercover: renderUndercover,
@@ -1041,12 +1150,23 @@ socket.on('game:activate', (data) => {
     quiadit: renderQuiadit,
     sondage: renderSondage,
     eclair: renderEclair,
+    english: renderEnglish,
     estimation: renderEstimation,
     quatre: renderQuatre
   }[data.type] || (() => {}))(data);
-});
+}
 
+let hvLastActivate = null;
 socket.on('game:update', (data) => {
+  hvUpdateDispatch(data);
+  // Changement de joueur actif annoncé par une mise à jour (ex. Undercover : tour de parole).
+  if (hvLastActivate && ['currentPlayerId', 'activeId', 'captainId', 'describerId', 'estimatorId', 'storytellerId'].some(k => data[k])) {
+    hvLastActivate = { ...hvLastActivate, ...Object.fromEntries(Object.entries(data).filter(([k]) => /(Id|Name)$/.test(k))) };
+    app.querySelectorAll('.hv-turn').forEach(el => el.remove());
+    hvTurnBanner(hvLastActivate, false);
+  }
+});
+function hvUpdateDispatch(data) {
   ({
     quiplash: updateQuiplash,
     undercover: updateUndercover,
@@ -1063,10 +1183,11 @@ socket.on('game:update', (data) => {
     quiadit: updateQuiadit,
     sondage: updateSondage,
     eclair: updateEclair,
+    english: updateEnglish,
     estimation: updateEstimation,
     quatre: updateQuatre
   }[data.type] || (() => {}))(data);
-});
+}
 
 socket.on('game:reveal', (data) => {
   ({
@@ -1084,6 +1205,7 @@ socket.on('game:reveal', (data) => {
     quiadit: revealQuiadit,
     sondage: revealSondage,
     eclair: revealEclair,
+    english: revealEnglish,
     estimation: revealEstimation,
     quatre: revealQuatre
   }[data.type] || (() => {}))(data);
@@ -1097,17 +1219,10 @@ function roundBadge(text) { return `<div class="round-badge">${text}</div>`; }
 let miscTimerInterval = null;
 function startMiscTimer(elementId, deadline) {
   clearInterval(miscTimerInterval);
-  if (!deadline) return;
-  function tick() {
-    const el = document.getElementById(elementId);
-    if (!el) { clearInterval(miscTimerInterval); return; }
-    const remaining = Math.max(0, Math.round((deadline - Date.now()) / 1000));
-    const m = Math.floor(remaining / 60), s = remaining % 60;
-    el.textContent = `${m}:${String(s).padStart(2, '0')}`;
-    el.classList.toggle('low', remaining <= 10);
-  }
-  tick();
-  miscTimerInterval = setInterval(tick, 1000);
+  const el = document.getElementById(elementId);
+  if (!deadline || !el) return;
+  el.dataset.hvDeadline = deadline; // compte à rebours + anneau gérés par /shared/hvtime.js
+  HVTime.kick();
 }
 
 // ============================================================
@@ -1117,16 +1232,10 @@ let qpTimerInterval = null;
 
 function startQpTimer(deadline) {
   clearInterval(qpTimerInterval);
-  function tick() {
-    const el = document.getElementById('qpTimer');
-    if (!el) { clearInterval(qpTimerInterval); return; }
-    const remaining = Math.max(0, Math.round((deadline - Date.now()) / 1000));
-    const m = Math.floor(remaining / 60), s = remaining % 60;
-    el.textContent = `${m}:${String(s).padStart(2, '0')}`;
-    el.classList.toggle('low', remaining <= 15);
-  }
-  tick();
-  qpTimerInterval = setInterval(tick, 1000);
+  const el = document.getElementById('qpTimer');
+  if (!deadline || !el) return;
+  el.dataset.hvDeadline = deadline;
+  HVTime.kick();
 }
 
 function progressTableHtml(table, label) {
@@ -1272,17 +1381,7 @@ const QD_LOGO = '<div class="logo small"><span class="hv-mark"><b>HV</b></span><
 let cgTicker = null;
 function cgStartTicker() {
   clearInterval(cgTicker);
-  const tick = () => {
-    const els = document.querySelectorAll('[data-cg-deadline]');
-    if (!els.length) { clearInterval(cgTicker); return; }
-    els.forEach(el => {
-      const left = Math.max(0, Math.ceil((Number(el.dataset.cgDeadline) - Date.now()) / 1000));
-      el.textContent = el.dataset.cgFormat === 's' ? `${left}s` : `${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}`;
-      el.classList.toggle('low', left <= 10);
-    });
-  };
-  tick();
-  cgTicker = setInterval(tick, 250);
+  HVTime.kick(); // les [data-cg-deadline] sont mis à jour par /shared/hvtime.js
 }
 const cgMoney = (n) => `${Number(n || 0).toLocaleString('fr-FR')} 🪙`;
 function cgLadder(data) {
@@ -1322,7 +1421,7 @@ function renderCagnotte(data) {
       <div class="cg-wrap">
         ${cgLadder(data)}
         <div class="card wide cg-main">
-          <div class="hint">${data.icon || ''} ${escHtml(data.theme || '')}${data.hard ? ' · 🔥 difficile' : ''}</div>
+          <div class="hint">${data.icon || ''} ${escHtml(data.theme || '')} ${HVUi.levelChip(!!data.hard)}</div>
           <h2 class="cg-q">${escHtml(data.question)}</h2>
           ${cgChoices(data)}
           ${cgFeedbackLine(data)}
@@ -1372,7 +1471,7 @@ function renderCagnotte(data) {
       ${roundBadge(`⚔️ Duel final${data.suddenDeath ? ' · mort subite' : ''} · ${cgMoney(data.pot)} en jeu`)}
       <div class="cg-duel">${data.finalists.map(finalist).join('<span class="cg-vs">VS</span>')}</div>
       <div class="card wide cg-main">
-        <div class="hint">${data.icon || ''} ${escHtml(data.theme || '')}${data.hard ? ' · 🔥 difficile' : ''}</div>
+        <div class="hint">${data.icon || ''} ${escHtml(data.theme || '')} ${HVUi.levelChip(!!data.hard)}</div>
         <h2 class="cg-q">${escHtml(data.question)}</h2>
         ${cgChoices(data)}
         ${cgFeedbackLine(data)}
@@ -1409,7 +1508,6 @@ function revealCagnotte(data) {
     <div class="card wide">
       ${data.winner ? `<h2 class="title-font" style="color:var(--yellow)">🏆 ${escHtml(data.winner.name)} remporte ${data.pot > 0 ? cgMoney(data.pot) : 'le duel final'} !</h2>` : '<h2 class="title-font">Partie terminée</h2>'}
       <ol class="cg-ranking">${data.ranking.map(r => `<li>${escHtml(r.name)}</li>`).join('')}</ol>
-      <div class="player-grid">${scorePills(data.scores)}</div>
     </div>`;
   addButton('yellow', '🏁 Terminer', () => hostAction('finish'));
 }
@@ -1489,10 +1587,10 @@ function revealBluff(data) {
     ${roundBadge('🎭 Faux-Semblant · résultat')}
     <div class="card wide">
       ${data.bestBluffer ? `<h2 class="title-font" style="color:var(--yellow)">🎭 Roi du bluff : ${escHtml(data.bestBluffer.name)} (${data.bestBluffer.fooled} joueur${data.bestBluffer.fooled > 1 ? 's' : ''} piégé${data.bestBluffer.fooled > 1 ? 's' : ''})</h2>` : '<h2 class="title-font">Partie terminée</h2>'}
-      <table class="cg-stats"><thead><tr><th>Joueur</th><th>🔎 Trouvées</th><th>🎭 Piégés</th><th>Points</th></tr></thead><tbody>
+      ${data.ranking && data.ranking.length && data.ranking[0].points !== undefined ? hvGamePodium(data.ranking) : ''}
+      <table class="cg-stats hv-stats"><thead><tr><th>Joueur</th><th>🔎 Trouvées</th><th>🎭 Piégés</th><th>Points</th></tr></thead><tbody>
         ${data.ranking.map(r => `<tr><td>${escHtml(r.name)}</td><td>${r.found}</td><td>${r.fooled}</td><td><b>${r.points}</b></td></tr>`).join('')}
       </tbody></table>
-      <div class="player-grid">${scorePills(data.scores)}</div>
     </div>`;
   addButton('yellow', '🏁 Terminer', () => hostAction('finish'));
 }
@@ -1682,7 +1780,7 @@ function esLine(data) {
 }
 function renderEstimation(data) {
   clearInterval(cgTicker);
-  const q = `<div class="es-q">${escHtml(data.question)}</div>${data.unit ? `<p class="es-unit">Réponse en <b>${escHtml(data.unit)}</b></p>` : ''}`;
+  const q = `${HVUi.levelChip(data.level)}<div class="es-q">${escHtml(data.question)}</div>${data.unit ? `<p class="es-unit">Réponse en <b>${escHtml(data.unit)}</b></p>` : ''}`;
   const timer = `<div class="cg-head"><span class="timer-ring" data-cg-deadline="${data.deadline}"></span></div>`;
   let body = '', tool = '';
   if (data.phase === 'answer') {
@@ -1737,10 +1835,10 @@ function revealEstimation(data) {
     ${roundBadge('📏 À Vue de Nez · résultat')}
     <div class="card wide">
       ${data.error ? `<h2 class="title-font">${escHtml(data.error)}</h2>` : `<h2 class="title-font" style="color:var(--yellow)">👃 Meilleur flair : ${escHtml(data.ranking[0].name)}</h2>`}
-      <table class="cg-stats"><thead><tr><th>Joueur</th><th>🥇 Plus proche</th><th>🎯 Pile</th><th>Points</th></tr></thead><tbody>
+      ${data.ranking && data.ranking.length && data.ranking[0].points !== undefined ? hvGamePodium(data.ranking) : ''}
+      <table class="cg-stats hv-stats"><thead><tr><th>Joueur</th><th>🥇 Plus proche</th><th>🎯 Pile</th><th>Points</th></tr></thead><tbody>
         ${data.ranking.map(r => `<tr><td>${escHtml(r.name)}</td><td>${r.best}</td><td>${r.exact}</td><td><b>${r.points}</b></td></tr>`).join('')}
       </tbody></table>
-      <div class="player-grid">${scorePills(data.scores)}</div>
     </div>`;
   addButton('yellow', '🏁 Terminer', () => hostAction('finish'));
 }
@@ -1799,10 +1897,10 @@ function revealQuatre(data) {
     ${roundBadge('🔗 Quatre à Quatre · résultat')}
     <div class="card wide">
       ${data.error ? `<h2 class="title-font">${escHtml(data.error)}</h2>` : `<h2 class="title-font" style="color:var(--yellow)">🔗 Champion des liens : ${escHtml(data.ranking[0].name)}</h2>`}
-      <table class="cg-stats"><thead><tr><th>Joueur</th><th>Groupes trouvés</th><th>Grilles parfaites</th><th>Points</th></tr></thead><tbody>
+      ${data.ranking && data.ranking.length && data.ranking[0].points !== undefined ? hvGamePodium(data.ranking) : ''}
+      <table class="cg-stats hv-stats"><thead><tr><th>Joueur</th><th>Groupes trouvés</th><th>Grilles parfaites</th><th>Points</th></tr></thead><tbody>
         ${data.ranking.map(r => `<tr><td>${escHtml(r.name)}</td><td>${r.groups}</td><td>${r.perfect}</td><td><b>${r.points}</b></td></tr>`).join('')}
       </tbody></table>
-      <div class="player-grid">${scorePills(data.scores)}</div>
     </div>`;
   addButton('yellow', '🏁 Terminer', () => hostAction('finish'));
 }
@@ -1854,10 +1952,10 @@ function revealFrise(data) {
     ${roundBadge('📅 Frise Express · résultat')}
     <div class="card wide">
       ${data.error ? `<h2 class="title-font">${escHtml(data.error)}</h2>` : `<h2 class="title-font" style="color:var(--yellow)">⏳ Maître du temps : ${escHtml(data.ranking[0].name)}</h2>`}
-      <table class="cg-stats"><thead><tr><th>Joueur</th><th>Cartes bien placées</th><th>Frises parfaites</th><th>Points</th></tr></thead><tbody>
+      ${data.ranking && data.ranking.length && data.ranking[0].points !== undefined ? hvGamePodium(data.ranking) : ''}
+      <table class="cg-stats hv-stats"><thead><tr><th>Joueur</th><th>Cartes bien placées</th><th>Frises parfaites</th><th>Points</th></tr></thead><tbody>
         ${data.ranking.map(r => `<tr><td>${escHtml(r.name)}</td><td>${r.placed}</td><td>${r.perfect}</td><td><b>${r.points}</b></td></tr>`).join('')}
       </tbody></table>
-      <div class="player-grid">${scorePills(data.scores)}</div>
     </div>`;
   addButton('yellow', '🏁 Terminer', () => hostAction('finish'));
 }
@@ -1883,6 +1981,20 @@ function renderQuiadit(data) {
       <div class="qda-answer">« ${escHtml(data.answer)} »</div>
       <p class="es-lead">🕵️ Qui a écrit ça ? Votez sur vos téléphones !</p>${qdaProgress(data, 'vote(s)')}`;
     tool = '⏭️ Révéler';
+  } else if (data.phase === 'cvote') {
+    body = `<div class="cg-head"><span class="timer-ring" data-cg-deadline="${data.deadline}"></span></div>
+      <div class="qda-answer qda-quote">« ${escHtml(data.quote)} »</div>
+      <div class="qda-choices n${data.choices.length}">${data.choices.map((c, i) => `<span style="--d:${0.3 + i * 0.07}s">${escHtml(c)}</span>`).join('')}</div>
+      <p class="es-lead">⭐ Qui a dit ça ? Répondez sur vos téléphones !</p>${qdaProgress(data, 'réponse(s)')}`;
+    tool = '⏭️ Révéler';
+  } else if (data.phase === 'creveal') {
+    body = `<div class="qda-answer sm qda-quote">« ${escHtml(data.quote)} »</div>
+      <div class="qda-author">C'était <b>${escHtml(data.author)}</b> !</div>
+      ${data.source ? `<p class="hint qda-source">${escHtml(data.source)}</p>` : ''}
+      <div class="qda-choices n${data.choices.length} done">${data.choices.map((c, i) => `<span class="${c.correct ? 'ok' : 'ko'}" style="--d:${0.4 + i * 0.06}s">${escHtml(c.name)}${c.voters.length ? `<small>${c.voters.map(escHtml).join(', ')}</small>` : ''}</span>`).join('')}</div>
+      <div class="player-grid">${data.gains.map(g => `<div class="pill">${escHtml(g.name)} +${g.points}</div>`).join('') || '<span class="hint">Personne n\'a trouvé !</span>'}</div>
+      <p class="hint">${data.isLast ? 'Résultats' : 'Citation suivante'} dans <span data-cg-deadline="${data.nextAt}" data-cg-format="s"></span></p>`;
+    tool = data.isLast ? '⏭️ Résultats' : '⏭️ Suivante';
   } else if (data.phase === 'reveal') {
     body = `<p class="qda-prompt">${escHtml(data.prompt)}</p>
       <div class="qda-answer sm">« ${escHtml(data.answer)} »</div>
@@ -1892,7 +2004,8 @@ function renderQuiadit(data) {
       <p class="hint">${data.isLast ? 'Résultats' : 'Réponse suivante'} dans <span data-cg-deadline="${data.nextAt}" data-cg-format="s"></span></p>`;
     tool = data.isLast ? '⏭️ Résultats' : '⏭️ Suivante';
   }
-  const badge = data.phase === 'write' ? '🗣️ Qui a dit ça ? · À vos réponses' : `🗣️ Qui a dit ça ? · Réponse ${data.index} / ${data.total}`;
+  const badge = data.phase === 'write' ? '🗣️ Qui a dit ça ? · À vos réponses'
+    : data.variant === 'celebre' ? `⭐ Qui a dit ça ? · Citation ${data.index} / ${data.total}` : `🗣️ Qui a dit ça ? · Réponse ${data.index} / ${data.total}`;
   app.innerHTML = `${QD_LOGO}${roundBadge(badge)}<div class="card wide qda-card">${body}</div>
     <div class="toolbar" style="justify-content:center"><button class="secondary" onclick="hostAction('skipPhase')">${tool}</button></div>`;
   const key = `${data.phase}|${data.index || 0}`;
@@ -1913,12 +2026,12 @@ function revealQuiadit(data) {
   app.innerHTML = `${QD_LOGO}
     ${roundBadge('🗣️ Qui a dit ça ? · résultat')}
     <div class="card wide">
-      ${data.error ? `<h2 class="title-font">${escHtml(data.error)}</h2>` : `<h2 class="title-font" style="color:var(--yellow)">🕵️ Meilleur détective : ${escHtml(data.ranking[0].name)}</h2>
+      ${data.error ? `<h2 class="title-font">${escHtml(data.error)}</h2>` : data.variant === 'celebre' ? `<h2 class="title-font" style="color:var(--yellow)">⭐ Incollable : ${escHtml(data.ranking[0].name)}</h2>` : `<h2 class="title-font" style="color:var(--yellow)">🕵️ Meilleur détective : ${escHtml(data.ranking[0].name)}</h2>
       ${data.sphinx ? `<p class="es-lead">🗿 Le plus mystérieux : <b>${escHtml(data.sphinx.name)}</b> (${data.sphinx.fooled} fois pas démasqué)</p>` : ''}`}
-      <table class="cg-stats"><thead><tr><th>Joueur</th><th>🕵️ Bien deviné</th><th>🗿 A dérouté</th><th>Points</th></tr></thead><tbody>
-        ${data.ranking.map(r => `<tr><td>${escHtml(r.name)}</td><td>${r.found}</td><td>${r.fooled}</td><td><b>${r.points}</b></td></tr>`).join('')}
+      ${data.ranking && data.ranking.length && data.ranking[0].points !== undefined ? hvGamePodium(data.ranking) : ''}
+      <table class="cg-stats hv-stats"><thead><tr><th>Joueur</th><th>🕵️ Bien deviné</th>${data.variant === 'celebre' ? '' : '<th>🗿 A dérouté</th>'}<th>Points</th></tr></thead><tbody>
+        ${data.ranking.map(r => `<tr><td>${escHtml(r.name)}</td><td>${r.found}</td>${data.variant === 'celebre' ? '' : `<td>${r.fooled}</td>`}<td><b>${r.points}</b></td></tr>`).join('')}
       </tbody></table>
-      <div class="player-grid">${scorePills(data.scores)}</div>
     </div>`;
   addButton('yellow', '🏁 Terminer', () => hostAction('finish'));
 }
@@ -1976,10 +2089,10 @@ function revealSondage(data) {
     <div class="card wide">
       ${data.error ? `<h2 class="title-font">${escHtml(data.error)}</h2>` : `<h2 class="title-font" style="color:var(--yellow)">🔮 Meilleur sondeur : ${escHtml(data.ranking[0].name)}</h2>
       ${data.star ? `<p class="es-lead">👑 Star de la soirée : <b>${escHtml(data.star.name)}</b> (élu·e ${data.star.elected} fois)</p>` : ''}`}
-      <table class="cg-stats"><thead><tr><th>Joueur</th><th>🔮 Avec la majorité</th><th>👑 Élu·e</th><th>Points</th></tr></thead><tbody>
+      ${data.ranking && data.ranking.length && data.ranking[0].points !== undefined ? hvGamePodium(data.ranking) : ''}
+      <table class="cg-stats hv-stats"><thead><tr><th>Joueur</th><th>🔮 Avec la majorité</th><th>👑 Élu·e</th><th>Points</th></tr></thead><tbody>
         ${data.ranking.map(r => `<tr><td>${escHtml(r.name)}</td><td>${r.majority}</td><td>${r.elected}</td><td><b>${r.points}</b></td></tr>`).join('')}
       </tbody></table>
-      <div class="player-grid">${scorePills(data.scores)}</div>
     </div>`;
   addButton('yellow', '🏁 Terminer', () => hostAction('finish'));
 }
@@ -1997,7 +2110,7 @@ function renderEclair(data) {
     const left = Math.max(0, data.deadline - Date.now());
     app.innerHTML = `${QD_LOGO}${badge}
       <div class="card wide ec-card">
-        <div class="ec-time"><i style="animation-duration:${left}ms"></i></div>
+        <div class="ec-time"><i data-hv-bar="${data.deadline}" data-hv-total="${data.answerMs || ''}"></i></div>
         <h2 class="ec-q">${escHtml(data.statement)}</h2>
         <div class="ec-choices"><span class="ec-v">VRAI</span><span class="ec-f">FAUX</span></div>
         <div class="bf-progress"><div class="bar"><span id="ecprog" style="width:${Math.round(100 * data.received / Math.max(1, data.expected))}%"></span></div><small id="ectxt">${data.received} / ${data.expected} réponse(s)</small></div>
@@ -2032,10 +2145,68 @@ function revealEclair(data) {
     ${roundBadge('🚦 Vrai ou Faux Éclair · résultat')}
     <div class="card wide">
       ${data.error ? `<h2 class="title-font">${escHtml(data.error)}</h2>` : `<h2 class="title-font" style="color:var(--yellow)">⚡ Plus rapide que l'éclair : ${escHtml(data.ranking[0].name)}</h2>`}
-      <table class="cg-stats"><thead><tr><th>Joueur</th><th>✅ Justes</th><th>❌ Fausses</th><th>🔥 Meilleure série</th><th>Points</th></tr></thead><tbody>
+      ${data.ranking && data.ranking.length && data.ranking[0].points !== undefined ? hvGamePodium(data.ranking) : ''}
+      <table class="cg-stats hv-stats"><thead><tr><th>Joueur</th><th>✅ Justes</th><th>❌ Fausses</th><th>🔥 Meilleure série</th><th>Points</th></tr></thead><tbody>
         ${data.ranking.map(r => `<tr><td>${escHtml(r.name)}</td><td>${r.good} / ${data.total}</td><td>${r.bad}</td><td>${r.best}</td><td><b>${r.points}</b></td></tr>`).join('')}
       </tbody></table>
-      <div class="player-grid">${scorePills(data.scores)}</div>
+    </div>`;
+  addButton('yellow', '🏁 Terminer', () => hostAction('finish'));
+}
+
+// ============================================================
+// SO BRITISH ! — écran TV : la phrase française + 4 versions anglaises
+// ============================================================
+let enLastKey = '';
+function renderEnglish(data) {
+  clearInterval(cgTicker);
+  const badge = roundBadge(`🎩 So British ! · ${data.index} / ${data.total}`);
+  const key = `${data.phase}|${data.index}`;
+  const same = key === enLastKey;
+  const L = ['A', 'B', 'C', 'D'];
+  if (data.phase === 'answer') {
+    const left = Math.max(0, data.deadline - Date.now());
+    app.innerHTML = `${QD_LOGO}${badge}
+      <div class="card wide en-card">
+        <div class="ec-time"><i data-hv-bar="${data.deadline}" data-hv-total="${data.answerMs || ''}"></i></div>
+        <p class="en-ask">Comment dit-on en anglais ? ${HVUi.levelChip(data.level)}</p>
+        <h2 class="en-fr">« ${escHtml(data.fr)} »</h2>
+        <div class="en-choices">${data.choices.map((c, i) => `<div class="en-ch"><b>${L[i]}</b><span>${escHtml(c)}</span></div>`).join('')}</div>
+        <div class="bf-progress"><div class="bar"><span id="enprog" style="width:${Math.round(100 * data.received / Math.max(1, data.expected))}%"></span></div><small id="entxt">${data.received} / ${data.expected} réponse(s)</small></div>
+      </div>
+      <div class="toolbar" style="justify-content:center"><button class="secondary" onclick="hostAction('skipPhase')">⏭️ Révéler</button></div>`;
+  } else if (data.phase === 'reveal') {
+    app.innerHTML = `${QD_LOGO}${badge}
+      <div class="card wide en-card">
+        <h2 class="en-fr sm">« ${escHtml(data.fr)} »</h2>
+        <div class="en-choices done">${data.choices.map((c, i) => `<div class="en-ch ${c.correct ? 'ok' : 'ko'}"><b>${c.correct ? '✓' : L[i]}</b><span>${escHtml(c.text)}</span>${c.voters.length ? `<small>${c.voters.map(escHtml).join(', ')}</small>` : ''}</div>`).join('')}</div>
+        ${data.note ? `<p class="ec-expl">💡 ${escHtml(data.note)}</p>` : ''}
+        <p class="es-lead">${data.nGood} bonne(s) réponse(s)${data.fastest ? ` · ⚡ ${escHtml(data.fastest.name)} en ${(data.fastest.ms / 1000).toFixed(1)} s` : ''}</p>
+        <div class="player-grid">${data.results.slice().sort((a, b) => b.points - a.points).map(r => `<div class="pill ${r.ok ? 'ok' : r.answered ? 'ko' : ''}">${escHtml(r.name)} ${r.points ? `+${r.points}` : '·'}${r.streak >= 3 ? ` 🔥${r.streak}` : ''}</div>`).join('')}</div>
+      </div>
+      <div class="toolbar" style="justify-content:center"><button class="secondary" onclick="hostAction('skipPhase')">⏭️ ${data.isLast ? 'Résultats' : 'Suivante'}</button></div>`;
+    if (!same && window.HVSfx) HVSfx.play(data.nGood ? 'good' : 'bad', 200);
+  }
+  if (same) app.querySelectorAll('.card, .logo').forEach(el => { el.style.animation = 'none'; el.classList.add('hv-still'); });
+  enLastKey = key;
+}
+function updateEnglish(data) {
+  if (data.kind !== 'progress') return;
+  const bar = document.getElementById('enprog'), txt = document.getElementById('entxt');
+  if (bar) bar.style.width = `${Math.round((data.received / Math.max(1, data.expected)) * 100)}%`;
+  if (txt) txt.textContent = `${data.received} / ${data.expected} réponse(s)`;
+}
+function revealEnglish(data) {
+  if (data.phase !== 'end') return;
+  clearInterval(cgTicker);
+  if (!data.error) confetti(80);
+  app.innerHTML = `${QD_LOGO}
+    ${roundBadge('🎩 So British ! · résultat')}
+    <div class="card wide">
+      ${data.error ? `<h2 class="title-font">${escHtml(data.error)}</h2>` : `<h2 class="title-font" style="color:var(--yellow)">🎩 Gentleman du jour : ${escHtml(data.ranking[0].name)}</h2>`}
+      ${data.ranking && data.ranking.length && data.ranking[0].points !== undefined ? hvGamePodium(data.ranking) : ''}
+      <table class="cg-stats hv-stats"><thead><tr><th>Joueur</th><th>✅ Justes</th><th>🔥 Meilleure série</th><th>Points</th></tr></thead><tbody>
+        ${data.ranking.map(r => `<tr><td>${escHtml(r.name)}</td><td>${r.good} / ${data.total}</td><td>${r.best}</td><td><b>${r.points}</b></td></tr>`).join('')}
+      </tbody></table>
     </div>`;
   addButton('yellow', '🏁 Terminer', () => hostAction('finish'));
 }
@@ -2076,20 +2247,8 @@ function qdAutoStart(nextAt, paused) {
   tick();
 }
 
-// Podium (3 marches) + reste du classement ; list : [{ name, score, rank, gained? }]
-function qdPodium(list) {
-  const atRank = (r) => list.filter((x) => x.rank === r);
-  const step = (r, cls, medal) => {
-    const g = atRank(r);
-    return g.length ? `<div class="podium-step ${cls}"><span class="ps-medal">${medal}</span>
-      <span class="ps-name">${g.map((x) => escHtml(x.name)).join('<br>')}</span>
-      <span class="ps-score">${g[0].score}</span>${g.length > 1 ? '<small>ex aequo</small>' : ''}
-      ${g.some((x) => x.gained) ? `<small>${g.map((x) => (x.gained ? `+${x.gained}` : '')).filter(Boolean).join(' / ')} cette manche</small>` : ''}</div>` : '';
-  };
-  const rest = list.filter((x) => x.rank > 3);
-  return `<div class="podium">${step(2, 'p2', '🥈')}${step(1, 'p1', '🥇')}${step(3, 'p3', '🥉')}</div>
-    ${rest.length ? `<div class="ranking">${rest.map((x) => `<div class="rk"><b>${x.rank}e</b><span>${escHtml(x.name)}</span>${x.score} pts${x.gained ? `<em>+${x.gained}</em>` : ''}</div>`).join('')}</div>` : ''}`;
-}
+// Podium du Quiz Duel : le podium commun.
+function qdPodium(list) { return hvPodium(list); }
 
 function renderQuizduel(data) {
   document.body.classList.add('hv-ingame');
@@ -2149,7 +2308,8 @@ function renderQuizduel(data) {
   } else if (data.phase === 'question') {
     app.innerHTML = `
       ${QD_LOGO}
-      ${roundBadge(`${data.themeIcon || '⚡'} ${escHtml(data.themeName)} · question ${data.questionIndex + 1} / ${data.totalQuestions}${data.hard ? ' · 🔥 difficile' : ''}`)}
+      ${roundBadge(`${data.themeIcon || '⚡'} ${escHtml(data.themeName)} · question ${data.questionIndex + 1} / ${data.totalQuestions}`)}
+      <div style="margin:-4px 0 8px">${HVUi.levelChip(!!data.hard)}</div>
       <div class="card wide">
         <div class="timer-ring" id="miscTimer">--:--</div>
         ${qzTypeHint(data)}
@@ -2594,16 +2754,22 @@ function renderTimesup(data) {
 let tuBarInterval = null;
 function startTuBar(id, deadline, duration) {
   clearInterval(tuBarInterval);
-  if (!deadline || !duration) return;
+  const bar = document.getElementById(id);
+  if (!deadline || !duration || !bar) return;
+  // La barre se vide en continu (animation du navigateur) ; seule la couleur change par paliers.
+  bar.style.width = '100%';
+  bar.style.transition = 'background .4s';
+  bar.dataset.hvBar = deadline;
+  bar.dataset.hvTotal = duration * 1000;
   const tick = () => {
     const el = document.getElementById(id);
     if (!el) { clearInterval(tuBarInterval); return; }
-    const ratio = Math.max(0, Math.min(1, (deadline - Date.now()) / (duration * 1000)));
-    el.style.width = (ratio * 100) + '%';
+    const ratio = Math.max(0, Math.min(1, (deadline - HVTime.now()) / (duration * 1000)));
     el.style.background = ratio > 0.5 ? '' : ratio > 0.2 ? '#ffb703' : '#e63946';
   };
+  HVTime.kick();
   tick();
-  tuBarInterval = setInterval(tick, 250);
+  tuBarInterval = setInterval(tick, 500);
 }
 
 // Carte affichée sur l'écran hôte (partie sur un seul écran / manette unique)

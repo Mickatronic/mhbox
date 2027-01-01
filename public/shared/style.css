@@ -349,6 +349,11 @@ a { color: var(--gold-2); }
   box-shadow: 0 0 0 6px rgba(232, 184, 74, .08);
 }
 .timer-ring.low { border-color: var(--ko); color: var(--ko); animation: pulse .6s infinite; }
+/* Anneau qui se vide (piloté par /shared/hvtime.js via --hv-p) */
+.timer-ring.hv-ring { position: relative; isolation: isolate; border-color: transparent; background: conic-gradient(var(--gold) calc(var(--hv-p, 1) * 1turn), rgba(255, 255, 255, .08) 0); }
+.timer-ring.hv-ring::before { content: ''; position: absolute; inset: 5px; border-radius: 50%; background: var(--night); z-index: -1; }
+.timer-ring.hv-ring.low { background: conic-gradient(var(--ko) calc(var(--hv-p, 1) * 1turn), rgba(255, 255, 255, .08) 0); }
+.timer-ring.sm.hv-ring::before { inset: 7px; }
 
 /* --- Cartes (Conteur / Dixit-like) ------------------------------------- */
 .card-grid { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 14px; }
@@ -652,7 +657,8 @@ body.no-anim .confetti { display: none !important; }
 @keyframes hvPop { from { opacity: 0; transform: scale(.92); } to { opacity: 1; transform: none; } }
 @keyframes hvGlow { 0% { box-shadow: 0 0 0 0 rgba(46, 204, 113, .55); } 100% { box-shadow: 0 0 0 16px rgba(46, 204, 113, 0); } }
 @keyframes hvShake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
-@keyframes hvFocus { from { opacity: 0; letter-spacing: .18em; filter: blur(4px); } to { opacity: 1; filter: none; } }
+/* Apparition « mise au point » : uniquement opacité + transform (le flou et l'espacement animés saccadaient sur les box TV). */
+@keyframes hvFocus { from { opacity: 0; transform: scale(1.06); } to { opacity: 1; transform: none; } }
 @keyframes hvSheen { from { background-position: 160% 0; } to { background-position: -60% 0; } }
 .answer-card { animation: hvRise .42s var(--ease) backwards; }
 .answer-card:nth-child(2), .bf-options li:nth-child(2), .player-grid .pill:nth-child(2) { animation-delay: .06s; }
@@ -671,6 +677,9 @@ body.no-anim .confetti { display: none !important; }
 .cg-finalist { transition: border-color .3s, box-shadow .3s; }
 /* Même écran réaffiché (correction, vote reçu…) : pas de nouvelle cascade. */
 .hv-still .answer-card:not(.is-right):not(.is-wrong), .hv-still .bf-options li, .hv-still .bf-word, .hv-still .pill { animation: none; }
+.hv-still *:not(.is-right):not(.is-wrong):not(.timer-ring):not(.hv-keep) { animation: none !important; }
+/* Écran TV : pas de flou d'arrière-plan (coûteux sur les box / Chromecast). */
+body.tv-view .hv-nav, body.tv-view .hv-menu { backdrop-filter: none; }
 @media (prefers-reduced-motion: reduce) {
   .answer-card, .bf-options li, .player-grid .pill, .cg-ballots .pill, .bf-word, .bf-reveal li.real { animation: none !important; }
 }
@@ -850,9 +859,7 @@ body.no-anim .confetti { display: none !important; }
 /* ---- Vrai ou Faux Éclair ---- */
 .ec-card, .ec-phone { text-align: center; }
 .ec-time { height: 8px; border-radius: 99px; background: rgba(255, 255, 255, .08); overflow: hidden; margin: 4px 0 14px; }
-.ec-time i { display: block; height: 100%; width: 100%; background: linear-gradient(90deg, #ff7b7b, var(--yellow, #E8B84A)); transform-origin: left; animation: ecShrink linear forwards; }
-@keyframes ecShrink { to { transform: scaleX(0); } }
-body.no-anim .ec-time i { animation: ecShrink linear forwards !important; }
+.ec-time i { display: block; height: 100%; width: 100%; background: linear-gradient(90deg, #ff7b7b, var(--yellow, #E8B84A)); transform-origin: left; will-change: transform; }
 .ec-q { font-size: 2.4rem; line-height: 1.25; max-width: 1000px; margin: 10px auto 18px; animation: hvFocus .4s var(--ease) backwards; }
 .ec-q.sm { font-size: 1.5rem; opacity: .85; animation: none; }
 .ec-choices { display: flex; gap: 18px; justify-content: center; margin-bottom: 14px; }
@@ -870,3 +877,86 @@ body.no-anim .ec-time i { animation: ecShrink linear forwards !important; }
 .ec-btn:disabled { opacity: .35; }
 .ec-btn.sel { opacity: 1; border-color: #fff; transform: scale(.98); }
 @media (prefers-reduced-motion: reduce) { .ec-q, .ec-answer { animation: none; } }
+
+/* ---- Qui a dit ça ? · variante célébrités ---- */
+.qda-quote { font-style: italic; }
+.qda-choices { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; max-width: 980px; margin: 6px auto 14px; }
+.qda-choices.n4 { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 760px; }
+.qda-choices span { padding: 12px 10px; border-radius: 12px; background: var(--night-3, #22223a); border: 1px solid var(--line-soft); font-weight: 800; font-size: 1.2rem; animation: hvPop .3s var(--ease) var(--d) backwards; }
+.qda-choices span small { display: block; font-weight: 600; font-size: .8rem; opacity: .7; margin-top: 3px; }
+.qda-choices.done span.ok { background: rgba(46, 204, 113, .18); border-color: var(--ok, #2ecc71); color: #8BE3AE; }
+.qda-choices.done span.ko { opacity: .55; }
+.qda-source { margin: -6px 0 10px; }
+@media (prefers-reduced-motion: reduce) { .qda-choices span { animation: none; } }
+
+/* ---- So British ! ---- */
+.en-card, .en-phone { text-align: center; }
+.en-ask { margin: 0; opacity: .8; font-size: 1.1rem; }
+.en-lv { margin-left: 8px; font-size: .9rem; opacity: .85; }
+.en-fr { font-size: 2.3rem; line-height: 1.25; max-width: 1000px; margin: 8px auto 18px; animation: hvFocus .4s var(--ease) backwards; }
+.en-fr.sm { font-size: 1.5rem; opacity: .85; animation: none; }
+.en-choices { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; max-width: 1100px; margin: 0 auto 14px; text-align: left; }
+.en-ch { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding: 12px 16px; border-radius: 14px; background: rgba(255, 255, 255, .06); border: 2px solid transparent; font-size: 1.35rem; font-weight: 700; }
+.en-ch b { flex: 0 0 auto; width: 38px; height: 38px; display: grid; place-items: center; border-radius: 50%; background: rgba(255, 255, 255, .12); font-weight: 900; }
+.en-ch span { flex: 1 1 200px; }
+.en-ch small { flex: 1 1 100%; font-size: .9rem; opacity: .75; font-weight: 600; padding-left: 50px; }
+.en-choices.done .en-ch.ok { border-color: #6FDB97; background: rgba(46, 204, 113, .16); animation: hvPop .45s cubic-bezier(.2, .9, .3, 1.3) backwards; }
+.en-choices.done .en-ch.ok b { background: #6FDB97; color: #10140f; }
+.en-choices.done .en-ch.ko { opacity: .5; text-decoration: line-through; text-decoration-color: rgba(255, 138, 138, .7); }
+.en-pfr { font-size: 1.2rem; font-weight: 800; line-height: 1.3; }
+.en-pfr.sm { font-size: 1.05rem; color: #6FDB97; }
+.en-btns { display: grid; gap: 10px; margin-top: 8px; }
+.en-btn { display: flex; align-items: center; gap: 10px; text-align: left; padding: 14px 12px; border-radius: 14px; font-size: 1.05rem; font-weight: 700; border: 3px solid transparent; background: rgba(255, 255, 255, .08); color: inherit; }
+.en-btn b { flex: 0 0 auto; width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; background: rgba(255, 255, 255, .15); }
+.en-btn:disabled { opacity: .4; }
+.en-btn.sel { opacity: 1; border-color: var(--yellow, #E8B84A); }
+@media (max-width: 900px) { .en-choices { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .en-fr, .en-choices.done .en-ch.ok { animation: none; } }
+
+/* ---- 🎯 À qui de jouer (TV + téléphones) ---- */
+.hv-turn { display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap; width: fit-content; max-width: 92%; margin: 4px auto 12px; padding: 10px 26px; border-radius: 99px; background: linear-gradient(90deg, rgba(232, 184, 74, .22), rgba(232, 184, 74, .1)); border: 2px solid var(--gold); font-size: 1.6rem; font-weight: 800; color: var(--ivory); box-shadow: 0 0 24px rgba(232, 184, 74, .25); animation: hvPop .4s var(--ease) backwards; }
+.hv-turn b { color: var(--gold-2); font-size: 1.15em; }
+.hv-turn small { font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; opacity: .75; }
+.hv-turn-ico { font-size: 1.3em; }
+.hv-turn.phone { font-size: 1.1rem; padding: 8px 16px; margin: 2px auto 10px; }
+.hv-turn.phone.me { background: var(--gold); color: #1A1408; font-size: 1.4rem; animation: hvPop .4s var(--ease) backwards, pulse 1.4s ease-in-out .4s infinite; }
+.hv-turn.phone.me b { color: #1A1408; }
+
+/* ---- ⏱️ Minuteur du téléphone (barre en haut + secondes) ---- */
+.hv-ptimer { position: fixed; top: 0; left: 0; right: 0; z-index: 55; pointer-events: none; opacity: 0; transition: opacity .25s; }
+.hv-ptimer.on { opacity: 1; }
+.hv-ptimer-bar { height: 6px; background: rgba(255, 255, 255, .08); overflow: hidden; }
+.hv-ptimer-bar i { display: block; height: 100%; width: 100%; background: linear-gradient(90deg, #ff7b7b, var(--gold, #E8B84A)); will-change: transform; }
+.hv-ptimer-num { position: absolute; top: 10px; right: 10px; min-width: 44px; padding: 4px 10px; border-radius: 99px; background: rgba(10, 10, 18, .85); border: 1px solid var(--gold); color: var(--gold-2); font-weight: 900; font-size: 1.1rem; text-align: center; font-variant-numeric: tabular-nums; }
+.hv-ptimer-num.low { border-color: var(--ko); color: var(--ko); animation: pulse .6s infinite; }
+@media (prefers-reduced-motion: reduce) { .hv-turn, .hv-turn.phone.me { animation: none; } }
+
+/* ---- 🎬 Présentation d'un jeu (avant son lancement) ---- */
+.hv-intro { text-align: center; }
+.hv-intro-icon { font-size: 5rem; line-height: 1; animation: hvPop .5s cubic-bezier(.2, .9, .3, 1.3) backwards; }
+.hv-intro-title { font-family: var(--font-display); font-size: 3.2rem; margin: 10px 0 8px; color: var(--gold-2); animation: hvRise .45s var(--ease) .1s backwards; }
+.hv-intro-chips { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-bottom: 12px; animation: hvRise .45s var(--ease) .2s backwards; }
+.hv-intro-chips span { padding: 4px 14px; border-radius: 99px; background: rgba(232, 184, 74, .12); border: 1px solid rgba(232, 184, 74, .35); font-weight: 700; }
+.hv-intro-desc { max-width: 900px; margin: 0 auto 18px; font-size: 1.45rem; line-height: 1.45; opacity: .92; animation: hvRise .45s var(--ease) .3s backwards; }
+.hv-intro-go { display: flex; flex-direction: column; align-items: center; gap: 4px; font-weight: 800; text-transform: uppercase; letter-spacing: .12em; font-size: .9rem; opacity: .9; }
+.hv-intro-ring { width: 120px; height: 120px; font-size: 3rem; margin-top: 6px; }
+.hv-intro.phone .hv-intro-icon { font-size: 3.4rem; }
+.hv-intro.phone .hv-intro-title { font-size: 1.9rem; }
+.hv-intro.phone .hv-intro-desc { font-size: 1.02rem; }
+.hv-intro.phone .hv-intro-ring { width: 96px; height: 96px; font-size: 2.4rem; }
+@media (prefers-reduced-motion: reduce) { .hv-intro-icon, .hv-intro-title, .hv-intro-chips, .hv-intro-desc { animation: none; } }
+
+/* ---- 🏆 Écrans de fin : même mise en page partout (titre, podium, tableau, scores) ---- */
+.hv-end .podium, .card .podium { margin-top: 14px; }
+.podium-step .ps-score small { font-size: .55em; opacity: .75; }
+.cg-stats.hv-stats { max-width: 760px; margin-top: 18px; border-radius: 12px; overflow: hidden; background: rgba(255, 255, 255, .03); }
+.cg-stats.hv-stats thead th { background: rgba(232, 184, 74, .12); color: var(--gold-2); font-size: .85rem; text-transform: uppercase; letter-spacing: .06em; }
+.cg-stats.hv-stats tbody tr:first-child td { color: var(--gold-2); font-weight: 800; }
+.cg-stats.hv-stats tbody tr:nth-child(even) td { background: rgba(255, 255, 255, .025); }
+
+/* ---- Pastille de difficulté ---- */
+.hv-lv { display: inline-block; padding: 2px 12px; border-radius: 99px; font-size: .85rem; font-weight: 800; letter-spacing: .02em; vertical-align: middle; border: 1px solid; }
+.hv-lv.lv1 { color: #6FDB97; border-color: rgba(111, 219, 151, .5); background: rgba(46, 204, 113, .12); }
+.hv-lv.lv2 { color: #F4D27A; border-color: rgba(232, 184, 74, .5); background: rgba(232, 184, 74, .12); }
+.hv-lv.lv3 { color: #ff9a9a; border-color: rgba(255, 123, 123, .5); background: rgba(255, 123, 123, .12); }
+.hv-ptimer.bar-only .hv-ptimer-num { display: none; }

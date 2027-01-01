@@ -10,141 +10,222 @@
       "q": "Quelle est la distance officielle d'un marathon ?",
       "answer": 42.195,
       "unit": "km",
-      "note": "42,195 km."
+      "note": "42,195 km.",
+      "level": 2
     },
     {
       "q": "Quel est le record du monde du 100 m d'Usain Bolt ?",
       "answer": 9.58,
       "unit": "secondes",
-      "note": "9,58 s, à Berlin en 2009."
+      "note": "9,58 s, à Berlin en 2009.",
+      "level": 2
     },
     {
       "q": "Combien de Coupes du monde de football le Brésil a-t-il gagnées ?",
       "answer": 5,
       "unit": "coupes",
-      "note": "1958, 1962, 1970, 1994, 2002."
+      "note": "1958, 1962, 1970, 1994, 2002.",
+      "level": 1
     },
     {
       "q": "Combien de titres de champion du monde de F1 Michael Schumacher a-t-il remportés ?",
       "answer": 7,
       "unit": "titres",
-      "note": "Record partagé avec Lewis Hamilton."
+      "note": "Record partagé avec Lewis Hamilton.",
+      "level": 2
     },
     {
       "q": "Combien de tournois du Grand Chelem Rafael Nadal a-t-il gagnés ?",
       "answer": 22,
       "unit": "titres",
-      "note": "Dont 14 à Roland-Garros."
+      "note": "Dont 14 à Roland-Garros.",
+      "level": 2
     },
     {
       "q": "Combien de fois Rafael Nadal a-t-il gagné Roland-Garros ?",
       "answer": 14,
-      "unit": "fois"
+      "unit": "fois",
+      "level": 2
     },
     {
       "q": "À quelle hauteur se trouve un panier de basket ?",
       "answer": 3.05,
       "unit": "mètres",
-      "note": "3,05 m, soit 10 pieds."
+      "note": "3,05 m, soit 10 pieds.",
+      "level": 2
     },
     {
       "q": "Quelle est la longueur d'un bassin olympique ?",
       "answer": 50,
-      "unit": "mètres"
+      "unit": "mètres",
+      "level": 2
     },
     {
       "q": "Combien de Tours de France Bernard Hinault a-t-il remportés ?",
       "answer": 5,
       "unit": "victoires",
-      "note": "Comme Anquetil, Merckx et Indurain."
+      "note": "Comme Anquetil, Merckx et Indurain.",
+      "level": 3
     },
     {
       "q": "Combien de joueurs compte une équipe de rugby à XV sur le terrain ?",
       "answer": 15,
-      "unit": "joueurs"
+      "unit": "joueurs",
+      "level": 1
     },
     {
       "q": "Combien de cases compte un échiquier ?",
       "answer": 64,
-      "unit": "cases"
+      "unit": "cases",
+      "level": 1
     },
     {
       "q": "Combien de cartes compte un jeu de tarot ?",
       "answer": 78,
-      "unit": "cartes"
+      "unit": "cartes",
+      "level": 2
     },
     {
       "q": "Combien de pions compte un jeu de dames international au départ ?",
       "answer": 40,
       "unit": "pions",
-      "note": "20 par joueur, sur un damier de 100 cases."
+      "note": "20 par joueur, sur un damier de 100 cases.",
+      "level": 3
     },
     {
       "q": "Combien de touches compte un piano classique ?",
       "answer": 88,
       "unit": "touches",
-      "note": "52 blanches et 36 noires."
+      "note": "52 blanches et 36 noires.",
+      "level": 3
     },
     {
       "q": "Combien de points au total sur les six faces d'un dé à jouer ?",
       "answer": 21,
       "unit": "points",
-      "note": "1 + 2 + 3 + 4 + 5 + 6."
+      "note": "1 + 2 + 3 + 4 + 5 + 6.",
+      "level": 2
     },
     {
       "q": "Combien de cases compte le plateau du Monopoly ?",
       "answer": 40,
-      "unit": "cases"
+      "unit": "cases",
+      "level": 2
     },
     {
       "q": "Combien de minutes dure un match de football, hors arrêts de jeu et prolongations ?",
       "answer": 90,
-      "unit": "minutes"
+      "unit": "minutes",
+      "level": 1
     },
     {
       "q": "Combien de médailles d'or la France a-t-elle remportées aux JO de Paris 2024 ?",
       "answer": 16,
       "unit": "médailles d'or",
-      "note": "16 en or, 64 au total."
+      "note": "16 en or, 64 au total.",
+      "level": 3
     },
     {
       "q": "Combien de kilomètres environ fait le Tour de France chaque année ?",
       "answer": 3400,
       "unit": "km",
-      "note": "Autour de 3 300 à 3 500 km selon les éditions."
+      "note": "Autour de 3 300 à 3 500 km selon les éditions.",
+      "level": 3
     },
     {
       "q": "Combien de joueurs compte une équipe de volley-ball sur le terrain ?",
       "answer": 6,
-      "unit": "joueurs"
+      "unit": "joueurs",
+      "level": 2
     },
     {
       "q": "Combien de quilles faut-il renverser pour faire un strike au bowling ?",
       "answer": 10,
-      "unit": "quilles"
+      "unit": "quilles",
+      "level": 1
     },
     {
       "q": "Quelle est la hauteur d'un filet de tennis en son centre ?",
       "answer": 91.4,
       "unit": "cm",
-      "note": "0,914 m, soit 3 pieds."
+      "note": "0,914 m, soit 3 pieds.",
+      "level": 3
     },
     {
       "q": "En combien de sets gagnants se joue un match masculin de Grand Chelem ?",
       "answer": 3,
       "unit": "sets",
-      "note": "Au meilleur des cinq sets."
+      "note": "Au meilleur des cinq sets.",
+      "level": 2
     },
     {
       "q": "Combien d'anneaux compte le drapeau olympique ?",
       "answer": 5,
-      "unit": "anneaux"
+      "unit": "anneaux",
+      "level": 1
     },
     {
       "q": "Combien de pièces compte un Rubik's Cube classique visibles de l'extérieur ?",
       "answer": 26,
       "unit": "pièces",
-      "note": "8 coins, 12 arêtes et 6 centres."
+      "note": "8 coins, 12 arêtes et 6 centres.",
+      "level": 3
+    },
+    {
+      "q": "Combien de trous compte un parcours de golf classique ?",
+      "answer": 18,
+      "unit": "trous",
+      "note": "Certains petits parcours n'en ont que 9.",
+      "level": 1
+    },
+    {
+      "q": "Combien de points vaut un essai au rugby à XV ?",
+      "answer": 5,
+      "unit": "points",
+      "note": "Plus 2 points si la transformation est réussie.",
+      "level": 2
+    },
+    {
+      "q": "Combien de mètres fait un tour de piste d'athlétisme standard ?",
+      "answer": 400,
+      "unit": "mètres",
+      "note": "Mesuré dans le couloir intérieur.",
+      "level": 1
+    },
+    {
+      "q": "Combien de Ballons d'or Lionel Messi a-t-il remportés ?",
+      "answer": 8,
+      "unit": "Ballons d'or",
+      "note": "Un record ; le dernier en 2023.",
+      "level": 2
+    },
+    {
+      "q": "Combien de titres du Grand Chelem Roger Federer a-t-il remportés ?",
+      "answer": 20,
+      "unit": "titres",
+      "note": "Dont 8 à Wimbledon.",
+      "level": 2
+    },
+    {
+      "q": "Combien de médailles d'or olympiques Teddy Riner a-t-il gagnées (Paris 2024 compris) ?",
+      "answer": 5,
+      "unit": "médailles d'or",
+      "note": "Trois en individuel et deux par équipes.",
+      "level": 3
+    },
+    {
+      "q": "Combien de minutes de jeu dure un match de basket NBA ?",
+      "answer": 48,
+      "unit": "minutes",
+      "note": "Quatre quarts-temps de 12 minutes (10 minutes en Europe).",
+      "level": 3
+    },
+    {
+      "q": "Combien d'étapes compte généralement le Tour de France ?",
+      "answer": 21,
+      "unit": "étapes",
+      "note": "Sur trois semaines, avec deux jours de repos.",
+      "level": 2
     }
   ]
 }

@@ -1,0 +1,339 @@
+{
+  "name": "Les bases",
+  "icon": "🔤",
+  "tags": [
+    "facile"
+  ],
+  "items": [
+    {
+      "fr": "J'ai 20 ans.",
+      "en": "I am 20 years old.",
+      "traps": [
+        "I have 20 years.",
+        "I have 20 years old.",
+        "I am 20 years."
+      ],
+      "note": "En anglais, on « est » son âge : to be + years old.",
+      "level": 1
+    },
+    {
+      "fr": "J'ai faim.",
+      "en": "I'm hungry.",
+      "traps": [
+        "I have hunger.",
+        "I have hungry.",
+        "I am hunger."
+      ],
+      "note": "La faim, la soif, le froid… se disent avec to be.",
+      "level": 1
+    },
+    {
+      "fr": "J'ai froid.",
+      "en": "I'm cold.",
+      "traps": [
+        "I have cold.",
+        "I have a cold.",
+        "I am cool."
+      ],
+      "note": "« I have a cold » veut dire « j'ai un rhume ».",
+      "level": 1
+    },
+    {
+      "fr": "Je suis d'accord.",
+      "en": "I agree.",
+      "traps": [
+        "I am agree.",
+        "I am agreed.",
+        "I'm according."
+      ],
+      "note": "Agree est un verbe : pas besoin de to be.",
+      "level": 1
+    },
+    {
+      "fr": "Comment ça va ?",
+      "en": "How are you?",
+      "traps": [
+        "How goes it you?",
+        "How do you go?",
+        "How is it going you?"
+      ],
+      "note": "« How are you doing? » marche aussi.",
+      "level": 1
+    },
+    {
+      "fr": "Je m'appelle Paul.",
+      "en": "My name is Paul.",
+      "traps": [
+        "I call myself Paul.",
+        "I am calling Paul.",
+        "Me call Paul."
+      ],
+      "note": "« I'm Paul » est aussi très courant.",
+      "level": 1
+    },
+    {
+      "fr": "Il fait beau.",
+      "en": "The weather is nice.",
+      "traps": [
+        "It makes beautiful.",
+        "It does nice.",
+        "He makes beautiful."
+      ],
+      "note": "On peut dire aussi « It's sunny » ou « It's a nice day ».",
+      "level": 1
+    },
+    {
+      "fr": "Depuis combien de temps habites-tu ici ?",
+      "en": "How long have you lived here?",
+      "traps": [
+        "Since how much time do you live here?",
+        "Since when you live here?",
+        "How long do you live here?"
+      ],
+      "note": "Pour une action qui dure encore, on utilise le present perfect.",
+      "level": 2
+    },
+    {
+      "fr": "J'habite ici depuis 5 ans.",
+      "en": "I have lived here for 5 years.",
+      "traps": [
+        "I live here since 5 years.",
+        "I am living here since 5 years.",
+        "I lived here since 5 years."
+      ],
+      "note": "Depuis + durée = for, avec le present perfect.",
+      "level": 2
+    },
+    {
+      "fr": "Il est médecin.",
+      "en": "He's a doctor.",
+      "traps": [
+        "He's doctor.",
+        "He is the doctor.",
+        "He makes doctor."
+      ],
+      "note": "Devant un métier, l'article a est obligatoire.",
+      "level": 1
+    },
+    {
+      "fr": "Je suis allé à Londres l'année dernière.",
+      "en": "I went to London last year.",
+      "traps": [
+        "I have been to London last year.",
+        "I am gone to London last year.",
+        "I went in London the last year."
+      ],
+      "note": "Avec une date passée précise, on emploie le prétérit.",
+      "level": 2
+    },
+    {
+      "fr": "Peux-tu m'aider ?",
+      "en": "Can you help me?",
+      "traps": [
+        "Can you help to me?",
+        "Can you to help me?",
+        "Do you can help me?"
+      ],
+      "note": "Après can, le verbe se met sans to.",
+      "level": 1
+    },
+    {
+      "fr": "Je n'ai pas d'argent.",
+      "en": "I don't have any money.",
+      "traps": [
+        "I have not money.",
+        "I don't have no money.",
+        "I haven't moneys."
+      ],
+      "note": "Money est indénombrable : jamais de s.",
+      "level": 1
+    },
+    {
+      "fr": "Les informations sont bonnes.",
+      "en": "The information is good.",
+      "traps": [
+        "The informations are good.",
+        "The informations is good.",
+        "The information are good."
+      ],
+      "note": "Information est indénombrable : pas de pluriel.",
+      "level": 2
+    },
+    {
+      "fr": "Il m'a donné des conseils.",
+      "en": "He gave me some advice.",
+      "traps": [
+        "He gave me some advices.",
+        "He gave me an advice.",
+        "He gave to me advices."
+      ],
+      "note": "Advice est indénombrable ; « un conseil » = a piece of advice.",
+      "level": 2
+    },
+    {
+      "fr": "Mes cheveux sont longs.",
+      "en": "My hair is long.",
+      "traps": [
+        "My hairs are long.",
+        "My hair are long.",
+        "My hairs is long."
+      ],
+      "note": "Hair (la chevelure) est indénombrable.",
+      "level": 2
+    },
+    {
+      "fr": "C'est le meilleur film que j'aie jamais vu.",
+      "en": "It's the best film I've ever seen.",
+      "traps": [
+        "It's the better film I ever saw.",
+        "It's the most good film I've ever seen.",
+        "It's the best film I've never seen."
+      ],
+      "note": "Superlatif irrégulier : good, better, the best.",
+      "level": 2
+    },
+    {
+      "fr": "Il est plus grand que moi.",
+      "en": "He's taller than me.",
+      "traps": [
+        "He's more tall than me.",
+        "He's taller that me.",
+        "He's more taller than me."
+      ],
+      "note": "Adjectif court : -er + than.",
+      "level": 1
+    },
+    {
+      "fr": "Je suis en train de manger.",
+      "en": "I'm eating.",
+      "traps": [
+        "I'm in train of eating.",
+        "I eat now.",
+        "I'm on train to eat."
+      ],
+      "note": "Le présent en -ing décrit l'action en cours.",
+      "level": 1
+    },
+    {
+      "fr": "Ça dépend de toi.",
+      "en": "It depends on you.",
+      "traps": [
+        "It depends of you.",
+        "It's depending of you.",
+        "That depends from you."
+      ],
+      "note": "On dit depend on, pas of.",
+      "level": 2
+    },
+    {
+      "fr": "Je t'attends.",
+      "en": "I'm waiting for you.",
+      "traps": [
+        "I'm waiting you.",
+        "I wait you.",
+        "I'm attending you."
+      ],
+      "note": "Wait se construit avec for ; attend veut dire assister à.",
+      "level": 2
+    },
+    {
+      "fr": "Écoute-moi !",
+      "en": "Listen to me!",
+      "traps": [
+        "Listen me!",
+        "Hear me!",
+        "Listen at me!"
+      ],
+      "note": "Listen se construit avec to.",
+      "level": 1
+    },
+    {
+      "fr": "Il est arrivé à Paris.",
+      "en": "He arrived in Paris.",
+      "traps": [
+        "He arrived to Paris.",
+        "He arrived at Paris.",
+        "He is arrived in Paris."
+      ],
+      "note": "Arrive in pour une ville ou un pays, arrive at pour un lieu précis.",
+      "level": 2
+    },
+    {
+      "fr": "On se voit demain !",
+      "en": "See you tomorrow!",
+      "traps": [
+        "We see us tomorrow!",
+        "We look us tomorrow!",
+        "See us tomorrow!"
+      ],
+      "note": "Une formule toute faite.",
+      "level": 1
+    },
+    {
+      "fr": "Combien ça coûte ?",
+      "en": "How much is it?",
+      "traps": [
+        "How many it costs?",
+        "How much does it cost it?",
+        "How many is it?"
+      ],
+      "note": "How much pour l'argent (indénombrable). « How much does it cost? » se dit aussi.",
+      "level": 1
+    },
+    {
+      "fr": "Je suis né en 1990.",
+      "en": "I was born in 1990.",
+      "traps": [
+        "I am born in 1990.",
+        "I born in 1990.",
+        "I was born on 1990."
+      ],
+      "note": "Né = was born (passif), et in devant une année.",
+      "level": 1
+    },
+    {
+      "fr": "Il y a beaucoup de monde.",
+      "en": "There are a lot of people.",
+      "traps": [
+        "There is a lot of world.",
+        "It has many people.",
+        "There has a lot of people."
+      ],
+      "note": "« Monde » ici, c'est people ; il y a = there is / there are.",
+      "level": 1
+    },
+    {
+      "fr": "Je viens de finir.",
+      "en": "I've just finished.",
+      "traps": [
+        "I come from finishing.",
+        "I come to finish.",
+        "I just come to finish."
+      ],
+      "note": "« Venir de » = have just + participe.",
+      "level": 2
+    },
+    {
+      "fr": "Je suis très content de te voir.",
+      "en": "I'm very happy to see you.",
+      "traps": [
+        "I'm very content to see you.",
+        "I'm very contented of seeing you.",
+        "I'm too happy to see you."
+      ],
+      "note": "Too veut dire « trop », pas « très ».",
+      "level": 2
+    },
+    {
+      "fr": "Ma sœur est plus âgée que moi.",
+      "en": "My sister is older than me.",
+      "traps": [
+        "My sister is more old than me.",
+        "My sister is elder that me.",
+        "My sister has more years than me."
+      ],
+      "note": "Older than ; elder ne s'emploie pas avec than.",
+      "level": 2
+    }
+  ]
+}

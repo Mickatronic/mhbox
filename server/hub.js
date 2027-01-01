@@ -8,6 +8,16 @@
 function stopGameTimer(room) {
   const gs = room.gameState;
   if (gs && gs.timer) { clearTimeout(gs.timer); gs.timer = null; }
+  if (room.introTimer) { clearTimeout(room.introTimer); room.introTimer = null; }
+  room.lastIntro = null;
+}
+
+// Présentation avant chaque jeu : nom, genre, règle courte et compte à rebours (TV + téléphones).
+// Durée : config.introSeconds (réglage de l'hôte, 0 = pas de présentation), sinon HV_INTRO_SECONDS, sinon 8 s.
+function introSeconds(config) {
+  const v = config && config.introSeconds !== undefined ? config.introSeconds : process.env.HV_INTRO_SECONDS;
+  const n = parseInt(v === undefined || v === '' ? 8 : v, 10);
+  return Number.isFinite(n) ? Math.min(20, Math.max(0, n)) : 8;
 }
 
 // Enchaînement automatique vers le jeu suivant (Quiz Duel en pilotage automatique) : géré ici,
@@ -60,6 +70,29 @@ function startNextGame(room, io, config = {}) {
   const entry = registry[type];
   if (!entry) return startNextGame(room, io, config); // type inconnu : on passe au suivant (startNextGame incrémente déjà l'index)
   room.activeGameType = type;
+  const secs = introSeconds(config);
+  if (!secs) return launchGame(room, io, config);
+  room.phase = 'INTRO';
+  room.gameState = {}; // l'état du jeu précédent ne doit plus recevoir d'actions
+  const payload = {
+    type, label: entry.label, kind: entry.kind || '', desc: entry.desc || '', duration: entry.duration || '',
+    minPlayers: entry.minPlayers || 1, index: room.playlistIndex + 1, total: room.playlist.length,
+    startsAt: Date.now() + secs * 1000, seconds: secs,
+  };
+  room.lastIntro = payload;
+  room.touch();
+  io.to(room.code).emit('game:intro', payload);
+  room.introTimer = setTimeout(() => { room.introTimer = null; launchGame(room, io, config); }, secs * 1000);
+}
+
+// Lance vraiment le jeu courant (après la présentation, ou tout de suite si l'hôte la passe).
+function launchGame(room, io, config = {}) {
+  const { registry } = require('./games');
+  if (room.introTimer) { clearTimeout(room.introTimer); room.introTimer = null; }
+  room.lastIntro = null;
+  const type = room.activeGameType;
+  const entry = registry[type];
+  if (!entry) return;
   room.phase = 'PLAYING';
   room.touch();
   entry.mod.start(room, io, config[type] || {});
@@ -88,4 +121,4 @@ function resetRoom(room, io) {
   io.to(room.code).emit('room:players', room.playerList());
 }
 
-module.exports = { endMiniGame, startNextGame, endPartyNow, cancelAutoNextGame, resetRoom };
+module.exports = { endMiniGame, startNextGame, launchGame, endPartyNow, cancelAutoNextGame, resetRoom };

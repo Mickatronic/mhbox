@@ -1,0 +1,159 @@
+{
+  "name": "Arts & culture",
+  "icon": "🎭",
+  "tags": [
+    "tout public"
+  ],
+  "statements": [
+    {
+      "q": "Victor Hugo est l'auteur des Misérables.",
+      "correct": true,
+      "explication": "Le roman a été publié en 1862."
+    },
+    {
+      "q": "Mozart a composé ses premières œuvres vers l'âge de 5 ans.",
+      "correct": true,
+      "explication": "Son père notait les petites pièces qu'il improvisait."
+    },
+    {
+      "q": "Beethoven a continué à composer après être devenu sourd.",
+      "correct": true,
+      "explication": "Il a composé sa 9e symphonie presque totalement sourd."
+    },
+    {
+      "q": "La Joconde est peinte sur une toile.",
+      "correct": false,
+      "explication": "Elle est peinte sur un panneau de bois de peuplier."
+    },
+    {
+      "q": "Picasso était espagnol.",
+      "correct": true,
+      "explication": "Né à Malaga en 1881, il a passé une grande partie de sa vie en France."
+    },
+    {
+      "q": "Le Petit Prince est l'un des livres les plus traduits au monde.",
+      "correct": true,
+      "explication": "Dans plus de 500 langues et dialectes."
+    },
+    {
+      "q": "La saga Harry Potter a été écrite par J. R. R. Tolkien.",
+      "correct": false,
+      "explication": "Par J. K. Rowling ; Tolkien a écrit Le Seigneur des anneaux."
+    },
+    {
+      "q": "Le Louvre est le musée le plus visité au monde.",
+      "correct": true,
+      "explication": "Avec près de 9 millions de visiteurs certaines années."
+    },
+    {
+      "q": "Un piano classique a 88 touches.",
+      "correct": true,
+      "explication": "52 blanches et 36 noires."
+    },
+    {
+      "q": "Les Beatles venaient de Liverpool.",
+      "correct": true,
+      "explication": "Une ville portuaire du nord-ouest de l'Angleterre."
+    },
+    {
+      "q": "Charlie Chaplin n'a tourné que des films muets.",
+      "correct": false,
+      "explication": "Le Dictateur (1940) est un film parlant."
+    },
+    {
+      "q": "Astérix a été créé par Goscinny et Uderzo.",
+      "correct": true,
+      "explication": "En 1959, dans le journal Pilote."
+    },
+    {
+      "q": "Le créateur de Tintin était belge.",
+      "correct": true,
+      "explication": "Hergé, de son vrai nom Georges Remi."
+    },
+    {
+      "q": "Le Festival de Cannes remet la Palme d'or.",
+      "correct": true,
+      "explication": "Sa plus haute récompense."
+    },
+    {
+      "q": "La Marseillaise a été composée à Marseille.",
+      "correct": false,
+      "explication": "À Strasbourg, en 1792 ; elle doit son nom aux soldats marseillais qui la chantaient."
+    },
+    {
+      "q": "Shakespeare a écrit Roméo et Juliette.",
+      "correct": true,
+      "explication": "Vers 1595."
+    },
+    {
+      "q": "Les Simpson sont la série d'animation américaine diffusée en prime time la plus longue de l'histoire.",
+      "correct": true,
+      "explication": "Depuis 1989."
+    },
+    {
+      "q": "Le Penseur est une sculpture d'Auguste Rodin.",
+      "correct": true,
+      "explication": "Elle devait faire partie de La Porte de l'Enfer."
+    },
+    {
+      "q": "Les Nymphéas ont été peints par Claude Monet.",
+      "correct": true,
+      "explication": "Inspirés de son jardin de Giverny."
+    },
+    {
+      "q": "Le vrai nom d'Édith Piaf était Édith Gassion.",
+      "correct": true,
+      "explication": "« Piaf » signifie moineau en argot."
+    },
+    {
+      "q": "Johnny Hallyday est né en Belgique.",
+      "correct": false,
+      "explication": "Il est né à Paris ; son père était belge."
+    },
+    {
+      "q": "Sherlock Holmes a réellement existé.",
+      "correct": false,
+      "explication": "C'est un personnage inventé par Arthur Conan Doyle."
+    },
+    {
+      "q": "La trilogie Le Seigneur des anneaux a été tournée en Nouvelle-Zélande.",
+      "correct": true,
+      "explication": "Le pays natal du réalisateur Peter Jackson."
+    },
+    {
+      "q": "Le ballet Le Lac des cygnes a été composé par Tchaïkovski.",
+      "correct": true,
+      "explication": "Créé en 1877 à Moscou."
+    },
+    {
+      "q": "Jules Verne a écrit De la Terre à la Lune.",
+      "correct": true,
+      "explication": "En 1865, plus d'un siècle avant les premiers pas sur la Lune."
+    },
+    {
+      "q": "Les Oscars récompensent uniquement le cinéma français.",
+      "correct": false,
+      "explication": "C'est la cérémonie du cinéma américain ; les César récompensent le cinéma français."
+    },
+    {
+      "q": "La Vénus de Botticelli sort d'un coquillage.",
+      "correct": true,
+      "explication": "La Naissance de Vénus, vers 1485."
+    },
+    {
+      "q": "Le Cri a été peint par Edvard Munch.",
+      "correct": true,
+      "explication": "Un peintre norvégien."
+    },
+    {
+      "q": "Le personnage de Mickey a été créé par Walt Disney et Ub Iwerks.",
+      "correct": true,
+      "explication": "En 1928."
+    },
+    {
+      "q": "Gustave Eiffel a conçu la structure interne de la statue de la Liberté.",
+      "correct": true,
+      "explication": "Son entreprise a réalisé l'armature métallique ; la statue elle-même est de Bartholdi."
+    }
+  ]
+}

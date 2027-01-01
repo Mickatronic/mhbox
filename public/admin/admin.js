@@ -70,7 +70,7 @@ function ratingsSection() {
     <p class="hint">Les questions les plus contestées en premier (${n} question${n > 1 ? 's' : ''} notée${n > 1 ? 's' : ''}). « Corriger » ouvre le paquet de la question.</p>${rows}</div>`;
 }
 
-const ITEM_WORD = { quiz: 'question', text: 'élément', pair: 'paire', taboo: 'carte', blancmanger: 'carte', bluff: 'mot', estimation: 'question', frise: 'événement', eclair: 'affirmation' };
+const ITEM_WORD = { quiz: 'question', text: 'élément', pair: 'paire', taboo: 'carte', blancmanger: 'carte', bluff: 'mot', estimation: 'question', frise: 'événement', eclair: 'affirmation', citation: 'citation', english: 'phrase' };
 
 function renderDashboard() {
   if (!adminTab || (adminTab !== 'ratings' && !overview.some(s => s.gameType === adminTab))) adminTab = (overview.find(s => s.gameType === 'quizduel') || overview[0] || {}).gameType;
@@ -242,6 +242,38 @@ function renderEditor(gameType, file, itemType, name, tags, items, icon) {
     wrap.appendChild(row);
   }
 
+  // Qui a dit ça ? (célébrités) : citation, auteur, faux auteurs séparés par des virgules, source.
+  function addCitationRow(it) {
+    it = it || {};
+    const row = document.createElement('div');
+    row.className = 'item-row';
+    row.style.flexWrap = 'wrap';
+    row.innerHTML = `<input type="text" class="cit-q" placeholder="Citation" value="${escapeAttr(it.q || '')}" style="flex:1 1 100%">
+      <input type="text" class="cit-a" placeholder="Auteur (la bonne réponse)" value="${escapeAttr(it.author || '')}" style="flex:1">
+      <input type="text" class="cit-o" placeholder="5 faux auteurs, séparés par des virgules" value="${escapeAttr((it.others || []).join(', '))}" style="flex:2">
+      <input type="text" class="cit-s" placeholder="Source (œuvre, date…)" value="${escapeAttr(it.source || '')}" style="flex:1.5">
+      <button class="del">✕</button>`;
+    row.querySelector('.del').onclick = () => row.remove();
+    wrap.appendChild(row);
+  }
+
+  // So British ! : une phrase en français, la bonne version anglaise, 3 pièges, une explication.
+  function addEnglishRow(it) {
+    it = it || {};
+    const t = it.traps || [];
+    const row = document.createElement('div');
+    row.className = 'item-row';
+    row.style.flexWrap = 'wrap';
+    row.innerHTML = `<input type="text" class="en-f" placeholder="Phrase en français" value="${escapeAttr(it.fr || '')}" style="flex:2 1 300px">
+      <input type="text" class="en-e" placeholder="✅ Bonne version anglaise" value="${escapeAttr(it.en || '')}" style="flex:2 1 300px">
+      <select class="en-l" title="Difficulté">${[[1, '🟢 Facile'], [2, '🟡 Moyen'], [3, '🔴 Difficile']].map(([v, l]) => `<option value="${v}" ${Number(it.level || 2) === v ? 'selected' : ''}>${l}</option>`).join('')}</select>
+      ${[0, 1, 2].map(k => `<input type="text" class="en-t" placeholder="❌ Piège ${k + 1}" value="${escapeAttr(t[k] || '')}" style="flex:1 1 200px">`).join('')}
+      <input type="text" class="en-n" placeholder="Explication affichée à la révélation (facultatif)" value="${escapeAttr(it.note || '')}" style="flex:1 1 100%">
+      <button class="del">✕</button>`;
+    row.querySelector('.del').onclick = () => row.remove();
+    wrap.appendChild(row);
+  }
+
   // Vrai ou Faux Éclair : une affirmation, vraie ou fausse, et une explication courte.
   function addEclairRow(it) {
     it = it || {};
@@ -277,6 +309,7 @@ function renderEditor(gameType, file, itemType, name, tags, items, icon) {
       <input type="text" class="es-a" inputmode="decimal" placeholder="Réponse (nombre)" value="${escapeAttr(it.answer === undefined ? '' : String(it.answer))}" style="flex:1 1 120px">
       <input type="text" class="es-u" placeholder="Unité (km, ans…)" value="${escapeAttr(it.unit || '')}" style="flex:1 1 120px">
       <input type="text" class="es-n" placeholder="Note affichée à la révélation (facultatif)" value="${escapeAttr(it.note || '')}" style="flex:3 1 360px">
+      <select class="es-l" title="Difficulté">${[[1, '🟢 Facile'], [2, '🟡 Moyen'], [3, '🔴 Difficile']].map(([v, l]) => `<option value="${v}" ${Number(it.level || 2) === v ? 'selected' : ''}>${l}</option>`).join('')}</select>
       <button class="del">✕</button>`;
     row.querySelector('.del').onclick = () => row.remove();
     wrap.appendChild(row);
@@ -404,6 +437,14 @@ function renderEditor(gameType, file, itemType, name, tags, items, icon) {
     items.forEach(p => addPairRow(p[0], p[1]));
     if (!items.length) addPairRow('', '');
     document.getElementById('addItemBtn').onclick = () => addPairRow('', '');
+  } else if (itemType === 'citation') {
+    items.forEach(it => addCitationRow(it));
+    if (!items.length) addCitationRow();
+    document.getElementById('addItemBtn').onclick = () => addCitationRow();
+  } else if (itemType === 'english') {
+    items.forEach(it => addEnglishRow(it));
+    if (!items.length) addEnglishRow();
+    document.getElementById('addItemBtn').onclick = () => addEnglishRow();
   } else if (itemType === 'eclair') {
     items.forEach(it => addEclairRow(it));
     if (!items.length) addEclairRow();
@@ -446,6 +487,10 @@ function renderEditor(gameType, file, itemType, name, tags, items, icon) {
         const inputs = r.querySelectorAll('input[type=text]');
         return [inputs[0].value.trim(), inputs[1].value.trim()];
       }).filter(p => p[0] && p[1]);
+    } else if (itemType === 'citation') {
+      newItems = [...wrap.children].map(r => ({ q: r.querySelector('.cit-q').value.trim(), author: r.querySelector('.cit-a').value.trim(), others: r.querySelector('.cit-o').value.split(',').map(x => x.trim()).filter(Boolean), source: r.querySelector('.cit-s').value.trim() })).filter(it => it.q);
+    } else if (itemType === 'english') {
+      newItems = [...wrap.children].map(r => ({ fr: r.querySelector('.en-f').value.trim(), en: r.querySelector('.en-e').value.trim(), traps: [...r.querySelectorAll('.en-t')].map(x => x.value.trim()).filter(Boolean), note: r.querySelector('.en-n').value.trim(), level: Number(r.querySelector('.en-l').value) })).filter(it => it.fr);
     } else if (itemType === 'eclair') {
       newItems = [...wrap.children].map(r => ({ q: r.querySelector('.eca-q').value.trim(), correct: r.querySelector('.eca-c').value === 'true', explication: r.querySelector('.eca-e').value.trim() })).filter(it => it.q);
     } else if (itemType === 'frise') {
@@ -454,6 +499,7 @@ function renderEditor(gameType, file, itemType, name, tags, items, icon) {
       newItems = [...wrap.children].map(r => ({
         q: r.querySelector('.es-q').value.trim(), answer: r.querySelector('.es-a').value.trim(),
         unit: r.querySelector('.es-u').value.trim(), note: r.querySelector('.es-n').value.trim(),
+        level: Number(r.querySelector('.es-l').value),
       })).filter(it => it.q);
     } else if (itemType === 'bluff') {
       newItems = [...wrap.children].map(r => [

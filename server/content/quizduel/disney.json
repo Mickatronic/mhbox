@@ -1111,6 +1111,620 @@
       "correct": 0,
       "explication": "« Bao » a reçu l'Oscar du court métrage en 2019 ; « Piper » en 2017.",
       "niveau": "difficile"
+    },
+    {
+      "q": "Dans « Aladdin », comment s'appelle le perroquet bavard de Jafar ?",
+      "choices": [
+        "Iago",
+        "Zazu",
+        "Abu",
+        "Rajah"
+      ],
+      "correct": 0,
+      "explication": "Abu est le singe d'Aladdin, Rajah le tigre de Jasmine et Zazu le calao du « Roi lion »."
+    },
+    {
+      "q": "Dans « Aladdin », comment s'appelle le tigre de compagnie de la princesse Jasmine ?",
+      "choices": [
+        "Rajah",
+        "Sultan",
+        "Shere Khan",
+        "Abu"
+      ],
+      "correct": 0,
+      "explication": "Shere Khan est le tigre du « Livre de la jungle ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « Aladdin », que vole Aladdin au marché au tout début du film ?",
+      "choices": [
+        "Un pain",
+        "Une pomme",
+        "Une lampe",
+        "Un collier"
+      ],
+      "correct": 0,
+      "explication": "Poursuivi par les gardes, il finit par donner ce pain à deux enfants affamés.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « Le Roi lion », comment s'appelle le calao, conseiller de Mufasa ?",
+      "choices": [
+        "Zazu",
+        "Rafiki",
+        "Iago",
+        "Timon"
+      ],
+      "correct": 0,
+      "explication": "Rafiki est le mandrill sage qui présente Simba au royaume."
+    },
+    {
+      "q": "Dans « Le Roi lion », quelles sont les trois hyènes de Scar ?",
+      "choices": [
+        "Shenzi, Banzai et Ed",
+        "Peine, Panique et Ed",
+        "Flotsam, Jetsam et Ed",
+        "Tic, Tac et Ed"
+      ],
+      "correct": 0,
+      "explication": "Ed est celle qui ne parle pas et ne fait que rire.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « Le Roi lion », que veut dire « Hakuna Matata », selon Timon et Pumbaa ?",
+      "choices": [
+        "Pas de soucis",
+        "Longue vie au roi",
+        "Bon appétit",
+        "À la vie, à la mort"
+      ],
+      "correct": 0,
+      "explication": "L'expression vient du swahili."
+    },
+    {
+      "q": "Dans « La Petite Sirène », comment s'appellent les deux murènes d'Ursula ?",
+      "choices": [
+        "Flotsam et Jetsam",
+        "Peine et Panique",
+        "Shenzi et Banzai",
+        "Tic et Tac"
+      ],
+      "correct": 0,
+      "explication": "Elles espionnent Ariel pour le compte de la sorcière des mers.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « La Petite Sirène », que donne Ariel à Ursula en échange de ses jambes ?",
+      "choices": [
+        "Sa voix",
+        "Sa queue de poisson",
+        "Son trident",
+        "Sa couronne"
+      ],
+      "correct": 0,
+      "explication": "Ursula l'enferme dans un coquillage qu'elle porte autour du cou."
+    },
+    {
+      "q": "Dans « La Petite Sirène », comment s'appelle le poisson jaune et bleu, meilleur ami d'Ariel ?",
+      "choices": [
+        "Polochon",
+        "Sébastien",
+        "Nemo",
+        "Eurêka"
+      ],
+      "correct": 0,
+      "explication": "Sébastien est le crabe musicien du roi Triton ; Eurêka, la mouette.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « La Belle et la Bête », comment s'appelle le chandelier du château ?",
+      "choices": [
+        "Lumière",
+        "Big Ben",
+        "Zip",
+        "Plumette"
+      ],
+      "correct": 0,
+      "explication": "Big Ben est l'horloge, Zip la petite tasse et Plumette le plumeau."
+    },
+    {
+      "q": "Dans « La Belle et la Bête », comment s'appelle l'horloge du château, en version française ?",
+      "choices": [
+        "Big Ben",
+        "Lumière",
+        "Tic-Tac",
+        "Madame Samovar"
+      ],
+      "correct": 0,
+      "explication": "En version originale, il s'appelle Cogsworth.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « La Belle et la Bête », quel cadeau la Bête fait-elle à Belle, qui adore lire ?",
+      "choices": [
+        "Sa bibliothèque",
+        "Une rose enchantée",
+        "Un miroir magique",
+        "Une robe de bal"
+      ],
+      "correct": 0,
+      "explication": "Une immense bibliothèque, l'un des moments clés de leur rapprochement.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « Hercule », comment s'appellent les deux petits démons au service d'Hadès ?",
+      "choices": [
+        "Peine et Panique",
+        "Flotsam et Jetsam",
+        "Shenzi et Banzai",
+        "Victor et Hugo"
+      ],
+      "correct": 0,
+      "explication": "Deux sbires maladroits qui peuvent changer de forme.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « Hercule », qui est l'entraîneur des héros, mi-homme mi-bouc ?",
+      "choices": [
+        "Philoctète",
+        "Pégase",
+        "Zeus",
+        "Hermès"
+      ],
+      "correct": 0,
+      "explication": "On l'appelle « Phil » ; Pégase est le cheval ailé d'Hercule.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « Mulan », sous quel nom d'homme Mulan s'engage-t-elle dans l'armée ?",
+      "choices": [
+        "Ping",
+        "Shang",
+        "Mushu",
+        "Li"
+      ],
+      "correct": 0,
+      "explication": "Li Shang est le capitaine qu'elle rejoint ; Mushu, son petit dragon.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « Mulan », quel petit animal porte-bonheur accompagne Mulan avec Mushu ?",
+      "choices": [
+        "Un grillon",
+        "Un panda",
+        "Un singe",
+        "Un corbeau"
+      ],
+      "correct": 0,
+      "explication": "Il s'appelle Cri-Kee.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « Raiponce », comment s'appelle le caméléon de Raiponce ?",
+      "choices": [
+        "Pascal",
+        "Maximus",
+        "Sven",
+        "Meeko"
+      ],
+      "correct": 0,
+      "explication": "Maximus est le cheval de la garde royale."
+    },
+    {
+      "q": "Dans « Raiponce », quel objet Raiponce utilise-t-elle comme arme ?",
+      "choices": [
+        "Une poêle à frire",
+        "Un balai",
+        "Une brosse à cheveux",
+        "Un rouleau à pâtisserie"
+      ],
+      "correct": 0,
+      "explication": "Flynn Rider en fait les frais plusieurs fois."
+    },
+    {
+      "q": "Dans « La Reine des neiges », comment s'appelle le renne de Kristoff ?",
+      "choices": [
+        "Sven",
+        "Olaf",
+        "Maximus",
+        "Hans"
+      ],
+      "correct": 0,
+      "explication": "Hans est le prince des Îles du Sud… qui cache bien son jeu."
+    },
+    {
+      "q": "Dans « La Reine des neiges », de quoi Olaf le bonhomme de neige rêve-t-il ?",
+      "choices": [
+        "Découvrir l'été",
+        "Avoir un nez en or",
+        "Devenir roi",
+        "Voler comme un oiseau"
+      ],
+      "correct": 0,
+      "explication": "Un comble pour un bonhomme de neige !"
+    },
+    {
+      "q": "Dans « Vaiana », comment s'appelle le coq complètement idiot qui embarque avec l'héroïne ?",
+      "choices": [
+        "Heihei",
+        "Pua",
+        "Tamatoa",
+        "Maui"
+      ],
+      "correct": 0,
+      "explication": "Pua est le petit cochon, Tamatoa le crabe géant couvert de trésors.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « Coco », comment s'appelle le chien errant qui suit Miguel ?",
+      "choices": [
+        "Dante",
+        "Pepita",
+        "Héctor",
+        "Ernesto"
+      ],
+      "correct": 0,
+      "explication": "Pepita est l'alebrije ailée de la grand-mère ; Héctor, l'ancêtre de Miguel.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « Coco », quel musicien célèbre (et mort) Miguel idolâtre-t-il ?",
+      "choices": [
+        "Ernesto de la Cruz",
+        "Héctor Rivera",
+        "Mariachi Pepe",
+        "Diego Rivera"
+      ],
+      "correct": 0,
+      "explication": "Une idole qui se révèle être un imposteur.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « Encanto », quel est le don de Luisa Madrigal ?",
+      "choices": [
+        "Une force surhumaine",
+        "Voir l'avenir",
+        "Faire pousser des fleurs",
+        "Changer d'apparence"
+      ],
+      "correct": 0,
+      "explication": "Voir l'avenir, c'est le don de son oncle Bruno.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « Le Monde de Nemo », comment s'appelle la tortue de mer très décontractée ?",
+      "choices": [
+        "Crush",
+        "Bruce",
+        "Gill",
+        "Marin"
+      ],
+      "correct": 0,
+      "explication": "Bruce est le requin qui veut arrêter de manger des poissons ; Marin, le papa de Nemo.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « Le Monde de Nemo », quel est le problème de Dory ?",
+      "choices": [
+        "Elle oublie tout très vite",
+        "Elle a peur de l'eau",
+        "Elle ne sait pas nager droit",
+        "Elle est aveugle"
+      ],
+      "correct": 0,
+      "explication": "Elle souffre de troubles de la mémoire immédiate."
+    },
+    {
+      "q": "Dans « Toy Story », comment s'appelle le voisin qui maltraite les jouets ?",
+      "choices": [
+        "Sid",
+        "Andy",
+        "Al",
+        "Bonnie"
+      ],
+      "correct": 0,
+      "explication": "Andy est le propriétaire de Woody ; Al, le collectionneur de « Toy Story 2 »."
+    },
+    {
+      "q": "Dans « Toy Story 2 », comment s'appelle le cheval de Woody, en version française ?",
+      "choices": [
+        "Pile-Poil",
+        "Bullseye",
+        "Tornade",
+        "Maximus"
+      ],
+      "correct": 0,
+      "explication": "Bullseye est son nom en version originale.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle réplique Buzz l'Éclair lance-t-il en déployant ses ailes ?",
+      "choices": [
+        "« Vers l'infini et au-delà ! »",
+        "« Je suis ton père ! »",
+        "« Il y a un serpent dans ma botte ! »",
+        "« Que la Force soit avec toi ! »"
+      ],
+      "correct": 0,
+      "explication": "« Il y a un serpent dans ma botte ! » est la phrase de Woody quand on tire sa ficelle."
+    },
+    {
+      "q": "Dans « Les Indestructibles », comment s'appelle la petite styliste des super-héros, qui refuse les capes ?",
+      "choices": [
+        "Edna Mode",
+        "Mirage",
+        "Frozone",
+        "Violette"
+      ],
+      "correct": 0,
+      "explication": "Pour elle, une cape peut être mortelle : elle a des exemples !",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « Les Indestructibles », quel est le vrai prénom du méchant Syndrome ?",
+      "choices": [
+        "Buddy",
+        "Bob",
+        "Lucius",
+        "Dash"
+      ],
+      "correct": 0,
+      "explication": "Un ancien fan de M. Indestructible, éconduit quand il était enfant.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « Monstres & Cie », quel surnom Sulli donne-t-il à la petite fille ?",
+      "choices": [
+        "Bouh",
+        "Riley",
+        "Agnès",
+        "Mini"
+      ],
+      "correct": 0,
+      "explication": "Elle appelle Sulli « Minet »."
+    },
+    {
+      "q": "Dans « Là-haut », quel était le métier de Carl avant sa retraite ?",
+      "choices": [
+        "Vendeur de ballons",
+        "Explorateur",
+        "Facteur",
+        "Architecte"
+      ],
+      "correct": 0,
+      "explication": "D'où les milliers de ballons qui font s'envoler sa maison.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « Là-haut », comment s'appelle le chien qui parle grâce à un collier traducteur ?",
+      "choices": [
+        "Doug",
+        "Rex",
+        "Alpha",
+        "Kevin"
+      ],
+      "correct": 0,
+      "explication": "Kevin est le grand oiseau coloré ; Alpha, le chef de la meute.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « Vice-versa », comment s'appelle l'ami imaginaire de Riley, mi-éléphant mi-chat ?",
+      "choices": [
+        "Bing Bong",
+        "Peur",
+        "Joie",
+        "Dégoût"
+      ],
+      "correct": 0,
+      "explication": "Il pleure des bonbons.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « WALL-E », comment s'appelle le robot dont WALL-E tombe amoureux ?",
+      "choices": [
+        "EVE",
+        "AUTO",
+        "MO",
+        "BURN-E"
+      ],
+      "correct": 0,
+      "explication": "AUTO est le pilote automatique du vaisseau ; MO, le petit robot nettoyeur."
+    },
+    {
+      "q": "Dans « Lilo et Stitch », quel numéro d'expérience porte Stitch ?",
+      "choices": [
+        "626",
+        "101",
+        "221",
+        "999"
+      ],
+      "correct": 0,
+      "explication": "Une créature génétiquement créée par le savant Jumba.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « Le Livre de la jungle », qui est le roi des singes qui veut percer le secret du feu ?",
+      "choices": [
+        "Le roi Louie",
+        "Kaa",
+        "Bagheera",
+        "Hathi"
+      ],
+      "correct": 0,
+      "explication": "Kaa est le serpent, Bagheera la panthère, Hathi le colonel éléphant.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « Peter Pan », quel animal poursuit le capitaine Crochet en faisant tic-tac ?",
+      "choices": [
+        "Un crocodile",
+        "Un requin",
+        "Une pieuvre",
+        "Un alligator de Floride"
+      ],
+      "correct": 0,
+      "explication": "Il a avalé un réveil… et la main de Crochet."
+    },
+    {
+      "q": "Dans « Blanche-Neige », quel nain, avec ses lunettes, se prend pour le chef du groupe ?",
+      "choices": [
+        "Prof",
+        "Grincheux",
+        "Timide",
+        "Joyeux"
+      ],
+      "correct": 0,
+      "explication": "Les autres sont Atchoum, Dormeur, Simplet, Grincheux, Timide et Joyeux."
+    },
+    {
+      "q": "Dans « Blanche-Neige », que la reine demande-t-elle au chasseur de lui rapporter, comme preuve ?",
+      "choices": [
+        "Le cœur de Blanche-Neige",
+        "Sa couronne",
+        "Une mèche de ses cheveux",
+        "Sa pantoufle"
+      ],
+      "correct": 0,
+      "explication": "Le chasseur épargne Blanche-Neige et lui conseille de fuir.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « Cendrillon », comment s'appelle le chat méchant de la belle-mère ?",
+      "choices": [
+        "Lucifer",
+        "Figaro",
+        "Diablo",
+        "Thomas O'Malley"
+      ],
+      "correct": 0,
+      "explication": "Figaro est le chat de Geppetto dans « Pinocchio ».",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « La Belle au bois dormant », comment s'appelle le corbeau de Maléfique ?",
+      "choices": [
+        "Diablo",
+        "Lucifer",
+        "Iago",
+        "Zazu"
+      ],
+      "correct": 0,
+      "explication": "Il est le seul serviteur compétent de la fée.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « Les Aristochats », comment s'appelle le chat de gouttière qui aide Duchesse ?",
+      "choices": [
+        "Thomas O'Malley",
+        "Lucifer",
+        "Figaro",
+        "Berlioz"
+      ],
+      "correct": 0,
+      "explication": "Berlioz est l'un des trois chatons, avec Marie et Toulouse."
+    },
+    {
+      "q": "Dans « Le Bossu de Notre-Dame », comment s'appellent les trois gargouilles amies de Quasimodo ?",
+      "choices": [
+        "Victor, Hugo et Laverne",
+        "Peine, Panique et Laverne",
+        "Tic, Tac et Laverne",
+        "Jean, Paul et Laverne"
+      ],
+      "correct": 0,
+      "explication": "Un clin d'œil à l'auteur du roman, Victor Hugo.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « Tarzan », comment s'appelle la gorille qui adopte Tarzan bébé ?",
+      "choices": [
+        "Kala",
+        "Terk",
+        "Jane",
+        "Kerchak"
+      ],
+      "correct": 0,
+      "explication": "Kerchak est le chef du groupe, Terk la jeune gorille amie de Tarzan.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « Bambi », comment s'appelle le petit lapin qui tape du pied ?",
+      "choices": [
+        "Panpan",
+        "Fleur",
+        "Tic",
+        "Pollux"
+      ],
+      "correct": 0,
+      "explication": "Fleur est la moufette."
+    },
+    {
+      "q": "Dans « Zootopie », quel animal est Flash, l'employé de la préfecture d'une lenteur légendaire ?",
+      "choices": [
+        "Un paresseux",
+        "Une tortue",
+        "Un escargot",
+        "Un koala"
+      ],
+      "correct": 0,
+      "explication": "La scène de la préfecture est devenue culte."
+    },
+    {
+      "q": "Dans « Pocahontas », quel animal est Meeko, le compagnon gourmand de l'héroïne ?",
+      "choices": [
+        "Un raton laveur",
+        "Un écureuil",
+        "Un colibri",
+        "Un castor"
+      ],
+      "correct": 0,
+      "explication": "Le colibri, c'est Flit."
+    },
+    {
+      "q": "Dans « Dumbo », quel petit animal devient l'ami et le manager de Dumbo ?",
+      "choices": [
+        "Une souris",
+        "Un corbeau",
+        "Un clown",
+        "Une cigogne"
+      ],
+      "correct": 0,
+      "explication": "Elle s'appelle Timothée.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « Pinocchio », comment s'appelle le poisson rouge de Geppetto ?",
+      "choices": [
+        "Cléo",
+        "Polochon",
+        "Nemo",
+        "Figaro"
+      ],
+      "correct": 0,
+      "explication": "Figaro, c'est le chat de la maison.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Dans « Ratatouille », quelle devise du chef Gusteau inspire Rémy ?",
+      "choices": [
+        "« Tout le monde peut cuisiner ! »",
+        "« Le beurre, toujours le beurre »",
+        "« Cuisiner, c'est aimer »",
+        "« Un chef ne goûte jamais »"
+      ],
+      "correct": 0,
+      "explication": "C'est aussi le titre de son livre."
+    },
+    {
+      "q": "Dans « Robin des Bois » (1973), quel animal est Robin ?",
+      "choices": [
+        "Un renard",
+        "Un loup",
+        "Un ours",
+        "Un lion"
+      ],
+      "correct": 0,
+      "explication": "Petit Jean est un ours et le prince Jean un lion."
     }
   ]
 }

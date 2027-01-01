@@ -1,0 +1,339 @@
+{
+  "name": "Faux amis",
+  "icon": "🪤",
+  "tags": [
+    "pièges"
+  ],
+  "items": [
+    {
+      "fr": "Je suis enfin à la maison.",
+      "en": "I'm finally home.",
+      "traps": [
+        "I'm eventually home.",
+        "I'm actually home.",
+        "I'm lastly home."
+      ],
+      "note": "Eventually veut dire « finalement, à terme », pas « éventuellement ».",
+      "level": 2
+    },
+    {
+      "fr": "En fait, je n'aime pas ça.",
+      "en": "Actually, I don't like it.",
+      "traps": [
+        "Currently, I don't like it.",
+        "Eventually, I don't like it.",
+        "In fact of, I don't like it."
+      ],
+      "note": "Actually = en fait ; « actuellement » se dit currently.",
+      "level": 2
+    },
+    {
+      "fr": "Actuellement, je vis à Lyon.",
+      "en": "Currently, I live in Lyon.",
+      "traps": [
+        "Actually, I live in Lyon.",
+        "Eventually, I live in Lyon.",
+        "Presently of, I live in Lyon."
+      ],
+      "note": "Actually est un faux ami : il veut dire « en fait ».",
+      "level": 2
+    },
+    {
+      "fr": "Je vais à la bibliothèque.",
+      "en": "I'm going to the library.",
+      "traps": [
+        "I'm going to the bookshop.",
+        "I'm going to the librairy.",
+        "I'm going to the biblio."
+      ],
+      "note": "Library = bibliothèque ; une librairie, c'est a bookshop.",
+      "level": 1
+    },
+    {
+      "fr": "Je vais à la librairie acheter un roman.",
+      "en": "I'm going to the bookshop to buy a novel.",
+      "traps": [
+        "I'm going to the library to buy a roman.",
+        "I'm going to the library to buy a novel.",
+        "I'm going to the bookstore to buy a roman."
+      ],
+      "note": "Librairie = bookshop (ou bookstore) ; un roman = a novel.",
+      "level": 2
+    },
+    {
+      "fr": "Elle est très sensible.",
+      "en": "She's very sensitive.",
+      "traps": [
+        "She's very sensible.",
+        "She's very sensual.",
+        "She's very sensitivy."
+      ],
+      "note": "Sensible veut dire « raisonnable ».",
+      "level": 2
+    },
+    {
+      "fr": "C'est une personne raisonnable.",
+      "en": "He's a sensible person.",
+      "traps": [
+        "He's a sensitive person.",
+        "He's a reasonable personne.",
+        "He's a raisonable person."
+      ],
+      "note": "Sensible en anglais = raisonnable, sensé.",
+      "level": 3
+    },
+    {
+      "fr": "J'ai raté mon bus.",
+      "en": "I missed my bus.",
+      "traps": [
+        "I failed my bus.",
+        "I lost my bus.",
+        "I raced my bus."
+      ],
+      "note": "Rater un transport = to miss.",
+      "level": 1
+    },
+    {
+      "fr": "Tu me manques.",
+      "en": "I miss you.",
+      "traps": [
+        "You miss me.",
+        "You lack me.",
+        "I lack you."
+      ],
+      "note": "La construction est inversée : celui qui ressent le manque est le sujet.",
+      "level": 2
+    },
+    {
+      "fr": "Il a réussi son examen.",
+      "en": "He passed his exam.",
+      "traps": [
+        "He succeeded his exam.",
+        "He won his exam.",
+        "He did pass at his exam."
+      ],
+      "note": "Passer un examen = to take an exam ; le réussir = to pass it.",
+      "level": 2
+    },
+    {
+      "fr": "Je passe un examen demain.",
+      "en": "I'm taking an exam tomorrow.",
+      "traps": [
+        "I'm passing an exam tomorrow.",
+        "I'm making an exam tomorrow.",
+        "I'm giving an exam tomorrow."
+      ],
+      "note": "To pass an exam veut dire le réussir.",
+      "level": 2
+    },
+    {
+      "fr": "Je me suis blessé au genou.",
+      "en": "I hurt my knee.",
+      "traps": [
+        "I blessed my knee.",
+        "I wounded me at the knee.",
+        "I injured to my knee."
+      ],
+      "note": "To bless veut dire bénir !",
+      "level": 2
+    },
+    {
+      "fr": "Il a de la petite monnaie ?",
+      "en": "Does he have any change?",
+      "traps": [
+        "Does he have any money?",
+        "Does he have any coins money?",
+        "Does he have any monnaie?"
+      ],
+      "note": "La petite monnaie = change ; money, c'est l'argent en général.",
+      "level": 2
+    },
+    {
+      "fr": "J'ai une bonne excuse.",
+      "en": "I have a good excuse.",
+      "traps": [
+        "I have a good apology.",
+        "I have a good sorry.",
+        "I have a good pardon."
+      ],
+      "note": "Une excuse (prétexte) = an excuse ; présenter ses excuses = to apologize.",
+      "level": 2
+    },
+    {
+      "fr": "Je voudrais vous présenter mes excuses.",
+      "en": "I'd like to apologize.",
+      "traps": [
+        "I'd like to present my excuses.",
+        "I'd like to excuse me.",
+        "I'd like to make my excuses to you."
+      ],
+      "note": "S'excuser auprès de quelqu'un = to apologize.",
+      "level": 3
+    },
+    {
+      "fr": "C'est un grand bâtiment.",
+      "en": "It's a big building.",
+      "traps": [
+        "It's a big batiment.",
+        "It's a great construction.",
+        "It's a large edifice building."
+      ],
+      "note": "Bâtiment = building.",
+      "level": 1
+    },
+    {
+      "fr": "Elle porte une robe.",
+      "en": "She's wearing a dress.",
+      "traps": [
+        "She's wearing a robe.",
+        "She's carrying a dress.",
+        "She's bearing a robe."
+      ],
+      "note": "A robe, c'est un peignoir ; porter un vêtement = to wear.",
+      "level": 2
+    },
+    {
+      "fr": "Les raisins sont délicieux.",
+      "en": "The grapes are delicious.",
+      "traps": [
+        "The raisins are delicious.",
+        "The grape is delicious.",
+        "The raisin are delicious."
+      ],
+      "note": "Raisins en anglais = raisins secs.",
+      "level": 2
+    },
+    {
+      "fr": "Je cherche une veste.",
+      "en": "I'm looking for a jacket.",
+      "traps": [
+        "I'm looking for a vest.",
+        "I'm searching a vest.",
+        "I'm looking a jacket."
+      ],
+      "note": "A vest = un gilet (US) ou un maillot de corps (UK).",
+      "level": 2
+    },
+    {
+      "fr": "Il a assisté à la réunion.",
+      "en": "He attended the meeting.",
+      "traps": [
+        "He assisted the meeting.",
+        "He assisted at the reunion.",
+        "He attended to the reunion."
+      ],
+      "note": "Assister à = to attend ; a reunion = des retrouvailles.",
+      "level": 3
+    },
+    {
+      "fr": "On a des retrouvailles de famille.",
+      "en": "We're having a family reunion.",
+      "traps": [
+        "We're having a family meeting again.",
+        "We're having a family retrieval.",
+        "We're having a family refinding."
+      ],
+      "note": "Reunion = retrouvailles, pas réunion de travail.",
+      "level": 3
+    },
+    {
+      "fr": "Je suis vraiment excitée par ce voyage !",
+      "en": "I'm really excited about this trip!",
+      "traps": [
+        "I'm really exciting about this trip!",
+        "I'm really excited by this travel!",
+        "I'm really exited about this trip!"
+      ],
+      "note": "Excited = enthousiaste ; c'est le voyage qui est exciting.",
+      "level": 2
+    },
+    {
+      "fr": "On a fait une expérience en chimie.",
+      "en": "We did an experiment in chemistry.",
+      "traps": [
+        "We did an experience in chemistry.",
+        "We made an experience in chimistry.",
+        "We did a chemical experience."
+      ],
+      "note": "Une expérience scientifique = an experiment.",
+      "level": 2
+    },
+    {
+      "fr": "Je vais te donner une chance.",
+      "en": "I'll give you a chance.",
+      "traps": [
+        "I'll give you a luck.",
+        "I'll give you some lucky.",
+        "I'll give you a hazard."
+      ],
+      "note": "Chance (occasion) = chance ; la chance (fortune) = luck.",
+      "level": 2
+    },
+    {
+      "fr": "Tu as de la chance !",
+      "en": "You're lucky!",
+      "traps": [
+        "You have chance!",
+        "You have a chance!",
+        "You're chancy!"
+      ],
+      "note": "Avoir de la chance = to be lucky.",
+      "level": 1
+    },
+    {
+      "fr": "Contrôlez vos billets, s'il vous plaît.",
+      "en": "Please check your tickets.",
+      "traps": [
+        "Please control your tickets.",
+        "Please control your billets.",
+        "Please verify your bills."
+      ],
+      "note": "Contrôler = to check ; to control = maîtriser, diriger.",
+      "level": 3
+    },
+    {
+      "fr": "J'ai une audition demain pour le théâtre.",
+      "en": "I have an audition tomorrow for the play.",
+      "traps": [
+        "I have a hearing tomorrow for the theatre piece.",
+        "I have an audience tomorrow for the play.",
+        "I have an auditory tomorrow for the play."
+      ],
+      "note": "Ici, audition existe bien dans les deux langues.",
+      "level": 3
+    },
+    {
+      "fr": "La pièce était très drôle.",
+      "en": "The play was very funny.",
+      "traps": [
+        "The piece was very funny.",
+        "The room was very funny.",
+        "The play was very fun of."
+      ],
+      "note": "Une pièce de théâtre = a play.",
+      "level": 2
+    },
+    {
+      "fr": "J'ai pris du poids.",
+      "en": "I put on weight.",
+      "traps": [
+        "I took weight.",
+        "I took some weight.",
+        "I gained of weight."
+      ],
+      "note": "Prendre du poids = to put on (ou to gain) weight.",
+      "level": 2
+    },
+    {
+      "fr": "Je suis désolé, je ne comprends pas.",
+      "en": "I'm sorry, I don't understand.",
+      "traps": [
+        "I'm desolated, I don't understand.",
+        "I'm sorry, I don't comprehend you not.",
+        "I'm desolate, I don't understand."
+      ],
+      "note": "Desolate = dévasté, désert.",
+      "level": 1
+    }
+  ]
+}

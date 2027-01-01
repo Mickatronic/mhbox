@@ -9,179 +9,269 @@
     {
       "q": "En quelle année est sorti le film Titanic de James Cameron ?",
       "answer": 1997,
-      "unit": ""
+      "unit": "",
+      "level": 1
     },
     {
       "q": "En quelle année est sorti le premier film Star Wars ?",
       "answer": 1977,
       "unit": "",
-      "note": "Rebaptisé ensuite « Épisode IV : Un nouvel espoir »."
+      "note": "Rebaptisé ensuite « Épisode IV : Un nouvel espoir ».",
+      "level": 2
     },
     {
       "q": "En quelle année est sorti le premier livre Harry Potter (en anglais) ?",
       "answer": 1997,
-      "unit": ""
+      "unit": "",
+      "level": 2
     },
     {
       "q": "Combien de films compte la saga Harry Potter ?",
       "answer": 8,
       "unit": "films",
-      "note": "Les Reliques de la Mort sont en deux parties."
+      "note": "Les Reliques de la Mort sont en deux parties.",
+      "level": 1
     },
     {
       "q": "Combien de minutes dure le film Titanic ?",
       "answer": 194,
       "unit": "minutes",
-      "note": "3 h 14."
+      "note": "3 h 14.",
+      "level": 3
     },
     {
       "q": "En quelle année est sorti Le Roi lion de Disney (dessin animé) ?",
       "answer": 1994,
-      "unit": ""
+      "unit": "",
+      "level": 1
     },
     {
       "q": "En quelle année est sorti Blanche-Neige et les Sept Nains, premier long métrage de Disney ?",
       "answer": 1937,
-      "unit": ""
+      "unit": "",
+      "level": 2
     },
     {
       "q": "En quelle année est sorti Toy Story, premier long métrage entièrement en images de synthèse ?",
       "answer": 1995,
-      "unit": ""
+      "unit": "",
+      "level": 2
     },
     {
       "q": "En quelle année Mickey est-il apparu dans « Steamboat Willie » ?",
       "answer": 1928,
-      "unit": ""
+      "unit": "",
+      "level": 3
     },
     {
       "q": "En quelle année Super Mario Bros. est-il sorti sur NES au Japon ?",
       "answer": 1985,
-      "unit": ""
+      "unit": "",
+      "level": 2
     },
     {
       "q": "En quelle année la Game Boy est-elle sortie ?",
       "answer": 1989,
-      "unit": ""
+      "unit": "",
+      "level": 2
     },
     {
       "q": "En quelle année la première PlayStation est-elle sortie au Japon ?",
       "answer": 1994,
-      "unit": ""
+      "unit": "",
+      "level": 2
     },
     {
       "q": "Combien de Pokémon compte la toute première génération ?",
       "answer": 151,
-      "unit": "Pokémon"
+      "unit": "Pokémon",
+      "level": 2
     },
     {
       "q": "En quelle année est sorti le film Intouchables ?",
       "answer": 2011,
-      "unit": ""
+      "unit": "",
+      "level": 1
     },
     {
       "q": "Combien d'entrées en France a fait Bienvenue chez les Ch'tis, en millions ?",
       "answer": 20.5,
       "unit": "millions",
-      "note": "Environ 20,5 millions d'entrées."
+      "note": "Environ 20,5 millions d'entrées.",
+      "level": 2
     },
     {
       "q": "En quelle année est paru le premier album d'Astérix ?",
       "answer": 1961,
       "unit": "",
-      "note": "Astérix le Gaulois."
+      "note": "Astérix le Gaulois.",
+      "level": 3
     },
     {
       "q": "En quelle année est sorti l'album Thriller de Michael Jackson ?",
       "answer": 1982,
-      "unit": ""
+      "unit": "",
+      "level": 2
     },
     {
       "q": "En quelle année a eu lieu le premier concours Eurovision ?",
       "answer": 1956,
       "unit": "",
-      "note": "À Lugano, en Suisse."
+      "note": "À Lugano, en Suisse.",
+      "level": 3
     },
     {
       "q": "En quelle année la série Les Simpson a-t-elle débuté ?",
       "answer": 1989,
-      "unit": ""
+      "unit": "",
+      "level": 2
     },
     {
       "q": "Combien de saisons compte la série Friends ?",
       "answer": 10,
-      "unit": "saisons"
+      "unit": "saisons",
+      "level": 1
     },
     {
       "q": "Combien de saisons compte la série Game of Thrones ?",
       "answer": 8,
-      "unit": "saisons"
+      "unit": "saisons",
+      "level": 1
     },
     {
       "q": "En quelle année la version complète de Minecraft est-elle sortie ?",
       "answer": 2011,
-      "unit": ""
+      "unit": "",
+      "level": 3
     },
     {
       "q": "En quelle année le premier iPhone est-il sorti ?",
       "answer": 2007,
-      "unit": ""
+      "unit": "",
+      "level": 1
     },
     {
       "q": "En quelle année Facebook a-t-il été lancé ?",
       "answer": 2004,
-      "unit": ""
+      "unit": "",
+      "level": 2
     },
     {
       "q": "En quelle année Google a-t-il été fondé ?",
       "answer": 1998,
-      "unit": ""
+      "unit": "",
+      "level": 2
     },
     {
       "q": "Combien de nains accompagnent Blanche-Neige ?",
       "answer": 7,
-      "unit": "nains"
+      "unit": "nains",
+      "level": 1
     },
     {
       "q": "Combien de symphonies Beethoven a-t-il composées ?",
       "answer": 9,
-      "unit": "symphonies"
+      "unit": "symphonies",
+      "level": 2
     },
     {
       "q": "Combien de livres compte la saga Harry Potter ?",
       "answer": 7,
-      "unit": "livres"
+      "unit": "livres",
+      "level": 1
     },
     {
       "q": "Combien de vers compte un sonnet ?",
       "answer": 14,
-      "unit": "vers"
+      "unit": "vers",
+      "level": 2
     },
     {
       "q": "Combien de syllabes compte un alexandrin ?",
       "answer": 12,
-      "unit": "syllabes"
+      "unit": "syllabes",
+      "level": 1
     },
     {
       "q": "Quelle est la hauteur de La Joconde ?",
       "answer": 77,
       "unit": "cm",
-      "note": "77 × 53 cm : plus petite qu'on ne l'imagine."
+      "note": "77 × 53 cm : plus petite qu'on ne l'imagine.",
+      "level": 3
     },
     {
       "q": "En quelle année a été créé le premier épisode de Doctor Who ?",
       "answer": 1963,
-      "unit": ""
+      "unit": "",
+      "level": 3
     },
     {
       "q": "En quelle année YouTube a-t-il été lancé ?",
       "answer": 2005,
-      "unit": ""
+      "unit": "",
+      "level": 2
     },
     {
       "q": "En quelle année la première Nintendo Switch est-elle sortie ?",
       "answer": 2017,
-      "unit": ""
+      "unit": "",
+      "level": 2
+    },
+    {
+      "q": "Combien de films compte la saga Star Wars principale (épisodes I à IX) ?",
+      "answer": 9,
+      "unit": "films",
+      "note": "Sans compter les films dérivés comme Rogue One.",
+      "level": 2
+    },
+    {
+      "q": "En quelle année est sorti le premier film Shrek ?",
+      "answer": 2001,
+      "unit": "",
+      "note": "Il a remporté le premier Oscar du meilleur film d'animation.",
+      "level": 2
+    },
+    {
+      "q": "En quelle année est sortie La Reine des neiges de Disney ?",
+      "answer": 2013,
+      "unit": "",
+      "note": "Une suite est sortie en 2019.",
+      "level": 2
+    },
+    {
+      "q": "Combien de joueurs s'affrontent au début d'une partie classique de Fortnite Battle Royale ?",
+      "answer": 100,
+      "unit": "joueurs",
+      "note": "Le dernier survivant gagne la partie.",
+      "level": 2
+    },
+    {
+      "q": "Combien d'épisodes compte la série Friends ?",
+      "answer": 236,
+      "unit": "épisodes",
+      "note": "Répartis sur 10 saisons, de 1994 à 2004.",
+      "level": 3
+    },
+    {
+      "q": "En quelle année est sorti Retour vers le futur ?",
+      "answer": 1985,
+      "unit": "",
+      "note": "Marty McFly voyage de 1985 à 1955.",
+      "level": 2
+    },
+    {
+      "q": "En quelle année est sorti le jeu Pokémon Go ?",
+      "answer": 2016,
+      "unit": "",
+      "note": "Il a été téléchargé des centaines de millions de fois en quelques mois.",
+      "level": 2
+    },
+    {
+      "q": "Combien de dalmatiens y a-t-il dans le titre du dessin animé de Disney ?",
+      "answer": 101,
+      "unit": "dalmatiens",
+      "note": "Les 101 Dalmatiens, sorti en 1961.",
+      "level": 1
     }
   ]
 }

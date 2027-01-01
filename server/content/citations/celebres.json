@@ -1,0 +1,862 @@
+{
+  "name": "Citations célèbres",
+  "icon": "⭐",
+  "tags": [
+    "histoire",
+    "littérature"
+  ],
+  "quotes": [
+    {
+      "q": "Je pense, donc je suis.",
+      "author": "René Descartes",
+      "others": [
+        "Blaise Pascal",
+        "Voltaire",
+        "Jean-Jacques Rousseau",
+        "Montaigne",
+        "Emmanuel Kant"
+      ],
+      "source": "Discours de la méthode (1637)."
+    },
+    {
+      "q": "L'enfer, c'est les autres.",
+      "author": "Jean-Paul Sartre",
+      "others": [
+        "Albert Camus",
+        "Simone de Beauvoir",
+        "Victor Hugo",
+        "Friedrich Nietzsche",
+        "Molière"
+      ],
+      "source": "Réplique de la pièce Huis clos (1944)."
+    },
+    {
+      "q": "On ne naît pas femme : on le devient.",
+      "author": "Simone de Beauvoir",
+      "others": [
+        "Simone Veil",
+        "George Sand",
+        "Marguerite Duras",
+        "Gisèle Halimi",
+        "Colette"
+      ],
+      "source": "Le Deuxième Sexe (1949)."
+    },
+    {
+      "q": "Le cœur a ses raisons que la raison ne connaît point.",
+      "author": "Blaise Pascal",
+      "others": [
+        "René Descartes",
+        "La Rochefoucauld",
+        "Montaigne",
+        "Voltaire",
+        "Jean de La Fontaine"
+      ],
+      "source": "Pensées (publiées en 1670)."
+    },
+    {
+      "q": "La raison du plus fort est toujours la meilleure.",
+      "author": "Jean de La Fontaine",
+      "others": [
+        "Molière",
+        "Jean Racine",
+        "Charles Perrault",
+        "Nicolas Machiavel",
+        "Ésope"
+      ],
+      "source": "Première ligne de la fable Le Loup et l'Agneau."
+    },
+    {
+      "q": "Rien ne sert de courir ; il faut partir à point.",
+      "author": "Jean de La Fontaine",
+      "others": [
+        "Ésope",
+        "Charles Perrault",
+        "Florian",
+        "Molière",
+        "Boileau"
+      ],
+      "source": "Le Lièvre et la Tortue."
+    },
+    {
+      "q": "Il faut cultiver notre jardin.",
+      "author": "Voltaire",
+      "others": [
+        "Jean-Jacques Rousseau",
+        "Denis Diderot",
+        "Montesquieu",
+        "Beaumarchais",
+        "Montaigne"
+      ],
+      "source": "Dernière phrase de Candide (1759)."
+    },
+    {
+      "q": "Je n'ai rien d'autre à offrir que du sang, de la peine, des larmes et de la sueur.",
+      "author": "Winston Churchill",
+      "others": [
+        "Charles de Gaulle",
+        "Franklin D. Roosevelt",
+        "Georges Clemenceau",
+        "Margaret Thatcher",
+        "Napoléon Bonaparte"
+      ],
+      "source": "Premier discours comme Premier ministre britannique, mai 1940."
+    },
+    {
+      "q": "La France a perdu une bataille ! Mais la France n'a pas perdu la guerre !",
+      "author": "Charles de Gaulle",
+      "others": [
+        "Winston Churchill",
+        "Georges Clemenceau",
+        "Jean Moulin",
+        "Philippe Leclerc",
+        "Léon Blum"
+      ],
+      "source": "Affiche « À tous les Français », Londres, 1940."
+    },
+    {
+      "q": "Je fais un rêve.",
+      "author": "Martin Luther King",
+      "others": [
+        "Malcolm X",
+        "Nelson Mandela",
+        "Barack Obama",
+        "Rosa Parks",
+        "John F. Kennedy"
+      ],
+      "source": "« I have a dream », Washington, 28 août 1963."
+    },
+    {
+      "q": "C'est un petit pas pour l'homme, mais un bond de géant pour l'humanité.",
+      "author": "Neil Armstrong",
+      "others": [
+        "Buzz Aldrin",
+        "Youri Gagarine",
+        "John F. Kennedy",
+        "Thomas Pesquet",
+        "Michael Collins"
+      ],
+      "source": "En posant le pied sur la Lune, juillet 1969."
+    },
+    {
+      "q": "Ne demandez pas ce que votre pays peut faire pour vous, demandez ce que vous pouvez faire pour votre pays.",
+      "author": "John F. Kennedy",
+      "others": [
+        "Abraham Lincoln",
+        "Franklin D. Roosevelt",
+        "Barack Obama",
+        "Ronald Reagan",
+        "Winston Churchill"
+      ],
+      "source": "Discours d'investiture, janvier 1961."
+    },
+    {
+      "q": "Être ou ne pas être, telle est la question.",
+      "author": "William Shakespeare",
+      "others": [
+        "Molière",
+        "Pierre Corneille",
+        "Victor Hugo",
+        "Jean Racine",
+        "Oscar Wilde"
+      ],
+      "source": "Monologue d'Hamlet (vers 1600)."
+    },
+    {
+      "q": "Va, je ne te hais point.",
+      "author": "Pierre Corneille",
+      "others": [
+        "Jean Racine",
+        "Molière",
+        "Marivaux",
+        "William Shakespeare",
+        "Victor Hugo"
+      ],
+      "source": "Chimène à Rodrigue, dans Le Cid (1637)."
+    },
+    {
+      "q": "La valeur n'attend point le nombre des années.",
+      "author": "Pierre Corneille",
+      "others": [
+        "Jean Racine",
+        "Molière",
+        "Voltaire",
+        "Jean de La Fontaine",
+        "Boileau"
+      ],
+      "source": "Rodrigue, dans Le Cid (1637)."
+    },
+    {
+      "q": "Que diable allait-il faire dans cette galère ?",
+      "author": "Molière",
+      "others": [
+        "Pierre Corneille",
+        "Jean Racine",
+        "Beaumarchais",
+        "Marivaux",
+        "Jean de La Fontaine"
+      ],
+      "source": "Les Fourberies de Scapin (1671)."
+    },
+    {
+      "q": "L'imagination est plus importante que le savoir.",
+      "author": "Albert Einstein",
+      "others": [
+        "Isaac Newton",
+        "Marie Curie",
+        "Stephen Hawking",
+        "Léonard de Vinci",
+        "Thomas Edison"
+      ],
+      "source": "Entretien publié en 1929."
+    },
+    {
+      "q": "La vie, c'est comme une bicyclette : il faut avancer pour ne pas perdre l'équilibre.",
+      "author": "Albert Einstein",
+      "others": [
+        "Isaac Newton",
+        "Thomas Edison",
+        "Léonard de Vinci",
+        "Charles Darwin",
+        "Marie Curie"
+      ],
+      "source": "Lettre à son fils Eduard, 1930."
+    },
+    {
+      "q": "Je suis venu, j'ai vu, j'ai vaincu.",
+      "author": "Jules César",
+      "others": [
+        "Napoléon Bonaparte",
+        "Alexandre le Grand",
+        "Charlemagne",
+        "Hannibal",
+        "Vercingétorix"
+      ],
+      "source": "« Veni, vidi, vici », message envoyé à Rome après une victoire éclair en 47 av. J.-C."
+    },
+    {
+      "q": "Eurêka ! (J'ai trouvé !)",
+      "author": "Archimède",
+      "others": [
+        "Pythagore",
+        "Aristote",
+        "Isaac Newton",
+        "Euclide",
+        "Thalès"
+      ],
+      "source": "Selon la légende, en découvrant dans son bain le principe de la poussée."
+    },
+    {
+      "q": "J'accuse… !",
+      "author": "Émile Zola",
+      "others": [
+        "Victor Hugo",
+        "Jean Jaurès",
+        "Georges Clemenceau",
+        "Alfred Dreyfus",
+        "Anatole France"
+      ],
+      "source": "Titre de sa lettre ouverte sur l'affaire Dreyfus, 1898 (titre choisi par Clemenceau, rédacteur du journal)."
+    },
+    {
+      "q": "Ceux qui vivent, ce sont ceux qui luttent.",
+      "author": "Victor Hugo",
+      "others": [
+        "Émile Zola",
+        "Jean Jaurès",
+        "Alphonse de Lamartine",
+        "Louise Michel",
+        "Albert Camus"
+      ],
+      "source": "Les Châtiments (1853)."
+    },
+    {
+      "q": "Demain, dès l'aube, à l'heure où blanchit la campagne…",
+      "author": "Victor Hugo",
+      "others": [
+        "Alphonse de Lamartine",
+        "Alfred de Musset",
+        "Alfred de Vigny",
+        "Charles Baudelaire",
+        "Paul Verlaine"
+      ],
+      "source": "Poème écrit pour sa fille Léopoldine (Les Contemplations, 1856)."
+    },
+    {
+      "q": "Science sans conscience n'est que ruine de l'âme.",
+      "author": "François Rabelais",
+      "others": [
+        "Montaigne",
+        "Blaise Pascal",
+        "René Descartes",
+        "Voltaire",
+        "Érasme"
+      ],
+      "source": "Pantagruel (1532)."
+    },
+    {
+      "q": "Parce que c'était lui, parce que c'était moi.",
+      "author": "Montaigne",
+      "others": [
+        "François Rabelais",
+        "Étienne de La Boétie",
+        "Pierre de Ronsard",
+        "Blaise Pascal",
+        "Jean-Jacques Rousseau"
+      ],
+      "source": "Essais, à propos de son ami La Boétie."
+    },
+    {
+      "q": "Mignonne, allons voir si la rose…",
+      "author": "Pierre de Ronsard",
+      "others": [
+        "Joachim du Bellay",
+        "François Villon",
+        "Paul Verlaine",
+        "Clément Marot",
+        "Victor Hugo"
+      ],
+      "source": "Ode à Cassandre (XVIe siècle)."
+    },
+    {
+      "q": "Heureux qui, comme Ulysse, a fait un beau voyage…",
+      "author": "Joachim du Bellay",
+      "others": [
+        "Pierre de Ronsard",
+        "Homère",
+        "Alphonse de Lamartine",
+        "François Villon",
+        "Jean Racine"
+      ],
+      "source": "Les Regrets (1558)."
+    },
+    {
+      "q": "Ô temps ! suspends ton vol…",
+      "author": "Alphonse de Lamartine",
+      "others": [
+        "Victor Hugo",
+        "Alfred de Musset",
+        "Charles Baudelaire",
+        "Gérard de Nerval",
+        "Paul Verlaine"
+      ],
+      "source": "Le Lac (1820)."
+    },
+    {
+      "q": "Il pleure dans mon cœur comme il pleut sur la ville.",
+      "author": "Paul Verlaine",
+      "others": [
+        "Arthur Rimbaud",
+        "Charles Baudelaire",
+        "Guillaume Apollinaire",
+        "Jacques Prévert",
+        "Victor Hugo"
+      ],
+      "source": "Romances sans paroles (1874)."
+    },
+    {
+      "q": "Sous le pont Mirabeau coule la Seine.",
+      "author": "Guillaume Apollinaire",
+      "others": [
+        "Jacques Prévert",
+        "Louis Aragon",
+        "Paul Verlaine",
+        "Paul Éluard",
+        "Boris Vian"
+      ],
+      "source": "Alcools (1913)."
+    },
+    {
+      "q": "On ne voit bien qu'avec le cœur. L'essentiel est invisible pour les yeux.",
+      "author": "Antoine de Saint-Exupéry",
+      "others": [
+        "Jules Verne",
+        "Victor Hugo",
+        "Albert Camus",
+        "Marcel Pagnol",
+        "Jacques Prévert"
+      ],
+      "source": "Le renard au Petit Prince (1943)."
+    },
+    {
+      "q": "Il faut imaginer Sisyphe heureux.",
+      "author": "Albert Camus",
+      "others": [
+        "Jean-Paul Sartre",
+        "Friedrich Nietzsche",
+        "Simone de Beauvoir",
+        "Homère",
+        "Michel Foucault"
+      ],
+      "source": "Dernière phrase du Mythe de Sisyphe (1942)."
+    },
+    {
+      "q": "Aujourd'hui, maman est morte.",
+      "author": "Albert Camus",
+      "others": [
+        "Jean-Paul Sartre",
+        "Marguerite Duras",
+        "Louis-Ferdinand Céline",
+        "Annie Ernaux",
+        "Françoise Sagan"
+      ],
+      "source": "Première phrase de L'Étranger (1942)."
+    },
+    {
+      "q": "Ce qui ne me tue pas me rend plus fort.",
+      "author": "Friedrich Nietzsche",
+      "others": [
+        "Karl Marx",
+        "Sigmund Freud",
+        "Jean-Paul Sartre",
+        "Arthur Schopenhauer",
+        "Emmanuel Kant"
+      ],
+      "source": "Le Crépuscule des idoles (1888)."
+    },
+    {
+      "q": "L'homme est né libre, et partout il est dans les fers.",
+      "author": "Jean-Jacques Rousseau",
+      "others": [
+        "Voltaire",
+        "Montesquieu",
+        "Denis Diderot",
+        "Karl Marx",
+        "Victor Hugo"
+      ],
+      "source": "Du contrat social (1762)."
+    },
+    {
+      "q": "Dans les champs de l'observation, le hasard ne favorise que les esprits préparés.",
+      "author": "Louis Pasteur",
+      "others": [
+        "Marie Curie",
+        "Claude Bernard",
+        "Albert Einstein",
+        "Isaac Newton",
+        "Charles Darwin"
+      ],
+      "source": "Discours à Lille, 1854."
+    },
+    {
+      "q": "L'éducation est l'arme la plus puissante qu'on puisse utiliser pour changer le monde.",
+      "author": "Nelson Mandela",
+      "others": [
+        "Gandhi",
+        "Martin Luther King",
+        "Malala Yousafzai",
+        "Barack Obama",
+        "Jules Ferry"
+      ],
+      "source": "Discours de 2003."
+    },
+    {
+      "q": "Un enfant, un professeur, un livre et un stylo peuvent changer le monde.",
+      "author": "Malala Yousafzai",
+      "others": [
+        "Nelson Mandela",
+        "Michelle Obama",
+        "Greta Thunberg",
+        "Mère Teresa",
+        "Maria Montessori"
+      ],
+      "source": "Discours à l'ONU en 2013, à 16 ans."
+    },
+    {
+      "q": "Comment osez-vous ?",
+      "author": "Greta Thunberg",
+      "others": [
+        "Malala Yousafzai",
+        "Michelle Obama",
+        "Emma Watson",
+        "Simone Veil",
+        "Angela Merkel"
+      ],
+      "source": "Sommet de l'ONU sur le climat, 2019."
+    },
+    {
+      "q": "Yes we can. (Oui, nous le pouvons.)",
+      "author": "Barack Obama",
+      "others": [
+        "Bill Clinton",
+        "Joe Biden",
+        "Hillary Clinton",
+        "John F. Kennedy",
+        "Martin Luther King"
+      ],
+      "source": "Slogan de sa campagne présidentielle de 2008."
+    },
+    {
+      "q": "Je vous ai compris !",
+      "author": "Charles de Gaulle",
+      "others": [
+        "François Mitterrand",
+        "Georges Pompidou",
+        "Jacques Chirac",
+        "Valéry Giscard d'Estaing",
+        "Pierre Mendès France"
+      ],
+      "source": "Discours d'Alger, juin 1958."
+    },
+    {
+      "q": "Notre maison brûle et nous regardons ailleurs.",
+      "author": "Jacques Chirac",
+      "others": [
+        "Nicolas Hulot",
+        "François Mitterrand",
+        "Emmanuel Macron",
+        "Ségolène Royal",
+        "Al Gore"
+      ],
+      "source": "Sommet de la Terre de Johannesburg, 2002."
+    },
+    {
+      "q": "Vole comme un papillon, pique comme une abeille.",
+      "author": "Muhammad Ali",
+      "others": [
+        "Mike Tyson",
+        "Joe Frazier",
+        "Sugar Ray Leonard",
+        "Bruce Lee",
+        "George Foreman"
+      ],
+      "source": "Sa devise de boxeur, imaginée avec son assistant Drew Bundini Brown."
+    },
+    {
+      "q": "L'important, c'est de participer.",
+      "author": "Pierre de Coubertin",
+      "others": [
+        "Jacques Rogge",
+        "Juan Antonio Samaranch",
+        "Tony Estanguet",
+        "Jean-Claude Killy",
+        "Thomas Bach"
+      ],
+      "source": "Il a popularisé cette idée en 1908, empruntée à un évêque américain."
+    },
+    {
+      "q": "Le football est un jeu simple : 22 hommes courent après un ballon pendant 90 minutes, et à la fin, ce sont les Allemands qui gagnent.",
+      "author": "Gary Lineker",
+      "others": [
+        "Michel Platini",
+        "Éric Cantona",
+        "Zinédine Zidane",
+        "Johan Cruyff",
+        "Pelé"
+      ],
+      "source": "Après la demi-finale de Coupe du monde 1990 perdue par l'Angleterre."
+    },
+    {
+      "q": "Quand les mouettes suivent le chalutier, c'est qu'elles pensent qu'on va leur jeter des sardines.",
+      "author": "Éric Cantona",
+      "others": [
+        "Michel Platini",
+        "Zinédine Zidane",
+        "Franck Ribéry",
+        "Thierry Henry",
+        "Jean-Pierre Papin"
+      ],
+      "source": "Unique phrase de sa conférence de presse en 1995."
+    },
+    {
+      "q": "Le génie, c'est 1 % d'inspiration et 99 % de transpiration.",
+      "author": "Thomas Edison",
+      "others": [
+        "Nikola Tesla",
+        "Albert Einstein",
+        "Graham Bell",
+        "Henry Ford",
+        "Steve Jobs"
+      ],
+      "source": "Formule rapportée dès le début du XXe siècle."
+    },
+    {
+      "q": "Je sais que je ne sais rien.",
+      "author": "Socrate",
+      "others": [
+        "Platon",
+        "Aristote",
+        "Diogène",
+        "Confucius",
+        "Épicure"
+      ],
+      "source": "Rapporté par son élève Platon."
+    },
+    {
+      "q": "Ôte-toi de mon soleil.",
+      "author": "Diogène",
+      "others": [
+        "Socrate",
+        "Archimède",
+        "Aristote",
+        "Platon",
+        "Épicure"
+      ],
+      "source": "Réponse à Alexandre le Grand, qui lui proposait d'exaucer un souhait."
+    },
+    {
+      "q": "L'homme est la mesure de toutes choses.",
+      "author": "Protagoras",
+      "others": [
+        "Socrate",
+        "Platon",
+        "Aristote",
+        "Pythagore",
+        "Héraclite"
+      ],
+      "source": "Philosophe grec du Ve siècle av. J.-C."
+    },
+    {
+      "q": "Si j'ai vu plus loin, c'est en me tenant sur les épaules de géants.",
+      "author": "Isaac Newton",
+      "others": [
+        "Galilée",
+        "Albert Einstein",
+        "Charles Darwin",
+        "Copernic",
+        "Stephen Hawking"
+      ],
+      "source": "Lettre à Robert Hooke, 1675."
+    },
+    {
+      "q": "La seule chose dont nous devons avoir peur, c'est de la peur elle-même.",
+      "author": "Franklin D. Roosevelt",
+      "others": [
+        "Winston Churchill",
+        "Abraham Lincoln",
+        "John F. Kennedy",
+        "Theodore Roosevelt",
+        "Charles de Gaulle"
+      ],
+      "source": "Discours d'investiture, 1933, en pleine crise."
+    },
+    {
+      "q": "Le gouvernement du peuple, par le peuple, pour le peuple.",
+      "author": "Abraham Lincoln",
+      "others": [
+        "George Washington",
+        "Thomas Jefferson",
+        "Franklin D. Roosevelt",
+        "Benjamin Franklin",
+        "John F. Kennedy"
+      ],
+      "source": "Discours de Gettysburg, 1863."
+    },
+    {
+      "q": "Le courage, c'est de chercher la vérité et de la dire.",
+      "author": "Jean Jaurès",
+      "others": [
+        "Émile Zola",
+        "Victor Hugo",
+        "Léon Blum",
+        "Georges Clemenceau",
+        "Jean Moulin"
+      ],
+      "source": "Discours à la jeunesse, 1903."
+    },
+    {
+      "q": "L'Europe ne se fera pas d'un coup, ni dans une construction d'ensemble : elle se fera par des réalisations concrètes.",
+      "author": "Robert Schuman",
+      "others": [
+        "Jean Monnet",
+        "Charles de Gaulle",
+        "Simone Veil",
+        "Jacques Delors",
+        "Konrad Adenauer"
+      ],
+      "source": "Déclaration du 9 mai 1950."
+    },
+    {
+      "q": "J'ai l'honneur, au nom du Gouvernement de la République, de demander à l'Assemblée nationale l'abolition de la peine de mort en France.",
+      "author": "Robert Badinter",
+      "others": [
+        "François Mitterrand",
+        "Simone Veil",
+        "Jean Jaurès",
+        "Victor Hugo",
+        "Gisèle Halimi"
+      ],
+      "source": "Discours du 17 septembre 1981."
+    },
+    {
+      "q": "La mer, la mer, toujours recommencée.",
+      "author": "Paul Valéry",
+      "others": [
+        "Charles Baudelaire",
+        "Jacques Prévert",
+        "Saint-John Perse",
+        "Victor Hugo",
+        "Arthur Rimbaud"
+      ],
+      "source": "Le Cimetière marin (1920)."
+    },
+    {
+      "q": "Homme libre, toujours tu chériras la mer !",
+      "author": "Charles Baudelaire",
+      "others": [
+        "Victor Hugo",
+        "Arthur Rimbaud",
+        "Paul Valéry",
+        "Jules Verne",
+        "Paul Verlaine"
+      ],
+      "source": "Les Fleurs du mal (1857)."
+    },
+    {
+      "q": "Je est un autre.",
+      "author": "Arthur Rimbaud",
+      "others": [
+        "Paul Verlaine",
+        "Charles Baudelaire",
+        "Stéphane Mallarmé",
+        "Jean-Paul Sartre",
+        "André Breton"
+      ],
+      "source": "Lettre du voyant, 1871, écrite à 16 ans."
+    },
+    {
+      "q": "Longtemps, je me suis couché de bonne heure.",
+      "author": "Marcel Proust",
+      "others": [
+        "Gustave Flaubert",
+        "André Gide",
+        "Émile Zola",
+        "Honoré de Balzac",
+        "Stendhal"
+      ],
+      "source": "Première phrase de À la recherche du temps perdu (1913)."
+    },
+    {
+      "q": "Tous pour un, un pour tous !",
+      "author": "Alexandre Dumas",
+      "others": [
+        "Victor Hugo",
+        "Jules Verne",
+        "Honoré de Balzac",
+        "Eugène Sue",
+        "Théophile Gautier"
+      ],
+      "source": "Les Trois Mousquetaires (1844)."
+    },
+    {
+      "q": "Ce que l'on conçoit bien s'énonce clairement.",
+      "author": "Nicolas Boileau",
+      "others": [
+        "Molière",
+        "Jean de La Fontaine",
+        "Jean Racine",
+        "Voltaire",
+        "Blaise Pascal"
+      ],
+      "source": "L'Art poétique (1674)."
+    },
+    {
+      "q": "Pour vivre heureux, vivons cachés.",
+      "author": "Florian",
+      "others": [
+        "Jean de La Fontaine",
+        "Ésope",
+        "Charles Perrault",
+        "Voltaire",
+        "Montaigne"
+      ],
+      "source": "Fable Le Grillon (1792)."
+    },
+    {
+      "q": "La beauté sauvera le monde.",
+      "author": "Fiodor Dostoïevski",
+      "others": [
+        "Léon Tolstoï",
+        "Anton Tchekhov",
+        "Alexandre Pouchkine",
+        "Victor Hugo",
+        "Oscar Wilde"
+      ],
+      "source": "L'Idiot (1869)."
+    },
+    {
+      "q": "Toutes les familles heureuses se ressemblent, mais chaque famille malheureuse l'est à sa façon.",
+      "author": "Léon Tolstoï",
+      "others": [
+        "Fiodor Dostoïevski",
+        "Anton Tchekhov",
+        "Nicolas Gogol",
+        "Émile Zola",
+        "Gustave Flaubert"
+      ],
+      "source": "Première phrase d'Anna Karénine (1877)."
+    },
+    {
+      "q": "Big Brother vous regarde.",
+      "author": "George Orwell",
+      "others": [
+        "Aldous Huxley",
+        "Ray Bradbury",
+        "H. G. Wells",
+        "Isaac Asimov",
+        "Philip K. Dick"
+      ],
+      "source": "1984 (1949)."
+    },
+    {
+      "q": "Appelez-moi Ismaël.",
+      "author": "Herman Melville",
+      "others": [
+        "Jules Verne",
+        "Jack London",
+        "Robert Louis Stevenson",
+        "Mark Twain",
+        "Ernest Hemingway"
+      ],
+      "source": "Première phrase de Moby Dick (1851)."
+    },
+    {
+      "q": "C'est un roc ! C'est un pic ! C'est un cap ! Que dis-je, c'est un cap ? C'est une péninsule !",
+      "author": "Edmond Rostand",
+      "others": [
+        "Molière",
+        "Victor Hugo",
+        "Alexandre Dumas",
+        "Pierre Corneille",
+        "Georges Feydeau"
+      ],
+      "source": "Tirade du nez, Cyrano de Bergerac (1897)."
+    },
+    {
+      "q": "Nous sommes plus populaires que Jésus.",
+      "author": "John Lennon",
+      "others": [
+        "Paul McCartney",
+        "Mick Jagger",
+        "Elvis Presley",
+        "Freddie Mercury",
+        "Kurt Cobain"
+      ],
+      "source": "Interview de 1966 qui fit scandale aux États-Unis."
+    },
+    {
+      "q": "Le seul moyen de faire du bon travail, c'est d'aimer ce que vous faites.",
+      "author": "Steve Jobs",
+      "others": [
+        "Bill Gates",
+        "Mark Zuckerberg",
+        "Elon Musk",
+        "Jeff Bezos",
+        "Walt Disney"
+      ],
+      "source": "Discours à l'université Stanford, 2005."
+    },
+    {
+      "q": "Le style est l'homme même.",
+      "author": "Buffon",
+      "others": [
+        "Voltaire",
+        "Denis Diderot",
+        "Jean-Jacques Rousseau",
+        "Montesquieu",
+        "Gustave Flaubert"
+      ],
+      "source": "Discours sur le style, 1753."
+    }
+  ]
+}

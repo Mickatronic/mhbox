@@ -1,0 +1,286 @@
+{
+  "name": "Années 2000",
+  "icon": "📱",
+  "tags": [
+    "décennie",
+    "rétro"
+  ],
+  "questions": [
+    {
+      "q": "En quelle année les pièces et billets en euros sont-ils arrivés dans les porte-monnaie ?",
+      "choices": [
+        "2002",
+        "1999",
+        "2000",
+        "2004"
+      ],
+      "correct": 0,
+      "explication": "Le 1er janvier 2002, dans 12 pays."
+    },
+    {
+      "q": "Quel réseau social a été fondé en 2004 par Mark Zuckerberg ?",
+      "choices": [
+        "Facebook",
+        "MySpace",
+        "Twitter",
+        "LinkedIn"
+      ],
+      "correct": 0,
+      "explication": "D'abord réservé aux étudiants de Harvard."
+    },
+    {
+      "q": "Quel baladeur numérique Apple a lancé en 2001 ?",
+      "choices": [
+        "L'iPod",
+        "L'iPad",
+        "Le Zune",
+        "Le Walkman"
+      ],
+      "correct": 0,
+      "explication": "« 1 000 chansons dans votre poche. »"
+    },
+    {
+      "q": "Quelle trilogie de Peter Jackson est sortie au cinéma entre 2001 et 2003 ?",
+      "choices": [
+        "Le Seigneur des anneaux",
+        "Le Hobbit",
+        "Narnia",
+        "Harry Potter"
+      ],
+      "correct": 0,
+      "explication": "Le troisième volet a remporté 11 Oscars."
+    },
+    {
+      "q": "Quelle émission de M6, lancée en 2001, enfermait des candidats dans un loft ?",
+      "choices": [
+        "Loft Story",
+        "Secret Story",
+        "Star Academy",
+        "Koh-Lanta"
+      ],
+      "correct": 0,
+      "explication": "La première grande télé-réalité française."
+    },
+    {
+      "q": "Quelle console de Nintendo, sortie en 2006, se jouait avec une manette qui détecte les mouvements ?",
+      "choices": [
+        "La Wii",
+        "La GameCube",
+        "La Switch",
+        "La DS"
+      ],
+      "correct": 0,
+      "explication": "Wii Sports a fait bouger des millions de salons."
+    },
+    {
+      "q": "Quel président américain a été élu en 2008 ?",
+      "choices": [
+        "Barack Obama",
+        "George W. Bush",
+        "Bill Clinton",
+        "Joe Biden"
+      ],
+      "correct": 0,
+      "explication": "Premier président afro-américain des États-Unis."
+    },
+    {
+      "q": "Quel joueur français a été expulsé en finale de la Coupe du monde 2006 après un coup de tête ?",
+      "choices": [
+        "Zinédine Zidane",
+        "Thierry Henry",
+        "Fabien Barthez",
+        "Patrick Vieira"
+      ],
+      "correct": 0,
+      "explication": "Sur l'Italien Marco Materazzi ; l'Italie gagne aux tirs au but."
+    },
+    {
+      "q": "Quelle encyclopédie collaborative en ligne a été lancée en 2001 ?",
+      "choices": [
+        "Wikipédia",
+        "Encarta",
+        "Larousse",
+        "Universalis"
+      ],
+      "correct": 0,
+      "explication": "La version francophone démarre la même année."
+    },
+    {
+      "q": "Quelle planète du système solaire a été reclassée « planète naine » en 2006 ?",
+      "choices": [
+        "Pluton",
+        "Mercure",
+        "Neptune",
+        "Cérès"
+      ],
+      "correct": 0,
+      "explication": "Décision de l'Union astronomique internationale."
+    },
+    {
+      "q": "Quel film de James Cameron, sorti en 2009, se déroule sur la planète Pandora ?",
+      "choices": [
+        "Avatar",
+        "Titanic",
+        "Prometheus",
+        "Dune"
+      ],
+      "correct": 0,
+      "explication": "Longtemps le plus gros succès de l'histoire du cinéma."
+    },
+    {
+      "q": "Quel sprinteur jamaïcain a battu le record du monde du 100 m aux JO de Pékin, en 2008 ?",
+      "choices": [
+        "Usain Bolt",
+        "Asafa Powell",
+        "Yohan Blake",
+        "Carl Lewis"
+      ],
+      "correct": 0,
+      "explication": "9 s 69 à Pékin, puis 9 s 58 en 2009."
+    },
+    {
+      "q": "Quel logiciel de messagerie de Microsoft était incontournable chez les ados des années 2000 ?",
+      "choices": [
+        "MSN Messenger",
+        "Skype",
+        "ICQ",
+        "WhatsApp"
+      ],
+      "correct": 0,
+      "explication": "Avec ses « wizz » qui faisaient trembler la fenêtre.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle plateforme de blogs, liée à une radio française, était le refuge des ados vers 2005 ?",
+      "choices": [
+        "Skyblog",
+        "Overblog",
+        "MySpace",
+        "Tumblr"
+      ],
+      "correct": 0,
+      "explication": "Les blogs de la radio Skyrock.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel site, très populaire vers 2005, permettait de personnaliser sa page et d'y mettre sa musique ?",
+      "choices": [
+        "MySpace",
+        "Skyblog",
+        "Dailymotion",
+        "Tumblr"
+      ],
+      "correct": 0,
+      "explication": "Beaucoup d'artistes y ont été découverts.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle émission de TF1, lancée en 2001, formait de jeunes chanteurs dans un château ?",
+      "choices": [
+        "Star Academy",
+        "Nouvelle Star",
+        "The Voice",
+        "Popstars"
+      ],
+      "correct": 0,
+      "explication": "Le château se trouvait à Dammarie-lès-Lys.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "La faillite de quelle banque américaine a marqué la crise financière de 2008 ?",
+      "choices": [
+        "Lehman Brothers",
+        "Goldman Sachs",
+        "JPMorgan",
+        "Citigroup"
+      ],
+      "correct": 0,
+      "explication": "Le 15 septembre 2008.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "En quelle année un tsunami dévastateur a-t-il frappé l'océan Indien, le 26 décembre ?",
+      "choices": [
+        "2004",
+        "2001",
+        "2006",
+        "2011"
+      ],
+      "correct": 0,
+      "explication": "Le tsunami japonais de Fukushima date de 2011.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu en ligne de Blizzard, sorti en 2004, a dépassé les 10 millions d'abonnés ?",
+      "choices": [
+        "World of Warcraft",
+        "Diablo II",
+        "StarCraft",
+        "Second Life"
+      ],
+      "correct": 0,
+      "explication": "Un record pour un jeu en ligne par abonnement.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film français de 2001 raconte la vie d'une serveuse rêveuse de Montmartre ?",
+      "choices": [
+        "Le Fabuleux Destin d'Amélie Poulain",
+        "La Môme",
+        "Les Choristes",
+        "Bienvenue chez les Ch'tis"
+      ],
+      "correct": 0,
+      "explication": "Réalisé par Jean-Pierre Jeunet, avec Audrey Tautou.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film français de 2004 se déroule dans un internat où un surveillant crée une chorale ?",
+      "choices": [
+        "Les Choristes",
+        "Être et avoir",
+        "Entre les murs",
+        "Le Petit Nicolas"
+      ],
+      "correct": 0,
+      "explication": "Avec Gérard Jugnot.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel site de vidéos, lancé en 2005, a été racheté par Google dès 2006 ?",
+      "choices": [
+        "YouTube",
+        "Dailymotion",
+        "Vimeo",
+        "MySpace"
+      ],
+      "correct": 0,
+      "explication": "Pour environ 1,65 milliard de dollars.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Qui a été élu président de la République française en 2007 ?",
+      "choices": [
+        "Nicolas Sarkozy",
+        "Jacques Chirac",
+        "François Hollande",
+        "Ségolène Royal"
+      ],
+      "correct": 0,
+      "explication": "Il bat Ségolène Royal au second tour.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film d'animation de Pixar, sorti en 2003, suit un poisson-clown à la recherche de son fils ?",
+      "choices": [
+        "Le Monde de Nemo",
+        "Gang de requins",
+        "Les Indestructibles",
+        "Ratatouille"
+      ],
+      "correct": 0,
+      "explication": "Gang de requins est un film DreamWorks de 2004.",
+      "niveau": "difficile"
+    }
+  ]
+}

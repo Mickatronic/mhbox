@@ -20,10 +20,12 @@ const SCHEMAS = {
   bluff:       { field: 'words',     itemType: 'bluff' },
   pousselettres: { field: 'categories', itemType: 'text' },
   estimation:  { field: 'questions', itemType: 'estimation' },
+  english: { field: 'items', itemType: 'english' },
   eclair: { field: 'statements', itemType: 'eclair' },
   sondage: { field: 'questions', itemType: 'text' },
   quiadit: { field: 'prompts', itemType: 'text' },
-  frise: { field: 'events', itemType: 'frise' }
+  frise: { field: 'events', itemType: 'frise' },
+  citations: { field: 'quotes', itemType: 'citation' }
 };
 
 const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'changeme123';
@@ -127,7 +129,7 @@ router.get('/content', (req, res) => {
     if (!fs.existsSync(dir)) return;
     const files = fs.readdirSync(dir).filter(f => f.endsWith('.json'));
     const schema = SCHEMAS[gameType];
-    const label = (registry[gameType] && registry[gameType].label) || gameType;
+    const label = (registry[gameType] && registry[gameType].label) || ({ citations: '⭐ Qui a dit ça ? · citations' })[gameType] || gameType;
     const packs = files.map(f => {
       let data;
       try { data = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf-8')); } catch { data = { name: f }; }
@@ -199,6 +201,32 @@ router.put('/content/:gameType/:file', (req, res) => {
     items = items
       .map(p => Array.isArray(p) ? [String(p[0] || '').trim(), String(p[1] || '').trim()] : null)
       .filter(p => p && p[0] && p[1]);
+  } else if (schema.itemType === 'citation') {
+    // Qui a dit ça ? (célébrités) : { q, author, others: [faux auteurs], source } ; au moins 3 faux auteurs.
+    const errors = [];
+    items = items.map((it, i) => {
+      const q = String((it && it.q) || '').trim();
+      const author = String((it && it.author) || '').trim();
+      const raw = Array.isArray(it && it.others) ? it.others : String((it && it.others) || '').split(',');
+      const others = [...new Set(raw.map(o => String(o || '').trim()).filter(o => o && o !== author))];
+      if (!q) return null;
+      if (!author || others.length < 3) { errors.push(`Citation ${i + 1} : il faut l'auteur et au moins 3 faux auteurs (5 pour jouer avec 6 noms)`); return null; }
+      return { q, author, others, source: String((it && it.source) || '').trim() };
+    }).filter(Boolean);
+    if (errors.length) return res.status(400).json({ error: errors.join(' · ') });
+  } else if (schema.itemType === 'english') {
+    // So British ! : { fr, en, traps: [3 pièges], note, level 1-3 }.
+    const errors = [];
+    items = items.map((it, i) => {
+      const fr = String((it && it.fr) || '').trim();
+      const en = String((it && it.en) || '').trim();
+      const traps = [...new Set((Array.isArray(it && it.traps) ? it.traps : []).map(t => String(t || '').trim()).filter(t => t && t !== en))];
+      if (!fr) return null;
+      if (!en || traps.length < 3) { errors.push(`Phrase ${i + 1} : il faut la bonne version anglaise et 3 pièges différents`); return null; }
+      const level = Number(it.level);
+      return { fr, en, traps: traps.slice(0, 3), note: String((it && it.note) || '').trim(), level: [1, 2, 3].includes(level) ? level : 2 };
+    }).filter(Boolean);
+    if (errors.length) return res.status(400).json({ error: errors.join(' · ') });
   } else if (schema.itemType === 'eclair') {
     // Vrai ou Faux Éclair : { q, correct: bool, explication }.
     items = items.map(it => ({
@@ -228,6 +256,8 @@ router.put('/content/:gameType/:file', (req, res) => {
       const out = { q, answer, unit: String((it && it.unit) || '').trim() };
       const note = String((it && it.note) || '').trim();
       if (note) out.note = note;
+      const level = Number(it && it.level);
+      if ([1, 2, 3].includes(level)) out.level = level;
       return out;
     }).filter(Boolean);
     if (errors.length) return res.status(400).json({ error: errors.join(' · ') });

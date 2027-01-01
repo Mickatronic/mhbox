@@ -35,14 +35,20 @@ function loadQuestions(packNames) {
     const text = String((q && q.q) || '').trim();
     if (!text || answer === null || seen.has(text.toLowerCase())) continue;
     seen.add(text.toLowerCase());
-    out.push({ q: text, answer, unit: String(q.unit || '').trim(), note: String(q.note || '').trim(), pack: p.name });
+    const level = [1, 2, 3].includes(Number(q.level)) ? Number(q.level) : 2;
+    out.push({ q: text, answer, unit: String(q.unit || '').trim(), note: String(q.note || '').trim(), level, pack: p.name });
   }
   return out;
 }
 
 function start(room, io, config = {}) {
   const variant = VARIANTS.includes(config.variant) || config.variant === 'mixte' ? config.variant : 'proche';
-  const deck = shuffle(loadQuestions(config.packNames));
+  // Difficulté globale : facile (niveau 1), moyen (1-2), difficile (2-3), expert (3), tous.
+  const LEVELS = { facile: [1], moyen: [1, 2], difficile: [2, 3], expert: [3] };
+  const all = loadQuestions(config.packNames);
+  const allowed = LEVELS[config.difficulty];
+  const filtered = allowed ? all.filter(q => allowed.includes(q.level)) : all;
+  const deck = shuffle(filtered.length ? filtered : all);
   const gs = room.gameState = {
     variant,
     totalRounds: Math.min(clampInt(config.rounds, 1, 20, 8), deck.length || 1),
@@ -66,7 +72,7 @@ const nameOf = (room, id) => { const p = room.players.get(id); return p ? p.name
 const variantOf = (gs) => gs.variant === 'mixte' ? VARIANTS[(gs.round - 1) % VARIANTS.length] : gs.variant;
 function base(gs) {
   const q = gs.current.q;
-  return { type: 'estimation', round: gs.round, totalRounds: gs.totalRounds, variant: gs.current.variant, question: q.q, unit: q.unit };
+  return { type: 'estimation', round: gs.round, totalRounds: gs.totalRounds, variant: gs.current.variant, question: q.q, unit: q.unit, level: q.level };
 }
 function sendOwn(room, io, gs, id) {
   const c = gs.current;

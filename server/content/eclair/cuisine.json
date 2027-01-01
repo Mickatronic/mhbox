@@ -1,0 +1,169 @@
+{
+  "name": "Cuisine & quotidien",
+  "icon": "🍳",
+  "tags": [
+    "tout public"
+  ],
+  "statements": [
+    {
+      "q": "La pomme de terre est originaire d'Amérique du Sud.",
+      "correct": true,
+      "explication": "Des Andes, où elle était cultivée bien avant l'arrivée des Européens."
+    },
+    {
+      "q": "Le chocolat blanc contient de la poudre de cacao.",
+      "correct": false,
+      "explication": "Il contient du beurre de cacao, mais pas de poudre de cacao."
+    },
+    {
+      "q": "La cacahuète est une légumineuse, comme le pois.",
+      "correct": true,
+      "explication": "Ce n'est pas une vraie noix."
+    },
+    {
+      "q": "Le camembert est originaire de Normandie.",
+      "correct": true,
+      "explication": "Du village de Camembert, dans l'Orne."
+    },
+    {
+      "q": "Le piquant du piment vient de la capsaïcine.",
+      "correct": true,
+      "explication": "Une molécule qui active les récepteurs de la chaleur."
+    },
+    {
+      "q": "Le lait calme mieux le feu du piment que l'eau.",
+      "correct": true,
+      "explication": "Les protéines et les graisses du lait entraînent la capsaïcine."
+    },
+    {
+      "q": "Le thé contient de la caféine.",
+      "correct": true,
+      "explication": "La « théine » est en fait la même molécule que la caféine."
+    },
+    {
+      "q": "La tomate est originaire d'Italie.",
+      "correct": false,
+      "explication": "Elle vient d'Amérique ; elle n'est arrivée en Europe qu'au XVIe siècle."
+    },
+    {
+      "q": "Marco Polo a rapporté les pâtes de Chine en Italie.",
+      "correct": false,
+      "explication": "C'est une légende : on mangeait déjà des pâtes en Italie avant son voyage."
+    },
+    {
+      "q": "Le sucre rend les enfants hyperactifs.",
+      "correct": false,
+      "explication": "Les études ne trouvent pas d'effet ; l'excitation vient plutôt du contexte (fêtes, goûters…)."
+    },
+    {
+      "q": "Un œuf très frais coule au fond d'un verre d'eau.",
+      "correct": true,
+      "explication": "En vieillissant, sa poche d'air grossit et il finit par flotter."
+    },
+    {
+      "q": "Le roquefort est fabriqué avec du lait de vache.",
+      "correct": false,
+      "explication": "Il est fabriqué avec du lait de brebis."
+    },
+    {
+      "q": "La baguette de pain est inscrite au patrimoine culturel immatériel de l'UNESCO.",
+      "correct": true,
+      "explication": "Depuis 2022."
+    },
+    {
+      "q": "Le kiwi est originaire de Nouvelle-Zélande.",
+      "correct": false,
+      "explication": "Il vient de Chine ; la Nouvelle-Zélande l'a rendu célèbre."
+    },
+    {
+      "q": "Les épinards sont exceptionnellement riches en fer.",
+      "correct": false,
+      "explication": "Ils en contiennent, mais pas plus que beaucoup d'autres légumes."
+    },
+    {
+      "q": "L'avocat est un fruit.",
+      "correct": true,
+      "explication": "C'est même une baie, au sens botanique."
+    },
+    {
+      "q": "Le safran est l'une des épices les plus chères au monde.",
+      "correct": true,
+      "explication": "Il faut des dizaines de milliers de fleurs pour en produire 1 kg."
+    },
+    {
+      "q": "La vanille vient d'une orchidée.",
+      "correct": true,
+      "explication": "Ce sont les gousses d'une orchidée grimpante."
+    },
+    {
+      "q": "Mettre un téléphone mouillé dans du riz est la meilleure façon de le sécher.",
+      "correct": false,
+      "explication": "Des tests montrent que le riz n'aide pas plus que l'air libre ; les fabricants le déconseillent."
+    },
+    {
+      "q": "Le pop-corn éclate grâce à l'eau contenue dans le grain.",
+      "correct": true,
+      "explication": "En chauffant, l'eau se transforme en vapeur et fait exploser l'enveloppe."
+    },
+    {
+      "q": "Le Nutella a été inventé en Italie.",
+      "correct": true,
+      "explication": "Par l'entreprise Ferrero, dans le Piémont."
+    },
+    {
+      "q": "Le lait de coco est le liquide qui se trouve dans la noix de coco.",
+      "correct": false,
+      "explication": "Ce liquide est l'eau de coco ; le lait de coco est obtenu en pressant la chair râpée."
+    },
+    {
+      "q": "Le sel de table est du chlorure de sodium.",
+      "correct": true,
+      "explication": "Formule NaCl."
+    },
+    {
+      "q": "Les légumes surgelés perdent toutes leurs vitamines.",
+      "correct": false,
+      "explication": "Surgelés juste après la récolte, ils gardent l'essentiel de leurs vitamines."
+    },
+    {
+      "q": "Le croissant au beurre doit être droit, et le croissant ordinaire courbé.",
+      "correct": true,
+      "explication": "C'est une convention de nombreuses boulangeries françaises pour les distinguer."
+    },
+    {
+      "q": "Le gruyère suisse a des trous.",
+      "correct": false,
+      "explication": "Le gruyère suisse n'a normalement pas de trous ; c'est l'emmental qui en a."
+    },
+    {
+      "q": "Le citron contient plus de vitamine C que le kiwi.",
+      "correct": false,
+      "explication": "Le kiwi en contient généralement davantage pour 100 g."
+    },
+    {
+      "q": "Le chocolat est fabriqué à partir des fèves du cacaoyer.",
+      "correct": true,
+      "explication": "Elles sont fermentées, séchées puis torréfiées."
+    },
+    {
+      "q": "Le miel ne périme pratiquement jamais.",
+      "correct": true,
+      "explication": "Bien fermé, il peut se conserver des années."
+    },
+    {
+      "q": "La pizza margherita doit son nom à une reine d'Italie.",
+      "correct": true,
+      "explication": "Selon la tradition, elle a été créée en l'honneur de la reine Marguerite en 1889."
+    },
+    {
+      "q": "Le champagne peut être produit dans n'importe quelle région de France.",
+      "correct": false,
+      "explication": "C'est une appellation : seul le vin de la région Champagne peut porter ce nom."
+    },
+    {
+      "q": "Les noix de cajou poussent au bout d'un fruit.",
+      "correct": true,
+      "explication": "Chaque noix pend sous un faux fruit charnu, la pomme de cajou."
+    }
+  ]
+}

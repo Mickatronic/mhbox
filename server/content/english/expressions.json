@@ -1,0 +1,361 @@
+{
+  "name": "Expressions imagées",
+  "icon": "🐈",
+  "tags": [
+    "expressions"
+  ],
+  "items": [
+    {
+      "fr": "Il pleut des cordes.",
+      "en": "It's raining cats and dogs.",
+      "traps": [
+        "It's raining ropes.",
+        "It's raining strings.",
+        "It's raining frogs and toads."
+      ],
+      "note": "Littéralement : il pleut des chats et des chiens.",
+      "level": 2
+    },
+    {
+      "fr": "Coûter les yeux de la tête.",
+      "en": "To cost an arm and a leg.",
+      "traps": [
+        "To cost the eyes of the head.",
+        "To cost a head and shoulders.",
+        "To cost an eye and an ear."
+      ],
+      "note": "En anglais, ça coûte « un bras et une jambe ».",
+      "level": 2
+    },
+    {
+      "fr": "Poser un lapin à quelqu'un.",
+      "en": "To stand someone up.",
+      "traps": [
+        "To put a rabbit on someone.",
+        "To give someone a rabbit.",
+        "To sit someone down."
+      ],
+      "note": "To stand someone up = ne pas venir au rendez-vous.",
+      "level": 3
+    },
+    {
+      "fr": "Avoir un poil dans la main.",
+      "en": "To be bone idle.",
+      "traps": [
+        "To have a hair in the hand.",
+        "To have a hairy hand.",
+        "To be hair lazy."
+      ],
+      "note": "Bone idle (ou very lazy) = très paresseux.",
+      "level": 3
+    },
+    {
+      "fr": "C'est du gâteau !",
+      "en": "It's a piece of cake!",
+      "traps": [
+        "It's of the cake!",
+        "It's some cake!",
+        "It's a slice of pie!"
+      ],
+      "note": "Presque pareil en anglais.",
+      "level": 1
+    },
+    {
+      "fr": "Tomber dans les pommes.",
+      "en": "To pass out.",
+      "traps": [
+        "To fall in the apples.",
+        "To fall out.",
+        "To pass apples."
+      ],
+      "note": "To pass out (ou to faint) = s'évanouir.",
+      "level": 2
+    },
+    {
+      "fr": "Faire la grasse matinée.",
+      "en": "To sleep in.",
+      "traps": [
+        "To make the fat morning.",
+        "To sleep out.",
+        "To lie on."
+      ],
+      "note": "To sleep in = rester au lit plus longtemps.",
+      "level": 2
+    },
+    {
+      "fr": "Avoir le cafard.",
+      "en": "To feel blue.",
+      "traps": [
+        "To have the cockroach.",
+        "To feel green.",
+        "To see red."
+      ],
+      "note": "Le bleu est la couleur de la mélancolie en anglais.",
+      "level": 2
+    },
+    {
+      "fr": "Être vert de jalousie.",
+      "en": "To be green with envy.",
+      "traps": [
+        "To be green of jealousy.",
+        "To be yellow with envy.",
+        "To be blue with jealousy."
+      ],
+      "note": "Même couleur dans les deux langues.",
+      "level": 2
+    },
+    {
+      "fr": "Voir rouge.",
+      "en": "To see red.",
+      "traps": [
+        "To see pink.",
+        "To feel blue.",
+        "To go green."
+      ],
+      "note": "Même image en anglais pour la colère.",
+      "level": 1
+    },
+    {
+      "fr": "Casser les pieds de quelqu'un.",
+      "en": "To get on someone's nerves.",
+      "traps": [
+        "To break someone's feet.",
+        "To break a leg.",
+        "To get on someone's feet."
+      ],
+      "note": "« Break a leg! » veut dire « bonne chance ! » au théâtre.",
+      "level": 2
+    },
+    {
+      "fr": "Bonne chance ! (au théâtre)",
+      "en": "Break a leg!",
+      "traps": [
+        "Break a foot!",
+        "Good chance!",
+        "Cross your legs!"
+      ],
+      "note": "Au théâtre, on souhaite de « se casser une jambe ».",
+      "level": 3
+    },
+    {
+      "fr": "Croiser les doigts.",
+      "en": "To keep your fingers crossed.",
+      "traps": [
+        "To cross the fingers yourself.",
+        "To knot your fingers.",
+        "To keep your thumbs crossed."
+      ],
+      "note": "Même geste, même expression.",
+      "level": 1
+    },
+    {
+      "fr": "Il n'y a pas le feu au lac.",
+      "en": "There's no rush.",
+      "traps": [
+        "There's no fire at the lake.",
+        "The lake is not burning.",
+        "There's no fire in the hole."
+      ],
+      "note": "There's no rush (ou no hurry) = rien ne presse.",
+      "level": 2
+    },
+    {
+      "fr": "Mettre son grain de sel.",
+      "en": "To put your two cents in.",
+      "traps": [
+        "To put your salt grain.",
+        "To add your grain of salt.",
+        "To put your penny in."
+      ],
+      "note": "L'expression américaine parle de « deux centimes ».",
+      "level": 3
+    },
+    {
+      "fr": "Être dans la lune.",
+      "en": "To have your head in the clouds.",
+      "traps": [
+        "To be in the moon.",
+        "To be over the moon.",
+        "To be on the moon."
+      ],
+      "note": "Over the moon veut dire « aux anges ».",
+      "level": 2
+    },
+    {
+      "fr": "Être aux anges.",
+      "en": "To be over the moon.",
+      "traps": [
+        "To be with the angels.",
+        "To be in the moon.",
+        "To be in heaven of joy."
+      ],
+      "note": "Littéralement : par-dessus la lune.",
+      "level": 2
+    },
+    {
+      "fr": "Appeler un chat un chat.",
+      "en": "To call a spade a spade.",
+      "traps": [
+        "To call a cat a cat.",
+        "To name a dog a dog.",
+        "To call a cat a kitty."
+      ],
+      "note": "En anglais, on appelle « une bêche une bêche ».",
+      "level": 3
+    },
+    {
+      "fr": "Quand les poules auront des dents.",
+      "en": "When pigs fly.",
+      "traps": [
+        "When hens have teeth.",
+        "When chickens grow teeth.",
+        "When cows fly."
+      ],
+      "note": "« Quand les cochons voleront ».",
+      "level": 2
+    },
+    {
+      "fr": "Revenons à nos moutons.",
+      "en": "Let's get back to the point.",
+      "traps": [
+        "Let's come back to our sheep.",
+        "Let's return to our goats.",
+        "Let's go back to the farm."
+      ],
+      "note": "Back to the point (ou back to business).",
+      "level": 2
+    },
+    {
+      "fr": "Il ne faut pas vendre la peau de l'ours avant de l'avoir tué.",
+      "en": "Don't count your chickens before they hatch.",
+      "traps": [
+        "Don't sell the bear's skin before killing it.",
+        "Don't eat the bear before it's cooked.",
+        "Don't count your eggs before they boil."
+      ],
+      "note": "Ne compte pas tes poussins avant l'éclosion.",
+      "level": 3
+    },
+    {
+      "fr": "Faire d'une pierre deux coups.",
+      "en": "To kill two birds with one stone.",
+      "traps": [
+        "To make two hits with one stone.",
+        "To hit two stones with one bird.",
+        "To do two strokes with a rock."
+      ],
+      "note": "Tuer deux oiseaux avec une pierre.",
+      "level": 2
+    },
+    {
+      "fr": "C'est la goutte d'eau qui fait déborder le vase.",
+      "en": "It's the last straw.",
+      "traps": [
+        "It's the drop that overflows the vase.",
+        "It's the water drop.",
+        "It's the last drop of the vase."
+      ],
+      "note": "La dernière paille… qui brise le dos du chameau.",
+      "level": 3
+    },
+    {
+      "fr": "Sauter du coq à l'âne.",
+      "en": "To jump from one topic to another.",
+      "traps": [
+        "To jump from the cock to the donkey.",
+        "To jump the shark.",
+        "To go from rooster to donkey."
+      ],
+      "note": "Pas d'équivalent imagé courant : on dit simplement « passer d'un sujet à l'autre ».",
+      "level": 3
+    },
+    {
+      "fr": "Avoir d'autres chats à fouetter.",
+      "en": "To have other fish to fry.",
+      "traps": [
+        "To have other cats to whip.",
+        "To have other dogs to walk.",
+        "To have bigger cats to fry."
+      ],
+      "note": "D'autres poissons à frire.",
+      "level": 3
+    },
+    {
+      "fr": "Mieux vaut tard que jamais.",
+      "en": "Better late than never.",
+      "traps": [
+        "Better later than never.",
+        "More worth late than never.",
+        "Best late than ever."
+      ],
+      "note": "Presque mot pour mot.",
+      "level": 1
+    },
+    {
+      "fr": "Qui se ressemble s'assemble.",
+      "en": "Birds of a feather flock together.",
+      "traps": [
+        "Who looks alike gathers.",
+        "Same birds fly together.",
+        "Like attracts like birds."
+      ],
+      "note": "Les oiseaux d'un même plumage volent ensemble.",
+      "level": 3
+    },
+    {
+      "fr": "Ce n'est pas ma tasse de thé.",
+      "en": "It's not my cup of tea.",
+      "traps": [
+        "It's not my tea cup.",
+        "It's not my mug of tea.",
+        "It's not my thing of tea."
+      ],
+      "note": "Cette expression vient de l'anglais !",
+      "level": 1
+    },
+    {
+      "fr": "Être sur son trente-et-un.",
+      "en": "To be dressed to the nines.",
+      "traps": [
+        "To be on your thirty-one.",
+        "To be dressed to the thirties.",
+        "To be dressed in the 31."
+      ],
+      "note": "« Habillé jusqu'aux neuf ».",
+      "level": 3
+    },
+    {
+      "fr": "Tirer les vers du nez de quelqu'un.",
+      "en": "To worm something out of someone.",
+      "traps": [
+        "To pull worms from someone's nose.",
+        "To pull someone's leg.",
+        "To nose someone out."
+      ],
+      "note": "To pull someone's leg = faire marcher quelqu'un.",
+      "level": 3
+    },
+    {
+      "fr": "Tu me fais marcher !",
+      "en": "You're pulling my leg!",
+      "traps": [
+        "You're making me walk!",
+        "You're walking me!",
+        "You're pulling my nose!"
+      ],
+      "note": "Tirer la jambe de quelqu'un = le faire marcher.",
+      "level": 2
+    },
+    {
+      "fr": "Il fait un froid de canard.",
+      "en": "It's freezing cold.",
+      "traps": [
+        "It's duck cold.",
+        "It's a cold of duck.",
+        "It's cold like a duck."
+      ],
+      "note": "Le canard n'existe que dans l'expression française.",
+      "level": 2
+    }
+  ]
+}

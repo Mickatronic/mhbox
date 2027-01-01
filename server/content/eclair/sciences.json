@@ -1,0 +1,199 @@
+{
+  "name": "Sciences & espace",
+  "icon": "🔭",
+  "tags": [
+    "tout public"
+  ],
+  "statements": [
+    {
+      "q": "Le son se propage plus vite dans l'eau que dans l'air.",
+      "correct": true,
+      "explication": "Environ 1 500 m/s dans l'eau, contre 340 m/s dans l'air."
+    },
+    {
+      "q": "Le son peut se propager dans le vide de l'espace.",
+      "correct": false,
+      "explication": "Sans matière pour vibrer, le son ne se propage pas."
+    },
+    {
+      "q": "La Lune produit sa propre lumière.",
+      "correct": false,
+      "explication": "Elle renvoie la lumière du Soleil."
+    },
+    {
+      "q": "Jupiter est la plus grosse planète du système solaire.",
+      "correct": true,
+      "explication": "On pourrait y faire entrer plus de 1 300 Terres."
+    },
+    {
+      "q": "Vénus est la planète la plus chaude du système solaire.",
+      "correct": true,
+      "explication": "Plus de 450 °C, à cause de son épaisse atmosphère, bien qu'elle soit plus loin du Soleil que Mercure."
+    },
+    {
+      "q": "Il y a de la glace d'eau sur la Lune.",
+      "correct": true,
+      "explication": "Dans des cratères des pôles, jamais éclairés par le Soleil."
+    },
+    {
+      "q": "Une journée sur Mars dure environ 24 h 40.",
+      "correct": true,
+      "explication": "Presque comme sur Terre."
+    },
+    {
+      "q": "Saturne est la seule planète à avoir des anneaux.",
+      "correct": false,
+      "explication": "Jupiter, Uranus et Neptune ont aussi des anneaux, mais beaucoup plus discrets."
+    },
+    {
+      "q": "L'eau salée gèle à une température plus basse que l'eau douce.",
+      "correct": true,
+      "explication": "C'est pour ça qu'on sale les routes en hiver."
+    },
+    {
+      "q": "L'oxygène est le gaz le plus abondant dans l'air.",
+      "correct": false,
+      "explication": "C'est l'azote, environ 78 % ; l'oxygène représente environ 21 %."
+    },
+    {
+      "q": "Les vieux vitraux sont plus épais en bas parce que le verre coule lentement.",
+      "correct": false,
+      "explication": "C'est dû à la fabrication de l'époque : le verre ne coule pas à température ambiante."
+    },
+    {
+      "q": "La Terre est plus proche du Soleil en janvier qu'en juillet.",
+      "correct": true,
+      "explication": "Le périhélie a lieu début janvier."
+    },
+    {
+      "q": "Les saisons sont dues à la distance entre la Terre et le Soleil.",
+      "correct": false,
+      "explication": "Elles sont dues à l'inclinaison de l'axe de la Terre."
+    },
+    {
+      "q": "Un aimant attire tous les métaux.",
+      "correct": false,
+      "explication": "Seulement certains, comme le fer, le nickel ou le cobalt."
+    },
+    {
+      "q": "La lumière va plus vite que le son.",
+      "correct": true,
+      "explication": "C'est pour ça qu'on voit l'éclair avant d'entendre le tonnerre."
+    },
+    {
+      "q": "Le diamant est le matériau naturel le plus dur.",
+      "correct": true,
+      "explication": "Il ne peut être rayé que par un autre diamant."
+    },
+    {
+      "q": "L'atome est la plus petite particule qui existe.",
+      "correct": false,
+      "explication": "Il est formé de protons, neutrons et électrons, et les protons et neutrons de quarks."
+    },
+    {
+      "q": "Dans la Station spatiale internationale, il n'y a pas de gravité.",
+      "correct": false,
+      "explication": "La gravité y est encore d'environ 90 % : les astronautes flottent car ils sont en chute libre permanente."
+    },
+    {
+      "q": "Pluton est toujours classée parmi les planètes.",
+      "correct": false,
+      "explication": "Elle est classée planète naine depuis 2006."
+    },
+    {
+      "q": "Notre galaxie s'appelle la Voie lactée.",
+      "correct": true,
+      "explication": "Elle compte des centaines de milliards d'étoiles."
+    },
+    {
+      "q": "Le mercure est un métal liquide à température ambiante.",
+      "correct": true,
+      "explication": "C'est le seul métal dans ce cas."
+    },
+    {
+      "q": "Un arc-en-ciel est en réalité un cercle.",
+      "correct": true,
+      "explication": "Le sol en cache la moitié ; en avion, on peut parfois voir le cercle complet."
+    },
+    {
+      "q": "L'ADN humain est presque identique à celui du chimpanzé.",
+      "correct": true,
+      "explication": "Environ 98 % de notre ADN est commun."
+    },
+    {
+      "q": "La foudre peut frapper sans qu'il y ait d'orage juste au-dessus de soi.",
+      "correct": true,
+      "explication": "Un éclair peut frapper à plus de 10 km de l'orage."
+    },
+    {
+      "q": "Vu de l'espace, le Soleil est jaune.",
+      "correct": false,
+      "explication": "Sa lumière est blanche ; c'est l'atmosphère qui le fait paraître jaune."
+    },
+    {
+      "q": "L'étoile la plus proche de la Terre est le Soleil.",
+      "correct": true,
+      "explication": "La suivante, Proxima du Centaure, est à plus de 4 années-lumière."
+    },
+    {
+      "q": "Le zéro absolu vaut environ −273 °C.",
+      "correct": true,
+      "explication": "Exactement −273,15 °C, la température la plus basse possible."
+    },
+    {
+      "q": "Un litre d'air pèse plus d'un gramme.",
+      "correct": true,
+      "explication": "Environ 1,2 g au niveau de la mer."
+    },
+    {
+      "q": "Le caoutchouc naturel vient de la sève d'un arbre.",
+      "correct": true,
+      "explication": "L'hévéa."
+    },
+    {
+      "q": "Le système solaire compte neuf planètes.",
+      "correct": false,
+      "explication": "Il en compte huit depuis que Pluton est devenue une planète naine."
+    },
+    {
+      "q": "La Lune montre toujours la même face à la Terre.",
+      "correct": true,
+      "explication": "Elle tourne sur elle-même en autant de temps qu'elle tourne autour de nous."
+    },
+    {
+      "q": "La Terre fait le tour du Soleil en 24 heures.",
+      "correct": false,
+      "explication": "En 24 heures, elle tourne sur elle-même ; le tour du Soleil prend environ 365 jours."
+    },
+    {
+      "q": "Des mouches ont été envoyées dans l'espace avant les humains.",
+      "correct": true,
+      "explication": "Des mouches à fruit, en 1947, à bord d'une fusée américaine."
+    },
+    {
+      "q": "Le plastique met des centaines d'années à se dégrader.",
+      "correct": true,
+      "explication": "Selon le type, jusqu'à plusieurs siècles."
+    },
+    {
+      "q": "L'eau bout toujours à 100 °C, quelle que soit l'altitude.",
+      "correct": false,
+      "explication": "Plus on monte, plus elle bout à basse température."
+    },
+    {
+      "q": "Le Soleil est une étoile de taille moyenne.",
+      "correct": true,
+      "explication": "Certaines étoiles sont des centaines de fois plus grandes."
+    },
+    {
+      "q": "L'hélium rend la voix plus aiguë parce qu'il modifie les cordes vocales.",
+      "correct": false,
+      "explication": "Le son se propage plus vite dans l'hélium, ce qui change le timbre de la voix."
+    },
+    {
+      "q": "Une année-lumière est une mesure de temps.",
+      "correct": false,
+      "explication": "C'est une distance : celle que parcourt la lumière en un an."
+    }
+  ]
+}

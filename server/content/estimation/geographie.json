@@ -9,159 +9,249 @@
       "q": "Quelle est la hauteur du mont Everest ?",
       "answer": 8849,
       "unit": "mètres",
-      "note": "8 849 m (mesure de 2020)."
+      "note": "8 849 m (mesure de 2020).",
+      "level": 2
     },
     {
       "q": "Combien de départements compte la France (outre-mer compris) ?",
       "answer": 101,
-      "unit": "départements"
+      "unit": "départements",
+      "level": 2
     },
     {
       "q": "Combien de régions compte la France métropolitaine ?",
       "answer": 13,
       "unit": "régions",
-      "note": "Depuis 2016."
+      "note": "Depuis 2016.",
+      "level": 2
     },
     {
       "q": "Combien de pays sont membres de l'Union européenne ?",
       "answer": 27,
       "unit": "pays",
-      "note": "Depuis la sortie du Royaume-Uni en 2020."
+      "note": "Depuis la sortie du Royaume-Uni en 2020.",
+      "level": 1
     },
     {
       "q": "Combien d'États composent les États-Unis ?",
       "answer": 50,
-      "unit": "États"
+      "unit": "États",
+      "level": 1
     },
     {
       "q": "Combien de pays sont membres de l'ONU ?",
       "answer": 193,
-      "unit": "pays"
+      "unit": "pays",
+      "level": 3
     },
     {
       "q": "Quelle est la distance à vol d'oiseau entre Paris et Marseille ?",
       "answer": 660,
       "unit": "km",
-      "note": "Environ 660 km."
+      "note": "Environ 660 km.",
+      "level": 2
     },
     {
       "q": "Quelle est la longueur du Nil ?",
       "answer": 6650,
       "unit": "km",
-      "note": "Environ 6 650 km."
+      "note": "Environ 6 650 km.",
+      "level": 3
     },
     {
       "q": "Quelle est la hauteur de la tour Eiffel, antennes comprises ?",
       "answer": 330,
       "unit": "mètres",
-      "note": "330 m depuis l'ajout d'une antenne en 2022."
+      "note": "330 m depuis l'ajout d'une antenne en 2022.",
+      "level": 2
     },
     {
       "q": "Combien de marches faut-il gravir pour atteindre le sommet de la tour Eiffel ?",
       "answer": 1665,
       "unit": "marches",
-      "note": "Le public ne peut monter à pied que jusqu'au 2e étage (674 marches)."
+      "note": "Le public ne peut monter à pied que jusqu'au 2e étage (674 marches).",
+      "level": 3
     },
     {
       "q": "Quelle est la hauteur de la Burj Khalifa, à Dubaï ?",
       "answer": 828,
       "unit": "mètres",
-      "note": "La plus haute tour du monde."
+      "note": "La plus haute tour du monde.",
+      "level": 3
     },
     {
       "q": "Combien d'habitants compte la France, en millions (1er janvier 2024) ?",
       "answer": 68,
       "unit": "millions",
-      "note": "Environ 68,4 millions (Insee)."
+      "note": "Environ 68,4 millions (Insee).",
+      "level": 1
     },
     {
       "q": "Combien de fuseaux horaires traversent la Russie ?",
       "answer": 11,
-      "unit": "fuseaux"
+      "unit": "fuseaux",
+      "level": 2
     },
     {
       "q": "Combien la population mondiale compte-t-elle d'habitants, en milliards (fin 2022) ?",
       "answer": 8,
       "unit": "milliards",
-      "note": "Le cap des 8 milliards a été franchi en novembre 2022 selon l'ONU."
+      "note": "Le cap des 8 milliards a été franchi en novembre 2022 selon l'ONU.",
+      "level": 1
     },
     {
       "q": "Quelle est la longueur totale de la Grande Muraille de Chine, toutes sections comprises ?",
       "answer": 21196,
       "unit": "km",
-      "note": "21 196 km selon le relevé officiel chinois de 2012."
+      "note": "21 196 km selon le relevé officiel chinois de 2012.",
+      "level": 3
     },
     {
       "q": "Quelle est la longueur de la Loire, plus long fleuve de France ?",
       "answer": 1006,
       "unit": "km",
-      "note": "Environ 1 006 km."
+      "note": "Environ 1 006 km.",
+      "level": 3
     },
     {
       "q": "Quelle est la hauteur du mont Blanc ?",
       "answer": 4806,
       "unit": "mètres",
-      "note": "Environ 4 806 m : son sommet de neige varie de quelques mètres selon les années."
+      "note": "Environ 4 806 m : son sommet de neige varie de quelques mètres selon les années.",
+      "level": 2
     },
     {
       "q": "Quelle est la longueur du tunnel sous la Manche ?",
       "answer": 50,
       "unit": "km",
-      "note": "Environ 50 km, dont 38 sous la mer."
+      "note": "Environ 50 km, dont 38 sous la mer.",
+      "level": 2
     },
     {
       "q": "Quelle est la hauteur du viaduc de Millau, au sommet de son plus haut pylône ?",
       "answer": 343,
       "unit": "mètres",
-      "note": "343 m : plus haut que la tour Eiffel."
+      "note": "343 m : plus haut que la tour Eiffel.",
+      "level": 3
     },
     {
       "q": "Quelle est la hauteur de la statue de la Liberté, sans son socle ?",
       "answer": 46,
       "unit": "mètres",
-      "note": "Environ 46 m (93 m avec le socle)."
+      "note": "Environ 46 m (93 m avec le socle).",
+      "level": 3
     },
     {
       "q": "Combien de spectateurs peut accueillir le Stade de France ?",
       "answer": 80000,
       "unit": "places",
-      "note": "Environ 80 000 places."
+      "note": "Environ 80 000 places.",
+      "level": 2
     },
     {
       "q": "Combien de pays ont une frontière terrestre avec la France métropolitaine ?",
       "answer": 8,
       "unit": "pays",
-      "note": "Belgique, Luxembourg, Allemagne, Suisse, Italie, Monaco, Andorre, Espagne."
+      "note": "Belgique, Luxembourg, Allemagne, Suisse, Italie, Monaco, Andorre, Espagne.",
+      "level": 2
     },
     {
       "q": "Quelle est la superficie du lac Léman ?",
       "answer": 580,
       "unit": "km²",
-      "note": "Environ 580 km², partagés entre la France et la Suisse."
+      "note": "Environ 580 km², partagés entre la France et la Suisse.",
+      "level": 3
     },
     {
       "q": "Combien de km séparent Paris de New York à vol d'oiseau ?",
       "answer": 5840,
       "unit": "km",
-      "note": "Environ 5 840 km."
+      "note": "Environ 5 840 km.",
+      "level": 3
     },
     {
       "q": "Quelle est l'altitude de La Paz, capitale administrative de la Bolivie ?",
       "answer": 3640,
       "unit": "mètres",
-      "note": "Environ 3 640 m."
+      "note": "Environ 3 640 m.",
+      "level": 3
     },
     {
       "q": "Combien de pays compte le continent africain ?",
       "answer": 54,
       "unit": "pays",
-      "note": "54 États membres de l'ONU."
+      "note": "54 États membres de l'ONU.",
+      "level": 2
     },
     {
       "q": "Combien de visiteurs le musée du Louvre a-t-il accueillis en 2023, en millions ?",
       "answer": 8.9,
       "unit": "millions",
-      "note": "8,9 millions : le musée le plus visité au monde."
+      "note": "8,9 millions : le musée le plus visité au monde.",
+      "level": 3
+    },
+    {
+      "q": "Combien de pays le Danube traverse-t-il ou longe-t-il ?",
+      "answer": 10,
+      "unit": "pays",
+      "note": "De l'Allemagne à la mer Noire : c'est le fleuve le plus international du monde.",
+      "level": 3
+    },
+    {
+      "q": "Quelle est la hauteur du Kilimandjaro ?",
+      "answer": 5895,
+      "unit": "mètres",
+      "note": "Le plus haut sommet d'Afrique, en Tanzanie.",
+      "level": 3
+    },
+    {
+      "q": "Combien de pays compte l'Amérique du Sud ?",
+      "answer": 12,
+      "unit": "pays",
+      "note": "Sans compter la Guyane, qui est française.",
+      "level": 2
+    },
+    {
+      "q": "Quelle est la longueur de la Seine ?",
+      "answer": 777,
+      "unit": "km",
+      "note": "De sa source sur le plateau de Langres jusqu'au Havre.",
+      "level": 3
+    },
+    {
+      "q": "Combien d'arrondissements compte Paris ?",
+      "answer": 20,
+      "unit": "arrondissements",
+      "note": "Ils s'enroulent en escargot à partir du Louvre.",
+      "level": 1
+    },
+    {
+      "q": "Combien d'arrondissements compte Marseille ?",
+      "answer": 16,
+      "unit": "arrondissements",
+      "note": "Lyon, elle, en compte 9.",
+      "level": 2
+    },
+    {
+      "q": "Quelle est la hauteur de l'Empire State Building, antenne comprise ?",
+      "answer": 443,
+      "unit": "mètres",
+      "note": "381 m sans l'antenne ; inauguré en 1931.",
+      "level": 3
+    },
+    {
+      "q": "Quelle est la hauteur actuelle de la pyramide de Khéops ?",
+      "answer": 138,
+      "unit": "mètres",
+      "note": "Elle mesurait environ 146 m à l'origine.",
+      "level": 3
+    },
+    {
+      "q": "Combien d'habitants compte Paris intra-muros, en millions ?",
+      "answer": 2.1,
+      "unit": "millions",
+      "note": "Plus de 12 millions avec toute l'agglomération.",
+      "level": 2
     }
   ]
 }

@@ -101,7 +101,9 @@ class Room {
   resyncTo(io, socketId, playerId) {
     io.to(socketId).emit('room:players', this.playerList());
     io.to(socketId).emit('room:prefs', this.prefs);
-    if (this.phase === 'PLAYING') {
+    if (this.phase === 'INTRO' && this.lastIntro) {
+      io.to(socketId).emit('game:intro', this.lastIntro);
+    } else if (this.phase === 'PLAYING') {
       if (this.lastActivate) io.to(socketId).emit('game:activate', this.lastActivate);
       if (this.lastReveal) io.to(socketId).emit('game:reveal', this.lastReveal);
     } else if (this.phase === 'INTERMISSION' && this.lastFinished) {

@@ -28,7 +28,9 @@ for (const f of files) {
   if (!pack.icon || pack.icon.length > 8) errors.push('icône absente ou trop longue');
   if (qs.length < 10) errors.push(`seulement ${qs.length} questions`);
   const hard = qs.filter((q) => q.niveau === 'difficile').length;
-  if (hard < 40) errors.push(`seulement ${hard} questions difficiles (40 attendues)`);
+  // Les gros thèmes ont au moins 40 questions difficiles ; les thèmes courts (ex. décennies), au moins la moitié.
+  const minHard = Math.min(40, Math.ceil(qs.length / 2));
+  if (hard < minHard) errors.push(`seulement ${hard} questions difficiles (${minHard} attendues)`);
   const seen = new Set();
   qs.forEach((q, i) => {
     const n = i + 1;

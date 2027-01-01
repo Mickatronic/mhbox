@@ -9,205 +9,324 @@
       "q": "En quelle année a eu lieu la prise de la Bastille ?",
       "answer": 1789,
       "unit": "",
-      "note": "Le 14 juillet 1789."
+      "note": "Le 14 juillet 1789.",
+      "level": 1
     },
     {
       "q": "En quelle année l'homme a-t-il marché sur la Lune pour la première fois ?",
       "answer": 1969,
       "unit": "",
-      "note": "Neil Armstrong, le 21 juillet 1969 (heure de Paris)."
+      "note": "Neil Armstrong, le 21 juillet 1969 (heure de Paris).",
+      "level": 1
     },
     {
       "q": "En quelle année le mur de Berlin est-il tombé ?",
       "answer": 1989,
       "unit": "",
-      "note": "Dans la nuit du 9 au 10 novembre 1989."
+      "note": "Dans la nuit du 9 au 10 novembre 1989.",
+      "level": 1
     },
     {
       "q": "En quelle année Christophe Colomb a-t-il atteint l'Amérique ?",
       "answer": 1492,
       "unit": "",
-      "note": "Il aborde une île des Bahamas le 12 octobre 1492."
+      "note": "Il aborde une île des Bahamas le 12 octobre 1492.",
+      "level": 1
     },
     {
       "q": "En quelle année Charlemagne a-t-il été couronné empereur ?",
       "answer": 800,
       "unit": "",
-      "note": "À Rome, le 25 décembre 800."
+      "note": "À Rome, le 25 décembre 800.",
+      "level": 2
     },
     {
       "q": "En quelle année a eu lieu la bataille de Marignan ?",
       "answer": 1515,
       "unit": "",
-      "note": "Victoire de François Ier."
+      "note": "Victoire de François Ier.",
+      "level": 2
     },
     {
       "q": "En quelle année la Première Guerre mondiale a-t-elle commencé ?",
       "answer": 1914,
-      "unit": ""
+      "unit": "",
+      "level": 1
     },
     {
       "q": "En quelle année le Titanic a-t-il fait naufrage ?",
       "answer": 1912,
       "unit": "",
-      "note": "Dans la nuit du 14 au 15 avril 1912."
+      "note": "Dans la nuit du 14 au 15 avril 1912.",
+      "level": 2
     },
     {
       "q": "En quelle année la tour Eiffel a-t-elle été inaugurée ?",
       "answer": 1889,
       "unit": "",
-      "note": "Pour l'Exposition universelle de Paris."
+      "note": "Pour l'Exposition universelle de Paris.",
+      "level": 2
     },
     {
       "q": "En quelle année l'esclavage a-t-il été définitivement aboli en France ?",
       "answer": 1848,
       "unit": "",
-      "note": "Décret du 27 avril 1848, porté par Victor Schœlcher."
+      "note": "Décret du 27 avril 1848, porté par Victor Schœlcher.",
+      "level": 3
     },
     {
       "q": "En quelle année les Françaises ont-elles obtenu le droit de vote ?",
       "answer": 1944,
       "unit": "",
-      "note": "Ordonnance du 21 avril 1944 ; premier vote en 1945."
+      "note": "Ordonnance du 21 avril 1944 ; premier vote en 1945.",
+      "level": 3
     },
     {
       "q": "En quelle année les pièces et billets en euros sont-ils arrivés dans nos poches ?",
       "answer": 2002,
       "unit": "",
-      "note": "Le 1er janvier 2002."
+      "note": "Le 1er janvier 2002.",
+      "level": 1
     },
     {
       "q": "En quelle année les frères Wright ont-ils réalisé leur premier vol motorisé ?",
       "answer": 1903,
       "unit": "",
-      "note": "Le 17 décembre 1903, en Caroline du Nord."
+      "note": "Le 17 décembre 1903, en Caroline du Nord.",
+      "level": 2
     },
     {
       "q": "En quelle année Napoléon a-t-il été sacré empereur ?",
       "answer": 1804,
       "unit": "",
-      "note": "À Notre-Dame de Paris, le 2 décembre 1804."
+      "note": "À Notre-Dame de Paris, le 2 décembre 1804.",
+      "level": 2
     },
     {
       "q": "En quelle année a eu lieu la bataille de Waterloo ?",
       "answer": 1815,
       "unit": "",
-      "note": "Le 18 juin 1815."
+      "note": "Le 18 juin 1815.",
+      "level": 2
     },
     {
       "q": "En quelle année Louis XIV est-il mort ?",
       "answer": 1715,
       "unit": "",
-      "note": "Après 72 ans de règne."
+      "note": "Après 72 ans de règne.",
+      "level": 2
     },
     {
       "q": "En quelle année les États-Unis ont-ils déclaré leur indépendance ?",
       "answer": 1776,
       "unit": "",
-      "note": "Le 4 juillet 1776."
+      "note": "Le 4 juillet 1776.",
+      "level": 2
     },
     {
       "q": "En quelle année le tunnel sous la Manche a-t-il été inauguré ?",
       "answer": 1994,
-      "unit": ""
+      "unit": "",
+      "level": 2
     },
     {
       "q": "En quelle année la Ve République a-t-elle été instaurée ?",
       "answer": 1958,
       "unit": "",
-      "note": "Constitution du 4 octobre 1958."
+      "note": "Constitution du 4 octobre 1958.",
+      "level": 2
     },
     {
       "q": "En quelle année a eu lieu le premier Tour de France ?",
       "answer": 1903,
-      "unit": ""
+      "unit": "",
+      "level": 3
     },
     {
       "q": "En quelle année ont eu lieu les premiers Jeux olympiques modernes ?",
       "answer": 1896,
       "unit": "",
-      "note": "À Athènes."
+      "note": "À Athènes.",
+      "level": 2
     },
     {
       "q": "En quelle année Youri Gagarine est-il devenu le premier homme dans l'espace ?",
       "answer": 1961,
       "unit": "",
-      "note": "Le 12 avril 1961."
+      "note": "Le 12 avril 1961.",
+      "level": 2
     },
     {
       "q": "En quelle année a eu lieu la bataille d'Hastings ?",
       "answer": 1066,
       "unit": "",
-      "note": "Guillaume le Conquérant devient roi d'Angleterre."
+      "note": "Guillaume le Conquérant devient roi d'Angleterre.",
+      "level": 3
     },
     {
       "q": "En quelle année Jeanne d'Arc a-t-elle été brûlée à Rouen ?",
       "answer": 1431,
       "unit": "",
-      "note": "Le 30 mai 1431."
+      "note": "Le 30 mai 1431.",
+      "level": 3
     },
     {
       "q": "En quelle année Constantinople est-elle tombée aux mains des Ottomans ?",
       "answer": 1453,
-      "unit": ""
+      "unit": "",
+      "level": 3
     },
     {
       "q": "En quelle année les frères Lumière ont-ils organisé leur première projection publique payante ?",
       "answer": 1895,
       "unit": "",
-      "note": "Le 28 décembre 1895, à Paris."
+      "note": "Le 28 décembre 1895, à Paris.",
+      "level": 3
     },
     {
       "q": "En quelle année Mozart est-il né ?",
       "answer": 1756,
       "unit": "",
-      "note": "À Salzbourg."
+      "note": "À Salzbourg.",
+      "level": 3
     },
     {
       "q": "En quelle année Victor Hugo est-il mort ?",
       "answer": 1885,
       "unit": "",
-      "note": "Plus d'un million de personnes assistent à ses funérailles."
+      "note": "Plus d'un million de personnes assistent à ses funérailles.",
+      "level": 3
     },
     {
       "q": "En quelle année John F. Kennedy a-t-il été assassiné ?",
       "answer": 1963,
       "unit": "",
-      "note": "À Dallas, le 22 novembre 1963."
+      "note": "À Dallas, le 22 novembre 1963.",
+      "level": 2
     },
     {
       "q": "En quelle année a eu lieu la première Coupe du monde de football ?",
       "answer": 1930,
       "unit": "",
-      "note": "En Uruguay, qui la remporte."
+      "note": "En Uruguay, qui la remporte.",
+      "level": 2
     },
     {
       "q": "En quelle année la statue de la Liberté a-t-elle été inaugurée à New York ?",
       "answer": 1886,
-      "unit": ""
+      "unit": "",
+      "level": 3
     },
     {
       "q": "En quelle année Louis XVI a-t-il été guillotiné ?",
       "answer": 1793,
       "unit": "",
-      "note": "Le 21 janvier 1793."
+      "note": "Le 21 janvier 1793.",
+      "level": 2
     },
     {
       "q": "Combien d'années a duré la guerre de Cent Ans ?",
       "answer": 116,
       "unit": "ans",
-      "note": "De 1337 à 1453."
+      "note": "De 1337 à 1453.",
+      "level": 2
     },
     {
       "q": "Combien d'années Louis XIV a-t-il régné ?",
       "answer": 72,
       "unit": "ans",
-      "note": "De 1643 à 1715 : le plus long règne de l'histoire de France."
+      "note": "De 1643 à 1715 : le plus long règne de l'histoire de France.",
+      "level": 2
     },
     {
       "q": "En quelle année le premier TGV commercial a-t-il circulé entre Paris et Lyon ?",
       "answer": 1981,
-      "unit": ""
+      "unit": "",
+      "level": 3
+    },
+    {
+      "q": "En quelle année a eu lieu Mai 68 ?",
+      "answer": 1968,
+      "unit": "",
+      "note": "Grèves et manifestations étudiantes en mai et juin 1968.",
+      "level": 1
+    },
+    {
+      "q": "En quelle année la France a-t-elle gagné sa première Coupe du monde de football ?",
+      "answer": 1998,
+      "unit": "",
+      "note": "3-0 contre le Brésil, au Stade de France.",
+      "level": 1
+    },
+    {
+      "q": "En quelle année la Seconde Guerre mondiale a-t-elle commencé ?",
+      "answer": 1939,
+      "unit": "",
+      "note": "Le 1er septembre, avec l'invasion de la Pologne.",
+      "level": 1
+    },
+    {
+      "q": "En quelle année a eu lieu le débarquement en Normandie ?",
+      "answer": 1944,
+      "unit": "",
+      "note": "Le 6 juin 1944, le « Jour J ».",
+      "level": 1
+    },
+    {
+      "q": "En quelle année Notre-Dame de Paris a-t-elle brûlé ?",
+      "answer": 2019,
+      "unit": "",
+      "note": "Le 15 avril 2019 ; elle a rouvert en décembre 2024.",
+      "level": 1
+    },
+    {
+      "q": "En quelle année ont eu lieu les attentats du 11 Septembre aux États-Unis ?",
+      "answer": 2001,
+      "unit": "",
+      "note": "Contre les tours jumelles du World Trade Center et le Pentagone.",
+      "level": 1
+    },
+    {
+      "q": "En quelle année la peine de mort a-t-elle été abolie en France ?",
+      "answer": 1981,
+      "unit": "",
+      "note": "Loi portée par Robert Badinter.",
+      "level": 2
+    },
+    {
+      "q": "En quelle année l'Algérie est-elle devenue indépendante ?",
+      "answer": 1962,
+      "unit": "",
+      "note": "Après les accords d'Évian.",
+      "level": 2
+    },
+    {
+      "q": "En quelle année a eu lieu la catastrophe de Tchernobyl ?",
+      "answer": 1986,
+      "unit": "",
+      "note": "Le 26 avril 1986, en Ukraine (alors en URSS).",
+      "level": 2
+    },
+    {
+      "q": "En quelle année la pyramide du Louvre a-t-elle été inaugurée ?",
+      "answer": 1989,
+      "unit": "",
+      "note": "Conçue par l'architecte Ieoh Ming Pei.",
+      "level": 3
+    },
+    {
+      "q": "En quelle année le Concorde a-t-il effectué son dernier vol commercial ?",
+      "answer": 2003,
+      "unit": "",
+      "note": "Après 27 ans de service.",
+      "level": 3
+    },
+    {
+      "q": "En quelle année Napoléon Ier est-il mort ?",
+      "answer": 1821,
+      "unit": "",
+      "note": "En exil sur l'île de Sainte-Hélène.",
+      "level": 3
     }
   ]
 }

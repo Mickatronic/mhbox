@@ -196,6 +196,162 @@
     {
       "label": "Référendum du Brexit au Royaume-Uni",
       "year": 2016
+    },
+    {
+      "label": "Construction de la grande pyramide de Khéops",
+      "year": -2560
+    },
+    {
+      "label": "Premiers Jeux olympiques antiques",
+      "year": -776
+    },
+    {
+      "label": "Mort d'Alexandre le Grand",
+      "year": -323
+    },
+    {
+      "label": "Chute de l'Empire romain d'Occident",
+      "year": 476
+    },
+    {
+      "label": "Baptême de Clovis",
+      "year": 496
+    },
+    {
+      "label": "Début du calendrier musulman (l'Hégire)",
+      "year": 622
+    },
+    {
+      "label": "Bataille de Poitiers remportée par Charles Martel",
+      "year": 732
+    },
+    {
+      "label": "Hugues Capet devient roi des Francs",
+      "year": 987
+    },
+    {
+      "label": "Début de la construction de Notre-Dame de Paris",
+      "year": 1163
+    },
+    {
+      "label": "Marco Polo part vers la Chine",
+      "year": 1271
+    },
+    {
+      "label": "Début de la guerre de Cent Ans",
+      "year": 1337
+    },
+    {
+      "label": "Massacre de la Saint-Barthélemy",
+      "year": 1572
+    },
+    {
+      "label": "Fondation de Québec par Samuel de Champlain",
+      "year": 1608
+    },
+    {
+      "label": "Le Mayflower arrive en Amérique",
+      "year": 1620
+    },
+    {
+      "label": "Galilée est condamné par l'Église",
+      "year": 1633
+    },
+    {
+      "label": "Tremblement de terre de Lisbonne",
+      "year": 1755
+    },
+    {
+      "label": "Fête de la Fédération",
+      "year": 1790
+    },
+    {
+      "label": "Mort de Napoléon à Sainte-Hélène",
+      "year": 1821
+    },
+    {
+      "label": "Révolution des Trois Glorieuses",
+      "year": 1830
+    },
+    {
+      "label": "Début de la guerre de Sécession",
+      "year": 1861
+    },
+    {
+      "label": "Abolition de l'esclavage aux États-Unis",
+      "year": 1865
+    },
+    {
+      "label": "L'école primaire devient obligatoire en France (lois Ferry)",
+      "year": 1882
+    },
+    {
+      "label": "Révolution russe",
+      "year": 1917
+    },
+    {
+      "label": "Premiers congés payés en France (Front populaire)",
+      "year": 1936
+    },
+    {
+      "label": "Appel du général de Gaulle depuis Londres",
+      "year": 1940
+    },
+    {
+      "label": "Création de l'État d'Israël",
+      "year": 1948
+    },
+    {
+      "label": "Crise des missiles de Cuba",
+      "year": 1962
+    },
+    {
+      "label": "Assassinat de John F. Kennedy",
+      "year": 1963
+    },
+    {
+      "label": "Premier choc pétrolier",
+      "year": 1973
+    },
+    {
+      "label": "Catastrophe de Tchernobyl",
+      "year": 1986
+    },
+    {
+      "label": "Signature du traité de Maastricht",
+      "year": 1992
+    },
+    {
+      "label": "Ouverture du tunnel sous la Manche",
+      "year": 1994
+    },
+    {
+      "label": "Mort de Lady Diana",
+      "year": 1997
+    },
+    {
+      "label": "Tsunami dans l'océan Indien",
+      "year": 2004
+    },
+    {
+      "label": "Faillite de la banque Lehman Brothers",
+      "year": 2008
+    },
+    {
+      "label": "Chute de Ben Ali en Tunisie (Printemps arabe)",
+      "year": 2011
+    },
+    {
+      "label": "Incendie de Notre-Dame de Paris",
+      "year": 2019
+    },
+    {
+      "label": "Premier confinement en France (Covid-19)",
+      "year": 2020
+    },
+    {
+      "label": "Couronnement de Charles III",
+      "year": 2023
     }
   ]
 }

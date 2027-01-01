@@ -1,0 +1,286 @@
+{
+  "name": "Années 2010",
+  "icon": "🤳",
+  "tags": [
+    "décennie",
+    "rétro"
+  ],
+  "questions": [
+    {
+      "q": "Quel jeu mobile de 2016 envoyait les joueurs capturer des créatures dans la rue ?",
+      "choices": [
+        "Pokémon Go",
+        "Candy Crush",
+        "Angry Birds",
+        "Clash of Clans"
+      ],
+      "correct": 0,
+      "explication": "Il utilise la géolocalisation et la réalité augmentée."
+    },
+    {
+      "q": "Quel tube du Sud-Coréen Psy a été, en 2012, la première vidéo à dépasser le milliard de vues sur YouTube ?",
+      "choices": [
+        "Gangnam Style",
+        "Despacito",
+        "Baby",
+        "Harlem Shake"
+      ],
+      "correct": 0,
+      "explication": "Despacito battra ce record plus tard."
+    },
+    {
+      "q": "Quel pays a remporté la Coupe du monde de football 2018 ?",
+      "choices": [
+        "La France",
+        "La Croatie",
+        "La Belgique",
+        "L'Allemagne"
+      ],
+      "correct": 0,
+      "explication": "4-2 contre la Croatie en finale, à Moscou."
+    },
+    {
+      "q": "Quelle cathédrale a été ravagée par un incendie en avril 2019 ?",
+      "choices": [
+        "Notre-Dame de Paris",
+        "La cathédrale de Chartres",
+        "La Sagrada Família",
+        "La cathédrale de Reims"
+      ],
+      "correct": 0,
+      "explication": "Elle a rouvert en décembre 2024."
+    },
+    {
+      "q": "Quelle série de HBO, lancée en 2011, se déroule à Westeros ?",
+      "choices": [
+        "Game of Thrones",
+        "The Witcher",
+        "Vikings",
+        "Westworld"
+      ],
+      "correct": 0,
+      "explication": "Adaptée des romans de George R. R. Martin."
+    },
+    {
+      "q": "Comment a-t-on surnommé la sortie du Royaume-Uni de l'Union européenne, votée en 2016 ?",
+      "choices": [
+        "Le Brexit",
+        "Le Brexodus",
+        "L'Eurexit",
+        "Le Grexit"
+      ],
+      "correct": 0,
+      "explication": "Le Grexit désignait une possible sortie de la Grèce de la zone euro."
+    },
+    {
+      "q": "Quel film Disney de 2013 met en scène Elsa et Anna ?",
+      "choices": [
+        "La Reine des neiges",
+        "Raiponce",
+        "Vaiana",
+        "Rebelle"
+      ],
+      "correct": 0,
+      "explication": "Avec le bonhomme de neige Olaf."
+    },
+    {
+      "q": "Quel jeu de construction en blocs, sorti en version complète en 2011, est le jeu vidéo le plus vendu de l'histoire ?",
+      "choices": [
+        "Minecraft",
+        "Roblox",
+        "Terraria",
+        "Fortnite"
+      ],
+      "correct": 0,
+      "explication": "Créé par le Suédois Markus Persson, dit Notch."
+    },
+    {
+      "q": "Quelle tablette Apple a été présentée en 2010 ?",
+      "choices": [
+        "L'iPad",
+        "L'iPod",
+        "Le MacBook Air",
+        "L'iPhone"
+      ],
+      "correct": 0,
+      "explication": "Présentée par Steve Jobs en janvier 2010."
+    },
+    {
+      "q": "Qui a été élu président de la République française en 2017 ?",
+      "choices": [
+        "Emmanuel Macron",
+        "François Hollande",
+        "Marine Le Pen",
+        "François Fillon"
+      ],
+      "correct": 0,
+      "explication": "À 39 ans, le plus jeune président de la Ve République."
+    },
+    {
+      "q": "Quelle série Netflix de 2016 se déroule dans la petite ville de Hawkins, dans les années 80 ?",
+      "choices": [
+        "Stranger Things",
+        "Dark",
+        "The OA",
+        "13 Reasons Why"
+      ],
+      "correct": 0,
+      "explication": "Un hommage aux films d'aventure des années 80."
+    },
+    {
+      "q": "Quelle jeune militante suédoise a lancé la grève de l'école pour le climat en 2018 ?",
+      "choices": [
+        "Greta Thunberg",
+        "Malala Yousafzai",
+        "Vanessa Nakate",
+        "Emma Watson"
+      ],
+      "correct": 0,
+      "explication": "Elle a commencé seule, devant le Parlement suédois."
+    },
+    {
+      "q": "Quel réseau social de photos, lancé en 2010, a été racheté par Facebook dès 2012 ?",
+      "choices": [
+        "Instagram",
+        "Snapchat",
+        "Pinterest",
+        "Flickr"
+      ],
+      "correct": 0,
+      "explication": "Pour environ un milliard de dollars.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu « battle royale » d'Epic Games est devenu un phénomène mondial à partir de 2017 ?",
+      "choices": [
+        "Fortnite",
+        "PUBG",
+        "Apex Legends",
+        "Call of Duty: Warzone"
+      ],
+      "correct": 0,
+      "explication": "Célèbre aussi pour ses danses.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Que fallait-il faire pour relever l'« Ice Bucket Challenge » de 2014 ?",
+      "choices": [
+        "Se verser un seau d'eau glacée sur la tête",
+        "Manger un piment très fort",
+        "Plonger dans un lac gelé",
+        "Garder un glaçon dans la main"
+      ],
+      "correct": 0,
+      "explication": "Pour sensibiliser à la maladie de Charcot.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle sonde de l'Agence spatiale européenne a posé le robot Philae sur une comète en 2014 ?",
+      "choices": [
+        "Rosetta",
+        "Curiosity",
+        "Voyager",
+        "Juno"
+      ],
+      "correct": 0,
+      "explication": "Curiosity est un rover de la NASA, sur Mars.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel objet a été photographié pour la première fois en 2019 par le réseau de télescopes Event Horizon ?",
+      "choices": [
+        "Un trou noir",
+        "Une exoplanète",
+        "Une étoile à neutrons",
+        "La matière noire"
+      ],
+      "correct": 0,
+      "explication": "Celui de la galaxie M87.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel accord international sur le climat a été adopté en décembre 2015 ?",
+      "choices": [
+        "L'accord de Paris",
+        "Le protocole de Kyoto",
+        "L'accord de Copenhague",
+        "Le sommet de Rio"
+      ],
+      "correct": 0,
+      "explication": "Le protocole de Kyoto datait de 1997.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel célèbre physicien britannique, auteur d'« Une brève histoire du temps », est mort en 2018 ?",
+      "choices": [
+        "Stephen Hawking",
+        "Peter Higgs",
+        "Roger Penrose",
+        "Brian Cox"
+      ],
+      "correct": 0,
+      "explication": "Il était atteint de la maladie de Charcot.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel groupe de K-pop de sept membres est devenu un phénomène mondial à la fin des années 2010 ?",
+      "choices": [
+        "BTS",
+        "Blackpink",
+        "EXO",
+        "Big Bang"
+      ],
+      "correct": 0,
+      "explication": "Blackpink est un groupe féminin de quatre membres.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film a dépassé « Avatar » en 2019 pour devenir, à ce moment-là, le plus gros succès de l'histoire ?",
+      "choices": [
+        "Avengers: Endgame",
+        "Star Wars : Le Réveil de la Force",
+        "Titanic",
+        "Le Roi lion (2019)"
+      ],
+      "correct": 0,
+      "explication": "Avatar a repris la première place en 2021, grâce à une ressortie.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel joueur français a été élu meilleur jeune joueur de la Coupe du monde 2018 ?",
+      "choices": [
+        "Kylian Mbappé",
+        "Antoine Griezmann",
+        "Paul Pogba",
+        "Ousmane Dembélé"
+      ],
+      "correct": 0,
+      "explication": "Il a marqué en finale, à 19 ans.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle application de vidéos courtes, d'origine chinoise, a explosé dans le monde en 2018-2019 ?",
+      "choices": [
+        "TikTok",
+        "Vine",
+        "Snapchat",
+        "Periscope"
+      ],
+      "correct": 0,
+      "explication": "Elle a absorbé l'application Musical.ly en 2018.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel robot de la NASA s'est posé sur Mars en août 2012 ?",
+      "choices": [
+        "Curiosity",
+        "Spirit",
+        "Opportunity",
+        "Perseverance"
+      ],
+      "correct": 0,
+      "explication": "Perseverance, lui, a atterri en 2021.",
+      "niveau": "difficile"
+    }
+  ]
+}

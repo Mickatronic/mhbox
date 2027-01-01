@@ -1,0 +1,325 @@
+{
+  "name": "Tout le monde sait (à peu près)",
+  "icon": "🏠",
+  "tags": [
+    "facile",
+    "famille"
+  ],
+  "questions": [
+    {
+      "q": "Combien de jours compte une année non bissextile ?",
+      "answer": 365,
+      "unit": "jours",
+      "note": "366 les années bissextiles.",
+      "level": 1
+    },
+    {
+      "q": "Combien de minutes y a-t-il dans une journée ?",
+      "answer": 1440,
+      "unit": "minutes",
+      "note": "24 × 60.",
+      "level": 2
+    },
+    {
+      "q": "Combien de secondes y a-t-il dans une heure ?",
+      "answer": 3600,
+      "unit": "secondes",
+      "note": "60 × 60.",
+      "level": 2
+    },
+    {
+      "q": "Combien de joueurs une équipe de football aligne-t-elle sur le terrain ?",
+      "answer": 11,
+      "unit": "joueurs",
+      "note": "Gardien compris.",
+      "level": 1
+    },
+    {
+      "q": "Combien de couleurs compte-t-on traditionnellement dans un arc-en-ciel ?",
+      "answer": 7,
+      "unit": "couleurs",
+      "note": "Rouge, orange, jaune, vert, bleu, indigo, violet.",
+      "level": 1
+    },
+    {
+      "q": "Combien de doigts a-t-on au total, mains et pieds ?",
+      "answer": 20,
+      "unit": "doigts",
+      "note": "Les doigts de pied s'appellent des orteils.",
+      "level": 1
+    },
+    {
+      "q": "Combien de cases compte le jeu de l'oie ?",
+      "answer": 63,
+      "unit": "cases",
+      "note": "Attention à la case 58, la tête de mort !",
+      "level": 2
+    },
+    {
+      "q": "Combien de pièces y a-t-il sur un échiquier au début d'une partie ?",
+      "answer": 32,
+      "unit": "pièces",
+      "note": "16 par joueur.",
+      "level": 2
+    },
+    {
+      "q": "Combien de cartes compte un jeu des 7 familles ?",
+      "answer": 42,
+      "unit": "cartes",
+      "note": "7 familles de 6 personnages.",
+      "level": 2
+    },
+    {
+      "q": "Combien de minutes dure un match de rugby, hors arrêts de jeu ?",
+      "answer": 80,
+      "unit": "minutes",
+      "note": "Deux mi-temps de 40 minutes.",
+      "level": 2
+    },
+    {
+      "q": "Combien de touches compte un clavier de téléphone classique (chiffres, étoile et dièse) ?",
+      "answer": 12,
+      "unit": "touches",
+      "note": "10 chiffres, plus * et #.",
+      "level": 2
+    },
+    {
+      "q": "Combien pèse en moyenne un bébé à la naissance, en France ?",
+      "answer": 3.3,
+      "unit": "kg",
+      "note": "Environ 3,3 kg, avec de grandes différences d'un bébé à l'autre.",
+      "level": 2
+    },
+    {
+      "q": "Combien de voyelles compte l'alphabet français ?",
+      "answer": 6,
+      "unit": "voyelles",
+      "note": "A, E, I, O, U et Y.",
+      "level": 1
+    },
+    {
+      "q": "Combien de mois de l'année comptent 31 jours ?",
+      "answer": 7,
+      "unit": "mois",
+      "note": "Janvier, mars, mai, juillet, août, octobre, décembre.",
+      "level": 2
+    },
+    {
+      "q": "À quelle température l'eau bout-elle au niveau de la mer ?",
+      "answer": 100,
+      "unit": "°C",
+      "note": "Moins haut en montagne.",
+      "level": 1
+    },
+    {
+      "q": "Combien de cases compte une grille de morpion ?",
+      "answer": 9,
+      "unit": "cases",
+      "note": "3 × 3.",
+      "level": 1
+    },
+    {
+      "q": "Combien de pattes ont, au total, trois poules et deux chiens ?",
+      "answer": 14,
+      "unit": "pattes",
+      "note": "3 × 2 + 2 × 4.",
+      "level": 1
+    },
+    {
+      "q": "Combien d'œufs y a-t-il dans une douzaine et demie ?",
+      "answer": 18,
+      "unit": "œufs",
+      "note": "12 + 6.",
+      "level": 1
+    },
+    {
+      "q": "Combien de cuillères à café faut-il pour remplir une cuillère à soupe ?",
+      "answer": 3,
+      "unit": "cuillères",
+      "note": "Environ 5 ml contre 15 ml.",
+      "level": 2
+    },
+    {
+      "q": "Combien de centilitres contient une canette de soda classique en France ?",
+      "answer": 33,
+      "unit": "cl",
+      "note": "Il existe aussi des canettes de 25 et 50 cl.",
+      "level": 1
+    },
+    {
+      "q": "Combien de centilitres contient une bouteille de vin standard ?",
+      "answer": 75,
+      "unit": "cl",
+      "note": "Un magnum en contient le double.",
+      "level": 1
+    },
+    {
+      "q": "À combien de km/h la vitesse est-elle limitée en ville, en règle générale, en France ?",
+      "answer": 50,
+      "unit": "km/h",
+      "note": "Beaucoup de villes passent à 30 km/h.",
+      "level": 1
+    },
+    {
+      "q": "Combien d'années dure le mandat du président de la République française ?",
+      "answer": 5,
+      "unit": "ans",
+      "note": "Le quinquennat depuis 2002 ; c'était 7 ans auparavant.",
+      "level": 1
+    },
+    {
+      "q": "Combien de députés siègent à l'Assemblée nationale ?",
+      "answer": 577,
+      "unit": "députés",
+      "note": "Et 348 sénateurs au Sénat.",
+      "level": 2
+    },
+    {
+      "q": "Combien d'années de mariage fête-t-on aux noces d'or ?",
+      "answer": 50,
+      "unit": "ans",
+      "note": "Les noces d'argent, c'est 25 ans.",
+      "level": 2
+    },
+    {
+      "q": "Combien de dents de lait a un enfant ?",
+      "answer": 20,
+      "unit": "dents",
+      "note": "Un adulte en a 32.",
+      "level": 2
+    },
+    {
+      "q": "Combien de litres d'eau conseille-t-on souvent de boire par jour ?",
+      "answer": 1.5,
+      "unit": "litres",
+      "note": "Environ 1,5 L, davantage s'il fait chaud ou si on fait du sport.",
+      "level": 1
+    },
+    {
+      "q": "Combien de pas par jour conseille-t-on souvent pour rester en forme ?",
+      "answer": 10000,
+      "unit": "pas",
+      "note": "Un repère popularisé par les podomètres.",
+      "level": 1
+    },
+    {
+      "q": "Combien d'heures de sommeil conseille-t-on à un adulte, en moyenne ?",
+      "answer": 8,
+      "unit": "heures",
+      "note": "Entre 7 et 9 heures selon les recommandations.",
+      "level": 1
+    },
+    {
+      "q": "Combien de minutes faut-il pour cuire des spaghettis classiques ?",
+      "answer": 10,
+      "unit": "minutes",
+      "note": "Entre 8 et 11 minutes selon les marques.",
+      "level": 1
+    },
+    {
+      "q": "Combien de joueurs une équipe de basket aligne-t-elle sur le terrain ?",
+      "answer": 5,
+      "unit": "joueurs",
+      "note": "Les remplacements sont illimités.",
+      "level": 1
+    },
+    {
+      "q": "Combien de cases compte la grille d'une bataille navale classique ?",
+      "answer": 100,
+      "unit": "cases",
+      "note": "10 colonnes (A à J) × 10 lignes.",
+      "level": 2
+    },
+    {
+      "q": "Combien de lettres compte le mot « anticonstitutionnellement » ?",
+      "answer": 25,
+      "unit": "lettres",
+      "note": "Longtemps présenté comme le plus long mot du français courant.",
+      "level": 2
+    },
+    {
+      "q": "Combien de minutes dure une mi-temps de football ?",
+      "answer": 45,
+      "unit": "minutes",
+      "note": "Plus les arrêts de jeu.",
+      "level": 1
+    },
+    {
+      "q": "Combien de dés utilise-t-on au Yams ?",
+      "answer": 5,
+      "unit": "dés",
+      "note": "On a trois lancers par tour.",
+      "level": 2
+    },
+    {
+      "q": "Combien de joueurs une équipe de handball aligne-t-elle sur le terrain ?",
+      "answer": 7,
+      "unit": "joueurs",
+      "note": "Gardien compris.",
+      "level": 2
+    },
+    {
+      "q": "Combien de fois par minute bat le cœur d'un adulte au repos, environ ?",
+      "answer": 70,
+      "unit": "battements",
+      "note": "Entre 60 et 100 battements par minute.",
+      "level": 2
+    },
+    {
+      "q": "Combien de cheveux a-t-on sur la tête, environ ?",
+      "answer": 100000,
+      "unit": "cheveux",
+      "note": "Entre 100 000 et 150 000 en moyenne.",
+      "level": 2
+    },
+    {
+      "q": "Combien d'étoiles compte le drapeau européen ?",
+      "answer": 12,
+      "unit": "étoiles",
+      "note": "Un symbole d'unité, sans rapport avec le nombre de pays.",
+      "level": 1
+    },
+    {
+      "q": "Combien d'étoiles compte le drapeau des États-Unis ?",
+      "answer": 50,
+      "unit": "étoiles",
+      "note": "Une par État.",
+      "level": 1
+    },
+    {
+      "q": "Combien de mètres mesure un terrain de football en longueur, environ ?",
+      "answer": 105,
+      "unit": "mètres",
+      "note": "Les règles autorisent de 90 à 120 m ; 105 m pour les grands matchs.",
+      "level": 2
+    },
+    {
+      "q": "Combien de joueurs y a-t-il au total sur un terrain de football pendant un match ?",
+      "answer": 22,
+      "unit": "joueurs",
+      "note": "11 par équipe.",
+      "level": 1
+    },
+    {
+      "q": "Combien de jours y a-t-il entre Noël et le jour de l'An ?",
+      "answer": 7,
+      "unit": "jours",
+      "note": "Du 25 décembre au 1er janvier.",
+      "level": 1
+    },
+    {
+      "q": "Combien de pattes a un insecte et une araignée, au total ?",
+      "answer": 14,
+      "unit": "pattes",
+      "note": "6 pour l'insecte, 8 pour l'araignée.",
+      "level": 1
+    },
+    {
+      "q": "Combien de bouteilles de vin standard contient un magnum ?",
+      "answer": 2,
+      "unit": "bouteilles",
+      "note": "Un magnum fait 1,5 litre.",
+      "level": 2
+    }
+  ]
+}

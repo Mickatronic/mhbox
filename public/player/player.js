@@ -147,19 +147,107 @@ socket.on('game:activate', (data) => {
   document.body.classList.add('hv-ingame');
   ({ quiplash: pQuiplashActivate, undercover: pUndercoverActivate, quizduel: pQuizduelActivate,
      headsup: pHeadsupActivate, drawchain: pDrawchainActivate, dixit: pDixitActivate,
-     timesup: pTimesupActivate, blancmanger: pBlancmangerActivate, cagnotte: pCagnotteActivate, bluff: pBluffActivate, pousselettres: pPousseActivate, frise: pFriseActivate, quiadit: pQuiaditActivate, sondage: pSondageActivate, eclair: pEclairActivate, estimation: pEstimationActivate, quatre: pQuatreActivate }[data.type] || (() => {}))(data);
+     timesup: pTimesupActivate, blancmanger: pBlancmangerActivate, cagnotte: pCagnotteActivate, bluff: pBluffActivate, pousselettres: pPousseActivate, frise: pFriseActivate, quiadit: pQuiaditActivate, sondage: pSondageActivate, eclair: pEclairActivate, english: pEnglishActivate, estimation: pEstimationActivate, quatre: pQuatreActivate }[data.type] || (() => {}))(data);
+  pLastActivate = data;
+  pDecorate();
 });
+// Certains jeux redessinent l'écran à la réception des données privées : on remet bandeau et minuteur.
+let pLastActivate = null;
+function pDecorate() {
+  const d = pLastActivate;
+  if (!d) return;
+  if (!app.querySelector('.hv-turn')) pTurnBanner(d);
+  pTimerSync(d, false);
+}
+// 🎬 Présentation du jeu qui arrive (le même écran que la TV, en version compacte).
+socket.on('game:intro', (d) => {
+  document.body.classList.add('hv-ingame');
+  pTimerHide();
+  pLastActivate = null;
+  const m = String(d.label || '').match(/^(\S+)\s+(.*)$/);
+  const icon = m && !/[a-z0-9]/i.test(m[1]) ? m[1] : '🎲', name = m && !/[a-z0-9]/i.test(m[1]) ? m[2] : d.label;
+  app.innerHTML = `${P_LOGO}<p class="hint" style="margin:0 0 4px">Jeu ${d.index} / ${d.total}</p>
+    <div class="card hv-intro phone">
+      <div class="hv-intro-icon">${icon}</div>
+      <h2 class="hv-intro-title">${escAttr(name)}</h2>
+      ${d.kind ? `<div class="hv-intro-chips"><span>${escAttr(d.kind)}</span></div>` : ''}
+      <p class="hv-intro-desc">${escAttr(d.desc).replace(/ ([!?:;»])/g, '\u00a0$1')}</p>
+      <div class="hv-intro-go"><span>Prépare-toi !</span><div class="timer-ring hv-intro-ring" data-hv-low="3" data-hv-deadline="${d.startsAt}" data-hv-format="n" data-hv-total="${d.seconds * 1000}"></div></div>
+    </div>`;
+  HVTime.kick();
+});
+
+// ⏱️ Minuteur + 🎯 « à qui de jouer » sur le téléphone, pour tous les jeux (en plus de la TV).
+const P_DEADLINE_KEYS = ['deadline', 'roundEndsAt', 'turnDeadline', 'voteDeadline', 'answerDeadline'];
+let pTimerDeadline = 0;
+let pTimerHideT = null;
+function pTimerEl() {
+  let el = document.getElementById('hvPhoneTimer');
+  if (!el) {
+    el = document.createElement('div');
+    el.id = 'hvPhoneTimer';
+    el.className = 'hv-ptimer';
+    document.body.appendChild(el);
+  }
+  return el;
+}
+function pTimerHide() { pTimerDeadline = 0; const el = document.getElementById('hvPhoneTimer'); if (el) el.classList.remove('on'); }
+function pTimerSync(data, fromPrivate) {
+  const dl = P_DEADLINE_KEYS.map(k => Number(data && data[k]) || 0).find(v => v > 0) || 0;
+  if (!dl) { if (!fromPrivate) pTimerHide(); return; }
+  // Le jeu affiche déjà sa propre barre ou son propre chrono : pas de doublon.
+  if (app.querySelector('.ec-time, .timer-ring')) { pTimerHide(); return; }
+  const left = dl - HVTime.now();
+  if (left <= 0) { pTimerHide(); return; }
+  const el = pTimerEl();
+  if (dl !== pTimerDeadline) {
+    const total = Number(data.answerMs) || (Number(data.duration) ? Number(data.duration) * 1000 : '');
+    el.innerHTML = `<div class="hv-ptimer-bar"><i data-hv-bar="${dl}" data-hv-total="${total}"></i></div><span class="hv-ptimer-num" data-hv-deadline="${dl}" data-hv-format="n"></span>`;
+    pTimerDeadline = dl;
+    HVTime.kick();
+  }
+  // Le jeu affiche déjà les secondes restantes : on garde seulement la barre.
+  el.classList.toggle('bar-only', !!app.querySelector('[data-cg-deadline]'));
+  el.classList.add('on');
+  clearTimeout(pTimerHideT);
+  pTimerHideT = setTimeout(() => { if (pTimerDeadline === dl) pTimerHide(); }, left + 1500);
+}
+function pTurnBanner(data) {
+  const who = HVUi.activeOf(data);
+  if (!who) return;
+  const mine = who.id === myId;
+  const el = document.createElement('div');
+  el.className = `hv-turn phone${mine ? ' me' : ''}`;
+  el.innerHTML = mine ? '<span class="hv-turn-ico">🎯</span><span><b>C\'est à toi !</b></span>' : `<span class="hv-turn-ico">⏳</span><span>À <b>${escAttr(who.name)}</b> de jouer</span><small>${escAttr(who.verb)}</small>`;
+  const logo = app.querySelector('.logo');
+  if (logo) logo.after(el); else app.prepend(el);
+  if (mine && navigator.vibrate && pTurnBanner.last !== JSON.stringify([data.type, data.phase, data.deadline])) { try { navigator.vibrate(120); } catch (e) { /* */ } }
+  pTurnBanner.last = JSON.stringify([data.type, data.phase, data.deadline]);
+}
+socket.on('room:players', (list) => HVUi.setPlayers(list));
+socket.on('game:reveal', () => pTimerHide());
+socket.on('game:finished', () => { pTimerHide(); pLastActivate = null; });
+socket.on('party:end', () => pTimerHide());
+socket.on('room:reset', () => { pTimerHide(); pLastActivate = null; });
+
 socket.on('game:privateData', (data) => {
   ({ quiplash: pQuiplashPrivate, undercover: pUndercoverPrivate, headsup: pHeadsupPrivate,
      drawchain: pDrawchainPrivate, dixit: pDixitPrivate, timesup: pTimesupPrivate,
-     blancmanger: pBlancmangerPrivate, bluff: pBluffPrivate, pousselettres: pPoussePrivate, frise: pFrisePrivate, quiadit: pQuiaditPrivate, sondage: pSondagePrivate, eclair: pEclairPrivate, estimation: pEstimationPrivate, quatre: pQuatrePrivate }[data.type] || (() => {}))(data);
+     blancmanger: pBlancmangerPrivate, bluff: pBluffPrivate, pousselettres: pPoussePrivate, frise: pFrisePrivate, quiadit: pQuiaditPrivate, sondage: pSondagePrivate, eclair: pEclairPrivate, english: pEnglishPrivate, estimation: pEstimationPrivate, quatre: pQuatrePrivate }[data.type] || (() => {}))(data);
+  pDecorate();
+  pTimerSync(data, true);
 });
 socket.on('game:update', (data) => {
   ({ headsup: pHeadsupUpdate, timesup: pTimesupUpdate }[data.type] || (() => {}))(data);
+  if (pLastActivate && ['currentPlayerId', 'activeId', 'captainId', 'describerId', 'estimatorId', 'storytellerId'].some(k => data[k])) {
+    pLastActivate = { ...pLastActivate, ...Object.fromEntries(Object.entries(data).filter(([k]) => /(Id|Name)$/.test(k))) };
+    app.querySelectorAll('.hv-turn').forEach(el => el.remove());
+  }
+  pDecorate();
 });
 socket.on('game:reveal', (data) => {
   ({ quiplash: pQuiplashReveal, undercover: pUndercoverReveal, quizduel: pQuizduelReveal,
-     dixit: pDixitReveal, blancmanger: pBlancmangerReveal, cagnotte: pCagnotteReveal, bluff: pBluffReveal, pousselettres: pPousseReveal, frise: pFriseReveal, quiadit: pQuiaditReveal, sondage: pSondageReveal, eclair: pEclairReveal, estimation: pEstimationReveal, quatre: pQuatreReveal }[data.type] || (() => {}))(data);
+     dixit: pDixitReveal, blancmanger: pBlancmangerReveal, cagnotte: pCagnotteReveal, bluff: pBluffReveal, pousselettres: pPousseReveal, frise: pFriseReveal, quiadit: pQuiaditReveal, sondage: pSondageReveal, eclair: pEclairReveal, english: pEnglishReveal, estimation: pEstimationReveal, quatre: pQuatreReveal }[data.type] || (() => {}))(data);
 });
 
 // ============================================================
@@ -697,7 +785,7 @@ function pEstimationRender() {
   const own = pesOwn && pesOwn.round === d.round ? pesOwn : {};
   const mine = own.mine;
   const head = `${P_LOGO}<p class="hint" style="margin:0 0 4px">📏 Question ${d.round} / ${d.totalRounds}</p>`;
-  const q = `<p class="es-mq">${escAttr(d.question)}</p>${d.unit ? `<p class="hint" style="margin-top:-6px">en ${escAttr(d.unit)}</p>` : ''}`;
+  const q = `${HVUi.levelChip(d.level)}<p class="es-mq">${escAttr(d.question)}</p>${d.unit ? `<p class="hint" style="margin-top:-6px">en ${escAttr(d.unit)}</p>` : ''}`;
   const timer = `<p class="hint"><span data-es-deadline="${d.deadline}"></span></p>`;
   const numInput = (id, ph) => `<input type="text" id="${id}" inputmode="decimal" autocomplete="off" placeholder="${ph}" class="es-input">`;
   if (d.phase === 'answer') {
@@ -791,6 +879,55 @@ function pEstimationReveal(data) {
 }
 
 // ============================================================
+// SO BRITISH ! — sur le téléphone : 4 boutons A / B / C / D
+// ============================================================
+let penData = null;
+let penAns = null; // { index, choice }
+function pEnglishRender() {
+  const d = penData;
+  if (!d) return;
+  const L = ['A', 'B', 'C', 'D'];
+  const head = `${P_LOGO}<p class="hint" style="margin:0 0 4px">🎩 ${d.index} / ${d.total}</p>`;
+  if (d.phase === 'answer') {
+    const mine = penAns && penAns.index === d.index ? penAns.choice : null;
+    const left = Math.max(0, d.deadline - Date.now());
+    app.innerHTML = `${head}<div class="card en-phone">
+      <div class="ec-time"><i data-hv-bar="${d.deadline}" data-hv-total="${d.answerMs || ''}"></i></div>
+      ${HVUi.levelChip(d.level)}<p class="en-pfr">« ${escAttr(d.fr)} »</p>
+      <div class="en-btns">${d.choices.map((c, i) => `<button class="en-btn ${mine === i ? 'sel' : ''}" data-c="${i}" ${mine !== null ? 'disabled' : ''}><b>${L[i]}</b>${escAttr(c)}</button>`).join('')}</div>
+      ${mine !== null ? '<p class="hint">Réponse envoyée</p>' : ''}</div>`;
+    app.querySelectorAll('[data-c]').forEach(b => b.onclick = () => {
+      if (penAns && penAns.index === d.index) return;
+      penAns = { index: d.index, choice: Number(b.dataset.c) };
+      playerAction('answer', { choice: penAns.choice });
+      pEnglishRender();
+    });
+  } else if (d.phase === 'reveal') {
+    const me = d.results.find(r => r.id === myId);
+    const right = d.choices.find(c => c.correct);
+    app.innerHTML = `${head}<div class="card en-phone">
+      <p style="font-size:1.5rem;font-weight:800">${!me || !me.answered ? '⏱️ Trop tard' : me.ok ? `✅ +${me.points}` : '❌ Raté'}</p>
+      <p class="en-pfr sm">${escAttr(right ? right.text : '')}</p>
+      ${me && me.streak >= 3 ? `<p>🔥 Série de ${me.streak} !</p>` : ''}</div>`;
+  }
+}
+function pEnglishActivate(data) {
+  const same = penData && penData.index === data.index && penData.phase === data.phase;
+  penData = data;
+  if (!same) pEnglishRender();
+}
+function pEnglishPrivate(data) {
+  if (data.choice !== null && data.choice !== undefined) penAns = { index: data.index, choice: data.choice };
+  if (penData && penData.index === data.index && penData.phase === 'answer') pEnglishRender();
+}
+function pEnglishReveal(data) {
+  if (data.phase !== 'end') return;
+  const idx = data.ranking.findIndex(r => r.id === myId);
+  const r = data.ranking[idx];
+  renderWaiting(r ? `So British ! terminé<br><small>${idx + 1}e · ${r.good}/${data.total} justes · ${r.points} pts</small>` : 'Partie terminée !', idx === 0 ? '🏆' : '🎩');
+}
+
+// ============================================================
 // VRAI OU FAUX ÉCLAIR — sur le téléphone : deux gros boutons
 // ============================================================
 let pecData = null;
@@ -803,7 +940,7 @@ function pEclairRender() {
     const mine = pecAns && pecAns.index === d.index ? pecAns.value : null;
     const left = Math.max(0, d.deadline - Date.now());
     app.innerHTML = `${head}<div class="card ec-phone">
-      <div class="ec-time"><i style="animation-duration:${left}ms"></i></div>
+      <div class="ec-time"><i data-hv-bar="${d.deadline}" data-hv-total="${d.answerMs || ''}"></i></div>
       <p class="ec-pq">${escAttr(d.statement)}</p>
       <div class="ec-btns">
         <button class="ec-btn v ${mine === true ? 'sel' : ''}" data-v="1" ${mine !== null ? 'disabled' : ''}>VRAI</button>
@@ -887,7 +1024,8 @@ function pSondageReveal(data) {
 // QUI A DIT ÇA ? — sur le téléphone : répondre en secret, puis deviner l'auteur
 // ============================================================
 let pqdData = null;
-let pqdOwn = null;   // { prompts:[{id,text,answer}], mine, voted, index }
+let pqdOwn = null;
+let pqdCel = null;   // variante célébrités : { index, voted }   // { prompts:[{id,text,answer}], mine, voted, index }
 let pqdTicker = null;
 function pqdTick() {
   clearInterval(pqdTicker);
@@ -904,6 +1042,31 @@ function pQuiaditRender() {
   if (!d) return;
   const head = `${P_LOGO}<p class="hint" style="margin:0 0 4px">🗣️ Qui a dit ça ?</p>`;
   const timer = `<p class="hint"><span data-qd-deadline="${d.deadline}"></span></p>`;
+  if (d.phase === 'cvote') {
+    const voted = pqdCel && pqdCel.index === d.index ? pqdCel.voted : null;
+    app.innerHTML = `${P_LOGO}<p class="hint" style="margin:0 0 4px">⭐ Citation ${d.index} / ${d.total}</p><div class="card">
+      <p class="qda-panswer">« ${escAttr(d.quote)} »</p>
+      ${voted ? `<p>✅ Tu as répondu <b>${escAttr(voted)}</b></p><p class="hint">Regarde la TV…</p>`
+        : `<p style="font-weight:700;margin:4px 0 8px">Qui a dit ça ?</p><div class="qda-cands">${d.choices.map((c, i) => `<button class="secondary" data-c="${i}">${escAttr(c)}</button>`).join('')}</div>`}${timer}</div>`;
+    app.querySelectorAll('[data-c]').forEach(b => b.onclick = () => {
+      const choice = d.choices[Number(b.dataset.c)];
+      pqdCel = { index: d.index, voted: choice };
+      playerAction('guess', { choice });
+      pQuiaditRender();
+    });
+    pqdTick();
+    return;
+  }
+  if (d.phase === 'creveal') {
+    const me = d.gains.find(g => g.id === myId);
+    const mine = pqdCel && pqdCel.index === d.index ? pqdCel.voted : null;
+    app.innerHTML = `${P_LOGO}<p class="hint" style="margin:0 0 4px">⭐ Citation ${d.index} / ${d.total}</p><div class="card">
+      <p class="hint">« ${escAttr(d.quote)} »</p>
+      <p style="font-size:1.25rem">C'était <b>${escAttr(d.author)}</b></p>
+      ${d.source ? `<p class="hint">${escAttr(d.source)}</p>` : ''}
+      <p style="font-size:1.4rem;font-weight:800">${me ? `✅ +${me.points} pts` : mine ? `❌ Tu avais dit ${escAttr(mine)}` : '⏱️ Pas de réponse'}</p></div>`;
+    return;
+  }
   if (d.phase === 'write') {
     const todo = (o.prompts || []).find(q => !q.answer);
     if (!o.prompts) { app.innerHTML = `${head}<div class="card"><p>Chargement…</p></div>`; return; }
@@ -952,11 +1115,22 @@ function pQuiaditRender() {
   pqdTick();
 }
 function pQuiaditActivate(data) {
+  if (data.variant === 'celebre') {
+    const same = pqdData && pqdData.index === data.index && pqdData.phase === data.phase;
+    pqdData = data;
+    if (!same) pQuiaditRender();
+    return;
+  }
   const typing = pqdData && pqdData.phase === 'write' && data.phase === 'write' && document.getElementById('qdText');
   pqdData = data;
   if (!typing) pQuiaditRender();
 }
 function pQuiaditPrivate(data) {
+  if (data.phase === 'cvote') {
+    pqdCel = data.voted ? { index: data.index, voted: data.voted } : (pqdCel && pqdCel.index === data.index ? pqdCel : null);
+    if (pqdData && pqdData.phase === 'cvote' && pqdData.index === data.index) pQuiaditRender();
+    return;
+  }
   const typing = document.getElementById('qdText') && document.getElementById('qdText').value.trim();
   pqdOwn = data;
   if (pqdData && !typing) pQuiaditRender();
@@ -966,7 +1140,7 @@ function pQuiaditReveal(data) {
   clearInterval(pqdTicker);
   const idx = data.ranking.findIndex(r => r.id === myId);
   const r = data.ranking[idx];
-  renderWaiting(r ? `Qui a dit ça ? terminé !<br><small>${idx + 1}e · 🕵️ ${r.found} bien deviné(s) · ${r.points} pts</small>` : 'Partie terminée !', idx === 0 ? '🏆' : '🗣️');
+  renderWaiting(r ? `Qui a dit ça ? terminé !<br><small>${idx + 1}e · ${data.variant === 'celebre' ? '⭐' : '🕵️'} ${r.found} bien deviné(s) · ${r.points} pts</small>` : 'Partie terminée !', idx === 0 ? '🏆' : '🗣️');
 }
 
 // ============================================================
@@ -1233,7 +1407,7 @@ function renderQzQuestion(data) {
   app.innerHTML = `
     <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
     <div class="card">
-      <p class="hint">${data.themeIcon || ''} ${data.themeName} — Question ${data.questionIndex + 1}/${data.totalQuestions}${data.hard ? ' · 🔥' : ''}${label ? ` · ${label}` : ''}</p>
+      <p class="hint">${data.themeIcon || ''} ${data.themeName} — Question ${data.questionIndex + 1}/${data.totalQuestions}${label ? ` · ${label}` : ''} ${HVUi.levelChip(!!data.hard)}</p>
       <div class="prompt-box">${data.question}</div>
       <div id="qzOpts"></div>
     </div>`;

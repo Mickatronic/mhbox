@@ -1,0 +1,539 @@
+{
+  "name": "Répliques cultes",
+  "icon": "🎬",
+  "tags": [
+    "cinéma",
+    "bd",
+    "séries"
+  ],
+  "quotes": [
+    {
+      "q": "Non. Je suis ton père.",
+      "author": "Dark Vador",
+      "others": [
+        "Obi-Wan Kenobi",
+        "Yoda",
+        "L'Empereur Palpatine",
+        "Han Solo",
+        "Mufasa"
+      ],
+      "source": "L'Empire contre-attaque (1980)."
+    },
+    {
+      "q": "Fais-le, ou ne le fais pas. Il n'y a pas d'essai.",
+      "author": "Yoda",
+      "others": [
+        "Obi-Wan Kenobi",
+        "Luke Skywalker",
+        "Han Solo",
+        "Gandalf",
+        "Maître Splinter"
+      ],
+      "source": "L'Empire contre-attaque (1980)."
+    },
+    {
+      "q": "Vers l'infini et au-delà !",
+      "author": "Buzz l'Éclair",
+      "others": [
+        "Woody",
+        "Rex",
+        "WALL-E",
+        "Flash McQueen",
+        "Superman"
+      ],
+      "source": "Toy Story (1995)."
+    },
+    {
+      "q": "Mon précieux…",
+      "author": "Gollum",
+      "others": [
+        "Bilbon Sacquet",
+        "Gandalf",
+        "Sauron",
+        "Smaug",
+        "Frodon Sacquet"
+      ],
+      "source": "Le Seigneur des anneaux."
+    },
+    {
+      "q": "Vous ne passerez pas !",
+      "author": "Gandalf",
+      "others": [
+        "Aragorn",
+        "Saroumane",
+        "Albus Dumbledore",
+        "Merlin",
+        "Obi-Wan Kenobi"
+      ],
+      "source": "Face au Balrog, dans La Communauté de l'anneau."
+    },
+    {
+      "q": "Je reviendrai.",
+      "author": "Terminator",
+      "others": [
+        "Rambo",
+        "John McClane",
+        "RoboCop",
+        "Rocky Balboa",
+        "Indiana Jones"
+      ],
+      "source": "« I'll be back », Terminator (1984)."
+    },
+    {
+      "q": "Ils sont fous, ces Romains !",
+      "author": "Obélix",
+      "others": [
+        "Astérix",
+        "Panoramix",
+        "Abraracourcix",
+        "Idéfix",
+        "Assurancetourix"
+      ],
+      "source": "Sa phrase fétiche dans Astérix."
+    },
+    {
+      "q": "Mille millions de mille sabords !",
+      "author": "Capitaine Haddock",
+      "others": [
+        "Tintin",
+        "Professeur Tournesol",
+        "Dupond",
+        "Milou",
+        "Rastapopoulos"
+      ],
+      "source": "Un de ses jurons favoris dans Tintin."
+    },
+    {
+      "q": "D'oh !",
+      "author": "Homer Simpson",
+      "others": [
+        "Bart Simpson",
+        "Peter Griffin",
+        "Fred Pierrafeu",
+        "Marge Simpson",
+        "Ned Flanders"
+      ],
+      "source": "Les Simpson."
+    },
+    {
+      "q": "Bazinga !",
+      "author": "Sheldon Cooper",
+      "others": [
+        "Leonard Hofstadter",
+        "Joey Tribbiani",
+        "Barney Stinson",
+        "Howard Wolowitz",
+        "Chandler Bing"
+      ],
+      "source": "The Big Bang Theory."
+    },
+    {
+      "q": "L'hiver vient.",
+      "author": "Eddard Stark",
+      "others": [
+        "Tyrion Lannister",
+        "Daenerys Targaryen",
+        "Cersei Lannister",
+        "Gandalf",
+        "La Reine des neiges"
+      ],
+      "source": "Devise de la maison Stark, Game of Thrones."
+    },
+    {
+      "q": "Je s'appelle Groot.",
+      "author": "Groot",
+      "others": [
+        "Rocket",
+        "Hulk",
+        "Chewbacca",
+        "Drax",
+        "Thor"
+      ],
+      "source": "Les Gardiens de la Galaxie, en version française."
+    },
+    {
+      "q": "Un grand pouvoir implique de grandes responsabilités.",
+      "author": "Oncle Ben",
+      "others": [
+        "Alfred Pennyworth",
+        "Professeur Xavier",
+        "Nick Fury",
+        "Tony Stark",
+        "Yoda"
+      ],
+      "source": "Spider-Man (2002)."
+    },
+    {
+      "q": "Pourquoi tant de sérieux ?",
+      "author": "Le Joker",
+      "others": [
+        "Double-Face",
+        "Bane",
+        "Le Pingouin",
+        "Harley Quinn",
+        "Batman"
+      ],
+      "source": "« Why so serious? », The Dark Knight (2008)."
+    },
+    {
+      "q": "Mon nom est Bond, James Bond.",
+      "author": "James Bond",
+      "others": [
+        "Jason Bourne",
+        "Ethan Hunt",
+        "OSS 117",
+        "Austin Powers",
+        "Sherlock Holmes"
+      ],
+      "source": "Depuis James Bond 007 contre Dr No (1962)."
+    },
+    {
+      "q": "Comment est votre blanquette ?",
+      "author": "OSS 117",
+      "others": [
+        "L'inspecteur Clouseau",
+        "James Bond",
+        "Brice de Nice",
+        "Le Grand Blond",
+        "Fantômas"
+      ],
+      "source": "OSS 117 : Le Caire, nid d'espions (2006), avec Jean Dujardin."
+    },
+    {
+      "q": "C'est Levi-o-sa, pas Levio-sa !",
+      "author": "Hermione Granger",
+      "others": [
+        "Harry Potter",
+        "Ron Weasley",
+        "Albus Dumbledore",
+        "Minerva McGonagall",
+        "Drago Malefoy"
+      ],
+      "source": "Harry Potter à l'école des sorciers (2001)."
+    },
+    {
+      "q": "Tu es un sorcier, Harry.",
+      "author": "Hagrid",
+      "others": [
+        "Albus Dumbledore",
+        "Severus Rogue",
+        "Hermione Granger",
+        "Sirius Black",
+        "Vernon Dursley"
+      ],
+      "source": "Harry Potter à l'école des sorciers."
+    },
+    {
+      "q": "Il est l'or, monseignor !",
+      "author": "Yves Montand",
+      "others": [
+        "Louis de Funès",
+        "Bourvil",
+        "Jean-Paul Belmondo",
+        "Fernandel",
+        "Jean Gabin"
+      ],
+      "source": "Blaze réveille Don Salluste dans La Folie des grandeurs (1971)."
+    },
+    {
+      "q": "Tu vois, le monde se divise en deux catégories : ceux qui ont un pistolet chargé et ceux qui creusent. Toi, tu creuses.",
+      "author": "Clint Eastwood",
+      "others": [
+        "Lee Van Cleef",
+        "John Wayne",
+        "Charles Bronson",
+        "Eli Wallach",
+        "Henry Fonda"
+      ],
+      "source": "Le Bon, la Brute et le Truand (1966)."
+    },
+    {
+      "q": "Moi, j'ai dit bizarre, bizarre ? Comme c'est étrange…",
+      "author": "Louis Jouvet",
+      "others": [
+        "Michel Simon",
+        "Jean Gabin",
+        "Fernandel",
+        "Raimu",
+        "Louis de Funès"
+      ],
+      "source": "Drôle de drame (1937)."
+    },
+    {
+      "q": "Atmosphère, atmosphère, est-ce que j'ai une gueule d'atmosphère ?",
+      "author": "Arletty",
+      "others": [
+        "Michèle Morgan",
+        "Simone Signoret",
+        "Jean Gabin",
+        "Brigitte Bardot",
+        "Édith Piaf"
+      ],
+      "source": "Hôtel du Nord (1938)."
+    },
+    {
+      "q": "T'as d'beaux yeux, tu sais.",
+      "author": "Jean Gabin",
+      "others": [
+        "Arletty",
+        "Jean-Paul Belmondo",
+        "Alain Delon",
+        "Lino Ventura",
+        "Yves Montand"
+      ],
+      "source": "À Michèle Morgan, dans Le Quai des brumes (1938)."
+    },
+    {
+      "q": "Vous savez, moi je ne crois pas qu'il y ait de bonne ou de mauvaise situation…",
+      "author": "Otis (Édouard Baer)",
+      "others": [
+        "Numérobis (Jamel Debbouze)",
+        "Jules César (Alain Chabat)",
+        "Panoramix (Claude Rich)",
+        "Astérix (Christian Clavier)",
+        "Obélix (Gérard Depardieu)"
+      ],
+      "source": "Astérix et Obélix : Mission Cléopâtre (2002)."
+    },
+    {
+      "q": "C'est à moi que tu parles ?",
+      "author": "Robert De Niro",
+      "others": [
+        "Al Pacino",
+        "Joe Pesci",
+        "Marlon Brando",
+        "Jack Nicholson",
+        "Harvey Keitel"
+      ],
+      "source": "« You talkin' to me? », Taxi Driver (1976)."
+    },
+    {
+      "q": "Je vais lui faire une offre qu'il ne pourra pas refuser.",
+      "author": "Vito Corleone",
+      "others": [
+        "Tony Montana",
+        "Hannibal Lecter",
+        "Dark Vador",
+        "Al Capone",
+        "Le Joker"
+      ],
+      "source": "Le Parrain (1972)."
+    },
+    {
+      "q": "Maman disait toujours : la vie, c'est comme une boîte de chocolats, on ne sait jamais sur quoi on va tomber.",
+      "author": "Forrest Gump",
+      "others": [
+        "Rocky Balboa",
+        "Woody",
+        "E.T.",
+        "Willy Wonka",
+        "Charlie Chaplin"
+      ],
+      "source": "Forrest Gump (1994)."
+    },
+    {
+      "q": "C'est pas faux.",
+      "author": "Perceval",
+      "others": [
+        "Karadoc",
+        "Arthur",
+        "Merlin",
+        "Léodagan",
+        "Lancelot"
+      ],
+      "source": "Kaamelott."
+    },
+    {
+      "q": "Le gras, c'est la vie !",
+      "author": "Karadoc",
+      "others": [
+        "Perceval",
+        "Arthur",
+        "Léodagan",
+        "Merlin",
+        "Obélix"
+      ],
+      "source": "Kaamelott."
+    },
+    {
+      "q": "Oublie que t'as aucune chance, vas-y, fonce ! On sait jamais !",
+      "author": "Michel Blanc",
+      "others": [
+        "Christian Clavier",
+        "Gérard Jugnot",
+        "Thierry Lhermitte",
+        "Josiane Balasko",
+        "Marie-Anne Chazel"
+      ],
+      "source": "Jean-Claude Dusse, dans Les Bronzés font du ski (1979)."
+    },
+    {
+      "q": "Que trépasse si je faiblis !",
+      "author": "Jean Reno",
+      "others": [
+        "Christian Clavier",
+        "Gérard Depardieu",
+        "Jean Dujardin",
+        "Valérie Lemercier",
+        "Jean-Paul Belmondo"
+      ],
+      "source": "Godefroy de Montmirail, dans Les Visiteurs (1993)."
+    },
+    {
+      "q": "Quand un étranger vient vivre dans le Nord, il pleure deux fois : quand il arrive et quand il repart.",
+      "author": "Dany Boon",
+      "others": [
+        "Kad Merad",
+        "Line Renaud",
+        "Michel Galabru",
+        "Gad Elmaleh",
+        "Jamel Debbouze"
+      ],
+      "source": "Antoine Bailleul, dans Bienvenue chez les Ch'tis (2008)."
+    },
+    {
+      "q": "Il s'appelle Juste Leblanc.",
+      "author": "Jacques Villeret",
+      "others": [
+        "Thierry Lhermitte",
+        "Francis Huster",
+        "Daniel Prévost",
+        "Pierre Richard",
+        "Gérard Depardieu"
+      ],
+      "source": "François Pignon, dans Le Dîner de cons (1998)."
+    },
+    {
+      "q": "Non mais allô, quoi !",
+      "author": "Nabilla",
+      "others": [
+        "Loana",
+        "Kim Kardashian",
+        "Paris Hilton",
+        "Jenifer",
+        "Zahia"
+      ],
+      "source": "Dans une émission de téléréalité, en 2013."
+    },
+    {
+      "q": "Je suis le roi du monde !",
+      "author": "Jack Dawson (Leonardo DiCaprio)",
+      "others": [
+        "Brad Pitt",
+        "Johnny Depp",
+        "Matt Damon",
+        "Tom Cruise",
+        "Simba"
+      ],
+      "source": "Titanic (1997)."
+    },
+    {
+      "q": "E.T. téléphone maison.",
+      "author": "E.T.",
+      "others": [
+        "Yoda",
+        "Stitch",
+        "Alf",
+        "Gizmo",
+        "R2-D2"
+      ],
+      "source": "E.T. l'extra-terrestre (1982)."
+    },
+    {
+      "q": "Les ogres, c'est comme les oignons : ils ont des couches.",
+      "author": "Shrek",
+      "others": [
+        "L'Âne",
+        "Le Chat potté",
+        "Lord Farquaad",
+        "Fiona",
+        "Ti-Biscuit"
+      ],
+      "source": "Shrek (2001)."
+    },
+    {
+      "q": "Souviens-toi de qui tu es.",
+      "author": "Mufasa",
+      "others": [
+        "Rafiki",
+        "Scar",
+        "Simba",
+        "Baloo",
+        "Yoda"
+      ],
+      "source": "Le Roi lion (1994)."
+    },
+    {
+      "q": "Tout le monde peut cuisiner !",
+      "author": "Auguste Gusteau",
+      "others": [
+        "Rémy",
+        "Anton Ego",
+        "Alfredo Linguini",
+        "Philippe Etchebest",
+        "Le chef Skinner"
+      ],
+      "source": "Ratatouille (2007)."
+    },
+    {
+      "q": "Continue de nager.",
+      "author": "Dory",
+      "others": [
+        "Marin",
+        "Nemo",
+        "Crush",
+        "Ariel",
+        "Bruce le requin"
+      ],
+      "source": "Le Monde de Nemo (2003)."
+    },
+    {
+      "q": "La vie trouve toujours un chemin.",
+      "author": "Ian Malcolm (Jeff Goldblum)",
+      "others": [
+        "Alan Grant",
+        "John Hammond",
+        "Indiana Jones",
+        "Owen Grady",
+        "Doc Brown"
+      ],
+      "source": "Jurassic Park (1993)."
+    },
+    {
+      "q": "Il va nous falloir un plus gros bateau.",
+      "author": "Le chef Brody",
+      "others": [
+        "Quint",
+        "Matt Hooper",
+        "Le capitaine Achab",
+        "Jack Sparrow",
+        "Le capitaine Haddock"
+      ],
+      "source": "Les Dents de la mer (1975)."
+    },
+    {
+      "q": "Toto, j'ai l'impression qu'on n'est plus au Kansas.",
+      "author": "Dorothy",
+      "others": [
+        "Alice",
+        "Wendy",
+        "Mary Poppins",
+        "Blanche-Neige",
+        "Cendrillon"
+      ],
+      "source": "Le Magicien d'Oz (1939)."
+    },
+    {
+      "q": "Hasta la vista, baby.",
+      "author": "Terminator",
+      "others": [
+        "RoboCop",
+        "Rambo",
+        "Tony Montana",
+        "John McClane",
+        "Zorro"
+      ],
+      "source": "Terminator 2 (1991)."
+    }
+  ]
+}

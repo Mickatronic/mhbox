@@ -1,0 +1,286 @@
+{
+  "name": "Années 90",
+  "icon": "💿",
+  "tags": [
+    "décennie",
+    "rétro"
+  ],
+  "questions": [
+    {
+      "q": "Quelle console de Sony, sortie en 1994 au Japon, a révolutionné le jeu vidéo ?",
+      "choices": [
+        "La PlayStation",
+        "La Saturn",
+        "La Nintendo 64",
+        "La Dreamcast"
+      ],
+      "correct": 0,
+      "explication": "Elle se vendra à plus de 100 millions d'exemplaires."
+    },
+    {
+      "q": "Quel petit animal virtuel, dans un œuf en plastique, a fait fureur en 1997 ?",
+      "choices": [
+        "Le Tamagotchi",
+        "Le Furby",
+        "Le Gizmo",
+        "Le Pokémon"
+      ],
+      "correct": 0,
+      "explication": "Créé par Bandai ; le Furby arrive en 1998."
+    },
+    {
+      "q": "Quel film de James Cameron sorti en 1997 raconte un célèbre naufrage ?",
+      "choices": [
+        "Titanic",
+        "Abyss",
+        "Poséidon",
+        "Waterworld"
+      ],
+      "correct": 0,
+      "explication": "Avec Leonardo DiCaprio et Kate Winslet."
+    },
+    {
+      "q": "En quelle année la France a-t-elle remporté sa première Coupe du monde de football, à domicile ?",
+      "choices": [
+        "1998",
+        "1994",
+        "2000",
+        "1996"
+      ],
+      "correct": 0,
+      "explication": "3-0 contre le Brésil, au Stade de France."
+    },
+    {
+      "q": "Quel tunnel ferroviaire reliant la France et l'Angleterre a été inauguré en 1994 ?",
+      "choices": [
+        "Le tunnel sous la Manche",
+        "Le tunnel du Mont-Blanc",
+        "Le tunnel du Saint-Gothard",
+        "Le tunnel de Fréjus"
+      ],
+      "correct": 0,
+      "explication": "Environ 50 km, dont près de 38 sous la mer."
+    },
+    {
+      "q": "Quelle série américaine suit, à partir de 1994, six amis à New York ?",
+      "choices": [
+        "Friends",
+        "Seinfeld",
+        "Urgences",
+        "Dawson"
+      ],
+      "correct": 0,
+      "explication": "Dix saisons, jusqu'en 2004."
+    },
+    {
+      "q": "Quel dirigeant sud-africain, libéré en 1990 après 27 ans de prison, est devenu président en 1994 ?",
+      "choices": [
+        "Nelson Mandela",
+        "Desmond Tutu",
+        "Frederik de Klerk",
+        "Thabo Mbeki"
+      ],
+      "correct": 0,
+      "explication": "Il reçoit le prix Nobel de la paix en 1993 avec de Klerk."
+    },
+    {
+      "q": "Quel moteur de recherche a été fondé en 1998 par Larry Page et Sergey Brin ?",
+      "choices": [
+        "Google",
+        "Yahoo!",
+        "AltaVista",
+        "Lycos"
+      ],
+      "correct": 0,
+      "explication": "Fondé en Californie, dans un garage."
+    },
+    {
+      "q": "Quelle princesse britannique est morte dans un accident de voiture à Paris en 1997 ?",
+      "choices": [
+        "Diana",
+        "Sarah",
+        "Anne",
+        "Margaret"
+      ],
+      "correct": 0,
+      "explication": "L'accident a eu lieu sous le pont de l'Alma."
+    },
+    {
+      "q": "Quel film de 1999 montre Neo découvrant que le monde n'est qu'une simulation ?",
+      "choices": [
+        "Matrix",
+        "Inception",
+        "eXistenZ",
+        "Total Recall"
+      ],
+      "correct": 0,
+      "explication": "Réalisé par Lana et Lilly Wachowski."
+    },
+    {
+      "q": "Quel jeune sorcier à lunettes est apparu pour la première fois en librairie en 1997 ?",
+      "choices": [
+        "Harry Potter",
+        "Percy Jackson",
+        "Artemis Fowl",
+        "Eragon"
+      ],
+      "correct": 0,
+      "explication": "« Harry Potter à l'école des sorciers », de J. K. Rowling."
+    },
+    {
+      "q": "Quel réalisateur a signé « Jurassic Park » en 1993 ?",
+      "choices": [
+        "Steven Spielberg",
+        "James Cameron",
+        "George Lucas",
+        "Robert Zemeckis"
+      ],
+      "correct": 0,
+      "explication": "Les dinosaures mélangent animatronique et images de synthèse."
+    },
+    {
+      "q": "Quel traité, signé en 1992, a donné naissance à l'Union européenne ?",
+      "choices": [
+        "Le traité de Maastricht",
+        "Le traité de Rome",
+        "Le traité de Lisbonne",
+        "Le traité de Nice"
+      ],
+      "correct": 0,
+      "explication": "Le traité de Rome (1957) avait créé la CEE.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quelle brebis, née en 1996 en Écosse, est le premier mammifère cloné à partir d'une cellule adulte ?",
+      "choices": [
+        "Dolly",
+        "Molly",
+        "Polly",
+        "Daisy"
+      ],
+      "correct": 0,
+      "explication": "Elle est née à l'institut Roslin.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel surnom portait le bug informatique redouté au passage à l'an 2000 ?",
+      "choices": [
+        "Y2K",
+        "Big Crunch",
+        "Millennium Crash",
+        "Code Zéro"
+      ],
+      "correct": 0,
+      "explication": "Y pour « year », 2K pour 2000.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel groupe de Seattle, mené par Kurt Cobain, a popularisé le grunge ?",
+      "choices": [
+        "Nirvana",
+        "Pearl Jam",
+        "Oasis",
+        "Blur"
+      ],
+      "correct": 0,
+      "explication": "L'album « Nevermind » sort en 1991.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel boys band français, composé de Filip, Frank et Adel, a cartonné en 1996-1997 ?",
+      "choices": [
+        "2Be3",
+        "Alliage",
+        "G-Squad",
+        "Worlds Apart"
+      ],
+      "correct": 0,
+      "explication": "Worlds Apart était un groupe britannique, très connu en France.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "En quelle année l'euro est-il devenu la monnaie officielle de 11 pays, d'abord sans pièces ni billets ?",
+      "choices": [
+        "1999",
+        "2002",
+        "1995",
+        "1992"
+      ],
+      "correct": 0,
+      "explication": "Les pièces et billets n'arrivent que le 1er janvier 2002.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel pilote brésilien, triple champion du monde de F1, est mort à Imola en 1994 ?",
+      "choices": [
+        "Ayrton Senna",
+        "Nelson Piquet",
+        "Rubens Barrichello",
+        "Emerson Fittipaldi"
+      ],
+      "correct": 0,
+      "explication": "Il a été sacré en 1988, 1990 et 1991.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel petit appareil recevait des messages courts et faisait fureur chez les ados français vers 1996 ?",
+      "choices": [
+        "Un pager (« bip »)",
+        "Un talkie-walkie",
+        "Un Minitel de poche",
+        "Un baladeur CD"
+      ],
+      "correct": 0,
+      "explication": "Les plus connus s'appelaient Tatoo et Tam-Tam.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu vidéo de 1996 a fait découvrir l'aventurière Lara Croft ?",
+      "choices": [
+        "Tomb Raider",
+        "Resident Evil",
+        "Crash Bandicoot",
+        "Final Fantasy VII"
+      ],
+      "correct": 0,
+      "explication": "Développé par le studio britannique Core Design.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel film d'animation de 1995 est le premier long métrage entièrement en images de synthèse ?",
+      "choices": [
+        "Toy Story",
+        "Fourmiz",
+        "1001 pattes",
+        "Shrek"
+      ],
+      "correct": 0,
+      "explication": "Fourmiz et 1001 pattes sortent en 1998.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel groupe de Manchester, mené par les frères Gallagher, a dominé la Britpop ?",
+      "choices": [
+        "Oasis",
+        "Blur",
+        "Pulp",
+        "Radiohead"
+      ],
+      "correct": 0,
+      "explication": "Leur rivalité avec Blur a fait les gros titres en 1995.",
+      "niveau": "difficile"
+    },
+    {
+      "q": "Quel jeu de cartes à collectionner, né au Japon en 1996, a envahi les cours de récré à la fin des années 90 ?",
+      "choices": [
+        "Les cartes Pokémon",
+        "Les cartes Magic",
+        "Les Pogs",
+        "Les cartes Yu-Gi-Oh!"
+      ],
+      "correct": 0,
+      "explication": "Magic est américain (1993) ; les Pogs sont des disques en carton.",
+      "niveau": "difficile"
+    }
+  ]
+}

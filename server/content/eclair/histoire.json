@@ -1,0 +1,199 @@
+{
+  "name": "Histoire",
+  "icon": "🏛️",
+  "tags": [
+    "tout public"
+  ],
+  "statements": [
+    {
+      "q": "La guerre de Cent Ans a duré exactement cent ans.",
+      "correct": false,
+      "explication": "Elle a duré 116 ans, de 1337 à 1453."
+    },
+    {
+      "q": "Les pyramides de Gizeh ont été construites par des esclaves.",
+      "correct": false,
+      "explication": "Les fouilles montrent qu'elles ont été bâties par des ouvriers nourris et logés."
+    },
+    {
+      "q": "Christophe Colomb pensait être arrivé en Asie.",
+      "correct": true,
+      "explication": "Il croyait avoir atteint les Indes, d'où le nom d'« Indiens »."
+    },
+    {
+      "q": "La tour Eiffel a été la plus haute construction du monde pendant une quarantaine d'années.",
+      "correct": true,
+      "explication": "De 1889 à 1930, avant le Chrysler Building."
+    },
+    {
+      "q": "Louis XIV a régné plus de 70 ans.",
+      "correct": true,
+      "explication": "72 ans, de 1643 à 1715 : un record en Europe."
+    },
+    {
+      "q": "La statue de la Liberté a été offerte par la France aux États-Unis.",
+      "correct": true,
+      "explication": "Pour le centenaire de l'indépendance américaine ; elle a été inaugurée en 1886."
+    },
+    {
+      "q": "Au Moyen Âge, les savants pensaient que la Terre était plate.",
+      "correct": false,
+      "explication": "Les savants savaient depuis l'Antiquité que la Terre est ronde."
+    },
+    {
+      "q": "Le premier homme dans l'espace était américain.",
+      "correct": false,
+      "explication": "C'était le Soviétique Youri Gagarine, en 1961."
+    },
+    {
+      "q": "Les gladiateurs se battaient toujours jusqu'à la mort.",
+      "correct": false,
+      "explication": "Former un gladiateur coûtait cher : beaucoup de combats s'arrêtaient avant."
+    },
+    {
+      "q": "Marie Curie a reçu deux prix Nobel.",
+      "correct": true,
+      "explication": "Physique en 1903, chimie en 1911."
+    },
+    {
+      "q": "Charlemagne a inventé l'école.",
+      "correct": false,
+      "explication": "Il a encouragé l'ouverture d'écoles, mais elles existaient bien avant lui."
+    },
+    {
+      "q": "Le Titanic a coulé lors de son tout premier voyage.",
+      "correct": true,
+      "explication": "En avril 1912, après avoir heurté un iceberg."
+    },
+    {
+      "q": "Les Égyptiens momifiaient aussi des animaux, comme les chats.",
+      "correct": true,
+      "explication": "Des millions de momies animales ont été retrouvées."
+    },
+    {
+      "q": "Toutânkhamon est mort très âgé.",
+      "correct": false,
+      "explication": "Il est mort vers 19 ans."
+    },
+    {
+      "q": "Le Concorde reliait Paris à New York en environ 3 h 30.",
+      "correct": true,
+      "explication": "Il volait à plus de deux fois la vitesse du son."
+    },
+    {
+      "q": "Les Françaises ont voté pour la première fois en 1945.",
+      "correct": true,
+      "explication": "Aux élections municipales d'avril 1945, après l'ordonnance de 1944."
+    },
+    {
+      "q": "Le roi d'Angleterre Henri VIII a eu six épouses.",
+      "correct": true,
+      "explication": "Dont deux qu'il a fait exécuter."
+    },
+    {
+      "q": "Les Aztèques vivaient au Pérou.",
+      "correct": false,
+      "explication": "Ils vivaient au Mexique ; ce sont les Incas qui vivaient au Pérou."
+    },
+    {
+      "q": "Le Machu Picchu a été construit par les Incas.",
+      "correct": true,
+      "explication": "Au XVe siècle, dans les Andes péruviennes."
+    },
+    {
+      "q": "La bataille de Waterloo s'est déroulée en France.",
+      "correct": false,
+      "explication": "Elle a eu lieu en Belgique, au sud de Bruxelles."
+    },
+    {
+      "q": "Einstein a reçu le prix Nobel pour sa théorie de la relativité.",
+      "correct": false,
+      "explication": "Il l'a reçu en 1921 pour ses travaux sur l'effet photoélectrique."
+    },
+    {
+      "q": "Les chevaliers en armure ne pouvaient pas se relever s'ils tombaient.",
+      "correct": false,
+      "explication": "Une armure de combat pesait 20 à 25 kg, bien répartis : on pouvait courir et se relever."
+    },
+    {
+      "q": "La ville de Pompéi a été ensevelie par l'éruption du Vésuve.",
+      "correct": true,
+      "explication": "En l'an 79."
+    },
+    {
+      "q": "Le Colisée de Rome pouvait accueillir des dizaines de milliers de spectateurs.",
+      "correct": true,
+      "explication": "Environ 50 000 personnes."
+    },
+    {
+      "q": "Léonard de Vinci a peint le plafond de la chapelle Sixtine.",
+      "correct": false,
+      "explication": "C'est Michel-Ange."
+    },
+    {
+      "q": "Napoléon a vendu la Louisiane aux États-Unis.",
+      "correct": true,
+      "explication": "En 1803, pour environ 15 millions de dollars."
+    },
+    {
+      "q": "La Joconde a été volée au Louvre en 1911.",
+      "correct": true,
+      "explication": "Par Vincenzo Peruggia ; elle a été retrouvée en Italie deux ans plus tard."
+    },
+    {
+      "q": "Les Jeux olympiques antiques se déroulaient à Athènes.",
+      "correct": false,
+      "explication": "Ils avaient lieu à Olympie, d'où leur nom."
+    },
+    {
+      "q": "Le Brésil a été colonisé par l'Espagne.",
+      "correct": false,
+      "explication": "Par le Portugal : on y parle portugais."
+    },
+    {
+      "q": "Les frères Lumière ont organisé l'une des premières projections publiques payantes de cinéma.",
+      "correct": true,
+      "explication": "Le 28 décembre 1895, à Paris."
+    },
+    {
+      "q": "La Révolution française a commencé sous le règne de Louis XV.",
+      "correct": false,
+      "explication": "Sous Louis XVI."
+    },
+    {
+      "q": "Le château de Versailles était à l'origine un pavillon de chasse.",
+      "correct": true,
+      "explication": "Construit pour Louis XIII, puis agrandi par Louis XIV."
+    },
+    {
+      "q": "Les Romains ont fondé la ville de Lyon.",
+      "correct": true,
+      "explication": "Lugdunum a été fondée en 43 av. J.-C."
+    },
+    {
+      "q": "Le premier homme à avoir fait le tour du monde à la voile en solitaire est Magellan.",
+      "correct": false,
+      "explication": "Magellan est mort en route ; le premier tour du monde en solitaire est celui de Joshua Slocum (1895-1898)."
+    },
+    {
+      "q": "Le drapeau tricolore français date de la Révolution.",
+      "correct": true,
+      "explication": "Il a été adopté dans les années 1790."
+    },
+    {
+      "q": "La Seconde Guerre mondiale s'est terminée en 1945.",
+      "correct": true,
+      "explication": "Le 8 mai en Europe, le 2 septembre en Asie."
+    },
+    {
+      "q": "Jules César a été empereur de Rome.",
+      "correct": false,
+      "explication": "Il était dictateur ; le premier empereur est son fils adoptif, Auguste."
+    },
+    {
+      "q": "L'imprimerie à caractères mobiles a été développée en Europe par Gutenberg.",
+      "correct": true,
+      "explication": "Vers 1450, à Mayence."
+    }
+  ]
+}

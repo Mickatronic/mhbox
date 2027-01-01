@@ -156,6 +156,118 @@
     {
       "label": "Le robot Curiosity se pose sur Mars",
       "year": 2012
+    },
+    {
+      "label": "Gutenberg met au point l'imprimerie à caractères mobiles",
+      "year": 1450
+    },
+    {
+      "label": "Galilée observe le ciel avec sa lunette",
+      "year": 1609
+    },
+    {
+      "label": "Pascal invente sa machine à calculer",
+      "year": 1642
+    },
+    {
+      "label": "Benjamin Franklin invente le paratonnerre",
+      "year": 1752
+    },
+    {
+      "label": "Premier vaccin, contre la variole, par Edward Jenner",
+      "year": 1796
+    },
+    {
+      "label": "Volta invente la pile électrique",
+      "year": 1800
+    },
+    {
+      "label": "Louis Braille publie son système d'écriture pour aveugles",
+      "year": 1829
+    },
+    {
+      "label": "Premier message télégraphique en morse",
+      "year": 1844
+    },
+    {
+      "label": "Alfred Nobel brevette la dynamite",
+      "year": 1867
+    },
+    {
+      "label": "Mendeleïev publie son tableau périodique des éléments",
+      "year": 1869
+    },
+    {
+      "label": "Brevet de la première automobile de Carl Benz",
+      "year": 1886
+    },
+    {
+      "label": "Röntgen découvre les rayons X",
+      "year": 1895
+    },
+    {
+      "label": "Marconi réalise la première liaison radio transatlantique",
+      "year": 1901
+    },
+    {
+      "label": "Lancement de la Ford T",
+      "year": 1908
+    },
+    {
+      "label": "Découverte de l'insuline",
+      "year": 1921
+    },
+    {
+      "label": "Découverte de la fission nucléaire",
+      "year": 1938
+    },
+    {
+      "label": "Invention du transistor",
+      "year": 1947
+    },
+    {
+      "label": "Invention du laser",
+      "year": 1960
+    },
+    {
+      "label": "Premier message échangé sur Arpanet, l'ancêtre d'Internet",
+      "year": 1969
+    },
+    {
+      "label": "Premier microprocesseur, l'Intel 4004",
+      "year": 1971
+    },
+    {
+      "label": "Premier appel avec un téléphone portable",
+      "year": 1973
+    },
+    {
+      "label": "Lancement du Minitel à grande échelle",
+      "year": 1982
+    },
+    {
+      "label": "Sortie du premier Macintosh d'Apple",
+      "year": 1984
+    },
+    {
+      "label": "Fin du séquençage du génome humain",
+      "year": 2003
+    },
+    {
+      "label": "Découverte du boson de Higgs",
+      "year": 2012
+    },
+    {
+      "label": "Première image d'un trou noir",
+      "year": 2019
+    },
+    {
+      "label": "Lancement du télescope spatial James Webb",
+      "year": 2021
+    },
+    {
+      "label": "Lancement de ChatGPT",
+      "year": 2022
     }
   ]
 }
