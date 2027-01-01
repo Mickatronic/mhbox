@@ -637,7 +637,8 @@ box (Freebox…), d'une TV connectée ou de n'importe quel écran, et tape le co
 pour **tous les jeux**, mais **sans aucun bouton** : elle ne pilote rien. Pas de mot de passe :
 le code suffit, cet écran étant de toute façon fait pour être vu par tous (les infos secrètes
 partent sur les téléphones ; en Time's Up joué sur un seul écran, la carte reste masquée sur la
-TV). La TV retient le code et se reconnecte seule après une coupure. En Quiz Duel automatique,
+TV). La TV retient le code et se reconnecte seule après une coupure ; si le serveur a été mis à
+jour entre-temps, elle **se recharge d'elle-même** pour ne pas garder l'ancienne version en mémoire. En Quiz Duel automatique,
 l'enchaînement vers le jeu suivant est fait par le serveur : la soirée va jusqu'au bout même si
 l'onglet du PC est fermé. Les autres jeux se pilotent toujours depuis le PC.
 L'écran de l'hôte comme celui de la TV se **mettent à l'échelle de la fenêtre** pendant le jeu :

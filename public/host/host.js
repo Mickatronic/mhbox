@@ -162,8 +162,14 @@ function renderTvCode(error) {
   input.focus();
 }
 
+let tvBuild = null; // version des écrans annoncée par le serveur au premier branchement
 function tvJoin(code, silent) {
   socket.emit('display:join', { code }, (res) => {
+    if (res && res.build) {
+      // le serveur a été mis à jour pendant que la TV était ouverte : on recharge la page
+      if (tvBuild && tvBuild !== res.build) { location.reload(); return; }
+      tvBuild = res.build;
+    }
     if (!res || res.error) {
       localStorage.removeItem(TV_KEY);
       if (!silent || !document.body.classList.contains('hv-ingame')) renderTvCode(res && res.error);

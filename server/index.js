@@ -24,6 +24,14 @@ const server = http.createServer(app);
 const io = new Server(server);
 const games = new GameManager();
 const PUBLIC_DIR = path.join(__dirname, '..', 'public');
+// Empreinte de la version des écrans (TV) : si elle change après une mise à jour du serveur, la TV
+// déjà ouverte se recharge d'elle-même au lieu de garder l'ancien code en mémoire.
+const SCREEN_BUILD = (() => {
+  const h = crypto.createHash('sha1');
+  ['host/host.js', 'host/index.html', 'shared/style.css', 'shared/hvtime.js', 'shared/cards.js', 'shared/geomap.js', 'shared/sfx.js']
+    .forEach(f => { try { h.update(require('fs').readFileSync(path.join(PUBLIC_DIR, f))); } catch (e) { /* fichier absent : ignoré */ } });
+  return h.digest('hex').slice(0, 12);
+})();
 const page = (...p) => (req, res) => res.sendFile(path.join(PUBLIC_DIR, ...p));
 
 app.set('trust proxy', 1); // derrière Traefik/Dokploy : protocole et hôte réels pour les liens/QR codes
@@ -234,7 +242,7 @@ io.on('connection', (socket) => {
     socket.data.isDisplay = true;
     room.touch();
     room.resyncTo(io, socket.id, null);
-    cb && cb({ ok: true, code: room.code, phase: room.phase, games: room.playlist });
+    cb && cb({ ok: true, code: room.code, phase: room.phase, games: room.playlist, build: SCREEN_BUILD });
   });
 
   // --- PLAYERS ---
