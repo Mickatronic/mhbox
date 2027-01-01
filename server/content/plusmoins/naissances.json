@@ -1,0 +1,150 @@
+{
+ "name": "Célébrités : qui est né en premier ?",
+ "icon": "🎂",
+ "tags": [
+  "célébrités"
+ ],
+ "question": "Qui est né en premier ?",
+ "unit": "",
+ "more": false,
+ "kind": "year",
+ "minGap": 3,
+ "items": [
+  {
+   "name": "Jules César",
+   "value": -100
+  },
+  {
+   "name": "Cléopâtre",
+   "value": -69
+  },
+  {
+   "name": "Léonard de Vinci",
+   "value": 1452
+  },
+  {
+   "name": "William Shakespeare",
+   "value": 1564
+  },
+  {
+   "name": "Galilée",
+   "value": 1564
+  },
+  {
+   "name": "Molière",
+   "value": 1622
+  },
+  {
+   "name": "Louis XIV",
+   "value": 1638
+  },
+  {
+   "name": "Isaac Newton",
+   "value": 1643
+  },
+  {
+   "name": "Mozart",
+   "value": 1756
+  },
+  {
+   "name": "Napoléon Bonaparte",
+   "value": 1769
+  },
+  {
+   "name": "Beethoven",
+   "value": 1770
+  },
+  {
+   "name": "Victor Hugo",
+   "value": 1802
+  },
+  {
+   "name": "Jules Verne",
+   "value": 1828
+  },
+  {
+   "name": "Marie Curie",
+   "value": 1867
+  },
+  {
+   "name": "Gandhi",
+   "value": 1869
+  },
+  {
+   "name": "Albert Einstein",
+   "value": 1879
+  },
+  {
+   "name": "Pablo Picasso",
+   "value": 1881
+  },
+  {
+   "name": "Coco Chanel",
+   "value": 1883
+  },
+  {
+   "name": "Charlie Chaplin",
+   "value": 1889
+  },
+  {
+   "name": "Charles de Gaulle",
+   "value": 1890
+  },
+  {
+   "name": "Walt Disney",
+   "value": 1901
+  },
+  {
+   "name": "Frida Kahlo",
+   "value": 1907
+  },
+  {
+   "name": "Édith Piaf",
+   "value": 1915
+  },
+  {
+   "name": "Nelson Mandela",
+   "value": 1918
+  },
+  {
+   "name": "Marilyn Monroe",
+   "value": 1926
+  },
+  {
+   "name": "Elvis Presley",
+   "value": 1935
+  },
+  {
+   "name": "Johnny Hallyday",
+   "value": 1943
+  },
+  {
+   "name": "Steve Jobs",
+   "value": 1955
+  },
+  {
+   "name": "Michael Jackson",
+   "value": 1958
+  },
+  {
+   "name": "Barack Obama",
+   "value": 1961
+  },
+  {
+   "name": "Elon Musk",
+   "value": 1971
+  },
+  {
+   "name": "Zinédine Zidane",
+   "value": 1972
+  },
+  {
+   "name": "Taylor Swift",
+   "value": 1989
+  },
+  {
+   "name": "Kylian Mbappé",
+   "value": 1998
+  }
+ ]
+}

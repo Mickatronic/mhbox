@@ -3,7 +3,7 @@
 const fs = require('fs');
 const path = require('path');
 const { check, nextEvent, room, done } = require('./lib_game');
-const { loadItems, distanceKm, pointsFor } = require('../server/games/geo');
+const { loadItems, distanceKm, pointsFor, byPack, roundRobin } = require('../server/games/geo');
 
 async function main() {
   console.log('▶ Carte et contenus');
@@ -66,6 +66,37 @@ async function main() {
   const rv3 = await nextEvent(r3.host, 'game:activate', (d) => d.type === 'geo' && d.phase === 'reveal' && d.index === 1);
   check(!!rv3.note, `révélation : ${rv3.note}`);
   await r3.close();
+
+  console.log('▶ Plusieurs paquets : chacun a sa part');
+  const three = ['Pays du monde', "Capitales d'Europe", 'Îles du monde'];
+  const mix = roundRobin(byPack(loadItems(three, 'tous')), 9);
+  const counts = three.map(n => mix.filter(i => i.pack === n).length);
+  check(counts.every(c => c === 3), `9 lieux sur 3 paquets : ${counts.join(' / ')} (pas seulement le plus gros paquet)`);
+
+  console.log('▶ Choix du thème par les joueurs');
+  const r4 = await room(['Emma', 'Farid']);
+  r4.start('geo', { rounds: 4, answerSeconds: 20, revealSeconds: 10, packNames: three, themePick: true, perTheme: 2 });
+  const p1 = await nextEvent(r4.host, 'game:activate', (d) => d.type === 'geo' && d.phase === 'pick', 9000);
+  const chooser = r4.ids.indexOf(p1.chooserId), other = 1 - chooser;
+  check(p1.options.length === 3 && p1.activeId === p1.chooserId && chooser >= 0, `${p1.chooserName} choisit parmi ${p1.options.map(o => o.name).join(', ')}`);
+  r4.act(other, 'pickTheme', { name: p1.options[0].name }); // pas son tour : ignoré
+  r4.act(chooser, 'pickTheme', { name: p1.options[1].name });
+  const a1 = await nextEvent(r4.host, 'game:activate', (d) => d.type === 'geo' && d.phase === 'answer' && d.index === 1);
+  check(a1.pack === p1.options[1].name && a1.chosenBy === p1.chooserName, `question 1 dans le thème choisi (${a1.pack})`);
+  r4.hostAct('skipPhase');
+  await nextEvent(r4.host, 'game:activate', (d) => d.type === 'geo' && d.phase === 'reveal' && d.index === 1);
+  r4.hostAct('skipPhase');
+  const a2 = await nextEvent(r4.host, 'game:activate', (d) => d.type === 'geo' && d.phase === 'answer' && d.index === 2);
+  check(a2.pack === a1.pack, 'question 2 : même thème (2 lieux par thème)');
+  r4.hostAct('skipPhase');
+  await nextEvent(r4.host, 'game:activate', (d) => d.type === 'geo' && d.phase === 'reveal' && d.index === 2);
+  r4.hostAct('skipPhase');
+  const p2 = await nextEvent(r4.host, 'game:activate', (d) => d.type === 'geo' && d.phase === 'pick');
+  check(p2.chooserId === r4.ids[other] && !p2.options.some(o => o.name === a1.pack), 'nouveau choix : à l\'autre joueur, sans le thème précédent');
+  r4.hostAct('skipPhase'); // « au hasard »
+  const a3 = await nextEvent(r4.host, 'game:activate', (d) => d.type === 'geo' && d.phase === 'answer' && d.index === 3);
+  check(p2.options.some(o => o.name === a3.pack) && !a3.chosenBy, `thème tiré au hasard (${a3.pack})`);
+  await r4.close();
   done('Où est-ce ?');
 }
 main().catch((e) => { console.error('❌', e); process.exit(1); });

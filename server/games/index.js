@@ -10,6 +10,10 @@ const cagnotte = require('./cagnotte');
 const bluff = require('./bluff');
 const pousselettres = require('./pousselettres');
 const estimation = require('./estimation');
+const plaidoirie = require('./plaidoirie');
+const plusmoins = require('./plusmoins');
+const intrus = require('./intrus');
+const motinterdit = require('./motinterdit');
 const geo = require('./geo');
 const anagram = require('./anagram');
 const pari = require('./pari');
@@ -80,6 +84,14 @@ const registry = {
     desc: 'Les lettres d\'un mot sont mélangées, le thème est donné : le premier qui retrouve le mot marque le plus. Une lettre se dévoile régulièrement pour aider.' },
   geo:         { label: '🌍 Où est-ce ?', kind: '🧠 Quiz', duration: '5-10 min', minPlayers: 1, mod: geo,
     desc: 'Une ville, un monument, un pays : pose ton épingle sur la carte du monde de ton téléphone (zoom, frontières, villes en option). Le plus proche gagne !' },
+  motinterdit: { label: '🚫 Mot interdit', kind: '🗣️ Oral', duration: '10-15 min', minPlayers: 3, mod: motinterdit,
+    desc: 'Fais deviner un maximum de mots en 60 s… sans prononcer les 5 mots interdits ! L\'arbitre voit la carte et buzze à la moindre faute.' },
+  intrus:      { label: '🕵️ L\'Intrus caché', kind: '🕵️ Déduction', duration: '10-15 min', minPlayers: 3, mod: intrus,
+    desc: 'Tout le monde connaît le lieu secret… sauf l\'intrus. Posez-vous des questions pour le démasquer, sans trop en dire. L\'intrus, lui, doit bluffer et deviner le lieu !' },
+  plusmoins:   { label: '⚖️ Plus ou moins', kind: '🧠 Quiz', duration: '5 min', minPlayers: 1, mod: plusmoins,
+    desc: 'Deux éléments face à face : lequel est le plus haut, le plus peuplé, sorti en premier ? Enchaîne les bonnes réponses pour faire grimper ta série !' },
+  plaidoirie:  { label: '⚖️ Plaidoirie', kind: '🗣️ Oral', duration: '10-20 min', minPlayers: 3, mod: plaidoirie,
+    desc: 'Deux avocats, une motion (sérieuse ou absurde) : l\'un plaide pour, l\'autre contre, avec un procédé rhétorique imposé à placer. Le public tranche !' },
 };
 
 module.exports = { registry };

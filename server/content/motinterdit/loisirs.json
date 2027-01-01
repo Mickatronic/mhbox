@@ -1,0 +1,359 @@
+{
+ "name": "Loisirs et culture",
+ "icon": "🎭",
+ "tags": [
+  "classique"
+ ],
+ "cards": [
+  {
+   "word": "Cinéma",
+   "forbidden": [
+    "film",
+    "écran",
+    "salle",
+    "pop-corn",
+    "séance"
+   ]
+  },
+  {
+   "word": "Piscine",
+   "forbidden": [
+    "nager",
+    "eau",
+    "maillot",
+    "bassin",
+    "plonger"
+   ]
+  },
+  {
+   "word": "Vacances",
+   "forbidden": [
+    "partir",
+    "été",
+    "repos",
+    "congés",
+    "voyage"
+   ]
+  },
+  {
+   "word": "Camping",
+   "forbidden": [
+    "tente",
+    "nature",
+    "dormir",
+    "sac de couchage",
+    "caravane"
+   ]
+  },
+  {
+   "word": "Plage",
+   "forbidden": [
+    "sable",
+    "mer",
+    "soleil",
+    "serviette",
+    "baignade"
+   ]
+  },
+  {
+   "word": "Concert",
+   "forbidden": [
+    "musique",
+    "scène",
+    "chanteur",
+    "groupe",
+    "public"
+   ]
+  },
+  {
+   "word": "Karaoké",
+   "forbidden": [
+    "chanter",
+    "micro",
+    "paroles",
+    "chanson",
+    "soirée"
+   ]
+  },
+  {
+   "word": "Musée",
+   "forbidden": [
+    "tableau",
+    "exposition",
+    "art",
+    "visite",
+    "œuvre"
+   ]
+  },
+  {
+   "word": "Football",
+   "forbidden": [
+    "ballon",
+    "but",
+    "match",
+    "équipe",
+    "pied"
+   ]
+  },
+  {
+   "word": "Tennis",
+   "forbidden": [
+    "raquette",
+    "balle",
+    "filet",
+    "court",
+    "Roland-Garros"
+   ]
+  },
+  {
+   "word": "Vélo",
+   "forbidden": [
+    "pédaler",
+    "roues",
+    "guidon",
+    "selle",
+    "Tour de France"
+   ]
+  },
+  {
+   "word": "Jeu vidéo",
+   "forbidden": [
+    "console",
+    "manette",
+    "écran",
+    "jouer",
+    "niveau"
+   ]
+  },
+  {
+   "word": "Échecs",
+   "forbidden": [
+    "roi",
+    "reine",
+    "pion",
+    "plateau",
+    "échec et mat"
+   ]
+  },
+  {
+   "word": "Puzzle",
+   "forbidden": [
+    "pièces",
+    "assembler",
+    "image",
+    "emboîter",
+    "boîte"
+   ]
+  },
+  {
+   "word": "Pique-nique",
+   "forbidden": [
+    "herbe",
+    "nappe",
+    "panier",
+    "manger",
+    "dehors"
+   ]
+  },
+  {
+   "word": "Randonnée",
+   "forbidden": [
+    "marcher",
+    "montagne",
+    "sentier",
+    "sac à dos",
+    "chaussures"
+   ]
+  },
+  {
+   "word": "Ski",
+   "forbidden": [
+    "neige",
+    "montagne",
+    "piste",
+    "descente",
+    "station"
+   ]
+  },
+  {
+   "word": "Guitare",
+   "forbidden": [
+    "cordes",
+    "instrument",
+    "jouer",
+    "accords",
+    "musique"
+   ]
+  },
+  {
+   "word": "Roman",
+   "forbidden": [
+    "livre",
+    "lire",
+    "auteur",
+    "histoire",
+    "pages"
+   ]
+  },
+  {
+   "word": "Bande dessinée",
+   "forbidden": [
+    "bulles",
+    "dessin",
+    "album",
+    "Tintin",
+    "case"
+   ]
+  },
+  {
+   "word": "Magicien",
+   "forbidden": [
+    "tour",
+    "chapeau",
+    "lapin",
+    "baguette",
+    "illusion"
+   ]
+  },
+  {
+   "word": "Cirque",
+   "forbidden": [
+    "clown",
+    "chapiteau",
+    "acrobate",
+    "piste",
+    "lion"
+   ]
+  },
+  {
+   "word": "Zoo",
+   "forbidden": [
+    "animaux",
+    "cage",
+    "visite",
+    "girafe",
+    "lion"
+   ]
+  },
+  {
+   "word": "Parc d'attractions",
+   "forbidden": [
+    "manège",
+    "montagnes russes",
+    "file",
+    "Disney",
+    "sensations"
+   ]
+  },
+  {
+   "word": "Pêche",
+   "forbidden": [
+    "poisson",
+    "canne",
+    "hameçon",
+    "rivière",
+    "appât"
+   ]
+  },
+  {
+   "word": "Jardinage",
+   "forbidden": [
+    "plantes",
+    "fleurs",
+    "terre",
+    "arroser",
+    "potager"
+   ]
+  },
+  {
+   "word": "Danse",
+   "forbidden": [
+    "musique",
+    "pas",
+    "bouger",
+    "couple",
+    "salsa"
+   ]
+  },
+  {
+   "word": "Bowling",
+   "forbidden": [
+    "quilles",
+    "boule",
+    "strike",
+    "piste",
+    "lancer"
+   ]
+  },
+  {
+   "word": "Photographie",
+   "forbidden": [
+    "appareil",
+    "photo",
+    "flash",
+    "objectif",
+    "cliché"
+   ]
+  },
+  {
+   "word": "Théâtre",
+   "forbidden": [
+    "scène",
+    "pièce",
+    "acteur",
+    "rideau",
+    "comédien"
+   ]
+  },
+  {
+   "word": "Festival",
+   "forbidden": [
+    "musique",
+    "été",
+    "scène",
+    "concert",
+    "billet"
+   ]
+  },
+  {
+   "word": "Marathon",
+   "forbidden": [
+    "courir",
+    "42",
+    "kilomètres",
+    "course",
+    "coureur"
+   ]
+  },
+  {
+   "word": "Sudoku",
+   "forbidden": [
+    "chiffres",
+    "grille",
+    "case",
+    "logique",
+    "neuf"
+   ]
+  },
+  {
+   "word": "Poker",
+   "forbidden": [
+    "cartes",
+    "jetons",
+    "bluff",
+    "mise",
+    "casino"
+   ]
+  },
+  {
+   "word": "Escape game",
+   "forbidden": [
+    "énigme",
+    "sortir",
+    "salle",
+    "cadenas",
+    "équipe"
+   ]
+  }
+ ]
+}

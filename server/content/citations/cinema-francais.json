@@ -1,0 +1,153 @@
+{
+  "name": "Cinéma français",
+  "icon": "🎥",
+  "tags": [
+    "cinéma"
+  ],
+  "quotes": [
+    {
+      "q": "Les cons, ça ose tout. C'est même à ça qu'on les reconnaît.",
+      "author": "Lino Ventura",
+      "others": [
+        "Jean Gabin",
+        "Bernard Blier",
+        "Jean-Paul Belmondo",
+        "Francis Blanche",
+        "Louis de Funès"
+      ],
+      "source": "Les Tontons flingueurs (1963), dialogues de Michel Audiard."
+    },
+    {
+      "q": "Faut reconnaître, c'est du brutal !",
+      "author": "Jean Lefebvre",
+      "others": [
+        "Bernard Blier",
+        "Lino Ventura",
+        "Francis Blanche",
+        "Robert Dalban",
+        "Jean Gabin"
+      ],
+      "source": "Les Tontons flingueurs (1963), dans la scène de la cuisine."
+    },
+    {
+      "q": "Mais qu'est-ce que je vais devenir ? Je suis ministre, je ne sais rien faire !",
+      "author": "Louis de Funès",
+      "others": [
+        "Yves Montand",
+        "Bourvil",
+        "Jean Gabin",
+        "Fernandel",
+        "Pierre Richard"
+      ],
+      "source": "Don Salluste dans La Folie des grandeurs (1971)."
+    },
+    {
+      "q": "Ah ben maintenant, elle va marcher beaucoup moins bien, forcément !",
+      "author": "Bourvil",
+      "others": [
+        "Louis de Funès",
+        "Fernandel",
+        "Jacques Villeret",
+        "Pierre Richard",
+        "Coluche"
+      ],
+      "source": "Devant sa 2 CV en miettes, dans Le Corniaud (1965)."
+    },
+    {
+      "q": "Salomon, vous êtes juif ?",
+      "author": "Louis de Funès",
+      "others": [
+        "Bourvil",
+        "Jean Gabin",
+        "Michel Serrault",
+        "Pierre Richard",
+        "Claude Brasseur"
+      ],
+      "source": "Les Aventures de Rabbi Jacob (1973)."
+    },
+    {
+      "q": "Tu me fends le cœur !",
+      "author": "Raimu",
+      "others": [
+        "Fernandel",
+        "Pierre Fresnay",
+        "Jean Gabin",
+        "Michel Simon",
+        "Louis Jouvet"
+      ],
+      "source": "La célèbre partie de cartes, dans Marius de Marcel Pagnol (1931)."
+    },
+    {
+      "q": "Sur un malentendu, ça peut marcher.",
+      "author": "Michel Blanc",
+      "others": [
+        "Gérard Jugnot",
+        "Christian Clavier",
+        "Thierry Lhermitte",
+        "Josiane Balasko",
+        "Dominique Lavanant"
+      ],
+      "source": "Jean-Claude Dusse, dans Les Bronzés font du ski (1979)."
+    },
+    {
+      "q": "J'aime me beurrer la biscotte.",
+      "author": "Jean Dujardin",
+      "others": [
+        "Gilles Lellouche",
+        "Kad Merad",
+        "José Garcia",
+        "Édouard Baer",
+        "Alain Chabat"
+      ],
+      "source": "OSS 117 : Le Caire, nid d'espions (2006)."
+    },
+    {
+      "q": "Cassé !",
+      "author": "Jean Dujardin",
+      "others": [
+        "Jamel Debbouze",
+        "Élie Semoun",
+        "Kad Merad",
+        "Franck Dubosc",
+        "Gad Elmaleh"
+      ],
+      "source": "Brice de Nice (2005)."
+    },
+    {
+      "q": "Jusqu'ici tout va bien…",
+      "author": "Hubert Koundé",
+      "others": [
+        "Vincent Cassel",
+        "Saïd Taghmaoui",
+        "Jamel Debbouze",
+        "Roschdy Zem",
+        "Omar Sy"
+      ],
+      "source": "La phrase qui ouvre et ferme La Haine (1995)."
+    },
+    {
+      "q": "Pas de bras, pas de chocolat !",
+      "author": "Omar Sy",
+      "others": [
+        "François Cluzet",
+        "Jamel Debbouze",
+        "Kev Adams",
+        "Fred Testot",
+        "Gad Elmaleh"
+      ],
+      "source": "Intouchables (2011)."
+    },
+    {
+      "q": "C'est une bonne situation, ça, scribe ?",
+      "author": "Alain Chabat",
+      "others": [
+        "Jamel Debbouze",
+        "Gérard Depardieu",
+        "Christian Clavier",
+        "Gérard Darmon",
+        "Édouard Baer"
+      ],
+      "source": "Jules César à Otis, Astérix et Obélix : Mission Cléopâtre (2002)."
+    }
+  ]
+}

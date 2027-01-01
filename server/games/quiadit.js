@@ -197,8 +197,9 @@ function onHostAction(room, io, socket, action) {
 }
 
 // ---------- Variante ⭐ Célébrités ----------
+const seen = require('../seenHistory'); // citations déjà posées (en base) : les moins récentes d'abord
 function startCelebre(room, io, config) {
-  const quotes = shuffle(loadQuotes(config.packNames));
+  const quotes = seen.freshFirst('citations', loadQuotes(config.packNames), q => q.q.toLowerCase());
   const nChoices = parseInt(config.choices, 10) === 4 ? 4 : 6;
   const gs = room.gameState = {
     variant: 'celebre',
@@ -227,6 +228,7 @@ function celebreNext(room, io) {
   if (gs.index >= gs.total) return finish(room, io);
   gs.phase = 'cvote';
   const q = gs.quotes[gs.index];
+  seen.mark('citations', [q.q.toLowerCase()]);
   const choices = shuffle([q.author, ...shuffle(q.others.slice()).slice(0, gs.nChoices - 1)]);
   const startAt = Date.now();
   gs.current = { ...q, choices, answers: {}, startAt, deadline: startAt + gs.answerMs };

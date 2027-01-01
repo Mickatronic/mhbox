@@ -199,6 +199,156 @@
       "q": "L'éléphant est le seul mammifère à avoir une trompe.",
       "correct": false,
       "explication": "Le tapir a lui aussi une petite trompe."
+    },
+    {
+      "q": "La chauve-souris est un oiseau.",
+      "correct": false,
+      "explication": "C'est un mammifère : elle allaite ses petits. C'est même le seul mammifère capable de vraiment voler."
+    },
+    {
+      "q": "Le hibou est le mâle de la chouette.",
+      "correct": false,
+      "explication": "Ce sont des espèces différentes : le hibou a des aigrettes (touffes de plumes), la chouette n'en a pas."
+    },
+    {
+      "q": "Le requin est un mammifère.",
+      "correct": false,
+      "explication": "C'est un poisson, au squelette de cartilage. Il respire avec des branchies."
+    },
+    {
+      "q": "Le lapin est un rongeur.",
+      "correct": false,
+      "explication": "Il appartient aux lagomorphes, avec le lièvre : il a deux paires d'incisives en haut, contre une chez les rongeurs."
+    },
+    {
+      "q": "Les insectes ont huit pattes.",
+      "correct": false,
+      "explication": "Ils en ont six. Huit pattes, c'est l'araignée, qui n'est pas un insecte."
+    },
+    {
+      "q": "La coccinelle a toujours sept points.",
+      "correct": false,
+      "explication": "Le nombre de points dépend de l'espèce : 2, 7, 22… certaines n'en ont aucun."
+    },
+    {
+      "q": "Le porc-épic peut lancer ses piquants.",
+      "correct": false,
+      "explication": "Il ne les projette pas : ils se détachent facilement et se plantent dans l'agresseur au contact."
+    },
+    {
+      "q": "Les taupes sont complètement aveugles.",
+      "correct": false,
+      "explication": "La taupe d'Europe a de tout petits yeux, cachés dans la fourrure, qui distinguent la lumière de l'obscurité."
+    },
+    {
+      "q": "Le tigre vit à l'état sauvage en Afrique.",
+      "correct": false,
+      "explication": "Le tigre vit en Asie (Inde, Russie, Asie du Sud-Est…). En Afrique, on trouve le lion et le léopard."
+    },
+    {
+      "q": "Le kangourou avance facilement à reculons.",
+      "correct": false,
+      "explication": "Sa grosse queue et la forme de ses pattes arrière l'en empêchent pratiquement."
+    },
+    {
+      "q": "Les loups hurlent à cause de la pleine lune.",
+      "correct": false,
+      "explication": "Le hurlement sert à communiquer avec la meute et à marquer le territoire, quelle que soit la phase de la Lune."
+    },
+    {
+      "q": "Le dauphin respire avec des branchies.",
+      "correct": false,
+      "explication": "C'est un mammifère : il respire avec des poumons et remonte à la surface par son évent."
+    },
+    {
+      "q": "L'escargot est un insecte.",
+      "correct": false,
+      "explication": "C'est un mollusque, comme la limace, la moule ou la pieuvre."
+    },
+    {
+      "q": "La pieuvre a dix bras.",
+      "correct": false,
+      "explication": "Elle en a huit. Ce sont le calmar et la seiche qui ont dix appendices (huit bras et deux tentacules)."
+    },
+    {
+      "q": "Le manchot sait voler.",
+      "correct": false,
+      "explication": "Ses ailes sont devenues des nageoires : il « vole » sous l'eau, mais pas dans les airs."
+    },
+    {
+      "q": "Chez le paon, c'est la femelle qui a la grande queue colorée.",
+      "correct": false,
+      "explication": "C'est le mâle qui fait la roue pour séduire ; la femelle, la paonne, est brune et discrète."
+    },
+    {
+      "q": "Les serpents sont visqueux au toucher.",
+      "correct": false,
+      "explication": "Leur peau est couverte d'écailles sèches, souvent douces au toucher."
+    },
+    {
+      "q": "Une mouche domestique vit environ un an.",
+      "correct": false,
+      "explication": "Elle vit en général de deux à quatre semaines."
+    },
+    {
+      "q": "Le crocodile et l'alligator sont le même animal.",
+      "correct": false,
+      "explication": "Ce sont deux familles différentes : l'alligator a un museau plus large et arrondi, et ses dents du bas sont cachées bouche fermée."
+    },
+    {
+      "q": "Le hérisson est un rongeur.",
+      "correct": false,
+      "explication": "Il mange surtout des insectes, des vers et des limaces ; il est classé avec les taupes et les musaraignes."
+    },
+    {
+      "q": "Le gorille est le plus grand des primates actuels.",
+      "correct": true,
+      "explication": "Un gorille mâle peut dépasser 150 kg."
+    },
+    {
+      "q": "La girafe a une langue de couleur sombre, presque bleu-noir.",
+      "correct": true,
+      "explication": "Sa langue, longue d'environ 45 cm, est foncée : on pense que cela la protège des coups de soleil."
+    },
+    {
+      "q": "Les incisives des rongeurs poussent toute leur vie.",
+      "correct": true,
+      "explication": "Elles s'usent en rongeant : c'est pour cela qu'un rongeur doit ronger en permanence."
+    },
+    {
+      "q": "Le cheval peut dormir debout.",
+      "correct": true,
+      "explication": "Un système de « verrouillage » de ses pattes lui permet de somnoler debout ; pour le sommeil profond, il se couche."
+    },
+    {
+      "q": "La baleine à bosse chante.",
+      "correct": true,
+      "explication": "Les mâles produisent de longs chants qui peuvent durer des heures et porter très loin."
+    },
+    {
+      "q": "Le poulpe peut changer de couleur en une fraction de seconde.",
+      "correct": true,
+      "explication": "Sa peau contient des cellules pigmentées (chromatophores) qu'il contrôle avec ses muscles."
+    },
+    {
+      "q": "L'abeille a cinq yeux.",
+      "correct": true,
+      "explication": "Deux gros yeux composés sur les côtés et trois petits yeux simples (ocelles) sur le dessus de la tête."
+    },
+    {
+      "q": "Le manchot empereur est la plus grande espèce de manchot.",
+      "correct": true,
+      "explication": "Il mesure environ 1,10 m et peut peser plus de 30 kg."
+    },
+    {
+      "q": "La plupart des escargots terrestres sont hermaphrodites.",
+      "correct": true,
+      "explication": "Chaque escargot est à la fois mâle et femelle ; il faut quand même deux escargots pour se reproduire."
+    },
+    {
+      "q": "Le saumon remonte les rivières pour se reproduire.",
+      "correct": true,
+      "explication": "Après des années en mer, il revient pondre dans la rivière où il est né."
     }
   ]
 }

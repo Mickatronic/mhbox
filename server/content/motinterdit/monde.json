@@ -1,0 +1,359 @@
+{
+ "name": "Monde et nature",
+ "icon": "🌍",
+ "tags": [
+  "classique"
+ ],
+ "cards": [
+  {
+   "word": "Volcan",
+   "forbidden": [
+    "lave",
+    "éruption",
+    "cratère",
+    "Etna",
+    "montagne"
+   ]
+  },
+  {
+   "word": "Désert",
+   "forbidden": [
+    "sable",
+    "chaud",
+    "Sahara",
+    "dune",
+    "chameau"
+   ]
+  },
+  {
+   "word": "Arc-en-ciel",
+   "forbidden": [
+    "couleurs",
+    "pluie",
+    "soleil",
+    "ciel",
+    "sept"
+   ]
+  },
+  {
+   "word": "Orage",
+   "forbidden": [
+    "éclair",
+    "tonnerre",
+    "pluie",
+    "nuage",
+    "foudre"
+   ]
+  },
+  {
+   "word": "Pingouin",
+   "forbidden": [
+    "banquise",
+    "oiseau",
+    "noir",
+    "blanc",
+    "froid"
+   ]
+  },
+  {
+   "word": "Girafe",
+   "forbidden": [
+    "cou",
+    "long",
+    "Afrique",
+    "tacheté",
+    "grand"
+   ]
+  },
+  {
+   "word": "Éléphant",
+   "forbidden": [
+    "trompe",
+    "défenses",
+    "gros",
+    "Afrique",
+    "ivoire"
+   ]
+  },
+  {
+   "word": "Requin",
+   "forbidden": [
+    "dents",
+    "mer",
+    "poisson",
+    "dangereux",
+    "aileron"
+   ]
+  },
+  {
+   "word": "Abeille",
+   "forbidden": [
+    "miel",
+    "piquer",
+    "ruche",
+    "insecte",
+    "fleur"
+   ]
+  },
+  {
+   "word": "Papillon",
+   "forbidden": [
+    "ailes",
+    "chenille",
+    "voler",
+    "couleurs",
+    "insecte"
+   ]
+  },
+  {
+   "word": "Forêt",
+   "forbidden": [
+    "arbres",
+    "bois",
+    "feuilles",
+    "nature",
+    "champignons"
+   ]
+  },
+  {
+   "word": "Lune",
+   "forbidden": [
+    "nuit",
+    "ciel",
+    "pleine",
+    "croissant",
+    "astronaute"
+   ]
+  },
+  {
+   "word": "Soleil",
+   "forbidden": [
+    "chaud",
+    "lumière",
+    "étoile",
+    "jour",
+    "rayons"
+   ]
+  },
+  {
+   "word": "Neige",
+   "forbidden": [
+    "blanc",
+    "froid",
+    "hiver",
+    "flocon",
+    "ski"
+   ]
+  },
+  {
+   "word": "Cascade",
+   "forbidden": [
+    "eau",
+    "chute",
+    "rivière",
+    "tomber",
+    "Niagara"
+   ]
+  },
+  {
+   "word": "Île",
+   "forbidden": [
+    "mer",
+    "entourée",
+    "eau",
+    "plage",
+    "Robinson"
+   ]
+  },
+  {
+   "word": "Tempête",
+   "forbidden": [
+    "vent",
+    "orage",
+    "mer",
+    "violent",
+    "pluie"
+   ]
+  },
+  {
+   "word": "Fourmi",
+   "forbidden": [
+    "insecte",
+    "petite",
+    "colonie",
+    "travail",
+    "fourmilière"
+   ]
+  },
+  {
+   "word": "Chameau",
+   "forbidden": [
+    "bosses",
+    "désert",
+    "dromadaire",
+    "animal",
+    "Sahara"
+   ]
+  },
+  {
+   "word": "Kangourou",
+   "forbidden": [
+    "Australie",
+    "sauter",
+    "poche",
+    "marsupial",
+    "bébé"
+   ]
+  },
+  {
+   "word": "Tortue",
+   "forbidden": [
+    "carapace",
+    "lente",
+    "lièvre",
+    "mer",
+    "animal"
+   ]
+  },
+  {
+   "word": "Cactus",
+   "forbidden": [
+    "piquant",
+    "désert",
+    "plante",
+    "épines",
+    "sec"
+   ]
+  },
+  {
+   "word": "Champignon",
+   "forbidden": [
+    "forêt",
+    "cueillir",
+    "cèpe",
+    "vénéneux",
+    "automne"
+   ]
+  },
+  {
+   "word": "Arbre",
+   "forbidden": [
+    "tronc",
+    "feuilles",
+    "branches",
+    "racines",
+    "forêt"
+   ]
+  },
+  {
+   "word": "Glacier",
+   "forbidden": [
+    "glace",
+    "montagne",
+    "fondre",
+    "froid",
+    "neige"
+   ]
+  },
+  {
+   "word": "Tremblement de terre",
+   "forbidden": [
+    "secousse",
+    "sol",
+    "séisme",
+    "Richter",
+    "faille"
+   ]
+  },
+  {
+   "word": "Météorite",
+   "forbidden": [
+    "ciel",
+    "espace",
+    "tomber",
+    "caillou",
+    "étoile filante"
+   ]
+  },
+  {
+   "word": "Dinosaure",
+   "forbidden": [
+    "préhistoire",
+    "fossile",
+    "T-rex",
+    "disparu",
+    "Jurassic Park"
+   ]
+  },
+  {
+   "word": "Baleine",
+   "forbidden": [
+    "mer",
+    "énorme",
+    "mammifère",
+    "bleue",
+    "océan"
+   ]
+  },
+  {
+   "word": "Hibou",
+   "forbidden": [
+    "nuit",
+    "oiseau",
+    "chouette",
+    "yeux",
+    "hululer"
+   ]
+  },
+  {
+   "word": "Grenouille",
+   "forbidden": [
+    "sauter",
+    "mare",
+    "verte",
+    "têtard",
+    "crapaud"
+   ]
+  },
+  {
+   "word": "Coquelicot",
+   "forbidden": [
+    "fleur",
+    "rouge",
+    "champ",
+    "printemps",
+    "pétale"
+   ]
+  },
+  {
+   "word": "Automne",
+   "forbidden": [
+    "feuilles",
+    "saison",
+    "septembre",
+    "tomber",
+    "rentrée"
+   ]
+  },
+  {
+   "word": "Marée",
+   "forbidden": [
+    "mer",
+    "basse",
+    "haute",
+    "Lune",
+    "océan"
+   ]
+  },
+  {
+   "word": "Aurore boréale",
+   "forbidden": [
+    "ciel",
+    "lumière",
+    "nord",
+    "Norvège",
+    "vert"
+   ]
+  }
+ ]
+}

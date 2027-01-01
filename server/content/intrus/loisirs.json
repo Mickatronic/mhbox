@@ -1,0 +1,89 @@
+{
+ "name": "Sorties et loisirs",
+ "icon": "🎡",
+ "tags": [
+  "lieux"
+ ],
+ "places": [
+  {
+   "name": "Un cinéma",
+   "icon": "🎬"
+  },
+  {
+   "name": "Un parc d'attractions",
+   "icon": "🎢"
+  },
+  {
+   "name": "Un stade de football",
+   "icon": "🏟️"
+  },
+  {
+   "name": "Un karaoké",
+   "icon": "🎤"
+  },
+  {
+   "name": "Un bowling",
+   "icon": "🎳"
+  },
+  {
+   "name": "Un musée",
+   "icon": "🖼️"
+  },
+  {
+   "name": "Un cirque",
+   "icon": "🎪"
+  },
+  {
+   "name": "Un zoo",
+   "icon": "🦁"
+  },
+  {
+   "name": "Un aquarium",
+   "icon": "🐠"
+  },
+  {
+   "name": "Un théâtre",
+   "icon": "🎭"
+  },
+  {
+   "name": "Un concert de rock",
+   "icon": "🎸"
+  },
+  {
+   "name": "Une boîte de nuit",
+   "icon": "💃"
+  },
+  {
+   "name": "Un bar à vin",
+   "icon": "🍷"
+  },
+  {
+   "name": "Un casino",
+   "icon": "🎰"
+  },
+  {
+   "name": "Une station de ski",
+   "icon": "⛷️"
+  },
+  {
+   "name": "Un camping",
+   "icon": "🏕️"
+  },
+  {
+   "name": "Une plage bondée",
+   "icon": "🏖️"
+  },
+  {
+   "name": "Un spa",
+   "icon": "🧖"
+  },
+  {
+   "name": "Une fête d'anniversaire",
+   "icon": "🎂"
+  },
+  {
+   "name": "Un mariage",
+   "icon": "💒"
+  }
+ ]
+}

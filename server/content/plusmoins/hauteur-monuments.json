@@ -1,0 +1,119 @@
+{
+ "name": "Hauteur des monuments",
+ "icon": "🏙️",
+ "tags": [
+  "monuments"
+ ],
+ "question": "Lequel est le plus haut ?",
+ "unit": "m",
+ "more": true,
+ "kind": "number",
+ "minRatio": 1.12,
+ "items": [
+  {
+   "name": "Burj Khalifa (Dubaï)",
+   "value": 828
+  },
+  {
+   "name": "la tour de Shanghai",
+   "value": 632
+  },
+  {
+   "name": "Tokyo Skytree",
+   "value": 634
+  },
+  {
+   "name": "One World Trade Center (New York)",
+   "value": 541
+  },
+  {
+   "name": "Taipei 101",
+   "value": 508
+  },
+  {
+   "name": "les tours Petronas (Kuala Lumpur)",
+   "value": 452
+  },
+  {
+   "name": "la tour CN (Toronto)",
+   "value": 553
+  },
+  {
+   "name": "l'Empire State Building",
+   "value": 381,
+   "note": "hauteur du toit"
+  },
+  {
+   "name": "la tour Eiffel",
+   "value": 330,
+   "note": "avec ses antennes"
+  },
+  {
+   "name": "le viaduc de Millau (plus haute pile)",
+   "value": 343
+  },
+  {
+   "name": "la tour Montparnasse",
+   "value": 210
+  },
+  {
+   "name": "la Statue de l'Unité (Inde)",
+   "value": 182
+  },
+  {
+   "name": "le Space Needle (Seattle)",
+   "value": 184
+  },
+  {
+   "name": "la cathédrale de Cologne",
+   "value": 157
+  },
+  {
+   "name": "la pyramide de Khéops",
+   "value": 139,
+   "note": "hauteur actuelle"
+  },
+  {
+   "name": "l'Atomium (Bruxelles)",
+   "value": 102
+  },
+  {
+   "name": "Big Ben (tour Elizabeth)",
+   "value": 96
+  },
+  {
+   "name": "la statue de la Liberté",
+   "value": 93,
+   "note": "socle compris"
+  },
+  {
+   "name": "Tower Bridge (Londres)",
+   "value": 65
+  },
+  {
+   "name": "la tour de Pise",
+   "value": 56
+  },
+  {
+   "name": "l'Arc de triomphe",
+   "value": 50
+  },
+  {
+   "name": "le Colisée",
+   "value": 48
+  },
+  {
+   "name": "le Christ Rédempteur",
+   "value": 38,
+   "note": "socle compris"
+  },
+  {
+   "name": "le pont du Gard",
+   "value": 49
+  },
+  {
+   "name": "les piliers du Golden Gate Bridge",
+   "value": 227
+  }
+ ]
+}

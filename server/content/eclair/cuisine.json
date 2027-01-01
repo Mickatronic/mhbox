@@ -164,6 +164,156 @@
       "q": "Les noix de cajou poussent au bout d'un fruit.",
       "correct": true,
       "explication": "Chaque noix pend sous un faux fruit charnu, la pomme de cajou."
+    },
+    {
+      "q": "La pomme de terre est une racine.",
+      "correct": false,
+      "explication": "C'est un tubercule : une partie renflée de la tige souterraine, qui porte des « yeux » (bourgeons)."
+    },
+    {
+      "q": "Le riz pousse sur des arbres.",
+      "correct": false,
+      "explication": "C'est une céréale : une plante herbacée, souvent cultivée dans des rizières inondées."
+    },
+    {
+      "q": "L'ananas pousse sur un arbre.",
+      "correct": false,
+      "explication": "Il pousse au centre d'une plante basse, au ras du sol, un seul fruit par plant."
+    },
+    {
+      "q": "Les cacahuètes poussent sur des arbres.",
+      "correct": false,
+      "explication": "Les gousses de l'arachide s'enfoncent dans la terre et mûrissent sous le sol."
+    },
+    {
+      "q": "Le chocolat noir contient normalement du lait.",
+      "correct": false,
+      "explication": "Sa recette de base est faite de cacao et de sucre, sans lait."
+    },
+    {
+      "q": "La sauce béarnaise a été inventée dans le Béarn.",
+      "correct": false,
+      "explication": "Elle a été créée vers 1836 près de Paris, à Saint-Germain-en-Laye, et nommée en hommage à Henri IV, le Béarnais."
+    },
+    {
+      "q": "Le café pousse surtout en Europe.",
+      "correct": false,
+      "explication": "Le caféier pousse dans les régions tropicales : Brésil, Vietnam, Colombie, Éthiopie…"
+    },
+    {
+      "q": "Le beurre est fabriqué à partir d'huile.",
+      "correct": false,
+      "explication": "Il est fabriqué en barattant de la crème de lait."
+    },
+    {
+      "q": "Le vinaigre est fabriqué à partir d'eau salée.",
+      "correct": false,
+      "explication": "Il vient de la fermentation d'un liquide alcoolisé (vin, cidre…) par des bactéries."
+    },
+    {
+      "q": "Les pâtes fraîches sont toujours fabriquées sans œufs.",
+      "correct": false,
+      "explication": "Beaucoup de pâtes fraîches, comme les tagliatelles, sont faites avec des œufs."
+    },
+    {
+      "q": "Le camembert est fabriqué avec du lait de brebis.",
+      "correct": false,
+      "explication": "Le camembert de Normandie est fabriqué au lait de vache."
+    },
+    {
+      "q": "La mozzarella est un fromage d'origine française.",
+      "correct": false,
+      "explication": "C'est un fromage italien, traditionnellement au lait de bufflonne dans la région de Naples."
+    },
+    {
+      "q": "Le sucre roux est beaucoup moins calorique que le sucre blanc.",
+      "correct": false,
+      "explication": "Leur apport en calories est pratiquement le même."
+    },
+    {
+      "q": "Saler l'eau la fait bouillir beaucoup plus vite.",
+      "correct": false,
+      "explication": "Le sel augmente même très légèrement la température d'ébullition ; il sert surtout à donner du goût."
+    },
+    {
+      "q": "Tout l'alcool s'évapore quand on cuisine avec du vin.",
+      "correct": false,
+      "explication": "Une partie reste : après 30 minutes de mijotage, il en reste encore une part notable."
+    },
+    {
+      "q": "Le piquant du piment se concentre surtout dans les graines.",
+      "correct": false,
+      "explication": "La capsaïcine est surtout dans les membranes blanches qui tiennent les graines."
+    },
+    {
+      "q": "Le chou-fleur est un fruit.",
+      "correct": false,
+      "explication": "C'est un légume : on mange ses boutons floraux."
+    },
+    {
+      "q": "La fondue savoyarde se prépare avec du fromage de chèvre.",
+      "correct": false,
+      "explication": "Elle se fait avec des fromages au lait de vache : beaufort, comté, emmental…"
+    },
+    {
+      "q": "Le lait de vache est naturellement sans lactose.",
+      "correct": false,
+      "explication": "Le lactose est justement le sucre naturel du lait."
+    },
+    {
+      "q": "Le caviar, ce sont des œufs de saumon.",
+      "correct": false,
+      "explication": "Le vrai caviar vient de l'esturgeon. Les œufs de saumon sont orange et vendus sous un autre nom."
+    },
+    {
+      "q": "Le roquefort est affiné dans des caves naturelles.",
+      "correct": true,
+      "explication": "Il mûrit dans les caves du mont Combalou, à Roquefort-sur-Soulzon, dans l'Aveyron."
+    },
+    {
+      "q": "Le parmesan (parmigiano reggiano) est affiné au moins 12 mois.",
+      "correct": true,
+      "explication": "C'est le minimum imposé par son appellation ; beaucoup sont affinés 24 mois ou plus."
+    },
+    {
+      "q": "La pomme de terre est de la même famille que la tomate.",
+      "correct": true,
+      "explication": "Toutes deux sont des solanacées, comme l'aubergine et le poivron."
+    },
+    {
+      "q": "Le houmous est préparé à base de pois chiches.",
+      "correct": true,
+      "explication": "Écrasés avec de la crème de sésame (tahiné), du citron et de l'ail."
+    },
+    {
+      "q": "Le riz est l'aliment de base de plus de la moitié de l'humanité.",
+      "correct": true,
+      "explication": "Il est essentiel en Asie, mais aussi dans une grande partie de l'Afrique et de l'Amérique latine."
+    },
+    {
+      "q": "La fève de cacao est très amère avant d'être transformée.",
+      "correct": true,
+      "explication": "La fermentation, le séchage et la torréfaction développent le goût du chocolat."
+    },
+    {
+      "q": "La framboise est faite de nombreux petits fruits soudés.",
+      "correct": true,
+      "explication": "Chaque petite boule est une drupéole, avec sa propre graine."
+    },
+    {
+      "q": "Le cassoulet contient des haricots blancs.",
+      "correct": true,
+      "explication": "Avec de la viande (confit, saucisse, porc) : c'est un plat du Sud-Ouest."
+    },
+    {
+      "q": "Le piment d'Espelette bénéficie d'une appellation d'origine.",
+      "correct": true,
+      "explication": "Il est protégé par une AOC depuis 2000, puis une AOP européenne."
+    },
+    {
+      "q": "Le sarrasin, ou blé noir, n'est pas de la même famille que le blé.",
+      "correct": true,
+      "explication": "Il est cousin de l'oseille et de la rhubarbe, et ne contient pas de gluten."
     }
   ]
 }

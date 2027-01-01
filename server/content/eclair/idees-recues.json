@@ -1,0 +1,169 @@
+{
+  "name": "Idées reçues",
+  "icon": "🧐",
+  "tags": [
+    "tout public"
+  ],
+  "statements": [
+    {
+      "q": "L'alcool réchauffe le corps quand il fait froid.",
+      "correct": false,
+      "explication": "Il donne une sensation de chaleur mais dilate les vaisseaux de la peau : le corps perd en réalité plus de chaleur."
+    },
+    {
+      "q": "Il faut obligatoirement boire 2 litres d'eau pure par jour.",
+      "correct": false,
+      "explication": "Les besoins varient selon les personnes, et une partie de l'eau vient des aliments et des autres boissons."
+    },
+    {
+      "q": "Manger du chocolat donne des boutons.",
+      "correct": false,
+      "explication": "Aucune étude solide ne montre que le chocolat provoque l'acné."
+    },
+    {
+      "q": "On attrape un rhume parce qu'on a eu froid.",
+      "correct": false,
+      "explication": "Le rhume est causé par des virus ; on l'attrape plus en hiver car on vit davantage enfermés, les uns près des autres."
+    },
+    {
+      "q": "Les antibiotiques soignent la grippe.",
+      "correct": false,
+      "explication": "La grippe est due à un virus ; les antibiotiques n'agissent que contre les bactéries."
+    },
+    {
+      "q": "Prendre de la vitamine C empêche d'attraper un rhume.",
+      "correct": false,
+      "explication": "Les études montrent qu'elle ne prévient pas le rhume dans la population générale."
+    },
+    {
+      "q": "Réveiller un somnambule peut le tuer.",
+      "correct": false,
+      "explication": "Il peut être désorienté, mais ce n'est pas dangereux. Le plus sûr est de le raccompagner doucement au lit."
+    },
+    {
+      "q": "Le Nouvel An chinois tombe chaque année le 1er janvier.",
+      "correct": false,
+      "explication": "Il suit le calendrier lunaire et tombe entre le 21 janvier et le 20 février."
+    },
+    {
+      "q": "Thomas Edison a inventé l'électricité.",
+      "correct": false,
+      "explication": "L'électricité est un phénomène naturel. Edison a surtout perfectionné l'ampoule et développé la distribution électrique."
+    },
+    {
+      "q": "Les gauchers vivent beaucoup moins longtemps que les droitiers.",
+      "correct": false,
+      "explication": "Cette idée venait d'une étude mal interprétée des années 1990 ; elle n'a pas été confirmée."
+    },
+    {
+      "q": "Des ongles cassants sont forcément dus à un manque de calcium.",
+      "correct": false,
+      "explication": "Ils sont le plus souvent dus à l'eau, aux produits ménagers ou au froid."
+    },
+    {
+      "q": "Un nouveau-né voit aussi bien qu'un adulte.",
+      "correct": false,
+      "explication": "Sa vision est floue au début ; elle se développe pendant les premiers mois."
+    },
+    {
+      "q": "Plus des lunettes de soleil sont foncées, mieux elles protègent des UV.",
+      "correct": false,
+      "explication": "La protection UV dépend du filtre, pas de la teinte : des verres foncés sans filtre sont même dangereux."
+    },
+    {
+      "q": "Plus un vin est vieux, meilleur il est.",
+      "correct": false,
+      "explication": "La plupart des vins sont faits pour être bus jeunes ; seuls certains gagnent à vieillir."
+    },
+    {
+      "q": "Les femmes ont une côte de plus que les hommes.",
+      "correct": false,
+      "explication": "Hommes et femmes ont le même nombre de côtes : 12 paires."
+    },
+    {
+      "q": "Une plaie guérit plus vite si on la laisse à l'air libre.",
+      "correct": false,
+      "explication": "Une plaie propre et protégée par un pansement, dans un milieu un peu humide, cicatrise mieux."
+    },
+    {
+      "q": "Les chiens voient en noir et blanc.",
+      "correct": false,
+      "explication": "Ils voient des couleurs, surtout le bleu et le jaune, mais distinguent mal le rouge et le vert."
+    },
+    {
+      "q": "Un chat ne ronronne que lorsqu'il est content.",
+      "correct": false,
+      "explication": "Il ronronne aussi quand il est stressé, malade ou blessé : le ronronnement semble l'apaiser."
+    },
+    {
+      "q": "Uriner sur une piqûre de méduse soulage la douleur.",
+      "correct": false,
+      "explication": "Ça ne marche pas et ça peut même aggraver la douleur. On rince plutôt à l'eau de mer."
+    },
+    {
+      "q": "Il faut exactement 21 jours pour prendre une nouvelle habitude.",
+      "correct": false,
+      "explication": "Une étude a trouvé en moyenne 66 jours, avec de très grandes différences selon les personnes et les habitudes."
+    },
+    {
+      "q": "Tous les vaccins contiennent un virus vivant.",
+      "correct": false,
+      "explication": "Beaucoup contiennent un virus inactivé, un morceau de microbe ou une toxine neutralisée."
+    },
+    {
+      "q": "Les moustiques sont surtout attirés par la lumière.",
+      "correct": false,
+      "explication": "Ils repèrent surtout le gaz carbonique que l'on expire, la chaleur et l'odeur de la peau."
+    },
+    {
+      "q": "La musculation transforme la graisse en muscle.",
+      "correct": false,
+      "explication": "Ce sont deux tissus différents : on peut perdre de la graisse et gagner du muscle, mais l'un ne devient pas l'autre."
+    },
+    {
+      "q": "Arracher un cheveu blanc en fait repousser plusieurs.",
+      "correct": false,
+      "explication": "Un follicule ne produit qu'un cheveu : il en repoussera un seul, blanc lui aussi."
+    },
+    {
+      "q": "S'étirer avant le sport évite les courbatures.",
+      "correct": false,
+      "explication": "Les études montrent que les étirements n'empêchent pas les courbatures."
+    },
+    {
+      "q": "L'œil humain ne distingue que quelques centaines de couleurs.",
+      "correct": false,
+      "explication": "On estime qu'il peut distinguer environ un million de nuances."
+    },
+    {
+      "q": "On ne peut pas attraper la grippe à cause du vaccin injectable.",
+      "correct": true,
+      "explication": "Il contient des virus inactivés ou des fragments de virus, incapables de provoquer la maladie."
+    },
+    {
+      "q": "Se laver les mains au savon élimine une grande partie des microbes.",
+      "correct": true,
+      "explication": "Le savon décolle les microbes de la peau ; le rinçage les emporte."
+    },
+    {
+      "q": "La chair du saumon sauvage est rose à cause de ce qu'il mange.",
+      "correct": true,
+      "explication": "Elle doit sa couleur à un pigment, l'astaxanthine, présent dans les petits crustacés qu'il mange."
+    },
+    {
+      "q": "Un chat peut ronronner en inspirant comme en expirant.",
+      "correct": true,
+      "explication": "C'est pour cela que son ronronnement semble continu."
+    },
+    {
+      "q": "Le hoquet vient d'une contraction involontaire du diaphragme.",
+      "correct": true,
+      "explication": "Le « hic » est le bruit des cordes vocales qui se ferment brusquement juste après."
+    },
+    {
+      "q": "La « règle des 5 secondes » ne protège pas un aliment tombé par terre.",
+      "correct": true,
+      "explication": "Les bactéries peuvent passer sur l'aliment en moins d'une seconde."
+    }
+  ]
+}

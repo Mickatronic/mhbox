@@ -1,0 +1,321 @@
+{
+  "name": "Histoire & politique",
+  "icon": "🏛️",
+  "tags": [
+    "histoire"
+  ],
+  "quotes": [
+    {
+      "q": "Alea jacta est. (Le sort en est jeté.)",
+      "author": "Jules César",
+      "others": [
+        "Cicéron",
+        "Pompée",
+        "Brutus",
+        "Marc Antoine",
+        "Auguste"
+      ],
+      "source": "En franchissant le Rubicon en 49 av. J.-C., selon l'historien Suétone."
+    },
+    {
+      "q": "Toi aussi, mon fils !",
+      "author": "Jules César",
+      "others": [
+        "Napoléon Bonaparte",
+        "Henri IV",
+        "Louis XVI",
+        "Néron",
+        "Charlemagne"
+      ],
+      "source": "À Brutus, pendant son assassinat, selon Suétone."
+    },
+    {
+      "q": "Du pain et des jeux.",
+      "author": "Juvénal",
+      "others": [
+        "Cicéron",
+        "Sénèque",
+        "Virgile",
+        "Ovide",
+        "Horace"
+      ],
+      "source": "« Panem et circenses », poète latin qui dénonçait ce qui suffisait à contenter le peuple."
+    },
+    {
+      "q": "Il faut détruire Carthage.",
+      "author": "Caton l'Ancien",
+      "others": [
+        "Jules César",
+        "Hannibal",
+        "Scipion l'Africain",
+        "Cicéron",
+        "Auguste"
+      ],
+      "source": "Sénateur romain qui finissait ses discours par cette phrase."
+    },
+    {
+      "q": "Ce n'est pas une révolte, Sire, c'est une révolution.",
+      "author": "Le duc de La Rochefoucauld-Liancourt",
+      "others": [
+        "Mirabeau",
+        "Danton",
+        "Robespierre",
+        "La Fayette",
+        "Talleyrand"
+      ],
+      "source": "À Louis XVI, au soir du 14 juillet 1789."
+    },
+    {
+      "q": "De l'audace, encore de l'audace, toujours de l'audace !",
+      "author": "Georges Danton",
+      "others": [
+        "Robespierre",
+        "Marat",
+        "Napoléon Bonaparte",
+        "Mirabeau",
+        "Saint-Just"
+      ],
+      "source": "Discours à l'Assemblée, 1792, face à l'invasion."
+    },
+    {
+      "q": "Ô Liberté, que de crimes on commet en ton nom !",
+      "author": "Madame Roland",
+      "others": [
+        "Olympe de Gouges",
+        "Charlotte Corday",
+        "Marie-Antoinette",
+        "Madame de Staël",
+        "Joséphine de Beauharnais"
+      ],
+      "source": "Devant la guillotine, en 1793."
+    },
+    {
+      "q": "La femme a le droit de monter sur l'échafaud ; elle doit avoir également celui de monter à la tribune.",
+      "author": "Olympe de Gouges",
+      "others": [
+        "Madame Roland",
+        "George Sand",
+        "Louise Michel",
+        "Simone de Beauvoir",
+        "Hubertine Auclert"
+      ],
+      "source": "Déclaration des droits de la femme et de la citoyenne (1791)."
+    },
+    {
+      "q": "Soldats, du haut de ces pyramides, quarante siècles vous contemplent.",
+      "author": "Napoléon Bonaparte",
+      "others": [
+        "Jules César",
+        "Alexandre le Grand",
+        "Louis XIV",
+        "Le général Kléber",
+        "Charlemagne"
+      ],
+      "source": "Avant la bataille des Pyramides, en Égypte, 1798."
+    },
+    {
+      "q": "Du sublime au ridicule, il n'y a qu'un pas.",
+      "author": "Napoléon Bonaparte",
+      "others": [
+        "Talleyrand",
+        "Voltaire",
+        "Victor Hugo",
+        "Louis XVIII",
+        "Chateaubriand"
+      ],
+      "source": "Après la retraite de Russie, en 1812."
+    },
+    {
+      "q": "Une maison divisée contre elle-même ne peut tenir debout.",
+      "author": "Abraham Lincoln",
+      "others": [
+        "George Washington",
+        "Thomas Jefferson",
+        "Martin Luther King",
+        "John F. Kennedy",
+        "Benjamin Franklin"
+      ],
+      "source": "Discours de 1858, sur la division du pays à propos de l'esclavage."
+    },
+    {
+      "q": "Parle doucement et porte un gros bâton.",
+      "author": "Theodore Roosevelt",
+      "others": [
+        "Franklin D. Roosevelt",
+        "Abraham Lincoln",
+        "Ronald Reagan",
+        "Winston Churchill",
+        "John F. Kennedy"
+      ],
+      "source": "Sa devise en politique étrangère, citée en 1901."
+    },
+    {
+      "q": "La vérité est en marche, et rien ne l'arrêtera.",
+      "author": "Émile Zola",
+      "others": [
+        "Victor Hugo",
+        "Jean Jaurès",
+        "Georges Clemenceau",
+        "Alfred Dreyfus",
+        "Anatole France"
+      ],
+      "source": "Article dans Le Figaro sur l'affaire Dreyfus, 1897."
+    },
+    {
+      "q": "Il est plus facile de faire la guerre que la paix.",
+      "author": "Georges Clemenceau",
+      "others": [
+        "Charles de Gaulle",
+        "Jean Jaurès",
+        "Aristide Briand",
+        "Raymond Poincaré",
+        "Winston Churchill"
+      ],
+      "source": "Discours de Verdun, 1919."
+    },
+    {
+      "q": "Nous nous battrons sur les plages, […] nous ne nous rendrons jamais.",
+      "author": "Winston Churchill",
+      "others": [
+        "Charles de Gaulle",
+        "Franklin D. Roosevelt",
+        "Dwight Eisenhower",
+        "Neville Chamberlain",
+        "Georges Clemenceau"
+      ],
+      "source": "Discours à la Chambre des communes, juin 1940."
+    },
+    {
+      "q": "Jamais, dans l'histoire des conflits, un si grand nombre d'hommes n'a dû autant à un si petit nombre.",
+      "author": "Winston Churchill",
+      "others": [
+        "Charles de Gaulle",
+        "Franklin D. Roosevelt",
+        "Bernard Montgomery",
+        "George VI",
+        "Dwight Eisenhower"
+      ],
+      "source": "Hommage aux pilotes de la bataille d'Angleterre, août 1940."
+    },
+    {
+      "q": "Paris ! Paris outragé ! Paris brisé ! Paris martyrisé ! mais Paris libéré !",
+      "author": "Charles de Gaulle",
+      "others": [
+        "Philippe Leclerc",
+        "Jean Moulin",
+        "Georges Bidault",
+        "Winston Churchill",
+        "André Malraux"
+      ],
+      "source": "Discours de l'Hôtel de Ville, 25 août 1944."
+    },
+    {
+      "q": "Vive le Québec libre !",
+      "author": "Charles de Gaulle",
+      "others": [
+        "François Mitterrand",
+        "Georges Pompidou",
+        "Jacques Chirac",
+        "René Lévesque",
+        "Pierre Elliott Trudeau"
+      ],
+      "source": "Depuis le balcon de l'hôtel de ville de Montréal, 1967."
+    },
+    {
+      "q": "Entre ici, Jean Moulin, avec ton terrible cortège.",
+      "author": "André Malraux",
+      "others": [
+        "Charles de Gaulle",
+        "Albert Camus",
+        "Louis Aragon",
+        "François Mitterrand",
+        "Jean-Paul Sartre"
+      ],
+      "source": "Transfert des cendres de Jean Moulin au Panthéon, 1964."
+    },
+    {
+      "q": "Ich bin ein Berliner. (Je suis un Berlinois.)",
+      "author": "John F. Kennedy",
+      "others": [
+        "Ronald Reagan",
+        "Willy Brandt",
+        "Richard Nixon",
+        "Konrad Adenauer",
+        "Charles de Gaulle"
+      ],
+      "source": "Discours à Berlin-Ouest, juin 1963."
+    },
+    {
+      "q": "Monsieur Gorbatchev, abattez ce mur !",
+      "author": "Ronald Reagan",
+      "others": [
+        "John F. Kennedy",
+        "George H. W. Bush",
+        "Margaret Thatcher",
+        "Helmut Kohl",
+        "Bill Clinton"
+      ],
+      "source": "Discours devant la porte de Brandebourg, Berlin, 1987."
+    },
+    {
+      "q": "La dame ne fait pas demi-tour.",
+      "author": "Margaret Thatcher",
+      "others": [
+        "Theresa May",
+        "Angela Merkel",
+        "Élisabeth II",
+        "Golda Meir",
+        "Indira Gandhi"
+      ],
+      "source": "« The lady's not for turning », congrès de son parti, 1980."
+    },
+    {
+      "q": "Aucune femme ne recourt de gaieté de cœur à l'avortement.",
+      "author": "Simone Veil",
+      "others": [
+        "Gisèle Halimi",
+        "Simone de Beauvoir",
+        "Françoise Giroud",
+        "Édith Cresson",
+        "Élisabeth Badinter"
+      ],
+      "source": "Discours à l'Assemblée nationale, 26 novembre 1974."
+    },
+    {
+      "q": "Vous n'avez pas, monsieur Mitterrand, le monopole du cœur.",
+      "author": "Valéry Giscard d'Estaing",
+      "others": [
+        "Jacques Chirac",
+        "Georges Pompidou",
+        "Raymond Barre",
+        "Charles de Gaulle",
+        "Michel Rocard"
+      ],
+      "source": "Débat télévisé de l'élection présidentielle de 1974."
+    },
+    {
+      "q": "Mon adversaire, […] c'est le monde de la finance.",
+      "author": "François Hollande",
+      "others": [
+        "Nicolas Sarkozy",
+        "Jean-Luc Mélenchon",
+        "Lionel Jospin",
+        "François Mitterrand",
+        "Emmanuel Macron"
+      ],
+      "source": "Discours du Bourget, janvier 2012."
+    },
+    {
+      "q": "Le pouvoir arrête le pouvoir.",
+      "author": "Montesquieu",
+      "others": [
+        "Voltaire",
+        "Jean-Jacques Rousseau",
+        "Alexis de Tocqueville",
+        "Denis Diderot",
+        "John Locke"
+      ],
+      "source": "De l'esprit des lois (1748) : l'idée de la séparation des pouvoirs."
+    }
+  ]
+}

@@ -111,11 +111,41 @@ function hiddenCities(q) {
   return [...new Set(names)];
 }
 
+// --- Tirage : chaque paquet coché a sa part, et les lieux déjà joués reviennent en dernier ---
+const seen = require('../seenHistory'); // « paquet|lieu » déjà joués (en base, tous salons)
+const keyOf = (it) => `${it.pack}|${it.name}`;
+const freshFirst = (list) => seen.freshFirst('geo', list, keyOf);
+function byPack(items) {
+  const m = new Map();
+  items.forEach(it => { if (!m.has(it.pack)) m.set(it.pack, []); m.get(it.pack).push(it); });
+  for (const [k, v] of m) m.set(k, freshFirst(v));
+  return m;
+}
+// Mélange « à tour de rôle » : un lieu de chaque paquet (dans un ordre tiré au hasard à chaque tour),
+// pour qu'un gros paquet (ex. les pays) n'écrase pas les petits.
+function roundRobin(queues, total) {
+  const out = [];
+  while (out.length < total) {
+    const packs = shuffle([...queues.keys()].filter(k => queues.get(k).length));
+    if (!packs.length) break;
+    for (const k of packs) { if (out.length < total) out.push(queues.get(k).shift()); }
+  }
+  return out;
+}
+function markPlayed(it) { seen.mark('geo', [keyOf(it)]); }
+
 function start(room, io, config = {}) {
-  const items = shuffle(loadItems(config.packNames, config.difficulty || 'tous'));
+  const all = loadItems(config.packNames, config.difficulty || 'tous');
+  const queues = byPack(all);
+  const total = Math.min(all.length, clampInt(config.rounds, 3, 20, 8));
+  // Choix du thème : un joueur (à tour de rôle) choisit le paquet des prochaines questions
+  const themePick = config.themePick === true && queues.size > 1;
+  const items = themePick ? [] : roundRobin(queues, total);
   const gs = room.gameState = {
-    items,
-    total: Math.min(items.length, clampInt(config.rounds, 3, 20, 8)),
+    items, queues, themePick,
+    perTheme: clampInt(config.perTheme, 1, 5, 2),
+    pickMs: 20000, pickCount: 0, theme: null, themeLeft: 0, options: [], chooserId: null,
+    total,
     answerMs: clampInt(config.answerSeconds, 10, 90, 30) * 1000,
     revealMs: clampInt(config.revealSeconds, 5, 30, 12) * 1000,
     map: { borders: config.borders !== false, labels: !!config.labels, cities: !!config.cities },
@@ -128,17 +158,56 @@ function start(room, io, config = {}) {
   next(room, io);
 }
 
+// Phase « choix du thème » : le choisisseur voit jusqu'à 3 thèmes (paquets) qui ont encore des lieux
+function startPick(room, io) {
+  const gs = room.gameState;
+  const live = gs.playerIds.filter(id => room.connectedPlayerIds().includes(id));
+  const avail = [...gs.queues.keys()].filter(k => gs.queues.get(k).length && k !== gs.theme);
+  const pool = avail.length ? avail : [...gs.queues.keys()].filter(k => gs.queues.get(k).length);
+  if (!pool.length) return finish(room, io);
+  gs.options = shuffle(pool).slice(0, 3);
+  if (gs.options.length === 1 || !live.length) return chooseTheme(room, io, gs.options[0]);
+  gs.chooserId = live[gs.pickCount % live.length];
+  gs.pickCount++;
+  gs.phase = 'pick';
+  gs.deadline = Date.now() + gs.pickMs;
+  const info = (k) => { const it = gs.queues.get(k)[0]; return { name: k, icon: it ? it.icon : '🌍' }; };
+  room.activate(io, {
+    type: 'geo', phase: 'pick', index: gs.index + 2, total: gs.total, perTheme: gs.perTheme,
+    options: gs.options.map(info), chooserId: gs.chooserId, activeId: gs.chooserId, chooserName: nameOf(room, gs.chooserId),
+    deadline: gs.deadline, pickMs: gs.pickMs,
+  });
+  scheduleTimer(gs, gs.pickMs, () => chooseTheme(room, io, gs.options[Math.floor(Math.random() * gs.options.length)], true));
+}
+function chooseTheme(room, io, name, random = false) {
+  const gs = room.gameState;
+  if (!gs.queues.get(name) || !gs.queues.get(name).length) return;
+  clearTimer(gs);
+  gs.theme = name; gs.themeLeft = gs.perTheme; gs.randomPick = random;
+  askNext(room, io);
+}
+
 function next(room, io) {
   const gs = room.gameState;
   clearTimer(gs);
+  if (gs.index + 1 >= gs.total) { gs.index++; return finish(room, io); }
+  if (gs.themePick && (gs.themeLeft <= 0 || !gs.queues.get(gs.theme) || !gs.queues.get(gs.theme).length)) return startPick(room, io);
+  askNext(room, io);
+}
+
+function askNext(room, io) {
+  const gs = room.gameState;
   gs.index++;
   if (gs.index >= gs.total) return finish(room, io);
+  if (gs.themePick) { gs.items[gs.index] = gs.queues.get(gs.theme).shift(); gs.themeLeft--; }
   gs.phase = 'answer';
   const q = gs.items[gs.index];
+  markPlayed(q);
   gs.current = { ...q, answers: {}, startAt: Date.now(), deadline: Date.now() + gs.answerMs };
   room.activate(io, {
     type: 'geo', phase: 'answer', index: gs.index + 1, total: gs.total,
     name: q.name, ask: q.ask, prompt: q.prompt, kind: q.kind, hint: q.hintAt === 'question' ? q.hint : '', icon: q.icon, pack: q.pack, level: q.level,
+    chosenBy: gs.themePick && !gs.randomPick && gs.chooserId ? nameOf(room, gs.chooserId) : null,
     view: q.view, map: gs.map, hideCities: gs.map.cities ? hiddenCities(q) : [], hideLabels: q.kind === 'country',
     deadline: gs.current.deadline, answerMs: gs.answerMs, received: 0, expected: room.connectedPlayerIds().length,
   });
@@ -203,15 +272,17 @@ function onPlayerAction(room, io, playerId, action, payload = {}) {
   const gs = room.gameState;
   if (!gs || gs.phase === 'end') return;
   if (action === 'answer') answer(room, io, playerId, payload);
+  if (action === 'pickTheme' && gs.phase === 'pick' && playerId === gs.chooserId && gs.options.includes(payload.name)) chooseTheme(room, io, payload.name);
 }
 function onHostAction(room, io, socket, action) {
   const gs = room.gameState;
   if (!gs) return;
   if (action === 'skipPhase') {
+    if (gs.phase === 'pick') return chooseTheme(room, io, gs.options[Math.floor(Math.random() * gs.options.length)], true);
     if (gs.phase === 'answer') return resolve(room, io);
     if (gs.phase === 'reveal') return next(room, io);
   }
   if (action === 'finish') { clearTimer(gs); endMiniGame(room, io); }
 }
 
-module.exports = { start, onPlayerAction, onHostAction, loadItems, distanceKm, pointsFor, _world: world, _distanceToCountry: distanceToCountry };
+module.exports = { start, onPlayerAction, onHostAction, loadItems, byPack, roundRobin, distanceKm, pointsFor, _world: world, _distanceToCountry: distanceToCountry };

@@ -1,0 +1,159 @@
+{
+ "name": "Population des pays",
+ "icon": "👥",
+ "tags": [
+  "géographie"
+ ],
+ "question": "Lequel compte le plus d'habitants ?",
+ "unit": "millions d'habitants",
+ "more": true,
+ "kind": "number",
+ "note": "Estimations 2024, arrondies.",
+ "minRatio": 1.2,
+ "items": [
+  {
+   "name": "l'Inde",
+   "value": 1441
+  },
+  {
+   "name": "les États-Unis",
+   "value": 342
+  },
+  {
+   "name": "l'Indonésie",
+   "value": 281
+  },
+  {
+   "name": "le Pakistan",
+   "value": 251
+  },
+  {
+   "name": "le Nigeria",
+   "value": 229
+  },
+  {
+   "name": "le Brésil",
+   "value": 212
+  },
+  {
+   "name": "le Bangladesh",
+   "value": 174
+  },
+  {
+   "name": "la Russie",
+   "value": 144
+  },
+  {
+   "name": "le Mexique",
+   "value": 130
+  },
+  {
+   "name": "le Japon",
+   "value": 124
+  },
+  {
+   "name": "l'Égypte",
+   "value": 116
+  },
+  {
+   "name": "le Viêt Nam",
+   "value": 101
+  },
+  {
+   "name": "l'Iran",
+   "value": 91
+  },
+  {
+   "name": "la Turquie",
+   "value": 87
+  },
+  {
+   "name": "l'Allemagne",
+   "value": 84
+  },
+  {
+   "name": "la Thaïlande",
+   "value": 72
+  },
+  {
+   "name": "le Royaume-Uni",
+   "value": 69
+  },
+  {
+   "name": "la France",
+   "value": 68
+  },
+  {
+   "name": "l'Italie",
+   "value": 59
+  },
+  {
+   "name": "l'Afrique du Sud",
+   "value": 64
+  },
+  {
+   "name": "la Corée du Sud",
+   "value": 52
+  },
+  {
+   "name": "l'Espagne",
+   "value": 48
+  },
+  {
+   "name": "l'Argentine",
+   "value": 46
+  },
+  {
+   "name": "le Canada",
+   "value": 40
+  },
+  {
+   "name": "le Maroc",
+   "value": 38
+  },
+  {
+   "name": "l'Arabie saoudite",
+   "value": 33
+  },
+  {
+   "name": "l'Australie",
+   "value": 27
+  },
+  {
+   "name": "les Pays-Bas",
+   "value": 18
+  },
+  {
+   "name": "la Belgique",
+   "value": 11.8
+  },
+  {
+   "name": "la Suède",
+   "value": 10.6
+  },
+  {
+   "name": "la Suisse",
+   "value": 8.9
+  },
+  {
+   "name": "la Norvège",
+   "value": 5.5
+  },
+  {
+   "name": "l'Irlande",
+   "value": 5.2
+  },
+  {
+   "name": "l'Islande",
+   "value": 0.39
+  },
+  {
+   "name": "le Luxembourg",
+   "value": 0.67
+  },
+  {
+   "name": "Monaco",
+   "value": 0.039
+  }
+ ]
+}

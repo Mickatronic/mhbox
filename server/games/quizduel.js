@@ -3,6 +3,8 @@ const { endMiniGame } = require('../hub');
 const { clearTimer, scheduleTimer } = require('../timerUtil');
 const { withRanks } = require('../room');
 const scoring = require('../shared/scoring');
+const seen = require('../seenHistory'); // questions déjà posées (en base, toutes parties confondues)
+const seenKey = (theme, q) => `${theme.file}|${q.q}`;
 
 // Une question mal formée dans un paquet est ignorée (avec un avertissement) au lieu de bloquer la partie.
 function validQuestions(pack) {
@@ -167,7 +169,7 @@ function broadcastTeams(room, io) {
   const nextAt = autoNext(room, io, gs.teamsSeconds, () => { if (gs.phase === 'teams') startDraft(room, io); });
   room.activate(io, {
     type: 'quizduel', phase: 'teams', autoMode: gs.autoMode, nextAt, paused: gs.paused,
-    teams: gs.teams.map(t => ({ id: t.id, name: t.name, members: t.memberIds.map(id => room.players.get(id)?.name) }))
+    teams: gs.teams.map(t => ({ id: t.id, name: t.name, members: t.memberIds.map(id => room.players.get(id)?.name), memberIds: t.memberIds.slice() }))
   });
 }
 
@@ -187,7 +189,7 @@ function startDraft(room, io) {
   gs.pending = null;
   gs.deadline = Date.now() + gs.draftSeconds * 1000;
   room.activate(io, {
-    type: 'quizduel', phase: 'draft', themesPerPlayer: gs.themesPerPlayer,
+    type: 'quizduel', phase: 'draft', themesPerPlayer: gs.themesPerPlayer, totalMs: gs.draftSeconds * 1000,
     allThemes: gs.themes.map(t => t.name), icons: themeIcons(gs), deadline: gs.deadline,
     teamMode: gs.teamMode
   });
@@ -277,13 +279,14 @@ function startPickTurn(room, io) {
   const picker = pickerFor(room, gs);
   const payload = {
     type: 'quizduel', phase: 'pick', round: gs.round, totalRounds: gs.totalRounds,
-    pickerMethod: gs.pickerMethod, options: gs.proposedThemes, icons: themeIcons(gs), deadline: gs.deadline, teamMode: gs.teamMode
+    pickerMethod: gs.pickerMethod, totalMs: gs.pickSeconds * 1000, options: gs.proposedThemes, icons: themeIcons(gs), deadline: gs.deadline, teamMode: gs.teamMode
   };
   if (gs.teamMode) {
     gs.pickerTeamId = picker;
     const team = gs.teams.find(t => t.id === picker);
     payload.pickerTeamId = picker;
     payload.pickerTeamName = team?.name;
+    payload.pickerMemberIds = team ? team.memberIds.slice() : []; // le téléphone se reconnaît même s'il a raté l'écran des équipes
   } else {
     gs.pickerId = picker;
     payload.pickerId = picker;
@@ -311,14 +314,16 @@ function chooseTheme(room, io, themeName) {
   const fits = (i) => gs.level === 'mixte' || (gs.level === 'difficile') === (theme.questions[i].niveau === 'difficile');
   let pool = all.filter(i => fits(i) && !used.has(i));
   if (pool.length < N) { all.filter(fits).forEach(i => used.delete(i)); pool = all.filter(i => fits(i) && !used.has(i)); }
-  let chosenIdx = shuffle(pool).slice(0, N);
+  // d'abord les questions jamais posées (ou posées il y a le plus longtemps), dans un ordre aléatoire
+  const fresh = (list) => seen.freshFirst('quizduel', list, i => seenKey(theme, theme.questions[i]));
+  let chosenIdx = fresh(pool).slice(0, N);
   if (chosenIdx.length < N) {
     // Pas assez de questions de ce niveau dans le thème : on complète avec les autres.
     const rest = all.filter(i => !chosenIdx.includes(i));
-    const fresh = rest.filter(i => !used.has(i));
-    chosenIdx = chosenIdx.concat(shuffle(fresh.length >= N - chosenIdx.length ? fresh : rest).slice(0, N - chosenIdx.length));
+    chosenIdx = chosenIdx.concat(fresh(rest).slice(0, N - chosenIdx.length));
   }
   chosenIdx.forEach(i => used.add(i));
+  seen.mark('quizduel', chosenIdx.map(i => seenKey(theme, theme.questions[i])));
   gs.usedQuestions.set(themeName, used);
   gs.currentQuestions = chosenIdx.map(i => arrangeChoices(theme.questions[i]));
   gs.questionIndex = 0;
@@ -346,7 +351,7 @@ function startQuestion(room, io) {
     round: gs.round, totalRounds: gs.totalRounds, speedScoring: gs.speedScoring, autoMode: gs.autoMode,
     // question/choices : champs historiques (QCM) ; view : la question complète selon son type
     question: view.question, choices: view.choices || null, view, deadline: gs.deadline,
-    hard: q.niveau === 'difficile'
+    hard: q.niveau === 'difficile', totalMs: gs.questionSeconds * 1000
   });
   scheduleTimer(gs, gs.questionSeconds * 1000, () => revealQuestion(room, io));
 }

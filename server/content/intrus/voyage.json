@@ -1,0 +1,89 @@
+{
+ "name": "Voyages et transports",
+ "icon": "✈️",
+ "tags": [
+  "lieux"
+ ],
+ "places": [
+  {
+   "name": "Un avion long-courrier",
+   "icon": "✈️"
+  },
+  {
+   "name": "Un bateau de croisière",
+   "icon": "🛳️"
+  },
+  {
+   "name": "Un TGV",
+   "icon": "🚄"
+  },
+  {
+   "name": "Un aéroport",
+   "icon": "🛫"
+  },
+  {
+   "name": "Un hôtel de luxe",
+   "icon": "🏨"
+  },
+  {
+   "name": "Un taxi",
+   "icon": "🚕"
+  },
+  {
+   "name": "Un métro à l'heure de pointe",
+   "icon": "🚇"
+  },
+  {
+   "name": "Un bus scolaire",
+   "icon": "🚌"
+  },
+  {
+   "name": "Une station-service",
+   "icon": "⛽"
+  },
+  {
+   "name": "Un poste de douane",
+   "icon": "🛂"
+  },
+  {
+   "name": "Un château fort",
+   "icon": "🏰"
+  },
+  {
+   "name": "Le sommet de la tour Eiffel",
+   "icon": "🗼"
+  },
+  {
+   "name": "Une oasis dans le désert",
+   "icon": "🏜️"
+  },
+  {
+   "name": "Une île déserte",
+   "icon": "🏝️"
+  },
+  {
+   "name": "Une station spatiale",
+   "icon": "🚀"
+  },
+  {
+   "name": "Un sous-marin",
+   "icon": "🚢"
+  },
+  {
+   "name": "Un train de nuit",
+   "icon": "🚂"
+  },
+  {
+   "name": "Un refuge de montagne",
+   "icon": "🏔️"
+  },
+  {
+   "name": "Une descente en canoë",
+   "icon": "🛶"
+  },
+  {
+   "name": "Une auberge de jeunesse",
+   "icon": "🎒"
+  }
+ ]
+}

@@ -1,0 +1,273 @@
+{
+  "name": "Philosophes & sagesses",
+  "icon": "🦉",
+  "tags": [
+    "philosophie"
+  ],
+  "quotes": [
+    {
+      "q": "Connais-toi toi-même.",
+      "author": "Socrate",
+      "others": [
+        "Platon",
+        "Aristote",
+        "Diogène",
+        "Épicure",
+        "Confucius"
+      ],
+      "source": "Inscription du temple de Delphes, dont Socrate a fait sa devise."
+    },
+    {
+      "q": "L'homme est un animal politique.",
+      "author": "Aristote",
+      "others": [
+        "Platon",
+        "Socrate",
+        "Thomas Hobbes",
+        "Machiavel",
+        "Jean-Jacques Rousseau"
+      ],
+      "source": "La Politique (IVe siècle av. J.-C.)."
+    },
+    {
+      "q": "On ne se baigne jamais deux fois dans le même fleuve.",
+      "author": "Héraclite",
+      "others": [
+        "Parménide",
+        "Socrate",
+        "Thalès",
+        "Pythagore",
+        "Lao-Tseu"
+      ],
+      "source": "Philosophe grec du VIe siècle av. J.-C. : tout change sans cesse."
+    },
+    {
+      "q": "L'homme est un loup pour l'homme.",
+      "author": "Thomas Hobbes",
+      "others": [
+        "Machiavel",
+        "Jean-Jacques Rousseau",
+        "John Locke",
+        "Friedrich Nietzsche",
+        "Voltaire"
+      ],
+      "source": "Du citoyen (1642), reprenant le poète latin Plaute."
+    },
+    {
+      "q": "Dieu est mort.",
+      "author": "Friedrich Nietzsche",
+      "others": [
+        "Karl Marx",
+        "Jean-Paul Sartre",
+        "Voltaire",
+        "Sigmund Freud",
+        "Albert Camus"
+      ],
+      "source": "Le Gai Savoir (1882)."
+    },
+    {
+      "q": "La religion est l'opium du peuple.",
+      "author": "Karl Marx",
+      "others": [
+        "Friedrich Nietzsche",
+        "Lénine",
+        "Voltaire",
+        "Friedrich Engels",
+        "Sigmund Freud"
+      ],
+      "source": "Texte de 1843."
+    },
+    {
+      "q": "L'existence précède l'essence.",
+      "author": "Jean-Paul Sartre",
+      "others": [
+        "Albert Camus",
+        "Simone de Beauvoir",
+        "Martin Heidegger",
+        "René Descartes",
+        "Søren Kierkegaard"
+      ],
+      "source": "L'existentialisme est un humanisme (1945)."
+    },
+    {
+      "q": "L'homme est condamné à être libre.",
+      "author": "Jean-Paul Sartre",
+      "others": [
+        "Albert Camus",
+        "Jean-Jacques Rousseau",
+        "Simone de Beauvoir",
+        "Emmanuel Kant",
+        "Friedrich Nietzsche"
+      ],
+      "source": "L'existentialisme est un humanisme (1945)."
+    },
+    {
+      "q": "Que sais-je ?",
+      "author": "Montaigne",
+      "others": [
+        "Socrate",
+        "Blaise Pascal",
+        "René Descartes",
+        "Rabelais",
+        "Voltaire"
+      ],
+      "source": "Sa devise, dans les Essais."
+    },
+    {
+      "q": "L'homme n'est qu'un roseau, le plus faible de la nature ; mais c'est un roseau pensant.",
+      "author": "Blaise Pascal",
+      "others": [
+        "René Descartes",
+        "Montaigne",
+        "Jean de La Fontaine",
+        "Voltaire",
+        "Spinoza"
+      ],
+      "source": "Pensées (publiées en 1670)."
+    },
+    {
+      "q": "Tout le malheur des hommes vient d'une seule chose, qui est de ne savoir pas demeurer en repos dans une chambre.",
+      "author": "Blaise Pascal",
+      "others": [
+        "Montaigne",
+        "Sénèque",
+        "Jean-Jacques Rousseau",
+        "Voltaire",
+        "La Rochefoucauld"
+      ],
+      "source": "Pensées (publiées en 1670)."
+    },
+    {
+      "q": "Le silence éternel de ces espaces infinis m'effraie.",
+      "author": "Blaise Pascal",
+      "others": [
+        "René Descartes",
+        "Galilée",
+        "Victor Hugo",
+        "Albert Camus",
+        "Isaac Newton"
+      ],
+      "source": "Pensées (publiées en 1670)."
+    },
+    {
+      "q": "Il y a des choses qui dépendent de nous, et d'autres qui n'en dépendent pas.",
+      "author": "Épictète",
+      "others": [
+        "Sénèque",
+        "Marc Aurèle",
+        "Épicure",
+        "Aristote",
+        "Confucius"
+      ],
+      "source": "Première phrase de son Manuel, base du stoïcisme."
+    },
+    {
+      "q": "Ce n'est pas parce que les choses sont difficiles que nous n'osons pas, c'est parce que nous n'osons pas qu'elles sont difficiles.",
+      "author": "Sénèque",
+      "others": [
+        "Épictète",
+        "Marc Aurèle",
+        "Cicéron",
+        "Socrate",
+        "Montaigne"
+      ],
+      "source": "Lettres à Lucilius."
+    },
+    {
+      "q": "Le plaisir est le commencement et la fin de la vie heureuse.",
+      "author": "Épicure",
+      "others": [
+        "Aristote",
+        "Diogène",
+        "Sénèque",
+        "Platon",
+        "Épictète"
+      ],
+      "source": "Lettre à Ménécée."
+    },
+    {
+      "q": "Apprendre sans réfléchir est vain ; réfléchir sans apprendre est dangereux.",
+      "author": "Confucius",
+      "others": [
+        "Lao-Tseu",
+        "Bouddha",
+        "Sun Tzu",
+        "Socrate",
+        "Gandhi"
+      ],
+      "source": "Les Entretiens."
+    },
+    {
+      "q": "Un voyage de mille lieues commence par un premier pas.",
+      "author": "Lao-Tseu",
+      "others": [
+        "Confucius",
+        "Bouddha",
+        "Sun Tzu",
+        "Gandhi",
+        "Marco Polo"
+      ],
+      "source": "Le Tao-tö-king."
+    },
+    {
+      "q": "Le temps, c'est de l'argent.",
+      "author": "Benjamin Franklin",
+      "others": [
+        "Henry Ford",
+        "Adam Smith",
+        "John D. Rockefeller",
+        "Karl Marx",
+        "Thomas Jefferson"
+      ],
+      "source": "Conseils à un jeune commerçant (1748)."
+    },
+    {
+      "q": "Le mieux est l'ennemi du bien.",
+      "author": "Voltaire",
+      "others": [
+        "Montaigne",
+        "Jean de La Fontaine",
+        "Blaise Pascal",
+        "Molière",
+        "Diderot"
+      ],
+      "source": "Dans un conte en vers de 1772, reprenant un proverbe italien."
+    },
+    {
+      "q": "Si Dieu n'existait pas, il faudrait l'inventer.",
+      "author": "Voltaire",
+      "others": [
+        "Blaise Pascal",
+        "René Descartes",
+        "Denis Diderot",
+        "Friedrich Nietzsche",
+        "Jean-Jacques Rousseau"
+      ],
+      "source": "Épître de 1770."
+    },
+    {
+      "q": "Le moi est haïssable.",
+      "author": "Blaise Pascal",
+      "others": [
+        "Montaigne",
+        "La Rochefoucauld",
+        "Sigmund Freud",
+        "Jean-Paul Sartre",
+        "Arthur Rimbaud"
+      ],
+      "source": "Pensées (publiées en 1670)."
+    },
+    {
+      "q": "La banalité du mal.",
+      "author": "Hannah Arendt",
+      "others": [
+        "Simone Weil",
+        "Simone de Beauvoir",
+        "Primo Levi",
+        "Albert Camus",
+        "Michel Foucault"
+      ],
+      "source": "Expression tirée de son livre sur le procès Eichmann (1963)."
+    }
+  ]
+}

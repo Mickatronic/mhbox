@@ -1,0 +1,359 @@
+{
+ "name": "Vie quotidienne",
+ "icon": "🏠",
+ "tags": [
+  "classique"
+ ],
+ "cards": [
+  {
+   "word": "Parapluie",
+   "forbidden": [
+    "pluie",
+    "ouvrir",
+    "mouillé",
+    "baleines",
+    "météo"
+   ]
+  },
+  {
+   "word": "Réveil",
+   "forbidden": [
+    "matin",
+    "sonner",
+    "dormir",
+    "heure",
+    "lever"
+   ]
+  },
+  {
+   "word": "Brosse à dents",
+   "forbidden": [
+    "dentifrice",
+    "bouche",
+    "dents",
+    "laver",
+    "matin"
+   ]
+  },
+  {
+   "word": "Frigo",
+   "forbidden": [
+    "froid",
+    "cuisine",
+    "lait",
+    "porte",
+    "aliments"
+   ]
+  },
+  {
+   "word": "Canapé",
+   "forbidden": [
+    "salon",
+    "assis",
+    "coussin",
+    "télé",
+    "s'allonger"
+   ]
+  },
+  {
+   "word": "Ascenseur",
+   "forbidden": [
+    "étage",
+    "monter",
+    "descendre",
+    "bouton",
+    "immeuble"
+   ]
+  },
+  {
+   "word": "Lunettes",
+   "forbidden": [
+    "yeux",
+    "voir",
+    "verres",
+    "myope",
+    "nez"
+   ]
+  },
+  {
+   "word": "Facture",
+   "forbidden": [
+    "payer",
+    "électricité",
+    "argent",
+    "mois",
+    "courrier"
+   ]
+  },
+  {
+   "word": "Poubelle",
+   "forbidden": [
+    "déchets",
+    "jeter",
+    "sac",
+    "ordures",
+    "recycler"
+   ]
+  },
+  {
+   "word": "Clé",
+   "forbidden": [
+    "porte",
+    "serrure",
+    "ouvrir",
+    "trousseau",
+    "fermer"
+   ]
+  },
+  {
+   "word": "Douche",
+   "forbidden": [
+    "eau",
+    "laver",
+    "salle de bains",
+    "savon",
+    "chaude"
+   ]
+  },
+  {
+   "word": "Oreiller",
+   "forbidden": [
+    "lit",
+    "tête",
+    "dormir",
+    "taie",
+    "plume"
+   ]
+  },
+  {
+   "word": "Aspirateur",
+   "forbidden": [
+    "poussière",
+    "ménage",
+    "tapis",
+    "bruit",
+    "sol"
+   ]
+  },
+  {
+   "word": "Micro-ondes",
+   "forbidden": [
+    "chauffer",
+    "cuisine",
+    "minute",
+    "réchauffer",
+    "plat"
+   ]
+  },
+  {
+   "word": "Chaussette",
+   "forbidden": [
+    "pied",
+    "paire",
+    "laine",
+    "chaussure",
+    "linge"
+   ]
+  },
+  {
+   "word": "Machine à laver",
+   "forbidden": [
+    "linge",
+    "lessive",
+    "tambour",
+    "essorage",
+    "vêtements"
+   ]
+  },
+  {
+   "word": "Miroir",
+   "forbidden": [
+    "reflet",
+    "se regarder",
+    "verre",
+    "salle de bains",
+    "image"
+   ]
+  },
+  {
+   "word": "Boulangerie",
+   "forbidden": [
+    "pain",
+    "baguette",
+    "croissant",
+    "boulanger",
+    "four"
+   ]
+  },
+  {
+   "word": "Supermarché",
+   "forbidden": [
+    "courses",
+    "caddie",
+    "caisse",
+    "rayon",
+    "acheter"
+   ]
+  },
+  {
+   "word": "Embouteillage",
+   "forbidden": [
+    "voiture",
+    "bouchon",
+    "route",
+    "circulation",
+    "attendre"
+   ]
+  },
+  {
+   "word": "Télécommande",
+   "forbidden": [
+    "télé",
+    "chaîne",
+    "bouton",
+    "canapé",
+    "zapper"
+   ]
+  },
+  {
+   "word": "Anniversaire",
+   "forbidden": [
+    "bougie",
+    "gâteau",
+    "âge",
+    "fête",
+    "cadeau"
+   ]
+  },
+  {
+   "word": "Voisin",
+   "forbidden": [
+    "à côté",
+    "immeuble",
+    "palier",
+    "maison",
+    "bruit"
+   ]
+  },
+  {
+   "word": "Lessive",
+   "forbidden": [
+    "linge",
+    "laver",
+    "poudre",
+    "machine",
+    "propre"
+   ]
+  },
+  {
+   "word": "Agenda",
+   "forbidden": [
+    "rendez-vous",
+    "date",
+    "calendrier",
+    "semaine",
+    "noter"
+   ]
+  },
+  {
+   "word": "Tire-bouchon",
+   "forbidden": [
+    "bouteille",
+    "vin",
+    "ouvrir",
+    "liège",
+    "tourner"
+   ]
+  },
+  {
+   "word": "Balai",
+   "forbidden": [
+    "ménage",
+    "poussière",
+    "sol",
+    "sorcière",
+    "nettoyer"
+   ]
+  },
+  {
+   "word": "Café",
+   "forbidden": [
+    "tasse",
+    "noir",
+    "matin",
+    "boire",
+    "expresso"
+   ]
+  },
+  {
+   "word": "Chargeur",
+   "forbidden": [
+    "téléphone",
+    "batterie",
+    "câble",
+    "prise",
+    "brancher"
+   ]
+  },
+  {
+   "word": "Mot de passe",
+   "forbidden": [
+    "secret",
+    "ordinateur",
+    "code",
+    "compte",
+    "oublier"
+   ]
+  },
+  {
+   "word": "Radiateur",
+   "forbidden": [
+    "chaleur",
+    "chauffage",
+    "hiver",
+    "chaud",
+    "pièce"
+   ]
+  },
+  {
+   "word": "Escalier",
+   "forbidden": [
+    "marche",
+    "monter",
+    "étage",
+    "descendre",
+    "rampe"
+   ]
+  },
+  {
+   "word": "Sieste",
+   "forbidden": [
+    "dormir",
+    "après-midi",
+    "repos",
+    "fatigue",
+    "lit"
+   ]
+  },
+  {
+   "word": "Pyjama",
+   "forbidden": [
+    "nuit",
+    "dormir",
+    "lit",
+    "vêtement",
+    "soir"
+   ]
+  },
+  {
+   "word": "Courrier",
+   "forbidden": [
+    "lettre",
+    "facteur",
+    "boîte",
+    "timbre",
+    "enveloppe"
+   ]
+  }
+ ]
+}

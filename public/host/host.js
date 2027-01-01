@@ -23,11 +23,13 @@ if (TV_MODE) document.body.classList.add('tv-view');
 // L'hôte choisit (réglages + boutons en bas à droite) ; le serveur relaie le choix à la TV et
 // aux téléphones (événement room:prefs). Mémorisé sur l'appareil de l'hôte.
 const PREFS_KEY = 'hvlt_prefs';
-let ambiance = (() => { try { return { sound: true, anim: true, ...JSON.parse(localStorage.getItem(PREFS_KEY) || '{}') }; } catch { return { sound: true, anim: true }; } })();
+let ambiance = (() => { try { return { sound: true, anim: true, confetti: true, ...JSON.parse(localStorage.getItem(PREFS_KEY) || '{}') }; } catch { return { sound: true, anim: true, confetti: true }; } })();
 function applyAmbiance() {
   document.body.classList.toggle('no-anim', !ambiance.anim);
   if (window.HVSfx) HVSfx.setEnabled(ambiance.sound);
-  const s = document.getElementById('ambSound'), a = document.getElementById('ambAnim');
+  const s = document.getElementById('ambSound'), a = document.getElementById('ambAnim'), c = document.getElementById('ambConfetti');
+  if (c) { c.textContent = '🎉'; c.title = ambiance.confetti ? 'Couper les confettis' : 'Activer les confettis'; c.classList.toggle('off', !ambiance.confetti); }
+  if (!ambiance.anim || !ambiance.confetti) document.querySelectorAll('.confetti').forEach(el => el.remove());
   if (s) { s.textContent = ambiance.sound ? '🔊' : '🔇'; s.title = ambiance.sound ? 'Couper les bruitages' : 'Activer les bruitages'; s.classList.toggle('off', !ambiance.sound); }
   if (a) { a.textContent = '✨'; a.title = ambiance.anim ? 'Couper les animations' : 'Activer les animations'; a.classList.toggle('off', !ambiance.anim); }
   document.querySelectorAll('[data-amb]').forEach(el => { el.checked = !!ambiance[el.dataset.amb]; });
@@ -39,13 +41,14 @@ function setAmbiance(key, on) {
   if (key === 'sound' && on && window.HVSfx) HVSfx.play('next');
   if (roomCode && !TV_MODE) socket.emit('host:prefs', { code: roomCode, [key]: on });
 }
-function pushAmbiance() { if (roomCode && !TV_MODE) socket.emit('host:prefs', { code: roomCode, sound: ambiance.sound, anim: ambiance.anim }); }
+function pushAmbiance() { if (roomCode && !TV_MODE) socket.emit('host:prefs', { code: roomCode, sound: ambiance.sound, anim: ambiance.anim, confetti: ambiance.confetti }); }
 function ambianceButtons() {
   if (TV_MODE || document.getElementById('ambBar')) return;
   const bar = document.createElement('div');
   bar.id = 'ambBar'; bar.className = 'amb-bar';
-  bar.innerHTML = '<button id="ambSound" class="amb-btn"></button><button id="ambAnim" class="amb-btn"></button>';
+  bar.innerHTML = '<button id="ambSound" class="amb-btn"></button><button id="ambAnim" class="amb-btn"></button><button id="ambConfetti" class="amb-btn"></button>';
   document.body.appendChild(bar);
+  document.getElementById('ambConfetti').onclick = () => setAmbiance('confetti', !ambiance.confetti);
   document.getElementById('ambSound').onclick = () => setAmbiance('sound', !ambiance.sound);
   document.getElementById('ambAnim').onclick = () => setAmbiance('anim', !ambiance.anim);
   applyAmbiance();
@@ -55,7 +58,8 @@ function ambianceBlock() {
     <div class="opt-block">
       <label class="switch-row"><input type="checkbox" data-amb="sound" ${ambiance.sound ? 'checked' : ''} onchange="setAmbiance('sound', this.checked)"><span>🔊 Bruitages<small>Petits sons discrets aux moments clés (réponses reçues, révélation, fin du chrono…).</small></span></label>
       <label class="switch-row"><input type="checkbox" data-amb="anim" ${ambiance.anim ? 'checked' : ''} onchange="setAmbiance('anim', this.checked)"><span>✨ Animations<small>Apparitions en douceur, halo sur la bonne réponse, lettres qui glissent… (TV et téléphones).</small></span></label>
-      <p class="hint">Modifiable à tout moment avec les boutons 🔊 et ✨ en bas à droite.</p>
+      <label class="switch-row"><input type="checkbox" data-amb="confetti" ${ambiance.confetti ? 'checked' : ''} onchange="setAmbiance('confetti', this.checked)"><span>🎉 Confettis<small>Pluie de confettis sur les podiums et fins de jeu (coupés aussi si les animations sont coupées).</small></span></label>
+      <p class="hint">Modifiable à tout moment avec les boutons 🔊, ✨ et 🎉 en bas à droite.</p>
     </div></details>`;
 }
 socket.on('room:prefs', (p) => {
@@ -70,6 +74,7 @@ function hostAction(action, payload) {
 }
 
 function confetti(n = 60) {
+  if (!ambiance.anim || ambiance.confetti === false) return; // option 🎉 (ou animations coupées)
   const colors = ['#E8B84A', '#F6D98C', '#F4EFE3', '#9C7322', '#4A7DFF'];
   for (let i = 0; i < n; i++) {
     const el = document.createElement('div');
@@ -311,12 +316,65 @@ function renderStep1() {
         <div><b>⚡ Soirée express</b><span class="hint">Quiz Duel en pilotage automatique, tous les thèmes : tu n'as plus rien à gérer.</span></div>
         <button class="green" id="expressBtn">Lancer en 1 clic</button>
       </div>
+      ${presetsBlock()}
       <div class="game-picker">${tiles}</div>
       <div class="toolbar" style="justify-content:flex-end">
         <button class="green" id="toStep2Btn" ${wizard.selectedGames.length ? '' : 'disabled'}>Suivant : réglages →</button>
       </div>`);
   document.getElementById('toStep2Btn').onclick = () => goStep(2);
   document.getElementById('expressBtn').onclick = expressParty;
+  bindPresets();
+}
+
+// --- Soirées enregistrées : jeux + paquets + réglages, gardés sur cet appareil pour relancer en 1 clic ---
+const PRESETS_KEY = 'partyclash_host_presets';
+const PRESETS_MAX = 30;
+function loadPresets() { try { const l = JSON.parse(localStorage.getItem(PRESETS_KEY) || '[]'); return Array.isArray(l) ? l : []; } catch { return []; } }
+function savePresets(list) { localStorage.setItem(PRESETS_KEY, JSON.stringify(list.slice(0, PRESETS_MAX))); }
+function presetSnapshot() {
+  const snap = JSON.parse(JSON.stringify(wizard));
+  delete snap.packsCache; delete snap.step;
+  return snap;
+}
+function saveCurrentPreset(name) {
+  name = String(name || '').trim().slice(0, 40);
+  if (!name || !wizard.selectedGames.length) return false;
+  const list = loadPresets().filter(x => x.name.toLowerCase() !== name.toLowerCase());
+  list.unshift({ name, savedAt: Date.now(), wizard: presetSnapshot() });
+  savePresets(list);
+  return true;
+}
+function applyPreset(i) {
+  const pr = loadPresets()[i];
+  if (!pr) return;
+  const known = new Set(availableGames.map(g => g.type));
+  wizard = Object.assign({ selectedPacks: {}, tagFilters: {}, rounds: {}, answerSecondsPerQuestion: 60, voteSecondsPerQuestion: 20, gameParams: {} },
+    JSON.parse(JSON.stringify(pr.wizard)), { packsCache: {}, step: 1 });
+  wizard.selectedGames = (wizard.selectedGames || []).filter(t => known.has(t)); // un jeu retiré depuis ne bloque pas
+  if (!wizard.selectedGames.length) return renderWizard();
+  refreshPacks(); // paquets supprimés retirés, nouveaux paquets cochés
+  goStep(3);
+}
+function presetsBlock() {
+  const list = loadPresets();
+  if (!list.length) return '';
+  return `<div class="presets"><b>⭐ Mes soirées enregistrées</b>
+    ${list.map((pr, i) => {
+      const games = (pr.wizard.selectedGames || []).map(t => availableGames.find(g => g.type === t)).filter(Boolean);
+      return `<div class="preset-row"><span class="pr-ico">${games.map(gameIcon).join('')}</span>
+        <span class="pr-name">${escHtml(pr.name)}<small>${games.map(gameName).join(' · ') || 'jeux indisponibles'}</small></span>
+        <button class="green" data-preset-load="${i}" ${games.length ? '' : 'disabled'}>▶️ Charger</button>
+        <button class="secondary" data-preset-del="${i}" title="Supprimer">🗑️</button></div>`;
+    }).join('')}</div>`;
+}
+function bindPresets() {
+  app.querySelectorAll('[data-preset-load]').forEach(b => { b.onclick = () => applyPreset(Number(b.dataset.presetLoad)); });
+  app.querySelectorAll('[data-preset-del]').forEach(b => {
+    b.onclick = () => {
+      if (!b.classList.contains('confirm')) { b.classList.add('confirm'); b.textContent = 'Supprimer ?'; return; } // 2e clic = confirmation
+      const list = loadPresets(); list.splice(Number(b.dataset.presetDel), 1); savePresets(list); renderStep1();
+    };
+  });
 }
 
 // Soirée express : Quiz Duel, réglages par défaut (pilotage automatique), tous les paquets.
@@ -340,7 +398,7 @@ function refreshPacks() {
     packs.forEach(p => { if (!known.has(p.name)) selected.add(p.name); });
     wizard.packsCache[t] = packs;
     wizard.selectedPacks[t] = packs.map(p => p.name).filter(n => selected.has(n));
-  }).catch(() => {}))).then(() => { saveDraft(); if (wizard.step === 2) renderWizard(); });
+  }).catch(() => {}))).then(() => { saveDraft(); if (wizard.step === 2 || (wizard.step === 3 && !document.getElementById("presetName"))) renderWizard(); });
 }
 
 function toggleGame(type) {
@@ -697,6 +755,10 @@ function renderGameParams(type) {
         ${num('rounds', p.rounds || 8, 3, 'Nombre de lieux', 'de 3 à 20', 20)}
         ${num('answerSeconds', p.answerSeconds || 30, 10, 'Temps pour poser son épingle', 'secondes', 90)}
       </div>
+      <div class="opt-block"><h4>Thèmes</h4>
+        <label class="switch-row"><input type="checkbox" ${p.themePick ? 'checked' : ''} onchange="gp('geo').themePick = this.checked; saveDraft(); renderStep2()"><span>🎯 Les joueurs choisissent le thème<small>À tour de rôle, un joueur choisit sur son téléphone parmi 3 thèmes (paquets cochés). Sinon, les questions piochent à tour de rôle dans tous les paquets cochés.</small></span></label>
+        ${p.themePick ? num('perTheme', p.perTheme || 2, 1, 'Lieux par thème choisi', 'de 1 à 5', 5) : ''}
+      </div>
       <div class="opt-block"><h4>Carte</h4>
         ${sw('borders', p.borders !== false, '🧱 Tracé des frontières', 'Sans frontières, on ne voit que les côtes : beaucoup plus dur !')}
         ${sw('labels', !!p.labels, '🏷️ Noms des pays', 'Affichés selon le zoom (masqués quand il faut trouver un pays).')}
@@ -705,6 +767,41 @@ function renderGameParams(type) {
       <div class="opt-block"><h4>Difficulté</h4>
         <div class="seg es-seg">${[['tous', '🎲 Tout', 'Tous les lieux des paquets cochés.'], ['facile', '🟢 Facile', 'Les lieux les plus connus.'], ['moyen', '🟡 Moyen', 'Facile + intermédiaire.'], ['difficile', '🔴 Difficile', 'Intermédiaire + pointu.']].map(([v, l, h]) => `<label class="${lv === v ? 'on' : ''}"><input type="radio" name="geLevel" ${lv === v ? 'checked' : ''} onchange="gp('geo').difficulty = '${v}'; saveDraft(); renderStep2()"><b>${l}</b><small>${h}</small></label>`).join('')}</div>
       </div><p class="hint">Chacun pose son épingle sur son téléphone (pincer pour zoomer). Jusqu'à 150 pts selon la distance ; trouver le bon pays = 150. Carte : Natural Earth (domaine public).</p>`;
+  }
+  if (type === 'motinterdit') {
+    const num = (key, val, min, label, hint, max) => `<label class="num-row"><span>${label}${hint ? `<small>${hint}</small>` : ''}</span>
+      <input type="text" inputmode="numeric" value="${val}" onchange="setParam('motinterdit','${key}', this.value, ${min}${max ? ', ' + max : ''}); this.value = gp('motinterdit')['${key}']"></label>`;
+    return `<div class="opt-block"><h4>Partie</h4>
+        ${num('turnSeconds', p.turnSeconds || 60, 30, 'Durée d\'un tour', 'secondes', 120)}
+        ${num('turnsPerPlayer', p.turnsPerPlayer || 1, 1, 'Tours par joueur', 'de 1 à 3', 3)}
+      </div><p class="hint">À tour de rôle, un joueur fait deviner, le suivant arbitre (il voit la carte et buzze), les autres devinent à voix haute. Orateur +100 par mot, devineur +50. Le mot n'apparaît jamais sur la TV.</p>`;
+  }
+  if (type === 'intrus') {
+    const num = (key, val, min, label, hint, max) => `<label class="num-row"><span>${label}${hint ? `<small>${hint}</small>` : ''}</span>
+      <input type="text" inputmode="numeric" value="${val}" onchange="setParam('intrus','${key}', this.value, ${min}${max ? ', ' + max : ''}); this.value = gp('intrus')['${key}']"></label>`;
+    return `<div class="opt-block"><h4>Partie</h4>
+        ${num('rounds', p.rounds || 3, 1, 'Nombre de manches', 'de 1 à 10', 10)}
+        ${num('discussSeconds', p.discussSeconds || 180, 60, 'Temps de questions', 'secondes', 600)}
+        ${num('voteSeconds', p.voteSeconds || 40, 15, 'Temps de vote', 'secondes', 90)}
+      </div><p class="hint">Chacun à son tour interroge un joueur (à l'oral), qui interroge ensuite quelqu'un d'autre. Puis vote. Civil qui trouve l'intrus +100 ; intrus pas démasqué +200 ; intrus qui devine le lieu +150.</p>`;
+  }
+  if (type === 'plusmoins') {
+    const num = (key, val, min, label, hint, max) => `<label class="num-row"><span>${label}${hint ? `<small>${hint}</small>` : ''}</span>
+      <input type="text" inputmode="numeric" value="${val}" onchange="setParam('plusmoins','${key}', this.value, ${min}${max ? ', ' + max : ''}); this.value = gp('plusmoins')['${key}']"></label>`;
+    return `<div class="opt-block"><h4>Partie</h4>
+        ${num('rounds', p.rounds || 12, 5, 'Nombre de duels', 'de 5 à 30', 30)}
+        ${num('answerSeconds', p.answerSeconds || 12, 5, 'Temps pour répondre', 'secondes', 30)}
+      </div><p class="hint">Bonne réponse : 100 + jusqu'à 50 de rapidité + bonus de série (+10 par bonne réponse d'affilée, jusqu'à +50).</p>`;
+  }
+  if (type === 'plaidoirie') {
+    const num = (key, val, min, label, hint, max) => `<label class="num-row"><span>${label}${hint ? `<small>${hint}</small>` : ''}</span>
+      <input type="text" inputmode="numeric" value="${val}" onchange="setParam('plaidoirie','${key}', this.value, ${min}${max ? ', ' + max : ''}); this.value = gp('plaidoirie')['${key}']"></label>`;
+    return `<div class="opt-block"><h4>Partie</h4>
+        ${num('rounds', p.rounds || 'auto', 1, 'Nombre d\'affaires', 'auto = chacun plaide au moins une fois', 10)}
+        ${num('prepSeconds', p.prepSeconds || 30, 10, 'Temps de préparation', 'secondes', 90)}
+        ${num('pleadSeconds', p.pleadSeconds || 60, 20, 'Temps de plaidoirie', 'secondes par avocat', 180)}
+        <label class="switch-row"><input type="checkbox" ${p.devices !== false ? 'checked' : ''} onchange="gp('plaidoirie').devices = this.checked; saveDraft()"><span>🎯 Procédé rhétorique imposé<small>Chaque avocat doit placer une figure (anaphore, prétérition, chiasme…) ; le public juge s'il l'a réussie (+50).</small></span></label>
+      </div><p class="hint">+50 par vote du public. Idéal pour s'entraîner à l'éloquence !</p>`;
   }
   if (type === 'estimation') {
     const num = (key, val, min, label, hint, max) => `<label class="num-row"><span>${label}${hint ? `<small>${hint}</small>` : ''}</span>
@@ -838,7 +935,7 @@ function renderStep2() {
   const sections = wizard.selectedGames.map((type, idx) => {
     const game = availableGames.find(g => g.type === type);
     const packs = wizard.packsCache[type] || [];
-    const needsPacks = ['quiplash', 'undercover', 'quizduel', 'headsup', 'drawchain', 'timesup', 'blancmanger', 'cagnotte', 'buzzer', 'bluff', 'pousselettres', 'estimation', 'geo', 'anagram', 'pari', 'thermo', 'rebus', 'revision', 'english', 'eclair', 'sondage', 'quiadit', 'frise', 'quatre'].includes(type);
+    const needsPacks = ['quiplash', 'undercover', 'quizduel', 'headsup', 'drawchain', 'timesup', 'blancmanger', 'cagnotte', 'buzzer', 'bluff', 'pousselettres', 'estimation', 'plaidoirie', 'plusmoins', 'intrus', 'motinterdit', 'geo', 'anagram', 'pari', 'thermo', 'rebus', 'revision', 'english', 'eclair', 'sondage', 'quiadit', 'frise', 'quatre'].includes(type);
     let packSection = '';
     if (needsPacks) {
       const activeFilters = wizard.tagFilters[type] || [];
@@ -849,7 +946,7 @@ function renderStep2() {
         const checked = (wizard.selectedPacks[type] || []).includes(p.name) ? 'checked' : '';
         return `<label class="pack-tile" data-pack-of="${type}" data-name="${escHtml(p.name.toLowerCase())}">
           <input type="checkbox" ${checked} onchange="togglePack('${type}','${p.name.replace(/\\/g, '\\\\').replace(/'/g, "\\'")}'); this.closest('details').querySelector('.pk-count').textContent = packCount('${type}')">
-          ${p.icon ? `<span class="pt-ico">${p.icon}</span>` : ''}<span class="pt-name">${escHtml(p.name)}${p.count ? `<small>${p.count} ${type === 'bluff' ? 'mots' : type === 'pousselettres' ? 'catégories' : type === 'geo' ? 'lieux' : type === 'anagram' ? 'mots' : type === 'pari' ? 'catégories' : type === 'thermo' ? 'questions' : type === 'rebus' ? 'rébus' : type === 'revision' ? 'fiches' : type === 'english' ? 'phrases' : type === 'eclair' ? 'affirmations' : type === 'sondage' ? 'questions' : type === 'quiadit' ? (p.quotes ? 'citations' : 'questions') : type === 'frise' ? 'événements' : type === 'quatre' ? 'grilles' : 'questions'}</small>` : ''}</span>
+          ${p.icon ? `<span class="pt-ico">${p.icon}</span>` : ''}<span class="pt-name">${escHtml(p.name)}${p.count ? `<small>${p.count} ${type === 'bluff' ? 'mots' : type === 'pousselettres' ? 'catégories' : type === 'plaidoirie' ? 'motions' : type === 'plusmoins' ? 'éléments' : type === 'intrus' ? 'lieux' : type === 'motinterdit' ? 'cartes' : type === 'geo' ? 'lieux' : type === 'anagram' ? 'mots' : type === 'pari' ? 'catégories' : type === 'thermo' ? 'questions' : type === 'rebus' ? 'rébus' : type === 'revision' ? 'fiches' : type === 'english' ? 'phrases' : type === 'eclair' ? 'affirmations' : type === 'sondage' ? 'questions' : type === 'quiadit' ? (p.quotes ? 'citations' : 'questions') : type === 'frise' ? 'événements' : type === 'quatre' ? 'grilles' : 'questions'}</small>` : ''}</span>
         </label>`;
       }).join('') || '<p class="hint">Aucun paquet pour ce filtre.</p>';
       packSection = `<div class="opt-block"><h4>Contenu</h4>
@@ -868,7 +965,7 @@ function renderStep2() {
       <details class="settings-group" ${idx === 0 || wizard.selectedGames.length === 1 ? 'open' : ''}>
         <summary>${gameIcon(game)} ${gameName(game)} <span class="hint pk-count" style="font-weight:600;margin-left:8px">${packCount(type)}</span></summary>
         ${packSection}
-        ${params ? (type === 'quizduel' || type === 'cagnotte' || type === 'bluff' || type === 'pousselettres' || type === 'estimation' || type === 'geo' || type === 'anagram' || type === 'pari' || type === 'thermo' || type === 'verites' || type === 'buzzer' || type === 'rebus' || type === 'revision' || type === 'english' || type === 'eclair' || type === 'sondage' || type === 'quiadit' || type === 'frise' || type === 'quatre' ? params : `<div class="opt-block"><h4>Options</h4>${params}</div>`) : ''}
+        ${params ? (type === 'quizduel' || type === 'cagnotte' || type === 'bluff' || type === 'pousselettres' || type === 'estimation' || type === 'plaidoirie' || type === 'plusmoins' || type === 'intrus' || type === 'motinterdit' || type === 'geo' || type === 'anagram' || type === 'pari' || type === 'thermo' || type === 'verites' || type === 'buzzer' || type === 'rebus' || type === 'revision' || type === 'english' || type === 'eclair' || type === 'sondage' || type === 'quiadit' || type === 'frise' || type === 'quatre' ? params : `<div class="opt-block"><h4>Options</h4>${params}</div>`) : ''}
       </details>`;
   }).join('');
 
@@ -951,10 +1048,24 @@ function gameSummary(type) {
   }
   if (type === 'geo') {
     bits.push(`${p.rounds || 8} lieux`, `${p.answerSeconds || 30} s`);
+    if (p.themePick) bits.push(`🎯 thème choisi par les joueurs (${p.perTheme || 2} lieu${(p.perTheme || 2) > 1 ? 'x' : ''} chacun)`);
     if (p.borders === false) bits.push('sans frontières');
     if (p.labels) bits.push('🏷️ noms des pays');
     if (p.cities) bits.push('🏙️ villes');
     if (p.difficulty && p.difficulty !== 'tous') bits.push({ facile: '🟢 facile', moyen: '🟡 moyen', difficile: '🔴 difficile' }[p.difficulty]);
+  }
+  if (type === 'motinterdit') {
+    bits.push(`tours de ${p.turnSeconds || 60} s`, `${p.turnsPerPlayer || 1} tour(s) chacun`);
+  }
+  if (type === 'intrus') {
+    bits.push(`${p.rounds || 3} manche${(p.rounds || 3) > 1 ? "s" : ""}`, `questions ${Math.round((p.discussSeconds || 180) / 60 * 10) / 10} min`);
+  }
+  if (type === 'plusmoins') {
+    bits.push(`${p.rounds || 12} duels`, `${p.answerSeconds || 12} s`);
+  }
+  if (type === 'plaidoirie') {
+    bits.push(p.rounds ? `${p.rounds} affaire${p.rounds > 1 ? "s" : ""}` : 'chacun plaide', `${p.pleadSeconds || 60} s de plaidoirie`);
+    if (p.devices === false) bits.push('sans procédé imposé');
   }
   if (type === 'estimation') {
     bits.push({ proche: '🎯 le plus proche', sansdepasser: '🚫 sans dépasser', fourchette: '↔️ fourchette', plusmoins: '⬆️⬇️ plus ou moins', mixte: '🔀 mélange' }[p.variant || 'proche'], `${p.rounds || 8} questions`);
@@ -990,12 +1101,31 @@ function renderStep3() {
           <p class="hint">S'il y a moins de 2 téléphones connectés, la partie se joue sur cet écran. Tape les prénoms (facultatif) :</p>
           <input type="text" id="tuNamesStep3" placeholder="ex : Mickaël, Julie, Tom" value="${String((wizard.gameParams.timesup || {}).localPlayersText || '').replace(/"/g, '&quot;')}">
         </div>` : ''}
+      <div class="preset-save" id="presetSave">
+        <button class="secondary" id="presetOpen">💾 Enregistrer ces réglages</button>
+      </div>
       <div class="toolbar" style="justify-content:space-between;align-items:center">
         <button class="secondary" id="backBtn">← Réglages</button>
         <button id="startBtn" class="green big-start">Lancer la soirée</button>
       </div>`);
   document.getElementById('backBtn').onclick = () => goStep(2);
   document.getElementById('startBtn').onclick = startParty;
+  document.getElementById('presetOpen').onclick = () => {
+    const box = document.getElementById('presetSave');
+    const guess = wizard.selectedGames.map(t => gameName(availableGames.find(g => g.type === t) || { label: t })).join(' + ').slice(0, 40);
+    box.innerHTML = `<input type="text" id="presetName" maxlength="40" placeholder="Nom (ex : Soirée famille)" value="${escHtml(guess)}">
+      <button class="green" id="presetOk">Enregistrer</button><button class="secondary" id="presetCancel">Annuler</button>`;
+    const inp = document.getElementById('presetName');
+    inp.focus(); inp.select();
+    const ok = () => {
+      const exists = loadPresets().some(x => x.name.toLowerCase() === inp.value.trim().toLowerCase());
+      if (!saveCurrentPreset(inp.value)) { inp.focus(); return; }
+      box.innerHTML = `<p class="hint" style="margin:0">✅ ${exists ? 'Réglages mis à jour' : 'Réglages enregistrés'} : retrouve « ${escHtml(inp.value.trim())} » à l'étape 1 (Jeux).</p>`;
+    };
+    document.getElementById('presetOk').onclick = ok;
+    inp.onkeydown = (e) => { if (e.key === 'Enter') ok(); if (e.key === 'Escape') renderStep3(); };
+    document.getElementById('presetCancel').onclick = () => renderStep3();
+  };
   const tuNames = document.getElementById('tuNamesStep3');
   if (tuNames) tuNames.oninput = () => { gp('timesup').localPlayersText = tuNames.value; saveDraft(); renderPlayers(); };
   renderPlayers();
@@ -1294,6 +1424,10 @@ function hvRenderActivate(data) {
     pari: renderPari,
     anagram: renderAnagram,
     geo: renderGeo,
+    motinterdit: renderMotinterdit,
+    intrus: renderIntrus,
+    plusmoins: renderPlusmoins,
+    plaidoirie: renderPlaidoirie,
     estimation: renderEstimation,
     quatre: renderQuatre
   }[data.type] || (() => {}))(data);
@@ -1335,6 +1469,10 @@ function hvUpdateDispatch(data) {
     pari: updatePari,
     anagram: updateAnagram,
     geo: updateGeo,
+    motinterdit: updateMotinterdit,
+    intrus: updateIntrus,
+    plusmoins: updatePlusmoins,
+    plaidoirie: updatePlaidoirie,
     estimation: updateEstimation,
     quatre: updateQuatre
   }[data.type] || (() => {}))(data);
@@ -1365,6 +1503,10 @@ socket.on('game:reveal', (data) => {
     pari: revealPari,
     anagram: revealAnagram,
     geo: revealGeo,
+    motinterdit: revealMotinterdit,
+    intrus: revealIntrus,
+    plusmoins: revealPlusmoins,
+    plaidoirie: revealPlaidoirie,
     estimation: revealEstimation,
     quatre: revealQuatre
   }[data.type] || (() => {}))(data);
@@ -1376,10 +1518,11 @@ function roundBadge(text) { return `<div class="round-badge">${text}</div>`; }
 // Dessine & Passe, Conteur, Time's Up, Blanc-Manger Coco). Un seul actif à la fois
 // puisqu'un seul jeu tourne en même temps sur l'écran host.
 let miscTimerInterval = null;
-function startMiscTimer(elementId, deadline) {
+function startMiscTimer(elementId, deadline, totalMs) {
   clearInterval(miscTimerInterval);
   const el = document.getElementById(elementId);
   if (!deadline || !el) return;
+  if (totalMs) el.dataset.hvTotal = totalMs; // durée réelle : l'anneau ne repart pas plein si la TV arrive en cours de route
   el.dataset.hvDeadline = deadline; // compte à rebours + anneau gérés par /shared/hvtime.js
   HVTime.kick();
 }
@@ -2844,7 +2987,17 @@ function renderGeo(data) {
   if (geMap) { geMap.destroy(); geMap = null; }
   const badge = roundBadge(`🌍 Où est-ce ? · ${data.index} / ${data.total}`);
   const lvl = window.HVUi && HVUi.levelChip ? HVUi.levelChip(data.level) : '';
-  const title = `<div class="ge-head"><span class="ge-ask">${escHtml(data.icon || '🌍')} ${escHtml(data.prompt || `Où se trouve ${data.ask}`)} ${lvl}</span>
+  if (data.phase === 'pick') {
+    app.innerHTML = `${QD_LOGO}${roundBadge(`🌍 Où est-ce ? · choix du thème`)}
+      <div class="card wide">
+        <div class="ec-time"><i data-hv-bar="${data.deadline}" data-hv-total="${data.pickMs}"></i></div>
+        <p style="font-size:1.35rem">🎯 <b style="color:var(--gold-2)">${escHtml(data.chooserName)}</b> choisit le thème des ${data.perTheme > 1 ? `${data.perTheme} prochains lieux` : 'prochain lieu'} :</p>
+        <div class="matchup">${data.options.map(o => `<div class="answer-card theme-card" style="width:260px"><span class="theme-ico">${escHtml(o.icon)}</span>${escHtml(o.name)}</div>`).join('')}</div>
+      </div>
+      <div class="toolbar" style="justify-content:center"><button class="secondary" onclick="hostAction('skipPhase')">🎲 Au hasard</button></div>`;
+    return;
+  }
+  const title = `<div class="ge-head"><span class="ge-ask">${escHtml(data.icon || '🌍')} ${escHtml(data.prompt || `Où se trouve ${data.ask}`)} ${lvl}</span>${data.chosenBy && data.phase === 'answer' ? `<small class="ge-chosen">🎯 Thème « ${escHtml(data.pack)} » choisi par ${escHtml(data.chosenBy)}</small>` : ''}
     <h2 class="ge-name">${escHtml(data.name)}</h2>${data.hint ? `<p class="ge-hint">${escHtml(data.hint)}</p>` : ''}${data.phase === 'reveal' && data.note ? `<p class="ge-note">📍 ${escHtml(data.note)}</p>` : ''}</div>`;
   if (data.phase === 'answer') {
     app.innerHTML = `${QD_LOGO}${badge}
@@ -2896,6 +3049,280 @@ function revealGeo(data) {
       ${data.error ? '' : `<table class="cg-stats hv-stats"><thead><tr><th>Joueur</th><th>🎯 Tout près</th><th>📏 Distance moyenne</th><th>Points</th></tr></thead><tbody>
         ${data.ranking.map(r => `<tr><td>${escHtml(r.name)}</td><td>${r.close} / ${data.total}</td><td>${r.avgKm !== null ? `${r.avgKm.toLocaleString('fr-FR')} km` : '—'}</td><td><b>${r.points}</b></td></tr>`).join('')}
       </tbody></table>`}
+    </div>`;
+  addButton('yellow', '🏁 Terminer', () => hostAction('finish'));
+}
+// ============================================================
+// MOT INTERDIT — écran TV (le mot n'y apparaît jamais : les devineurs regardent la TV !)
+// ============================================================
+let miLastKey = '';
+function miCounters(d) {
+  return `<div class="mi-count"><span>✅ <b id="miF">${d.found}</b> trouvé(s)</span><span>⏭️ <b id="miP">${d.passed}</b> passé(s)</span><span>🚫 <b id="miB">${d.buzzed}</b> faute(s)</span></div>`;
+}
+function renderMotinterdit(data) {
+  clearInterval(cgTicker);
+  const key = `${data.phase}|${data.index}`;
+  if (key === miLastKey && document.querySelector('.mi-card')) return;
+  miLastKey = key;
+  const badge = roundBadge(`🚫 Mot interdit · tour ${data.index} / ${data.total}`);
+  if (data.phase === 'ready') {
+    app.innerHTML = `${QD_LOGO}${badge}
+      <div class="card wide mi-card">
+        <p class="en-ask">Prochain orateur</p>
+        <h2 class="mi-who">🎙️ ${escHtml(data.speakerName)}</h2>
+        <p class="es-lead">Fais deviner un maximum de mots <b>sans dire les mots interdits</b>.<br>
+        ⚖️ Arbitre : <b>${escHtml(data.refereeName)}</b> (il voit la carte et buzze en cas de faute).<br>Les autres : criez vos réponses !</p>
+        <p class="hint">${escHtml(data.speakerName)} lance le chrono depuis son téléphone.</p>
+      </div>
+      <div class="toolbar" style="justify-content:center"><button class="secondary" onclick="hostAction('skipPhase')">▶️ Lancer le chrono</button></div>`;
+  } else if (data.phase === 'play') {
+    app.innerHTML = `${QD_LOGO}${badge}
+      <div class="card wide mi-card">
+        <h2 class="mi-who sm">🎙️ ${escHtml(data.speakerName)} fait deviner</h2>
+        <div class="timer-ring mi-ring" data-hv-deadline="${data.deadline}" data-hv-total="${data.turnMs}" data-hv-format="n" data-hv-low="10"></div>
+        ${miCounters(data)}
+        <p class="mi-last" id="miLast">⚖️ Arbitre : ${escHtml(data.refereeName)}</p>
+      </div>
+      <div class="toolbar" style="justify-content:center"><button class="secondary" onclick="hostAction('skipPhase')">⏹️ Fin du tour</button></div>`;
+    if (window.HVSfx) HVSfx.play('tick', 0);
+  } else if (data.phase === 'turnEnd') {
+    const lab = { found: '✅', pass: '⏭️', buzz: '🚫', left: '⏱️' };
+    app.innerHTML = `${QD_LOGO}${badge}
+      <div class="card wide mi-card">
+        <h2 class="mi-who sm">${escHtml(data.speakerName)} : ${data.found} mot(s) trouvé(s) · +${data.points}</h2>
+        <div class="mi-log">${data.log.map(e => `<div class="mi-e ${e.kind}">${lab[e.kind]} <b>${escHtml(e.word)}</b>${e.kind === 'found' && e.by ? ` <small>par ${escHtml(e.by)}</small>` : e.kind === 'buzz' ? ' <small>mot interdit prononcé</small>' : e.kind === 'pass' ? ' <small>passé</small>' : e.kind === 'left' ? ' <small>temps écoulé</small>' : ''}</div>`).join('') || '<p class="hint">Aucune carte jouée.</p>'}</div>
+      </div>
+      <div class="toolbar" style="justify-content:center"><button class="secondary" onclick="hostAction('skipPhase')">⏭️ ${data.isLast ? 'Résultats' : 'Tour suivant'}</button></div>`;
+    if (window.HVSfx) HVSfx.play('good', 200);
+  }
+}
+function updateMotinterdit(data) {
+  if (data.kind !== 'score') return;
+  const set = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+  set('miF', data.found); set('miP', data.passed); set('miB', data.buzzed);
+  const last = document.getElementById('miLast'), e = data.last;
+  if (last && e) {
+    last.className = `mi-last flash ${e.kind}`;
+    last.innerHTML = e.kind === 'found' ? `✅ Trouvé${e.by ? ` par <b>${escHtml(e.by)}</b>` : ''} : <b>${escHtml(e.word)}</b>` : e.kind === 'buzz' ? `🚫 Mot interdit ! Carte perdue : <b>${escHtml(e.word)}</b>` : `⏭️ Passé : <b>${escHtml(e.word)}</b>`;
+    void last.offsetWidth;
+  }
+  if (window.HVSfx) HVSfx.play(e && e.kind === 'found' ? 'good' : 'bad', 100);
+}
+function revealMotinterdit(data) {
+  if (data.phase !== 'end') return;
+  clearInterval(cgTicker); miLastKey = '';
+  if (!data.error) confetti(60);
+  app.innerHTML = `${QD_LOGO}${roundBadge('🚫 Mot interdit · résultat')}
+    <div class="card wide">
+      ${data.error ? `<h2 class="title-font">${escHtml(data.error)}</h2>` : (data.ranking[0] && data.ranking[0].points > 0 ? `<h2 class="title-font" style="color:var(--yellow)">🎙️ Roi de la périphrase : ${escHtml(data.ranking[0].name)}</h2>` : `<h2 class="title-font">😅 Personne n'a marqué de point</h2>`)}
+      ${!data.error && data.ranking.length ? hvGamePodium(data.ranking) : ''}
+      ${data.error ? '' : `<table class="cg-stats hv-stats"><thead><tr><th>Joueur</th><th>🎙️ Mots fait deviner</th><th>💡 Mots trouvés</th><th>Points</th></tr></thead><tbody>
+        ${data.ranking.map(r => `<tr><td>${escHtml(r.name)}</td><td>${r.made}</td><td>${r.guessed}</td><td><b>${r.points}</b></td></tr>`).join('')}</tbody></table>`}
+    </div>`;
+  addButton('yellow', '🏁 Terminer', () => hostAction('finish'));
+}
+// ============================================================
+// L'INTRUS CACHÉ — écran TV : qui interroge qui, vote, dernière chance, révélation
+// ============================================================
+let inLastKey = '';
+function renderIntrus(data) {
+  clearInterval(cgTicker);
+  const key = `${data.phase}|${data.index}|${data.asks || 0}`;
+  if (key === inLastKey && document.querySelector('.in-card')) return;
+  inLastKey = key;
+  const badge = roundBadge(`🕵️ L'Intrus caché · manche ${data.index} / ${data.total}`);
+  if (data.phase === 'discuss') {
+    app.innerHTML = `${QD_LOGO}${badge}
+      <div class="card wide in-card">
+        <div class="ec-time"><i data-hv-bar="${data.deadline}" data-hv-total="${data.discussMs}"></i></div>
+        <p class="es-lead">Tout le monde connaît le lieu secret… <b>sauf l'intrus</b>. Posez-vous des questions pour le démasquer, sans trop en dire !</p>
+        ${data.asks ? `<div class="in-ask"><b>${escHtml(data.lastAskerName)}</b><span>➜</span><b>${escHtml(data.targetName)}</b></div><p class="hint">${escHtml(data.targetName)} répond… puis pose à son tour une question à quelqu'un.</p>`
+          : `<div class="in-ask"><b>${escHtml(data.askerName)}</b><span>❓</span></div><p class="hint">${escHtml(data.askerName)} ouvre le bal : choisis sur ton téléphone qui tu interroges.</p>`}
+        <p class="hint" id="inWant">🗳️ ${data.wantVote} / ${data.expected} veulent passer au vote</p>
+      </div>
+      <div class="toolbar" style="justify-content:center"><button class="secondary" onclick="hostAction('skipPhase')">🗳️ Passer au vote</button></div>`;
+    if (window.HVSfx) HVSfx.play('tick', 300);
+  } else if (data.phase === 'vote') {
+    app.innerHTML = `${QD_LOGO}${badge}
+      <div class="card wide in-card">
+        <div class="ec-time"><i data-hv-bar="${data.deadline}" data-hv-total="${data.voteMs}"></i></div>
+        <h2 class="in-big">🗳️ Qui est l'intrus ?</h2>
+        <p class="es-lead">Votez sur votre téléphone. En cas d'égalité, personne n'est accusé !</p>
+        <div class="bf-progress"><div class="bar"><span id="inprog" style="width:${Math.round(100 * data.received / Math.max(1, data.expected))}%"></span></div><small id="intxt">${data.received} / ${data.expected} vote(s)</small></div>
+      </div>
+      <div class="toolbar" style="justify-content:center"><button class="secondary" onclick="hostAction('skipPhase')">⏭️ Dépouiller</button></div>`;
+  } else if (data.phase === 'guess') {
+    app.innerHTML = `${QD_LOGO}${badge}
+      <div class="card wide in-card">
+        <div class="ec-time"><i data-hv-bar="${data.deadline}" data-hv-total="${data.guessMs}"></i></div>
+        <h2 class="in-big ${data.caught ? 'ok' : 'ko'}">${data.caught ? `🎯 Démasqué : ${escHtml(data.intrusName)} !` : `😈 Raté ! L'intrus était ${escHtml(data.intrusName)}`}</h2>
+        ${!data.caught ? `<p class="es-lead">${data.accusedName ? `Vous avez accusé ${escHtml(data.accusedName)}…` : 'Égalité : personne n\'a été accusé…'}</p>` : ''}
+        <p class="es-lead">Dernière chance pour ${escHtml(data.intrusName)} : <b>deviner le lieu secret</b>…</p>
+      </div>
+      <div class="toolbar" style="justify-content:center"><button class="secondary" onclick="hostAction('skipPhase')">⏭️ Révéler</button></div>`;
+    if (window.HVSfx) HVSfx.play(data.caught ? 'good' : 'bad', 200);
+  } else if (data.phase === 'reveal') {
+    app.innerHTML = `${QD_LOGO}${badge}
+      <div class="card wide in-card">
+        <p class="en-ask">Le lieu secret était</p>
+        <h2 class="in-place">${escHtml(data.place.icon)} ${escHtml(data.place.name)}</h2>
+        <p class="es-lead">🕵️ Intrus : <b>${escHtml(data.intrusName)}</b> · ${data.caught ? 'démasqué' : 'pas démasqué (+200)'} · ${data.guess ? (data.found ? `a deviné le lieu ! (+150)` : `a répondu « ${escHtml(data.guess)} »`) : 'n\'a pas tenté de deviner'}</p>
+        <div class="player-grid">${data.votes.map(v => `<div class="pill ${v.intrus ? 'ko' : ''}">${v.intrus ? '🕵️ ' : ''}${escHtml(v.name)} · ${v.votes} vote(s)</div>`).join('')}</div>
+        ${data.gains.length ? `<div class="player-grid" style="margin-top:10px">${data.gains.map(g => `<div class="pill ok">${escHtml(g.name)} +${g.points}</div>`).join('')}</div>` : ''}
+      </div>
+      <div class="toolbar" style="justify-content:center"><button class="secondary" onclick="hostAction('skipPhase')">⏭️ ${data.isLast ? 'Résultats' : 'Manche suivante'}</button></div>`;
+  }
+}
+function updateIntrus(data) {
+  if (data.kind === 'wantVote') { const el = document.getElementById('inWant'); if (el) el.textContent = `🗳️ ${data.wantVote} / ${data.expected} veulent passer au vote`; }
+  if (data.kind === 'progress') {
+    const bar = document.getElementById('inprog'), txt = document.getElementById('intxt');
+    if (bar) bar.style.width = `${Math.round((data.received / Math.max(1, data.expected)) * 100)}%`;
+    if (txt) txt.textContent = `${data.received} / ${data.expected} vote(s)`;
+  }
+}
+function revealIntrus(data) {
+  if (data.phase !== 'end') return;
+  clearInterval(cgTicker); inLastKey = '';
+  if (!data.error) confetti(60);
+  app.innerHTML = `${QD_LOGO}${roundBadge('🕵️ L\'Intrus caché · résultat')}
+    <div class="card wide">
+      ${data.error ? `<h2 class="title-font">${escHtml(data.error)}</h2>` : (data.ranking[0] && data.ranking[0].points > 0 ? `<h2 class="title-font" style="color:var(--yellow)">🔎 Fin limier : ${escHtml(data.ranking[0].name)}</h2>` : `<h2 class="title-font">😅 Personne n'a marqué de point</h2>`)}
+      ${!data.error && data.ranking.length ? hvGamePodium(data.ranking) : ''}
+      ${data.error ? '' : `<table class="cg-stats hv-stats"><thead><tr><th>Joueur</th><th>🎯 Intrus démasqués</th><th>😈 Évasions</th><th>📍 Lieux devinés</th><th>Points</th></tr></thead><tbody>
+        ${data.ranking.map(r => `<tr><td>${escHtml(r.name)}</td><td>${r.caught}</td><td>${r.escaped}</td><td>${r.found}</td><td><b>${r.points}</b></td></tr>`).join('')}</tbody></table>`}
+    </div>`;
+  addButton('yellow', '🏁 Terminer', () => hostAction('finish'));
+}
+// ============================================================
+// PLUS OU MOINS — écran TV : deux cartes face à face, puis les valeurs
+// ============================================================
+let pmLastKey = '';
+function pmFmt(v, kind, unit) {
+  if (kind === 'year') return v < 0 ? `${-v} av. J.-C.` : String(v);
+  const s = Math.abs(v) < 10 && v % 1 ? String(v).replace('.', ',') : Number(v).toLocaleString('fr-FR');
+  return unit ? `${s} ${unit}` : s;
+}
+function renderPlusmoins(data) {
+  clearInterval(cgTicker);
+  const key = `${data.phase}|${data.index}`;
+  if (key === pmLastKey && document.querySelector('.pm-duel')) return;
+  pmLastKey = key;
+  const badge = roundBadge(`⚖️ Plus ou moins · ${data.index} / ${data.total}`);
+  if (data.phase === 'answer') {
+    app.innerHTML = `${QD_LOGO}${badge}
+      <div class="card wide pm-card">
+        <div class="ec-time"><i data-hv-bar="${data.deadline}" data-hv-total="${data.answerMs}"></i></div>
+        <p class="en-ask">${escHtml(data.icon)} ${escHtml(data.pack)}</p>
+        <h2 class="pm-q">${escHtml(data.question)}</h2>
+        <div class="pm-duel">${data.items.map((it, k) => `<div class="pm-side s${k}"><span class="pm-l">${k ? 'B' : 'A'}</span><b>${escHtml(it.name)}</b></div>`).join('<div class="pm-vs">VS</div>')}</div>
+        <div class="bf-progress"><div class="bar"><span id="pmprog" style="width:${Math.round(100 * data.received / Math.max(1, data.expected))}%"></span></div><small id="pmtxt">${data.received} / ${data.expected} réponse(s)</small></div>
+      </div>
+      <div class="toolbar" style="justify-content:center"><button class="secondary" onclick="hostAction('skipPhase')">⏭️ Révéler</button></div>`;
+  } else if (data.phase === 'reveal') {
+    const rs = data.results.slice().sort((a, b) => b.points - a.points);
+    app.innerHTML = `${QD_LOGO}${badge}
+      <div class="card wide pm-card">
+        <h2 class="pm-q sm">${escHtml(data.question)}</h2>
+        <div class="pm-duel">${data.items.map((it, k) => `<div class="pm-side s${k} ${k === data.winner ? 'win' : 'lose'}"><span class="pm-l">${k === data.winner ? '✓' : (k ? 'B' : 'A')}</span><b>${escHtml(it.name)}</b><em>${pmFmt(it.value, data.kind, data.unit)}</em>${it.note ? `<small>${escHtml(it.note)}</small>` : ''}</div>`).join('<div class="pm-vs">VS</div>')}</div>
+        ${data.packNote ? `<p class="hint">${escHtml(data.packNote)}</p>` : ''}
+        <div class="player-grid">${rs.map(r => `<div class="pill ${r.ok ? 'ok' : r.answered ? 'ko' : ''}">${escHtml(r.name)}${r.ok ? ` · +${r.points}${r.streak >= 2 ? ` · 🔥${r.streak}` : ''}` : r.answered ? ' · ✗' : ' ·'}</div>`).join('')}</div>
+      </div>
+      <div class="toolbar" style="justify-content:center"><button class="secondary" onclick="hostAction('skipPhase')">⏭️ ${data.isLast ? 'Résultats' : 'Suivant'}</button></div>`;
+    if (window.HVSfx) HVSfx.play('good', 200);
+  }
+}
+function updatePlusmoins(data) {
+  if (data.kind !== 'progress') return;
+  const bar = document.getElementById('pmprog'), txt = document.getElementById('pmtxt');
+  if (bar) bar.style.width = `${Math.round((data.received / Math.max(1, data.expected)) * 100)}%`;
+  if (txt) txt.textContent = `${data.received} / ${data.expected} réponse(s)`;
+}
+function revealPlusmoins(data) {
+  if (data.phase !== 'end') return;
+  clearInterval(cgTicker); pmLastKey = '';
+  if (!data.error) confetti(60);
+  app.innerHTML = `${QD_LOGO}${roundBadge('⚖️ Plus ou moins · résultat')}
+    <div class="card wide">
+      ${data.error ? `<h2 class="title-font">${escHtml(data.error)}</h2>` : (data.ranking[0] && data.ranking[0].points > 0 ? `<h2 class="title-font" style="color:var(--yellow)">⚖️ Fine balance : ${escHtml(data.ranking[0].name)}</h2>` : `<h2 class="title-font">😅 Personne n'a marqué de point</h2>`)}
+      ${!data.error && data.ranking.length ? hvGamePodium(data.ranking) : ''}
+      ${data.error ? '' : `<table class="cg-stats hv-stats"><thead><tr><th>Joueur</th><th>✅ Bonnes réponses</th><th>🔥 Meilleure série</th><th>Points</th></tr></thead><tbody>
+        ${data.ranking.map(r => `<tr><td>${escHtml(r.name)}</td><td>${r.correct} / ${data.total}</td><td>${r.best}</td><td><b>${r.points}</b></td></tr>`).join('')}</tbody></table>`}
+    </div>`;
+  addButton('yellow', '🏁 Terminer', () => hostAction('finish'));
+}
+// ============================================================
+// PLAIDOIRIE — écran TV : la motion, les avocats, leurs procédés imposés, le verdict
+// ============================================================
+let pdLastKey = '';
+function pdSide(s, opts = {}) {
+  return `<div class="pl-side ${s.side === 'Pour' ? 'pour' : 'contre'} ${opts.active ? 'act' : ''} ${opts.dim ? 'dim' : ''}">
+    <span class="pl-tag">${s.side === 'Pour' ? '👍 POUR' : '👎 CONTRE'}</span><b>${escHtml(s.name)}</b>
+    ${s.device ? `<div class="pl-dev"><small>Procédé imposé</small><strong>${escHtml(s.device.name)}</strong><i>${escHtml(s.device.def)}</i><em>${escHtml(s.device.ex)}</em></div>` : ''}
+    ${opts.extra || ''}</div>`;
+}
+function renderPlaidoirie(data) {
+  clearInterval(cgTicker);
+  const key = `${data.phase}|${data.index}|${data.speaker ?? ''}`;
+  if (key === pdLastKey && document.querySelector('.pl-card')) return;
+  pdLastKey = key;
+  const badge = roundBadge(`⚖️ Plaidoirie · ${data.index} / ${data.total}`);
+  const motion = `<p class="en-ask">${escHtml(data.icon)} La cour examine la motion</p><h2 class="pl-motion">« ${escHtml(data.motion)} »</h2>`;
+  if (data.phase === 'prep') {
+    app.innerHTML = `${QD_LOGO}${badge}
+      <div class="card wide pl-card">
+        <div class="ec-time"><i data-hv-bar="${data.deadline}" data-hv-total="${data.prepMs}"></i></div>
+        ${motion}
+        <div class="pl-sides">${data.sides.map(s => pdSide(s)).join('')}</div>
+        <p class="es-lead">Préparez vos arguments ! Chaque avocat doit glisser son procédé dans sa plaidoirie.</p>
+      </div>
+      <div class="toolbar" style="justify-content:center"><button class="secondary" onclick="hostAction('skipPhase')">▶️ Commencer</button></div>`;
+  } else if (data.phase === 'plead') {
+    app.innerHTML = `${QD_LOGO}${badge}
+      <div class="card wide pl-card">
+        ${motion}
+        <div class="pl-sides">${data.sides.map((s, k) => pdSide(s, { active: k === data.speaker, dim: k !== data.speaker, extra: k === data.speaker ? `<div class="timer-ring" data-hv-deadline="${data.deadline}" data-hv-total="${data.pleadMs}" data-hv-low="10"></div>` : '' })).join('')}</div>
+        <p class="es-lead">🎤 Silence dans la salle : <b>${escHtml(data.sides[data.speaker].name)}</b> a la parole.</p>
+      </div>
+      <div class="toolbar" style="justify-content:center"><button class="secondary" onclick="hostAction('skipPhase')">⏭️ ${data.speaker === 0 ? 'Au tour de la défense' : 'Passer au vote'}</button></div>`;
+    if (window.HVSfx) HVSfx.play('tick', 0);
+  } else if (data.phase === 'vote') {
+    app.innerHTML = `${QD_LOGO}${badge}
+      <div class="card wide pl-card">
+        <div class="ec-time"><i data-hv-bar="${data.deadline}" data-hv-total="${data.voteMs}"></i></div>
+        ${motion}
+        <h2 class="in-big">⚖️ Le public délibère…</h2>
+        <p class="es-lead">Qui a été le plus convaincant ? Et chaque procédé a-t-il été bien placé ?</p>
+        <div class="bf-progress"><div class="bar"><span id="plprog" style="width:${Math.round(100 * data.received / Math.max(1, data.expected))}%"></span></div><small id="pltxt">${data.received} / ${data.expected} vote(s)</small></div>
+      </div>
+      <div class="toolbar" style="justify-content:center"><button class="secondary" onclick="hostAction('skipPhase')">⏭️ Verdict</button></div>`;
+  } else if (data.phase === 'reveal') {
+    app.innerHTML = `${QD_LOGO}${badge}
+      <div class="card wide pl-card">
+        ${motion}
+        <h2 class="in-big ok">${data.winner === null ? '🤝 Égalité parfaite !' : `🏆 La cour donne raison à ${escHtml(data.results[data.winner].name)} !`}</h2>
+        <div class="pl-sides">${data.results.map((r, k) => pdSide({ ...data.sides[k], device: null }, { active: k === data.winner, extra: `<p class="pl-res">🗳️ ${r.votes} vote(s)${r.device ? `<br>${r.devOk ? '✅' : '❌'} ${escHtml(r.device.name)} (${r.devYes}/${data.voters})` : ''}</p><p class="pl-pts">+${r.points}</p>` })).join('')}</div>
+      </div>
+      <div class="toolbar" style="justify-content:center"><button class="secondary" onclick="hostAction('skipPhase')">⏭️ ${data.isLast ? 'Résultats' : 'Affaire suivante'}</button></div>`;
+    if (window.HVSfx) HVSfx.play('good', 200);
+  }
+}
+function updatePlaidoirie(data) {
+  if (data.kind !== 'progress') return;
+  const bar = document.getElementById('plprog'), txt = document.getElementById('pltxt');
+  if (bar) bar.style.width = `${Math.round((data.received / Math.max(1, data.expected)) * 100)}%`;
+  if (txt) txt.textContent = `${data.received} / ${data.expected} vote(s)`;
+}
+function revealPlaidoirie(data) {
+  if (data.phase !== 'end') return;
+  clearInterval(cgTicker); pdLastKey = '';
+  if (!data.error) confetti(60);
+  app.innerHTML = `${QD_LOGO}${roundBadge('⚖️ Plaidoirie · résultat')}
+    <div class="card wide">
+      ${data.error ? `<h2 class="title-font">${escHtml(data.error)}</h2>` : (data.ranking[0] && data.ranking[0].points > 0 ? `<h2 class="title-font" style="color:var(--yellow)">⚖️ Ténor du barreau : ${escHtml(data.ranking[0].name)}</h2>` : `<h2 class="title-font">😅 Personne n'a marqué de point</h2>`)}
+      ${!data.error && data.ranking.length ? hvGamePodium(data.ranking) : ''}
+      ${data.error ? '' : `<table class="cg-stats hv-stats"><thead><tr><th>Joueur</th><th>🎤 Plaidoiries</th><th>🗳️ Votes reçus</th><th>🎯 Procédés réussis</th><th>Points</th></tr></thead><tbody>
+        ${data.ranking.map(r => `<tr><td>${escHtml(r.name)}</td><td>${r.pleas}</td><td>${r.votes}</td><td>${r.devices}</td><td><b>${r.points}</b></td></tr>`).join('')}</tbody></table>`}
     </div>`;
   addButton('yellow', '🏁 Terminer', () => hostAction('finish'));
 }
@@ -2977,7 +3404,7 @@ function renderQuizduel(data) {
         <p class="hint" id="qzdtxt"></p>
         <button id="qzSkipBtn" class="secondary">⏭️ Passer maintenant</button>
       </div>`;
-    startMiscTimer('miscTimer', data.deadline);
+    startMiscTimer('miscTimer', data.deadline, data.totalMs);
     document.getElementById('qzSkipBtn').onclick = () => hostAction('skipPhase');
   } else if (data.phase === 'pick') {
     const who = data.teamMode ? data.pickerTeamName : data.pickerName;
@@ -2992,7 +3419,7 @@ function renderQuizduel(data) {
         </div>
         <button id="qzSkipBtn" class="secondary">🎲 Choisir au hasard</button>
       </div>`;
-    startMiscTimer('miscTimer', data.deadline);
+    startMiscTimer('miscTimer', data.deadline, data.totalMs);
     document.getElementById('qzSkipBtn').onclick = () => hostAction('skipPhase');
   } else if (data.phase === 'question') {
     app.innerHTML = `
@@ -3008,7 +3435,7 @@ function renderQuizduel(data) {
         <p class="hint" id="qztxt">0 / 0 réponses reçues</p>
         <button id="qzSkipBtn" class="secondary">⏭️ Révéler maintenant</button>
       </div>`;
-    startMiscTimer('miscTimer', data.deadline);
+    startMiscTimer('miscTimer', data.deadline, data.totalMs);
     document.getElementById('qzSkipBtn').onclick = () => hostAction('skipPhase');
   } else if (data.phase === 'results') {
     const players = data.gains.map(g => ({ name: g.name, score: g.total, rank: g.rank, gained: g.gained }));

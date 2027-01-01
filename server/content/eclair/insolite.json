@@ -94,6 +94,126 @@
       "q": "La Terre n'est pas parfaitement ronde.",
       "correct": true,
       "explication": "Elle est légèrement aplatie aux pôles."
+    },
+    {
+      "q": "Les poissons ne dorment jamais.",
+      "correct": false,
+      "explication": "Ils ont des phases de repos, avec une activité ralentie, même s'ils n'ont pas de paupières."
+    },
+    {
+      "q": "Une pièce lâchée du haut de l'Empire State Building peut tuer un passant.",
+      "correct": false,
+      "explication": "Freinée par l'air, une petite pièce tombe trop lentement pour être mortelle."
+    },
+    {
+      "q": "Un chat retombe toujours sur ses pattes sans se blesser.",
+      "correct": false,
+      "explication": "Il se retourne très bien en l'air, mais une chute peut quand même le blesser gravement."
+    },
+    {
+      "q": "Les éléphants n'oublient jamais rien.",
+      "correct": false,
+      "explication": "Ils ont une excellente mémoire, mais pas une mémoire parfaite."
+    },
+    {
+      "q": "Toucher un crapaud donne des verrues.",
+      "correct": false,
+      "explication": "Les verrues sont dues à un virus humain, pas aux crapauds."
+    },
+    {
+      "q": "Un moustique peut transmettre le VIH.",
+      "correct": false,
+      "explication": "Le virus ne survit pas et ne se multiplie pas dans le moustique : il ne peut pas le transmettre."
+    },
+    {
+      "q": "Les tournesols suivent le soleil toute leur vie.",
+      "correct": false,
+      "explication": "Seules les jeunes plantes suivent le soleil ; une fois en fleur, elles restent tournées vers l'est."
+    },
+    {
+      "q": "L'eau parfaitement pure conduit très bien l'électricité.",
+      "correct": false,
+      "explication": "L'eau pure conduit très mal : ce sont les sels dissous qui rendent l'eau conductrice."
+    },
+    {
+      "q": "Les lemmings se suicident en masse en sautant des falaises.",
+      "correct": false,
+      "explication": "C'est une légende, popularisée par un documentaire de 1958 où la scène avait été mise en scène."
+    },
+    {
+      "q": "L'être humain descend du chimpanzé.",
+      "correct": false,
+      "explication": "Humains et chimpanzés ont un ancêtre commun, qui vivait il y a environ 6 à 7 millions d'années."
+    },
+    {
+      "q": "Plus le jaune d'un œuf est foncé, plus l'œuf est nourrissant.",
+      "correct": false,
+      "explication": "La couleur du jaune dépend surtout de l'alimentation de la poule (maïs, pigments)."
+    },
+    {
+      "q": "Les œufs à coquille brune sont plus nourrissants que les blancs.",
+      "correct": false,
+      "explication": "La couleur de la coquille dépend de la race de la poule, pas de la qualité de l'œuf."
+    },
+    {
+      "q": "Couper souvent ses cheveux les fait pousser plus vite.",
+      "correct": false,
+      "explication": "La pousse se fait à la racine : la coupe n'a aucun effet sur la vitesse."
+    },
+    {
+      "q": "Il naît plus de bébés les nuits de pleine lune.",
+      "correct": false,
+      "explication": "Les études sur des millions de naissances ne montrent aucun effet de la Lune."
+    },
+    {
+      "q": "Le cheval est incapable de vomir.",
+      "correct": true,
+      "explication": "Un muscle très puissant ferme l'entrée de son estomac."
+    },
+    {
+      "q": "Le koala peut dormir jusqu'à 20 heures par jour.",
+      "correct": true,
+      "explication": "Les feuilles d'eucalyptus apportent très peu d'énergie : il économise ses forces."
+    },
+    {
+      "q": "La loutre de mer range parfois un caillou dans un repli de peau sous le bras.",
+      "correct": true,
+      "explication": "Elle s'en sert pour casser les coquillages qu'elle mange."
+    },
+    {
+      "q": "Le ver de terre respire par la peau.",
+      "correct": true,
+      "explication": "C'est pour cela qu'il a besoin d'une peau humide."
+    },
+    {
+      "q": "Certaines grenouilles peuvent geler en hiver et revivre au printemps.",
+      "correct": true,
+      "explication": "La grenouille des bois d'Amérique du Nord supporte de geler en partie grâce au sucre de son sang."
+    },
+    {
+      "q": "Les bananes poussent la pointe tournée vers le haut.",
+      "correct": true,
+      "explication": "Elles se redressent vers la lumière en grandissant."
+    },
+    {
+      "q": "Le mot « abracadabra » était déjà utilisé dans l'Antiquité.",
+      "correct": true,
+      "explication": "On le trouve au IIIe siècle chez le médecin romain Serenus Sammonicus, comme formule contre la fièvre."
+    },
+    {
+      "q": "Il existe des lacs naturellement roses en Australie.",
+      "correct": true,
+      "explication": "Comme le lac Hillier : leur couleur vient de micro-algues et de bactéries."
+    },
+    {
+      "q": "On peut estimer la distance d'un orage en comptant les secondes entre l'éclair et le tonnerre.",
+      "correct": true,
+      "explication": "Le son parcourt environ 1 km en 3 secondes : 9 secondes, c'est environ 3 km."
+    },
+    {
+      "q": "Les deux pieds contiennent environ un quart des os du corps.",
+      "correct": true,
+      "explication": "26 os par pied, soit 52 sur 206."
     }
   ]
 }

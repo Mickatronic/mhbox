@@ -1,0 +1,118 @@
+{
+ "name": "Altitude des sommets",
+ "icon": "🏔️",
+ "tags": [
+  "géographie"
+ ],
+ "question": "Lequel est le plus haut ?",
+ "unit": "m",
+ "more": true,
+ "kind": "number",
+ "minRatio": 1.1,
+ "items": [
+  {
+   "name": "l'Everest",
+   "value": 8849
+  },
+  {
+   "name": "le K2",
+   "value": 8611
+  },
+  {
+   "name": "l'Aconcagua",
+   "value": 6961
+  },
+  {
+   "name": "le Chimborazo",
+   "value": 6263
+  },
+  {
+   "name": "le Denali",
+   "value": 6190
+  },
+  {
+   "name": "le Kilimandjaro",
+   "value": 5895
+  },
+  {
+   "name": "l'Elbrouz",
+   "value": 5642
+  },
+  {
+   "name": "le mont Kenya",
+   "value": 5199
+  },
+  {
+   "name": "le mont Ararat",
+   "value": 5137
+  },
+  {
+   "name": "le mont Blanc",
+   "value": 4806
+  },
+  {
+   "name": "le mont Rose",
+   "value": 4634
+  },
+  {
+   "name": "le Cervin",
+   "value": 4478
+  },
+  {
+   "name": "le mont Whitney",
+   "value": 4421
+  },
+  {
+   "name": "le Mauna Kea",
+   "value": 4207
+  },
+  {
+   "name": "le mont Fuji",
+   "value": 3776
+  },
+  {
+   "name": "le Teide",
+   "value": 3715
+  },
+  {
+   "name": "l'Aneto",
+   "value": 3404
+  },
+  {
+   "name": "le Vignemale",
+   "value": 3298
+  },
+  {
+   "name": "l'Olympe",
+   "value": 2918
+  },
+  {
+   "name": "le pic du Midi de Bigorre",
+   "value": 2877
+  },
+  {
+   "name": "le mont Sinaï",
+   "value": 2285
+  },
+  {
+   "name": "le mont Kosciuszko",
+   "value": 2228
+  },
+  {
+   "name": "le mont Ventoux",
+   "value": 1910
+  },
+  {
+   "name": "le puy de Dôme",
+   "value": 1465
+  },
+  {
+   "name": "le Grand Ballon (Vosges)",
+   "value": 1424
+  },
+  {
+   "name": "le Ben Nevis",
+   "value": 1345
+  }
+ ]
+}

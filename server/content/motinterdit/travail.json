@@ -1,0 +1,359 @@
+{
+ "name": "Travail et société",
+ "icon": "💼",
+ "tags": [
+  "classique"
+ ],
+ "cards": [
+  {
+   "word": "Réunion",
+   "forbidden": [
+    "collègues",
+    "salle",
+    "discuter",
+    "bureau",
+    "ordre du jour"
+   ]
+  },
+  {
+   "word": "Patron",
+   "forbidden": [
+    "chef",
+    "entreprise",
+    "directeur",
+    "employés",
+    "boss"
+   ]
+  },
+  {
+   "word": "Salaire",
+   "forbidden": [
+    "argent",
+    "payer",
+    "mois",
+    "travail",
+    "fiche de paie"
+   ]
+  },
+  {
+   "word": "Grève",
+   "forbidden": [
+    "manifestation",
+    "syndicat",
+    "arrêter",
+    "travail",
+    "revendication"
+   ]
+  },
+  {
+   "word": "Entretien d'embauche",
+   "forbidden": [
+    "CV",
+    "recruteur",
+    "poste",
+    "candidat",
+    "questions"
+   ]
+  },
+  {
+   "word": "Télétravail",
+   "forbidden": [
+    "maison",
+    "ordinateur",
+    "visio",
+    "bureau",
+    "distance"
+   ]
+  },
+  {
+   "word": "Retraite",
+   "forbidden": [
+    "âge",
+    "arrêter",
+    "travail",
+    "pension",
+    "vieux"
+   ]
+  },
+  {
+   "word": "Vacances scolaires",
+   "forbidden": [
+    "école",
+    "enfants",
+    "congés",
+    "été",
+    "élèves"
+   ]
+  },
+  {
+   "word": "Élection",
+   "forbidden": [
+    "voter",
+    "candidat",
+    "président",
+    "urne",
+    "bulletin"
+   ]
+  },
+  {
+   "word": "Impôts",
+   "forbidden": [
+    "payer",
+    "État",
+    "taxe",
+    "déclaration",
+    "revenus"
+   ]
+  },
+  {
+   "word": "Banque",
+   "forbidden": [
+    "argent",
+    "compte",
+    "carte",
+    "prêt",
+    "conseiller"
+   ]
+  },
+  {
+   "word": "Hôpital",
+   "forbidden": [
+    "médecin",
+    "malade",
+    "urgences",
+    "infirmière",
+    "soigner"
+   ]
+  },
+  {
+   "word": "Pompier",
+   "forbidden": [
+    "feu",
+    "camion",
+    "sauver",
+    "incendie",
+    "caserne"
+   ]
+  },
+  {
+   "word": "Policier",
+   "forbidden": [
+    "arrêter",
+    "uniforme",
+    "voleur",
+    "loi",
+    "gendarme"
+   ]
+  },
+  {
+   "word": "Professeur",
+   "forbidden": [
+    "école",
+    "élèves",
+    "enseigner",
+    "cours",
+    "classe"
+   ]
+  },
+  {
+   "word": "Médecin",
+   "forbidden": [
+    "malade",
+    "soigner",
+    "docteur",
+    "ordonnance",
+    "consultation"
+   ]
+  },
+  {
+   "word": "Avocat",
+   "forbidden": [
+    "tribunal",
+    "défendre",
+    "juge",
+    "procès",
+    "fruit"
+   ]
+  },
+  {
+   "word": "Cuisinier",
+   "forbidden": [
+    "restaurant",
+    "chef",
+    "plats",
+    "cuisine",
+    "recette"
+   ]
+  },
+  {
+   "word": "Astronaute",
+   "forbidden": [
+    "espace",
+    "fusée",
+    "Lune",
+    "combinaison",
+    "Thomas Pesquet"
+   ]
+  },
+  {
+   "word": "Journaliste",
+   "forbidden": [
+    "information",
+    "article",
+    "journal",
+    "interview",
+    "presse"
+   ]
+  },
+  {
+   "word": "Stagiaire",
+   "forbidden": [
+    "apprendre",
+    "entreprise",
+    "étudiant",
+    "café",
+    "stage"
+   ]
+  },
+  {
+   "word": "Pause café",
+   "forbidden": [
+    "machine",
+    "collègues",
+    "boire",
+    "travail",
+    "discuter"
+   ]
+  },
+  {
+   "word": "Vendredi",
+   "forbidden": [
+    "semaine",
+    "jour",
+    "week-end",
+    "fin",
+    "travail"
+   ]
+  },
+  {
+   "word": "Lundi",
+   "forbidden": [
+    "semaine",
+    "jour",
+    "début",
+    "week-end",
+    "travail"
+   ]
+  },
+  {
+   "word": "Ordinateur",
+   "forbidden": [
+    "écran",
+    "clavier",
+    "souris",
+    "internet",
+    "portable"
+   ]
+  },
+  {
+   "word": "Courriel",
+   "forbidden": [
+    "mail",
+    "envoyer",
+    "message",
+    "boîte",
+    "internet"
+   ]
+  },
+  {
+   "word": "Photocopieuse",
+   "forbidden": [
+    "copie",
+    "papier",
+    "bureau",
+    "imprimer",
+    "machine"
+   ]
+  },
+  {
+   "word": "Démission",
+   "forbidden": [
+    "quitter",
+    "travail",
+    "lettre",
+    "partir",
+    "poste"
+   ]
+  },
+  {
+   "word": "Promotion",
+   "forbidden": [
+    "augmentation",
+    "poste",
+    "chef",
+    "monter",
+    "réduction"
+   ]
+  },
+  {
+   "word": "Start-up",
+   "forbidden": [
+    "entreprise",
+    "jeune",
+    "innovation",
+    "levée de fonds",
+    "licorne"
+   ]
+  },
+  {
+   "word": "Bouchon",
+   "forbidden": [
+    "route",
+    "voiture",
+    "embouteillage",
+    "bouteille",
+    "liège"
+   ]
+  },
+  {
+   "word": "Publicité",
+   "forbidden": [
+    "pub",
+    "télé",
+    "marque",
+    "vendre",
+    "affiche"
+   ]
+  },
+  {
+   "word": "Influenceur",
+   "forbidden": [
+    "réseaux sociaux",
+    "Instagram",
+    "abonnés",
+    "vidéo",
+    "placement"
+   ]
+  },
+  {
+   "word": "Manifestation",
+   "forbidden": [
+    "défiler",
+    "rue",
+    "pancarte",
+    "grève",
+    "slogan"
+   ]
+  },
+  {
+   "word": "Tribunal",
+   "forbidden": [
+    "juge",
+    "procès",
+    "avocat",
+    "justice",
+    "condamner"
+   ]
+  }
+ ]
+}

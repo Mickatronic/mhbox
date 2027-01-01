@@ -214,6 +214,166 @@
       "q": "La Norvège fait partie de l'Union européenne.",
       "correct": false,
       "explication": "Elle a refusé l'adhésion par référendum en 1972 et 1994."
+    },
+    {
+      "q": "Le sommet du mont Blanc est en Suisse.",
+      "correct": false,
+      "explication": "Il se trouve à la frontière entre la France et l'Italie."
+    },
+    {
+      "q": "La Belgique a une frontière avec l'Espagne.",
+      "correct": false,
+      "explication": "La France les sépare entièrement."
+    },
+    {
+      "q": "La langue officielle du Brésil est l'espagnol.",
+      "correct": false,
+      "explication": "C'est le portugais, héritage de la colonisation portugaise."
+    },
+    {
+      "q": "La capitale du Canada est Toronto.",
+      "correct": false,
+      "explication": "C'est Ottawa, même si Toronto est la plus grande ville du pays."
+    },
+    {
+      "q": "La capitale du Maroc est Casablanca.",
+      "correct": false,
+      "explication": "C'est Rabat ; Casablanca est la plus grande ville."
+    },
+    {
+      "q": "La capitale de la Nouvelle-Zélande est Auckland.",
+      "correct": false,
+      "explication": "C'est Wellington, au sud de l'île du Nord."
+    },
+    {
+      "q": "La capitale de l'Inde est Bombay (Mumbai).",
+      "correct": false,
+      "explication": "C'est New Delhi."
+    },
+    {
+      "q": "Le Rhin se jette dans la Méditerranée.",
+      "correct": false,
+      "explication": "Il se jette dans la mer du Nord, aux Pays-Bas. C'est le Rhône qui rejoint la Méditerranée."
+    },
+    {
+      "q": "La Sicile appartient à la Grèce.",
+      "correct": false,
+      "explication": "La Sicile est une région d'Italie."
+    },
+    {
+      "q": "Le Japon est formé d'une seule grande île.",
+      "correct": false,
+      "explication": "Il compte quatre grandes îles (Honshu, Hokkaido, Kyushu, Shikoku) et des milliers de petites."
+    },
+    {
+      "q": "Le Groenland est un continent.",
+      "correct": false,
+      "explication": "C'est la plus grande île du monde, rattachée au royaume du Danemark."
+    },
+    {
+      "q": "La mer Morte est remplie d'eau douce.",
+      "correct": false,
+      "explication": "Elle est l'une des étendues d'eau les plus salées du monde : on y flotte sans effort."
+    },
+    {
+      "q": "Le Nil coule du nord vers le sud.",
+      "correct": false,
+      "explication": "Il coule du sud vers le nord, jusqu'à la Méditerranée."
+    },
+    {
+      "q": "L'Everest est un volcan.",
+      "correct": false,
+      "explication": "C'est un sommet de l'Himalaya, formé par la collision de l'Inde avec l'Asie."
+    },
+    {
+      "q": "La Corse est une région italienne.",
+      "correct": false,
+      "explication": "Elle est française depuis 1768."
+    },
+    {
+      "q": "Le Luxembourg a une frontière avec les Pays-Bas.",
+      "correct": false,
+      "explication": "Ses voisins sont la Belgique, la France et l'Allemagne."
+    },
+    {
+      "q": "L'Australie compte plus d'habitants que la France.",
+      "correct": false,
+      "explication": "Environ 27 millions d'habitants, contre environ 68 millions pour la France."
+    },
+    {
+      "q": "La Bretagne est la plus grande région de France métropolitaine.",
+      "correct": false,
+      "explication": "La plus grande est la Nouvelle-Aquitaine."
+    },
+    {
+      "q": "Le Danemark a une frontière terrestre avec la Norvège.",
+      "correct": false,
+      "explication": "Sa seule frontière terrestre est avec l'Allemagne."
+    },
+    {
+      "q": "L'Amazone se jette dans l'océan Pacifique.",
+      "correct": false,
+      "explication": "Il se jette dans l'océan Atlantique, au nord du Brésil."
+    },
+    {
+      "q": "Lyon est la deuxième ville la plus peuplée de France.",
+      "correct": false,
+      "explication": "C'est Marseille ; Lyon est troisième (en nombre d'habitants de la commune)."
+    },
+    {
+      "q": "La république d'Irlande fait partie du Royaume-Uni.",
+      "correct": false,
+      "explication": "Elle est indépendante ; seule l'Irlande du Nord fait partie du Royaume-Uni."
+    },
+    {
+      "q": "L'Australie est à la fois un pays et un continent.",
+      "correct": true,
+      "explication": "Le continent australien porte le même nom que le pays qui l'occupe presque entièrement."
+    },
+    {
+      "q": "La Bolivie a deux capitales.",
+      "correct": true,
+      "explication": "Sucre est la capitale constitutionnelle et La Paz le siège du gouvernement."
+    },
+    {
+      "q": "Le Lesotho est entièrement entouré par l'Afrique du Sud.",
+      "correct": true,
+      "explication": "C'est un royaume enclavé dans un seul autre pays."
+    },
+    {
+      "q": "La Réunion est un département français de l'océan Indien.",
+      "correct": true,
+      "explication": "Elle se trouve à l'est de Madagascar."
+    },
+    {
+      "q": "Le Rhin traverse notamment la Suisse, l'Allemagne et les Pays-Bas.",
+      "correct": true,
+      "explication": "Il marque aussi la frontière entre la France et l'Allemagne en Alsace."
+    },
+    {
+      "q": "Le Vatican est situé à l'intérieur de la ville de Rome.",
+      "correct": true,
+      "explication": "C'est un État indépendant enclavé dans Rome."
+    },
+    {
+      "q": "L'Indonésie compte plus de 17 000 îles.",
+      "correct": true,
+      "explication": "C'est le plus grand archipel du monde."
+    },
+    {
+      "q": "Le lac Titicaca est partagé entre le Pérou et la Bolivie.",
+      "correct": true,
+      "explication": "Il est situé à plus de 3 800 m d'altitude."
+    },
+    {
+      "q": "La Norvège a une frontière avec la Russie.",
+      "correct": true,
+      "explication": "À l'extrême nord, au-delà du cercle polaire."
+    },
+    {
+      "q": "Les États-Unis ont acheté l'Alaska à la Russie.",
+      "correct": true,
+      "explication": "En 1867, pour 7,2 millions de dollars."
     }
   ]
 }

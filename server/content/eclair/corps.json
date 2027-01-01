@@ -159,6 +159,146 @@
       "q": "On ne peut pas avaler la tête en bas.",
       "correct": false,
       "explication": "La déglutition fonctionne grâce aux muscles, même la tête en bas."
+    },
+    {
+      "q": "Un cheveu déjà poussé peut devenir blanc en une nuit après un grand choc.",
+      "correct": false,
+      "explication": "La partie visible du cheveu est morte : elle ne change pas de couleur. Seuls les nouveaux cheveux peuvent pousser blancs."
+    },
+    {
+      "q": "Se raser fait repousser les poils plus épais.",
+      "correct": false,
+      "explication": "Le poil coupé a une extrémité plus nette qui paraît plus drue, mais il ne repousse ni plus épais ni plus foncé."
+    },
+    {
+      "q": "Le cœur s'arrête un instant quand on éternue.",
+      "correct": false,
+      "explication": "Le rythme cardiaque peut varier légèrement, mais le cœur ne s'arrête pas."
+    },
+    {
+      "q": "Se baigner juste après un repas provoque à coup sûr une hydrocution.",
+      "correct": false,
+      "explication": "Aucune étude ne le montre. L'hydrocution est surtout liée au choc thermique (eau froide, corps très chaud)."
+    },
+    {
+      "q": "Le cerveau est un muscle.",
+      "correct": false,
+      "explication": "C'est un organe fait de neurones et de cellules gliales, pas de fibres musculaires."
+    },
+    {
+      "q": "Les gauchers représentent moins de 1 % de la population.",
+      "correct": false,
+      "explication": "Ils représentent environ 10 % de la population."
+    },
+    {
+      "q": "Le corps humain n'a qu'un seul rein.",
+      "correct": false,
+      "explication": "Nous en avons deux, mais on peut vivre normalement avec un seul."
+    },
+    {
+      "q": "Le cœur humain a deux cavités.",
+      "correct": false,
+      "explication": "Il en a quatre : deux oreillettes et deux ventricules."
+    },
+    {
+      "q": "L'être humain a 24 paires de côtes.",
+      "correct": false,
+      "explication": "Il en a 12 paires, soit 24 côtes au total."
+    },
+    {
+      "q": "Le groupe sanguin O est le plus rare.",
+      "correct": false,
+      "explication": "C'est même souvent le plus répandu (O+). Le plus rare en France est AB négatif."
+    },
+    {
+      "q": "On ne peut pas vivre avec un seul poumon.",
+      "correct": false,
+      "explication": "C'est possible : certaines personnes vivent avec un seul poumon après une opération."
+    },
+    {
+      "q": "Avaler des pépins de pomme fait pousser un pommier dans le ventre.",
+      "correct": false,
+      "explication": "Sans lumière ni terre, impossible : les pépins sont simplement éliminés."
+    },
+    {
+      "q": "Les dents sont des os.",
+      "correct": false,
+      "explication": "Elles sont faites d'émail, de dentine et de pulpe ; contrairement aux os, l'émail ne se répare pas."
+    },
+    {
+      "q": "Les larmes sont de l'eau pure.",
+      "correct": false,
+      "explication": "Elles contiennent du sel, des protéines et des substances qui protègent l'œil des microbes."
+    },
+    {
+      "q": "La transpiration sent mauvais dès qu'elle sort de la peau.",
+      "correct": false,
+      "explication": "La sueur fraîche n'a presque pas d'odeur : ce sont les bactéries de la peau qui la transforment."
+    },
+    {
+      "q": "On ne rêve que quelques nuits par an.",
+      "correct": false,
+      "explication": "On rêve toutes les nuits, surtout pendant le sommeil paradoxal ; on ne s'en souvient simplement pas toujours."
+    },
+    {
+      "q": "Le foie se trouve du côté gauche du corps.",
+      "correct": false,
+      "explication": "Il est principalement à droite, sous les côtes."
+    },
+    {
+      "q": "Boire de l'eau de mer par petites gorgées permet de se désaltérer.",
+      "correct": false,
+      "explication": "Elle est trop salée : pour éliminer ce sel, les reins utilisent plus d'eau qu'on n'en a bu."
+    },
+    {
+      "q": "L'émail des dents est la substance la plus dure du corps humain.",
+      "correct": true,
+      "explication": "Il est plus dur que les os, mais il ne se régénère pas."
+    },
+    {
+      "q": "Le cœur possède son propre système électrique.",
+      "correct": true,
+      "explication": "Le nœud sinusal déclenche chaque battement : un cœur peut même battre quelques instants hors du corps."
+    },
+    {
+      "q": "Les empreintes digitales se forment avant la naissance.",
+      "correct": true,
+      "explication": "Elles apparaissent pendant la grossesse, vers le 4e mois, et ne changent plus ensuite."
+    },
+    {
+      "q": "L'intestin grêle mesure plusieurs mètres de long.",
+      "correct": true,
+      "explication": "Il mesure en moyenne 6 à 7 mètres chez l'adulte."
+    },
+    {
+      "q": "On cligne des yeux plus de 10 000 fois par jour.",
+      "correct": true,
+      "explication": "Environ 15 à 20 fois par minute, soit plus de 14 000 fois par jour éveillé."
+    },
+    {
+      "q": "Les os sont des tissus vivants qui se renouvellent.",
+      "correct": true,
+      "explication": "Le squelette se renouvelle entièrement en une dizaine d'années environ."
+    },
+    {
+      "q": "Un cerveau adulte pèse environ 1,3 à 1,4 kg.",
+      "correct": true,
+      "explication": "Soit environ 2 % du poids du corps."
+    },
+    {
+      "q": "La cornée de l'œil n'a pas de vaisseaux sanguins.",
+      "correct": true,
+      "explication": "Elle doit rester transparente : elle reçoit l'oxygène directement de l'air et des larmes."
+    },
+    {
+      "q": "Le bâillement est contagieux.",
+      "correct": true,
+      "explication": "Voir, entendre ou même lire le mot « bâiller » suffit souvent à déclencher un bâillement."
+    },
+    {
+      "q": "Les reins filtrent environ 180 litres de plasma sanguin par jour.",
+      "correct": true,
+      "explication": "L'essentiel est réabsorbé : seuls 1 à 2 litres finissent en urine."
     }
   ]
 }

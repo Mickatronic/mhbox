@@ -534,6 +534,270 @@
         "Zorro"
       ],
       "source": "Terminator 2 (1991)."
+    },
+    {
+      "q": "Houston, nous avons un problème.",
+      "author": "Jim Lovell (Tom Hanks)",
+      "others": [
+        "Neil Armstrong",
+        "Buzz Aldrin",
+        "Ed Harris",
+        "Matthew McConaughey",
+        "George Clooney"
+      ],
+      "source": "Apollo 13 (1995)."
+    },
+    {
+      "q": "Je vois des gens qui sont morts.",
+      "author": "Cole (Haley Joel Osment)",
+      "others": [
+        "Danny (Shining)",
+        "Carol Anne (Poltergeist)",
+        "Harry Potter",
+        "Elliott (E.T.)",
+        "Kevin (Maman, j'ai raté l'avion)"
+      ],
+      "source": "Sixième Sens (1999)."
+    },
+    {
+      "q": "Vous ne supportez pas la vérité !",
+      "author": "Jack Nicholson",
+      "others": [
+        "Tom Cruise",
+        "Al Pacino",
+        "Kevin Spacey",
+        "Robert De Niro",
+        "Demi Moore"
+      ],
+      "source": "« You can't handle the truth! », Des hommes d'honneur (1992)."
+    },
+    {
+      "q": "Cours, Forrest, cours !",
+      "author": "Jenny",
+      "others": [
+        "Le lieutenant Dan",
+        "Bubba",
+        "La mère de Forrest",
+        "Rocky Balboa",
+        "Rose (Titanic)"
+      ],
+      "source": "Forrest Gump (1994)."
+    },
+    {
+      "q": "Ce n'est qu'une égratignure.",
+      "author": "Le Chevalier noir",
+      "others": [
+        "Le roi Arthur",
+        "Lancelot",
+        "Robin des Bois",
+        "Don Quichotte",
+        "Perceval"
+      ],
+      "source": "Après avoir perdu un bras, dans Monty Python : Sacré Graal ! (1975)."
+    },
+    {
+      "q": "J'adore l'odeur du napalm au petit matin.",
+      "author": "Le lieutenant-colonel Kilgore",
+      "others": [
+        "Rambo",
+        "Le sergent Hartman",
+        "Le colonel Kurtz",
+        "Le capitaine Willard",
+        "Le lieutenant Dan"
+      ],
+      "source": "Apocalypse Now (1979)."
+    },
+    {
+      "q": "Je suis désolé, Dave. Je crains de ne pouvoir faire ça.",
+      "author": "HAL 9000",
+      "others": [
+        "R2-D2",
+        "Terminator",
+        "WALL-E",
+        "C-3PO",
+        "Skynet"
+      ],
+      "source": "L'ordinateur de 2001 : l'Odyssée de l'espace (1968)."
+    },
+    {
+      "q": "Je suis Iron Man.",
+      "author": "Tony Stark",
+      "others": [
+        "Bruce Wayne",
+        "Peter Parker",
+        "Steve Rogers",
+        "Thor",
+        "Clark Kent"
+      ],
+      "source": "Dernière phrase d'Iron Man (2008)."
+    },
+    {
+      "q": "Avengers, rassemblement !",
+      "author": "Captain America",
+      "others": [
+        "Nick Fury",
+        "Iron Man",
+        "Thor",
+        "Black Widow",
+        "Hulk"
+      ],
+      "source": "« Avengers… assemble! », Avengers : Endgame (2019)."
+    },
+    {
+      "q": "Ce que l'on fait dans la vie résonne dans l'éternité.",
+      "author": "Maximus (Russell Crowe)",
+      "others": [
+        "Commode",
+        "Léonidas",
+        "Spartacus",
+        "Ben-Hur",
+        "William Wallace"
+      ],
+      "source": "Gladiator (2000)."
+    },
+    {
+      "q": "Bienvenue à Jurassic Park.",
+      "author": "John Hammond",
+      "others": [
+        "Ian Malcolm",
+        "Alan Grant",
+        "Owen Grady",
+        "Indiana Jones",
+        "Le chef Brody"
+      ],
+      "source": "Jurassic Park (1993)."
+    },
+    {
+      "q": "La première règle du Fight Club est : il est interdit de parler du Fight Club.",
+      "author": "Tyler Durden (Brad Pitt)",
+      "others": [
+        "Edward Norton",
+        "Leonardo DiCaprio",
+        "Keanu Reeves",
+        "Johnny Depp",
+        "Matt Damon"
+      ],
+      "source": "Fight Club (1999)."
+    },
+    {
+      "q": "Rosebud…",
+      "author": "Charles Foster Kane",
+      "others": [
+        "Vito Corleone",
+        "Rick Blaine",
+        "Norman Bates",
+        "Jay Gatsby",
+        "Scarlett O'Hara"
+      ],
+      "source": "Le dernier mot du héros, au début de Citizen Kane (1941)."
+    },
+    {
+      "q": "Franchement, ma chère, c'est le cadet de mes soucis.",
+      "author": "Rhett Butler",
+      "others": [
+        "Rick Blaine",
+        "Ashley Wilkes",
+        "James Bond",
+        "Jack Dawson",
+        "M. Darcy"
+      ],
+      "source": "Autant en emporte le vent (1939)."
+    },
+    {
+      "q": "Nous aurons toujours Paris.",
+      "author": "Rick (Humphrey Bogart)",
+      "others": [
+        "Rhett Butler",
+        "Jack Dawson",
+        "James Bond",
+        "Gene Kelly",
+        "Cary Grant"
+      ],
+      "source": "Casablanca (1942)."
+    },
+    {
+      "q": "Je ne suis pas un numéro, je suis un homme libre !",
+      "author": "Le Numéro 6",
+      "others": [
+        "James Bond",
+        "Fox Mulder",
+        "Jason Bourne",
+        "MacGyver",
+        "Le Numéro 2"
+      ],
+      "source": "La série Le Prisonnier (1967)."
+    },
+    {
+      "q": "Tu ne sais rien, Jon Snow.",
+      "author": "Ygritte",
+      "others": [
+        "Daenerys Targaryen",
+        "Arya Stark",
+        "Cersei Lannister",
+        "Sansa Stark",
+        "Melisandre"
+      ],
+      "source": "Game of Thrones."
+    },
+    {
+      "q": "C'est moi qui frappe à la porte.",
+      "author": "Walter White",
+      "others": [
+        "Tony Soprano",
+        "Jesse Pinkman",
+        "Saul Goodman",
+        "Dexter Morgan",
+        "Tommy Shelby"
+      ],
+      "source": "« I am the one who knocks », Breaking Bad."
+    },
+    {
+      "q": "On faisait une pause !",
+      "author": "Ross Geller",
+      "others": [
+        "Chandler Bing",
+        "Joey Tribbiani",
+        "Rachel Green",
+        "Ted Mosby",
+        "Sheldon Cooper"
+      ],
+      "source": "« We were on a break! », Friends."
+    },
+    {
+      "q": "Ça va être légen… attends la suite… daire !",
+      "author": "Barney Stinson",
+      "others": [
+        "Ted Mosby",
+        "Joey Tribbiani",
+        "Sheldon Cooper",
+        "Chandler Bing",
+        "Marshall Eriksen"
+      ],
+      "source": "How I Met Your Mother."
+    },
+    {
+      "q": "Dis bonjour à mon petit ami !",
+      "author": "Tony Montana",
+      "others": [
+        "Vito Corleone",
+        "Travis Bickle",
+        "Le Joker",
+        "Tony Soprano",
+        "Rambo"
+      ],
+      "source": "« Say hello to my little friend! », Scarface (1983)."
+    },
+    {
+      "q": "Vas-y, fais-moi plaisir.",
+      "author": "L'inspecteur Harry",
+      "others": [
+        "Rambo",
+        "John McClane",
+        "Rocky Balboa",
+        "Terminator",
+        "Indiana Jones"
+      ],
+      "source": "« Go ahead, make my day », Le Retour de l'inspecteur Harry (1983), avec Clint Eastwood."
     }
   ]
 }

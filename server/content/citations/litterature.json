@@ -1,0 +1,297 @@
+{
+  "name": "Littérature & poésie",
+  "icon": "📚",
+  "tags": [
+    "littérature"
+  ],
+  "quotes": [
+    {
+      "q": "Ô rage ! ô désespoir ! ô vieillesse ennemie !",
+      "author": "Pierre Corneille",
+      "others": [
+        "Jean Racine",
+        "Molière",
+        "Victor Hugo",
+        "William Shakespeare",
+        "Voltaire"
+      ],
+      "source": "Monologue de Don Diègue, Le Cid (1637)."
+    },
+    {
+      "q": "Rodrigue, as-tu du cœur ?",
+      "author": "Pierre Corneille",
+      "others": [
+        "Jean Racine",
+        "Molière",
+        "Marivaux",
+        "Beaumarchais",
+        "Victor Hugo"
+      ],
+      "source": "Don Diègue à son fils, Le Cid (1637)."
+    },
+    {
+      "q": "Maître Corbeau, sur un arbre perché, tenait en son bec un fromage.",
+      "author": "Jean de La Fontaine",
+      "others": [
+        "Ésope",
+        "Charles Perrault",
+        "Florian",
+        "Molière",
+        "Boileau"
+      ],
+      "source": "Le Corbeau et le Renard (1668)."
+    },
+    {
+      "q": "Tire la chevillette, la bobinette cherra.",
+      "author": "Charles Perrault",
+      "others": [
+        "Jean de La Fontaine",
+        "Les frères Grimm",
+        "Hans Christian Andersen",
+        "Madame d'Aulnoy",
+        "Florian"
+      ],
+      "source": "Le Petit Chaperon rouge (1697)."
+    },
+    {
+      "q": "Mais où sont les neiges d'antan ?",
+      "author": "François Villon",
+      "others": [
+        "Pierre de Ronsard",
+        "Joachim du Bellay",
+        "Rutebeuf",
+        "Charles d'Orléans",
+        "Clément Marot"
+      ],
+      "source": "Ballade des dames du temps jadis (XVe siècle)."
+    },
+    {
+      "q": "Un seul être vous manque, et tout est dépeuplé.",
+      "author": "Alphonse de Lamartine",
+      "others": [
+        "Victor Hugo",
+        "Alfred de Musset",
+        "Alfred de Vigny",
+        "Gérard de Nerval",
+        "Paul Verlaine"
+      ],
+      "source": "L'Isolement (1820)."
+    },
+    {
+      "q": "Waterloo ! Waterloo ! Waterloo ! morne plaine !",
+      "author": "Victor Hugo",
+      "others": [
+        "Alfred de Vigny",
+        "Alphonse de Lamartine",
+        "Chateaubriand",
+        "Stendhal",
+        "Alfred de Musset"
+      ],
+      "source": "L'Expiation, dans Les Châtiments (1853)."
+    },
+    {
+      "q": "Oh ! combien de marins, combien de capitaines…",
+      "author": "Victor Hugo",
+      "others": [
+        "Charles Baudelaire",
+        "Jules Verne",
+        "Arthur Rimbaud",
+        "Paul Valéry",
+        "Tristan Corbière"
+      ],
+      "source": "Oceano Nox (1836)."
+    },
+    {
+      "q": "Qu'importe le flacon, pourvu qu'on ait l'ivresse !",
+      "author": "Alfred de Musset",
+      "others": [
+        "Charles Baudelaire",
+        "Paul Verlaine",
+        "Arthur Rimbaud",
+        "Rabelais",
+        "Guillaume Apollinaire"
+      ],
+      "source": "La Coupe et les Lèvres (1832)."
+    },
+    {
+      "q": "Sois sage, ô ma douleur, et tiens-toi plus tranquille.",
+      "author": "Charles Baudelaire",
+      "others": [
+        "Paul Verlaine",
+        "Alfred de Musset",
+        "Gérard de Nerval",
+        "Stéphane Mallarmé",
+        "Victor Hugo"
+      ],
+      "source": "Recueillement (Les Fleurs du mal)."
+    },
+    {
+      "q": "Les sanglots longs des violons de l'automne…",
+      "author": "Paul Verlaine",
+      "others": [
+        "Arthur Rimbaud",
+        "Charles Baudelaire",
+        "Guillaume Apollinaire",
+        "Alfred de Musset",
+        "Paul Éluard"
+      ],
+      "source": "Chanson d'automne (1866), poème dont les vers ont servi de message codé en 1944."
+    },
+    {
+      "q": "Le ciel est, par-dessus le toit, si bleu, si calme !",
+      "author": "Paul Verlaine",
+      "others": [
+        "Arthur Rimbaud",
+        "Charles Baudelaire",
+        "Victor Hugo",
+        "Jacques Prévert",
+        "Paul Éluard"
+      ],
+      "source": "Écrit en prison, dans Sagesse (1881)."
+    },
+    {
+      "q": "Il faut être absolument moderne.",
+      "author": "Arthur Rimbaud",
+      "others": [
+        "Paul Verlaine",
+        "Guillaume Apollinaire",
+        "Charles Baudelaire",
+        "André Breton",
+        "Stéphane Mallarmé"
+      ],
+      "source": "Une saison en enfer (1873)."
+    },
+    {
+      "q": "Je suis le ténébreux, – le veuf, – l'inconsolé.",
+      "author": "Gérard de Nerval",
+      "others": [
+        "Charles Baudelaire",
+        "Alfred de Musset",
+        "Alfred de Vigny",
+        "Paul Verlaine",
+        "Victor Hugo"
+      ],
+      "source": "El Desdichado (1854)."
+    },
+    {
+      "q": "La Terre est bleue comme une orange.",
+      "author": "Paul Éluard",
+      "others": [
+        "Jacques Prévert",
+        "Louis Aragon",
+        "Guillaume Apollinaire",
+        "André Breton",
+        "Boris Vian"
+      ],
+      "source": "L'Amour la poésie (1929)."
+    },
+    {
+      "q": "À nous deux maintenant !",
+      "author": "Honoré de Balzac",
+      "others": [
+        "Stendhal",
+        "Gustave Flaubert",
+        "Émile Zola",
+        "Alexandre Dumas",
+        "Victor Hugo"
+      ],
+      "source": "Défi de Rastignac à Paris, à la fin du Père Goriot (1835)."
+    },
+    {
+      "q": "Tu seras un homme, mon fils.",
+      "author": "Rudyard Kipling",
+      "others": [
+        "Victor Hugo",
+        "Jack London",
+        "Antoine de Saint-Exupéry",
+        "Mark Twain",
+        "Robert Louis Stevenson"
+      ],
+      "source": "Dernier vers du poème Si (1910), traduit par André Maurois."
+    },
+    {
+      "q": "C'était le meilleur des temps, c'était le pire des temps.",
+      "author": "Charles Dickens",
+      "others": [
+        "Victor Hugo",
+        "Jane Austen",
+        "Léon Tolstoï",
+        "Oscar Wilde",
+        "Alexandre Dumas"
+      ],
+      "source": "Première phrase du Conte de deux cités (1859)."
+    },
+    {
+      "q": "Tous les animaux sont égaux, mais certains animaux sont plus égaux que d'autres.",
+      "author": "George Orwell",
+      "others": [
+        "Aldous Huxley",
+        "Jean de La Fontaine",
+        "Jonathan Swift",
+        "Franz Kafka",
+        "Lewis Carroll"
+      ],
+      "source": "La Ferme des animaux (1945)."
+    },
+    {
+      "q": "Je peux résister à tout, sauf à la tentation.",
+      "author": "Oscar Wilde",
+      "others": [
+        "George Bernard Shaw",
+        "Sacha Guitry",
+        "Molière",
+        "Charles Dickens",
+        "Mark Twain"
+      ],
+      "source": "L'Éventail de Lady Windermere (1892)."
+    },
+    {
+      "q": "Un cheval ! un cheval ! Mon royaume pour un cheval !",
+      "author": "William Shakespeare",
+      "others": [
+        "Pierre Corneille",
+        "Victor Hugo",
+        "Miguel de Cervantès",
+        "Christopher Marlowe",
+        "Molière"
+      ],
+      "source": "Cri du roi vaincu dans Richard III (vers 1592)."
+    },
+    {
+      "q": "Je suis homme, et rien de ce qui est humain ne m'est étranger.",
+      "author": "Térence",
+      "others": [
+        "Cicéron",
+        "Sénèque",
+        "Montaigne",
+        "Homère",
+        "Virgile"
+      ],
+      "source": "Auteur de comédies latines, IIe siècle av. J.-C."
+    },
+    {
+      "q": "Paris est une fête.",
+      "author": "Ernest Hemingway",
+      "others": [
+        "F. Scott Fitzgerald",
+        "Henry Miller",
+        "Victor Hugo",
+        "Honoré de Balzac",
+        "Jack Kerouac"
+      ],
+      "source": "Titre de ses souvenirs de jeunesse à Paris (publiés en 1964)."
+    },
+    {
+      "q": "Sésame, ouvre-toi !",
+      "author": "Ali Baba",
+      "others": [
+        "Aladdin",
+        "Sinbad le marin",
+        "Shéhérazade",
+        "Le génie de la lampe",
+        "Jafar"
+      ],
+      "source": "Ali Baba et les Quarante Voleurs, conte des Mille et Une Nuits."
+    }
+  ]
+}

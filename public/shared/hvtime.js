@@ -41,9 +41,10 @@
     const total = totalFor(deadline, Number(el.dataset.hvTotal) || 0);
     const left = Math.max(0, deadline - HVTime.now());
     const r = Math.max(0, Math.min(1, left / total));
-    el.dataset.hvOn = '1';
     el.style.transformOrigin = 'left center';
-    if (!el.animate || !left) { el.style.transform = `scaleX(${r})`; return; }
+    // Sans Web Animations (vieux navigateurs de TV / box) : la barre est mise à jour à chaque tick.
+    if (!el.animate || !left) { el.dataset.hvOn = 'js'; el.style.transform = `scaleX(${r})`; return; }
+    el.dataset.hvOn = '1';
     el.animate([{ transform: `scaleX(${r})` }, { transform: 'scaleX(0)' }], { duration: left, easing: 'linear', fill: 'forwards' });
   }
   function startRing(el, deadline) {
@@ -53,16 +54,20 @@
     el.dataset.hvOn = String(deadline);
     el.classList.add('hv-ring');
     el.style.setProperty('--hv-p', r);
+    delete el.dataset.hvJs;
     if (canAnimVar && el.animate && left) {
-      try { el.animate([{ '--hv-p': r }, { '--hv-p': 0 }], { duration: left, easing: 'linear', fill: 'forwards' }); } catch (e) { /* vieux navigateur : anneau fixe */ }
+      try { el.animate([{ '--hv-p': r }, { '--hv-p': 0 }], { duration: left, easing: 'linear', fill: 'forwards' }); return; } catch (e) { /* repli ci-dessous */ }
     }
+    if (left) el.dataset.hvJs = '1'; // anneau mis à jour à chaque tick (navigateurs de TV sans CSS.registerProperty)
   }
+  const ratio = (deadline, el) => Math.max(0, Math.min(1, (deadline - HVTime.now()) / totalFor(deadline, Number(el.dataset.hvTotal) || 0)));
   function fmt(left, mode) {
     const s = Math.max(0, Math.ceil(left / 1000));
     return mode === 's' ? `${s}s` : mode === 'n' ? String(s) : `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
   }
   function tick() {
     document.querySelectorAll('[data-hv-bar]:not([data-hv-on])').forEach(startBar);
+    document.querySelectorAll('[data-hv-bar][data-hv-on="js"]').forEach(el => { el.style.transform = `scaleX(${ratio(Number(el.dataset.hvBar), el)})`; });
     document.querySelectorAll('[data-hv-deadline], [data-cg-deadline]').forEach(el => {
       const deadline = Number(el.dataset.hvDeadline || el.dataset.cgDeadline);
       if (!deadline) return;
@@ -71,9 +76,20 @@
       if (el.firstChild && el.firstChild.nodeType === 3 && el.childNodes.length === 1) { if (el.firstChild.nodeValue !== txt) el.firstChild.nodeValue = txt; } else el.textContent = txt;
       el.classList.toggle('low', left <= (Number(el.dataset.hvLow) || 10) * 1000);
       if (el.classList.contains('timer-ring') && el.dataset.hvOn !== String(deadline)) startRing(el, deadline);
+      else if (el.dataset.hvJs) el.style.setProperty('--hv-p', ratio(deadline, el));
     });
   }
   setInterval(tick, 200);
+  // Une barre ou un anneau qui vient d'être inséré démarre tout de suite (avant l'affichage), au
+  // lieu d'apparaître plein jusqu'au tick suivant : plus de « flash » quand l'écran est redessiné.
+  let queued = false;
+  if (window.MutationObserver) {
+    new MutationObserver(() => {
+      if (queued) return;
+      queued = true;
+      Promise.resolve().then(() => { queued = false; tick(); });
+    }).observe(document.documentElement, { childList: true, subtree: true });
+  }
   HVTime.kick = tick;
   HVTime.sync().then(tick);
   window.HVTime = HVTime;

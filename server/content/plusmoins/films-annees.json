@@ -1,0 +1,142 @@
+{
+ "name": "Films : lequel est sorti en premier ?",
+ "icon": "🎬",
+ "tags": [
+  "cinéma"
+ ],
+ "question": "Lequel est sorti en premier ?",
+ "unit": "",
+ "more": false,
+ "kind": "year",
+ "minGap": 3,
+ "items": [
+  {
+   "name": "Blanche-Neige et les Sept Nains",
+   "value": 1937
+  },
+  {
+   "name": "Autant en emporte le vent",
+   "value": 1939
+  },
+  {
+   "name": "Psychose",
+   "value": 1960
+  },
+  {
+   "name": "Les Tontons flingueurs",
+   "value": 1963
+  },
+  {
+   "name": "La Grande Vadrouille",
+   "value": 1966
+  },
+  {
+   "name": "Le Parrain",
+   "value": 1972
+  },
+  {
+   "name": "Les Dents de la mer",
+   "value": 1975
+  },
+  {
+   "name": "Star Wars : Un nouvel espoir",
+   "value": 1977
+  },
+  {
+   "name": "Alien",
+   "value": 1979
+  },
+  {
+   "name": "E.T. l'extra-terrestre",
+   "value": 1982
+  },
+  {
+   "name": "Terminator",
+   "value": 1984
+  },
+  {
+   "name": "Retour vers le futur",
+   "value": 1985
+  },
+  {
+   "name": "Top Gun",
+   "value": 1986
+  },
+  {
+   "name": "Le Silence des agneaux",
+   "value": 1991
+  },
+  {
+   "name": "Jurassic Park",
+   "value": 1993
+  },
+  {
+   "name": "Les Visiteurs",
+   "value": 1993
+  },
+  {
+   "name": "Le Roi lion",
+   "value": 1994
+  },
+  {
+   "name": "Forrest Gump",
+   "value": 1994
+  },
+  {
+   "name": "Toy Story",
+   "value": 1995
+  },
+  {
+   "name": "Titanic",
+   "value": 1997
+  },
+  {
+   "name": "Le Dîner de cons",
+   "value": 1998
+  },
+  {
+   "name": "Matrix",
+   "value": 1999
+  },
+  {
+   "name": "Gladiator",
+   "value": 2000
+  },
+  {
+   "name": "Le Fabuleux Destin d'Amélie Poulain",
+   "value": 2001
+  },
+  {
+   "name": "Shrek",
+   "value": 2001
+  },
+  {
+   "name": "Harry Potter à l'école des sorciers",
+   "value": 2001
+  },
+  {
+   "name": "Bienvenue chez les Ch'tis",
+   "value": 2008
+  },
+  {
+   "name": "Avatar",
+   "value": 2009
+  },
+  {
+   "name": "Inception",
+   "value": 2010
+  },
+  {
+   "name": "Intouchables",
+   "value": 2011
+  },
+  {
+   "name": "La Reine des neiges",
+   "value": 2013
+  },
+  {
+   "name": "Barbie",
+   "value": 2023
+  }
+ ]
+}

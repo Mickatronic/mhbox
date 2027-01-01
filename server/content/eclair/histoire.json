@@ -194,6 +194,166 @@
       "q": "L'imprimerie à caractères mobiles a été développée en Europe par Gutenberg.",
       "correct": true,
       "explication": "Vers 1450, à Mayence."
+    },
+    {
+      "q": "Napoléon Ier est mort à Paris.",
+      "correct": false,
+      "explication": "Il est mort en exil sur l'île de Sainte-Hélène, dans l'Atlantique sud, en 1821."
+    },
+    {
+      "q": "La prise de la Bastille a eu lieu le 14 juillet 1790.",
+      "correct": false,
+      "explication": "C'était le 14 juillet 1789. En 1790 a eu lieu la fête de la Fédération."
+    },
+    {
+      "q": "Jeanne d'Arc a été brûlée à Paris.",
+      "correct": false,
+      "explication": "Elle a été brûlée à Rouen en 1431."
+    },
+    {
+      "q": "Louis XVI a été le dernier roi de France.",
+      "correct": false,
+      "explication": "Après lui ont régné Louis XVIII, Charles X puis Louis-Philippe, « roi des Français » jusqu'en 1848."
+    },
+    {
+      "q": "La Première Guerre mondiale a commencé en 1918.",
+      "correct": false,
+      "explication": "Elle a commencé en 1914 et s'est terminée en 1918."
+    },
+    {
+      "q": "Le mur de Berlin est tombé en 1991.",
+      "correct": false,
+      "explication": "Il est tombé le 9 novembre 1989."
+    },
+    {
+      "q": "Le premier pas sur la Lune date de 1959.",
+      "correct": false,
+      "explication": "Neil Armstrong a marché sur la Lune le 21 juillet 1969 (heure française)."
+    },
+    {
+      "q": "Christophe Colomb était espagnol.",
+      "correct": false,
+      "explication": "Il était très probablement originaire de Gênes, en Italie ; il a navigué pour les rois d'Espagne."
+    },
+    {
+      "q": "Les dinosaures et les premiers humains ont vécu à la même époque.",
+      "correct": false,
+      "explication": "Les grands dinosaures ont disparu il y a 66 millions d'années, bien avant l'apparition des humains."
+    },
+    {
+      "q": "Cléopâtre était d'origine égyptienne.",
+      "correct": false,
+      "explication": "Elle descendait des Ptolémée, une dynastie d'origine macédonienne (grecque) qui régnait sur l'Égypte."
+    },
+    {
+      "q": "Le Titanic a coulé dans l'océan Pacifique.",
+      "correct": false,
+      "explication": "Il a coulé dans l'Atlantique Nord en avril 1912."
+    },
+    {
+      "q": "Marie-Antoinette était française de naissance.",
+      "correct": false,
+      "explication": "Elle est née à Vienne, en Autriche, fille de l'impératrice Marie-Thérèse."
+    },
+    {
+      "q": "Les pièces et billets en euros sont entrés en circulation en 1992.",
+      "correct": false,
+      "explication": "C'était le 1er janvier 2002 ; 1992 est l'année du traité de Maastricht."
+    },
+    {
+      "q": "Le tunnel sous la Manche a été inauguré dans les années 1970.",
+      "correct": false,
+      "explication": "Il a été inauguré en 1994."
+    },
+    {
+      "q": "Le château de Versailles a été construit sous Napoléon.",
+      "correct": false,
+      "explication": "Il a été bâti sous Louis XIII puis considérablement agrandi par Louis XIV."
+    },
+    {
+      "q": "Vercingétorix a vaincu Jules César à Alésia.",
+      "correct": false,
+      "explication": "C'est l'inverse : Vercingétorix s'est rendu à César après le siège d'Alésia, en 52 av. J.-C."
+    },
+    {
+      "q": "Les Romains ne se lavaient presque jamais.",
+      "correct": false,
+      "explication": "Ils fréquentaient beaucoup les thermes, de grands bains publics."
+    },
+    {
+      "q": "La guerre froide a opposé la France et l'Allemagne.",
+      "correct": false,
+      "explication": "Elle a opposé les États-Unis et l'URSS, et leurs alliés, de 1947 à 1991."
+    },
+    {
+      "q": "L'esclavage a été aboli définitivement en France dès 1794.",
+      "correct": false,
+      "explication": "Aboli en 1794, il a été rétabli par Napoléon en 1802, puis aboli définitivement en 1848."
+    },
+    {
+      "q": "Le premier empereur des Français est Charlemagne.",
+      "correct": false,
+      "explication": "C'est Napoléon Ier, sacré en 1804. Charlemagne était empereur d'Occident."
+    },
+    {
+      "q": "Gutenberg a inventé le papier.",
+      "correct": false,
+      "explication": "Le papier a été inventé en Chine il y a environ 2 000 ans. Gutenberg a mis au point l'imprimerie à caractères mobiles."
+    },
+    {
+      "q": "Les humains de la Préhistoire vivaient surtout au fond des grottes.",
+      "correct": false,
+      "explication": "Ils vivaient surtout en plein air, dans des huttes ou des abris ; les grottes ornées servaient rarement d'habitat."
+    },
+    {
+      "q": "Les Vikings ont atteint l'Amérique du Nord bien avant Christophe Colomb.",
+      "correct": true,
+      "explication": "Vers l'an 1000, à Terre-Neuve, au Canada (site de L'Anse aux Meadows)."
+    },
+    {
+      "q": "Charles de Gaulle a été le premier président de la Ve République.",
+      "correct": true,
+      "explication": "De 1959 à 1969."
+    },
+    {
+      "q": "Louis XIV était surnommé le Roi-Soleil.",
+      "correct": true,
+      "explication": "Il avait choisi le soleil comme emblème."
+    },
+    {
+      "q": "La pyramide de Khéops est restée la plus haute construction humaine pendant près de 4 000 ans.",
+      "correct": true,
+      "explication": "Elle n'a été dépassée qu'au XIVe siècle par la flèche de la cathédrale de Lincoln, en Angleterre."
+    },
+    {
+      "q": "Napoléon a été exilé sur l'île d'Elbe avant Sainte-Hélène.",
+      "correct": true,
+      "explication": "Il s'en est échappé en 1815 pour les Cent-Jours, avant sa défaite à Waterloo."
+    },
+    {
+      "q": "La peste noire a tué entre un tiers et la moitié de la population européenne au XIVe siècle.",
+      "correct": true,
+      "explication": "L'épidémie a frappé l'Europe surtout entre 1347 et 1352."
+    },
+    {
+      "q": "Le canal de Suez a été inauguré en 1869.",
+      "correct": true,
+      "explication": "Il relie la Méditerranée à la mer Rouge ; il a été réalisé sous la direction de Ferdinand de Lesseps."
+    },
+    {
+      "q": "Léonard de Vinci a emporté la Joconde avec lui en France.",
+      "correct": true,
+      "explication": "Il est venu s'installer à Amboise à l'invitation de François Ier ; le tableau est resté en France."
+    },
+    {
+      "q": "Les Égyptiens de l'Antiquité écrivaient avec des hiéroglyphes.",
+      "correct": true,
+      "explication": "Champollion les a déchiffrés en 1822 grâce à la pierre de Rosette."
+    },
+    {
+      "q": "Le mur de Berlin coupait la ville en deux.",
+      "correct": true,
+      "explication": "Il séparait Berlin-Ouest de Berlin-Est de 1961 à 1989."
     }
   ]
 }

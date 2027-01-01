@@ -1,0 +1,175 @@
+{
+ "name": "Superficie des pays",
+ "icon": "🗺️",
+ "tags": [
+  "géographie"
+ ],
+ "question": "Lequel est le plus grand (superficie) ?",
+ "unit": "km²",
+ "more": true,
+ "kind": "number",
+ "note": "Superficie totale (terres et eaux intérieures).",
+ "minRatio": 1.15,
+ "items": [
+  {
+   "name": "la Russie",
+   "value": 17098246
+  },
+  {
+   "name": "le Canada",
+   "value": 9984670
+  },
+  {
+   "name": "la Chine",
+   "value": 9596961
+  },
+  {
+   "name": "le Brésil",
+   "value": 8515767
+  },
+  {
+   "name": "l'Australie",
+   "value": 7692024
+  },
+  {
+   "name": "l'Inde",
+   "value": 3287263
+  },
+  {
+   "name": "l'Argentine",
+   "value": 2780400
+  },
+  {
+   "name": "le Kazakhstan",
+   "value": 2724900
+  },
+  {
+   "name": "l'Algérie",
+   "value": 2381741
+  },
+  {
+   "name": "la RD Congo",
+   "value": 2344858
+  },
+  {
+   "name": "l'Arabie saoudite",
+   "value": 2149690
+  },
+  {
+   "name": "le Mexique",
+   "value": 1964375
+  },
+  {
+   "name": "l'Indonésie",
+   "value": 1904569
+  },
+  {
+   "name": "la Libye",
+   "value": 1759540
+  },
+  {
+   "name": "l'Iran",
+   "value": 1648195
+  },
+  {
+   "name": "la Mongolie",
+   "value": 1564116
+  },
+  {
+   "name": "le Pérou",
+   "value": 1285216
+  },
+  {
+   "name": "l'Égypte",
+   "value": 1002450
+  },
+  {
+   "name": "le Nigeria",
+   "value": 923768
+  },
+  {
+   "name": "la Turquie",
+   "value": 783562
+  },
+  {
+   "name": "le Chili",
+   "value": 756102
+  },
+  {
+   "name": "la France (métropole)",
+   "value": 551695
+  },
+  {
+   "name": "l'Espagne",
+   "value": 505990
+  },
+  {
+   "name": "la Suède",
+   "value": 450295
+  },
+  {
+   "name": "le Japon",
+   "value": 377975
+  },
+  {
+   "name": "l'Allemagne",
+   "value": 357588
+  },
+  {
+   "name": "la Finlande",
+   "value": 338455
+  },
+  {
+   "name": "la Pologne",
+   "value": 312696
+  },
+  {
+   "name": "l'Italie",
+   "value": 302073
+  },
+  {
+   "name": "le Royaume-Uni",
+   "value": 242495
+  },
+  {
+   "name": "la Roumanie",
+   "value": 238397
+  },
+  {
+   "name": "la Grèce",
+   "value": 131957
+  },
+  {
+   "name": "le Portugal",
+   "value": 92212
+  },
+  {
+   "name": "l'Autriche",
+   "value": 83879
+  },
+  {
+   "name": "l'Irlande",
+   "value": 70273
+  },
+  {
+   "name": "la Suisse",
+   "value": 41285
+  },
+  {
+   "name": "la Belgique",
+   "value": 30689
+  },
+  {
+   "name": "le Luxembourg",
+   "value": 2586
+  },
+  {
+   "name": "Malte",
+   "value": 316
+  },
+  {
+   "name": "Monaco",
+   "value": 2
+  }
+ ]
+}

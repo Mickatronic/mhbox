@@ -1,0 +1,89 @@
+{
+ "name": "Lieux insolites",
+ "icon": "🔮",
+ "tags": [
+  "lieux"
+ ],
+ "places": [
+  {
+   "name": "Un bateau pirate",
+   "icon": "🏴‍☠️"
+  },
+  {
+   "name": "Un laboratoire secret",
+   "icon": "🧪"
+  },
+  {
+   "name": "Une maison hantée",
+   "icon": "🏚️"
+  },
+  {
+   "name": "Un cimetière la nuit",
+   "icon": "⚰️"
+  },
+  {
+   "name": "Un parc de dinosaures",
+   "icon": "🦖"
+  },
+  {
+   "name": "Le palais d'un roi",
+   "icon": "🏰"
+  },
+  {
+   "name": "Une école de sorciers",
+   "icon": "🧙"
+  },
+  {
+   "name": "Un vaisseau extraterrestre",
+   "icon": "🛸"
+  },
+  {
+   "name": "Le quartier général d'espions",
+   "icon": "🕵️"
+  },
+  {
+   "name": "Un plateau de tournage",
+   "icon": "🎞️"
+  },
+  {
+   "name": "Un plateau de télévision",
+   "icon": "📺"
+  },
+  {
+   "name": "L'atelier du père Noël",
+   "icon": "🎅"
+  },
+  {
+   "name": "Le cratère d'un volcan",
+   "icon": "🌋"
+  },
+  {
+   "name": "Un igloo",
+   "icon": "🧊"
+  },
+  {
+   "name": "Une cage à requins",
+   "icon": "🦈"
+  },
+  {
+   "name": "Une prison",
+   "icon": "🔒"
+  },
+  {
+   "name": "Un tribunal",
+   "icon": "🏛️"
+  },
+  {
+   "name": "L'atelier d'un peintre",
+   "icon": "🎨"
+  },
+  {
+   "name": "Une base en Antarctique",
+   "icon": "🛰️"
+  },
+  {
+   "name": "Une pyramide égyptienne",
+   "icon": "🏺"
+  }
+ ]
+}

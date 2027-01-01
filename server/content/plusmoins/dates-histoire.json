@@ -1,0 +1,140 @@
+{
+ "name": "Histoire : lequel est arrivé en premier ?",
+ "icon": "📜",
+ "tags": [
+  "histoire"
+ ],
+ "question": "Lequel s'est produit en premier ?",
+ "unit": "",
+ "more": false,
+ "kind": "year",
+ "minGap": 5,
+ "items": [
+  {
+   "name": "la construction de la pyramide de Khéops",
+   "value": -2560,
+   "note": "vers 2560 av. J.-C."
+  },
+  {
+   "name": "la fondation légendaire de Rome",
+   "value": -753
+  },
+  {
+   "name": "la mort de Cléopâtre",
+   "value": -30
+  },
+  {
+   "name": "l'inauguration du Colisée",
+   "value": 80
+  },
+  {
+   "name": "la chute de l'Empire romain d'Occident",
+   "value": 476
+  },
+  {
+   "name": "le couronnement de Charlemagne",
+   "value": 800
+  },
+  {
+   "name": "la bataille d'Hastings",
+   "value": 1066
+  },
+  {
+   "name": "le début de la Peste noire en Europe",
+   "value": 1347
+  },
+  {
+   "name": "la mort de Jeanne d'Arc",
+   "value": 1431
+  },
+  {
+   "name": "l'imprimerie de Gutenberg",
+   "value": 1450,
+   "note": "vers 1450"
+  },
+  {
+   "name": "la prise de Constantinople",
+   "value": 1453
+  },
+  {
+   "name": "l'arrivée de Colomb en Amérique",
+   "value": 1492
+  },
+  {
+   "name": "l'édit de Nantes",
+   "value": 1598
+  },
+  {
+   "name": "la mort de Louis XIV",
+   "value": 1715
+  },
+  {
+   "name": "l'indépendance des États-Unis",
+   "value": 1776
+  },
+  {
+   "name": "la prise de la Bastille",
+   "value": 1789
+  },
+  {
+   "name": "le sacre de Napoléon",
+   "value": 1804
+  },
+  {
+   "name": "la bataille de Waterloo",
+   "value": 1815
+  },
+  {
+   "name": "l'abolition de l'esclavage en France",
+   "value": 1848
+  },
+  {
+   "name": "le premier vol des frères Wright",
+   "value": 1903
+  },
+  {
+   "name": "le naufrage du Titanic",
+   "value": 1912
+  },
+  {
+   "name": "le début de la Première Guerre mondiale",
+   "value": 1914
+  },
+  {
+   "name": "la révolution russe",
+   "value": 1917
+  },
+  {
+   "name": "le droit de vote des femmes en France",
+   "value": 1944
+  },
+  {
+   "name": "la fin de la Seconde Guerre mondiale",
+   "value": 1945
+  },
+  {
+   "name": "le traité de Rome",
+   "value": 1957
+  },
+  {
+   "name": "le premier pas sur la Lune",
+   "value": 1969
+  },
+  {
+   "name": "la catastrophe de Tchernobyl",
+   "value": 1986
+  },
+  {
+   "name": "la chute du mur de Berlin",
+   "value": 1989
+  },
+  {
+   "name": "l'arrivée des pièces et billets en euros",
+   "value": 2002
+  },
+  {
+   "name": "le premier iPhone",
+   "value": 2007
+  }
+ ]
+}

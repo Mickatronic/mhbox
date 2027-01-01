@@ -1,7 +1,7 @@
 // 🚦 Vrai ou Faux Éclair : contenu (packs + vrai/faux du Quiz Duel), une seule réponse,
 // points (50 + bonus de rapidité, −20 sans passer sous 0), série, sans réponse = 0.
 const { connectHost, connectPlayer } = require('./helpers');
-const { loadStatements } = require('../server/games/eclair');
+const { loadStatements, pickStatements } = require('../server/games/eclair');
 
 let failures = 0;
 function check(cond, label) {
@@ -23,6 +23,24 @@ async function main() {
   const own = loadStatements([], false);
   check(own.length >= 50 && all.length >= own.length + 150, `affirmations : ${own.length} propres, ${all.length} avec le Quiz Duel`);
   check(all.every((s) => typeof s.correct === 'boolean'), 'chaque affirmation est vraie ou fausse');
+  const ownTrue = own.filter((s) => s.correct).length;
+  check(ownTrue / own.length > 0.4 && ownTrue / own.length < 0.6, `contenu équilibré : ${ownTrue} vraies / ${own.length - ownTrue} fausses`);
+
+  console.log('▶ Tirage');
+  let balanced = true, runsOk = true;
+  for (let k = 0; k < 30; k++) {
+    const p = pickStatements(all, 20);
+    const t = p.filter((s) => s.correct).length;
+    if (p.length !== 20 || t < 8 || t > 12) balanced = false;
+    for (let i = 3; i < p.length; i++) if ([1, 2, 3].every((d) => p[i - d].correct === p[i].correct)) runsOk = false;
+  }
+  check(balanced, 'chaque partie de 20 contient entre 8 et 12 VRAI (40 à 60 %)');
+  check(runsOk, 'jamais plus de 3 réponses identiques d\'affilée');
+  const seen = new Set(), batches = Math.floor(own.length / 20);
+  let repeat = 0;
+  for (let k = 0; k < batches; k++) pickStatements(own, 20).forEach((s) => { if (seen.has(s.q)) repeat++; seen.add(s.q); });
+  // l'équilibrage peut épuiser une des deux couleurs un peu avant l'autre : on tolère quelques reprises en fin de cycle
+  check(repeat <= 20, `${batches} parties d'affilée : ${seen.size} affirmations différentes, ${repeat} reprise(s) seulement`);
 
   console.log('▶ Partie à 3 joueurs, 3 affirmations');
   const host = await connectHost();

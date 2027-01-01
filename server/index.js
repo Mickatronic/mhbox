@@ -102,6 +102,10 @@ function mountRoutes({ sessionMiddleware, sessionForHandshake }) {
       ...(contentType === 'pari' ? { icon: p.data.icon || '🎯', count: (p.data.categories || []).length } : {}),
       ...(contentType === 'anagram' ? { icon: p.data.icon || '🔀', count: (p.data.words || []).length } : {}),
       ...(contentType === 'geo' ? { icon: p.data.icon || '🌍', count: (p.data.items || []).length } : {}),
+      ...(contentType === 'motinterdit' ? { icon: p.data.icon || '🚫', count: (p.data.cards || []).length } : {}),
+      ...(contentType === 'intrus' ? { icon: p.data.icon || '🕵️', count: (p.data.places || []).length } : {}),
+      ...(contentType === 'plusmoins' ? { icon: p.data.icon || '⚖️', count: (p.data.items || []).length } : {}),
+      ...(contentType === 'plaidoirie' ? { icon: p.data.icon || '⚖️', count: (p.data.motions || []).length } : {}),
       ...(contentType === 'estimation' ? { icon: p.data.icon || '📏', count: (p.data.questions || []).length } : {}),
       ...(contentType === 'pousselettres' ? { icon: p.data.icon || '🔤', count: (p.data.categories || []).length } : {}),
     })));
@@ -203,11 +207,12 @@ io.on('connection', (socket) => {
   });
 
   // Ambiance (bruitages / animations) : choisie par l'hôte, appliquée sur la TV et les téléphones.
-  socket.on('host:prefs', ({ code, sound, anim } = {}) => {
+  socket.on('host:prefs', ({ code, sound, anim, confetti } = {}) => {
     const room = games.get(code);
     if (!room || !socket.data.isHost || socket.data.roomCode !== code) return;
     if (typeof sound === 'boolean') room.prefs.sound = sound;
     if (typeof anim === 'boolean') room.prefs.anim = anim;
+    if (typeof confetti === 'boolean') room.prefs.confetti = confetti;
     io.to(room.code).emit('room:prefs', room.prefs);
   });
 
@@ -293,6 +298,8 @@ const PORT = process.env.PORT || 3000;
 async function start() {
   await db.init(); // attend PostgreSQL, applique les migrations versionnées, crée le compte admin
   mountRoutes(await createSessionMiddleware());
+  // historique des questions déjà posées : chargé dès le départ pour que le 1er tirage en tienne compte
+  ['quizduel', 'eclair', 'geo', 'citations'].forEach(t => require('./seenHistory').warm(t));
   server.listen(PORT, () => console.log(`Party Clash lancé sur le port ${PORT}`));
 }
 

@@ -1,0 +1,89 @@
+{
+ "name": "Lieux du quotidien",
+ "icon": "🏘️",
+ "tags": [
+  "lieux"
+ ],
+ "places": [
+  {
+   "name": "Une piscine municipale",
+   "icon": "🏊"
+  },
+  {
+   "name": "Un hôpital",
+   "icon": "🏥"
+  },
+  {
+   "name": "Un supermarché",
+   "icon": "🛒"
+  },
+  {
+   "name": "Une école primaire",
+   "icon": "🏫"
+  },
+  {
+   "name": "Une banque",
+   "icon": "🏦"
+  },
+  {
+   "name": "Une boulangerie",
+   "icon": "🥖"
+  },
+  {
+   "name": "Un salon de coiffure",
+   "icon": "💇"
+  },
+  {
+   "name": "Un cabinet de dentiste",
+   "icon": "🦷"
+  },
+  {
+   "name": "Une salle de sport",
+   "icon": "🏋️"
+  },
+  {
+   "name": "Une gare",
+   "icon": "🚉"
+  },
+  {
+   "name": "Un parking souterrain",
+   "icon": "🅿️"
+  },
+  {
+   "name": "Un bureau de poste",
+   "icon": "📮"
+  },
+  {
+   "name": "Une église",
+   "icon": "⛪"
+  },
+  {
+   "name": "Une mairie",
+   "icon": "🏛️"
+  },
+  {
+   "name": "Une bibliothèque",
+   "icon": "📚"
+  },
+  {
+   "name": "Une laverie automatique",
+   "icon": "🧺"
+  },
+  {
+   "name": "Un fast-food",
+   "icon": "🍔"
+  },
+  {
+   "name": "Une caserne de pompiers",
+   "icon": "🚒"
+  },
+  {
+   "name": "Un commissariat",
+   "icon": "🚓"
+  },
+  {
+   "name": "Une pharmacie",
+   "icon": "💊"
+  }
+ ]
+}

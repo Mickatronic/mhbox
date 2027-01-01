@@ -154,6 +154,136 @@
       "q": "Le sudoku a été inventé au Japon.",
       "correct": false,
       "explication": "Sa forme moderne vient des États-Unis (1979) ; le Japon l'a popularisé et lui a donné son nom."
+    },
+    {
+      "q": "Au tennis, un set se gagne en 5 jeux.",
+      "correct": false,
+      "explication": "Il faut en gagner au moins 6, avec deux jeux d'écart (ou un jeu décisif)."
+    },
+    {
+      "q": "Un match de football dure 80 minutes.",
+      "correct": false,
+      "explication": "Il dure 90 minutes, en deux mi-temps de 45 minutes, plus le temps additionnel."
+    },
+    {
+      "q": "Au basket, chaque équipe a 6 joueurs sur le terrain.",
+      "correct": false,
+      "explication": "Il y en a 5 par équipe."
+    },
+    {
+      "q": "Sur le Tour de France, le maillot jaune récompense le meilleur grimpeur.",
+      "correct": false,
+      "explication": "Il récompense le premier du classement général ; le meilleur grimpeur porte le maillot à pois."
+    },
+    {
+      "q": "Les premiers Jeux olympiques modernes ont eu lieu à Paris.",
+      "correct": false,
+      "explication": "Ils ont eu lieu à Athènes en 1896 ; Paris a accueilli les suivants, en 1900."
+    },
+    {
+      "q": "Le rugby a été inventé en France.",
+      "correct": false,
+      "explication": "Il est né en Angleterre, au XIXe siècle, dans l'école de la ville de Rugby."
+    },
+    {
+      "q": "Au golf, le but est de faire le plus de coups possible.",
+      "correct": false,
+      "explication": "C'est l'inverse : il faut mettre la balle dans le trou en un minimum de coups."
+    },
+    {
+      "q": "Au bowling, il faut renverser 12 quilles.",
+      "correct": false,
+      "explication": "Il y a 10 quilles, disposées en triangle."
+    },
+    {
+      "q": "Le judo est né en Chine.",
+      "correct": false,
+      "explication": "Il a été créé au Japon par Jigoro Kano, en 1882."
+    },
+    {
+      "q": "Le tennis de table est né en Chine.",
+      "correct": false,
+      "explication": "Il est né en Angleterre à la fin du XIXe siècle, même si la Chine domine aujourd'hui ce sport."
+    },
+    {
+      "q": "Le ski alpin n'a jamais été un sport olympique.",
+      "correct": false,
+      "explication": "Il est au programme des Jeux d'hiver depuis 1936."
+    },
+    {
+      "q": "Au football américain, le ballon est rond.",
+      "correct": false,
+      "explication": "Il est ovale, avec des extrémités pointues."
+    },
+    {
+      "q": "La France n'a jamais gagné la Coupe du monde de football.",
+      "correct": false,
+      "explication": "Elle l'a gagnée deux fois, en 1998 et en 2018."
+    },
+    {
+      "q": "Les échecs ont été inventés en France.",
+      "correct": false,
+      "explication": "Ils viennent d'Inde, d'un jeu appelé chaturanga, vers le VIe siècle."
+    },
+    {
+      "q": "Au volley-ball, un même joueur peut toucher le ballon trois fois de suite.",
+      "correct": false,
+      "explication": "Un joueur ne peut pas toucher le ballon deux fois de suite (sauf au contre) ; l'équipe a droit à trois touches."
+    },
+    {
+      "q": "Le jeu de dames international se joue sur un damier de 64 cases.",
+      "correct": false,
+      "explication": "Il se joue sur 100 cases (10 × 10) ; le damier de 64 cases est celui des échecs et des dames anglaises."
+    },
+    {
+      "q": "Un marathon mesure 42,195 km.",
+      "correct": true,
+      "explication": "Cette distance a été fixée officiellement en 1921, d'après le parcours des Jeux de Londres de 1908."
+    },
+    {
+      "q": "Les Jeux olympiques d'été de 2024 ont eu lieu à Paris.",
+      "correct": true,
+      "explication": "Cent ans après les Jeux de Paris 1924."
+    },
+    {
+      "q": "Au rugby à XV, un essai vaut 5 points.",
+      "correct": true,
+      "explication": "La transformation réussie qui suit en rapporte 2 de plus."
+    },
+    {
+      "q": "Le Tour de France a été créé en 1903.",
+      "correct": true,
+      "explication": "À l'initiative du journal L'Auto."
+    },
+    {
+      "q": "À la Coupe du monde de football, un match nul est possible en phase de groupes.",
+      "correct": true,
+      "explication": "Chaque équipe marque alors 1 point ; ce n'est qu'en phase finale qu'il faut un vainqueur."
+    },
+    {
+      "q": "Le water-polo se joue dans une piscine.",
+      "correct": true,
+      "explication": "Deux équipes de sept joueurs, gardien compris."
+    },
+    {
+      "q": "Au jeu de go, une pierre posée ne se déplace plus.",
+      "correct": true,
+      "explication": "Elle reste en place jusqu'à la fin de la partie, sauf si elle est capturée."
+    },
+    {
+      "q": "Le jeu Uno utilise des cartes de quatre couleurs.",
+      "correct": true,
+      "explication": "Rouge, jaune, vert et bleu, plus des cartes « joker » noires."
+    },
+    {
+      "q": "Usain Bolt détient le record du monde du 100 m.",
+      "correct": true,
+      "explication": "En 9 secondes 58, établi à Berlin en 2009."
+    },
+    {
+      "q": "Le curling se pratique sur la glace.",
+      "correct": true,
+      "explication": "On fait glisser de lourdes pierres de granit vers une cible en balayant la glace devant elles."
     }
   ]
 }

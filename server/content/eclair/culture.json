@@ -154,6 +154,146 @@
       "q": "Gustave Eiffel a conçu la structure interne de la statue de la Liberté.",
       "correct": true,
       "explication": "Son entreprise a réalisé l'armature métallique ; la statue elle-même est de Bartholdi."
+    },
+    {
+      "q": "Victor Hugo a écrit Les Trois Mousquetaires.",
+      "correct": false,
+      "explication": "C'est Alexandre Dumas, en 1844."
+    },
+    {
+      "q": "La Joconde a été peinte par Michel-Ange.",
+      "correct": false,
+      "explication": "C'est Léonard de Vinci, au début du XVIe siècle."
+    },
+    {
+      "q": "Le Petit Prince a été écrit par Jules Verne.",
+      "correct": false,
+      "explication": "C'est Antoine de Saint-Exupéry, en 1943."
+    },
+    {
+      "q": "Vincent van Gogh était français.",
+      "correct": false,
+      "explication": "Il était néerlandais, même s'il a peint beaucoup de ses tableaux en France."
+    },
+    {
+      "q": "Les Fleurs du mal sont un recueil de Victor Hugo.",
+      "correct": false,
+      "explication": "C'est Charles Baudelaire, en 1857."
+    },
+    {
+      "q": "Molière est le vrai nom de l'auteur du Malade imaginaire.",
+      "correct": false,
+      "explication": "Il s'appelait Jean-Baptiste Poquelin ; Molière est un nom de scène."
+    },
+    {
+      "q": "Le Boléro a été composé par Claude Debussy.",
+      "correct": false,
+      "explication": "C'est Maurice Ravel, en 1928."
+    },
+    {
+      "q": "Les Quatre Saisons ont été composées par Mozart.",
+      "correct": false,
+      "explication": "C'est Antonio Vivaldi, vers 1720."
+    },
+    {
+      "q": "Le Radeau de la Méduse a été peint par Eugène Delacroix.",
+      "correct": false,
+      "explication": "C'est Théodore Géricault, vers 1818-1819."
+    },
+    {
+      "q": "La Liberté guidant le peuple représente la Révolution de 1789.",
+      "correct": false,
+      "explication": "Delacroix y représente les Trois Glorieuses, la révolution de juillet 1830."
+    },
+    {
+      "q": "Dans Tintin, Milou est un chat.",
+      "correct": false,
+      "explication": "Milou est un fox-terrier blanc, un chien."
+    },
+    {
+      "q": "Les Schtroumpfs ont été créés par Hergé.",
+      "correct": false,
+      "explication": "Ils ont été créés par Peyo, en 1958."
+    },
+    {
+      "q": "Le Seigneur des anneaux a été écrit par C. S. Lewis.",
+      "correct": false,
+      "explication": "C'est J. R. R. Tolkien. C. S. Lewis, son ami, a écrit Le Monde de Narnia."
+    },
+    {
+      "q": "Don Quichotte a été écrit par un auteur italien.",
+      "correct": false,
+      "explication": "Son auteur, Miguel de Cervantès, était espagnol."
+    },
+    {
+      "q": "Notre-Dame de Paris est un roman d'Honoré de Balzac.",
+      "correct": false,
+      "explication": "C'est un roman de Victor Hugo, paru en 1831."
+    },
+    {
+      "q": "L'opéra Carmen a été composé par Giuseppe Verdi.",
+      "correct": false,
+      "explication": "C'est Georges Bizet, en 1875."
+    },
+    {
+      "q": "La tour Eiffel devait au départ rester en place pour toujours.",
+      "correct": false,
+      "explication": "Elle ne devait rester que 20 ans ; son intérêt pour la radio et les antennes l'a sauvée."
+    },
+    {
+      "q": "Les Misérables se déroulent au Moyen Âge.",
+      "correct": false,
+      "explication": "L'histoire se passe au XIXe siècle, entre 1815 et 1832 environ."
+    },
+    {
+      "q": "Van Gogh n'a vendu que très peu de tableaux de son vivant.",
+      "correct": true,
+      "explication": "Il n'a connu presque aucun succès de son vivant ; ses œuvres valent aujourd'hui des fortunes."
+    },
+    {
+      "q": "Alexandre Dumas a écrit Le Comte de Monte-Cristo.",
+      "correct": true,
+      "explication": "Le roman est paru en feuilleton en 1844-1846."
+    },
+    {
+      "q": "Claude Debussy a composé Clair de lune.",
+      "correct": true,
+      "explication": "C'est un mouvement de sa Suite bergamasque pour piano."
+    },
+    {
+      "q": "Gaston Lagaffe a été créé par André Franquin.",
+      "correct": true,
+      "explication": "Il apparaît pour la première fois dans le journal Spirou en 1957."
+    },
+    {
+      "q": "Jean de La Fontaine s'est inspiré en partie des fables d'Ésope.",
+      "correct": true,
+      "explication": "Comme Le Corbeau et le Renard ou La Cigale et la Fourmi, déjà racontées dans l'Antiquité."
+    },
+    {
+      "q": "Le musée d'Orsay est installé dans une ancienne gare.",
+      "correct": true,
+      "explication": "La gare d'Orsay, construite pour l'Exposition universelle de 1900."
+    },
+    {
+      "q": "Au Centre Pompidou, les tuyaux sont placés à l'extérieur du bâtiment.",
+      "correct": true,
+      "explication": "Les architectes ont mis les conduits à l'extérieur, avec un code couleur, pour libérer l'espace intérieur."
+    },
+    {
+      "q": "Cyrano de Bergerac a réellement existé.",
+      "correct": true,
+      "explication": "Savinien de Cyrano de Bergerac était un écrivain du XVIIe siècle ; Edmond Rostand en a fait un héros en 1897."
+    },
+    {
+      "q": "Agatha Christie est l'une des autrices les plus vendues de tous les temps.",
+      "correct": true,
+      "explication": "Ses romans se sont vendus à plus de deux milliards d'exemplaires."
+    },
+    {
+      "q": "Les premières aventures de Tintin ont paru en noir et blanc.",
+      "correct": true,
+      "explication": "Les premiers albums ont ensuite été redessinés et mis en couleurs."
     }
   ]
 }

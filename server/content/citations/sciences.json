@@ -1,0 +1,177 @@
+{
+  "name": "Sciences & espace",
+  "icon": "🔭",
+  "tags": [
+    "sciences"
+  ],
+  "quotes": [
+    {
+      "q": "Donnez-moi un point d'appui, et je soulèverai le monde.",
+      "author": "Archimède",
+      "others": [
+        "Pythagore",
+        "Euclide",
+        "Thalès",
+        "Aristote",
+        "Galilée"
+      ],
+      "source": "À propos du principe du levier, selon les auteurs antiques."
+    },
+    {
+      "q": "Et pourtant, elle tourne.",
+      "author": "Galilée",
+      "others": [
+        "Copernic",
+        "Kepler",
+        "Isaac Newton",
+        "Giordano Bruno",
+        "Tycho Brahe"
+      ],
+      "source": "Phrase que la légende lui prête après son procès de 1633 (il n'est pas sûr qu'il l'ait dite)."
+    },
+    {
+      "q": "Le livre de la nature est écrit en langage mathématique.",
+      "author": "Galilée",
+      "others": [
+        "René Descartes",
+        "Isaac Newton",
+        "Blaise Pascal",
+        "Pythagore",
+        "Albert Einstein"
+      ],
+      "source": "L'Essayeur (1623)."
+    },
+    {
+      "q": "Rien ne se perd, rien ne se crée, tout se transforme.",
+      "author": "Antoine Lavoisier",
+      "others": [
+        "Louis Pasteur",
+        "Marie Curie",
+        "Isaac Newton",
+        "Dmitri Mendeleïev",
+        "Claude Bernard"
+      ],
+      "source": "Formule tirée de son Traité élémentaire de chimie (1789)."
+    },
+    {
+      "q": "D'abord, ne pas nuire.",
+      "author": "Hippocrate",
+      "others": [
+        "Galien",
+        "Louis Pasteur",
+        "Avicenne",
+        "Ambroise Paré",
+        "Claude Bernard"
+      ],
+      "source": "Principe de la médecine tiré des écrits hippocratiques (Ve siècle av. J.-C.)."
+    },
+    {
+      "q": "Dieu ne joue pas aux dés.",
+      "author": "Albert Einstein",
+      "others": [
+        "Niels Bohr",
+        "Stephen Hawking",
+        "Isaac Newton",
+        "Max Planck",
+        "Erwin Schrödinger"
+      ],
+      "source": "Lettre au physicien Max Born, 1926, contre le hasard en physique quantique."
+    },
+    {
+      "q": "Ce qui est incompréhensible, c'est que le monde soit compréhensible.",
+      "author": "Albert Einstein",
+      "others": [
+        "Stephen Hawking",
+        "Carl Sagan",
+        "Niels Bohr",
+        "Richard Feynman",
+        "Isaac Newton"
+      ],
+      "source": "Article de 1936 (citation souvent résumée ainsi)."
+    },
+    {
+      "q": "Dans la vie, rien n'est à craindre, tout est à comprendre.",
+      "author": "Marie Curie",
+      "others": [
+        "Irène Joliot-Curie",
+        "Louis Pasteur",
+        "Albert Einstein",
+        "Rosalind Franklin",
+        "Simone Veil"
+      ],
+      "source": "Phrase qui lui est couramment attribuée."
+    },
+    {
+      "q": "Monsieur Watson, venez ici, j'ai besoin de vous.",
+      "author": "Graham Bell",
+      "others": [
+        "Thomas Edison",
+        "Nikola Tesla",
+        "Guglielmo Marconi",
+        "Samuel Morse",
+        "Sherlock Holmes"
+      ],
+      "source": "La toute première phrase transmise par téléphone, en 1876."
+    },
+    {
+      "q": "Poïekhali ! (C'est parti !)",
+      "author": "Youri Gagarine",
+      "others": [
+        "Neil Armstrong",
+        "Valentina Terechkova",
+        "Alexeï Leonov",
+        "Laïka",
+        "Thomas Pesquet"
+      ],
+      "source": "Au décollage du premier vol habité dans l'espace, 12 avril 1961."
+    },
+    {
+      "q": "Nous choisissons d'aller sur la Lune, […] non parce que c'est facile, mais parce que c'est difficile.",
+      "author": "John F. Kennedy",
+      "others": [
+        "Neil Armstrong",
+        "Richard Nixon",
+        "Wernher von Braun",
+        "Barack Obama",
+        "Dwight Eisenhower"
+      ],
+      "source": "Discours de l'université Rice, 1962."
+    },
+    {
+      "q": "Magnifique désolation.",
+      "author": "Buzz Aldrin",
+      "others": [
+        "Neil Armstrong",
+        "Michael Collins",
+        "Youri Gagarine",
+        "Thomas Pesquet",
+        "Jean-Loup Chrétien"
+      ],
+      "source": "En découvrant le paysage lunaire, juillet 1969."
+    },
+    {
+      "q": "Nous sommes faits de poussière d'étoiles.",
+      "author": "Carl Sagan",
+      "others": [
+        "Stephen Hawking",
+        "Hubert Reeves",
+        "Albert Einstein",
+        "Neil deGrasse Tyson",
+        "Galilée"
+      ],
+      "source": "« We're made of star-stuff », série documentaire Cosmos (1980)."
+    },
+    {
+      "q": "Restez affamés, restez fous.",
+      "author": "Steve Jobs",
+      "others": [
+        "Bill Gates",
+        "Elon Musk",
+        "Mark Zuckerberg",
+        "Jeff Bezos",
+        "Steve Wozniak"
+      ],
+      "source": "« Stay hungry, stay foolish », reprise d'un magazine, discours de Stanford en 2005."
+    }
+  ]
+}

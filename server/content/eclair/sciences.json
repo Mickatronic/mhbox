@@ -194,6 +194,156 @@
       "q": "Une année-lumière est une mesure de temps.",
       "correct": false,
       "explication": "C'est une distance : celle que parcourt la lumière en un an."
+    },
+    {
+      "q": "La Terre est la plus grande planète du système solaire.",
+      "correct": false,
+      "explication": "C'est Jupiter, plus de 11 fois plus large que la Terre."
+    },
+    {
+      "q": "L'eau est composée d'hydrogène et d'azote.",
+      "correct": false,
+      "explication": "Une molécule d'eau (H₂O) contient deux atomes d'hydrogène et un atome d'oxygène."
+    },
+    {
+      "q": "La Lune a une atmosphère respirable.",
+      "correct": false,
+      "explication": "Elle n'a pratiquement pas d'atmosphère : les astronautes ont besoin d'un scaphandre."
+    },
+    {
+      "q": "Le Soleil tourne autour de la Terre.",
+      "correct": false,
+      "explication": "C'est la Terre qui tourne autour du Soleil, en environ 365 jours."
+    },
+    {
+      "q": "Les étoiles filantes sont des étoiles qui tombent.",
+      "correct": false,
+      "explication": "Ce sont de petits fragments de roche ou de poussière qui brûlent en entrant dans l'atmosphère."
+    },
+    {
+      "q": "Mars n'a aucune lune.",
+      "correct": false,
+      "explication": "Elle en a deux, petites : Phobos et Deimos."
+    },
+    {
+      "q": "La Voie lactée est la seule galaxie de l'Univers.",
+      "correct": false,
+      "explication": "On estime qu'il existe des centaines de milliards de galaxies."
+    },
+    {
+      "q": "Newton a découvert la gravité en recevant une pomme sur la tête.",
+      "correct": false,
+      "explication": "Il racontait avoir été inspiré en voyant une pomme tomber, mais rien n'indique qu'elle l'ait touché."
+    },
+    {
+      "q": "Dans le vide, un objet lourd tombe plus vite qu'un objet léger.",
+      "correct": false,
+      "explication": "Sans air pour freiner, tous les objets tombent à la même vitesse : un astronaute l'a montré sur la Lune avec un marteau et une plume."
+    },
+    {
+      "q": "La couche d'ozone se situe au niveau du sol.",
+      "correct": false,
+      "explication": "Elle se trouve dans la stratosphère, entre 15 et 35 km d'altitude environ."
+    },
+    {
+      "q": "La glace est plus dense que l'eau liquide.",
+      "correct": false,
+      "explication": "Elle est moins dense : c'est pour cela que les glaçons et les icebergs flottent."
+    },
+    {
+      "q": "Le noyau de la Terre est froid.",
+      "correct": false,
+      "explication": "Sa température est estimée autour de 5 000 °C, proche de celle de la surface du Soleil."
+    },
+    {
+      "q": "Les plantes ne respirent que la nuit.",
+      "correct": false,
+      "explication": "Elles respirent jour et nuit ; le jour, la photosynthèse produit en plus de l'oxygène."
+    },
+    {
+      "q": "Le nombre pi vaut exactement 3,14.",
+      "correct": false,
+      "explication": "Pi a une infinité de décimales : 3,14159265…"
+    },
+    {
+      "q": "Les ondes Wi-Fi sont une forme de radioactivité.",
+      "correct": false,
+      "explication": "Ce sont des ondes radio, non ionisantes, sans rapport avec la radioactivité."
+    },
+    {
+      "q": "Jupiter est une planète rocheuse.",
+      "correct": false,
+      "explication": "C'est une géante gazeuse, composée surtout d'hydrogène et d'hélium."
+    },
+    {
+      "q": "Un kilo de plumes pèse moins lourd qu'un kilo de plomb.",
+      "correct": false,
+      "explication": "Un kilo est un kilo ! Les plumes prennent simplement beaucoup plus de place."
+    },
+    {
+      "q": "L'ADN a été découvert dans les années 1990.",
+      "correct": false,
+      "explication": "Il a été isolé dès 1869 ; sa structure en double hélice a été décrite en 1953."
+    },
+    {
+      "q": "On peut voir un atome avec un microscope optique classique.",
+      "correct": false,
+      "explication": "Les atomes sont bien trop petits : il faut des microscopes spéciaux, comme le microscope à effet tunnel."
+    },
+    {
+      "q": "Les éclipses de Soleil ont lieu la nuit.",
+      "correct": false,
+      "explication": "Elles ont lieu le jour, quand la Lune passe devant le Soleil."
+    },
+    {
+      "q": "Une éclipse de Soleil se produit quand la Lune passe entre la Terre et le Soleil.",
+      "correct": true,
+      "explication": "La Lune cache alors tout ou partie du Soleil."
+    },
+    {
+      "q": "L'Univers est en expansion.",
+      "correct": true,
+      "explication": "Les galaxies lointaines s'éloignent de nous, d'autant plus vite qu'elles sont loin."
+    },
+    {
+      "q": "Le Soleil est composé surtout d'hydrogène et d'hélium.",
+      "correct": true,
+      "explication": "Environ 73 % d'hydrogène et 25 % d'hélium (en masse)."
+    },
+    {
+      "q": "Un objet plongé dans l'eau subit une poussée vers le haut.",
+      "correct": true,
+      "explication": "C'est la poussée d'Archimède : elle explique pourquoi les bateaux flottent."
+    },
+    {
+      "q": "La Station spatiale internationale fait le tour de la Terre en environ 90 minutes.",
+      "correct": true,
+      "explication": "Ses occupants voient donc environ 16 levers de soleil par jour."
+    },
+    {
+      "q": "Le cœur des étoiles est le siège de réactions de fusion nucléaire.",
+      "correct": true,
+      "explication": "Dans le Soleil, de l'hydrogène fusionne en hélium en libérant de l'énergie."
+    },
+    {
+      "q": "Uranus tourne presque couchée sur le côté.",
+      "correct": true,
+      "explication": "Son axe est incliné d'environ 98° : elle roule sur son orbite."
+    },
+    {
+      "q": "Le fer rouille au contact de l'eau et de l'oxygène.",
+      "correct": true,
+      "explication": "La rouille est un oxyde de fer."
+    },
+    {
+      "q": "La lumière parcourt environ 300 000 km par seconde.",
+      "correct": true,
+      "explication": "Elle pourrait faire plus de sept fois le tour de la Terre en une seconde."
+    },
+    {
+      "q": "La Terre tourne sur elle-même d'ouest en est.",
+      "correct": true,
+      "explication": "C'est pour cela que le Soleil semble se lever à l'est."
     }
   ]
 }

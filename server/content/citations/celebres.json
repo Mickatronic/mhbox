@@ -857,6 +857,66 @@
         "Gustave Flaubert"
       ],
       "source": "Discours sur le style, 1753."
+    },
+    {
+      "q": "Je suis le plus grand !",
+      "author": "Muhammad Ali",
+      "others": [
+        "Mike Tyson",
+        "Joe Frazier",
+        "George Foreman",
+        "Sugar Ray Leonard",
+        "Marcel Cerdan"
+      ],
+      "source": "« I am the greatest! », son cri de guerre dès 1964."
+    },
+    {
+      "q": "J'ai raté plus de 9 000 tirs dans ma carrière. […] J'ai échoué encore et encore. C'est pour ça que je réussis.",
+      "author": "Michael Jordan",
+      "others": [
+        "LeBron James",
+        "Kobe Bryant",
+        "Tony Parker",
+        "Magic Johnson",
+        "Usain Bolt"
+      ],
+      "source": "Publicité Nike de 1997, avec ses propres mots."
+    },
+    {
+      "q": "Après avoir vu ça, on peut mourir tranquille.",
+      "author": "Thierry Roland",
+      "others": [
+        "Jean-Michel Larqué",
+        "Nelson Monfort",
+        "Thierry Gilardi",
+        "Christian Jeanpierre",
+        "Grégoire Margotton"
+      ],
+      "source": "Au commentaire de la finale de la Coupe du monde 1998."
+    },
+    {
+      "q": "Je ne pardonnerai jamais.",
+      "author": "Aimé Jacquet",
+      "others": [
+        "Didier Deschamps",
+        "Raymond Domenech",
+        "Michel Hidalgo",
+        "Zinédine Zidane",
+        "Laurent Blanc"
+      ],
+      "source": "Au journal L'Équipe, après la victoire de 1998, qui l'avait beaucoup critiqué."
+    },
+    {
+      "q": "Certains pensent que le football est une question de vie ou de mort. […] C'est beaucoup plus important que ça.",
+      "author": "Bill Shankly",
+      "others": [
+        "Alex Ferguson",
+        "Arsène Wenger",
+        "José Mourinho",
+        "Johan Cruyff",
+        "Guy Roux"
+      ],
+      "source": "Entraîneur mythique de Liverpool, en 1981."
     }
   ]
 }

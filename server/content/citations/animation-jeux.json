@@ -1,0 +1,226 @@
+{
+  "name": "Dessins animés & jeux vidéo",
+  "icon": "🎮",
+  "tags": [
+    "animation",
+    "jeux vidéo"
+  ],
+  "quotes": [
+    {
+      "q": "Merci, Mario ! Mais notre princesse est dans un autre château !",
+      "author": "Toad",
+      "others": [
+        "Luigi",
+        "Yoshi",
+        "La princesse Peach",
+        "Bowser",
+        "Link"
+      ],
+      "source": "Super Mario Bros. (1985), à la fin de chaque monde."
+    },
+    {
+      "q": "C'est dangereux d'y aller seul ! Prends ceci.",
+      "author": "Le vieil homme (Zelda)",
+      "others": [
+        "Navi",
+        "Toad",
+        "Le professeur Chen",
+        "Cranky Kong",
+        "Maître Yoda"
+      ],
+      "source": "The Legend of Zelda (1986), en donnant l'épée à Link."
+    },
+    {
+      "q": "Hé ! Écoute !",
+      "author": "Navi",
+      "others": [
+        "Link",
+        "La fée Clochette",
+        "Toad",
+        "Pikachu",
+        "Jiminy Cricket"
+      ],
+      "source": "La fée qui accompagne Link dans Zelda : Ocarina of Time (1998)."
+    },
+    {
+      "q": "Hadouken !",
+      "author": "Ryu",
+      "others": [
+        "Ken le Survivant",
+        "Son Goku",
+        "Sonic",
+        "Mario",
+        "Pikachu"
+      ],
+      "source": "Sa célèbre boule de feu, dans Street Fighter."
+    },
+    {
+      "q": "Kamehameha !",
+      "author": "Son Goku",
+      "others": [
+        "Ryu",
+        "Naruto",
+        "Luffy",
+        "Vegeta",
+        "Seiya"
+      ],
+      "source": "Sa technique la plus célèbre, Dragon Ball."
+    },
+    {
+      "q": "Tu es déjà mort.",
+      "author": "Ken le Survivant",
+      "others": [
+        "Son Goku",
+        "Ryu",
+        "Vegeta",
+        "Seiya",
+        "Cobra"
+      ],
+      "source": "Sa réplique culte, dans l'anime Hokuto no Ken."
+    },
+    {
+      "q": "Quoi de neuf, docteur ?",
+      "author": "Bugs Bunny",
+      "others": [
+        "Daffy Duck",
+        "Porky Pig",
+        "Titi",
+        "Woody Woodpecker",
+        "Mickey"
+      ],
+      "source": "« What's up, Doc? », les Looney Tunes."
+    },
+    {
+      "q": "J'ai cru voir un rominet !",
+      "author": "Titi",
+      "others": [
+        "Grosminet",
+        "Bugs Bunny",
+        "Bip Bip",
+        "Donald",
+        "Daffy Duck"
+      ],
+      "source": "Les Looney Tunes."
+    },
+    {
+      "q": "Bip bip !",
+      "author": "Bip Bip",
+      "others": [
+        "Vil Coyote",
+        "Speedy Gonzales",
+        "Titi",
+        "Bugs Bunny",
+        "Daffy Duck"
+      ],
+      "source": "Le seul « mot » de l'oiseau qui échappe toujours au coyote."
+    },
+    {
+      "q": "Yabba-dabba-doo !",
+      "author": "Fred Pierrafeu",
+      "others": [
+        "Barney Rubble",
+        "Homer Simpson",
+        "Scooby-Doo",
+        "Yogi l'ours",
+        "Popeye"
+      ],
+      "source": "Les Pierrafeu."
+    },
+    {
+      "q": "Ay caramba !",
+      "author": "Bart Simpson",
+      "others": [
+        "Homer Simpson",
+        "Lisa Simpson",
+        "Milhouse",
+        "Nelson",
+        "Speedy Gonzales"
+      ],
+      "source": "Les Simpson."
+    },
+    {
+      "q": "Excellent…",
+      "author": "Monsieur Burns",
+      "others": [
+        "Homer Simpson",
+        "Moe",
+        "Smithers",
+        "Dr Denfer",
+        "Gru"
+      ],
+      "source": "Le patron de la centrale, dans Les Simpson."
+    },
+    {
+      "q": "Oh mon Dieu, ils ont tué Kenny !",
+      "author": "Stan",
+      "others": [
+        "Cartman",
+        "Kyle",
+        "Bart Simpson",
+        "Butters",
+        "Homer Simpson"
+      ],
+      "source": "South Park."
+    },
+    {
+      "q": "Miroir, mon beau miroir, dis-moi qui est la plus belle ?",
+      "author": "La Reine (Blanche-Neige)",
+      "others": [
+        "Maléfique",
+        "Cruella",
+        "La marâtre de Cendrillon",
+        "Ursula",
+        "Mère Gothel"
+      ],
+      "source": "Blanche-Neige et les Sept Nains (1937)."
+    },
+    {
+      "q": "Je ne suis pas méchante, c'est qu'on m'a dessinée comme ça.",
+      "author": "Jessica Rabbit",
+      "others": [
+        "Roger Rabbit",
+        "Betty Boop",
+        "Cruella",
+        "Maléfique",
+        "Harley Quinn"
+      ],
+      "source": "Qui veut la peau de Roger Rabbit (1988)."
+    },
+    {
+      "q": "Il y a un serpent dans ma botte !",
+      "author": "Woody",
+      "others": [
+        "Buzz l'Éclair",
+        "Jessie",
+        "Lucky Luke",
+        "Rex",
+        "Monsieur Patate"
+      ],
+      "source": "Toy Story, quand on tire sa ficelle."
+    },
+    {
+      "q": "Les poissons sont nos amis, pas de la nourriture.",
+      "author": "Bruce le requin",
+      "others": [
+        "Dory",
+        "Marin",
+        "Crush",
+        "Nemo",
+        "Sébastien"
+      ],
+      "source": "Le Monde de Nemo (2003)."
+    },
+    {
+      "q": "Cowabunga !",
+      "author": "Michelangelo",
+      "others": [
+        "Leonardo",
+        "Raphael",
+        "Donatello",
+        "Maître Splinter",
+        "Bart Simpson"
+      ],
+      "source": "Le cri des Tortues Ninja."
+    }
+  ]
+}

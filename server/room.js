@@ -25,7 +25,7 @@ class Room {
     this.activeGameType = null;
     this.gameState = {};              // état interne propre au module de jeu actif
     this.idCounter = 0;
-    this.prefs = { sound: true, anim: true }; // ambiance réglée par l'hôte, appliquée sur la TV et les téléphones
+    this.prefs = { sound: true, anim: true, confetti: true }; // ambiance réglée par l'hôte, appliquée sur la TV et les téléphones
 
     // --- Cache pour la reconnexion (host & joueurs) : on rejoue simplement
     // le dernier événement pertinent au lieu de reconstruire un état complexe. ---

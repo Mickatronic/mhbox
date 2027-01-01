@@ -9,7 +9,7 @@ Plateforme de soirée jeux façon **Jackbox Party Pack**, auto-hébergeable : un
 (TV/vidéoprojecteur) + les joueurs qui répondent/votent/dessinent depuis leur téléphone.
 L'hôte compose une **playlist de mini-jeux** au lancement, le score est cumulé sur toute la soirée.
 
-## Les 26 mini-jeux
+## Les 30 mini-jeux
 
 À l'étape « Jeux » de l'assistant, chaque tuile affiche le **genre** du jeu (🧠 Quiz, 😂 Rire,
 🎭 Bluff, 🔤 Lettres, 🎯 Estimation, 🗣️ Oral, 🎨 Dessin, 🕵️ Déduction, 🎭 Ambiance, 📚 Révisions), une **description** (ce que c'est, comment on joue),
@@ -54,6 +54,10 @@ le nombre de joueurs minimum et une **durée indicative** (champs `kind`, `desc`
      (classement général, + classement par équipe en mode équipe).
   5. On reboucle à l'étape 2 pour la manche suivante, jusqu'au nombre de manches configuré
      (par défaut : une par joueur).
+
+  **Questions variées d'une partie à l'autre** : chaque question posée est notée en base
+  (`question_history`) ; dans un thème, on pioche d'abord les questions jamais posées, puis celles
+  posées il y a le plus longtemps. On ne revoit donc une question qu'après avoir fait le tour du thème.
 
   **Niveau des questions** (au lancement) : **Difficile** (par défaut : uniquement les
   questions 🔥, au moins 40 par thème), **Mixte** (tout le paquet) ou **Facile** (questions
@@ -233,8 +237,10 @@ le nombre de joueurs minimum et une **durée indicative** (champs `kind`, `desc`
   Variante **⭐ Célébrités** (dans les réglages, dès 1 joueur) : une citation ou une réplique culte
   s'affiche avec **6 noms** (ou 4, au choix) ; chacun répond sur son téléphone, puis la TV révèle
   l'auteur, la source et qui a répondu quoi. +100 si on trouve, + jusqu'à 50 de bonus de rapidité.
-  Contenu : `server/content/citations/` (115 citations : 71 « Citations célèbres » — littérature,
-  histoire, sciences, sport — et 44 « Répliques cultes » — cinéma, BD, séries), éditable dans `/admin`.
+  Contenu : `server/content/citations/` (258 citations en 8 paquets : Citations célèbres, Répliques
+  cultes — cinéma, séries —, Histoire & politique, Sciences & espace, Philosophes & sagesses,
+  Littérature & poésie, Cinéma français, Dessins animés & jeux vidéo), éditable dans `/admin`. On
+  coche les thèmes voulus ; les citations déjà posées reviennent en dernier (historique en base).
 - **🔥 Sondage Maison** — jeu d'ambiance (3 joueurs minimum). « Qui serait le premier à paniquer dans
   un film d'horreur ? » : chacun vote en secret pour un joueur (soi-même compris), puis les barres de
   votes montent à la TV. +100 à ceux qui ont voté comme la majorité (égalités : toutes les
@@ -243,10 +249,13 @@ le nombre de joueurs minimum et une **durée indicative** (champs `kind`, `desc`
 - **🚦 Vrai ou Faux Éclair** — quiz express (1 joueur minimum). Des affirmations à la chaîne, ~6 s
   pour répondre VRAI ou FAUX sur deux gros boutons, puis la réponse et une courte explication. Bonne
   réponse : 50 pts + jusqu'à 50 de bonus de rapidité ; erreur : −20 (jamais sous 0 sur ce jeu) ; les
-  séries de bonnes réponses s'affichent. Contenu : `server/content/eclair/` (352 affirmations en
-  10 paquets : animaux, corps humain, géographie, histoire, sciences & espace, cuisine & quotidien,
-  sport & jeux, arts & culture, insolite, tout et n'importe quoi) + en option les ~190 « vrai ou
-  faux » des packs du Quiz Duel (activé par défaut), soit plus de 540 affirmations.
+  séries de bonnes réponses s'affichent. Contenu : `server/content/eclair/` (644 affirmations, 310
+  vraies et 334 fausses, en 11 paquets : animaux, corps humain, géographie, histoire, sciences &
+  espace, cuisine & quotidien, sport & jeux, arts & culture, insolite, idées reçues, tout et
+  n'importe quoi) + en option les ~190 « vrai ou faux » des packs du Quiz Duel (activé par défaut),
+  soit plus de 830 affirmations. **Tirage** : chaque partie contient entre 40 et 60 % de VRAI (tiré
+  au hasard), jamais plus de 3 réponses identiques d'affilée, et les affirmations jamais posées (ou
+  posées il y a le plus longtemps) passent d'abord, grâce à l'historique en base.
 - **🎩 So British !** — quiz d'anglais (1 joueur minimum). Une phrase en français s'affiche
   (« J'ai 20 ans », « Il pleut des cordes »…) avec **quatre versions en anglais** : une seule est
   juste, les autres sont des pièges classiques — faux amis (*actually*, *library*…), mot-à-mot
@@ -311,13 +320,44 @@ le nombre de joueurs minimum et une **durée indicative** (champs `kind`, `desc`
   le bon pays. Réglages : **tracé des frontières** (sans = on ne voit que les côtes), **noms des
   pays** (selon le zoom ; masqués quand il faut trouver un pays), **grandes villes en repère**
   (plus nombreuses en zoomant ; celles qui donneraient la réponse sont masquées), difficulté.
-  Chaque paquet démarre sur sa zone (monde, Europe, Amériques, France). Contenu :
+  **Plusieurs paquets cochés** : les lieux sont piochés à tour de rôle dans chaque paquet (un gros
+  paquet n'écrase plus les petits), les lieux déjà joués reviennent en dernier. Option **🎯 les
+  joueurs choisissent le thème** : à tour de rôle, un joueur choisit sur son téléphone parmi 3
+  paquets cochés le thème des 1 à 5 prochains lieux (20 s, sinon tirage au hasard ; l'hôte peut
+  aussi tirer au hasard). Chaque paquet démarre sur sa zone (monde, Europe, Amériques, France). Contenu :
   `server/content/geo/` (584 lieux en 13 paquets : capitales d'Europe, du monde et niveau expert,
   villes de France, d'Europe, des Amériques et grandes villes du monde, monuments, merveilles de la
   nature, îles, patrimoine de France, pays, et **55 événements historiques** — « Où a eu lieu la
   bataille de Waterloo ? » : l'année sert d'indice, le lieu précis s'affiche à la révélation). Carte : données **Natural Earth** (domaine public),
   préparées dans `public/shared/geo/` (vue monde 0,24 Mo, détail fin 1,5 Mo chargé seulement au
   zoom, 7 100 villes) et dessinées par `public/shared/geomap.js` (canvas, projection de Miller).
+- **🚫 Mot interdit** — (3 joueurs minimum) à tour de rôle, un joueur fait deviner un maximum de
+  mots en 60 s (30 à 120) **sans prononcer les 5 mots interdits** de la carte. Le joueur suivant
+  est **arbitre** : il voit la carte sur son téléphone et buzze à la moindre faute (carte perdue).
+  Les autres crient leurs réponses ; l'orateur touche « Trouvé » puis dit qui a trouvé, ou
+  « Passer ». Le mot n'apparaît **jamais sur la TV** (les devineurs la regardent). Orateur +100
+  par mot, devineur +50 ; 1 à 3 tours chacun. Contenu : `server/content/motinterdit/` (140 cartes :
+  quotidien, loisirs, monde, travail & école).
+- **🕵️ L'Intrus caché** — (3 joueurs minimum) tout le monde reçoit le même **lieu secret**… sauf
+  l'intrus, qui reçoit la liste des 16 lieux possibles. Un joueur en interroge un autre à voix haute
+  (choisi sur son téléphone), qui interroge ensuite quelqu'un d'autre (pas de retour immédiat). À
+  la majorité des demandes (ou au chrono), on **vote** ; égalité = personne n'est accusé. Démasqué
+  ou pas, l'intrus a une **dernière chance : deviner le lieu**. Points : civil qui vote pour
+  l'intrus +100, intrus pas démasqué +200, lieu deviné +150. Contenu : `server/content/intrus/`
+  (80 lieux : quotidien, loisirs, voyage, insolite).
+- **⚖️ Plus ou moins** — deux éléments face à face : lequel est le plus grand, le plus peuplé, le
+  plus haut, sorti en premier ? Chacun répond A ou B ; la TV révèle les deux valeurs. 100 pts +
+  jusqu'à 50 de rapidité + **bonus de série** (+10 par bonne réponse d'affilée, jusqu'à +50). Les
+  duels trop serrés sont écartés (écart minimal par paquet). Contenu : `server/content/plusmoins/`
+  (224 éléments en 7 paquets : superficie et population des pays, hauteur des monuments, altitude
+  des sommets, années de sortie de films, dates d'histoire, années de naissance de personnalités).
+- **⚖️ Plaidoirie** — (3 joueurs minimum) une motion, sérieuse ou absurde (« Le lundi devrait être
+  férié ») : un avocat plaide **pour**, l'autre **contre**, chacun avec un **procédé rhétorique
+  imposé** à glisser (anaphore, prétérition, chiasme, question rhétorique, gradation…, avec
+  définition et exemple sur son téléphone). Préparation, 60 s de plaidoirie chacun, puis le public
+  vote pour le plus convaincant et dit si chaque procédé a été bien placé. +50 par vote, +50 si la
+  majorité valide le procédé. Par défaut, chacun plaide au moins une fois. Contenu :
+  `server/content/plaidoirie/` (80 motions : absurde, société, entreprise, philo).
 
 Podium animé + confettis à la fin de soirée. 2 à 10 joueurs selon les jeux choisis.
 
@@ -495,6 +535,11 @@ le journal des incidents ; il montre les noms saisis : préférez des numéros s
   `schema_migrations`. Un verrou PostgreSQL empêche deux instances de migrer en même temps.
   Pour faire évoluer le schéma : ajouter `004_ma_modif.sql` (ne jamais modifier une migration
   déjà déployée).
+- **Historique des questions** (`question_history`, module `server/seenHistory.js`) : Quiz Duel,
+  Vrai ou Faux Éclair, Où est-ce ? et Qui a dit ça ? (célébrités) notent chaque question posée
+  avec sa date. Le tirage propose d'abord les questions jamais posées, puis les moins récentes :
+  on ne retombe sur une question qu'après avoir fait le tour des autres, même après un
+  redémarrage. Pour repartir de zéro : `DELETE FROM question_history;`.
 - **Démarrage** : le serveur attend PostgreSQL (jusqu'à ~30 s), applique les migrations, crée le
   compte `admin` et les badges par défaut si la base est vide, puis ouvre le port.
 - **Sauvegarde** : `docker exec mhbox-postgres pg_dump -U mhbox mhbox > sauvegarde.sql`.
@@ -537,6 +582,10 @@ doit pouvoir créer des bases). `KEEP_TEST_DB=1` conserve la base après les tes
    recherche de paquets.
 4. **Étape 3 — Récapitulatif** : résumé de la soirée, durée de la **🎬 présentation avant
    chaque jeu** (aucune, 5, 8 — par défaut — ou 12 s), puis le gros bouton de lancement.
+   **💾 Enregistrer ces réglages** garde la soirée (jeux dans l'ordre, paquets, réglages de chaque
+   jeu, présentation) sous un nom ; elle réapparaît à l'étape 1 dans **⭐ Mes soirées
+   enregistrées** : « Charger » mène directement au récapitulatif (les paquets ajoutés depuis sont
+   cochés, ceux supprimés retirés). Stockage : `localStorage` de l'appareil hôte (30 soirées max).
 5. **Avant chaque jeu**, la TV et les téléphones affichent le nom du jeu, son genre, sa règle
    en une phrase et un compte à rebours (l'hôte peut le passer). Côté serveur : phase `INTRO`,
    événement `game:intro`, rejoué aux joueurs qui se reconnectent ; `HV_INTRO_SECONDS` change la
@@ -547,7 +596,10 @@ doit pouvoir créer des bases). `KEEP_TEST_DB=1` conserve la base après les tes
 - **Minuteurs synchronisés** (`public/shared/hvtime.js`) : chaque écran se cale sur l'heure du
   serveur (`GET /api/time`) ; les barres de temps se vident en continu (animation `transform`,
   fluide même sur une box TV) et les chronos ronds dessinent un anneau qui se vide. Ils ne
-  repartent plus de zéro quand l'écran est redessiné (vote reçu, reconnexion…).
+  repartent plus de zéro quand l'écran est redessiné (vote reçu, reconnexion…) : un minuteur
+  inséré démarre avant l'affichage (`MutationObserver`), et les jeux envoient la durée totale
+  (`data-hv-total`, `totalMs` pour Quiz Duel). Sur les navigateurs de TV sans Web Animations ni
+  `CSS.registerProperty`, barres et anneaux sont mis à jour à chaque tick (200 ms) au lieu de rester figés.
 - **Sur les téléphones**, tout jeu avec une échéance affiche une barre en haut de l'écran et les
   secondes restantes (sauf si le jeu a déjà son propre chrono).
 - **À qui de jouer ?** Quand un seul joueur agit (capitaine de Pousse-Lettres, conteur, juge,
@@ -569,8 +621,10 @@ chrono, et pour La Cagnotte bonne / mauvaise réponse, mise à l'abri et élimin
 en fin de jeu. Des **animations** légères accompagnent la partie (apparitions en cascade, halo sur la
 bonne réponse, lettres qui glissent…), désactivées si l'appareil demande moins de mouvement.
 
-L'hôte active ou coupe **🔊 Bruitages** et **✨ Animations** dans l'étape « Réglages » (bloc
-« Ambiance de l'écran TV ») ou à tout moment avec les boutons 🔊 et ✨ en bas à droite. Le choix est
+L'hôte active ou coupe **🔊 Bruitages**, **✨ Animations** et **🎉 Confettis** (pluie de
+confettis des podiums et fins de jeu ; coupés aussi quand les animations le sont) dans l'étape
+« Réglages » (bloc « Ambiance de l'écran TV ») ou à tout moment avec les boutons 🔊, ✨ et 🎉 en bas
+à droite. Le choix est
 mémorisé sur l'appareil de l'hôte et relayé par le serveur à la TV (`/tv`) et aux téléphones
 (événements `host:prefs` → `room:prefs`). Code : `public/shared/sfx.js`, `applyAmbiance()` dans
 `public/host/host.js`.
@@ -708,6 +762,10 @@ fichiers à la main (ou scripter un import en masse), chaque jeu lit tous les fi
 | Pari tenu | `server/content/pari/` | `{ "name": "...", "icon": "🎯", "categories": ["des marques de voiture", ...] }` |
 | Anagrammes Express | `server/content/anagram/` | `{ "name": "...", "icon": "🐾", "words": ["girafe", ...] }` (4 à 14 lettres) |
 | Où est-ce ? | `server/content/geo/` | `{ "name": "...", "icon": "🏛️", "view": [-25, 34, 45, 71], "scale": 350, "ask": "la capitale", "hintAt": "question", "items": [{ "name": "Lisbonne", "lat": 38.72, "lon": -9.14, "level": "facile", "hint": "Portugal" }, { "name": "la France", "country": "FRA", "level": "facile" }] }` (`view` = zone de départ [lonMin, latMin, lonMax, latMax] ; `scale` en km ; `country` = code ISO à 3 lettres de Natural Earth ; `hintAt` : `question` ou `reveal` ; facultatifs : `prompt` = formule de la question, ex. « Où a eu lieu », et `note` par lieu = précision affichée à la révélation) |
+| Mot interdit | `server/content/motinterdit/` | `{ "name": "...", "icon": "🏠", "cards": [{ "word": "Parapluie", "forbidden": ["pluie", "ouvrir", "mouillé", "baleines", "averse"] }] }` (exactement 5 mots interdits) |
+| L'Intrus caché | `server/content/intrus/` | `{ "name": "...", "icon": "🏙️", "places": [{ "name": "Une boulangerie", "icon": "🥖" }] }` |
+| Plus ou moins | `server/content/plusmoins/` | `{ "name": "...", "icon": "🗺️", "question": "Lequel est le plus grand ?", "unit": "km²", "more": true, "kind": "number", "minRatio": 1.15, "note": "...", "items": [{ "name": "la France", "value": 551695, "note": "..." }] }` (`more: false` = le plus petit gagne, ex. le plus ancien ; `kind: "year"` accepte les années négatives = av. J.-C. ; `minRatio` ou `minGap` = écart minimal pour former un duel) |
+| Plaidoirie | `server/content/plaidoirie/` | `{ "name": "...", "icon": "🤪", "motions": ["Le lundi devrait être férié.", ...] }` |
 | So British ! | `server/content/english/` | `{ "name": "...", "icon": "🎩", "items": [{ "fr": "J'ai 20 ans.", "en": "I am 20 years old.", "traps": ["I have 20 years.", "...", "..."], "note": "...", "level": 1 }] }` |
 | Quatre à Quatre | `server/content/quatre/` | `{ "name": "...", "icon": "🔗", "puzzles": [{ "groups": [["Lien du groupe", "mot1", "mot2", "mot3", "mot4"], ... 4 groupes] }] }` (16 mots différents) |
 | Frise Express | `server/content/frise/` | `{ "name": "...", "icon": "📅", "events": [{ "label": "Prise de la Bastille", "year": 1789 }] }` (année négative avant J.-C. ; pas de date dans l'intitulé) |

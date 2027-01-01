@@ -147,7 +147,7 @@ socket.on('game:activate', (data) => {
   document.body.classList.add('hv-ingame');
   ({ quiplash: pQuiplashActivate, undercover: pUndercoverActivate, quizduel: pQuizduelActivate,
      headsup: pHeadsupActivate, drawchain: pDrawchainActivate, dixit: pDixitActivate,
-     timesup: pTimesupActivate, blancmanger: pBlancmangerActivate, cagnotte: pCagnotteActivate, bluff: pBluffActivate, pousselettres: pPousseActivate, frise: pFriseActivate, quiadit: pQuiaditActivate, sondage: pSondageActivate, eclair: pEclairActivate, english: pEnglishActivate, revision: pRevisionActivate, rebus: pRebusActivate, buzzer: pBuzzerActivate, verites: pVeritesActivate, thermo: pThermoActivate, pari: pPariActivate, anagram: pAnagramActivate, geo: pGeoActivate, estimation: pEstimationActivate, quatre: pQuatreActivate }[data.type] || (() => {}))(data);
+     timesup: pTimesupActivate, blancmanger: pBlancmangerActivate, cagnotte: pCagnotteActivate, bluff: pBluffActivate, pousselettres: pPousseActivate, frise: pFriseActivate, quiadit: pQuiaditActivate, sondage: pSondageActivate, eclair: pEclairActivate, english: pEnglishActivate, revision: pRevisionActivate, rebus: pRebusActivate, buzzer: pBuzzerActivate, verites: pVeritesActivate, thermo: pThermoActivate, pari: pPariActivate, anagram: pAnagramActivate, geo: pGeoActivate, motinterdit: pMotinterditActivate, intrus: pIntrusActivate, plusmoins: pPlusmoinsActivate, plaidoirie: pPlaidoirieActivate, estimation: pEstimationActivate, quatre: pQuatreActivate }[data.type] || (() => {}))(data);
   pLastActivate = data;
   pDecorate();
 });
@@ -233,12 +233,12 @@ socket.on('room:reset', () => { pTimerHide(); pLastActivate = null; });
 socket.on('game:privateData', (data) => {
   ({ quiplash: pQuiplashPrivate, undercover: pUndercoverPrivate, headsup: pHeadsupPrivate,
      drawchain: pDrawchainPrivate, dixit: pDixitPrivate, timesup: pTimesupPrivate,
-     blancmanger: pBlancmangerPrivate, bluff: pBluffPrivate, pousselettres: pPoussePrivate, frise: pFrisePrivate, quiadit: pQuiaditPrivate, sondage: pSondagePrivate, eclair: pEclairPrivate, english: pEnglishPrivate, revision: pRevisionPrivate, rebus: pRebusPrivate, verites: pVeritesPrivate, thermo: pThermoPrivate, pari: pPariPrivate, anagram: pAnagramPrivate, geo: pGeoPrivate, estimation: pEstimationPrivate, quatre: pQuatrePrivate }[data.type] || (() => {}))(data);
+     blancmanger: pBlancmangerPrivate, bluff: pBluffPrivate, pousselettres: pPoussePrivate, frise: pFrisePrivate, quiadit: pQuiaditPrivate, sondage: pSondagePrivate, eclair: pEclairPrivate, english: pEnglishPrivate, revision: pRevisionPrivate, rebus: pRebusPrivate, verites: pVeritesPrivate, thermo: pThermoPrivate, pari: pPariPrivate, anagram: pAnagramPrivate, geo: pGeoPrivate, motinterdit: pMotinterditPrivate, intrus: pIntrusPrivate, plusmoins: pPlusmoinsPrivate, plaidoirie: pPlaidoiriePrivate, estimation: pEstimationPrivate, quatre: pQuatrePrivate }[data.type] || (() => {}))(data);
   pDecorate();
   pTimerSync(data, true);
 });
 socket.on('game:update', (data) => {
-  ({ rebus: pRebusUpdate, anagram: pAnagramUpdate, headsup: pHeadsupUpdate, timesup: pTimesupUpdate }[data.type] || (() => {}))(data);
+  ({ rebus: pRebusUpdate, anagram: pAnagramUpdate, motinterdit: pMotinterditUpdate, headsup: pHeadsupUpdate, timesup: pTimesupUpdate }[data.type] || (() => {}))(data);
   if (pLastActivate && ['currentPlayerId', 'activeId', 'captainId', 'describerId', 'estimatorId', 'storytellerId'].some(k => data[k])) {
     pLastActivate = { ...pLastActivate, ...Object.fromEntries(Object.entries(data).filter(([k]) => /(Id|Name)$/.test(k))) };
     app.querySelectorAll('.hv-turn').forEach(el => el.remove());
@@ -247,7 +247,7 @@ socket.on('game:update', (data) => {
 });
 socket.on('game:reveal', (data) => {
   ({ quiplash: pQuiplashReveal, undercover: pUndercoverReveal, quizduel: pQuizduelReveal,
-     dixit: pDixitReveal, blancmanger: pBlancmangerReveal, cagnotte: pCagnotteReveal, bluff: pBluffReveal, pousselettres: pPousseReveal, frise: pFriseReveal, quiadit: pQuiaditReveal, sondage: pSondageReveal, eclair: pEclairReveal, english: pEnglishReveal, revision: pRevisionReveal, rebus: pRebusReveal, buzzer: pBuzzerReveal, verites: pVeritesReveal, thermo: pThermoReveal, pari: pPariReveal, anagram: pAnagramReveal, geo: pGeoReveal, estimation: pEstimationReveal, quatre: pQuatreReveal }[data.type] || (() => {}))(data);
+     dixit: pDixitReveal, blancmanger: pBlancmangerReveal, cagnotte: pCagnotteReveal, bluff: pBluffReveal, pousselettres: pPousseReveal, frise: pFriseReveal, quiadit: pQuiaditReveal, sondage: pSondageReveal, eclair: pEclairReveal, english: pEnglishReveal, revision: pRevisionReveal, rebus: pRebusReveal, buzzer: pBuzzerReveal, verites: pVeritesReveal, thermo: pThermoReveal, pari: pPariReveal, anagram: pAnagramReveal, geo: pGeoReveal, motinterdit: pMotinterditReveal, intrus: pIntrusReveal, plusmoins: pPlusmoinsReveal, plaidoirie: pPlaidoirieReveal, estimation: pEstimationReveal, quatre: pQuatreReveal }[data.type] || (() => {}))(data);
 });
 
 // ============================================================
@@ -879,6 +879,196 @@ function pEstimationReveal(data) {
 }
 
 // ============================================================
+// PLAIDOIRIE — téléphone : avocat (motion, camp, procédé, « j'ai fini ») ou public (vote)
+// ============================================================
+let ppdData = null, ppdVoted = null, ppdReady = null;
+function pPlaidoirieRender() {
+  const d = ppdData;
+  if (!d) return;
+  const head = `${P_LOGO}<p class="hint" style="margin:0 0 4px">⚖️ Affaire ${d.index} / ${d.total}</p>`;
+  const k = d.sides.findIndex(s => s.id === myId);
+  const me = k >= 0 ? d.sides[k] : null;
+  const dev = (s) => s && s.device ? `<div class="pl-pdev"><small>Ton procédé imposé</small><b>${escAttr(s.device.name)}</b><span>${escAttr(s.device.def)}</span><em>${escAttr(s.device.ex)}</em></div>` : '';
+  const motion = `<p class="pl-pmotion">« ${escAttr(d.motion)} »</p>`;
+  if (d.phase === 'prep') {
+    if (me) {
+      app.innerHTML = `${head}<div class="card en-phone"><div class="ec-time"><i data-hv-bar="${d.deadline}" data-hv-total="${d.prepMs}"></i></div>
+        <h2 class="pl-me ${me.side === 'Pour' ? 'pour' : 'contre'}">Tu plaides ${me.side === 'Pour' ? '👍 POUR' : '👎 CONTRE'}</h2>${motion}${dev(me)}
+        <p class="hint">${k === 0 ? 'Tu parles en premier.' : 'Tu parles en second : écoute bien ton adversaire !'}</p>
+        <button class="yellow" style="width:100%" id="plReady" ${ppdReady === d.index ? 'disabled' : ''}>${ppdReady === d.index ? '✅ Prêt' : 'Je suis prêt'}</button></div>`;
+      document.getElementById('plReady').onclick = () => { ppdReady = d.index; playerAction('done'); pPlaidoirieRender(); };
+    } else app.innerHTML = `${head}<div class="card en-phone"><h2>🧑‍⚖️ Tu fais partie du jury</h2>${motion}<p>👍 <b>${escAttr(d.sides[0].name)}</b> contre 👎 <b>${escAttr(d.sides[1].name)}</b></p><p class="hint">Écoute bien : tu jugeras qui est le plus convaincant, et si chacun a placé son procédé.</p></div>`;
+  } else if (d.phase === 'plead') {
+    const cur = d.sides[d.speaker];
+    if (k === d.speaker) {
+      app.innerHTML = `${head}<div class="card en-phone"><div class="ec-time"><i data-hv-bar="${d.deadline}" data-hv-total="${d.pleadMs}"></i></div><h2>🎤 À toi de plaider !</h2>${motion}${dev(me)}<button class="yellow" style="width:100%" onclick="playerAction('done')">✋ J'ai fini</button></div>`;
+    } else app.innerHTML = `${head}<div class="card en-phone"><div class="ec-time"><i data-hv-bar="${d.deadline}" data-hv-total="${d.pleadMs}"></i></div><h2>👂 ${escAttr(cur.name)} plaide ${cur.side === 'Pour' ? 'POUR' : 'CONTRE'}</h2>${motion}${cur.device ? `<p class="hint">Procédé à repérer : <b>${escAttr(cur.device.name)}</b> — ${escAttr(cur.device.def)}</p>` : ''}</div>`;
+  } else if (d.phase === 'vote') {
+    if (me) { app.innerHTML = `${head}<div class="card en-phone"><h2>⚖️ Le jury délibère…</h2><p class="hint">Croise les doigts 🤞</p></div>`; return; }
+    if (ppdVoted === d.index) { app.innerHTML = `${head}<div class="card en-phone"><h2>✅ Vote enregistré</h2><p class="hint">En attente du reste du jury…</p></div>`; return; }
+    let best = null;
+    app.innerHTML = `${head}<div class="card en-phone"><h3>Le plus convaincant ?</h3>
+      <div class="in-btns">${d.sides.map((s, i) => `<button class="secondary pl-b" data-b="${i}">${s.side === 'Pour' ? '👍' : '👎'} ${escAttr(s.name)}</button>`).join('')}</div>
+      ${d.sides[0].device ? `<h3 style="margin-top:14px">Procédé bien placé ?</h3>${d.sides.map((s, i) => `<label class="switch-row pl-chk"><input type="checkbox" id="plDev${i}"><span>${escAttr(s.name)} : ${escAttr(s.device.name)}</span></label>`).join('')}` : ''}
+      <button class="yellow" id="plSend" style="width:100%;margin-top:12px" disabled>Voter</button></div>`;
+    app.querySelectorAll('[data-b]').forEach(b => { b.onclick = () => { best = Number(b.dataset.b); app.querySelectorAll('[data-b]').forEach(x => x.classList.toggle('on', x === b)); document.getElementById('plSend').disabled = false; }; });
+    document.getElementById('plSend').onclick = () => {
+      if (best === null) return;
+      const devs = [0, 1].map(i => { const c = document.getElementById('plDev' + i); return !!(c && c.checked); });
+      ppdVoted = d.index; playerAction('vote', { best, dev: devs }); pPlaidoirieRender();
+    };
+  } else if (d.phase === 'reveal') {
+    const r = d.results.find(x => x.id === myId);
+    app.innerHTML = `${head}<div class="card en-phone"><h2>${d.winner === null ? '🤝 Égalité !' : `🏆 ${escAttr(d.results[d.winner].name)} l'emporte`}</h2>${r ? `<p style="font-size:1.3rem;font-weight:800">${r.votes} vote(s) · +${r.points}</p>` : '<p class="hint">Merci, juré !</p>'}</div>`;
+  }
+}
+function pPlaidoirieActivate(data) { ppdData = data; pPlaidoirieRender(); }
+function pPlaidoiriePrivate(data) { if (data.voted) ppdVoted = data.index; }
+function pPlaidoirieReveal(data) {
+  if (data.phase !== 'end') return;
+  const idx = data.ranking.findIndex(r => r.id === myId), r = data.ranking[idx];
+  renderWaiting(r ? `Plaidoirie terminée<br><small>${idx + 1}e · ${r.points} pts</small>` : (data.error || 'Partie terminée !'), idx === 0 ? '🏆' : '⚖️');
+}
+
+// ============================================================
+// PLUS OU MOINS — téléphone : A ou B
+// ============================================================
+let ppmData = null, ppmChoice = null;
+function pPlusmoinsRender() {
+  const d = ppmData;
+  if (!d) return;
+  const head = `${P_LOGO}<p class="hint" style="margin:0 0 4px">⚖️ ${d.index} / ${d.total}</p>`;
+  if (d.phase === 'answer') {
+    const mine = ppmChoice && ppmChoice.index === d.index ? ppmChoice.choice : null;
+    app.innerHTML = `${head}<div class="card en-phone"><div class="ec-time"><i data-hv-bar="${d.deadline}" data-hv-total="${d.answerMs}"></i></div>
+      <p class="en-pfr">${escAttr(d.question)}</p>
+      <div class="pm-pbtns">${d.items.map((it, k) => `<button class="pm-pb s${k} ${mine === k ? 'on' : ''}" data-k="${k}" ${mine !== null ? 'disabled' : ''}><span>${k ? 'B' : 'A'}</span>${escAttr(it.name)}</button>`).join('')}</div>
+      ${mine !== null ? '<p class="hint">✅ Réponse envoyée</p>' : ''}</div>`;
+    app.querySelectorAll('[data-k]').forEach(b => { b.onclick = () => { ppmChoice = { index: d.index, choice: Number(b.dataset.k) }; playerAction('answer', { choice: Number(b.dataset.k) }); pPlusmoinsRender(); }; });
+  } else if (d.phase === 'reveal') {
+    const r = d.results.find(x => x.id === myId);
+    const w = d.items[d.winner];
+    app.innerHTML = `${head}<div class="card en-phone"><p class="hint">${escAttr(d.question)}</p><h2>✓ ${escAttr(w.name)}</h2><p>${pmFmtP(w.value, d.kind, d.unit)} contre ${pmFmtP(d.items[1 - d.winner].value, d.kind, d.unit)}</p>
+      <p style="font-size:1.4rem;font-weight:800">${r && r.ok ? `+${r.points}${r.streak >= 2 ? ` · 🔥 série de ${r.streak}` : ''}` : r && r.answered ? '❌ Raté' : '⏱️ Pas de réponse'}</p></div>`;
+  }
+}
+function pmFmtP(v, kind, unit) {
+  if (kind === 'year') return v < 0 ? `${-v} av. J.-C.` : String(v);
+  const s = Math.abs(v) < 10 && v % 1 ? String(v).replace('.', ',') : Number(v).toLocaleString('fr-FR');
+  return unit ? `${s} ${unit}` : s;
+}
+function pPlusmoinsActivate(data) { ppmData = data; pPlusmoinsRender(); }
+function pPlusmoinsPrivate(data) { if (data.choice !== null && data.choice !== undefined) ppmChoice = { index: data.index, choice: data.choice }; }
+function pPlusmoinsReveal(data) {
+  if (data.phase !== 'end') return;
+  const idx = data.ranking.findIndex(r => r.id === myId), r = data.ranking[idx];
+  renderWaiting(r ? `Plus ou moins terminé<br><small>${idx + 1}e · ${r.points} pts · série max ${r.best}</small>` : (data.error || 'Partie terminée !'), idx === 0 ? '🏆' : '⚖️');
+}
+
+// ============================================================
+// L'INTRUS CACHÉ — téléphone : mon rôle, interroger, voter, deviner le lieu
+// ============================================================
+let pinData = null, pinRole = null, pinWant = null, pinVoted = null, pinShowList = false;
+function pIntrusRole() {
+  const r = pinRole;
+  if (!r || !pinData || r.index !== pinData.index) return '';
+  if (!r.intrus) return `<div class="in-role civ"><small>Le lieu secret</small><b>${escAttr(r.place.icon)} ${escAttr(r.place.name)}</b></div>`;
+  return `<div class="in-role spy"><b>🕵️ Tu es l'INTRUS</b><small>Écoute, bluffe, et devine le lieu !</small>
+    <button class="secondary" id="inList" style="margin-top:6px">${pinShowList ? 'Masquer' : 'Voir'} les lieux possibles</button>
+    ${pinShowList ? `<div class="in-list">${r.choices.map(p => `<span>${escAttr(p.icon)} ${escAttr(p.name)}</span>`).join('')}</div>` : ''}</div>`;
+}
+function pIntrusRender() {
+  const d = pinData;
+  if (!d) return;
+  const head = `${P_LOGO}<p class="hint" style="margin:0 0 4px">🕵️ Manche ${d.index} / ${d.total}</p>`;
+  const bind = () => { const b = document.getElementById('inList'); if (b) b.onclick = () => { pinShowList = !pinShowList; pIntrusRender(); }; };
+  if (d.phase === 'discuss') {
+    const me = d.activeId === myId;
+    const targets = d.players.filter(p => p.id !== myId && p.id !== d.lastAskerId);
+    app.innerHTML = `${head}<div class="card en-phone">${pIntrusRole()}
+      ${me ? `<h3>❓ À toi de poser une question à :</h3><div class="in-btns">${targets.map(p => `<button class="yellow" data-t="${escAttr(p.id)}">${escAttr(p.name)}</button>`).join('')}</div><p class="hint">Pose ta question à voix haute, puis touche son nom.</p>`
+        : `<p>${d.asks ? `💬 <b>${escAttr(d.lastAskerName)}</b> interroge <b>${escAttr(d.targetName)}</b>` : `❓ <b>${escAttr(d.askerName)}</b> pose la première question`}</p>`}
+      <button class="secondary" id="inVote" style="width:100%;margin-top:10px" ${pinWant === d.index ? 'disabled' : ''}>🗳️ ${pinWant === d.index ? 'Demande envoyée' : 'Passer au vote'}</button></div>`;
+    app.querySelectorAll('[data-t]').forEach(b => { b.onclick = () => playerAction('ask', { target: b.dataset.t }); });
+    document.getElementById('inVote').onclick = () => { pinWant = d.index; playerAction('wantVote'); pIntrusRender(); };
+    bind();
+  } else if (d.phase === 'vote') {
+    if (pinVoted === d.index) { app.innerHTML = `${head}<div class="card en-phone"><h2>🗳️ Vote envoyé</h2><p class="hint">En attente des autres…</p></div>`; return; }
+    app.innerHTML = `${head}<div class="card en-phone"><h2>🗳️ Qui est l'intrus ?</h2><div class="in-btns">${d.players.filter(p => p.id !== myId).map(p => `<button class="yellow" data-v="${escAttr(p.id)}">${escAttr(p.name)}</button>`).join('')}</div>${pIntrusRole()}</div>`;
+    app.querySelectorAll('[data-v]').forEach(b => { b.onclick = () => { pinVoted = d.index; playerAction('vote', { target: b.dataset.v }); pIntrusRender(); }; });
+    bind();
+  } else if (d.phase === 'guess') {
+    const r = pinRole;
+    if (d.activeId === myId && r && r.intrus) {
+      app.innerHTML = `${head}<div class="card en-phone"><h2>${d.caught ? '🎯 Démasqué…' : '😈 Tu t\'en sors !'}</h2><p>Dernière chance : <b>quel est le lieu secret ?</b> (+150)</p><div class="in-btns list">${r.choices.map(p => `<button class="secondary" data-g="${escAttr(p.name)}">${escAttr(p.icon)} ${escAttr(p.name)}</button>`).join('')}</div></div>`;
+      app.querySelectorAll('[data-g]').forEach(b => { b.onclick = () => playerAction('guess', { name: b.dataset.g }); });
+    } else app.innerHTML = `${head}<div class="card en-phone"><h2>${d.caught ? '🎯 Démasqué !' : '😈 Raté…'}</h2><p>L'intrus était <b>${escAttr(d.intrusName)}</b>. Va-t-il deviner le lieu ?</p></div>`;
+  } else if (d.phase === 'reveal') {
+    const g = d.gains.find(x => x.name === myName);
+    app.innerHTML = `${head}<div class="card en-phone"><p class="hint">Le lieu secret</p><h2>${escAttr(d.place.icon)} ${escAttr(d.place.name)}</h2><p style="font-size:1.3rem;font-weight:800">${g ? `+${g.points} 🎉` : 'Pas de point cette manche'}</p></div>`;
+  }
+}
+function pIntrusActivate(data) { pinData = data; pinShowList = false; pIntrusRender(); }
+function pIntrusPrivate(data) {
+  if (data.voted) { pinVoted = data.index; return; }
+  pinRole = data; if (pinData) pIntrusRender();
+}
+function pIntrusReveal(data) {
+  if (data.phase !== 'end') return;
+  const idx = data.ranking.findIndex(r => r.id === myId), r = data.ranking[idx];
+  renderWaiting(r ? `L'Intrus caché terminé<br><small>${idx + 1}e · ${r.points} pts</small>` : (data.error || 'Partie terminée !'), idx === 0 ? '🏆' : '🕵️');
+}
+
+// ============================================================
+// MOT INTERDIT — téléphone : orateur (carte + Trouvé/Passer), arbitre (carte + BUZZ), devineurs
+// ============================================================
+let pmiData = null, pmiPriv = null, pmiPick = false;
+function pMotinterditRender() {
+  const d = pmiData, pv = pmiPriv;
+  if (!d) return;
+  const role = pv && pv.turn === d.index ? pv.role : 'guesser';
+  const head = `${P_LOGO}<p class="hint" style="margin:0 0 4px">🚫 Tour ${d.index} / ${d.total}</p>`;
+  const card = (c) => c ? `<div class="mi-pcard"><div class="mi-word">${escAttr(c.word)}</div><div class="mi-forb">${c.forbidden.map(f => `<span>🚫 ${escAttr(f)}</span>`).join('')}</div></div>` : '<p class="hint">Plus de carte…</p>';
+  if (d.phase === 'ready') {
+    if (role === 'speaker') app.innerHTML = `${head}<div class="card en-phone"><h2>🎙️ C'est à toi !</h2><p>Fais deviner un maximum de mots en <b>${Math.round((d.turnMs || 60000) / 1000) || 60} s</b>, sans prononcer les mots interdits.</p><p class="hint">Touche « Trouvé » dès qu'un joueur a trouvé, puis dis qui.</p><button class="yellow" style="width:100%" onclick="playerAction('ready')">▶️ Je suis prêt !</button></div>`;
+    else if (role === 'referee') app.innerHTML = `${head}<div class="card en-phone"><h2>⚖️ Tu es l'arbitre</h2><p>Tu vas voir la carte de <b>${escAttr(d.speakerName)}</b>. S'il dit un mot interdit (ou le mot lui-même), <b>buzze</b> !</p><p class="hint">Ne souffle rien aux autres 🤐</p></div>`;
+    else app.innerHTML = `${head}<div class="card en-phone"><h2>💡 Devine !</h2><p><b>${escAttr(d.speakerName)}</b> va te faire deviner des mots : crie tes réponses à voix haute !</p></div>`;
+  } else if (d.phase === 'play') {
+    const ring = `<div class="ec-time"><i data-hv-bar="${d.deadline}" data-hv-total="${d.turnMs}"></i></div>`;
+    if (role === 'speaker') {
+      if (pmiPick && pv.guessers && pv.guessers.length > 1) {
+        app.innerHTML = `${head}<div class="card en-phone">${ring}<h2>Qui a trouvé ?</h2><div class="mi-pick">${pv.guessers.map(g => `<button class="yellow" data-by="${escAttr(g.id)}">${escAttr(g.name)}</button>`).join('')}<button class="secondary" data-by="">Je ne sais plus</button></div></div>`;
+        app.querySelectorAll('[data-by]').forEach(b => { b.onclick = () => { pmiPick = false; playerAction('found', { by: b.dataset.by || null }); }; });
+        return;
+      }
+      app.innerHTML = `${head}<div class="card en-phone mi-phone">${ring}${card(pv.card)}
+        <div class="mi-btns"><button class="yellow" id="miOk">✅ Trouvé</button><button class="secondary" id="miPass">⏭️ Passer</button></div><p class="hint">${pv.found} trouvé(s)</p></div>`;
+      document.getElementById('miOk').onclick = () => { if (pv.guessers && pv.guessers.length > 1) { pmiPick = true; pMotinterditRender(); } else playerAction('found', {}); };
+      document.getElementById('miPass').onclick = () => playerAction('pass');
+    } else if (role === 'referee') {
+      app.innerHTML = `${head}<div class="card en-phone mi-phone">${ring}<p class="hint">⚖️ Arbitre · ${escAttr(d.speakerName)} fait deviner :</p>${card(pv.card)}<button class="mi-buzz" id="miBuzz">🚫 MOT INTERDIT !</button></div>`;
+      document.getElementById('miBuzz').onclick = () => playerAction('buzz');
+    } else {
+      app.innerHTML = `${head}<div class="card en-phone">${ring}<h2>💡 Devine !</h2><p>Écoute <b>${escAttr(d.speakerName)}</b> et crie tes réponses.</p><div class="th-big" id="miGF">${d.found}</div><p class="hint">mot(s) trouvé(s) ce tour</p></div>`;
+    }
+  } else if (d.phase === 'turnEnd') {
+    app.innerHTML = `${head}<div class="card en-phone"><h2>⏱️ Fin du tour</h2><p><b>${escAttr(d.speakerName)}</b> a fait deviner <b>${d.found}</b> mot(s).</p></div>`;
+  }
+}
+function pMotinterditActivate(data) { pmiData = data; pmiPick = false; pMotinterditRender(); }
+function pMotinterditPrivate(data) { pmiPriv = data; if (pmiData && pmiData.index === data.turn) { pmiPick = false; pMotinterditRender(); } }
+function pMotinterditUpdate(data) {
+  if (data.kind !== 'score' || !pmiData) return;
+  pmiData.found = data.found;
+  const el = document.getElementById('miGF'); if (el) el.textContent = data.found;
+}
+function pMotinterditReveal(data) {
+  if (data.phase !== 'end') return;
+  const idx = data.ranking.findIndex(r => r.id === myId), r = data.ranking[idx];
+  renderWaiting(r ? `Mot interdit terminé<br><small>${idx + 1}e · ${r.points} pts</small>` : (data.error || 'Partie terminée !'), idx === 0 ? '🏆' : '🚫');
+}
+
+// ============================================================
 // OÙ EST-CE ? — sur le téléphone : la carte à zoomer, toucher pour poser l'épingle, puis valider
 // ============================================================
 let pgeData = null;
@@ -890,6 +1080,23 @@ function pGeoRender() {
   const d = pgeData;
   if (!d) return;
   if (pgeMap) { pgeMap.destroy(); pgeMap = null; }
+  if (d.phase === 'pick') {
+    if (d.chooserId !== myId) { renderWaiting(`${escAttr(d.chooserName)} choisit le thème…`, '🎯'); return; }
+    app.innerHTML = `${P_LOGO}<div class="card en-phone"><div class="ec-time"><i data-hv-bar="${d.deadline}" data-hv-total="${d.pickMs}"></i></div>
+      <p style="font-size:1.15rem">🎯 À toi de choisir le thème des ${d.perTheme > 1 ? `${d.perTheme} prochains lieux` : 'prochain lieu'} :</p>
+      <div id="gePick"></div></div>`;
+    const wrap = document.getElementById('gePick');
+    let done = false;
+    d.options.forEach(o => {
+      const div = document.createElement('div');
+      div.className = 'answer-card theme-card';
+      div.style.margin = '10px auto'; div.style.maxWidth = '100%';
+      div.innerHTML = `<span class="theme-ico">${escAttr(o.icon)}</span>${escAttr(o.name)}`;
+      div.onclick = () => { if (done) return; done = true; div.classList.add('chosen'); playerAction('pickTheme', { name: o.name }); };
+      wrap.appendChild(div);
+    });
+    return;
+  }
   const head = `<p class="hint ge-phead">🌍 ${d.index} / ${d.total} · ${escAttr(d.prompt || `Où se trouve ${d.ask}`)} :</p>`;
   if (d.phase === 'answer') {
     const sent = pgeSent && pgeSent.index === d.index ? pgeSent : null;
@@ -1803,17 +2010,29 @@ function pQuatreReveal(data) {
 // QUIZ DUEL
 // ============================================================
 let qzMyTeamId = null;
+// Ce que ce téléphone a déjà choisi / envoyé pour l'écran en cours : un écran renvoyé à
+// l'identique (reconnexion après une mise en veille, changement de Wi-Fi…) ne doit ni effacer
+// la sélection en cours ni redemander une réponse déjà envoyée.
+// Gardé aussi dans sessionStorage : sur mobile, un onglet en arrière-plan est souvent rechargé.
+const QZ_DONE_KEY = 'hvlt_qz_done';
+let qzDone = (() => { try { return JSON.parse(sessionStorage.getItem(QZ_DONE_KEY) || 'null') || { key: null }; } catch { return { key: null }; } })();
+function setQzDone(v) { qzDone = v; try { sessionStorage.setItem(QZ_DONE_KEY, JSON.stringify(v)); } catch { /* navigation privée */ } }
+let qzDraftSel = { key: null, set: new Set() };
 
 function pQuizduelActivate(data) {
   if (data.phase === 'teams') {
-    const myTeam = data.teams.find(t => t.members.includes(myName));
+    const myTeam = data.teams.find(t => (t.memberIds ? t.memberIds.includes(myId) : t.members.includes(myName)));
     qzMyTeamId = myTeam ? myTeam.id : null;
     renderWaiting(myTeam ? `Tu es dans "${myTeam.name}" ! En attente du lancement…` : 'En attente du lancement…', '👥');
   } else if (data.phase === 'draft') {
     renderQzDraft(data);
   } else if (data.phase === 'pick') {
-    const canPick = data.teamMode ? data.pickerTeamId === qzMyTeamId : data.pickerId === myId;
-    if (canPick) renderQzPick(data);
+    const canPick = data.teamMode
+      ? (data.pickerMemberIds ? data.pickerMemberIds.includes(myId) : data.pickerTeamId === qzMyTeamId)
+      : data.pickerId === myId;
+    if (data.teamMode && data.pickerMemberIds && data.pickerMemberIds.includes(myId)) qzMyTeamId = data.pickerTeamId;
+    if (canPick && qzDone.key === `pick|${data.round}|${data.deadline}`) renderWaiting('Thème envoyé !', '👀');
+    else if (canPick) renderQzPick(data);
     else renderWaiting(`${data.teamMode ? data.pickerTeamName : data.pickerName} choisit un thème…`, '🤔');
   } else if (data.phase === 'question') {
     renderQzQuestion(data);
@@ -1828,6 +2047,9 @@ function pQuizduelActivate(data) {
 }
 
 function renderQzDraft(data) {
+  const key = `draft|${data.deadline}`;
+  if (qzDone.key === key) { renderWaiting('Choix envoyé ! En attente des autres…', '👀'); return; }
+  if (qzDraftSel.key !== key) qzDraftSel = { key, set: new Set() };
   app.innerHTML = `
     <div class="logo small"><span class="hv-mark"><b>HV</b></span><span class="hv-word"><strong>HVLT</strong><small>Party</small></span></div>
     <div class="card">
@@ -1836,25 +2058,28 @@ function renderQzDraft(data) {
       <button id="qzSendThemesBtn" class="green" disabled>Valider</button>
     </div>`;
   const wrap = document.getElementById('qzThemeList');
-  const selected = new Set();
+  const selected = qzDraftSel.set; // conservée si l'écran est redessiné
   const btn = document.getElementById('qzSendThemesBtn');
+  const label = () => { btn.disabled = selected.size === 0; btn.textContent = `Valider (${selected.size}/${data.themesPerPlayer})`; };
   data.allThemes.forEach(theme => {
     const div = document.createElement('div');
     div.className = 'answer-card';
     div.style.margin = '8px auto'; div.style.maxWidth = '100%'; div.style.fontSize = '1rem';
     div.textContent = `${(data.icons && data.icons[theme]) || ''} ${theme}`.trim();
+    if (selected.has(theme)) div.classList.add('chosen');
     div.onclick = () => {
       if (selected.has(theme)) { selected.delete(theme); div.classList.remove('chosen'); }
       else {
         if (selected.size >= data.themesPerPlayer) return;
         selected.add(theme); div.classList.add('chosen');
       }
-      btn.disabled = selected.size === 0;
-      btn.textContent = `Valider (${selected.size}/${data.themesPerPlayer})`;
+      label();
     };
     wrap.appendChild(div);
   });
+  if (selected.size) label();
   btn.onclick = () => {
+    setQzDone({ key });
     playerAction('pickThemes', { themes: [...selected] });
     renderWaiting('Choix envoyé ! En attente des autres…', '👀');
   };
@@ -1878,6 +2103,7 @@ function renderQzPick(data) {
     div.onclick = () => {
       if (chosen) return;
       chosen = true;
+      setQzDone({ key: `pick|${data.round}|${data.deadline}` });
       playerAction('chooseTheme', { theme });
       renderWaiting('Thème envoyé !', '👀');
     };
@@ -1903,9 +2129,13 @@ function renderQzQuestion(data) {
   let answered = false;
   const keepCards = v.type === 'qcm' || v.type === 'vrai_faux';
   qzScreen = { type: v.type, keepCards };
+  const qKey = `q|${data.round}|${data.questionIndex}|${data.deadline}`;
+  const already = qzDone.key === qKey ? qzDone.submission : null;
+  if (already && !keepCards) { renderWaiting('Réponse envoyée ! En attente…', '⚡'); return; }
   const send = (submission) => {
     if (answered) return;
     answered = true;
+    setQzDone({ key: qKey, submission });
     playerAction('answer', submission);
     if (keepCards) {
       [...wrap.querySelectorAll('.answer-card')].forEach(el => el.classList.add('disabled'));
@@ -1945,6 +2175,13 @@ function renderQzQuestion(data) {
       };
       wrap.appendChild(div);
     });
+    if (already) { // écran redessiné après l'envoi : on remontre la réponse choisie, sans renvoyer
+      answered = true;
+      [...wrap.children].forEach(el => el.classList.add('disabled'));
+      const mine = wrap.querySelector(`[data-idx="${already.choice}"]`);
+      if (mine) mine.classList.add('chosen');
+      wrap.insertAdjacentHTML('afterend', '<p class="hint" id="qzSent">⚡ Réponse envoyée ! Correction dans un instant…</p>');
+    }
   } else if (v.type === 'qcm') {
     // Plusieurs bonnes réponses : on coche puis on valide
     const selected = new Set();
@@ -1959,6 +2196,13 @@ function renderQzQuestion(data) {
       wrap.appendChild(div);
     });
     btn = validateBtn(() => send({ choices: [...selected] }), true);
+    if (already) {
+      answered = true;
+      (already.choices || []).forEach(i => { const el = wrap.querySelector(`[data-idx="${i}"]`); if (el) el.classList.add('chosen'); });
+      [...wrap.querySelectorAll('.answer-card')].forEach(el => el.classList.add('disabled'));
+      btn.remove();
+      wrap.insertAdjacentHTML('afterend', '<p class="hint" id="qzSent">⚡ Réponse envoyée ! Correction dans un instant…</p>');
+    }
   } else if (v.type === 'texte_libre') {
     wrap.innerHTML = `<input type="text" id="qzText" class="qz-text-input" maxlength="200" placeholder="Ta réponse" autocomplete="off">`;
     const input = document.getElementById('qzText');
