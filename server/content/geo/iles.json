@@ -1,0 +1,299 @@
+{
+ "name": "Îles du monde",
+ "icon": "🏝️",
+ "tags": [
+  "îles",
+  "monde"
+ ],
+ "view": [
+  -170,
+  -56,
+  190,
+  78
+ ],
+ "scale": 500,
+ "ask": "l'île",
+ "hintAt": "reveal",
+ "items": [
+  {
+   "name": "la Corse",
+   "lat": 42.15,
+   "lon": 9.08,
+   "level": "facile",
+   "hint": "France"
+  },
+  {
+   "name": "la Sicile",
+   "lat": 37.6,
+   "lon": 14.02,
+   "level": "facile",
+   "hint": "Italie"
+  },
+  {
+   "name": "la Sardaigne",
+   "lat": 40.1,
+   "lon": 9.0,
+   "level": "moyen",
+   "hint": "Italie"
+  },
+  {
+   "name": "la Crète",
+   "lat": 35.24,
+   "lon": 24.9,
+   "level": "moyen",
+   "hint": "Grèce"
+  },
+  {
+   "name": "Majorque",
+   "lat": 39.62,
+   "lon": 2.99,
+   "level": "moyen",
+   "hint": "Espagne"
+  },
+  {
+   "name": "Ténérife",
+   "lat": 28.29,
+   "lon": -16.62,
+   "level": "moyen",
+   "hint": "Canaries, Espagne"
+  },
+  {
+   "name": "Madère",
+   "lat": 32.75,
+   "lon": -16.95,
+   "level": "difficile",
+   "hint": "Portugal"
+  },
+  {
+   "name": "São Miguel (Açores)",
+   "lat": 37.78,
+   "lon": -25.5,
+   "level": "difficile",
+   "hint": "Portugal"
+  },
+  {
+   "name": "Malte",
+   "lat": 35.9,
+   "lon": 14.45,
+   "level": "moyen",
+   "hint": "Malte"
+  },
+  {
+   "name": "la Tasmanie",
+   "lat": -42.0,
+   "lon": 146.6,
+   "level": "moyen",
+   "hint": "Australie"
+  },
+  {
+   "name": "Hawaï (la Grande Île)",
+   "lat": 19.6,
+   "lon": -155.5,
+   "level": "moyen",
+   "hint": "États-Unis"
+  },
+  {
+   "name": "Bali",
+   "lat": -8.4,
+   "lon": 115.2,
+   "level": "facile",
+   "hint": "Indonésie"
+  },
+  {
+   "name": "la Jamaïque",
+   "lat": 18.1,
+   "lon": -77.3,
+   "level": "moyen",
+   "hint": "Jamaïque"
+  },
+  {
+   "name": "La Réunion",
+   "lat": -21.13,
+   "lon": 55.53,
+   "level": "facile",
+   "hint": "France"
+  },
+  {
+   "name": "la Martinique",
+   "lat": 14.64,
+   "lon": -61.02,
+   "level": "moyen",
+   "hint": "France"
+  },
+  {
+   "name": "la Guadeloupe",
+   "lat": 16.25,
+   "lon": -61.58,
+   "level": "moyen",
+   "hint": "France"
+  },
+  {
+   "name": "Tahiti",
+   "lat": -17.65,
+   "lon": -149.43,
+   "level": "moyen",
+   "hint": "Polynésie française"
+  },
+  {
+   "name": "la Nouvelle-Calédonie (Grande Terre)",
+   "lat": -21.3,
+   "lon": 165.6,
+   "level": "moyen",
+   "hint": "France"
+  },
+  {
+   "name": "Mayotte",
+   "lat": -12.82,
+   "lon": 45.15,
+   "level": "difficile",
+   "hint": "France"
+  },
+  {
+   "name": "Saint-Pierre-et-Miquelon",
+   "lat": 46.88,
+   "lon": -56.32,
+   "level": "difficile",
+   "hint": "France"
+  },
+  {
+   "name": "Zanzibar",
+   "lat": -6.13,
+   "lon": 39.31,
+   "level": "difficile",
+   "hint": "Tanzanie"
+  },
+  {
+   "name": "l'île Maurice",
+   "lat": -20.25,
+   "lon": 57.55,
+   "level": "moyen",
+   "hint": "Maurice"
+  },
+  {
+   "name": "Mahé (Seychelles)",
+   "lat": -4.68,
+   "lon": 55.48,
+   "level": "difficile",
+   "hint": "Seychelles"
+  },
+  {
+   "name": "Bornéo",
+   "lat": 0.9,
+   "lon": 114.0,
+   "level": "moyen",
+   "hint": "Malaisie / Indonésie / Brunei"
+  },
+  {
+   "name": "Sumatra",
+   "lat": -0.5,
+   "lon": 101.5,
+   "level": "difficile",
+   "hint": "Indonésie"
+  },
+  {
+   "name": "Java",
+   "lat": -7.3,
+   "lon": 110.0,
+   "level": "difficile",
+   "hint": "Indonésie"
+  },
+  {
+   "name": "Hokkaidō",
+   "lat": 43.2,
+   "lon": 142.8,
+   "level": "difficile",
+   "hint": "Japon"
+  },
+  {
+   "name": "le Spitzberg",
+   "lat": 78.5,
+   "lon": 16.0,
+   "level": "difficile",
+   "hint": "Norvège"
+  },
+  {
+   "name": "Ouessant",
+   "lat": 48.46,
+   "lon": -5.09,
+   "level": "difficile",
+   "hint": "Bretagne"
+  },
+  {
+   "name": "Belle-Île-en-Mer",
+   "lat": 47.33,
+   "lon": -3.18,
+   "level": "difficile",
+   "hint": "Bretagne"
+  },
+  {
+   "name": "l'île de Ré",
+   "lat": 46.2,
+   "lon": -1.42,
+   "level": "moyen",
+   "hint": "Charente-Maritime"
+  },
+  {
+   "name": "l'île d'Oléron",
+   "lat": 45.93,
+   "lon": -1.31,
+   "level": "difficile",
+   "hint": "Charente-Maritime"
+  },
+  {
+   "name": "Porquerolles",
+   "lat": 43.0,
+   "lon": 6.2,
+   "level": "difficile",
+   "hint": "Var"
+  },
+  {
+   "name": "Capri",
+   "lat": 40.55,
+   "lon": 14.24,
+   "level": "difficile",
+   "hint": "Italie"
+  },
+  {
+   "name": "Santorin",
+   "lat": 36.4,
+   "lon": 25.46,
+   "level": "moyen",
+   "hint": "Grèce"
+  },
+  {
+   "name": "Ibiza",
+   "lat": 38.98,
+   "lon": 1.43,
+   "level": "moyen",
+   "hint": "Espagne"
+  },
+  {
+   "name": "l'île de Man",
+   "lat": 54.23,
+   "lon": -4.55,
+   "level": "difficile",
+   "hint": "Dépendance de la Couronne britannique"
+  },
+  {
+   "name": "Jersey",
+   "lat": 49.21,
+   "lon": -2.13,
+   "level": "difficile",
+   "hint": "Dépendance de la Couronne britannique"
+  },
+  {
+   "name": "Sainte-Hélène",
+   "lat": -15.96,
+   "lon": -5.71,
+   "level": "difficile",
+   "hint": "Royaume-Uni"
+  },
+  {
+   "name": "Cuba",
+   "lat": 21.9,
+   "lon": -79.5,
+   "level": "facile",
+   "hint": "Cuba"
+  }
+ ]
+}

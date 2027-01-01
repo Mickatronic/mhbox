@@ -1,0 +1,264 @@
+{
+ "name": "Villes des Amériques",
+ "icon": "🗽",
+ "tags": [
+  "villes",
+  "amériques"
+ ],
+ "view": [
+  -170,
+  -56,
+  -30,
+  72
+ ],
+ "scale": 500,
+ "ask": "la ville",
+ "hintAt": "question",
+ "items": [
+  {
+   "name": "Boston",
+   "lat": 42.3319,
+   "lon": -71.072,
+   "level": "moyen",
+   "hint": "États-Unis"
+  },
+  {
+   "name": "Houston",
+   "lat": 29.8219,
+   "lon": -95.3419,
+   "level": "moyen",
+   "hint": "Texas"
+  },
+  {
+   "name": "Dallas",
+   "lat": 32.822,
+   "lon": -96.842,
+   "level": "moyen",
+   "hint": "Texas"
+  },
+  {
+   "name": "Denver",
+   "lat": 39.7411,
+   "lon": -104.986,
+   "level": "moyen",
+   "hint": "Colorado"
+  },
+  {
+   "name": "Phoenix",
+   "lat": 33.5419,
+   "lon": -112.0719,
+   "level": "difficile",
+   "hint": "Arizona"
+  },
+  {
+   "name": "Détroit",
+   "lat": 42.3319,
+   "lon": -83.082,
+   "level": "moyen",
+   "hint": "Michigan"
+  },
+  {
+   "name": "Atlanta",
+   "lat": 33.832,
+   "lon": -84.4019,
+   "level": "difficile",
+   "hint": "Géorgie"
+  },
+  {
+   "name": "Nashville",
+   "lat": 36.1719,
+   "lon": -86.7819,
+   "level": "difficile",
+   "hint": "Tennessee"
+  },
+  {
+   "name": "Orlando",
+   "lat": 28.5119,
+   "lon": -81.382,
+   "level": "moyen",
+   "hint": "Floride"
+  },
+  {
+   "name": "San Diego",
+   "lat": 32.822,
+   "lon": -117.1819,
+   "level": "difficile",
+   "hint": "Californie"
+  },
+  {
+   "name": "Salt Lake City",
+   "lat": 40.777,
+   "lon": -111.932,
+   "level": "difficile",
+   "hint": "Utah"
+  },
+  {
+   "name": "Minneapolis",
+   "lat": 44.9819,
+   "lon": -93.2537,
+   "level": "difficile",
+   "hint": "Minnesota"
+  },
+  {
+   "name": "Philadelphie",
+   "lat": 40.0019,
+   "lon": -75.1719,
+   "level": "moyen",
+   "hint": "Pennsylvanie"
+  },
+  {
+   "name": "Calgary",
+   "lat": 51.0849,
+   "lon": -114.0819,
+   "level": "moyen",
+   "hint": "Canada"
+  },
+  {
+   "name": "Edmonton",
+   "lat": 53.552,
+   "lon": -113.5019,
+   "level": "difficile",
+   "hint": "Canada"
+  },
+  {
+   "name": "Winnipeg",
+   "lat": 49.883,
+   "lon": -97.166,
+   "level": "difficile",
+   "hint": "Canada"
+  },
+  {
+   "name": "Halifax",
+   "lat": 44.65,
+   "lon": -63.6,
+   "level": "difficile",
+   "hint": "Canada"
+  },
+  {
+   "name": "Guadalajara",
+   "lat": 20.672,
+   "lon": -103.332,
+   "level": "difficile",
+   "hint": "Mexique"
+  },
+  {
+   "name": "Monterrey",
+   "lat": 25.6719,
+   "lon": -100.3319,
+   "level": "difficile",
+   "hint": "Mexique"
+  },
+  {
+   "name": "Cancún",
+   "lat": 21.17,
+   "lon": -86.83,
+   "level": "moyen",
+   "hint": "Mexique"
+  },
+  {
+   "name": "Panama",
+   "lat": 8.97,
+   "lon": -79.535,
+   "level": "moyen",
+   "hint": "Panama"
+  },
+  {
+   "name": "San José",
+   "lat": 9.937,
+   "lon": -84.086,
+   "level": "difficile",
+   "hint": "Costa Rica"
+  },
+  {
+   "name": "Medellín",
+   "lat": 6.2769,
+   "lon": -75.577,
+   "level": "difficile",
+   "hint": "Colombie"
+  },
+  {
+   "name": "Cuzco",
+   "lat": -13.525,
+   "lon": -71.9722,
+   "level": "moyen",
+   "hint": "Pérou"
+  },
+  {
+   "name": "Valparaíso",
+   "lat": -33.0458,
+   "lon": -71.623,
+   "level": "difficile",
+   "hint": "Chili"
+  },
+  {
+   "name": "Córdoba",
+   "lat": -31.398,
+   "lon": -64.1842,
+   "level": "difficile",
+   "hint": "Argentine"
+  },
+  {
+   "name": "Mendoza",
+   "lat": -32.8814,
+   "lon": -68.8186,
+   "level": "difficile",
+   "hint": "Argentine"
+  },
+  {
+   "name": "Salvador de Bahia",
+   "lat": -12.968,
+   "lon": -38.4819,
+   "level": "moyen",
+   "hint": "Brésil"
+  },
+  {
+   "name": "Recife",
+   "lat": -8.0737,
+   "lon": -34.9176,
+   "level": "difficile",
+   "hint": "Brésil"
+  },
+  {
+   "name": "Manaus",
+   "lat": -3.0981,
+   "lon": -60.002,
+   "level": "moyen",
+   "hint": "Brésil"
+  },
+  {
+   "name": "Porto Alegre",
+   "lat": -30.0481,
+   "lon": -51.202,
+   "level": "difficile",
+   "hint": "Brésil"
+  },
+  {
+   "name": "Ushuaïa",
+   "lat": -54.79,
+   "lon": -68.31,
+   "level": "moyen",
+   "hint": "Argentine"
+  },
+  {
+   "name": "Kingston",
+   "lat": 17.9771,
+   "lon": -76.7674,
+   "level": "moyen",
+   "hint": "Jamaïque"
+  },
+  {
+   "name": "Port-au-Prince",
+   "lat": 18.543,
+   "lon": -72.338,
+   "level": "moyen",
+   "hint": "Haïti"
+  },
+  {
+   "name": "Saint-Domingue",
+   "lat": 18.472,
+   "lon": -69.902,
+   "level": "difficile",
+   "hint": "République dominicaine"
+  }
+ ]
+}

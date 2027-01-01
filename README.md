@@ -311,9 +311,11 @@ le nombre de joueurs minimum et une **durée indicative** (champs `kind`, `desc`
   le bon pays. Réglages : **tracé des frontières** (sans = on ne voit que les côtes), **noms des
   pays** (selon le zoom ; masqués quand il faut trouver un pays), **grandes villes en repère**
   (plus nombreuses en zoomant ; celles qui donneraient la réponse sont masquées), difficulté.
-  Chaque paquet démarre sur sa zone (monde, Europe, France). Contenu : `server/content/geo/`
-  (318 lieux en 7 paquets : capitales d'Europe et du monde, villes de France, grandes villes,
-  monuments, merveilles de la nature, pays). Carte : données **Natural Earth** (domaine public),
+  Chaque paquet démarre sur sa zone (monde, Europe, Amériques, France). Contenu :
+  `server/content/geo/` (584 lieux en 13 paquets : capitales d'Europe, du monde et niveau expert,
+  villes de France, d'Europe, des Amériques et grandes villes du monde, monuments, merveilles de la
+  nature, îles, patrimoine de France, pays, et **55 événements historiques** — « Où a eu lieu la
+  bataille de Waterloo ? » : l'année sert d'indice, le lieu précis s'affiche à la révélation). Carte : données **Natural Earth** (domaine public),
   préparées dans `public/shared/geo/` (vue monde 0,24 Mo, détail fin 1,5 Mo chargé seulement au
   zoom, 7 100 villes) et dessinées par `public/shared/geomap.js` (canvas, projection de Miller).
 
@@ -705,7 +707,7 @@ fichiers à la main (ou scripter un import en masse), chaque jeu lit tous les fi
 | Thermomètre | `server/content/thermo/` | `{ "name": "...", "icon": "🍕", "questions": [{ "q": "La pizza à l'ananas, c'est acceptable ?", "low": "Crime culinaire", "high": "Chef-d'œuvre" }] }` |
 | Pari tenu | `server/content/pari/` | `{ "name": "...", "icon": "🎯", "categories": ["des marques de voiture", ...] }` |
 | Anagrammes Express | `server/content/anagram/` | `{ "name": "...", "icon": "🐾", "words": ["girafe", ...] }` (4 à 14 lettres) |
-| Où est-ce ? | `server/content/geo/` | `{ "name": "...", "icon": "🏛️", "view": [-25, 34, 45, 71], "scale": 350, "ask": "la capitale", "hintAt": "question", "items": [{ "name": "Lisbonne", "lat": 38.72, "lon": -9.14, "level": "facile", "hint": "Portugal" }, { "name": "la France", "country": "FRA", "level": "facile" }] }` (`view` = zone de départ [lonMin, latMin, lonMax, latMax] ; `scale` en km ; `country` = code ISO à 3 lettres de Natural Earth ; `hintAt` : `question` ou `reveal`) |
+| Où est-ce ? | `server/content/geo/` | `{ "name": "...", "icon": "🏛️", "view": [-25, 34, 45, 71], "scale": 350, "ask": "la capitale", "hintAt": "question", "items": [{ "name": "Lisbonne", "lat": 38.72, "lon": -9.14, "level": "facile", "hint": "Portugal" }, { "name": "la France", "country": "FRA", "level": "facile" }] }` (`view` = zone de départ [lonMin, latMin, lonMax, latMax] ; `scale` en km ; `country` = code ISO à 3 lettres de Natural Earth ; `hintAt` : `question` ou `reveal` ; facultatifs : `prompt` = formule de la question, ex. « Où a eu lieu », et `note` par lieu = précision affichée à la révélation) |
 | So British ! | `server/content/english/` | `{ "name": "...", "icon": "🎩", "items": [{ "fr": "J'ai 20 ans.", "en": "I am 20 years old.", "traps": ["I have 20 years.", "...", "..."], "note": "...", "level": 1 }] }` |
 | Quatre à Quatre | `server/content/quatre/` | `{ "name": "...", "icon": "🔗", "puzzles": [{ "groups": [["Lien du groupe", "mot1", "mot2", "mot3", "mot4"], ... 4 groupes] }] }` (16 mots différents) |
 | Frise Express | `server/content/frise/` | `{ "name": "...", "icon": "📅", "events": [{ "label": "Prise de la Bastille", "year": 1789 }] }` (année négative avant J.-C. ; pas de date dans l'intitulé) |

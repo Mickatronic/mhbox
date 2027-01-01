@@ -1,0 +1,460 @@
+{
+ "name": "Événements historiques",
+ "icon": "📜",
+ "tags": [
+  "histoire",
+  "événements"
+ ],
+ "view": [
+  -170,
+  -56,
+  190,
+  78
+ ],
+ "scale": 500,
+ "ask": "l'événement",
+ "hintAt": "question",
+ "prompt": "Où a eu lieu",
+ "items": [
+  {
+   "name": "la bataille de Waterloo",
+   "lat": 50.68,
+   "lon": 4.412,
+   "level": "facile",
+   "hint": "1815",
+   "note": "Waterloo, Belgique"
+  },
+  {
+   "name": "le Débarquement (Omaha Beach)",
+   "lat": 49.369,
+   "lon": -0.872,
+   "level": "facile",
+   "hint": "6 juin 1944",
+   "note": "Normandie, France"
+  },
+  {
+   "name": "la bataille d'Hastings",
+   "lat": 50.912,
+   "lon": 0.487,
+   "level": "moyen",
+   "hint": "1066",
+   "note": "Battle, Angleterre"
+  },
+  {
+   "name": "la bataille d'Austerlitz",
+   "lat": 49.128,
+   "lon": 16.762,
+   "level": "difficile",
+   "hint": "1805",
+   "note": "Slavkov u Brna, Tchéquie"
+  },
+  {
+   "name": "la bataille de Verdun",
+   "lat": 49.16,
+   "lon": 5.385,
+   "level": "facile",
+   "hint": "1916",
+   "note": "Meuse, France"
+  },
+  {
+   "name": "la bataille de la Somme",
+   "lat": 50.05,
+   "lon": 2.69,
+   "level": "moyen",
+   "hint": "1916",
+   "note": "Thiepval, Somme"
+  },
+  {
+   "name": "la bataille de Stalingrad",
+   "lat": 48.708,
+   "lon": 44.513,
+   "level": "moyen",
+   "hint": "1942-1943",
+   "note": "Volgograd, Russie"
+  },
+  {
+   "name": "la chute du mur de Berlin",
+   "lat": 52.516,
+   "lon": 13.378,
+   "level": "facile",
+   "hint": "1989",
+   "note": "Berlin, Allemagne"
+  },
+  {
+   "name": "la prise de la Bastille",
+   "lat": 48.853,
+   "lon": 2.369,
+   "level": "facile",
+   "hint": "14 juillet 1789",
+   "note": "Paris"
+  },
+  {
+   "name": "l'assassinat de Jules César",
+   "lat": 41.895,
+   "lon": 12.477,
+   "level": "moyen",
+   "hint": "44 av. J.-C.",
+   "note": "Rome (théâtre de Pompée)"
+  },
+  {
+   "name": "l'éruption qui ensevelit Pompéi",
+   "lat": 40.749,
+   "lon": 14.485,
+   "level": "facile",
+   "hint": "79",
+   "note": "Pompéi, Italie"
+  },
+  {
+   "name": "la bataille d'Alésia",
+   "lat": 47.537,
+   "lon": 4.5,
+   "level": "moyen",
+   "hint": "52 av. J.-C.",
+   "note": "Alise-Sainte-Reine, Côte-d'Or"
+  },
+  {
+   "name": "le couronnement de Charlemagne",
+   "lat": 41.902,
+   "lon": 12.454,
+   "level": "difficile",
+   "hint": "800",
+   "note": "Basilique Saint-Pierre, Rome"
+  },
+  {
+   "name": "la signature de la Déclaration d'indépendance américaine",
+   "lat": 39.949,
+   "lon": -75.15,
+   "level": "moyen",
+   "hint": "1776",
+   "note": "Philadelphie"
+  },
+  {
+   "name": "le premier débarquement de Christophe Colomb aux Amériques",
+   "lat": 24.05,
+   "lon": -74.5,
+   "level": "difficile",
+   "hint": "1492",
+   "note": "Île de San Salvador, Bahamas"
+  },
+  {
+   "name": "l'assassinat de John F. Kennedy",
+   "lat": 32.779,
+   "lon": -96.809,
+   "level": "moyen",
+   "hint": "1963",
+   "note": "Dallas, Texas"
+  },
+  {
+   "name": "le premier vol motorisé des frères Wright",
+   "lat": 36.019,
+   "lon": -75.669,
+   "level": "difficile",
+   "hint": "1903",
+   "note": "Kitty Hawk, Caroline du Nord"
+  },
+  {
+   "name": "le premier bombardement atomique",
+   "lat": 34.395,
+   "lon": 132.454,
+   "level": "facile",
+   "hint": "6 août 1945",
+   "note": "Hiroshima, Japon"
+  },
+  {
+   "name": "l'attaque de Pearl Harbor",
+   "lat": 21.365,
+   "lon": -157.95,
+   "level": "moyen",
+   "hint": "1941",
+   "note": "Hawaï"
+  },
+  {
+   "name": "la catastrophe nucléaire de Tchernobyl",
+   "lat": 51.389,
+   "lon": 30.099,
+   "level": "moyen",
+   "hint": "1986",
+   "note": "Ukraine"
+  },
+  {
+   "name": "le naufrage du Titanic",
+   "lat": 41.726,
+   "lon": -49.948,
+   "level": "difficile",
+   "hint": "1912",
+   "note": "Atlantique Nord, au sud de Terre-Neuve"
+  },
+  {
+   "name": "la signature du traité de Versailles",
+   "lat": 48.805,
+   "lon": 2.12,
+   "level": "moyen",
+   "hint": "1919",
+   "note": "Galerie des Glaces, Versailles"
+  },
+  {
+   "name": "le procès des dirigeants nazis",
+   "lat": 49.454,
+   "lon": 11.049,
+   "level": "moyen",
+   "hint": "1945-1946",
+   "note": "Nuremberg, Allemagne"
+  },
+  {
+   "name": "la conférence de Yalta",
+   "lat": 44.468,
+   "lon": 34.143,
+   "level": "difficile",
+   "hint": "1945",
+   "note": "Crimée"
+  },
+  {
+   "name": "la bataille de Trafalgar",
+   "lat": 36.18,
+   "lon": -6.1,
+   "level": "difficile",
+   "hint": "1805",
+   "note": "Au large du cap Trafalgar, Espagne"
+  },
+  {
+   "name": "la bataille de Little Bighorn",
+   "lat": 45.57,
+   "lon": -107.427,
+   "level": "difficile",
+   "hint": "1876",
+   "note": "Montana, États-Unis"
+  },
+  {
+   "name": "la bataille de Gettysburg",
+   "lat": 39.811,
+   "lon": -77.225,
+   "level": "difficile",
+   "hint": "1863",
+   "note": "Pennsylvanie, États-Unis"
+  },
+  {
+   "name": "l'emprisonnement de Nelson Mandela à Robben Island",
+   "lat": -33.806,
+   "lon": 18.366,
+   "level": "difficile",
+   "hint": "1964-1982",
+   "note": "Au large du Cap, Afrique du Sud"
+  },
+  {
+   "name": "les premiers Jeux olympiques antiques",
+   "lat": 37.638,
+   "lon": 21.63,
+   "level": "moyen",
+   "hint": "776 av. J.-C.",
+   "note": "Olympie, Grèce"
+  },
+  {
+   "name": "les premiers Jeux olympiques modernes",
+   "lat": 37.968,
+   "lon": 23.741,
+   "level": "moyen",
+   "hint": "1896",
+   "note": "Athènes"
+  },
+  {
+   "name": "la fondation légendaire de Rome",
+   "lat": 41.889,
+   "lon": 12.487,
+   "level": "facile",
+   "hint": "753 av. J.-C.",
+   "note": "Le Palatin, Rome"
+  },
+  {
+   "name": "la bataille des Thermopyles",
+   "lat": 38.796,
+   "lon": 22.536,
+   "level": "difficile",
+   "hint": "480 av. J.-C.",
+   "note": "Grèce centrale"
+  },
+  {
+   "name": "la bataille de Marathon",
+   "lat": 38.118,
+   "lon": 23.978,
+   "level": "difficile",
+   "hint": "490 av. J.-C.",
+   "note": "Attique, Grèce"
+  },
+  {
+   "name": "la levée du siège d'Orléans par Jeanne d'Arc",
+   "lat": 47.902,
+   "lon": 1.909,
+   "level": "moyen",
+   "hint": "1429",
+   "note": "Orléans"
+  },
+  {
+   "name": "le bûcher de Jeanne d'Arc",
+   "lat": 49.443,
+   "lon": 1.088,
+   "level": "moyen",
+   "hint": "1431",
+   "note": "Place du Vieux-Marché, Rouen"
+  },
+  {
+   "name": "la prise de Constantinople par les Ottomans",
+   "lat": 41.013,
+   "lon": 28.955,
+   "level": "moyen",
+   "hint": "1453",
+   "note": "Istanbul, Turquie"
+  },
+  {
+   "name": "la découverte du tombeau de Toutânkhamon",
+   "lat": 25.74,
+   "lon": 32.601,
+   "level": "moyen",
+   "hint": "1922",
+   "note": "Vallée des Rois, Égypte"
+  },
+  {
+   "name": "le décollage d'Apollo 11 vers la Lune",
+   "lat": 28.608,
+   "lon": -80.604,
+   "level": "moyen",
+   "hint": "1969",
+   "note": "Cap Canaveral, Floride"
+  },
+  {
+   "name": "le grand tremblement de terre de Lisbonne",
+   "lat": 38.71,
+   "lon": -9.14,
+   "level": "difficile",
+   "hint": "1755",
+   "note": "Lisbonne, Portugal"
+  },
+  {
+   "name": "le grand incendie de Londres",
+   "lat": 51.51,
+   "lon": -0.086,
+   "level": "moyen",
+   "hint": "1666",
+   "note": "Pudding Lane, Londres"
+  },
+  {
+   "name": "la signature de l'édit de Nantes",
+   "lat": 47.218,
+   "lon": -1.553,
+   "level": "moyen",
+   "hint": "1598",
+   "note": "Nantes"
+  },
+  {
+   "name": "l'appel du 18 Juin du général de Gaulle",
+   "lat": 51.518,
+   "lon": -0.144,
+   "level": "moyen",
+   "hint": "1940",
+   "note": "BBC, Londres"
+  },
+  {
+   "name": "les manifestations de la place Tian'anmen",
+   "lat": 39.903,
+   "lon": 116.391,
+   "level": "moyen",
+   "hint": "1989",
+   "note": "Pékin, Chine"
+  },
+  {
+   "name": "le départ du premier tour du monde (Magellan)",
+   "lat": 36.778,
+   "lon": -6.353,
+   "level": "difficile",
+   "hint": "1519",
+   "note": "Sanlúcar de Barrameda, Espagne"
+  },
+  {
+   "name": "la ruée vers l'or du Klondike",
+   "lat": 64.06,
+   "lon": -139.432,
+   "level": "difficile",
+   "hint": "1896-1899",
+   "note": "Dawson City, Yukon (Canada)"
+  },
+  {
+   "name": "la découverte de la grotte de Lascaux",
+   "lat": 45.054,
+   "lon": 1.169,
+   "level": "moyen",
+   "hint": "1940",
+   "note": "Montignac, Dordogne"
+  },
+  {
+   "name": "la signature de l'armistice de 1918",
+   "lat": 49.427,
+   "lon": 2.906,
+   "level": "moyen",
+   "hint": "11 novembre 1918",
+   "note": "Clairière de Rethondes, Compiègne"
+  },
+  {
+   "name": "la mort de Napoléon en exil",
+   "lat": -15.965,
+   "lon": -5.7,
+   "level": "difficile",
+   "hint": "1821",
+   "note": "Longwood, île de Sainte-Hélène"
+  },
+  {
+   "name": "le premier exil de Napoléon",
+   "lat": 42.813,
+   "lon": 10.315,
+   "level": "difficile",
+   "hint": "1814",
+   "note": "Portoferraio, île d'Elbe"
+  },
+  {
+   "name": "la construction des pyramides de Gizeh",
+   "lat": 29.979,
+   "lon": 31.134,
+   "level": "facile",
+   "hint": "vers 2560 av. J.-C.",
+   "note": "Gizeh, Égypte"
+  },
+  {
+   "name": "la signature de la Magna Carta",
+   "lat": 51.444,
+   "lon": -0.565,
+   "level": "difficile",
+   "hint": "1215",
+   "note": "Runnymede, Angleterre"
+  },
+  {
+   "name": "la Révolution de 1917 (prise du palais d'Hiver)",
+   "lat": 59.94,
+   "lon": 30.314,
+   "level": "moyen",
+   "hint": "1917",
+   "note": "Saint-Pétersbourg, Russie"
+  },
+  {
+   "name": "l'assassinat de l'archiduc François-Ferdinand",
+   "lat": 43.858,
+   "lon": 18.428,
+   "level": "moyen",
+   "hint": "1914",
+   "note": "Sarajevo"
+  },
+  {
+   "name": "le sacre des rois de France",
+   "lat": 49.254,
+   "lon": 4.034,
+   "level": "moyen",
+   "hint": "du XIe au XIXe siècle",
+   "note": "Cathédrale de Reims"
+  },
+  {
+   "name": "la bataille de Marignan",
+   "lat": 45.357,
+   "lon": 9.322,
+   "level": "difficile",
+   "hint": "1515",
+   "note": "Melegnano, près de Milan"
+  }
+ ]
+}

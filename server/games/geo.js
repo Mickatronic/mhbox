@@ -85,7 +85,7 @@ function loadItems(packNames, difficulty) {
       if (!it || !it.name) continue;
       const level = ['facile', 'moyen', 'difficile'].includes(it.level) ? it.level : 'moyen';
       if (okLevels && !okLevels.includes(level)) continue;
-      const base = { name: String(it.name), level, hint: it.hint ? String(it.hint) : '', pack: p.name, icon: d.icon || '🌍', view,
+      const base = { name: String(it.name), level, hint: it.hint ? String(it.hint) : '', note: it.note ? String(it.note) : '', prompt: d.prompt ? String(d.prompt) : '', pack: p.name, icon: d.icon || '🌍', view,
         scale: Math.max(20, Number(it.scale || d.scale) || 600), ask: d.ask || 'le lieu', hintAt: d.hintAt === 'reveal' ? 'reveal' : 'question' };
       if (it.country) {
         const c = W.get(String(it.country));
@@ -138,7 +138,7 @@ function next(room, io) {
   gs.current = { ...q, answers: {}, startAt: Date.now(), deadline: Date.now() + gs.answerMs };
   room.activate(io, {
     type: 'geo', phase: 'answer', index: gs.index + 1, total: gs.total,
-    name: q.name, ask: q.ask, kind: q.kind, hint: q.hintAt === 'question' ? q.hint : '', icon: q.icon, pack: q.pack, level: q.level,
+    name: q.name, ask: q.ask, prompt: q.prompt, kind: q.kind, hint: q.hintAt === 'question' ? q.hint : '', icon: q.icon, pack: q.pack, level: q.level,
     view: q.view, map: gs.map, hideCities: gs.map.cities ? hiddenCities(q) : [], hideLabels: q.kind === 'country',
     deadline: gs.current.deadline, answerMs: gs.answerMs, received: 0, expected: room.connectedPlayerIds().length,
   });
@@ -183,7 +183,7 @@ function resolve(room, io) {
   const best = results.filter(r => r.answered).sort((a, b) => a.km - b.km || b.points - a.points)[0];
   room.activate(io, {
     type: 'geo', phase: 'reveal', index: gs.index + 1, total: gs.total,
-    name: c.name, ask: c.ask, kind: c.kind, hint: c.hint, icon: c.icon, pack: c.pack, level: c.level,
+    name: c.name, ask: c.ask, prompt: c.prompt, kind: c.kind, hint: c.hint, note: c.note, icon: c.icon, pack: c.pack, level: c.level,
     target: { lat: c.lat, lon: c.lon, country: c.country || null }, view: c.view, map: gs.map,
     results, best: best ? { name: best.name, km: best.km } : null, isLast: gs.index + 1 >= gs.total, nextAt: Date.now() + gs.revealMs,
   });

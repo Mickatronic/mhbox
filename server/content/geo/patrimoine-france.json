@@ -1,0 +1,271 @@
+{
+ "name": "Patrimoine et sites de France",
+ "icon": "🏰",
+ "tags": [
+  "france",
+  "patrimoine"
+ ],
+ "view": [
+  -5.5,
+  41.2,
+  10,
+  51.3
+ ],
+ "scale": 80,
+ "ask": "le site",
+ "hintAt": "reveal",
+ "items": [
+  {
+   "name": "la cité de Carcassonne",
+   "lat": 43.206,
+   "lon": 2.364,
+   "level": "facile",
+   "hint": "Aude"
+  },
+  {
+   "name": "le château de Chambord",
+   "lat": 47.616,
+   "lon": 1.517,
+   "level": "facile",
+   "hint": "Loir-et-Cher"
+  },
+  {
+   "name": "le château de Chenonceau",
+   "lat": 47.325,
+   "lon": 1.07,
+   "level": "moyen",
+   "hint": "Indre-et-Loire"
+  },
+  {
+   "name": "Rocamadour",
+   "lat": 44.799,
+   "lon": 1.618,
+   "level": "moyen",
+   "hint": "Lot"
+  },
+  {
+   "name": "les falaises d'Étretat",
+   "lat": 49.708,
+   "lon": 0.203,
+   "level": "facile",
+   "hint": "Seine-Maritime"
+  },
+  {
+   "name": "la pointe du Raz",
+   "lat": 48.039,
+   "lon": -4.74,
+   "level": "moyen",
+   "hint": "Finistère"
+  },
+  {
+   "name": "le mont Ventoux",
+   "lat": 44.174,
+   "lon": 5.279,
+   "level": "moyen",
+   "hint": "Vaucluse"
+  },
+  {
+   "name": "le puy de Dôme",
+   "lat": 45.772,
+   "lon": 2.964,
+   "level": "moyen",
+   "hint": "Puy-de-Dôme"
+  },
+  {
+   "name": "le pic du Midi de Bigorre",
+   "lat": 42.937,
+   "lon": 0.142,
+   "level": "difficile",
+   "hint": "Hautes-Pyrénées"
+  },
+  {
+   "name": "le lac d'Annecy",
+   "lat": 45.86,
+   "lon": 6.17,
+   "level": "moyen",
+   "hint": "Haute-Savoie"
+  },
+  {
+   "name": "les gorges du Tarn",
+   "lat": 44.33,
+   "lon": 3.32,
+   "level": "difficile",
+   "hint": "Lozère"
+  },
+  {
+   "name": "le viaduc de Millau",
+   "lat": 44.077,
+   "lon": 3.022,
+   "level": "moyen",
+   "hint": "Aveyron"
+  },
+  {
+   "name": "le pont d'Avignon",
+   "lat": 43.954,
+   "lon": 4.805,
+   "level": "moyen",
+   "hint": "Vaucluse"
+  },
+  {
+   "name": "la cathédrale de Chartres",
+   "lat": 48.448,
+   "lon": 1.488,
+   "level": "moyen",
+   "hint": "Eure-et-Loir"
+  },
+  {
+   "name": "la cathédrale de Reims",
+   "lat": 49.254,
+   "lon": 4.034,
+   "level": "moyen",
+   "hint": "Marne"
+  },
+  {
+   "name": "le Futuroscope",
+   "lat": 46.669,
+   "lon": 0.368,
+   "level": "moyen",
+   "hint": "Vienne"
+  },
+  {
+   "name": "Disneyland Paris",
+   "lat": 48.872,
+   "lon": 2.776,
+   "level": "facile",
+   "hint": "Seine-et-Marne"
+  },
+  {
+   "name": "le Puy du Fou",
+   "lat": 46.889,
+   "lon": -0.93,
+   "level": "moyen",
+   "hint": "Vendée"
+  },
+  {
+   "name": "la Petite Venise de Colmar",
+   "lat": 48.074,
+   "lon": 7.359,
+   "level": "moyen",
+   "hint": "Haut-Rhin"
+  },
+  {
+   "name": "les remparts de Saint-Malo",
+   "lat": 48.649,
+   "lon": -2.026,
+   "level": "facile",
+   "hint": "Ille-et-Vilaine"
+  },
+  {
+   "name": "le cap Fréhel",
+   "lat": 48.684,
+   "lon": -2.318,
+   "level": "difficile",
+   "hint": "Côtes-d'Armor"
+  },
+  {
+   "name": "les Saintes-Maries-de-la-Mer (Camargue)",
+   "lat": 43.452,
+   "lon": 4.428,
+   "level": "moyen",
+   "hint": "Bouches-du-Rhône"
+  },
+  {
+   "name": "les calanques de Marseille",
+   "lat": 43.21,
+   "lon": 5.45,
+   "level": "moyen",
+   "hint": "Bouches-du-Rhône"
+  },
+  {
+   "name": "le sanctuaire de Lourdes",
+   "lat": 43.097,
+   "lon": -0.058,
+   "level": "moyen",
+   "hint": "Hautes-Pyrénées"
+  },
+  {
+   "name": "le gouffre de Padirac",
+   "lat": 44.858,
+   "lon": 1.752,
+   "level": "difficile",
+   "hint": "Lot"
+  },
+  {
+   "name": "le bassin d'Arcachon",
+   "lat": 44.66,
+   "lon": -1.17,
+   "level": "moyen",
+   "hint": "Gironde"
+  },
+  {
+   "name": "le cirque de Gavarnie",
+   "lat": 42.696,
+   "lon": -0.009,
+   "level": "difficile",
+   "hint": "Hautes-Pyrénées"
+  },
+  {
+   "name": "le Haut-Kœnigsbourg",
+   "lat": 48.249,
+   "lon": 7.344,
+   "level": "difficile",
+   "hint": "Bas-Rhin"
+  },
+  {
+   "name": "la baie de Somme",
+   "lat": 50.22,
+   "lon": 1.6,
+   "level": "difficile",
+   "hint": "Somme"
+  },
+  {
+   "name": "la grotte Chauvet",
+   "lat": 44.389,
+   "lon": 4.416,
+   "level": "difficile",
+   "hint": "Ardèche"
+  },
+  {
+   "name": "l'aiguille du Midi",
+   "lat": 45.879,
+   "lon": 6.887,
+   "level": "moyen",
+   "hint": "Haute-Savoie"
+  },
+  {
+   "name": "le château de Versailles",
+   "lat": 48.805,
+   "lon": 2.12,
+   "level": "facile",
+   "hint": "Yvelines"
+  },
+  {
+   "name": "la cité épiscopale d'Albi",
+   "lat": 43.928,
+   "lon": 2.143,
+   "level": "difficile",
+   "hint": "Tarn"
+  },
+  {
+   "name": "le Mont-Saint-Michel",
+   "lat": 48.636,
+   "lon": -1.512,
+   "level": "facile",
+   "hint": "Manche"
+  },
+  {
+   "name": "la place Stanislas",
+   "lat": 48.694,
+   "lon": 6.183,
+   "level": "moyen",
+   "hint": "Nancy"
+  },
+  {
+   "name": "la dune du Pilat",
+   "lat": 44.589,
+   "lon": -1.213,
+   "level": "facile",
+   "hint": "Gironde"
+  }
+ ]
+}

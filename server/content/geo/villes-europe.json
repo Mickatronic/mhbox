@@ -1,0 +1,334 @@
+{
+ "name": "Villes d'Europe",
+ "icon": "🚉",
+ "tags": [
+  "villes",
+  "europe"
+ ],
+ "view": [
+  -25,
+  34,
+  45,
+  71
+ ],
+ "scale": 250,
+ "ask": "la ville",
+ "hintAt": "question",
+ "items": [
+  {
+   "name": "Porto",
+   "lat": 41.152,
+   "lon": -8.6219,
+   "level": "facile",
+   "hint": "Portugal"
+  },
+  {
+   "name": "Séville",
+   "lat": 37.405,
+   "lon": -5.98,
+   "level": "moyen",
+   "hint": "Espagne"
+  },
+  {
+   "name": "Valence",
+   "lat": 39.487,
+   "lon": -0.402,
+   "level": "moyen",
+   "hint": "Espagne"
+  },
+  {
+   "name": "Bilbao",
+   "lat": 43.25,
+   "lon": -2.93,
+   "level": "moyen",
+   "hint": "Espagne"
+  },
+  {
+   "name": "Malaga",
+   "lat": 36.7204,
+   "lon": -4.42,
+   "level": "moyen",
+   "hint": "Espagne"
+  },
+  {
+   "name": "Florence",
+   "lat": 43.78,
+   "lon": 11.25,
+   "level": "facile",
+   "hint": "Italie"
+  },
+  {
+   "name": "Naples",
+   "lat": 40.842,
+   "lon": 14.2431,
+   "level": "facile",
+   "hint": "Italie"
+  },
+  {
+   "name": "Turin",
+   "lat": 45.0723,
+   "lon": 7.668,
+   "level": "moyen",
+   "hint": "Italie"
+  },
+  {
+   "name": "Bologne",
+   "lat": 44.5004,
+   "lon": 11.34,
+   "level": "moyen",
+   "hint": "Italie"
+  },
+  {
+   "name": "Palerme",
+   "lat": 38.127,
+   "lon": 13.3481,
+   "level": "moyen",
+   "hint": "Italie"
+  },
+  {
+   "name": "Gênes",
+   "lat": 44.41,
+   "lon": 8.93,
+   "level": "moyen",
+   "hint": "Italie"
+  },
+  {
+   "name": "Vérone",
+   "lat": 45.4404,
+   "lon": 10.99,
+   "level": "difficile",
+   "hint": "Italie"
+  },
+  {
+   "name": "Hambourg",
+   "lat": 53.552,
+   "lon": 9.9981,
+   "level": "facile",
+   "hint": "Allemagne"
+  },
+  {
+   "name": "Francfort",
+   "lat": 50.1,
+   "lon": 8.675,
+   "level": "moyen",
+   "hint": "Allemagne"
+  },
+  {
+   "name": "Cologne",
+   "lat": 50.932,
+   "lon": 6.9481,
+   "level": "moyen",
+   "hint": "Allemagne"
+  },
+  {
+   "name": "Dresde",
+   "lat": 51.05,
+   "lon": 13.75,
+   "level": "difficile",
+   "hint": "Allemagne"
+  },
+  {
+   "name": "Stuttgart",
+   "lat": 48.78,
+   "lon": 9.2,
+   "level": "difficile",
+   "hint": "Allemagne"
+  },
+  {
+   "name": "Zurich",
+   "lat": 47.3819,
+   "lon": 8.5481,
+   "level": "moyen",
+   "hint": "Suisse"
+  },
+  {
+   "name": "Bâle",
+   "lat": 47.5804,
+   "lon": 7.59,
+   "level": "difficile",
+   "hint": "Suisse"
+  },
+  {
+   "name": "Lausanne",
+   "lat": 46.5304,
+   "lon": 6.65,
+   "level": "difficile",
+   "hint": "Suisse"
+  },
+  {
+   "name": "Anvers",
+   "lat": 51.2223,
+   "lon": 4.4131,
+   "level": "moyen",
+   "hint": "Belgique"
+  },
+  {
+   "name": "Bruges",
+   "lat": 51.2204,
+   "lon": 3.23,
+   "level": "difficile",
+   "hint": "Belgique"
+  },
+  {
+   "name": "Rotterdam",
+   "lat": 51.9219,
+   "lon": 4.478,
+   "level": "moyen",
+   "hint": "Pays-Bas"
+  },
+  {
+   "name": "Manchester",
+   "lat": 53.5024,
+   "lon": -2.2499,
+   "level": "facile",
+   "hint": "Angleterre"
+  },
+  {
+   "name": "Liverpool",
+   "lat": 53.4179,
+   "lon": -2.9199,
+   "level": "moyen",
+   "hint": "Angleterre"
+  },
+  {
+   "name": "Glasgow",
+   "lat": 55.8764,
+   "lon": -4.2527,
+   "level": "moyen",
+   "hint": "Écosse"
+  },
+  {
+   "name": "Birmingham",
+   "lat": 52.4769,
+   "lon": -1.9219,
+   "level": "moyen",
+   "hint": "Angleterre"
+  },
+  {
+   "name": "Cork",
+   "lat": 51.8986,
+   "lon": -8.4958,
+   "level": "difficile",
+   "hint": "Irlande"
+  },
+  {
+   "name": "Cracovie",
+   "lat": 50.0619,
+   "lon": 19.9581,
+   "level": "moyen",
+   "hint": "Pologne"
+  },
+  {
+   "name": "Gdańsk",
+   "lat": 54.36,
+   "lon": 18.64,
+   "level": "difficile",
+   "hint": "Pologne"
+  },
+  {
+   "name": "Salzbourg",
+   "lat": 47.8105,
+   "lon": 13.04,
+   "level": "moyen",
+   "hint": "Autriche"
+  },
+  {
+   "name": "Innsbruck",
+   "lat": 47.2804,
+   "lon": 11.41,
+   "level": "difficile",
+   "hint": "Autriche"
+  },
+  {
+   "name": "Thessalonique",
+   "lat": 40.6981,
+   "lon": 22.8831,
+   "level": "moyen",
+   "hint": "Grèce"
+  },
+  {
+   "name": "Split",
+   "lat": 43.5204,
+   "lon": 16.47,
+   "level": "difficile",
+   "hint": "Croatie"
+  },
+  {
+   "name": "Dubrovnik",
+   "lat": 42.6609,
+   "lon": 18.0914,
+   "level": "moyen",
+   "hint": "Croatie"
+  },
+  {
+   "name": "Göteborg",
+   "lat": 57.75,
+   "lon": 12.0,
+   "level": "difficile",
+   "hint": "Suède"
+  },
+  {
+   "name": "Bergen",
+   "lat": 60.391,
+   "lon": 5.3245,
+   "level": "difficile",
+   "hint": "Norvège"
+  },
+  {
+   "name": "Tromsø",
+   "lat": 69.6351,
+   "lon": 18.992,
+   "level": "difficile",
+   "hint": "Norvège"
+  },
+  {
+   "name": "Odessa",
+   "lat": 46.492,
+   "lon": 30.7081,
+   "level": "moyen",
+   "hint": "Ukraine"
+  },
+  {
+   "name": "Lviv",
+   "lat": 49.835,
+   "lon": 24.03,
+   "level": "difficile",
+   "hint": "Ukraine"
+  },
+  {
+   "name": "Izmir",
+   "lat": 38.4381,
+   "lon": 27.1498,
+   "level": "difficile",
+   "hint": "Turquie"
+  },
+  {
+   "name": "Édimbourg",
+   "lat": 55.9483,
+   "lon": -3.2191,
+   "level": "facile",
+   "hint": "Écosse"
+  },
+  {
+   "name": "Munich",
+   "lat": 48.1319,
+   "lon": 11.573,
+   "level": "facile",
+   "hint": "Allemagne"
+  },
+  {
+   "name": "Barcelone",
+   "lat": 41.3852,
+   "lon": 2.1814,
+   "level": "facile",
+   "hint": "Espagne"
+  },
+  {
+   "name": "Milan",
+   "lat": 45.4719,
+   "lon": 9.2031,
+   "level": "facile",
+   "hint": "Italie"
+  }
+ ]
+}

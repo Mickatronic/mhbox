@@ -2844,8 +2844,8 @@ function renderGeo(data) {
   if (geMap) { geMap.destroy(); geMap = null; }
   const badge = roundBadge(`🌍 Où est-ce ? · ${data.index} / ${data.total}`);
   const lvl = window.HVUi && HVUi.levelChip ? HVUi.levelChip(data.level) : '';
-  const title = `<div class="ge-head"><span class="ge-ask">${escHtml(data.icon || '🌍')} Où se trouve ${escHtml(data.ask)} ${lvl}</span>
-    <h2 class="ge-name">${escHtml(data.name)}</h2>${data.hint ? `<p class="ge-hint">${escHtml(data.hint)}</p>` : ''}</div>`;
+  const title = `<div class="ge-head"><span class="ge-ask">${escHtml(data.icon || '🌍')} ${escHtml(data.prompt || `Où se trouve ${data.ask}`)} ${lvl}</span>
+    <h2 class="ge-name">${escHtml(data.name)}</h2>${data.hint ? `<p class="ge-hint">${escHtml(data.hint)}</p>` : ''}${data.phase === 'reveal' && data.note ? `<p class="ge-note">📍 ${escHtml(data.note)}</p>` : ''}</div>`;
   if (data.phase === 'answer') {
     app.innerHTML = `${QD_LOGO}${badge}
       <div class="card wide ge-card">

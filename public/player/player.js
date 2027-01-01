@@ -890,7 +890,7 @@ function pGeoRender() {
   const d = pgeData;
   if (!d) return;
   if (pgeMap) { pgeMap.destroy(); pgeMap = null; }
-  const head = `<p class="hint ge-phead">🌍 ${d.index} / ${d.total} · Où se trouve ${escAttr(d.ask)} :</p>`;
+  const head = `<p class="hint ge-phead">🌍 ${d.index} / ${d.total} · ${escAttr(d.prompt || `Où se trouve ${d.ask}`)} :</p>`;
   if (d.phase === 'answer') {
     const sent = pgeSent && pgeSent.index === d.index ? pgeSent : null;
     if (sent) {
@@ -923,7 +923,7 @@ function pGeoRender() {
   } else if (d.phase === 'reveal') {
     const r = d.results.find(x => x.id === myId);
     app.innerHTML = `${P_LOGO}<div class="card en-phone">
-      <p class="hint">${escAttr(d.icon || '🌍')} ${escAttr(d.name)}${d.hint ? ` · ${escAttr(d.hint)}` : ''}</p>
+      <p class="hint">${escAttr(d.icon || '🌍')} ${escAttr(d.name)}${d.hint ? ` · ${escAttr(d.hint)}` : ''}${d.note ? `<br>📍 ${escAttr(d.note)}` : ''}</p>
       <div class="ge-pmap sm" id="geMapP"></div>
       <p style="font-size:1.4rem;font-weight:800">${r && r.answered ? `${r.inside ? '✅ En plein dedans !' : `📏 ${pGeoKm(r.km)}`} → +${r.points}` : '⏱️ Pas d\'épingle'}</p></div>`;
     const t = d.target;

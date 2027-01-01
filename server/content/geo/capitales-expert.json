@@ -1,0 +1,404 @@
+{
+ "name": "Capitales — niveau expert",
+ "icon": "🎓",
+ "tags": [
+  "capitales",
+  "expert"
+ ],
+ "view": [
+  -170,
+  -56,
+  190,
+  78
+ ],
+ "scale": 700,
+ "ask": "la capitale",
+ "hintAt": "question",
+ "items": [
+  {
+   "name": "Bamako",
+   "lat": 12.652,
+   "lon": -8.002,
+   "level": "moyen",
+   "hint": "Mali"
+  },
+  {
+   "name": "Niamey",
+   "lat": 13.5187,
+   "lon": 2.1147,
+   "level": "difficile",
+   "hint": "Niger"
+  },
+  {
+   "name": "Ouagadougou",
+   "lat": 12.3723,
+   "lon": -1.5267,
+   "level": "moyen",
+   "hint": "Burkina Faso"
+  },
+  {
+   "name": "Nouakchott",
+   "lat": 18.0864,
+   "lon": -15.9753,
+   "level": "difficile",
+   "hint": "Mauritanie"
+  },
+  {
+   "name": "Conakry",
+   "lat": 9.5335,
+   "lon": -13.6822,
+   "level": "difficile",
+   "hint": "Guinée"
+  },
+  {
+   "name": "Freetown",
+   "lat": 8.472,
+   "lon": -13.2362,
+   "level": "difficile",
+   "hint": "Sierra Leone"
+  },
+  {
+   "name": "Monrovia",
+   "lat": 6.3146,
+   "lon": -10.7997,
+   "level": "difficile",
+   "hint": "Liberia"
+  },
+  {
+   "name": "Yamoussoukro",
+   "lat": 6.8184,
+   "lon": -5.2755,
+   "level": "difficile",
+   "hint": "Côte d'Ivoire"
+  },
+  {
+   "name": "Accra",
+   "lat": 5.552,
+   "lon": -0.2187,
+   "level": "moyen",
+   "hint": "Ghana"
+  },
+  {
+   "name": "Lomé",
+   "lat": 6.1339,
+   "lon": 1.2208,
+   "level": "difficile",
+   "hint": "Togo"
+  },
+  {
+   "name": "Porto-Novo",
+   "lat": 6.4833,
+   "lon": 2.6166,
+   "level": "difficile",
+   "hint": "Bénin"
+  },
+  {
+   "name": "Yaoundé",
+   "lat": 3.8686,
+   "lon": 11.5147,
+   "level": "difficile",
+   "hint": "Cameroun"
+  },
+  {
+   "name": "Libreville",
+   "lat": 0.3854,
+   "lon": 9.458,
+   "level": "difficile",
+   "hint": "Gabon"
+  },
+  {
+   "name": "Brazzaville",
+   "lat": -4.2572,
+   "lon": 15.2827,
+   "level": "moyen",
+   "hint": "Congo"
+  },
+  {
+   "name": "Bangui",
+   "lat": 4.3666,
+   "lon": 18.5583,
+   "level": "difficile",
+   "hint": "Centrafrique"
+  },
+  {
+   "name": "N'Djaména",
+   "lat": 12.115,
+   "lon": 15.0472,
+   "level": "difficile",
+   "hint": "Tchad"
+  },
+  {
+   "name": "Khartoum",
+   "lat": 15.59,
+   "lon": 32.5322,
+   "level": "moyen",
+   "hint": "Soudan"
+  },
+  {
+   "name": "Djibouti",
+   "lat": 11.595,
+   "lon": 43.148,
+   "level": "difficile",
+   "hint": "Djibouti"
+  },
+  {
+   "name": "Mogadiscio",
+   "lat": 2.0686,
+   "lon": 45.3647,
+   "level": "difficile",
+   "hint": "Somalie"
+  },
+  {
+   "name": "Kampala",
+   "lat": 0.3186,
+   "lon": 32.5814,
+   "level": "difficile",
+   "hint": "Ouganda"
+  },
+  {
+   "name": "Kigali",
+   "lat": -1.9516,
+   "lon": 30.0586,
+   "level": "difficile",
+   "hint": "Rwanda"
+  },
+  {
+   "name": "Lusaka",
+   "lat": -15.4147,
+   "lon": 28.2814,
+   "level": "difficile",
+   "hint": "Zambie"
+  },
+  {
+   "name": "Harare",
+   "lat": -17.8158,
+   "lon": 31.0428,
+   "level": "difficile",
+   "hint": "Zimbabwe"
+  },
+  {
+   "name": "Maputo",
+   "lat": -25.9533,
+   "lon": 32.5872,
+   "level": "difficile",
+   "hint": "Mozambique"
+  },
+  {
+   "name": "Gaborone",
+   "lat": -24.6463,
+   "lon": 25.9119,
+   "level": "difficile",
+   "hint": "Botswana"
+  },
+  {
+   "name": "Windhoek",
+   "lat": -22.57,
+   "lon": 17.0835,
+   "level": "difficile",
+   "hint": "Namibie"
+  },
+  {
+   "name": "Luanda",
+   "lat": -8.8363,
+   "lon": 13.2325,
+   "level": "difficile",
+   "hint": "Angola"
+  },
+  {
+   "name": "Tripoli",
+   "lat": 32.8925,
+   "lon": 13.18,
+   "level": "moyen",
+   "hint": "Libye"
+  },
+  {
+   "name": "Bakou",
+   "lat": 40.3972,
+   "lon": 49.8603,
+   "level": "difficile",
+   "hint": "Azerbaïdjan"
+  },
+  {
+   "name": "Tbilissi",
+   "lat": 41.727,
+   "lon": 44.7888,
+   "level": "difficile",
+   "hint": "Géorgie"
+  },
+  {
+   "name": "Erevan",
+   "lat": 40.1831,
+   "lon": 44.5116,
+   "level": "difficile",
+   "hint": "Arménie"
+  },
+  {
+   "name": "Tachkent",
+   "lat": 41.3136,
+   "lon": 69.293,
+   "level": "difficile",
+   "hint": "Ouzbékistan"
+  },
+  {
+   "name": "Bichkek",
+   "lat": 42.875,
+   "lon": 74.5833,
+   "level": "difficile",
+   "hint": "Kirghizistan"
+  },
+  {
+   "name": "Douchanbé",
+   "lat": 38.56,
+   "lon": 68.7739,
+   "level": "difficile",
+   "hint": "Tadjikistan"
+  },
+  {
+   "name": "Mascate",
+   "lat": 23.6133,
+   "lon": 58.5933,
+   "level": "difficile",
+   "hint": "Oman"
+  },
+  {
+   "name": "Amman",
+   "lat": 31.952,
+   "lon": 35.9314,
+   "level": "moyen",
+   "hint": "Jordanie"
+  },
+  {
+   "name": "Damas",
+   "lat": 33.502,
+   "lon": 36.2981,
+   "level": "moyen",
+   "hint": "Syrie"
+  },
+  {
+   "name": "Beyrouth",
+   "lat": 33.8739,
+   "lon": 35.5078,
+   "level": "moyen",
+   "hint": "Liban"
+  },
+  {
+   "name": "Koweït",
+   "lat": 29.3717,
+   "lon": 47.9764,
+   "level": "difficile",
+   "hint": "Koweït"
+  },
+  {
+   "name": "Doha",
+   "lat": 25.2866,
+   "lon": 51.533,
+   "level": "moyen",
+   "hint": "Qatar"
+  },
+  {
+   "name": "Abou Dabi",
+   "lat": 24.4667,
+   "lon": 54.3666,
+   "level": "moyen",
+   "hint": "Émirats arabes unis"
+  },
+  {
+   "name": "Vientiane",
+   "lat": 17.9667,
+   "lon": 102.6,
+   "level": "difficile",
+   "hint": "Laos"
+  },
+  {
+   "name": "Phnom Penh",
+   "lat": 11.552,
+   "lon": 104.9147,
+   "level": "moyen",
+   "hint": "Cambodge"
+  },
+  {
+   "name": "Thimphou",
+   "lat": 27.473,
+   "lon": 89.639,
+   "level": "difficile",
+   "hint": "Bhoutan"
+  },
+  {
+   "name": "Colombo",
+   "lat": 6.932,
+   "lon": 79.8578,
+   "level": "difficile",
+   "hint": "Sri Lanka"
+  },
+  {
+   "name": "Pyongyang",
+   "lat": 39.0214,
+   "lon": 125.7527,
+   "level": "moyen",
+   "hint": "Corée du Nord"
+  },
+  {
+   "name": "Taipei",
+   "lat": 25.0358,
+   "lon": 121.5683,
+   "level": "moyen",
+   "hint": "Taïwan"
+  },
+  {
+   "name": "Port Moresby",
+   "lat": -9.4647,
+   "lon": 147.1925,
+   "level": "difficile",
+   "hint": "Papouasie-Nouvelle-Guinée"
+  },
+  {
+   "name": "Suva",
+   "lat": -18.133,
+   "lon": 178.4417,
+   "level": "difficile",
+   "hint": "Fidji"
+  },
+  {
+   "name": "Managua",
+   "lat": 12.155,
+   "lon": -86.2704,
+   "level": "difficile",
+   "hint": "Nicaragua"
+  },
+  {
+   "name": "Tegucigalpa",
+   "lat": 14.104,
+   "lon": -87.2195,
+   "level": "difficile",
+   "hint": "Honduras"
+  },
+  {
+   "name": "San Salvador",
+   "lat": 13.7119,
+   "lon": -89.205,
+   "level": "difficile",
+   "hint": "Salvador"
+  },
+  {
+   "name": "Guatemala",
+   "lat": 14.6231,
+   "lon": -90.5289,
+   "level": "difficile",
+   "hint": "Guatemala"
+  },
+  {
+   "name": "Paramaribo",
+   "lat": 5.835,
+   "lon": -55.167,
+   "level": "difficile",
+   "hint": "Suriname"
+  },
+  {
+   "name": "Georgetown",
+   "lat": 6.802,
+   "lon": -58.167,
+   "level": "difficile",
+   "hint": "Guyana"
+  }
+ ]
+}

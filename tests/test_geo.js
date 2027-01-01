@@ -11,7 +11,7 @@ async function main() {
   check(['world-50m.json', 'world-10m.json', 'cities.json'].every(f => fs.existsSync(path.join(dir, f))), 'fichiers de carte présents');
   const all = loadItems([], 'tous');
   const countries = all.filter(i => i.kind === 'country');
-  check(all.length >= 300, `lieux chargés (${all.length})`);
+  check(all.length >= 550, `lieux chargés (${all.length})`);
   check(countries.length >= 60, `pays reconnus sur la carte (${countries.length})`);
   check(all.every(i => Math.abs(i.lat) <= 85 && Math.abs(i.lon) <= 180 && i.scale > 0), 'coordonnées valides');
   check(loadItems([], 'facile').every(i => i.level === 'facile'), 'filtre de difficulté');
@@ -56,6 +56,16 @@ async function main() {
   const rv2 = await nextEvent(r2.host, 'game:activate', (d) => d.type === 'geo' && d.phase === 'reveal' && d.index === 1);
   check(rv2.results[0].inside && rv2.results[0].points === 150 && rv2.target.country === c.country, `épingle dans ${c.name} : +${rv2.results[0].points}`);
   await r2.close();
+
+  console.log('▶ Événements historiques : formule, année en indice, lieu à la révélation');
+  const r3 = await room(['Dan']);
+  r3.start('geo', { rounds: 3, answerSeconds: 20, packNames: ['Événements historiques'] });
+  const q3 = await nextEvent(r3.host, 'game:activate', (d) => d.type === 'geo' && d.phase === 'answer' && d.index === 1, 9000);
+  check(q3.prompt === 'Où a eu lieu' && !!q3.hint && !('note' in q3), `question : « ${q3.prompt} ${q3.name} ? » (${q3.hint})`);
+  r3.hostAct('skipPhase');
+  const rv3 = await nextEvent(r3.host, 'game:activate', (d) => d.type === 'geo' && d.phase === 'reveal' && d.index === 1);
+  check(!!rv3.note, `révélation : ${rv3.note}`);
+  await r3.close();
   done('Où est-ce ?');
 }
 main().catch((e) => { console.error('❌', e); process.exit(1); });
